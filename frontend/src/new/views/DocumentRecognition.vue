@@ -1438,6 +1438,11 @@ function syncCurrentSheetRecognition() {
 function restoreSheetRecognition(sheetName: string) {
   const cached = sheetRecognitionCache.value[sheetName]
   if (!cached) return false
+  // 旧缓存可能按被空样式撑开的已用区域存了上万列，直接渲染会卡住页面
+  if (cached.headers.length > MAX_RENDER_COLUMNS) {
+    delete sheetRecognitionCache.value[sheetName]
+    return false
+  }
   originalHeaders.value = [...cached.headers]
   originalTableData.value = cached.data.map(row => ({ ...row }))
   convertedTableData.value = cached.convertedData.map(row => ({ ...row }))
@@ -1505,41 +1510,61 @@ function getSelectedSheetCaches() {
     .filter((sheet): sheet is SheetRecognitionCache => !!sheet && sheet.convertedData.length > 0)
 }
 
+/** 超过该列数的表格不再直接渲染。报价清单远小于此值；更大的宽度来自被空样式撑开的已用区域。 */
+const MAX_RENDER_COLUMNS = 500
+
+function cellDisplayText(cell: any): string | null {
+  if (!cell || cell.v === undefined || cell.v === null) return null
+  const text = String(cell.v)
+  if (text.trim() === '') return null
+  return text
+}
+
 function parseExcelSheet(workbook: any, sheetName: string): ParsedExcelSheetData {
   const worksheet = workbook?.Sheets?.[sheetName]
-  if (!worksheet || !worksheet['!ref']) {
+  if (!worksheet) {
     return { headers: [], data: [] as Record<string, any>[], rowNumbers: [], columnNumbers: [] }
   }
 
-  const range = XLSX.utils.decode_range(worksheet['!ref'])
+  // Excel 的 !ref 等于 dimension，整行套过样式的空单元格也会把区域撑到一万多列。
+  // SheetJS 不会保留这些空单元格，但按 !ref 矩形展开仍会生成上万列并堵死主线程。
+  // 这里只保留至少有一个非空值的列，行也同样跳过纯空行。
+  let headerRow = Number.POSITIVE_INFINITY
+  const columnsWithValue = new Set<number>()
+  const rowsWithValue = new Set<number>()
+
+  for (const address in worksheet) {
+    if (address.charCodeAt(0) === 33) continue
+    if (cellDisplayText(worksheet[address]) === null) continue
+    const { r, c } = XLSX.utils.decode_cell(address)
+    columnsWithValue.add(c)
+    rowsWithValue.add(r)
+    if (r < headerRow) headerRow = r
+  }
+
+  if (columnsWithValue.size === 0 || !Number.isFinite(headerRow)) {
+    return { headers: [], data: [] as Record<string, any>[], rowNumbers: [], columnNumbers: [] }
+  }
+
+  const columns = Array.from(columnsWithValue).sort((a, b) => a - b)
   const headers: string[] = []
   const columnNumbers: number[] = []
-  for (let c = range.s.c; c <= range.e.c; c++) {
-    const cellAddress = XLSX.utils.encode_cell({ r: range.s.r, c })
-    const cell = worksheet[cellAddress]
-    let headerName = `列${c + 1}`
-    if (cell && cell.v !== undefined && cell.v !== null) {
-      headerName = String(cell.v)
-    }
-    headers.push(headerName)
+  for (const c of columns) {
+    const text = cellDisplayText(worksheet[XLSX.utils.encode_cell({ r: headerRow, c })])
+    headers.push(text ?? `列${c + 1}`)
     columnNumbers.push(c + 1)
   }
 
   const data: Record<string, any>[] = []
   const rowNumbers: number[] = []
-  for (let r = range.s.r + 1; r <= range.e.r; r++) {
+  const dataRows = Array.from(rowsWithValue).filter(r => r > headerRow).sort((a, b) => a - b)
+  for (const r of dataRows) {
     const row: Record<string, any> = {}
     let hasData = false
-    for (let c = range.s.c; c <= range.e.c; c++) {
-      const cellAddress = XLSX.utils.encode_cell({ r, c })
-      const cell = worksheet[cellAddress]
-      const headerName = headers[c - range.s.c]
-      let cellValue = ''
-      if (cell && cell.v !== undefined && cell.v !== null) {
-        cellValue = String(cell.v)
-        hasData = true
-      }
-      row[headerName] = cellValue
+    for (let i = 0; i < columns.length; i++) {
+      const text = cellDisplayText(worksheet[XLSX.utils.encode_cell({ r, c: columns[i] })])
+      row[headers[i]] = text ?? ''
+      if (text !== null) hasData = true
     }
     if (hasData) {
       data.push(row)
@@ -1722,6 +1747,13 @@ const MAX_RECENT_UPLOADS = 3
 function restorePageStateOnMount() {
   const savedState = restorePageState<DocumentRecognitionState>(PAGE_STATE_KEYS.DOC_RECOGNITION)
   if (savedState && savedState.hasData) {
+    const cachedSheets = Object.values(savedState.sheetRecognitionCache || {})
+    const restoredTooWide = (savedState.originalHeaders?.length || 0) > MAX_RENDER_COLUMNS
+      || cachedSheets.some(sheet => (sheet.headers?.length || 0) > MAX_RENDER_COLUMNS)
+    if (restoredTooWide) {
+      ElMessage.warning('上次打开的表格包含大量空列，已忽略该缓存。请重新上传文件。')
+      return
+    }
     // Restore all state
     originalTableData.value = savedState.originalTableData || []
     originalHeaders.value = savedState.originalHeaders || []
@@ -2847,7 +2879,15 @@ async function tryLLMStandardize(sheetName: string, headers: string[], data: Rec
 function loadSheetData(sheetName: string) {
   if (restoreSheetRecognition(sheetName)) return
 
-  const parsedSheet = excelSheetDataCache.value[sheetName] || (workbookRef.value ? parseExcelSheet(workbookRef.value, sheetName) : null)
+  let parsedSheet = excelSheetDataCache.value[sheetName] || (workbookRef.value ? parseExcelSheet(workbookRef.value, sheetName) : null)
+  // 本次打开期间已经按旧逻辑解析过的表，切换时按有值列重算，避免继续渲染上万个空列
+  if (parsedSheet && workbookRef.value && parsedSheet.headers.length > MAX_RENDER_COLUMNS) {
+    const repaired = parseExcelSheet(workbookRef.value, sheetName)
+    if (repaired.headers.length < parsedSheet.headers.length) {
+      parsedSheet = repaired
+      excelSheetDataCache.value[sheetName] = repaired
+    }
+  }
   if (!parsedSheet || parsedSheet.headers.length === 0) {
     originalHeaders.value = []
     originalTableData.value = []
