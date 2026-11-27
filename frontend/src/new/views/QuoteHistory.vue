@@ -53,6 +53,7 @@
             <option value="onsite">驻场服务</option>
             <option value="relocation">搬迁服务</option>
             <option value="lenovo">联想框架</option>
+            <option value="xfusion_asp">工程服务</option>
           </select>
         </div>
         <div class="filter-group">
@@ -852,6 +853,12 @@ onMounted(() => {
   background-color: rgba(168, 85, 247, 0.1);
   color: #c084fc;
   border: 1px solid rgba(168, 85, 247, 0.2);
+}
+
+.type-xfusion_asp {
+  background-color: rgba(14, 165, 233, 0.1);
+  color: #38bdf8;
+  border: 1px solid rgba(14, 165, 233, 0.2);
 }
 
 .status-badge {

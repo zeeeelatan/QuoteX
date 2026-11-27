@@ -1,50 +1,78 @@
 <template>
   <div class="storage-device-library">
-    <!-- 顶部概览 -->
-    <header class="lib-header">
-      <div>
-        <h1>存储设备库 <span class="ver-badge">v1.0 标准配置模型</span></h1>
-        <p class="sub">9 大报价族 · 44 套标准配置模板 · 三价分离（原整机价 / 标准配置参考价 / 满配参考价）· 支持按部件实时调价试算</p>
+    <header class="page-hero">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">设备数据库</p>
+          <h1>存储设备库 <span class="ver-badge">v1.0 标准配置模型</span></h1>
+          <p class="subtitle">9 大报价族 · 44 套标准配置模板 · 三价分离（原整机价 / 标准配置参考价 / 满配参考价）· 支持按部件实时调价试算</p>
+        </div>
+        <div v-if="summary" class="hero-stats">
+          <div class="stat-pill">
+            <span class="stat-num">{{ summary.priced_devices.toLocaleString() }}</span>
+            <span class="stat-label">有效计价设备</span>
+          </div>
+          <div class="stat-pill">
+            <span class="stat-num">{{ summary.template_count }}</span>
+            <span class="stat-label">标准模板</span>
+          </div>
+          <div class="stat-pill info">
+            <span class="stat-num">{{ summary.coverage_rate }}%</span>
+            <span class="stat-label">有效覆盖率</span>
+          </div>
+          <div class="stat-pill">
+            <span class="stat-num">{{ summary.median_ratio }}×</span>
+            <span class="stat-label">标配/原价中位</span>
+          </div>
+        </div>
       </div>
-      <div class="kpi-strip" v-if="summary">
-        <div class="kpi"><span class="k-val">{{ summary.priced_devices.toLocaleString() }}</span><span class="k-lbl">有效计价设备</span></div>
-        <div class="kpi"><span class="k-val">{{ summary.template_count }}</span><span class="k-lbl">标准模板</span></div>
-        <div class="kpi"><span class="k-val">{{ summary.coverage_rate }}%</span><span class="k-lbl">有效覆盖率</span></div>
-        <div class="kpi"><span class="k-val">{{ summary.median_ratio }}×</span><span class="k-lbl">标配/原价中位</span></div>
+
+      <div class="search-bar">
+        <span class="material-symbols-outlined search-ico">search</span>
+        <input
+          v-model="keyword"
+          type="text"
+          placeholder="搜索厂商、系列、型号、标准ID…"
+          @keydown.enter.prevent="loadDevices(true)"
+        />
+        <div class="actions">
+          <el-button type="primary" :loading="loading" @click="loadDevices(true)">搜索</el-button>
+          <el-button @click="exportExcel">导出核对表</el-button>
+        </div>
       </div>
     </header>
 
-    <!-- 报价族筛选条 -->
-    <div class="family-tabs" v-if="summary">
-      <button class="fam-pill" :class="{ active: selectedFamily === '' }" @click="selectFamily('')">
-        全部 <span>{{ summary.priced_devices }}</span>
-      </button>
-      <button
-        v-for="f in summary.by_family.filter((x: any) => x.family !== '非存储(归档)')"
-        :key="f.family"
-        class="fam-pill"
-        :class="{ active: selectedFamily === f.family }"
-        @click="selectFamily(f.family)"
-      >
-        {{ f.family }} <span>{{ f.count }}</span>
-      </button>
-    </div>
+    <div class="workspace">
+      <DeviceFilterRail
+        :facet-defs="facetDefs"
+        :facet-options="facetOptions"
+        :filters="filters"
+        :active-filter-count="activeFilterCount"
+        :default-open="['manufacturer', 'storage_family', 'category_3']"
+        @toggle="toggleFilterValue"
+        @clear="clearFilters"
+      />
 
-    <!-- 搜索与过滤 -->
-    <div class="filter-bar">
-      <input v-model="keyword" class="search-input" placeholder="搜索厂商、系列、型号、标准ID…" @keydown.enter="loadDevices(1)" />
-      <select v-model="selectedTemplate" class="select-input" @change="loadDevices(1)">
-        <option value="">全部标准模板</option>
-        <option v-for="t in templates" :key="t.template_id" :value="t.template_id">
-          {{ t.template_id }} · {{ t.name }} ({{ t.device_count }})
-        </option>
-      </select>
-      <el-button type="primary" :loading="loading" @click="loadDevices(1)">查询</el-button>
-      <el-button type="success" @click="exportExcel">导出核对表</el-button>
-    </div>
+      <section class="results-pane">
+        <div class="results-toolbar">
+          <div class="count-line">
+            共 <strong>{{ total.toLocaleString('zh-CN') }}</strong> 个型号
+            <span v-if="activeFilterCount" class="muted">· 已选 {{ activeFilterCount }} 组筛选</span>
+          </div>
+        </div>
 
-    <!-- 设备主表 -->
-    <div class="table-container">
+        <div v-if="loading" class="state-box">
+          <div class="spinner"></div>
+          <p>正在加载设备数据…</p>
+        </div>
+
+        <div v-else-if="!devices.length" class="state-box">
+          <span class="material-symbols-outlined empty-ico">database</span>
+          <p>没有匹配的型号</p>
+          <button type="button" class="ghost-btn" @click="clearFilters">清除筛选</button>
+        </div>
+
+        <div v-else class="table-container">
       <table class="dev-table">
         <thead>
           <tr>
@@ -70,7 +98,7 @@
             <td><span class="fam-tag">{{ d.storage_family }}</span></td>
             <td><span class="tpl-tag">{{ d.template_id }}</span> {{ d.template_name }}</td>
             <td class="num mono muted">{{ fmtMoney(d.original_price) }}</td>
-            <td class="num mono price-main">{{ fmtMoney(d.standard_price) }}</td>
+            <td class="num mono price-main-cell">{{ fmtMoney(d.standard_price) }}</td>
             <td class="num mono">{{ fmtMoney(d.full_price) }}</td>
             <td class="num mono" :class="ratioClass(d.price_ratio)">
               {{ d.price_ratio != null ? `${d.price_ratio.toFixed(2)}×` : '—' }}
@@ -78,229 +106,187 @@
           </tr>
         </tbody>
       </table>
-    </div>
-
-    <!-- 分页 -->
-    <div class="pager">
-      <el-button size="small" :disabled="page <= 1" @click="loadDevices(page - 1)">上一页</el-button>
-      <span>第 {{ page }} / {{ Math.max(1, Math.ceil(total / pageSize)) }} 页（共 {{ total }} 台）</span>
-      <el-button size="small" :disabled="page * pageSize >= total" @click="loadDevices(page + 1)">下一页</el-button>
-    </div>
-
-    <!-- 设备详情 + 实时调价试算抽屉 -->
-    <div v-if="detail" class="drawer-mask" @click.self="detail = null">
-      <aside class="detail-drawer">
-        <div class="drawer-head">
-          <div>
-            <div class="head-badges">
-              <span class="fam-tag">{{ detail.storage_family }}</span>
-              <span class="tpl-tag">{{ detail.template_id }} · {{ detail.template_name }}</span>
-              <span v-if="(trialResult || detail).controller_qty != null" class="ctl-tag">
-                控制器 {{ (trialResult || detail).controller_qty }} 控<template v-if="detail.max_controllers"> / 最大 {{ detail.max_controllers }} 控</template>
-              </span>
-            </div>
-            <h2>{{ detail.model }}</h2>
-            <p class="sub">{{ detail.manufacturer }} · {{ detail.series || detail.category_3 }} · {{ detail.standard_id }}</p>
-            <p v-if="detail.controller_basis" class="ctl-basis">官方控制器规格：{{ detail.controller_basis }}</p>
-            <div class="head-actions">
-              <el-button v-if="detail.spec_product_id" type="primary" size="small" @click="openSpecOverlay">
-                查看规格库
-              </el-button>
-              <span v-else class="muted">暂未关联规格库记录</span>
-            </div>
-          </div>
-          <button class="close-btn" @click="detail = null">×</button>
         </div>
 
-        <!-- 三价分离卡片 -->
-        <section class="price-card">
-          <div class="price-primary">
-            <div class="lbl">{{ trialResult ? '试算后配置参考价' : '标准配置参考价（百元取整）' }}</div>
-            <div class="big-price">
-              {{ fmtMoney((trialResult || detail).standard_price) }}
-              <span v-if="trialResult && trialDelta !== 0" class="delta-badge" :class="trialDelta > 0 ? 'up' : 'down'">
-                {{ trialDelta > 0 ? '+' : '' }}{{ fmtMoney(trialDelta) }}
-              </span>
-            </div>
-            <div class="cfg-desc">{{ detail.standard_config }}</div>
-          </div>
-          <div class="price-grid">
-            <div><span class="pl">满配参考价</span><strong class="mono">{{ fmtMoney((trialResult || detail).full_price) }}</strong></div>
-            <div><span class="pl">原整机价</span><strong class="mono">{{ fmtMoney(detail.original_price) }}</strong></div>
-            <div><span class="pl">核心底座 (×{{ detail.brand_coef }})</span><strong class="mono">{{ fmtMoney((trialResult || detail).base_price) }}</strong></div>
-            <div><span class="pl">通用部件 (×1.0)</span><strong class="mono">{{ fmtMoney((trialResult || detail).generic_price) }}</strong></div>
-          </div>
-        </section>
+        <div v-if="totalPages > 1 && !loading" class="pager">
+          <button type="button" class="ghost-btn" :disabled="page <= 1" @click="goPage(page - 1)">上一页</button>
+          <span>{{ page }} / {{ totalPages }}</span>
+          <button type="button" class="ghost-btn" :disabled="page >= totalPages" @click="goPage(page + 1)">下一页</button>
+        </div>
+      </section>
+    </div>
 
-        <!-- 价格构成（对齐主机型号配置风格：逐项列明部件、单价、半配算式与小计、满配算式与小计） -->
-        <section class="breakdown-card">
-          <div class="card-head-row">
-            <h3>价格构成</h3>
-            <span class="card-sub">半配(标配) 与 满配 逐项算式对照</span>
-          </div>
-          <table class="breakdown-table">
-            <thead>
-              <tr>
-                <th>部件</th>
-                <th class="num" style="width:92px">单价</th>
-                <th class="num" style="width:158px">半配(标配)</th>
-                <th class="num" style="width:158px">满配</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr v-for="line in activeBomLines" :key="`bd-${line.pn}`">
-                <td>
-                  <div class="bd-lbl">{{ line.description }}</div>
-                  <div class="bom-meta">
-                    <span>{{ line.part_class }}</span>
-                    <span>·</span>
-                    <span class="mono">{{ line.pn }}</span>
-                    <span v-if="line.sizing_rule" class="rule-pill">{{ line.sizing_rule }}</span>
-                  </div>
-                </td>
-                <td class="num mono">
-                  <div class="bd-unit">{{ fmtPlain(line.unit_price) }}</div>
-                  <div class="bd-coef" :class="line.apply_brand_coef ? 'is-base' : ''">
-                    {{ line.apply_brand_coef ? `×${line.brand_coef}` : '×1.0' }}
-                  </div>
-                </td>
-                <td class="num mono">
-                  <div class="bd-val">{{ fmtPlain(line.subtotal) }}</div>
-                  <div class="bd-formula">{{ fmtLineFormula(line.qty, line.unit_price, line.apply_brand_coef, line.brand_coef) }}</div>
-                </td>
-                <td class="num mono">
-                  <div class="bd-val-full" :class="{ diff: line.full_subtotal !== line.subtotal }">
-                    {{ fmtPlain(line.full_subtotal) }}
-                  </div>
-                  <div class="bd-formula" :class="{ diff: line.full_qty !== line.qty }">
-                    {{ fmtLineFormula(line.full_qty, line.unit_price, line.apply_brand_coef, line.brand_coef) }}
-                  </div>
-                </td>
-              </tr>
-              <tr class="bd-total-row">
-                <td>
-                  <div class="bd-lbl">部件合计</div>
-                  <div class="bd-desc">模板 {{ detail.template_id }} · 底座×{{ detail.brand_coef }}，通用×1.0</div>
-                </td>
-                <td class="num muted">—</td>
-                <td class="num mono">
-                  <div class="bd-total">{{ fmtPlain((trialResult || detail).standard_exact) }}</div>
-                  <div class="bd-formula">百元取整 {{ fmtMoney((trialResult || detail).standard_price) }}</div>
-                </td>
-                <td class="num mono">
-                  <div class="bd-total-full">{{ fmtPlain(activeFullExact) }}</div>
-                  <div class="bd-formula">百元取整 {{ fmtMoney((trialResult || detail).full_price) }}</div>
-                </td>
-              </tr>
-            </tbody>
-          </table>
-        </section>
-
-        <!-- 型号配置（BOM 逐行对照：半配数量/小计 vs 满配数量/小计 + 实时调价试算） -->
-        <section class="bom-section">
-          <div class="sec-head">
-            <div class="sec-title-group">
-              <h3>型号配置</h3>
-              <span class="cfg-pill">{{ detail.template_id }}</span>
-              <span class="cfg-note">
-                {{ detail.adjustments?.length ? `已含 ${detail.adjustments.length} 项型号调整` : '沿用标准模板配置' }}
-              </span>
+    <!-- 设备详情抽屉（板块与样式对齐主机设备库） -->
+    <div v-if="detail" class="detail-mask" @click.self="detail = null">
+      <aside class="detail-drawer">
+        <header class="drawer-head">
+          <div class="drawer-hero">
+            <div class="hero-media" :style="thumbStyle(detail.manufacturer)">
+              <span class="material-symbols-outlined">database</span>
+              <span class="media-hint">设备图片待补充</span>
             </div>
-            <div class="sec-actions">
-              <el-button v-if="trialAdjs.length" size="small" @click="resetTrial">重置试算</el-button>
-              <el-button v-if="trialAdjs.length" type="warning" size="small" @click="saveTrialAsPersistent">保存为型号默认调整</el-button>
+            <div class="hero-text">
+              <div class="drawer-badges">
+                <span v-if="detail.storage_family" class="cat-badge">{{ detail.storage_family }}</span>
+                <span v-if="detail.category_3 && detail.category_3 !== detail.storage_family" class="cat-badge subtle">{{ detail.category_3 }}</span>
+                <span v-if="detail.lifecycle_status" class="status-badge" :class="lifeClass(detail.lifecycle_status)">
+                  {{ detail.lifecycle_status }}
+                </span>
+                <span v-if="detail.controller_qty != null" class="cat-badge subtle">
+                  控制器 {{ detail.controller_qty }} 控<template v-if="detail.max_controllers"> / 最大 {{ detail.max_controllers }} 控</template>
+                </span>
+              </div>
+              <h2>{{ detail.model }}</h2>
+              <p>{{ detail.manufacturer }}<template v-if="detail.series"> · {{ detail.series }}</template></p>
+              <div class="actions">
+                <el-button
+                  type="primary"
+                  size="small"
+                  :disabled="!detail.spec_product_id"
+                  @click="openSpecOverlay"
+                >
+                  <span class="material-symbols-outlined btn-ico">developer_board</span>
+                  查看规格库
+                </el-button>
+                <span v-if="detail.spec" class="map-note">
+                  <template v-if="detail.spec_match_method">按{{ detail.spec_match_method }}映射 · </template>
+                  {{ detail.spec.field_count }} 个规格字段
+                </span>
+                <span v-else class="map-note warn">规格库暂无该型号</span>
+              </div>
             </div>
           </div>
+          <button type="button" class="icon-close" @click="detail = null">
+            <span class="material-symbols-outlined">close</span>
+          </button>
+        </header>
 
-          <!-- 控制器数量快捷切换（方案A：显式可调控制器数量，多控自动联动引擎机框） -->
-          <div v-if="controllerBomLine" class="ctl-quick-bar">
-            <span class="ctl-quick-lbl">控制器数量快捷调整：</span>
-            <div class="ctl-quick-btns">
-              <button
-                v-for="n in controllerQuickOptions"
-                :key="n"
-                class="ctl-pill"
-                :class="{ active: controllerBomLine.qty === n }"
-                @click="onQtyChange(controllerBomLine.pn, n)"
-              >
-                {{ n }} 控
-              </button>
+        <div v-if="detailLoading" class="state-box compact"><div class="spinner"></div></div>
+
+        <template v-else>
+          <section class="drawer-section">
+            <h4>官方产品定义</h4>
+            <p class="definition">{{ detail.official_definition || '—' }}</p>
+          </section>
+
+          <section class="drawer-section">
+            <h4>价格构成</h4>
+            <div class="price-summary">
+              <div class="price-main">
+                <label>整机参考价（百元取整）</label>
+                <strong v-if="detail.standard_price != null">
+                  ¥{{ fmtPlain(detail.standard_price) }}
+                  <span v-if="detail.confidence" class="conf-badge large">{{ detail.confidence }} 级</span>
+                </strong>
+                <strong v-else class="muted">{{ detail.price_basis || '需人工定价' }}</strong>
+                <span v-if="detail.standard_price != null" class="basis-tag">标准配置</span>
+                <span class="conf-note">{{ detail.standard_config || '按同模板标准配置推算' }}</span>
+              </div>
+              <div class="price-side">
+                <div><label>修正后整机价（精确）</label><span>{{ moneyOrDash(detail.standard_exact) }}</span></div>
+                <div><label>部件合计</label><span>{{ moneyOrDash(detail.standard_exact) }}</span></div>
+                <div><label>品牌系数（核心底座）</label><span>{{ detail.brand_coef ?? '—' }}</span></div>
+                <div><label>满配参考价</label><span>{{ moneyOrDash(detail.full_price) }}</span></div>
+                <div><label>原整机价</label><span>{{ moneyOrDash(detail.original_price) }}</span></div>
+                <div>
+                  <label>修正/原价</label>
+                  <span :class="{ 'deviation-hit': ['偏高', '偏低'].includes(detail.price_deviation) }">
+                    {{ detail.price_ratio != null ? (detail.price_ratio * 100).toFixed(1) + '%' : '—' }}
+                    <template v-if="['偏高', '偏低'].includes(detail.price_deviation)">（{{ detail.price_deviation }}，请复核）</template>
+                  </span>
+                </div>
+              </div>
             </div>
-          </div>
-
-          <table class="bom-table">
-            <thead>
-              <tr>
-                <th>部件</th>
-                <th class="num" style="width:82px">单价</th>
-                <th class="num" style="width:88px">标配(半配)</th>
-                <th class="num" style="width:94px">标配小计</th>
-                <th class="num" style="width:66px">满配数</th>
-                <th class="num" style="width:94px">满配小计</th>
-                <th style="width:46px"></th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr v-for="line in activeBomLines" :key="line.pn">
-                <td>
-                  <div class="bom-desc">{{ line.description }}</div>
-                  <div class="bom-meta">
-                    <span>{{ line.part_class }}</span>
-                    <span>·</span>
-                    <span class="mono">{{ line.pn }}</span>
-                    <span class="coef-pill" :class="line.apply_brand_coef ? 'base' : 'gen'">
-                      {{ line.apply_brand_coef ? `底座×${line.brand_coef}` : '通用×1.0' }}
-                    </span>
-                  </div>
-                </td>
-                <td class="num mono">{{ fmtPlain(line.unit_price) }}</td>
-                <td class="num">
-                  <input
-                    class="qty-input"
-                    type="number"
-                    min="0"
-                    step="1"
-                    :value="line.qty"
-                    @change="onQtyChange(line.pn, Number(($event.target as HTMLInputElement).value))"
-                  />
-                </td>
-                <td class="num mono sub-std">{{ fmtPlain(line.subtotal) }}</td>
-                <td class="num mono" :class="{ 'qty-diff': line.full_qty !== line.qty }">
-                  {{ line.full_qty }}
-                </td>
-                <td class="num mono sub-full" :class="{ 'qty-diff': line.full_subtotal !== line.subtotal }">
-                  {{ fmtPlain(line.full_subtotal) }}
-                </td>
-                <td>
-                  <el-button type="danger" link size="small" @click="onRemovePart(line.pn)">移除</el-button>
-                </td>
-              </tr>
-            </tbody>
-          </table>
-
-          <p class="bom-footnote">
-            小计已按部件属性计算品牌系数（核心底座/控制框/控制器模块 ×{{ detail.brand_coef }}，缓存/硬盘/光模块/软件许可 ×1.0）；最终标配与满配参考价按百元取整。
-          </p>
-
-          <!-- 快捷加配部件 -->
-          <div class="add-part-row">
-            <select v-model="addPartPn" class="select-input">
-              <option value="">+ 添加可选部件（如光模块、硬盘、扩展柜…）</option>
-              <option v-for="p in allParts" :key="p.pn" :value="p.pn">{{ p.pn }} · {{ p.description }} ({{ fmtMoney(p.computed_price) }})</option>
-            </select>
-            <input v-model.number="addPartQty" type="number" min="1" class="qty-input" style="width:68px" />
-            <el-button type="primary" size="small" :disabled="!addPartPn" @click="onAddPart">加入试算</el-button>
-          </div>
-
-          <!-- 已保存的型号持久化调整 -->
-          <div v-if="detail.adjustments && detail.adjustments.length" class="saved-adjs">
-            <h4>已保存的型号默认调整</h4>
-            <div v-for="a in detail.adjustments" :key="a.id" class="adj-item">
-              <span>{{ a.action }} · <strong class="mono">{{ a.pn }}</strong> {{ a.qty != null ? `→ 数量 ${a.qty}` : '' }}（{{ a.reason }}）</span>
-              <el-button type="danger" link size="small" @click="deleteSavedAdj(a.id)">撤销</el-button>
+            <div v-if="detail.template_id && priceRows.length" class="breakdown">
+              <div v-for="row in priceRows" :key="row.key" class="bd-row">
+                <span class="bd-label">{{ row.label }}</span>
+                <span class="bd-note" :title="row.note">{{ row.note }}</span>
+                <span class="bd-val">{{ moneyOrDash(row.value) }}</span>
+              </div>
+              <div class="bd-row total">
+                <span class="bd-label">部件合计</span>
+                <span class="bd-note">模板 {{ detail.template_id }}<template v-if="detail.template_name"> · {{ detail.template_name }}</template> · 底座×{{ detail.brand_coef }}，通用×1.0</span>
+                <span class="bd-val">{{ moneyOrDash(detail.standard_exact) }}</span>
+              </div>
             </div>
-          </div>
-        </section>
+            <p v-else-if="!detail.template_id" class="muted small">未套用标准配置模板，报价时需人工定价；原整机价仅作参考。</p>
+            <p v-else-if="detail.price_basis === '需人工定价'" class="muted small">当前配置无法完整求值，报价时需人工定价；原整机价仅作参考。</p>
+            <p v-if="detail.formula_error" class="warn-line">{{ detail.formula_error }}</p>
+          </section>
+
+          <section v-if="detail.template_id && detail.standard_id" class="drawer-section">
+            <h4>型号配置</h4>
+            <StorageConfigPanel
+              :device-id="detail.id"
+              :api-base="API_URL"
+              :template-id="detail.template_id"
+              :brand-coef="detail.brand_coef"
+              :controller-max="detail.max_controllers"
+              :standard-price="detail.standard_price"
+              :standard-exact="detail.standard_exact"
+              :lines="detail.bom_lines || []"
+              :adjustments="detail.adjustments || []"
+              :parts="allParts"
+              @changed="refreshDetail"
+            />
+          </section>
+
+          <section class="drawer-section">
+            <h4>基本信息</h4>
+            <div class="kv-grid">
+              <div v-for="f in basicFields" :key="f.key" :class="{ full: f.full }">
+                <label>{{ f.label }}</label>
+                <span>{{ display(detail[f.key]) }}</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="drawer-section">
+            <h4>规格上限</h4>
+            <div class="kv-grid four">
+              <div><label>机架高度(U)</label><span>{{ display(detail.rack_units) }}</span></div>
+              <div><label>官方标配控制器</label><span>{{ display(detail.controller_count) }}</span></div>
+              <div><label>最大控制器数</label><span>{{ display(detail.max_controllers) }}</span></div>
+              <div><label>最大盘位数</label><span>{{ display(detail.max_drives) }}</span></div>
+              <div><label>端口数上限</label><span>{{ display(detail.port_count) }}</span></div>
+            </div>
+            <p v-if="detail.controller_basis" class="ctl-basis">官方控制器规格：{{ detail.controller_basis }}</p>
+            <div v-if="specLimitFields.length" class="kv-grid" style="margin-top: 0.85rem;">
+              <div v-for="f in specLimitFields" :key="f.label" :class="{ full: (f.value || '').length > 24 }">
+                <label>{{ f.label }}</label>
+                <span>{{ display(f.value) }}</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="drawer-section">
+            <h4>生命周期与维保</h4>
+            <div class="kv-grid">
+              <div><label>发布日期</label><span>{{ display(detail.release_date) }}</span></div>
+              <div><label>是否停产</label><span>{{ display(detail.is_discontinued) }}</span></div>
+              <div><label>停产日期</label><span>{{ display(detail.eos_date) }}</span></div>
+              <div><label>停保日期</label><span>{{ display(detail.eosl_date) }}</span></div>
+              <div><label>支持三方维保</label><span>{{ display(detail.third_party) }}</span></div>
+              <div class="full"><label>三方维保说明</label><span>{{ display(detail.third_party_note) }}</span></div>
+            </div>
+          </section>
+
+          <section class="drawer-section">
+            <h4>来源</h4>
+            <div class="kv-grid">
+              <div><label>核实状态</label><span>{{ display(detail.verify_status) }}</span></div>
+              <div><label>原始行号</label><span>{{ display(detail.source_row) }}</span></div>
+              <div><label>规格匹配</label><span>{{ display(detail.spec_match_method) }}</span></div>
+              <div><label>来源分级</label><span>{{ display(detail.source_level) }}</span></div>
+              <div class="full"><label>分类依据</label><span>{{ display(detail.classify_basis) }}</span></div>
+              <div class="full"><label>规格来源</label>
+                <a v-if="isUrl(detail.source_url)" :href="detail.source_url" target="_blank" rel="noopener">{{ detail.source_url }}</a>
+                <span v-else>{{ display(detail.source_url) }}</span>
+              </div>
+              <div class="full"><label>原价说明</label><span>{{ display(detail.original_remark) }}</span></div>
+            </div>
+          </section>
+        </template>
       </aside>
     </div>
 
@@ -313,14 +299,18 @@
 </template>
 
 <script setup lang="ts">
-import { ref, computed, onMounted } from 'vue'
+import { ref, computed, onMounted, reactive } from 'vue'
 import axios from 'axios'
-import { ElMessage } from 'element-plus'
+import DeviceFilterRail from '../components/device-library/DeviceFilterRail.vue'
 import SpecDetailDrawer from '../components/server/SpecDetailDrawer.vue'
+import StorageConfigPanel from '../components/storage/StorageConfigPanel.vue'
+import { buildBreakdownRows, display, isUrl, moneyOrDash } from '../components/storage/storageConfig'
+import '../styles/device-detail-drawer.css'
 
 const API_URL = import.meta.env.VITE_API_BASE_URL || 'http://localhost:5002'
 
 const loading = ref(false)
+const detailLoading = ref(false)
 const summary = ref<any>(null)
 const templates = ref<any[]>([])
 const allParts = ref<any[]>([])
@@ -329,37 +319,63 @@ const total = ref(0)
 const page = ref(1)
 const pageSize = 50
 
-const selectedFamily = ref('')
-const selectedTemplate = ref('')
 const keyword = ref('')
+const filters = reactive<Record<string, string[]>>({})
+const facetOptions = reactive<Record<string, { value: string; count: number; label?: string }[]>>({})
+
+const facetDefs = [
+  { key: 'manufacturer', label: '厂商' },
+  { key: 'storage_family', label: '报价族' },
+  { key: 'category_3', label: '设备分类' },
+  { key: 'series', label: '设备系列' },
+  { key: 'template_id', label: '标准模板' },
+  { key: 'verify_status', label: '核实状态' },
+  { key: 'rack_units', label: '机架高度' },
+  { key: 'max_drives', label: '盘位规模' },
+  { key: 'max_controllers', label: '最大控制器' },
+] as const
+
+const totalPages = computed(() => Math.max(1, Math.ceil(total.value / pageSize)))
+const activeFilterCount = computed(() => Object.values(filters).filter(v => v?.length).length)
 
 const detail = ref<any>(null)
 const specOverlayOpen = ref(false)
-const trialAdjs = ref<Array<{ action: string; pn: string; qty?: number }>>([])
-const trialResult = ref<any>(null)
-const addPartPn = ref('')
-const addPartQty = ref(1)
 
-const activeBomLines = computed(() => (trialResult.value || detail.value)?.bom_lines || [])
-const activeFullExact = computed(() => {
-  return activeBomLines.value.reduce((acc: number, ln: any) => acc + Number(ln.full_subtotal || 0), 0)
-})
-const controllerBomLine = computed(() => activeBomLines.value.find((ln: any) => ln.part_class === '控制器模块') || null)
-const controllerQuickOptions = computed(() => {
-  const maxC = Number(detail.value?.max_controllers || 0)
-  const base = [1, 2, 4, 8, 16, 32]
-  if (maxC >= 2) {
-    const opts = base.filter(n => n <= maxC)
-    if (!opts.includes(maxC) && maxC <= 64) opts.push(maxC)
-    return opts
+const basicFields = [
+  { key: 'standard_id', label: '标准ID' },
+  { key: 'series', label: '设备系列' },
+  { key: 'category_3', label: '设备三级分类' },
+  { key: 'storage_family', label: '报价族' },
+  { key: 'template_id', label: '标准模板' },
+  { key: 'template_name', label: '模板名称' },
+  { key: 'rack_units', label: '机架高度(U)' },
+  { key: 'verify_status', label: '核实状态' },
+  { key: 'classify_basis', label: '分类依据', full: true },
+  { key: 'controller_basis', label: '控制器规格依据', full: true },
+]
+
+const priceRows = computed(() => buildBreakdownRows(detail.value || {}, detail.value?.bom_lines || []))
+const specLimitFields = computed(() => detail.value?.spec_limit_fields || [])
+
+const BRAND_HUES = [212, 168, 262, 28, 340, 190, 128, 48]
+
+function thumbStyle(mfr?: string) {
+  let h = 0
+  for (const ch of mfr || '') h = (h * 31 + ch.charCodeAt(0)) >>> 0
+  const hue = BRAND_HUES[h % BRAND_HUES.length]
+  return {
+    background: `linear-gradient(140deg, hsla(${hue}, 60%, 42%, 0.32), hsla(${hue}, 50%, 22%, 0.18))`,
+    borderColor: `hsla(${hue}, 60%, 55%, 0.35)`,
   }
-  const cur = Number(controllerBomLine.value?.qty || 2)
-  return cur >= 4 ? [2, 4, 8, 16] : [1, 2, 4, 8]
-})
-const trialDelta = computed(() => {
-  if (!trialResult.value || !detail.value) return 0
-  return (trialResult.value.standard_price || 0) - (detail.value.standard_price || 0)
-})
+}
+
+function lifeClass(status?: string) {
+  if (status === '在售') return 'is-ok'
+  if (status === '停产仍在保') return 'is-pending'
+  if (status === '已停保') return 'is-empty'
+  if (status?.startsWith('待核')) return 'is-pending'
+  return ''
+}
 
 function fmtMoney(v: number | null | undefined) {
   if (v == null || Number.isNaN(v)) return '—'
@@ -368,13 +384,7 @@ function fmtMoney(v: number | null | undefined) {
 
 function fmtPlain(v: number | null | undefined) {
   if (v == null || Number.isNaN(v)) return '—'
-  return Math.round(v).toLocaleString()
-}
-
-function fmtLineFormula(qty: number, unitPrice: number, applyCoef: boolean, coef: number) {
-  const base = `${qty} × ${Math.round(unitPrice).toLocaleString()}`
-  if (applyCoef && coef !== 1) return `${base} × ${coef}`
-  return base
+  return Math.round(v).toLocaleString('zh-CN')
 }
 
 function ratioClass(r: number | null | undefined) {
@@ -395,107 +405,83 @@ async function loadInit() {
   allParts.value = pRes.data
 }
 
-async function loadDevices(targetPage = 1) {
-  page.value = targetPage
+function filterPayload() {
+  const out: Record<string, string[]> = {}
+  Object.entries(filters).forEach(([k, v]) => { if (v?.length) out[k] = v })
+  return JSON.stringify(out)
+}
+
+function toggleFilterValue(key: string, val: string) {
+  const cur = new Set(filters[key] || [])
+  cur.has(val) ? cur.delete(val) : cur.add(val)
+  filters[key] = Array.from(cur)
+  loadDevices(true)
+}
+
+function clearFilters() {
+  Object.keys(filters).forEach(k => { filters[k] = [] })
+  keyword.value = ''
+  loadDevices(true)
+}
+
+async function loadFacets() {
+  const res = await axios.get(`${API_URL}/api/storage-pricing/devices/facets`, {
+    params: { q: keyword.value || undefined, field_filters: filterPayload() },
+  })
+  const data = res.data || {}
+  facetDefs.forEach(f => { facetOptions[f.key] = data?.[f.key] || [] })
+}
+
+async function loadDevices(resetPage: boolean | number = false) {
+  if (resetPage === true) page.value = 1
+  else if (typeof resetPage === 'number') page.value = resetPage
   loading.value = true
   try {
     const res = await axios.get(`${API_URL}/api/storage-pricing/devices`, {
       params: {
         page: page.value,
         page_size: pageSize,
-        family: selectedFamily.value || undefined,
-        template_id: selectedTemplate.value || undefined,
         q: keyword.value || undefined,
+        field_filters: filterPayload(),
       },
     })
     devices.value = res.data.items
     total.value = res.data.total
+    await loadFacets()
   } finally {
     loading.value = false
   }
 }
 
-function selectFamily(fam: string) {
-  selectedFamily.value = fam
-  loadDevices(1)
+function goPage(p: number) {
+  page.value = p
+  loadDevices(false)
 }
 
 async function openDetail(d: any) {
   specOverlayOpen.value = false
-  trialAdjs.value = []
-  trialResult.value = null
-  const res = await axios.get(`${API_URL}/api/storage-pricing/devices/${d.id}`)
-  detail.value = res.data
+  detail.value = { ...d }
+  detailLoading.value = true
+  try {
+    const res = await axios.get(`${API_URL}/api/storage-pricing/devices/${d.id}`)
+    detail.value = res.data
+  } finally {
+    detailLoading.value = false
+  }
+}
+
+async function refreshDetail() {
+  if (!detail.value) return
+  const id = detail.value.id
+  const [fresh] = await Promise.all([
+    axios.get(`${API_URL}/api/storage-pricing/devices/${id}`),
+    loadDevices(page.value),
+  ])
+  if (detail.value?.id === id) detail.value = fresh.data
 }
 
 function openSpecOverlay() {
   if (detail.value?.spec_product_id) specOverlayOpen.value = true
-}
-
-async function runSimulate() {
-  if (!detail.value) return
-  if (!trialAdjs.value.length) {
-    trialResult.value = null
-    return
-  }
-  const res = await axios.post(`${API_URL}/api/storage-pricing/devices/${detail.value.id}/simulate`, {
-    adjustments: trialAdjs.value,
-  })
-  trialResult.value = res.data
-}
-
-function onQtyChange(pn: string, qty: number) {
-  const idx = trialAdjs.value.findIndex(a => a.pn === pn && a.action === '改数量')
-  if (idx >= 0) trialAdjs.value[idx].qty = qty
-  else trialAdjs.value.push({ action: '改数量', pn, qty })
-  runSimulate()
-}
-
-function onRemovePart(pn: string) {
-  trialAdjs.value = trialAdjs.value.filter(a => a.pn !== pn)
-  trialAdjs.value.push({ action: '移除', pn })
-  runSimulate()
-}
-
-function onAddPart() {
-  if (!addPartPn.value) return
-  trialAdjs.value.push({ action: '新增', pn: addPartPn.value, qty: addPartQty.value || 1 })
-  addPartPn.value = ''
-  addPartQty.value = 1
-  runSimulate()
-}
-
-function resetTrial() {
-  trialAdjs.value = []
-  trialResult.value = null
-}
-
-async function saveTrialAsPersistent() {
-  if (!detail.value || !trialAdjs.value.length) return
-  try {
-    let latest = detail.value
-    for (const a of trialAdjs.value) {
-      const res = await axios.post(`${API_URL}/api/storage-pricing/devices/${detail.value.id}/adjustments`, {
-        ...a,
-        reason: '存储设备库前端调价保存',
-      })
-      latest = res.data
-    }
-    detail.value = latest
-    trialAdjs.value = []
-    trialResult.value = null
-    ElMessage.success('已保存为该型号默认配置调整')
-    loadDevices(page.value)
-  } catch (e: any) {
-    ElMessage.error(`保存失败: ${e?.response?.data?.detail || e.message}`)
-  }
-}
-
-async function deleteSavedAdj(adjId: number) {
-  const res = await axios.delete(`${API_URL}/api/storage-pricing/adjustments/${adjId}`)
-  detail.value = res.data
-  ElMessage.success('已撤销调整')
-  loadDevices(page.value)
 }
 
 function exportExcel() {
@@ -509,23 +495,207 @@ onMounted(async () => {
 </script>
 
 <style scoped>
-.storage-device-library { display: flex; flex-direction: column; gap: 14px; height: 100%; padding: 20px 24px; background: #0f172a; color: #e2e8f0; overflow: hidden; box-sizing: border-box; }
-.lib-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap; }
-.lib-header h1 { margin: 0; font-size: 20px; display: flex; align-items: center; gap: 10px; color: #f8fafc; }
-.ver-badge { font-size: 12px; padding: 2px 10px; border-radius: 999px; background: #1e3a8a; color: #93c5fd; font-weight: 500; }
-.sub { margin: 4px 0 0; font-size: 12px; color: #94a3b8; }
-.kpi-strip { display: flex; gap: 12px; }
-.kpi { padding: 8px 14px; border-radius: 10px; background: #1e293b; border: 1px solid #334155; display: flex; flex-direction: column; align-items: flex-end; }
-.k-val { font-size: 16px; font-weight: 700; color: #38bdf8; }
-.k-lbl { font-size: 11px; color: #94a3b8; }
-.family-tabs { display: flex; gap: 8px; flex-wrap: wrap; }
-.fam-pill { padding: 5px 12px; border-radius: 999px; border: 1px solid #334155; background: #1e293b; color: #cbd5e1; font-size: 12px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
-.fam-pill.active { background: #2563eb; border-color: #3b82f6; color: #fff; font-weight: 600; }
-.fam-pill span { opacity: 0.75; font-size: 11px; }
-.filter-bar { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
-.search-input, .select-input { height: 34px; padding: 0 12px; border-radius: 8px; border: 1px solid #334155; background: #1e293b; color: #f1f5f9; font-size: 13px; }
-.search-input { width: 260px; }
-.table-container { flex: 1; overflow: auto; border: 1px solid #1e293b; border-radius: 10px; background: #111827; }
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&family=Space+Grotesk:wght@500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
+.storage-device-library {
+  --bg: #0f141d;
+  --panel: #161d2a;
+  --panel-2: #1b2433;
+  --line: #2a3548;
+  --text: #e8eef8;
+  --muted: #8fa0b8;
+  --accent: #2f6fed;
+  --ok: #1f9d6a;
+  --warn: #c9851a;
+  --empty: #6b7c94;
+  font-family: "Noto Sans SC", sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  letter-spacing: 0.01em;
+}
+
+.page-hero {
+  padding: 1.25rem 1.5rem 1rem;
+  border-bottom: 1px solid var(--line);
+  background:
+    radial-gradient(ellipse at 10% 0%, rgba(47, 111, 237, 0.18), transparent 45%),
+    radial-gradient(ellipse at 90% 0%, rgba(31, 157, 106, 0.1), transparent 40%),
+    linear-gradient(180deg, #121925 0%, var(--bg) 100%);
+}
+
+.hero-inner {
+  display: flex;
+  justify-content: space-between;
+  gap: 1.5rem;
+  align-items: flex-end;
+  max-width: 1480px;
+  margin: 0 auto 1rem;
+}
+
+.eyebrow {
+  margin: 0 0 0.35rem;
+  color: #7ea2ff;
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+}
+
+.hero-copy h1 {
+  margin: 0;
+  font-family: "Space Grotesk", "Noto Sans SC", sans-serif;
+  font-size: 1.65rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.ver-badge {
+  font-size: 12px;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: #1e3a8a;
+  color: #93c5fd;
+  font-weight: 500;
+  font-family: "Noto Sans SC", sans-serif;
+}
+
+.subtitle {
+  margin: 0.45rem 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.6;
+  max-width: 42rem;
+}
+
+.hero-stats { display: flex; gap: 0.75rem; }
+
+.stat-pill {
+  min-width: 96px;
+  padding: 0.65rem 0.85rem;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+.stat-pill.info { border-color: rgba(47, 111, 237, 0.45); }
+
+.stat-num {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.stat-label { color: var(--muted); font-size: 0.75rem; }
+
+.search-bar {
+  max-width: 1480px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 0.35rem 0.45rem 0.35rem 0.85rem;
+}
+
+.search-ico { color: var(--muted); }
+
+.search-bar input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: var(--text);
+  font-size: 0.95rem;
+  height: 42px;
+}
+
+.search-bar :deep(.el-button) {
+  height: 38px;
+  padding: 0 1.15rem;
+  border-radius: 9px;
+  font-weight: 700;
+}
+
+.search-bar :deep(.el-button:not(.el-button--primary)) {
+  background: var(--panel-2);
+  border-color: var(--line);
+  color: var(--text);
+}
+
+.workspace {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 272px 1fr;
+  max-width: 1480px;
+  width: 100%;
+  margin: 0 auto;
+  min-height: 0;
+}
+
+.results-pane { padding: 1rem 1.15rem 2rem; overflow: auto; min-width: 0; }
+
+.results-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.85rem;
+}
+
+.count-line strong { color: #fff; font-variant-numeric: tabular-nums; }
+
+.state-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  min-height: 240px;
+  color: var(--muted);
+}
+
+.empty-ico { font-size: 2rem; opacity: 0.7; }
+
+.spinner {
+  width: 28px;
+  height: 28px;
+  border: 2px solid var(--line);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.ghost-btn {
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--muted);
+  border-radius: 8px;
+  padding: 0.35rem 0.65rem;
+  cursor: pointer;
+  font-size: 0.8rem;
+}
+
+.ghost-btn:disabled { opacity: 0.45; cursor: not-allowed; }
+
+.table-container {
+  overflow: auto;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #111827;
+}
+
 .dev-table { width: 100%; border-collapse: collapse; font-size: 13px; }
 .dev-table th { position: sticky; top: 0; background: #1e293b; color: #94a3b8; padding: 10px 12px; text-align: left; font-weight: 600; border-bottom: 1px solid #334155; }
 .dev-table td { padding: 9px 12px; border-bottom: 1px solid #1e293b; }
@@ -534,80 +704,21 @@ onMounted(async () => {
 .series-sub { font-size: 11px; color: #64748b; }
 .fam-tag { padding: 2px 8px; border-radius: 6px; background: #1e3a8a; color: #93c5fd; font-size: 11px; }
 .tpl-tag { padding: 2px 6px; border-radius: 5px; background: #334155; color: #e2e8f0; font-size: 11px; font-family: monospace; }
-.ctl-tag { padding: 2px 8px; border-radius: 6px; background: #064e3b; color: #6ee7b7; font-size: 11px; font-weight: 600; }
-.ctl-basis { margin: 4px 0 0; font-size: 11px; color: #94a3b8; }
-.ctl-quick-bar { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; padding: 8px 12px; border-radius: 8px; background: #1e293b; border: 1px solid #334155; }
-.ctl-quick-lbl { font-size: 12px; color: #94a3b8; }
-.ctl-quick-btns { display: flex; gap: 6px; flex-wrap: wrap; }
-.ctl-pill { padding: 3px 10px; border-radius: 999px; border: 1px solid #475569; background: #0f172a; color: #cbd5e1; font-size: 12px; cursor: pointer; }
-.ctl-pill.active { background: #059669; border-color: #10b981; color: #fff; font-weight: 600; }
 .num { text-align: right !important; }
 .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
 .muted { color: #94a3b8; }
-.price-main { color: #38bdf8; font-weight: 700; }
+.price-main-cell { color: #38bdf8; font-weight: 700; }
 .ratio-ok { color: #34d399; }
 .ratio-warn { color: #f87171; }
-.pager { display: flex; justify-content: flex-end; align-items: center; gap: 12px; font-size: 12px; color: #94a3b8; }
-.drawer-mask { position: fixed; inset: 0; background: rgba(2, 6, 23, 0.72); z-index: 100; display: flex; justify-content: flex-end; }
-.detail-drawer { width: min(820px, 95vw); height: 100%; background: #0f172a; border-left: 1px solid #334155; padding: 22px 24px; overflow-y: auto; display: flex; flex-direction: column; gap: 16px; }
-.drawer-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
-.drawer-head h2 { margin: 8px 0 2px; font-size: 20px; color: #f8fafc; }
-.head-badges { display: flex; gap: 8px; flex-wrap: wrap; }
-.head-actions { margin-top: 10px; display: flex; align-items: center; gap: 12px; }
-.close-btn { width: 34px; height: 34px; border-radius: 50%; border: 1px solid #334155; background: #1e293b; color: #cbd5e1; font-size: 20px; cursor: pointer; }
-.price-card { padding: 16px; border-radius: 12px; background: #1e293b; border: 1px solid #334155; display: flex; flex-direction: column; gap: 14px; }
-.price-primary .lbl { font-size: 12px; color: #94a3b8; }
-.big-price { font-size: 28px; font-weight: 800; color: #38bdf8; display: flex; align-items: center; gap: 10px; margin-top: 4px; }
-.delta-badge { font-size: 13px; padding: 2px 8px; border-radius: 6px; }
-.delta-badge.up { background: rgba(248, 113, 113, 0.2); color: #fca5a5; }
-.delta-badge.down { background: rgba(52, 211, 153, 0.2); color: #6ee7b7; }
-.cfg-desc { font-size: 12px; color: #cbd5e1; margin-top: 4px; }
-.price-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; padding-top: 10px; border-top: 1px solid #334155; font-size: 12px; }
-.price-grid .pl { display: block; color: #94a3b8; margin-bottom: 2px; }
-.bom-section { display: flex; flex-direction: column; gap: 12px; padding: 16px; border-radius: 12px; background: #111827; border: 1px solid #273449; }
-.breakdown-card { padding: 16px; border-radius: 12px; background: #111827; border: 1px solid #273449; display: flex; flex-direction: column; gap: 10px; }
-.card-head-row { display: flex; justify-content: space-between; align-items: baseline; }
-.card-head-row h3 { margin: 0; font-size: 15px; color: #93c5fd; }
-.card-sub { font-size: 11px; color: #64748b; }
-.breakdown-table { width: 100%; border-collapse: collapse; font-size: 12px; }
-.breakdown-table th { text-align: left; padding: 6px 8px; color: #64748b; font-weight: 500; border-bottom: 1px solid #1e293b; }
-.breakdown-table td { padding: 8px; border-bottom: 1px solid #1e293b; vertical-align: middle; }
-.bd-lbl { color: #f1f5f9; font-weight: 600; }
-.bd-desc { color: #94a3b8; font-size: 11px; margin-top: 2px; word-break: break-word; }
-.bd-unit { color: #e2e8f0; }
-.bd-coef { font-size: 11px; color: #64748b; margin-top: 2px; }
-.bd-coef.is-base { color: #93c5fd; }
-.bd-val { color: #f8fafc; font-weight: 700; }
-.bd-val-full { color: #cbd5e1; font-weight: 600; }
-.bd-val-full.diff { color: #38bdf8; font-weight: 700; }
-.bd-formula { font-size: 11px; color: #64748b; margin-top: 2px; white-space: nowrap; }
-.bd-formula.diff { color: #7dd3fc; }
-.bd-total-row td { border-bottom: none; padding-top: 10px; border-top: 1px solid #334155; }
-.bd-total { color: #f8fafc; font-weight: 800; font-size: 13px; }
-.bd-total-full { color: #38bdf8; font-weight: 800; font-size: 13px; }
-.sec-title-group { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
-.cfg-pill { padding: 2px 9px; border-radius: 6px; background: rgba(37, 99, 235, 0.2); border: 1px solid rgba(59, 130, 246, 0.45); color: #93c5fd; font-size: 11px; font-family: monospace; font-weight: 600; }
-.cfg-note { font-size: 12px; color: #94a3b8; }
-.sub-std { color: #f1f5f9; font-weight: 600; }
-.sub-full { color: #94a3b8; }
-.qty-diff { color: #38bdf8 !important; font-weight: 600; }
-.bom-footnote { margin: 2px 0 0; font-size: 11px; color: #64748b; }
-.sec-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
-.sec-head h3 { margin: 0; font-size: 15px; color: #93c5fd; }
-.sec-actions { display: flex; gap: 10px; }
-.bom-table { width: 100%; border-collapse: collapse; font-size: 12px; }
-.bom-table th { text-align: left; padding: 8px; color: #94a3b8; border-bottom: 1px solid #334155; }
-.bom-table td { padding: 8px; border-bottom: 1px solid #1e293b; vertical-align: middle; }
-.bom-desc { color: #f1f5f9; font-weight: 500; }
-.bom-meta { display: flex; gap: 6px; align-items: center; margin-top: 2px; font-size: 11px; color: #94a3b8; }
-.coef-pill { padding: 1px 6px; border-radius: 4px; font-size: 10px; }
-.coef-pill.base { background: #1e3a8a; color: #93c5fd; }
-.coef-pill.gen { background: #1f2937; color: #9ca3af; }
-.rule-pill { padding: 1px 6px; border-radius: 4px; font-size: 10px; background: rgba(14, 165, 233, 0.16); color: #7dd3fc; border: 1px solid rgba(56, 189, 248, 0.35); }
-.qty-input { width: 72px; height: 28px; padding: 0 8px; border-radius: 6px; border: 1px solid #475569; background: #0f172a; color: #f8fafc; text-align: right; font-family: monospace; }
-.add-part-row { display: flex; gap: 10px; align-items: center; }
-.add-part-row .select-input { flex: 1; }
-.saved-adjs { padding: 12px; border-radius: 8px; background: #1e293b; border: 1px solid #334155; }
-.saved-adjs h4 { margin: 0 0 8px; font-size: 13px; color: #fbbf24; }
-.adj-item { display: flex; justify-content: space-between; align-items: center; font-size: 12px; padding: 4px 0; }
+.pager { display: flex; justify-content: flex-end; align-items: center; gap: 12px; font-size: 12px; color: var(--muted); margin-top: 0.85rem; }
+.actions { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+.ctl-basis { margin: 0.65rem 0 0; font-size: 0.75rem; color: var(--muted); line-height: 1.55; }
+
+@media (max-width: 1100px) {
+  .hero-inner { flex-direction: column; align-items: flex-start; }
+}
+
+@media (max-width: 960px) {
+  .workspace { grid-template-columns: 1fr; }
+}
 </style>

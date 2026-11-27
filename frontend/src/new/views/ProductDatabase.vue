@@ -1,5 +1,5 @@
 <template>
-  <div class="product-database" :class="{ 'filters-expanded': quickFiltersOpen }">
+  <div class="product-database" :class="{ 'filter-rail-open': filterRailOpen }">
     <!-- Hero Search Section -->
     <section class="hero-section">
       <div class="hero-bg"></div>
@@ -12,7 +12,6 @@
 
         <!-- Search Box -->
         <div class="search-filter-row">
-          <!-- Search Box -->
           <div class="search-wrapper">
             <div class="search-box">
               <div class="search-icon">
@@ -30,7 +29,6 @@
               </div>
             </div>
           </div>
-
         </div>
 
         <!-- Hot Search Chips -->
@@ -47,81 +45,10 @@
             </button>
           </div>
         </div>
-
-        <!-- Always-visible unified filters -->
-        <div class="quick-filter-panel">
-          <div
-            class="quick-filter-header"
-            role="button"
-            tabindex="0"
-            :aria-expanded="quickFiltersOpen"
-            @click="quickFiltersOpen = !quickFiltersOpen"
-            @keyup.enter="quickFiltersOpen = !quickFiltersOpen"
-          >
-            <div class="quick-filter-heading">
-              <span class="material-symbols-outlined">tune</span>
-              <div>
-                <h3>快速筛选</h3>
-                <p>{{ quickFiltersOpen ? '可组合选择设备库中的任意字段' : '点击展开全部筛选条件' }}</p>
-              </div>
-            </div>
-            <div class="quick-filter-header-actions">
-              <span v-if="activeFieldFilterCount" class="active-filter-summary">已选 {{ activeFieldFilterCount }} 项</span>
-              <button v-if="activeFieldFilterCount && quickFiltersOpen" @click.stop="resetAllFilters" class="reset-link">
-                <span class="material-symbols-outlined">refresh</span>
-                清空全部
-              </button>
-              <span class="material-symbols-outlined quick-filter-chevron" :class="{ rotated: quickFiltersOpen }">expand_more</span>
-            </div>
-          </div>
-          <div v-show="quickFiltersOpen" class="quick-filter-body">
-            <div class="source-filter-row">
-              <span class="source-filter-label">数据来源</span>
-              <div class="source-segments">
-                <button
-                  v-for="source in dataSources"
-                  :key="source.value"
-                  @click="changeDataSource(source.value)"
-                  :class="['source-segment', { active: filters.source === source.value }]"
-                >
-                  <span class="material-symbols-outlined">{{ source.icon }}</span>
-                  {{ source.label }}
-                </button>
-              </div>
-            </div>
-            <div class="field-filter-grid quick-field-grid">
-              <div v-for="field in dataSourceFields" :key="field.key" class="field-filter-item">
-                <button
-                  @click="toggleFieldFilter(field.key)"
-                  class="field-filter-trigger"
-                  :class="{ 'active': activeFilterColumn === field.key, 'has-filter': getFieldSelectedCount(field.key) > 0 }"
-                >
-                  <span class="field-filter-label">{{ field.label }}</span>
-                  <span v-if="getFieldSelectedCount(field.key)" class="field-filter-count">{{ getFieldSelectedCount(field.key) }}</span>
-                  <span class="material-symbols-outlined dropdown-icon" :class="{ 'rotated': activeFilterColumn === field.key }">expand_more</span>
-                </button>
-                <div v-show="activeFilterColumn === field.key" class="field-filter-dropdown">
-                  <div class="field-filter-actions">
-                    <span>{{ getFieldUniqueValues(field.key).length }} 个可选值</span>
-                    <button @click="selectAllFieldValues(field.key)" class="filter-action-btn">全选</button>
-                    <button @click="clearFieldValues(field.key)" class="filter-action-btn">清空</button>
-                  </div>
-                  <div class="field-filter-values">
-                    <div v-if="loadingFieldOptions[field.key]" class="field-empty">正在加载可选值...</div>
-                    <label v-else v-for="value in getFieldUniqueValues(field.key)" :key="value" class="field-value-checkbox">
-                      <input type="checkbox" :checked="fieldValueFilters[field.key]?.includes(value)" @change="toggleFieldValue(field.key, value)" class="fv-checkbox" />
-                      <span class="fv-text">{{ value }}</span>
-                    </label>
-                    <div v-if="!loadingFieldOptions[field.key] && getFieldUniqueValues(field.key).length === 0" class="field-empty">暂无数据</div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
       </div>
     </section>
 
+    <div class="workspace">
     <!-- Main Content -->
     <main class="main-content">
       <!-- Results Area -->
@@ -131,8 +58,18 @@
           <div class="results-count">
             <p class="count-label">搜索结果</p>
             <span class="count-badge">{{ total }}</span>
+            <span v-if="activeFieldFilterCount" class="active-filter-summary">已选 {{ activeFieldFilterCount }} 组筛选</span>
           </div>
           <div class="results-controls">
+            <button
+              type="button"
+              class="column-filter-btn"
+              :class="{ active: filterRailOpen || activeFieldFilterCount > 0 }"
+              @click="filterRailOpen = !filterRailOpen"
+            >
+              <span class="material-symbols-outlined">tune</span>
+              {{ filterRailOpen ? '隐藏筛选' : '筛选条件' }}
+            </button>
             <div class="sort-select">
               <span class="sort-label">排序:</span>
               <select v-model="sortBy" class="sort-input">
@@ -255,6 +192,71 @@
       </div>
     </main>
 
+    <aside v-show="filterRailOpen" class="filter-rail">
+      <div class="rail-head">
+        <div>
+          <h2>筛选条件</h2>
+          <p>可多选组合</p>
+        </div>
+        <div class="rail-head-actions">
+          <button v-if="activeFieldFilterCount" type="button" class="text-btn" @click="resetAllFilters">清空</button>
+          <button type="button" class="icon-hide" title="隐藏筛选" @click="filterRailOpen = false">
+            <span class="material-symbols-outlined">chevron_right</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="facet-block source-block">
+        <div class="facet-static-label">数据来源</div>
+        <div class="source-segments vertical">
+          <button
+            v-for="source in dataSources"
+            :key="source.value"
+            type="button"
+            @click="changeDataSource(source.value)"
+            :class="['source-segment', { active: filters.source === source.value }]"
+          >
+            <span class="material-symbols-outlined">{{ source.icon }}</span>
+            {{ source.label }}
+          </button>
+        </div>
+      </div>
+
+      <div v-for="field in dataSourceFields" :key="field.key" class="facet-block">
+        <button type="button" class="facet-toggle" @click="toggleFieldFilter(field.key)">
+          <span>{{ field.label }}</span>
+          <span class="facet-meta">
+            <span v-if="getFieldSelectedCount(field.key)" class="chip-count">{{ getFieldSelectedCount(field.key) }}</span>
+            <span class="material-symbols-outlined" :class="{ open: openFacets[field.key] }">expand_more</span>
+          </span>
+        </button>
+        <div v-show="openFacets[field.key]" class="facet-body">
+          <div class="facet-actions">
+            <span>{{ getFieldUniqueValues(field.key).length }} 个可选值</span>
+            <button type="button" class="filter-action-btn" @click="selectAllFieldValues(field.key)">全选</button>
+            <button type="button" class="filter-action-btn" @click="clearFieldValues(field.key)">清空</button>
+          </div>
+          <div v-if="loadingFieldOptions[field.key]" class="facet-empty">正在加载可选值...</div>
+          <template v-else>
+            <label
+              v-for="value in getFieldUniqueValues(field.key)"
+              :key="value"
+              class="facet-option"
+            >
+              <input
+                type="checkbox"
+                :checked="fieldValueFilters[field.key]?.includes(value)"
+                @change="toggleFieldValue(field.key, value)"
+              />
+              <span class="opt-text" :title="value">{{ value }}</span>
+            </label>
+            <div v-if="getFieldUniqueValues(field.key).length === 0" class="facet-empty">暂无数据</div>
+          </template>
+        </div>
+      </div>
+    </aside>
+    </div>
+
     <!-- Device Detail Modal -->
     <Teleport to="body">
       <div v-if="selectedDevice" class="modal-overlay" @click.self="closeModal">
@@ -341,7 +343,7 @@
 </template>
 
 <script setup lang="ts">
-import { ref, computed, onMounted, watch } from 'vue'
+import { ref, computed, onMounted, watch, reactive } from 'vue'
 import { useRouter } from 'vue-router'
 import axios from 'axios'
 
@@ -360,7 +362,8 @@ const currentPage = ref(1)
 const pageSize = ref(10)
 const sortBy = ref('relevance')
 const selectedDevice = ref<any | null>(null)
-const quickFiltersOpen = ref(false)
+const filterRailOpen = ref(true)
+const openFacets = reactive<Record<string, boolean>>({})
 
 // Maintenance rates cache (for price calculation)
 const maintenanceRatesCache = ref<any[] | null>(null)
@@ -440,8 +443,6 @@ const topManufacturers = ref<string[]>([])
 // Category counts
 const categoryCounts = ref<Record<string, number>>({})
 
-const activeFilterColumn = ref<string | null>(null)
-
 // Define all available fields based on data source
 const dataSourceFields = ref<any[]>([])
 const dynamicFieldConfigs = ref<any[]>([])
@@ -498,14 +499,11 @@ function getFieldSelectedCount(fieldKey: string): number {
   return fieldValueFilters.value[fieldKey]?.length || 0
 }
 
-// Toggle field filter dropdown
+// Toggle field filter accordion
 async function toggleFieldFilter(fieldKey: string) {
-  if (activeFilterColumn.value === fieldKey) {
-    activeFilterColumn.value = null
-  } else {
-    activeFilterColumn.value = fieldKey
-    await loadFieldOptions(fieldKey)
-  }
+  const next = !openFacets[fieldKey]
+  openFacets[fieldKey] = next
+  if (next) await loadFieldOptions(fieldKey)
 }
 
 async function loadFieldOptions(fieldKey: string, force = false) {
@@ -566,7 +564,7 @@ function applyServerFieldFilters(changedField: string) {
 function resetAllFilters() {
   fieldValueFilters.value = {}
   fieldOptions.value = {}
-  activeFilterColumn.value = null
+  Object.keys(openFacets).forEach(k => { openFacets[k] = false })
   currentPage.value = 1
   fetchDevices()
 }
@@ -580,7 +578,7 @@ async function changeDataSource(source: string) {
   filters.value.source = source
   fieldValueFilters.value = {}
   fieldOptions.value = {}
-  activeFilterColumn.value = null
+  Object.keys(openFacets).forEach(k => { openFacets[k] = false })
   currentPage.value = 1
   await Promise.all([fetchDevices(), loadDataSourceFields()])
 }
@@ -874,10 +872,6 @@ watch(sortBy, () => {
   fetchDevices()
 })
 
-watch(quickFiltersOpen, isOpen => {
-  if (!isOpen) activeFilterColumn.value = null
-})
-
 // On mounted
 onMounted(() => {
   loadHotSearches()
@@ -898,7 +892,7 @@ onMounted(() => {
   flex-direction: column;
   flex: 1;
   min-height: 100%;
-  padding-top: 72px; /* Space for fixed header - reduced */
+  min-width: 0;
 }
 
 /* Hero Section */
@@ -1433,16 +1427,30 @@ onMounted(() => {
   background-color: #1d6bf5;
 }
 
+.workspace {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0;
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  flex: 1;
+  min-height: 0;
+  align-items: stretch;
+}
+
+.product-database.filter-rail-open .workspace {
+  grid-template-columns: minmax(0, 1fr) 280px;
+}
+
 /* Main Content */
 .main-content {
   display: flex;
   flex-direction: column;
   gap: 1rem;
-  padding: 0.5rem 2rem 1.25rem;
-  flex: 1 0 58vh;
+  padding: 0.5rem 1.25rem 1.25rem;
+  flex: 1;
   min-height: 58vh;
-  max-width: 1200px;
-  margin: 0 auto;
   width: 100%;
   overflow: visible;
 }
@@ -1460,13 +1468,185 @@ onMounted(() => {
   min-height: 55vh;
 }
 
-.product-database.filters-expanded .main-content {
-  flex-basis: 54vh;
-  min-height: 54vh;
+.filter-rail {
+  border-left: 1px solid #324467;
+  background: #121925;
+  padding: 1rem 0.85rem 2rem;
+  overflow: auto;
+  max-height: calc(100vh - 220px);
 }
 
-.product-database.filters-expanded .results-area {
-  min-height: 52vh;
+.rail-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 0.85rem;
+  padding: 0 0.25rem;
+}
+
+.rail-head h2 {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #f8fafc;
+}
+
+.rail-head p {
+  margin: 0.15rem 0 0;
+  color: #8fa0b8;
+  font-size: 0.75rem;
+}
+
+.rail-head-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.text-btn {
+  border: none;
+  background: transparent;
+  color: #7ea2ff;
+  cursor: pointer;
+  font-size: 0.8rem;
+  padding: 0.25rem 0.4rem;
+}
+
+.icon-hide {
+  border: 1px solid #324467;
+  background: transparent;
+  color: #94a3b8;
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.icon-hide .material-symbols-outlined {
+  font-size: 18px;
+}
+
+.facet-block {
+  border: 1px solid #324467;
+  border-radius: 10px;
+  margin-bottom: 0.55rem;
+  background: #161d2a;
+  overflow: hidden;
+}
+
+.facet-static-label {
+  padding: 0.55rem 0.75rem 0.2rem;
+  color: #9aabbf;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.facet-toggle {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.65rem 0.75rem;
+  background: transparent;
+  border: none;
+  color: #e8eef8;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.facet-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  color: #8fa0b8;
+}
+
+.facet-meta .material-symbols-outlined {
+  transition: transform 0.15s;
+}
+
+.facet-meta .material-symbols-outlined.open {
+  transform: rotate(180deg);
+}
+
+.chip-count {
+  background: rgba(47, 111, 237, 0.2);
+  color: #9cbcff;
+  border-radius: 999px;
+  padding: 0.05rem 0.45rem;
+  font-size: 0.72rem;
+}
+
+.facet-body {
+  max-height: 220px;
+  overflow: auto;
+  border-top: 1px solid #324467;
+  padding: 0.35rem 0.45rem 0.55rem;
+}
+
+.facet-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.2rem 0.35rem 0.45rem;
+  color: #71809a;
+  font-size: 0.7rem;
+}
+
+.facet-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.45rem;
+  padding: 0.3rem 0.35rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  color: #c9d4e5;
+}
+
+.facet-option:hover {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.opt-text {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.facet-empty {
+  color: #8fa0b8;
+  font-size: 0.78rem;
+  padding: 0.5rem;
+}
+
+.source-segments.vertical {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding: 0.45rem 0.55rem 0.7rem;
+}
+
+.source-segments.vertical .source-segment {
+  width: 100%;
+  justify-content: flex-start;
+}
+
+@media (max-width: 960px) {
+  .product-database.filter-rail-open .workspace {
+    grid-template-columns: 1fr;
+  }
+
+  .filter-rail {
+    border-left: none;
+    border-top: 1px solid #324467;
+    max-height: 360px;
+  }
 }
 
 /* Results Header */

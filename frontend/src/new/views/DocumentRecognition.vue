@@ -970,6 +970,7 @@ import { persistOriginalExcelCache } from '../utils/originalExcelCache'
 import {
   bytesToBase64,
   convertLegacyXls,
+  describeLegacyConversionError,
   isLegacyXls
 } from '../utils/legacyExcelConversion'
 import {
@@ -1515,6 +1516,14 @@ const MAX_RENDER_COLUMNS = 500
 
 function cellDisplayText(cell: any): string | null {
   if (!cell || cell.v === undefined || cell.v === null) return null
+  const formatted = typeof cell.w === 'string' ? cell.w.trim() : ''
+  if (
+    formatted &&
+    typeof cell.v === 'number' &&
+    /^\d{4}[/-]\d{1,2}[/-]\d{1,2}/.test(formatted)
+  ) {
+    return formatted
+  }
   const text = String(cell.v)
   if (text.trim() === '') return null
   return text
@@ -1884,10 +1893,15 @@ async function loadRecentUpload(record: UploadRecord) {
     }
     let workingFileName = record.fileName
     if (isLegacyXls(bytes)) {
-      ElMessage.info('检测到缓存中的旧版 .xls，正在转换为 .xlsx…')
-      const converted = await convertLegacyXls(bytes, record.fileName, API_URL)
-      bytes = converted.bytes
-      workingFileName = converted.fileName
+      try {
+        ElMessage.info('检测到缓存中的旧版 .xls，正在转换为 .xlsx…')
+        const converted = await convertLegacyXls(bytes, record.fileName, API_URL)
+        bytes = converted.bytes
+        workingFileName = converted.fileName
+      } catch (conversionError) {
+        console.warn('缓存中的旧版 xls 转换失败，改为直接读取:', conversionError)
+        ElMessage.warning(`服务器未能转换旧版 .xls（${describeLegacyConversionError(conversionError)}），已直接读取原文件`)
+      }
     }
 
     const workbook = XLSX.read(bytes, { type: 'array' })
@@ -2729,12 +2743,17 @@ function handleExcelFile(file: File) {
       let data = new Uint8Array(e.target?.result as ArrayBuffer)
       let workingFileName = file.name
       if (isLegacyXls(data)) {
-        ElMessage.info('检测到旧版 .xls，正在转换为可保留格式的 .xlsx…')
-        const converted = await convertLegacyXls(data, file.name, API_URL)
-        data = converted.bytes
-        workingFileName = converted.fileName
-        currentFileName.value = workingFileName
-        ElMessage.success('旧版 .xls 已转换为 .xlsx，导出时将尽量保留原始格式')
+        try {
+          ElMessage.info('检测到旧版 .xls，正在转换为可保留格式的 .xlsx…')
+          const converted = await convertLegacyXls(data, file.name, API_URL)
+          data = converted.bytes
+          workingFileName = converted.fileName
+          currentFileName.value = workingFileName
+          ElMessage.success('旧版 .xls 已转换为 .xlsx，导出时将尽量保留原始格式')
+        } catch (conversionError) {
+          console.warn('旧版 xls 转换失败，改为直接读取:', conversionError)
+          ElMessage.warning(`服务器未能转换旧版 .xls（${describeLegacyConversionError(conversionError)}），已直接读取原文件`)
+        }
       }
       const workbook = XLSX.read(data, { type: 'array' })
 

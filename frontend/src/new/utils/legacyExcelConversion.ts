@@ -33,6 +33,31 @@ export function bytesToBase64(bytes: Uint8Array): string {
   return btoa(binary)
 }
 
+export function describeLegacyConversionError(error: unknown): string {
+  const responseData = (error as { response?: { data?: unknown } })?.response?.data
+  let payload = responseData
+  if (payload instanceof ArrayBuffer) {
+    try {
+      payload = JSON.parse(new TextDecoder().decode(new Uint8Array(payload)))
+    } catch {
+      payload = undefined
+    }
+  }
+  if (typeof payload === 'string') {
+    try {
+      payload = JSON.parse(payload)
+    } catch {
+      return payload
+    }
+  }
+  if (payload && typeof payload === 'object' && 'detail' in payload) {
+    const detail = (payload as { detail?: unknown }).detail
+    if (typeof detail === 'string' && detail.trim()) return detail
+  }
+  const message = (error as { message?: unknown })?.message
+  return typeof message === 'string' && message.trim() ? message : '旧版 .xls 转换失败'
+}
+
 export async function convertLegacyXls(
   bytes: Uint8Array,
   fileName: string,

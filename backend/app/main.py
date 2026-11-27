@@ -39,7 +39,12 @@ from app.routers import user_profile, auth
 from app.routers import ai_quote
 from app.routers import document_parser
 from app.routers import lenovo_framework
+from app.routers import xfusion_asp
 from app.routers import semantic_term
+from app.routers import device_spec
+from app.routers import server_pricing
+from app.routers import storage_pricing
+from app.routers import other_pricing
 from app.seed_default_user import ensure_default_user
 
 app = FastAPI(title="智能报价系统API")
@@ -96,6 +101,8 @@ def on_startup():
     db = SessionLocal()
     try:
         ensure_international_quote_data(db)
+        from app.seed_xfusion_asp import ensure_xfusion_asp_catalog
+        ensure_xfusion_asp_catalog(db)
     finally:
         db.close()
 
@@ -367,4 +374,9 @@ app.include_router(auth.router)
 app.include_router(ai_quote.router)
 app.include_router(document_parser.router)
 app.include_router(lenovo_framework.router)
+app.include_router(xfusion_asp.router)
 app.include_router(semantic_term.router)
+app.include_router(device_spec.router)
+app.include_router(server_pricing.router)
+app.include_router(storage_pricing.router)
+app.include_router(other_pricing.router)

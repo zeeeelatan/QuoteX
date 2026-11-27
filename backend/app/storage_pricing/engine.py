@@ -4,16 +4,23 @@
 1. 三价分离：原整机价 / 标准配置参考价 / 满配参考价（百元取整）。
 2. 品牌系数仅作用于核心底座类部件（apply_brand_coef=True），通用硬盘/SSD/缓存/LTO/许可恒为 1.0。
 3. 支持按型号持久化调整（StorageDeviceAdjustment）和前端临时试算调整（extra_adjustments）。
+4. 推算规则与服务器共用公式引擎：公式优先于固定值，循环引用与求值错误不得静默当 0。
 """
 from __future__ import annotations
 
-import ast
 import math
+from collections import Counter
 from dataclasses import dataclass, field
-from typing import Any, Dict, List, Optional
+from typing import Any, Dict, List, Optional, Tuple
 
 from sqlalchemy.orm import Session
 
+from app.pricing_formula import (
+    MANUAL_PRICING,
+    FormulaError,
+    SymbolTable,
+    formula_names,
+)
 from app.models.storage_pricing import (
     StorageDevice,
     StorageDeviceAdjustment,
@@ -25,62 +32,17 @@ from app.models.storage_pricing import (
 )
 
 
-def _safe_eval(expr: str, env: Dict[str, float]) -> Optional[float]:
-    """安全求值简单算术公式（支持 + - * / () 和 ROUND）。"""
-    if not expr:
-        return None
-    s = expr.strip()
-    if s.startswith("="):
-        s = s[1:].strip()
-
-    def _round(x: float, ndigits: int = 0) -> float:
-        factor = 10 ** int(ndigits)
-        return math.floor(x * factor + 0.5) / factor
-
-    allowed_funcs = {"ROUND": _round, "round": _round, "MAX": max, "MIN": min}
-
-    def _eval_node(node: ast.AST) -> float:
-        if isinstance(node, ast.Expression):
-            return _eval_node(node.body)
-        if isinstance(node, ast.Constant) and isinstance(node.value, (int, float)):
-            return float(node.value)
-        if isinstance(node, ast.Name):
-            if node.id in env:
-                return float(env[node.id])
-            raise KeyError(f"Unknown symbol: {node.id}")
-        if isinstance(node, ast.UnaryOp):
-            v = _eval_node(node.operand)
-            if isinstance(node.op, ast.UAdd):
-                return +v
-            if isinstance(node.op, ast.USub):
-                return -v
-        if isinstance(node, ast.BinOp):
-            l = _eval_node(node.left)
-            r = _eval_node(node.right)
-            if isinstance(node.op, ast.Add):
-                return l + r
-            if isinstance(node.op, ast.Sub):
-                return l - r
-            if isinstance(node.op, ast.Mult):
-                return l * r
-            if isinstance(node.op, ast.Div):
-                return l / r if r != 0 else 0.0
-        if isinstance(node, ast.Call) and isinstance(node.func, ast.Name):
-            fn = allowed_funcs.get(node.func.id)
-            if fn is None:
-                raise ValueError(f"Unsupported function: {node.func.id}")
-            args = [_eval_node(a) for a in node.args]
-            return float(fn(*args))
-        raise ValueError(f"Unsupported AST node: {type(node).__name__}")
-
-    tree = ast.parse(s, mode="eval")
-    return _eval_node(tree)
-
-
 def _round100(val: Optional[float]) -> Optional[int]:
     if val is None:
         return None
     return int(round(val / 100.0) * 100)
+
+
+def _safe_names(text) -> List[str]:
+    try:
+        return formula_names(text)
+    except FormulaError:
+        return []
 
 
 # 方案A：控制器显式计价
@@ -118,11 +80,82 @@ class StoragePricingContext:
     params: Dict[str, float] = field(default_factory=dict)
     param_rows: List[StoragePricingParam] = field(default_factory=list)
     parts: Dict[str, StoragePricingPart] = field(default_factory=dict)
-    part_prices: Dict[str, float] = field(default_factory=dict)
+    part_prices: Dict[str, Optional[float]] = field(default_factory=dict)
+    part_errors: Dict[str, str] = field(default_factory=dict)
+    param_errors: Dict[str, str] = field(default_factory=dict)
     templates: Dict[str, StoragePricingTemplate] = field(default_factory=dict)
     boms: Dict[str, List[StoragePricingBom]] = field(default_factory=dict)
     brands: Dict[str, StoragePricingBrand] = field(default_factory=dict)
     adjustments: Dict[str, List[StorageDeviceAdjustment]] = field(default_factory=dict)
+    symbols: SymbolTable = field(default_factory=SymbolTable)
+
+    def refresh_formulas(self) -> "StoragePricingContext":
+        """用共用公式引擎重算全部命名参数与部件单价。求值失败记入错误，不静默当 0。"""
+        table = SymbolTable()
+        for p in self.param_rows:
+            table.add_param(p)
+        self.symbols = table
+        self.params = {}
+        self.param_errors = {}
+        for p in self.param_rows:
+            if getattr(p, "is_section", False) or not p.name:
+                continue
+            val, err = table.param_value(p)
+            if err:
+                self.param_errors[p.name] = err
+            elif val is not None:
+                self.params[p.name] = val
+        self.part_prices = {}
+        self.part_errors = {}
+        for pn, pt in self.parts.items():
+            try:
+                val = table.eval_cell(pt.price_formula, pt.price_value)
+                if val is not None:
+                    val *= table.conversion(getattr(pt, "price_nature", None))
+                self.part_prices[pn] = val
+            except FormulaError as exc:
+                self.part_prices[pn] = None
+                self.part_errors[pn] = str(exc)
+        return self
+
+    def known_names(self) -> List[str]:
+        return self.symbols.known_names()
+
+    def name_usage(self) -> Dict[str, int]:
+        """每个名称被多少条公式引用（推算规则、部件库新品/备件价）。"""
+        counter: Counter = Counter()
+        for p in self.param_rows:
+            for n in _safe_names(getattr(p, "formula", None)):
+                counter[n] += 1
+        for pt in self.parts.values():
+            for n in _safe_names(pt.price_formula) + _safe_names(getattr(pt, "spare_formula", None)):
+                counter[n] += 1
+        return counter
+
+    def param_out(self, p, usage: Optional[Dict[str, int]] = None) -> Dict[str, Any]:
+        usage = usage if usage is not None else self.name_usage()
+        row = {
+            "id": p.id,
+            "sort_order": p.sort_order,
+            "is_section": bool(getattr(p, "is_section", False)),
+            "section": p.section,
+            "name": p.name,
+            "label": p.label,
+            "value": p.value,
+            "formula": p.formula,
+            "note": p.note,
+        }
+        if row["is_section"]:
+            return row
+        val, err = self.symbols.param_value(p)
+        row.update(
+            computed=val,
+            computed_value=val,
+            error=err,
+            refs=_safe_names(p.formula),
+            used_by=usage.get((p.name or "").upper(), 0),
+        )
+        return row
 
     def get_brand_coef(self, manufacturer: Optional[str]) -> float:
         if not manufacturer:
@@ -133,6 +166,16 @@ class StoragePricingContext:
     def _part_class(self, pn: str) -> str:
         pt = self.parts.get(pn)
         return (pt.part_class or "") if pt else ""
+
+    def _unit_price(self, pn: str) -> Tuple[Optional[float], Optional[str]]:
+        if pn in self.part_errors:
+            return None, self.part_errors[pn]
+        if pn in self.part_prices:
+            val = self.part_prices[pn]
+            if val is None:
+                return None, f"部件 {pn} 无法求值"
+            return val, None
+        return None, f"未知部件 {pn}"
 
     def _sync_engine_frames(self, working: List[Dict[str, Any]], locked_pns: set) -> None:
         """引擎机框数量 = ceil(控制器数 / 每框控制器数)；被显式调整过的机框不自动联动。"""
@@ -155,6 +198,17 @@ class StoragePricingContext:
             "controller_full_qty": sum(float(ln["full_qty"]) for ln in ctl),
         }
 
+    def _deviation(self, ratio: Optional[float]) -> Optional[str]:
+        if ratio is None:
+            return None
+        high = self.symbols.threshold("DEV_HIGH")
+        low = self.symbols.threshold("DEV_LOW")
+        if ratio > high:
+            return "偏高"
+        if ratio < low:
+            return "偏低"
+        return None
+
     def compute_template_anchor(self, template_id: str, brand_coef: float = 1.0) -> Dict[str, Any]:
         """计算模板在给定品牌系数下的标准配置价与满配价。"""
         bom_rows = self.boms.get(template_id, [])
@@ -163,15 +217,19 @@ class StoragePricingContext:
         base_full = 0.0
         gen_full = 0.0
         lines = []
+        errors: List[str] = []
         for b in bom_rows:
             part = self.parts.get(b.pn)
-            unit_p = self.part_prices.get(b.pn, 0.0)
+            unit_p, err = self._unit_price(b.pn)
+            if err:
+                errors.append(err)
+            unit_val = unit_p or 0.0
             apply_bc = bool(part.apply_brand_coef) if part else False
             coef = brand_coef if apply_bc else 1.0
             std_q = float(b.qty or 0.0)
             full_q = float(b.full_qty if b.full_qty is not None else std_q)
-            std_sub = unit_p * std_q * coef
-            full_sub = unit_p * full_q * coef
+            std_sub = unit_val * std_q * coef
+            full_sub = unit_val * full_q * coef
             if apply_bc:
                 base_std += std_sub
                 base_full += full_sub
@@ -184,27 +242,70 @@ class StoragePricingContext:
                 "description": part.description if part else b.pn,
                 "apply_brand_coef": apply_bc,
                 "brand_coef": coef,
-                "unit_price": round(unit_p, 2),
+                "unit_price": None if unit_p is None else round(unit_p, 2),
                 "qty": std_q,
                 "full_qty": full_q,
                 "is_scalable": bool(b.is_scalable),
-                "subtotal": round(std_sub, 2),
-                "full_subtotal": round(full_sub, 2),
+                "subtotal": None if unit_p is None else round(std_sub, 2),
+                "full_subtotal": None if unit_p is None else round(full_sub, 2),
+                "error": err,
             })
         exact_std = base_std + gen_std
         exact_full = base_full + gen_full
+        unpriced = bool(errors)
         ctl_info = self.controller_summary(lines)
         return {
             "template_id": template_id,
-            "base_price": round(base_std, 2),
-            "generic_price": round(gen_std, 2),
-            "standard_exact": round(exact_std, 2),
-            "standard_price": _round100(exact_std),
-            "full_exact": round(exact_full, 2),
-            "full_price": _round100(exact_full),
+            "base_price": None if unpriced else round(base_std, 2),
+            "generic_price": None if unpriced else round(gen_std, 2),
+            "standard_exact": None if unpriced else round(exact_std, 2),
+            "standard_price": None if unpriced else _round100(exact_std),
+            "full_exact": None if unpriced else round(exact_full, 2),
+            "full_price": None if unpriced else _round100(exact_full),
             "controller_qty": ctl_info["controller_qty"],
             "controller_full_qty": ctl_info["controller_full_qty"],
             "bom_lines": lines,
+            "error": "；".join(errors) if errors else None,
+            "price_basis": MANUAL_PRICING if unpriced else None,
+        }
+
+    def _unpriced_device(self, device: StorageDevice, reason: Optional[str] = None) -> Dict[str, Any]:
+        archived = bool(device.is_archived)
+        return {
+            "id": device.id,
+            "standard_id": device.standard_id,
+            "manufacturer": device.manufacturer,
+            "series": device.series,
+            "model": device.model,
+            "category_3": device.category_3,
+            "storage_family": device.storage_family,
+            "template_id": device.template_id,
+            "template_name": None,
+            "brand_coef": 1.0,
+            "original_price": device.original_price,
+            "standard_price": None,
+            "standard_exact": None,
+            "full_price": None,
+            "base_price": None,
+            "generic_price": None,
+            "price_ratio": None,
+            "price_deviation": None,
+            "price_basis": None if archived else MANUAL_PRICING,
+            "formula_error": None if archived else reason,
+            "is_archived": archived,
+            "archive_reason": device.archive_reason,
+            "controller_qty": None,
+            "controller_full_qty": None,
+            "controller_count": getattr(device, "controller_count", None),
+            "max_controllers": getattr(device, "max_controllers", None),
+            "controller_basis": getattr(device, "controller_basis", None),
+            "rack_units": getattr(device, "rack_units", None),
+            "max_drives": getattr(device, "max_drives", None),
+            "port_count": getattr(device, "port_count", None),
+            "classify_basis": device.classify_basis,
+            "verify_status": device.verify_status,
+            "spec_product_id": device.spec_product_id,
+            "bom_lines": [],
         }
 
     def compute_device(
@@ -214,28 +315,8 @@ class StoragePricingContext:
     ) -> Dict[str, Any]:
         """计算单台存储设备的三价与 BOM 明细，支持附加试算调整。"""
         if device.is_archived or not device.template_id or device.template_id not in self.templates:
-            return {
-                "id": device.id,
-                "standard_id": device.standard_id,
-                "manufacturer": device.manufacturer,
-                "series": device.series,
-                "model": device.model,
-                "category_3": device.category_3,
-                "storage_family": device.storage_family,
-                "template_id": device.template_id,
-                "template_name": None,
-                "brand_coef": 1.0,
-                "original_price": device.original_price,
-                "standard_price": None,
-                "standard_exact": None,
-                "full_price": None,
-                "base_price": None,
-                "generic_price": None,
-                "price_ratio": None,
-                "is_archived": bool(device.is_archived),
-                "archive_reason": device.archive_reason,
-                "bom_lines": [],
-            }
+            reason = "已归档" if device.is_archived else "未归模板"
+            return self._unpriced_device(device, reason)
 
         tpl = self.templates[device.template_id]
         coef = self.get_brand_coef(device.manufacturer)
@@ -297,6 +378,10 @@ class StoragePricingContext:
                         item["full_qty"] = float(max(item["qty"], min(item["full_qty"], max_ctl)))
             self._sync_engine_frames(working, set())
 
+        for item in working:
+            item.setdefault("std_qty", item["qty"])
+            item.setdefault("std_pn", item["pn"])
+
         # Apply persisted adjustments + extra trial adjustments
         all_adjs: List[Dict[str, Any]] = []
         for a in self.adjustments.get(device.standard_id or "", []):
@@ -343,6 +428,8 @@ class StoragePricingContext:
                     "full_qty": float(qty if qty is not None else 1.0),
                     "is_scalable": False,
                     "sizing_rule": "试算新增",
+                    "std_qty": 0.0,
+                    "std_pn": pn,
                 })
 
         if ctl_touched:
@@ -353,15 +440,19 @@ class StoragePricingContext:
         base_full = 0.0
         gen_full = 0.0
         bom_lines = []
+        errors: List[str] = []
         for item in working:
             part = self.parts.get(item["pn"])
-            unit_p = self.part_prices.get(item["pn"], 0.0)
+            unit_p, err = self._unit_price(item["pn"])
+            if err:
+                errors.append(err)
+            unit_val = unit_p or 0.0
             apply_bc = bool(part.apply_brand_coef) if part else False
             c = coef if apply_bc else 1.0
             q_std = float(item["qty"])
             q_full = float(item["full_qty"])
-            sub_std = unit_p * q_std * c
-            sub_full = unit_p * q_full * c
+            sub_std = unit_val * q_std * c
+            sub_full = unit_val * q_full * c
             if apply_bc:
                 base_std += sub_std
                 base_full += sub_full
@@ -374,19 +465,23 @@ class StoragePricingContext:
                 "description": part.description if part else item["pn"],
                 "apply_brand_coef": apply_bc,
                 "brand_coef": c,
-                "unit_price": round(unit_p, 2),
+                "unit_price": None if unit_p is None else round(unit_p, 2),
                 "qty": q_std,
                 "full_qty": q_full,
                 "is_scalable": item["is_scalable"],
                 "sizing_rule": item.get("sizing_rule"),
-                "subtotal": round(sub_std, 2),
-                "full_subtotal": round(sub_full, 2),
+                "std_qty": float(item.get("std_qty", item["qty"])),
+                "std_pn": item.get("std_pn"),
+                "subtotal": None if unit_p is None else round(sub_std, 2),
+                "full_subtotal": None if unit_p is None else round(sub_full, 2),
+                "error": err,
             })
 
-        exact_std = base_std + gen_std
-        exact_full = base_full + gen_full
-        std_price = _round100(exact_std)
-        full_price = _round100(exact_full)
+        unpriced = bool(errors)
+        exact_std = None if unpriced else base_std + gen_std
+        exact_full = None if unpriced else base_full + gen_full
+        std_price = None if unpriced else _round100(exact_std)
+        full_price = None if unpriced else _round100(exact_full)
         orig = device.original_price
         ratio = round(std_price / orig, 3) if (orig and orig > 0 and std_price is not None) else None
         ctl_info = self.controller_summary(bom_lines)
@@ -405,11 +500,14 @@ class StoragePricingContext:
             "brand_coef": coef,
             "original_price": orig,
             "standard_price": std_price,
-            "standard_exact": round(exact_std, 2),
+            "standard_exact": None if exact_std is None else round(exact_std, 2),
             "full_price": full_price,
-            "base_price": round(base_std, 2),
-            "generic_price": round(gen_std, 2),
+            "base_price": None if unpriced else round(base_std, 2),
+            "generic_price": None if unpriced else round(gen_std, 2),
             "price_ratio": ratio,
+            "price_deviation": self._deviation(ratio),
+            "price_basis": MANUAL_PRICING if unpriced else None,
+            "formula_error": "；".join(errors) if errors else None,
             "controller_qty": ctl_info["controller_qty"],
             "controller_full_qty": ctl_info["controller_full_qty"],
             "controller_count": getattr(device, "controller_count", None),
@@ -429,46 +527,24 @@ class StoragePricingContext:
 
 def load_storage_context(db: Session) -> StoragePricingContext:
     """一次性加载全部存储定价参数、部件、模板、BOM、品牌系数与设备调整。"""
+    try:
+        from app.storage_pricing.defaults import ensure_storage_schema
+        ensure_storage_schema()
+    except Exception:
+        pass
     ctx = StoragePricingContext()
-    param_rows = db.query(StoragePricingParam).order_by(StoragePricingParam.sort_order, StoragePricingParam.id).all()
-    ctx.param_rows = param_rows
+    ctx.param_rows = (
+        db.query(StoragePricingParam)
+        .order_by(
+            StoragePricingParam.sort_order,
+            StoragePricingParam.is_section.desc(),
+            StoragePricingParam.id,
+        )
+        .all()
+    )
 
-    # Resolve params (multi-pass for formulas referencing other params)
-    unresolved = []
-    for p in param_rows:
-        if p.value is not None and not p.formula:
-            ctx.params[p.name] = float(p.value)
-        elif p.formula:
-            unresolved.append(p)
-        elif p.value is not None:
-            ctx.params[p.name] = float(p.value)
-    for _ in range(5):
-        if not unresolved:
-            break
-        still = []
-        for p in unresolved:
-            try:
-                v = _safe_eval(p.formula, ctx.params)
-                if v is not None:
-                    ctx.params[p.name] = float(v)
-                else:
-                    still.append(p)
-            except Exception:
-                still.append(p)
-        unresolved = still
-
-    # Resolve parts
-    part_rows = db.query(StoragePricingPart).order_by(StoragePricingPart.sort_order, StoragePricingPart.id).all()
-    for pt in part_rows:
+    for pt in db.query(StoragePricingPart).order_by(StoragePricingPart.sort_order, StoragePricingPart.id).all():
         ctx.parts[pt.pn] = pt
-        if pt.price_formula:
-            try:
-                val = _safe_eval(pt.price_formula, ctx.params)
-                ctx.part_prices[pt.pn] = float(val) if val is not None else float(pt.price_value or 0.0)
-            except Exception:
-                ctx.part_prices[pt.pn] = float(pt.price_value or 0.0)
-        else:
-            ctx.part_prices[pt.pn] = float(pt.price_value or 0.0)
 
     for t in db.query(StoragePricingTemplate).order_by(StoragePricingTemplate.sort_order, StoragePricingTemplate.id).all():
         ctx.templates[t.template_id] = t
@@ -482,4 +558,4 @@ def load_storage_context(db: Session) -> StoragePricingContext:
     for adj in db.query(StorageDeviceAdjustment).order_by(StorageDeviceAdjustment.id).all():
         ctx.adjustments.setdefault(adj.standard_id, []).append(adj)
 
-    return ctx
+    return ctx.refresh_formulas()

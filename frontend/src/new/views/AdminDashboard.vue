@@ -215,6 +215,91 @@
         </div>
 
         <div class="nav-section">
+          <button
+            type="button"
+            class="nav-group-toggle"
+            :class="{ open: pricingModelNavOpen, active: isPricingSectionActive }"
+            @click="togglePricingModelNav"
+            :title="sidebarCollapsed ? '定价模型' : undefined"
+          >
+            <span class="material-symbols-outlined">account_tree</span>
+            <span v-show="!sidebarCollapsed" class="nav-text">定价模型</span>
+            <span v-show="!sidebarCollapsed" class="material-symbols-outlined nav-caret" :class="{ open: pricingModelNavOpen }">expand_more</span>
+          </button>
+
+          <div v-show="pricingModelNavOpen || sidebarCollapsed" class="nav-group-body">
+            <button
+              v-show="!sidebarCollapsed"
+              type="button"
+              class="nav-subgroup-title"
+              @click="serverPricingGroupOpen = !serverPricingGroupOpen"
+            >
+              <span>服务器定价模型</span>
+              <span class="material-symbols-outlined nav-caret" :class="{ open: serverPricingGroupOpen }">expand_more</span>
+            </button>
+            <template v-if="serverPricingGroupOpen || sidebarCollapsed">
+              <a
+                v-for="item in serverPricingNav"
+                :key="item.module"
+                href="#"
+                class="nav-item nav-child"
+                :class="{ active: activeModule === item.module }"
+                @click.prevent="switchModule(item.module)"
+              >
+                <span class="material-symbols-outlined">{{ item.icon }}</span>
+                <span v-show="!sidebarCollapsed" class="nav-text">{{ item.title }}</span>
+              </a>
+            </template>
+
+            <button
+              v-show="!sidebarCollapsed"
+              type="button"
+              class="nav-subgroup-title"
+              @click="storagePricingGroupOpen = !storagePricingGroupOpen"
+            >
+              <span>存储定价模型</span>
+              <span class="material-symbols-outlined nav-caret" :class="{ open: storagePricingGroupOpen }">expand_more</span>
+            </button>
+            <template v-if="storagePricingGroupOpen || sidebarCollapsed">
+              <a
+                v-for="item in storagePricingNav"
+                :key="item.module"
+                href="#"
+                class="nav-item nav-child"
+                :class="{ active: activeModule === item.module }"
+                @click.prevent="switchModule(item.module)"
+              >
+                <span class="material-symbols-outlined">{{ item.icon }}</span>
+                <span v-show="!sidebarCollapsed" class="nav-text">{{ item.title }}</span>
+              </a>
+            </template>
+
+            <button
+              v-show="!sidebarCollapsed"
+              type="button"
+              class="nav-subgroup-title"
+              @click="otherPricingGroupOpen = !otherPricingGroupOpen"
+            >
+              <span>其它设备定价模型</span>
+              <span class="material-symbols-outlined nav-caret" :class="{ open: otherPricingGroupOpen }">expand_more</span>
+            </button>
+            <template v-if="otherPricingGroupOpen || sidebarCollapsed">
+              <a
+                v-for="item in otherPricingNav"
+                :key="item.module"
+                href="#"
+                class="nav-item nav-child"
+                :class="{ active: activeModule === item.module }"
+                @click.prevent="switchModule(item.module)"
+              >
+                <span class="material-symbols-outlined">{{ item.icon }}</span>
+                <span v-show="!sidebarCollapsed" class="nav-text">{{ item.title }}</span>
+              </a>
+            </template>
+          </div>
+        </div>
+
+        <div class="nav-section">
           <div v-show="!sidebarCollapsed" class="nav-section-title">系统</div>
           <a
             href="#"
@@ -374,6 +459,24 @@
           <LenovoFrameworkManagement />
         </div>
 
+        <!-- 服务器定价模型：切换时重新挂载，保证看到联动后的最新计算结果 -->
+        <div v-if="activeModule === 'sp-config-types'" class="module-content full-height">
+          <ServerConfigTypes />
+        </div>
+        <div v-else-if="activeModule.startsWith('sp-')" class="module-content full-height">
+          <ServerPricingSheet :key="activeModule" :sheet-key="activeModule.slice(3)" />
+        </div>
+
+        <!-- 存储定价模型 -->
+        <div v-else-if="activeModule.startsWith('sto-')" class="module-content full-height">
+          <StoragePricingSheet :key="activeModule" :sheet-key="activeModule.slice(4)" />
+        </div>
+
+        <!-- 其它设备定价模型 -->
+        <div v-else-if="activeModule.startsWith('oth-')" class="module-content full-height">
+          <OtherPricingSheet :key="activeModule" :sheet-key="activeModule.slice(4)" />
+        </div>
+
         <!-- 系统模块 -->
         <!-- 系统设置 -->
         <div v-show="activeModule === 'settings'" class="module-content">
@@ -422,6 +525,63 @@ import RelocationVehicleManagement from '../components/admin/RelocationVehicleMa
 import ChinaCityTierManagement from '../components/admin/ChinaCityTierManagement.vue'
 import LenovoFrameworkManagement from '../components/admin/LenovoFrameworkManagement.vue'
 import LenovoFrameworkModelsManagement from '../components/admin/LenovoFrameworkModelsManagement.vue'
+import ServerPricingSheet from '../components/admin/ServerPricingSheet.vue'
+import ServerConfigTypes from '../components/admin/ServerConfigTypes.vue'
+import StoragePricingSheet from '../components/admin/StoragePricingSheet.vue'
+import OtherPricingSheet from '../components/admin/OtherPricingSheet.vue'
+import { SERVER_PRICING_SHEETS } from '../components/admin/serverPricingSheets'
+
+const OTHER_PRICING_META: Array<{ key: string; title: string; icon: string; desc: string }> = [
+  { key: 'params', title: '推算规则', icon: 'functions', desc: '其它设备通用模块与核心底座基准单价，修改后实时联动部件、模板及 128 台设备参考价' },
+  { key: 'parts', title: '部件库', icon: 'memory', desc: '其它设备部件 PN 单价库；底座类乘品牌系数，CIM/通道/授权/通用件恒为 1.0' },
+  { key: 'templates', title: '标准配置模板', icon: 'dashboard_customize', desc: '6 大报价族 × 13 套标准配置模板（KVM / KMM / NTP / 串口 / 网络USB / SDN）' },
+  { key: 'boms', title: '标准配置BOM', icon: 'list_alt', desc: '各模板细化部件清单（半配数量 vs 满配数量），支持动态端口/并发数缩放与增删改' },
+  { key: 'brands', title: '品牌系数', icon: 'workspace_premium', desc: '厂商梯队系数（0.70~1.30），仅作用于核心底座，不乘通用附件/模块' },
+  { key: 'devices', title: '其它设备库', icon: 'devices_other', desc: '128 台其它设备逐台模板调整与三价分离视图（原价 / 半配参考价 / 满配参考价）' },
+]
+const otherPricingNav = OTHER_PRICING_META.map(x => ({
+  module: `oth-${x.key}`,
+  title: x.title,
+  icon: x.icon,
+}))
+
+const STORAGE_PRICING_META: Array<{ key: string; title: string; icon: string; desc: string }> = [
+  { key: 'params', title: '推算规则', icon: 'functions', desc: '存储通用件与核心底座基准单价，修改后实时联动部件、模板及 3,412 台设备参考价' },
+  { key: 'parts', title: '部件库', icon: 'memory', desc: '存储部件 PN 单价库；底座类乘品牌系数，通用盘/缓存/LTO/许可恒为 1.0' },
+  { key: 'templates', title: '标准配置模板', icon: 'dashboard_customize', desc: '9 大报价族 × 44 套标准配置模板（扩展柜按半配，含超旗舰大型机 VTL）' },
+  { key: 'boms', title: '标准配置BOM', icon: 'list_alt', desc: '各存储模板的细化部件清单（标准数量 vs 满配数量），支持增删改实时重算' },
+  { key: 'brands', title: '品牌系数', icon: 'workspace_premium', desc: '厂商梯队系数（0.90~1.20），仅作用于核心底座，不乘通用硬盘' },
+  { key: 'devices', title: '存储设备库', icon: 'storage', desc: '3,416 台存储设备逐台模板调整与三价分离视图（原价 / 标准配置价 / 满配参考价）' },
+]
+const storagePricingNav = STORAGE_PRICING_META.map(x => ({
+  module: `sto-${x.key}`,
+  title: x.title,
+  icon: x.icon,
+}))
+
+const SERVER_PRICING_ORDER = ['params', 'parts', 'cpu-maps', 'templates', 'boms', 'config-types', 'frames', 'field-notes', 'brands', 'devices']
+// 配置类型由模板、BOM、CPU对照组合而成，只读，单独页面展示
+const SERVER_PRICING_VIEWS: Record<string, { title: string; icon: string }> = {
+  'config-types': { title: '配置类型', icon: 'category' },
+}
+const sheetMeta = (key: string) => SERVER_PRICING_SHEETS[key] ?? SERVER_PRICING_VIEWS[key]
+const serverPricingNav = SERVER_PRICING_ORDER.map(key => ({
+  module: `sp-${key}`,
+  title: sheetMeta(key).title,
+  icon: sheetMeta(key).icon,
+}))
+const SERVER_PRICING_DESCRIPTIONS: Record<string, string> = {
+  params: '命名参数与底座倒推公式，修改后部件单价、模板金额与全部设备锚价实时联动',
+  parts: '部件 PN 单价，可为固定值或引用推算规则的公式',
+  'cpu-maps': '插座类 | 代际 | 档次 → CPU PN 与颗数',
+  templates: '标准配置模板的底座公式与 BOM 汇总金额',
+  boms: '各模板的标准配置清单，决定模板内存 / 硬盘 / RAID / GPU 金额',
+  frames: '高密 / 液冷整框：节点数 × 节点锚价 + 机框',
+  'field-notes': '设备主数据字段口径说明',
+  brands: '厂商品牌系数，乘在有模板的锚价上',
+  devices: '逐台调整主机定价变量（模板、档次、代际、满配槽位），实时查看标准配置整机价与满配参考价',
+  'config-types': '模板 × 代际 × 档次组合成的标准配置，CPU 进配置行；查看各配置类型的配置行、引用设备与型号调整',
+}
 
 const router = useRouter()
 
@@ -432,6 +592,23 @@ const API_URL = import.meta.env.VITE_API_BASE_URL || 'http://localhost:5002'
 const sidebarCollapsed = ref(false)
 const activeModule = ref('rate')
 const displayUsername = ref('')
+
+const pricingModelNavOpen = ref(true)
+const serverPricingGroupOpen = ref(true)
+const storagePricingGroupOpen = ref(true)
+const otherPricingGroupOpen = ref(true)
+const isPricingSectionActive = computed(() =>
+  activeModule.value.startsWith('sp-') || activeModule.value.startsWith('sto-') || activeModule.value.startsWith('oth-')
+)
+
+function togglePricingModelNav() {
+  if (sidebarCollapsed.value) {
+    sidebarCollapsed.value = false
+    pricingModelNavOpen.value = true
+    return
+  }
+  pricingModelNavOpen.value = !pricingModelNavOpen.value
+}
 
 const moduleTitles: Record<string, string> = {
   itinfra: 'IT基础架构库',
@@ -455,7 +632,10 @@ const moduleTitles: Record<string, string> = {
   'relocation-vehicle': '机房搬迁车型数据',
   'china-city-tier': '中国城市分级表',
   settings: '系统设置',
-  terms: '服务条款管理'
+  terms: '服务条款管理',
+  ...Object.fromEntries(SERVER_PRICING_ORDER.map(k => [`sp-${k}`, `服务器定价模型 · ${sheetMeta(k).title}`])),
+  ...Object.fromEntries(STORAGE_PRICING_META.map(x => [`sto-${x.key}`, `存储定价模型 · ${x.title}`])),
+  ...Object.fromEntries(OTHER_PRICING_META.map(x => [`oth-${x.key}`, `其它设备定价模型 · ${x.title}`])),
 }
 
 const moduleDescriptions: Record<string, string> = {
@@ -480,7 +660,10 @@ const moduleDescriptions: Record<string, string> = {
   'relocation-vehicle': '管理机房搬迁车型数据，支持从 Excel（机房搬迁车型数据大全.xlsx）导入',
   'china-city-tier': '管理中国城市分级数据（城市等级、行政级别、物流枢纽等级等），支持 Excel 导入',
   settings: '系统配置和偏好设置',
-  terms: '管理所有报价单中使用的法律条款和条件模板'
+  terms: '管理所有报价单中使用的法律条款和条件模板',
+  ...Object.fromEntries(SERVER_PRICING_ORDER.map(k => [`sp-${k}`, SERVER_PRICING_DESCRIPTIONS[k]])),
+  ...Object.fromEntries(STORAGE_PRICING_META.map(x => [`sto-${x.key}`, x.desc])),
+  ...Object.fromEntries(OTHER_PRICING_META.map(x => [`oth-${x.key}`, x.desc])),
 }
 
 // Toast notification
@@ -509,6 +692,16 @@ function toggleSidebar() {
 // Switch module
 function switchModule(module: string) {
   activeModule.value = module
+  if (module.startsWith('sp-')) {
+    pricingModelNavOpen.value = true
+    serverPricingGroupOpen.value = true
+  } else if (module.startsWith('sto-')) {
+    pricingModelNavOpen.value = true
+    storagePricingGroupOpen.value = true
+  } else if (module.startsWith('oth-')) {
+    pricingModelNavOpen.value = true
+    otherPricingGroupOpen.value = true
+  }
 }
 
 // Handle logout
@@ -639,6 +832,83 @@ defineExpose({
   letter-spacing: 0.05em;
   padding: 0 1rem;
   margin-bottom: 0.5rem;
+}
+
+.nav-group-toggle {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: calc(100% - 1rem);
+  padding: 0.75rem 1rem;
+  margin: 0.125rem 0.5rem;
+  border: none;
+  border-radius: 0.375rem;
+  background: transparent;
+  color: #94a3b8;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.nav-group-toggle:hover {
+  background-color: #334155;
+  color: #f1f5f9;
+}
+
+.nav-group-toggle.active {
+  background-color: rgba(19, 91, 236, 0.15);
+  color: #135bec;
+}
+
+.nav-group-toggle .material-symbols-outlined {
+  font-size: 1.25rem;
+}
+
+.nav-caret {
+  margin-left: auto;
+  font-size: 1.1rem !important;
+  color: #64748b;
+  transition: transform 0.2s;
+}
+
+.nav-caret.open {
+  transform: rotate(180deg);
+}
+
+.nav-group-body {
+  display: flex;
+  flex-direction: column;
+}
+
+.nav-subgroup-title {
+  display: flex;
+  align-items: center;
+  width: calc(100% - 1.5rem);
+  margin: 0.5rem 0.75rem 0.25rem 1.25rem;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: #64748b;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  text-align: left;
+}
+
+.nav-subgroup-title:hover {
+  color: #94a3b8;
+}
+
+.nav-item.nav-child {
+  margin-left: 0.9rem;
+  padding-left: 0.9rem;
+}
+
+.sidebar.collapsed .nav-item.nav-child {
+  margin-left: 0.5rem;
+  padding-left: 1rem;
 }
 
 .nav-item {

@@ -274,4 +274,22 @@ The backend supports flexible database configuration:
 - Component-based: Set `DB_NAME`, `DB_USER`, `DB_PASSWORD`, `DB_HOST`, `DB_PORT`
 - Default: Uses `device_inventory_ai_quote_test` database on localhost PostgreSQL
 
-No explicit migration system - tables are created on first run via SQLAlchemy's `create_all()`.
+Alembic migrations are managed under `backend/alembic/versions/` and run automatically on startup.
+
+## Device Database & Pricing Model Architecture Rules
+
+Detailed specification: [.agents/rules/device-pricing-architecture.md](.agents/rules/device-pricing-architecture.md)
+
+1. **Navigation Grouping**:
+   - All device libraries live under the **「设备数据库」** root (`frontend/src/new/views/DeviceDatabaseHub.vue`), reusing `DeviceFilterRail.vue`, `device-detail-drawer.css`, and `SpecDetailDrawer.vue`.
+   - All backend pricing tables live under the **「定价模型」** root in `frontend/src/new/views/AdminDashboard.vue`.
+2. **Standardized Device Detail Drawer (6 Mandatory Sections)**:
+   - **价格构成**: Current standard template price and component breakdown.
+   - **型号配置**: Half-populated (半配) & full-populated (满配) price composition + per-model persistent customization (`<Category>ConfigPanel.vue`).
+   - **报价试算（实际配置）**: Non-persistent exact simulation for actual customer configs (`<Category>QuoteTrial.vue`).
+   - **规格上限**: Price-determining hardware limits extracted from verified specs to cross-check 「型号配置」 accuracy at a glance.
+   - **生命周期** (Release/EOS/EOSL) & **来源** (Official URL/grade/evidence/spec library link).
+   - **Non-empty Section Rule**: Even if fields are currently empty (pending collection), all mandatory sections must still render with `—` placeholders to expose gaps and verify data completeness.
+3. **Spec-First & No Blind Copying**:
+   - Always verify official specs & sources before extracting standard templates.
+   - Reference the host/storage **UX & calculation paradigm**, but extract price factors strictly from each category's own specs—never blindly copy server price factors or break existing storage/server pricing logic.

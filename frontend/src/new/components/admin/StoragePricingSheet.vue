@@ -22,9 +22,22 @@
     <!-- 工具栏 -->
     <div class="toolbar">
       <div class="actions">
-        <el-button type="primary" :loading="loading" @click="load()">刷新</el-button>
-        <el-button type="success" @click="exportWorkbook">导出工作簿</el-button>
-        <el-button v-if="sheetKey === 'boms'" type="warning" @click="openAddBom">新增 BOM 行</el-button>
+        <el-button type="primary" :loading="loading" @click="load()">
+          <span class="material-symbols-outlined btn-ico">refresh</span>刷新
+        </el-button>
+        <el-button type="success" @click="exportWorkbook">
+          <span class="material-symbols-outlined btn-ico">download</span>导出工作簿
+        </el-button>
+        <el-button type="warning" :loading="importing" @click="fileInput?.click()">
+          <span class="material-symbols-outlined btn-ico">upload_file</span>导入工作簿
+        </el-button>
+        <input ref="fileInput" type="file" accept=".xlsx,.xlsm" class="hidden-input" @change="handleImport" />
+        <el-button v-if="sheetKey === 'params'" type="primary" plain @click="openCreateParam">
+          <span class="material-symbols-outlined btn-ico">add</span>新增行
+        </el-button>
+        <el-button v-if="sheetKey === 'boms'" type="warning" @click="openAddBom">
+          <span class="material-symbols-outlined btn-ico">add</span>新增 BOM 行
+        </el-button>
       </div>
       <div class="actions">
         <select v-if="groupOptions.length" v-model="groupFilter" class="filter-select" @change="sheetKey === 'devices' && load(1)">
@@ -45,8 +58,9 @@
 
     <!-- 状态与联动提示 -->
     <div class="status-line">
-      <span>共 <strong>{{ sheetKey === 'devices' ? total : filteredRows.length }}</strong> 行</span>
-      <span class="legend"><i class="dot editable"></i>蓝色底单元格可直接修改并回车保存</span>
+      <span>共 <strong>{{ sheetKey === 'devices' ? total : (sheetKey === 'params' ? filteredRows.filter(r => !r.is_section).length : filteredRows.length) }}</strong> 行</span>
+      <span class="legend"><i class="dot editable"></i>可编辑（直接修改后回车/失焦保存）</span>
+      <span class="legend"><i class="dot computed"></i>公式计算</span>
       <span v-if="lastImpact" class="impact" :class="{ zero: !lastImpact.changed_devices }">
         <span class="material-symbols-outlined">bolt</span>
         上次修改联动 <strong>{{ lastImpact.changed_devices }}</strong> 台存储设备
@@ -60,27 +74,47 @@
       <table v-if="sheetKey === 'params'" class="sheet-table">
         <thead>
           <tr>
-            <th style="width:110px">分组</th>
-            <th style="width:180px">参数名</th>
-            <th style="width:220px">说明</th>
-            <th class="al-right" style="width:140px">数值(元) ✎</th>
-            <th class="al-right computed" style="width:130px">生效值</th>
-            <th>备注 ✎</th>
+            <th style="width:150px">参数名 ✎</th>
+            <th style="width:200px">说明 ✎</th>
+            <th style="width:220px">值 / 公式 ✎</th>
+            <th class="al-right computed" style="width:120px">计算结果</th>
+            <th class="al-right computed" style="width:76px">被引用</th>
+            <th>依据与备注 ✎</th>
+            <th style="width:56px">操作</th>
           </tr>
         </thead>
         <tbody>
-          <tr v-for="r in filteredRows" :key="r.id">
-            <td><span class="tag">{{ r.section }}</span></td>
-            <td class="mono">{{ r.name }}</td>
-            <td>{{ r.label }}</td>
-            <td class="al-right editable">
-              <input class="cell-input num" type="number" :value="r.value" @change="saveParam(r, 'value', Number(($event.target as HTMLInputElement).value))" />
-            </td>
-            <td class="al-right computed mono">{{ fmtMoney(r.computed_value) }}</td>
-            <td class="editable">
-              <input class="cell-input" type="text" :value="r.note || ''" @change="saveParam(r, 'note', ($event.target as HTMLInputElement).value)" />
-            </td>
-          </tr>
+          <template v-for="r in filteredRows" :key="r.id">
+            <tr v-if="r.is_section" class="section-row">
+              <td colspan="7">{{ r.label || r.section }}</td>
+            </tr>
+            <tr v-else>
+              <td class="editable">
+                <input class="cell-input mono" :value="r.name || ''" @change="saveParam(r, { name: ($event.target as HTMLInputElement).value })" />
+              </td>
+              <td class="editable">
+                <input class="cell-input" :value="r.label || ''" @change="saveParam(r, { label: ($event.target as HTMLInputElement).value })" />
+              </td>
+              <td class="editable">
+                <input
+                  class="cell-input mono"
+                  :value="r.formula || (r.value ?? '')"
+                  @change="saveParamValue(r, ($event.target as HTMLInputElement).value)"
+                />
+              </td>
+              <td class="al-right computed mono">
+                <span v-if="r.error" class="err" :title="r.error">错误</span>
+                <span v-else>{{ r.computed != null ? r.computed : (r.computed_value != null ? r.computed_value : '—') }}</span>
+              </td>
+              <td class="al-right computed">{{ r.used_by ?? 0 }}</td>
+              <td class="editable">
+                <input class="cell-input" :value="r.note || ''" @change="saveParam(r, { note: ($event.target as HTMLInputElement).value })" />
+              </td>
+              <td>
+                <button type="button" class="icon-btn danger" title="删除" @click="removeParam(r)">删除</button>
+              </td>
+            </tr>
+          </template>
         </tbody>
       </table>
 
@@ -152,8 +186,14 @@
             <td class="al-right computed">{{ r.device_count }}</td>
             <td class="al-right computed mono">{{ fmtMoney(r.base_price) }}</td>
             <td class="al-right computed mono">{{ fmtMoney(r.generic_price) }}</td>
-            <td class="al-right computed mono strong">{{ fmtMoney(r.standard_price) }}</td>
-            <td class="al-right computed mono">{{ fmtMoney(r.full_price) }}</td>
+            <td class="al-right computed mono strong">
+              <span v-if="r.standard_price == null" class="manual" :title="r.formula_error || r.price_basis">{{ r.price_basis || '需人工定价' }}</span>
+              <span v-else>{{ fmtMoney(r.standard_price) }}</span>
+            </td>
+            <td class="al-right computed mono">
+              <span v-if="r.full_price == null" class="manual">{{ r.price_basis || '需人工定价' }}</span>
+              <span v-else>{{ fmtMoney(r.full_price) }}</span>
+            </td>
           </tr>
         </tbody>
       </table>
@@ -273,8 +313,30 @@
       <el-button size="small" :disabled="page * pageSize >= total" @click="load(page + 1)">下一页</el-button>
     </div>
 
+    <!-- 新增推算规则 -->
+    <el-dialog v-model="createParamOpen" title="新增 · 推算规则" width="480px" class="sto-pricing-dialog" modal-class="sto-pricing-overlay">
+      <div class="form-grid">
+        <label>参数名</label>
+        <input v-model="paramDraft.name" class="cell-input" placeholder="如 P_STO_NEW，字母开头，只含字母数字下划线" />
+        <label>说明</label>
+        <input v-model="paramDraft.label" class="cell-input" />
+        <label>所属分组</label>
+        <input v-model="paramDraft.section" class="cell-input" />
+        <label>值或公式</label>
+        <input v-model="paramDraft.formula" class="cell-input mono" placeholder="如 1.1 或 =P_STO_CACHE32*2" />
+        <label>备注</label>
+        <input v-model="paramDraft.note" class="cell-input" />
+      </div>
+      <template #footer>
+        <div class="dialog-footer">
+          <el-button @click="createParamOpen = false">取消</el-button>
+          <el-button type="primary" @click="submitCreateParam">确定新增</el-button>
+        </div>
+      </template>
+    </el-dialog>
+
     <!-- 新增 BOM 弹窗 -->
-    <el-dialog v-model="addBomOpen" title="新增标准配置 BOM 行" width="460px">
+    <el-dialog v-model="addBomOpen" title="新增标准配置 BOM 行" width="460px" class="sto-pricing-dialog" modal-class="sto-pricing-overlay">
       <div class="form-grid">
         <label>模板 ID</label>
         <select v-model="bomDraft.template_id" class="filter-select">
@@ -302,7 +364,7 @@
 <script setup lang="ts">
 import { ref, computed, onMounted, watch } from 'vue'
 import axios from 'axios'
-import { ElMessage } from 'element-plus'
+import { ElMessage, ElMessageBox } from 'element-plus'
 
 const props = defineProps<{ sheetKey: string }>()
 const API_URL = import.meta.env.VITE_API_BASE_URL || 'http://localhost:5002'
@@ -310,7 +372,7 @@ const API_URL = import.meta.env.VITE_API_BASE_URL || 'http://localhost:5002'
 const CHAIN_STEPS = ['推算规则', '部件库', '标准配置模板', '标准配置BOM', '品牌系数', '存储设备库']
 
 const META_MAP: Record<string, { title: string; icon: string; step: number; intro: string }> = {
-  params: { title: '推算规则', icon: 'functions', step: 0, intro: '存储通用件与核心底座基准单价，修改后自动联动部件库、44 套标准配置模板及 3,412 台有效存储设备参考价。' },
+  params: { title: '推算规则', icon: 'functions', step: 0, intro: '命名参数是整条价格链的源头。数值可直接改，也可输入以 = 开头的公式（支持四则运算、括号、ROUND/MIN/MAX/ABS 与其他参数名）。修改后自动联动部件库、模板与存储设备参考价。' },
   parts: { title: '部件库', icon: 'memory', step: 1, intro: '存储 PN 单价库。勾选「乘品牌系数」的核心底座按厂商梯队调价，硬盘/SSD/缓存/LTO/许可等通用件系数恒为 1.0。' },
   templates: { title: '标准配置模板', icon: 'dashboard_customize', step: 2, intro: '9 大存储报价族 × 44 套标准配置模板，同时展示标准配置锚价（扩展柜按半配）与满配参考锚价。' },
   boms: { title: '标准配置BOM', icon: 'list_alt', step: 3, intro: '每个存储模板的细化部件清单（标准数量 vs 满配数量），修改数量实时重算模板锚价与关联设备价格。' },
@@ -333,6 +395,10 @@ const partOptions = ref<any[]>([])
 
 const addBomOpen = ref(false)
 const bomDraft = ref({ template_id: 'T-HYB-M', pn: 'STO-HDD-SAS24', qty: 1, full_qty: 1 })
+const createParamOpen = ref(false)
+const paramDraft = ref({ name: '', label: '', section: '', formula: '', note: '' })
+const fileInput = ref<HTMLInputElement | null>(null)
+const importing = ref(false)
 
 const groupLabel = computed(() => {
   if (props.sheetKey === 'params') return '分组'
@@ -419,14 +485,74 @@ async function load(targetPage?: number) {
   }
 }
 
-async function saveParam(r: any, field: string, val: any) {
+async function saveParam(r: any, payload: Record<string, any>) {
   try {
-    const res = await axios.put(`${API_URL}/api/storage-pricing/params/${r.id}`, { [field]: val })
-    Object.assign(r, res.data.item)
+    const res = await axios.put(`${API_URL}/api/storage-pricing/params/${r.id}`, payload)
     lastImpact.value = res.data.impact
     ElMessage.success('参数已更新并实时重算')
+    await load()
   } catch (e: any) {
     ElMessage.error(`保存失败: ${e?.response?.data?.detail || e.message}`)
+  }
+}
+
+async function saveParamValue(r: any, raw: string) {
+  const s = raw.trim()
+  if (s.startsWith('=')) {
+    await saveParam(r, { formula: s, value: null })
+    return
+  }
+  if (s === '') {
+    await saveParam(r, { formula: null, value: null })
+    return
+  }
+  const num = Number(s.replace(/,/g, ''))
+  if (Number.isNaN(num)) return ElMessage.warning('请输入有效数字或以 = 开头的公式')
+  await saveParam(r, { formula: null, value: num })
+}
+
+function openCreateParam() {
+  paramDraft.value = { name: '', label: '', section: groupFilter.value || '', formula: '', note: '' }
+  createParamOpen.value = true
+}
+
+async function submitCreateParam() {
+  const d = paramDraft.value
+  if (!d.name.trim()) return ElMessage.warning('请填写参数名')
+  const payload: Record<string, any> = { name: d.name.trim(), label: d.label || null, section: d.section || null, note: d.note || null }
+  const raw = (d.formula || '').trim()
+  if (raw.startsWith('=')) payload.formula = raw
+  else if (raw) {
+    const num = Number(raw.replace(/,/g, ''))
+    if (Number.isNaN(num)) return ElMessage.warning('值或公式：请输入数字，或以 = 开头的公式')
+    payload.value = num
+  }
+  try {
+    const res = await axios.post(`${API_URL}/api/storage-pricing/params`, payload)
+    lastImpact.value = res.data.impact
+    createParamOpen.value = false
+    ElMessage.success('参数已新增')
+    await load()
+  } catch (e: any) {
+    ElMessage.error(`新增失败: ${e?.response?.data?.detail || e.message}`)
+  }
+}
+
+async function removeParam(r: any) {
+  try {
+    await ElMessageBox.confirm(`确定删除「${r.name || r.label}」吗？相关公式与设备价格会立即重算。`, '删除确认', {
+      type: 'warning', confirmButtonText: '删除', cancelButtonText: '取消',
+    })
+  } catch {
+    return
+  }
+  try {
+    const res = await axios.delete(`${API_URL}/api/storage-pricing/params/${r.id}`)
+    lastImpact.value = res.data.impact
+    ElMessage.success('参数已删除')
+    await load()
+  } catch (e: any) {
+    ElMessage.error(`删除失败: ${e?.response?.data?.detail || e.message}`)
   }
 }
 
@@ -529,6 +655,34 @@ function exportWorkbook() {
   window.open(`${API_URL}/api/storage-pricing/export`, '_blank')
 }
 
+async function handleImport(e: Event) {
+  const input = e.target as HTMLInputElement
+  const file = input.files?.[0]
+  input.value = ''
+  if (!file) return
+  try {
+    await ElMessageBox.confirm(
+      '导入会按工作簿更新推算规则与部件库单价/公式，不会清空存储设备库。是否继续？',
+      '导入工作簿',
+      { type: 'warning', confirmButtonText: '导入', cancelButtonText: '取消' },
+    )
+  } catch {
+    return
+  }
+  const form = new FormData()
+  form.append('file', file)
+  importing.value = true
+  try {
+    const res = await axios.post(`${API_URL}/api/storage-pricing/import`, form)
+    ElMessage.success(`导入完成：更新参数 ${res.data.params_updated || 0} 条，新增 ${res.data.params_created || 0} 条`)
+    await load()
+  } catch (err: any) {
+    ElMessage.error(`导入失败: ${err?.response?.data?.detail || err.message}`)
+  } finally {
+    importing.value = false
+  }
+}
+
 watch(() => props.sheetKey, () => {
   keyword.value = ''
   groupFilter.value = ''
@@ -541,54 +695,418 @@ onMounted(() => load())
 </script>
 
 <style scoped>
-.sto-sheet { display: flex; flex-direction: column; gap: 14px; height: 100%; }
-.sheet-intro { display: flex; gap: 14px; align-items: flex-start; padding: 14px 18px; background: #fff; border: 1px solid #e5e7eb; border-radius: 10px; }
-.intro-icon { width: 40px; height: 40px; border-radius: 10px; background: #eff6ff; color: #2563eb; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
-.intro-body { flex: 1; }
-.intro-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
-.intro-head h2 { margin: 0; font-size: 16px; color: #111827; }
-.intro-body p { margin: 6px 0 0; font-size: 13px; color: #6b7280; }
-.chain { display: flex; align-items: center; gap: 4px; font-size: 12px; flex-wrap: wrap; }
-.chain-step { padding: 2px 8px; border-radius: 999px; background: #f3f4f6; color: #6b7280; }
-.chain-step.on { background: #2563eb; color: #fff; font-weight: 600; }
-.chain-step.past { background: #dbeafe; color: #1d4ed8; }
-.chain-arrow { font-size: 15px; color: #9ca3af; }
-.toolbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
-.actions { display: flex; align-items: center; gap: 12px; }
-.filter-select { height: 32px; padding: 0 10px; border: 1px solid #d1d5db; border-radius: 6px; background: #fff; font-size: 13px; color: #111827; }
-.search-box { display: flex; align-items: center; gap: 6px; height: 32px; padding: 0 10px; border: 1px solid #d1d5db; border-radius: 6px; background: #fff; }
-.search-box input { border: none; outline: none; font-size: 13px; width: 200px; }
-.search-box .material-symbols-outlined { font-size: 18px; color: #9ca3af; }
-.status-line { display: flex; align-items: center; gap: 16px; font-size: 12px; color: #4b5563; flex-wrap: wrap; }
-.legend { display: inline-flex; align-items: center; gap: 5px; }
-.dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
-.dot.editable { background: #3b82f6; }
-.impact { display: inline-flex; align-items: center; gap: 4px; padding: 3px 10px; border-radius: 999px; background: #ecfdf5; color: #047857; }
-.impact.zero { background: #f3f4f6; color: #6b7280; }
-.impact .material-symbols-outlined { font-size: 15px; }
-.table-wrap { flex: 1; overflow: auto; background: #fff; border: 1px solid #e5e7eb; border-radius: 10px; }
-.table-wrap.busy { opacity: 0.6; pointer-events: none; }
-.sheet-table { width: 100%; border-collapse: collapse; font-size: 13px; }
-.sheet-table th { position: sticky; top: 0; z-index: 2; background: #f9fafb; color: #374151; font-weight: 600; text-align: left; padding: 10px 10px; border-bottom: 1px solid #e5e7eb; white-space: nowrap; }
-.sheet-table td { padding: 7px 10px; border-bottom: 1px solid #f3f4f6; color: #1f2937; vertical-align: middle; }
-.sheet-table th.computed, .sheet-table td.computed { background: #f8fafc; }
-.sheet-table td.editable { background: #f0f7ff; }
+.sto-sheet {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  height: 100%;
+  min-height: 0;
+  color: #e2e8f0;
+  letter-spacing: 0.01em;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.sheet-intro {
+  display: flex;
+  gap: 14px;
+  padding: 14px 16px;
+  border-radius: 10px;
+  background: linear-gradient(120deg, rgba(19, 91, 236, 0.14), rgba(30, 41, 59, 0.6) 55%);
+  border: 1px solid #334155;
+}
+
+.intro-icon {
+  flex: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(19, 91, 236, 0.22);
+  color: #93b4ff;
+}
+
+.intro-body { min-width: 0; flex: 1; }
+
+.intro-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.intro-head h2 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #f1f5f9;
+  letter-spacing: 0.04em;
+}
+
+.intro-body p {
+  margin: 6px 0 0;
+  font-size: 0.82rem;
+  line-height: 1.7;
+  color: #94a3b8;
+  max-width: 980px;
+}
+
+.chain { display: flex; align-items: center; gap: 2px; flex-wrap: wrap; }
+
+.chain-step {
+  font-size: 0.72rem;
+  padding: 2px 9px;
+  border-radius: 999px;
+  color: #64748b;
+  border: 1px solid transparent;
+  white-space: nowrap;
+}
+
+.chain-step.past { color: #94a3b8; }
+.chain-step.on { color: #dbe6ff; background: rgba(19, 91, 236, 0.28); border-color: rgba(19, 91, 236, 0.55); }
+.chain-arrow { font-size: 0.95rem; color: #475569; }
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn-ico { font-size: 1.05rem; margin-right: 4px; }
+.hidden-input { display: none; }
+
+.toolbar :deep(.el-button.is-plain.el-button--primary) {
+  background: transparent;
+  color: #93b4ff;
+  border-color: rgba(19, 91, 236, 0.6);
+}
+
+.filter-select {
+  background: #1e293b;
+  border: 1px solid #334155;
+  color: #e2e8f0;
+  border-radius: 6px;
+  padding: 7px 10px;
+  font-size: 0.85rem;
+  max-width: 280px;
+  font-family: inherit;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 6px;
+  padding: 6px 10px;
+}
+
+.search-box .material-symbols-outlined { font-size: 1.1rem; color: #64748b; }
+
+.search-box input {
+  background: transparent;
+  border: none;
+  color: #e2e8f0;
+  font-size: 0.85rem;
+  width: 220px;
+  outline: none;
+  font-family: inherit;
+}
+
+.search-box input::placeholder { color: #64748b; }
+
+.status-line {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  font-size: 0.78rem;
+  color: #94a3b8;
+  flex-wrap: wrap;
+}
+
+.status-line strong { color: #f1f5f9; font-variant-numeric: tabular-nums; }
+.legend { display: inline-flex; align-items: center; gap: 6px; }
+.dot { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
+.dot.editable { background: #1e293b; border: 1px dashed #64748b; }
+.dot.computed { background: rgba(16, 185, 129, 0.18); border: 1px solid rgba(16, 185, 129, 0.5); }
+
+.impact {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: #fbbf24;
+  margin-left: auto;
+}
+
+.impact.zero { color: #94a3b8; }
+.impact .material-symbols-outlined { font-size: 1rem; }
+
+.table-wrap {
+  flex: 1;
+  min-height: 320px;
+  overflow: auto;
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  transition: opacity 0.15s;
+}
+
+.table-wrap.busy { opacity: 0.6; }
+
+.sheet-table {
+  width: max-content;
+  min-width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.sheet-table th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: #0f172a;
+  padding: 10px 12px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: #94a3b8;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+  border-bottom: 1px solid #334155;
+  text-align: left;
+}
+
+.sheet-table th.computed { color: #6ee7b7; }
+
+.sheet-table td {
+  padding: 8px 12px;
+  font-size: 0.83rem;
+  line-height: 1.5;
+  border-bottom: 1px solid rgba(51, 65, 85, 0.75);
+  vertical-align: middle;
+  background: #1e293b;
+  color: #e2e8f0;
+}
+
+.sheet-table strong { color: #f1f5f9; font-weight: 600; }
+
 .al-right { text-align: right !important; }
-.mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
-.strong { font-weight: 600; color: #1d4ed8; }
-.muted { color: #6b7280; font-size: 12px; }
-.tag { display: inline-block; padding: 2px 8px; border-radius: 6px; background: #eef2ff; color: #3730a3; font-size: 12px; }
-.nature-tag { display: inline-block; padding: 2px 7px; border-radius: 6px; font-size: 11px; }
-.nature-tag.ok { background: #ecfdf5; color: #047857; }
-.nature-tag.warn { background: #fef3c7; color: #b45309; }
-.badge-base { display: inline-block; margin-left: 6px; padding: 1px 6px; border-radius: 4px; background: #dbeafe; color: #1e40af; font-size: 11px; }
-.cell-input { width: 100%; padding: 4px 6px; border: 1px solid transparent; border-radius: 4px; background: transparent; font-size: 13px; color: #111827; box-sizing: border-box; }
-.cell-input:focus { border-color: #3b82f6; background: #fff; outline: none; }
-.cell-input.num { text-align: right; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
-.cell-select { width: 100%; padding: 4px 6px; border: 1px solid #bfdbfe; border-radius: 4px; background: #fff; font-size: 12px; color: #111827; }
-.ratio-ok { color: #059669; font-weight: 600; }
-.ratio-warn { color: #dc2626; font-weight: 600; }
-.pager { display: flex; justify-content: flex-end; align-items: center; gap: 12px; font-size: 13px; color: #4b5563; }
-.form-grid { display: grid; grid-template-columns: 90px 1fr; gap: 12px; align-items: center; }
-.dialog-footer { display: flex; justify-content: flex-end; gap: 12px; }
+
+.sheet-table tbody tr:hover td { background: #233149; }
+.sheet-table td.computed { background: rgba(16, 185, 129, 0.06); }
+.sheet-table tbody tr:hover td.computed { background: rgba(16, 185, 129, 0.11); }
+.sheet-table td.editable { cursor: text; }
+.sheet-table td.editable:hover { box-shadow: inset 0 0 0 1px rgba(100, 116, 139, 0.7); }
+
+.section-row td {
+  background: #172033 !important;
+  color: #93b4ff;
+  font-weight: 600;
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+  padding: 9px 12px;
+}
+
+.mono {
+  font-family: "JetBrains Mono", "SFMono-Regular", Menlo, monospace;
+  font-size: 0.78rem;
+}
+
+.err { color: #f87171; display: inline-flex; align-items: center; gap: 2px; cursor: help; font-weight: 600; }
+.manual { color: #fbbf24; font-weight: 600; }
+.muted { color: #94a3b8; font-size: 0.78rem; }
+.strong { font-weight: 600; color: #dbe6ff; }
+
+.icon-btn {
+  background: transparent;
+  border: none;
+  color: #64748b;
+  padding: 3px;
+  border-radius: 4px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.78rem;
+  font-family: inherit;
+}
+
+.icon-btn.danger:hover { color: #ef4444; background: rgba(239, 68, 68, 0.12); }
+
+.sheet-table :deep(.el-button.is-link.el-button--danger) {
+  color: #f87171;
+}
+
+.tag {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: rgba(19, 91, 236, 0.18);
+  color: #93b4ff;
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+.nature-tag {
+  display: inline-block;
+  padding: 2px 7px;
+  border-radius: 6px;
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+.nature-tag.ok { background: rgba(16, 185, 129, 0.16); color: #6ee7b7; }
+.nature-tag.warn { background: rgba(251, 191, 36, 0.16); color: #fbbf24; }
+
+.badge-base {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: rgba(19, 91, 236, 0.22);
+  color: #93b4ff;
+  font-size: 0.72rem;
+}
+
+.cell-input {
+  width: 100%;
+  padding: 4px 6px;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  background: transparent;
+  font-size: 0.83rem;
+  color: #f8fafc;
+  font-family: inherit;
+  box-sizing: border-box;
+  outline: none;
+}
+
+.cell-input::placeholder { color: #64748b; }
+.cell-input:focus { border-color: #135bec; background: #0f172a; }
+.cell-input.mono { font-family: "JetBrains Mono", "SFMono-Regular", Menlo, monospace; font-size: 0.78rem; }
+.cell-input.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  font-family: "JetBrains Mono", "SFMono-Regular", Menlo, monospace;
+  font-size: 0.78rem;
+}
+
+.cell-select {
+  width: 100%;
+  padding: 4px 6px;
+  border: 1px solid #334155;
+  border-radius: 4px;
+  background: #0f172a;
+  font-size: 0.82rem;
+  color: #e2e8f0;
+  font-family: inherit;
+  outline: none;
+}
+
+.cell-select:focus { border-color: #135bec; }
+
+.ratio-ok { color: #34d399; font-weight: 600; }
+.ratio-warn { color: #f87171; font-weight: 600; }
+
+.pager {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  color: #94a3b8;
+  font-size: 0.85rem;
+}
+
+.pager :deep(.el-button), .dialog-footer :deep(.el-button:not(.el-button--primary)) {
+  background: #334155;
+  border-color: #334155;
+  color: #e2e8f0;
+}
+
+.pager :deep(.el-button.is-disabled) {
+  background: #1e293b;
+  color: #475569;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 90px 1fr;
+  gap: 12px;
+  align-items: center;
+  font-size: 0.82rem;
+  color: #94a3b8;
+}
+
+.form-grid .cell-input,
+.form-grid .filter-select {
+  background: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 6px;
+  color: #e2e8f0;
+  padding: 8px 10px;
+  font-size: 0.85rem;
+  max-width: none;
+}
+
+.form-grid .cell-input:focus,
+.form-grid .filter-select:focus { border-color: #135bec; }
+
+.dialog-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+</style>
+
+<style>
+/* el-dialog 默认挂到 body，需非 scoped 才能罩住弹窗铬，类名限定在存储定价模型 */
+.sto-pricing-overlay {
+  background: rgba(0, 0, 0, 0.65) !important;
+}
+
+.sto-pricing-dialog {
+  background: #1e293b !important;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+}
+
+.sto-pricing-dialog .el-dialog__header {
+  padding: 14px 20px;
+  margin-right: 0;
+  border-bottom: 1px solid #334155;
+}
+
+.sto-pricing-dialog .el-dialog__title {
+  font-size: 1rem;
+  color: #f1f5f9;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+.sto-pricing-dialog .el-dialog__headerbtn .el-dialog__close {
+  color: #94a3b8;
+}
+
+.sto-pricing-dialog .el-dialog__headerbtn:hover .el-dialog__close {
+  color: #f1f5f9;
+}
+
+.sto-pricing-dialog .el-dialog__body {
+  padding: 18px 20px;
+  color: #e2e8f0;
+}
+
+.sto-pricing-dialog .el-dialog__footer {
+  padding: 12px 20px;
+  border-top: 1px solid #334155;
+}
 </style>

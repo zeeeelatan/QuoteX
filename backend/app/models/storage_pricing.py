@@ -16,8 +16,9 @@ class StoragePricingParam(Base):
 
     id = Column(Integer, primary_key=True, index=True)
     sort_order = Column(Integer, nullable=False, default=0, index=True)
+    is_section = Column(Boolean, nullable=False, default=False)
     section = Column(String(128))
-    name = Column(String(64), unique=True, nullable=False, index=True)
+    name = Column(String(64), unique=True, index=True)
     label = Column(String(255))
     value = Column(Float)
     formula = Column(Text)

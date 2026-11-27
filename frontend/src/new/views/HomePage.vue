@@ -43,6 +43,51 @@
             <span class="material-symbols-outlined">inventory_2</span>
             <span class="item-text">产品数据库</span>
           </a>
+          <div class="menu-group">
+            <a
+              href="#"
+              class="menu-item"
+              :class="{ 'nav-active': currentView === 'device-database' }"
+              @click.prevent="onDeviceDatabaseRootClick"
+            >
+              <span class="material-symbols-outlined">database</span>
+              <span class="item-text">设备数据库</span>
+              <span class="material-symbols-outlined menu-caret" :class="{ open: deviceDatabaseNavOpen }">expand_more</span>
+            </a>
+            <div v-show="deviceDatabaseNavOpen" class="menu-subitems">
+              <a
+                href="#"
+                class="menu-item menu-subitem"
+                :class="{ 'nav-active': currentView === 'server-devices' }"
+                @click.prevent="openDeviceLibrary('server-devices')"
+              >
+                <span class="material-symbols-outlined">dns</span>
+                <span class="item-text">主机设备库</span>
+              </a>
+              <a
+                href="#"
+                class="menu-item menu-subitem"
+                :class="{ 'nav-active': currentView === 'storage-devices' }"
+                @click.prevent="openDeviceLibrary('storage-devices')"
+              >
+                <span class="material-symbols-outlined">storage</span>
+                <span class="item-text">存储设备库</span>
+              </a>
+              <a
+                href="#"
+                class="menu-item menu-subitem"
+                :class="{ 'nav-active': currentView === 'other-devices' }"
+                @click.prevent="openDeviceLibrary('other-devices')"
+              >
+                <span class="material-symbols-outlined">devices_other</span>
+                <span class="item-text">其它设备库</span>
+              </a>
+            </div>
+          </div>
+          <a href="#" class="menu-item" @click.prevent="openSpecLibrary(null)" :class="{ 'nav-active': currentView === 'device-specs' }">
+            <span class="material-symbols-outlined">developer_board</span>
+            <span class="item-text">设备规格库</span>
+          </a>
           <a href="#" class="menu-item" @click.prevent="currentView = 'quote-history'" :class="{ 'nav-active': currentView === 'quote-history' }">
             <span class="material-symbols-outlined">history</span>
             <span class="item-text">历史记录</span>
@@ -62,6 +107,10 @@
           <a href="#" class="menu-item" @click.prevent="currentView = 'lenovo-quote-model'" :class="{ 'nav-active': currentView === 'lenovo-quote-model' }">
             <span class="material-symbols-outlined">corporate_fare</span>
             <span class="item-text">联想框架报价模型</span>
+          </a>
+          <a href="#" class="menu-item" @click.prevent="currentView = 'xfusion-quote-model'" :class="{ 'nav-active': currentView === 'xfusion-quote-model' }">
+            <span class="material-symbols-outlined">engineering</span>
+            <span class="item-text">工程服务报价模型</span>
           </a>
         </div>
       </div>
@@ -149,9 +198,15 @@
         </div>
       </header>
 
-      <div class="content-area" :class="{ 'embedded-view': currentView === 'product-database' || currentView === 'quote-history' || currentView === 'onsite-calculator' || currentView === 'relocation-calculator' || currentView === 'lenovo-quote-model', 'draft-view': currentView === 'draft-box', 'chat-active': currentView === 'home' && chatMode }">
+      <div class="content-area" :class="{ 'embedded-view': currentView === 'product-database' || currentView === 'device-database' || currentView === 'server-devices' || currentView === 'storage-devices' || currentView === 'other-devices' || currentView === 'device-specs' || currentView === 'quote-history' || currentView === 'onsite-calculator' || currentView === 'relocation-calculator' || currentView === 'lenovo-quote-model' || currentView === 'xfusion-quote-model', 'draft-view': currentView === 'draft-box', 'chat-active': currentView === 'home' && chatMode }">
         <!-- Product Database View -->
         <ProductDatabase v-if="currentView === 'product-database'" @go-home="currentView = 'home'" />
+
+        <DeviceDatabaseHub v-if="currentView === 'device-database'" @open="openDeviceLibrary" />
+        <ServerDeviceLibrary v-if="currentView === 'server-devices'" @open-spec="openSpecLibrary" />
+        <StorageDeviceLibrary v-if="currentView === 'storage-devices'" />
+        <OtherDeviceLibrary v-if="currentView === 'other-devices'" />
+        <SpecLibrary v-if="currentView === 'device-specs'" :focus-spec-id="focusSpecId" />
 
         <!-- Quote History View -->
         <QuoteHistory v-if="currentView === 'quote-history'" @go-home="currentView = 'home'" />
@@ -169,6 +224,9 @@
 
         <!-- 联想框架报价模型 -->
         <LenovoQuoteModel v-if="currentView === 'lenovo-quote-model'" />
+
+        <!-- 工程服务报价模型 -->
+        <XfusionAspQuoteModel v-if="currentView === 'xfusion-quote-model'" />
 
         <!-- Home Content -->
         <div v-if="currentView === 'home'" class="home-content">
@@ -528,11 +586,17 @@ import { ElMessage } from 'element-plus'
 import { isLoggedInRef, openLoginModal, openRegisterModal, clearAuth, userProfileRef, loadUserProfile, refreshUserProfile } from '../stores/authStore'
 import { openSystemSettings, openPersonalSettings, currentSettingsDialog } from '../stores/settingsDialogStore'
 import ProductDatabase from './ProductDatabase.vue'
+import SpecLibrary from './SpecLibrary.vue'
+import DeviceDatabaseHub from './DeviceDatabaseHub.vue'
+import ServerDeviceLibrary from './ServerDeviceLibrary.vue'
+import StorageDeviceLibrary from './StorageDeviceLibrary.vue'
+import OtherDeviceLibrary from './OtherDeviceLibrary.vue'
 import QuoteHistory from './QuoteHistory.vue'
 import DraftBox from '../components/DraftBox.vue'
 import OnsiteServiceCalculator from '../components/pricing/OnsiteServiceCalculator.vue'
 import RelocationServiceCalculator from '../components/pricing/RelocationServiceCalculator.vue'
 import LenovoQuoteModel from '../components/pricing/LenovoQuoteModel.vue'
+import XfusionAspQuoteModel from '../components/pricing/XfusionAspQuoteModel.vue'
 
 const API_URL = import.meta.env.VITE_API_BASE_URL || 'http://localhost:5002'
 const API_BASE = API_URL.replace(/\/$/, '')
@@ -1038,7 +1102,41 @@ async function handleGenerate() {
 
 const router = useRouter()
 const route = useRoute()
-const currentView = ref<'home' | 'product-database' | 'quote-history' | 'draft-box' | 'onsite-calculator' | 'relocation-calculator'>('home')
+const currentView = ref<'home' | 'product-database' | 'device-database' | 'server-devices' | 'storage-devices' | 'other-devices' | 'device-specs' | 'quote-history' | 'draft-box' | 'onsite-calculator' | 'relocation-calculator' | 'lenovo-quote-model' | 'xfusion-quote-model'>('home')
+const focusSpecId = ref<number | null>(null)
+
+function openSpecLibrary(specId: number | null) {
+  focusSpecId.value = specId
+  currentView.value = 'device-specs'
+}
+
+const deviceDatabaseNavOpen = ref(true)
+
+function openDeviceLibrary(view: 'server-devices' | 'storage-devices' | 'other-devices') {
+  deviceDatabaseNavOpen.value = true
+  currentView.value = view
+}
+
+function onDeviceDatabaseRootClick() {
+  if (currentView.value !== 'device-database') {
+    deviceDatabaseNavOpen.value = true
+    currentView.value = 'device-database'
+    return
+  }
+  deviceDatabaseNavOpen.value = !deviceDatabaseNavOpen.value
+}
+
+const VIEW_DOCUMENT_TITLES: Record<string, string> = {
+  'device-database': '设备数据库',
+  'server-devices': '主机设备库',
+  'storage-devices': '存储设备库',
+  'other-devices': '其它设备库',
+}
+
+watch(currentView, (view) => {
+  const pageTitle = VIEW_DOCUMENT_TITLES[view]
+  document.title = pageTitle ? `${pageTitle} · AI智能报价系统` : 'AI智能报价系统'
+}, { immediate: true })
 
 // 从路由 query 打开设置弹窗
 function applyRouteView() {
@@ -1047,6 +1145,16 @@ function applyRouteView() {
     openPersonalSettings()
   } else if (view === 'system-settings') {
     openSystemSettings()
+  } else if (view === 'device-database') {
+    deviceDatabaseNavOpen.value = true
+    currentView.value = 'device-database'
+  } else if (view === 'server-devices' || view === 'host-devices' || view === '主机设备库' || view === '设备数据库') {
+    // 旧「设备数据库」入口与深链都落到主机设备库
+    openDeviceLibrary('server-devices')
+  } else if (view === 'storage-devices' || view === '存储设备库') {
+    openDeviceLibrary('storage-devices')
+  } else if (view === 'other-devices' || view === '其它设备库' || view === '其他设备库') {
+    openDeviceLibrary('other-devices')
   }
 }
 
@@ -1272,6 +1380,34 @@ onUnmounted(() => {
 
 .menu-item .material-symbols-outlined {
   font-size: 1.25rem;
+}
+
+.menu-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.menu-item .menu-caret {
+  margin-left: auto;
+  font-size: 1.1rem;
+  color: #64748b;
+  transition: transform 0.2s;
+}
+
+.menu-item .menu-caret.open {
+  transform: rotate(180deg);
+}
+
+.menu-subitems {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding-left: 0.75rem;
+}
+
+.menu-subitem {
+  padding-left: 0.85rem;
 }
 
 .item-text {
@@ -3211,6 +3347,10 @@ onUnmounted(() => {
 }
 
 .content-area.embedded-view > :deep(.product-database),
+.content-area.embedded-view > :deep(.spec-library),
+.content-area.embedded-view > :deep(.device-database-hub),
+.content-area.embedded-view > :deep(.server-device-library),
+.content-area.embedded-view > :deep(.storage-device-library),
 .content-area.embedded-view > :deep(.quote-history-page),
 .content-area.embedded-view > :deep(.onsite-calculator-page),
 .content-area.embedded-view > :deep(.relocation-calculator-page) {

@@ -9,7 +9,7 @@
             <span class="material-symbols-outlined">history</span>
             历史记录 #{{ historyData?.id }}
           </div>
-          <h1 class="viewer-title">{{ isOnsiteQuote ? '驻场服务报价回溯' : '报价流程回溯' }}</h1>
+          <h1 class="viewer-title">{{ isXfusionQuote ? '工程服务报价回溯' : isOnsiteQuote ? '驻场服务报价回溯' : '报价流程回溯' }}</h1>
           <p class="viewer-subtitle">
             {{ getQuoteTypeLabel(historyQuoteType) }} · {{ historyData?.file_name }} · {{ formatDateTime(historyData?.created_at) }}
           </p>
@@ -48,7 +48,58 @@
       <!-- 内容区域 -->
       <main class="viewer-content">
         <!-- 驻场测算明细 -->
-        <div v-if="currentStep === 'detail'" class="step-content">
+        <div v-if="currentStep === 'detail' && isXfusionQuote" class="step-content">
+          <div class="content-header">
+            <div class="content-title-area">
+              <span class="material-symbols-outlined content-icon">request_quote</span>
+              <div>
+                <h2 class="content-title">报价明细</h2>
+                <p class="content-desc">{{ quoteMetadata?.project_name || '工程服务报价' }} · 下游含税 = 未税 × 1.06</p>
+              </div>
+            </div>
+            <div class="content-stats">
+              <div class="stat-item">
+                <span class="stat-label">条目</span>
+                <span class="stat-value">{{ xfusionLineItems.length }} 条</span>
+              </div>
+              <div class="stat-item highlight">
+                <span class="stat-label">含税合计</span>
+                <span class="stat-value amount">{{ formatPrice(historyData?.total_amount) }}</span>
+              </div>
+            </div>
+          </div>
+          <div class="table-section">
+            <div class="table-wrapper">
+              <table class="data-table readonly">
+                <thead>
+                  <tr>
+                    <th>服务大类</th>
+                    <th>条目</th>
+                    <th>量纲</th>
+                    <th>数量</th>
+                    <th>未税单价</th>
+                    <th>含税小计</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr v-for="(item, idx) in xfusionLineItems" :key="idx">
+                    <td>{{ item.section || '-' }}</td>
+                    <td>{{ item.item_name || item.model || '-' }}</td>
+                    <td>{{ item.unit || '-' }}</td>
+                    <td>{{ item.quantity }}</td>
+                    <td class="price-cell">{{ item.priced === false ? '未定价' : formatPrice(item.unit_untaxed) }}</td>
+                    <td class="price-cell final-price">{{ item.priced === false ? '未定价' : formatPrice(item.line_taxed) }}</td>
+                  </tr>
+                  <tr v-if="!xfusionLineItems.length">
+                    <td colspan="6" class="no-data-cell">暂无报价明细</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div v-if="currentStep === 'detail' && isOnsiteQuote" class="step-content">
           <div class="content-header">
             <div class="content-title-area">
               <span class="material-symbols-outlined content-icon">calculate</span>
@@ -515,7 +566,7 @@
 import { ref, computed, watch } from 'vue'
 import * as XLSX from 'xlsx'
 import { saveAs } from 'file-saver'
-import { getQuoteTypeLabel, QUOTE_TYPE_ONSITE } from '../utils/quoteTypes'
+import { getQuoteTypeLabel, QUOTE_TYPE_ONSITE, QUOTE_TYPE_XFUSION } from '../utils/quoteTypes'
 
 interface Props {
   historyData: any
@@ -532,9 +583,15 @@ const historyQuoteType = computed(() =>
   || 'maintenance'
 )
 const isOnsiteQuote = computed(() => historyQuoteType.value === QUOTE_TYPE_ONSITE)
+const isXfusionQuote = computed(() => historyQuoteType.value === QUOTE_TYPE_XFUSION)
 
 // 步骤定义
 const steps = computed(() => {
+  if (isXfusionQuote.value) {
+    return [
+      { key: 'detail', label: '报价明细' }
+    ]
+  }
   if (isOnsiteQuote.value) {
     return [
       { key: 'detail', label: '测算明细' },
@@ -549,10 +606,10 @@ const steps = computed(() => {
   ]
 })
 
-const currentStep = ref(isOnsiteQuote.value ? 'detail' : 'import')
+const currentStep = ref('import')
 
-watch(isOnsiteQuote, (onsite) => {
-  currentStep.value = onsite ? 'detail' : 'import'
+watch([isOnsiteQuote, isXfusionQuote], () => {
+  currentStep.value = (isOnsiteQuote.value || isXfusionQuote.value) ? 'detail' : 'import'
 }, { immediate: true })
 const quoteView = ref('original')
 const quotationDocRef = ref<HTMLElement | null>(null)  // 报价单预览区域引用
@@ -598,8 +655,15 @@ const adjustData = computed(() => props.historyData?.price_adjust_data)
 const quoteData = computed(() => props.historyData?.quote_data)
 const quoteMetadata = computed(() => props.historyData?.quote_metadata)
 const onsiteLineItems = computed(() => {
+  if (isXfusionQuote.value) return []
   if (quoteData.value?.lineItems?.length) return quoteData.value.lineItems
   if (quoteMetadata.value?.table_data?.length) return quoteMetadata.value.table_data
+  return []
+})
+const xfusionLineItems = computed(() => {
+  if (!isXfusionQuote.value) return []
+  if (quoteMetadata.value?.table_data?.length) return quoteMetadata.value.table_data
+  if (quoteData.value?.lines?.length) return quoteData.value.lines
   return []
 })
 
@@ -783,7 +847,7 @@ function getStepDataCount(key: string): number {
     case 'import': return importConvertedData.value?.length || 0
     case 'match': return matchData.value?.length || 0
     case 'adjust': return adjustData.value?.length || 0
-    case 'detail': return onsiteLineItems.value.length
+    case 'detail': return isXfusionQuote.value ? xfusionLineItems.value.length : onsiteLineItems.value.length
     case 'quote': return quoteMetadata.value?.table_data?.length
       || quoteData.value?.lineItems?.length
       || (quoteData.value?.original?.length || 0) + (quoteData.value?.converted?.length || 0)

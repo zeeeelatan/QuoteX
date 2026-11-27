@@ -33,7 +33,7 @@ def get_quote_history(
     skip: int = Query(0, ge=0, description="跳过记录数"),
     limit: int = Query(50, ge=1, le=200, description="返回记录数"),
     status: Optional[str] = Query(None, description="状态筛选: completed, processing, failed, draft"),
-    quote_type: Optional[str] = Query(None, description="报价类型: maintenance, onsite, relocation, lenovo"),
+    quote_type: Optional[str] = Query(None, description="报价类型: maintenance, onsite, relocation, lenovo, xfusion_asp"),
     search: Optional[str] = Query(None, description="搜索关键词: 文件名或用户名"),
     user_id: Optional[int] = Depends(get_current_user_id),
     db: Session = Depends(get_db),

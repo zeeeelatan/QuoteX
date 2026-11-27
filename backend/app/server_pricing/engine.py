@@ -6,15 +6,29 @@
 """
 from __future__ import annotations
 
-import ast
 import math
-import operator
 from dataclasses import dataclass, field
 from datetime import date
-from decimal import Decimal, ROUND_HALF_UP
 from types import SimpleNamespace
 from typing import Any, Dict, Iterable, List, Optional, Tuple
 
+from app.pricing_formula import (
+    MANUAL_PRICING,
+    PARAM_DEFAULTS,
+    PRICE_NATURE_CONV,
+    FormulaError,
+    _num,
+    _num_or_none,
+    conversion_factor,
+    eval_cell,
+    evaluate,
+    excel_round,
+    formula_names,
+    normalize_formula,
+    parse_formula,
+    resolve_named,
+    validate_formula as validate_named_formula,
+)
 from app.server_pricing.chassis import full_box_spec
 
 # 国产 CPU 代际：锚价已含品牌差异，品牌系数固定为 1
@@ -49,12 +63,6 @@ GEN_UNVERIFIED = "未核实"
 # 内存槽数超过 路数 × 32 + 8 视为规格可疑，只提示不改计价
 SLOTS_PER_SOCKET_MAX = 32
 
-# 推算规则缺少这些参数时的默认值：修正价/原价 超出 DEV_LOW–DEV_HIGH 提示「偏差较大」；CALIBRATED 为校准是否达标
-PARAM_DEFAULTS = {"DEV_HIGH": 2.0, "DEV_LOW": 0.5, "CALIBRATED": 0.0}
-
-# 报价性质 → 换算为含税成交价的参数（D-041）；不在表中的性质不换算
-PRICE_NATURE_CONV = {"公布价": "CONV_PUBLIC", "渠道价": "CONV_CHANNEL", "目录价": "CONV_LIST"}
-
 # 高配暂无专属 CPU 选择规则时沿用标准档（D-034、D-042）
 TIER_FALLBACK = {"高配": "标准"}
 
@@ -65,8 +73,6 @@ NO_CPU_KEY = "0S|通用|通用"
 NO_CPU_CLASSES = {"刀片机箱", "多节点机箱", "存储扩展柜", "其他机箱", "小型机", "小型机管理控制台（HMC）"} | LARGE_SYSTEM_CLASSES
 # 模板底座参数尚无价格样本、待采集校准：计价但给出警告（可信等级 D）
 PROVISIONAL_EVIDENCE = "推算待校准"
-
-MANUAL_PRICING = "需人工定价"
 
 # BOM 数量规则：按设备自身规格计量（内存槽数、最大硬盘位）；规则为空的行按 BOM 数量固定计
 QTY_RULE_MEM = "内存半槽"      # 内存条数 = 内存槽数 ÷ 2（向上取整）
@@ -92,129 +98,6 @@ def config_type_id(template_id: Optional[str], generation: Optional[str], tier: 
     body = tid[2:] if tid.startswith("T-") else tid
     tier = (tier or "").strip()
     return f"CFG-{body}-{(generation or '').strip() or '无代际'}-{TIER_CODE.get(tier, tier or '无档次')}"
-
-
-class FormulaError(ValueError):
-    pass
-
-
-def excel_round(value: float, digits: int = 0) -> float:
-    """Excel ROUND：四舍五入远离零。
-
-    二进制浮点会把恰好的 n.5 算成 n.49999999999，先补 1e-9 再取整，与工作簿一致。
-    """
-    quant = Decimal(1).scaleb(-int(digits))
-    adjusted = Decimal(str(value))
-    adjusted += Decimal("1e-9") if adjusted >= 0 else Decimal("-1e-9")
-    return float(adjusted.quantize(quant, rounding=ROUND_HALF_UP))
-
-
-def _round(value, digits=0):
-    return excel_round(value, digits)
-
-
-_FUNCS = {
-    "ROUND": _round,
-    "MIN": min,
-    "MAX": max,
-    "ABS": abs,
-}
-
-_BINOPS = {
-    ast.Add: operator.add,
-    ast.Sub: operator.sub,
-    ast.Mult: operator.mul,
-    ast.Div: operator.truediv,
-    ast.Pow: operator.pow,
-}
-
-
-def normalize_formula(text: Optional[str]) -> Optional[str]:
-    if text is None:
-        return None
-    s = str(text).strip()
-    if s.startswith("="):
-        s = s[1:].strip()
-    return s or None
-
-
-def parse_formula(text: str) -> ast.Expression:
-    expr = normalize_formula(text)
-    if not expr:
-        raise FormulaError("公式为空")
-    try:
-        tree = ast.parse(expr.replace("^", "**"), mode="eval")
-    except SyntaxError as exc:
-        raise FormulaError(f"公式语法错误：{exc.msg}") from exc
-    for node in ast.walk(tree):
-        if isinstance(node, (ast.Expression, ast.BinOp, ast.UnaryOp, ast.Constant,
-                             ast.Name, ast.Load, ast.Call, ast.USub, ast.UAdd)):
-            continue
-        if type(node) in _BINOPS:
-            continue
-        raise FormulaError(f"公式包含不支持的写法：{type(node).__name__}")
-    return tree
-
-
-def formula_names(text: Optional[str]) -> List[str]:
-    """公式里引用的命名参数（不含函数名）。"""
-    if not normalize_formula(text):
-        return []
-    tree = parse_formula(text)
-    funcs = {id(n.func) for n in ast.walk(tree) if isinstance(n, ast.Call)}
-    names = []
-    for node in ast.walk(tree):
-        if isinstance(node, ast.Name) and id(node) not in funcs:
-            up = node.id.upper()
-            if up not in names:
-                names.append(up)
-    return names
-
-
-def _num(v) -> float:
-    # Excel 中空单元格参与运算按 0 处理
-    return 0.0 if v is None else float(v)
-
-
-def _num_or_none(v) -> Optional[float]:
-    try:
-        return None if v is None or v == "" else float(v)
-    except (TypeError, ValueError):
-        return None
-
-
-def evaluate(text: str, resolve) -> float:
-    tree = parse_formula(text)
-
-    def ev(node):
-        if isinstance(node, ast.Expression):
-            return ev(node.body)
-        if isinstance(node, ast.Constant):
-            if isinstance(node.value, (int, float)) and not isinstance(node.value, bool):
-                return float(node.value)
-            raise FormulaError("公式只能包含数字")
-        if isinstance(node, ast.Name):
-            return _num(resolve(node.id.upper()))
-        if isinstance(node, ast.UnaryOp):
-            v = ev(node.operand)
-            return -v if isinstance(node.op, ast.USub) else v
-        if isinstance(node, ast.BinOp):
-            left, right = ev(node.left), ev(node.right)
-            if isinstance(node.op, ast.Div) and right == 0:
-                raise FormulaError("除数为 0")
-            return _BINOPS[type(node.op)](left, right)
-        if isinstance(node, ast.Call):
-            if not isinstance(node.func, ast.Name) or node.func.id.upper() not in _FUNCS:
-                raise FormulaError("只支持 ROUND / MIN / MAX / ABS 函数")
-            args = [ev(a) for a in node.args]
-            return float(_FUNCS[node.func.id.upper()](*args))
-        raise FormulaError("无法计算的公式")
-
-    return ev(tree)
-
-
-def _is_blank(v) -> bool:
-    return v is None or (isinstance(v, str) and v.strip() == "")
 
 
 @dataclass
@@ -292,34 +175,14 @@ class PricingContext:
         return sorted(self._symbols)
 
     def symbol(self, name: str) -> Optional[float]:
-        name = name.upper()
-        if name in self._sym_cache:
-            return self._sym_cache[name]
-        if name in self._sym_err:
-            raise FormulaError(self._sym_err[name])
-        if name not in self._symbols:
-            raise FormulaError(f"未知名称 {name}")
-        if name in self._stack:
-            raise FormulaError("循环引用：" + " → ".join(self._stack + [name]))
-        kind, obj = self._symbols[name]
-        self._stack.append(name)
-        try:
+        def ev(kind, obj):
             if kind == "param":
-                val = self._eval_cell(obj.formula, obj.value)
-            else:
-                val = self.part_price(obj.pn, strict=True)
-        except FormulaError as exc:
-            self._sym_err[name] = str(exc)
-            raise
-        finally:
-            self._stack.pop()
-        self._sym_cache[name] = val
-        return val
+                return self._eval_cell(obj.formula, obj.value)
+            return self.part_price(obj.pn, strict=True)
+        return resolve_named(self, name, ev)
 
     def _eval_cell(self, formula, value) -> Optional[float]:
-        if normalize_formula(formula):
-            return evaluate(formula, self.symbol)
-        return None if value is None else float(value)
+        return eval_cell(formula, value, self.symbol)
 
     def part_price(self, pn: Optional[str], strict: bool = False) -> Optional[float]:
         if not pn:
@@ -346,11 +209,7 @@ class PricingContext:
         return val
 
     def conversion(self, nature: Optional[str]) -> float:
-        name = PRICE_NATURE_CONV.get(nature or "")
-        if not name or name not in self._symbols:
-            return 1.0
-        val = self.symbol(name)
-        return 1.0 if val is None else val
+        return conversion_factor(nature, self._symbols, self.symbol)
 
     def spare_price(self, part) -> Optional[float]:
         try:
@@ -965,15 +824,7 @@ class PricingContext:
 
 def validate_formula(text: Optional[str], ctx: PricingContext, self_name: Optional[str] = None) -> None:
     """保存前校验：语法、名称存在、不引用自身。"""
-    if not normalize_formula(text):
-        return
-    names = formula_names(text)
-    known = set(ctx.known_names())
-    for n in names:
-        if self_name and n == self_name.upper():
-            raise FormulaError(f"公式不能引用自身 {n}")
-        if n not in known:
-            raise FormulaError(f"未知名称 {n}")
+    validate_named_formula(text, ctx.known_names(), self_name)
 
 
 def price_snapshot(ctx: PricingContext, devices: Iterable[Any]) -> Dict[int, Optional[float]]:

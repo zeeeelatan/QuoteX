@@ -10,7 +10,7 @@ from app.models.storage_pricing import (
     StoragePricingTemplate,
 )
 from app.storage_pricing.controller_spec import parse_controller_spec
-from app.storage_pricing.engine import StoragePricingContext, _safe_eval
+from app.storage_pricing.engine import StoragePricingContext
 from scripts.apply_task11_storage_calibration_20261127 import (
     decide_template_fix,
     parse_max_drives,
@@ -21,6 +21,7 @@ from scripts.build_storage_pricing_v1_20261126 import (
     BRANDS_DEF,
     PARAMS,
     PARTS,
+    SYSTEM_PARAMS,
     TEMPLATES_DEF,
     classify_storage_device,
 )
@@ -35,12 +36,13 @@ def setup_database():
 def ctx():
     c = StoragePricingContext()
     for idx, (sec, name, label, val, formula, note) in enumerate(PARAMS, start=1):
-        c.param_rows.append(StoragePricingParam(sort_order=idx, section=sec, name=name, label=label, value=val, formula=formula, note=note))
-        c.params[name] = float(val)
+        c.param_rows.append(StoragePricingParam(sort_order=idx, section=sec, name=name, label=label, value=val, formula=formula, note=note, is_section=False))
+    offset = len(PARAMS)
+    for idx, (sec, name, label, val, note) in enumerate(SYSTEM_PARAMS, start=1):
+        c.param_rows.append(StoragePricingParam(sort_order=offset + idx, section=sec, name=name, label=label, value=val, formula=None, note=note, is_section=False))
     for idx, (pn, pcls, desc, apply_bc, pform, nature, src) in enumerate(PARTS, start=1):
         pt = StoragePricingPart(sort_order=idx, pn=pn, part_class=pcls, description=desc, apply_brand_coef=apply_bc, price_formula=pform, price_nature=nature, price_source=src)
         c.parts[pn] = pt
-        c.part_prices[pn] = float(_safe_eval(pform, c.params))
     for idx, (tid, fam, name, std_cfg, std_u, full_u, u_lbl, bom_list) in enumerate(TEMPLATES_DEF, start=1):
         c.templates[tid] = StoragePricingTemplate(sort_order=idx, template_id=tid, family=fam, name=name, standard_config=std_cfg, std_unit_count=std_u, full_unit_count=full_u, unit_label=u_lbl)
         c.boms[tid] = [
@@ -49,13 +51,17 @@ def ctx():
         ]
     for idx, (mfr, tier, coef, note) in enumerate(BRANDS_DEF, start=1):
         c.brands[mfr] = StoragePricingBrand(sort_order=idx, manufacturer=mfr, tier_label=tier, coefficient=coef, note=note)
-    return c
+    return c.refresh_formulas()
 
 
 def test_template_and_part_definitions_complete(ctx):
     assert len(ctx.templates) == 44
     assert len(ctx.parts) == 64
-    assert len(ctx.params) == 64
+    assert sum(1 for n in ctx.params if n.startswith("P_STO_")) == 64
+    assert all(n in ctx.params for n in ("CONV_PUBLIC", "CONV_CHANNEL", "CONV_LIST", "DEV_HIGH", "DEV_LOW", "CALIBRATED"))
+    assert ctx.params["CONV_PUBLIC"] == ctx.params["CONV_CHANNEL"] == ctx.params["CONV_LIST"] == 1.0
+    assert ctx.params["DEV_HIGH"] == 2.0 and ctx.params["DEV_LOW"] == 0.5
+    assert {p.section for p in ctx.param_rows if p.name in {"P_STO_SW_HIGH", "P_STO_SW_ENT", "P_STO_SW_AFA_ENT"}} == {"软件许可"}
     assert len(ctx.brands) == 26
     assert "T-BKP-VTL-MF" in ctx.templates
     for tid, boms in ctx.boms.items():
