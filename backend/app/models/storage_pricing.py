@@ -1,0 +1,145 @@
+"""存储设备定价模型 + 存储设备库（参照主机定价模型 v0.5 架构）。
+
+与产品数据库（device_inventory / office_device_inventory）和主机设备库（server_device）完全隔离。
+支持三价分离（原整机价 / 标准配置参考价 / 满配参考价）、品牌系数仅作用于核心底座、
+以及按部件增删改替换的动态调价试算。
+"""
+from sqlalchemy import (
+    Boolean, Column, DateTime, Float, Integer, String, Text, func
+)
+from app.database import Base
+
+
+class StoragePricingParam(Base):
+    """存储推算规则：命名参数（如 P_STO_CACHE32、P_STO_CTL_M），可为数值或公式。"""
+    __tablename__ = "storage_pricing_param"
+
+    id = Column(Integer, primary_key=True, index=True)
+    sort_order = Column(Integer, nullable=False, default=0, index=True)
+    section = Column(String(128))
+    name = Column(String(64), unique=True, nullable=False, index=True)
+    label = Column(String(255))
+    value = Column(Float)
+    formula = Column(Text)
+    note = Column(Text)
+    updated_at = Column(DateTime, server_default=func.now(), onupdate=func.now())
+
+
+class StoragePricingPart(Base):
+    """存储部件库：PN 单价，支持新品价与备件采购价双口径（D-065）。
+
+    apply_brand_coef=True 表示核心底座/机箱/导向器/库体，计价时乘以厂商梯队系数；
+    apply_brand_coef=False 表示通用件（硬盘、SSD、缓存、LTO 驱动器、许可），系数恒为 1.0。
+    """
+    __tablename__ = "storage_pricing_part"
+
+    id = Column(Integer, primary_key=True, index=True)
+    sort_order = Column(Integer, nullable=False, default=0, index=True)
+    pn = Column(String(128), nullable=False, unique=True, index=True)
+    part_class = Column(String(64), index=True)
+    description = Column(Text)
+    apply_brand_coef = Column(Boolean, nullable=False, default=False)
+    price_value = Column(Float)
+    price_formula = Column(Text)
+    price_nature = Column(String(32))
+    price_source = Column(Text)
+    price_date = Column(String(32))
+    spare_value = Column(Float)
+    spare_formula = Column(Text)
+    spare_nature = Column(String(32))
+    spare_source = Column(Text)
+    spare_date = Column(String(32))
+    remark = Column(Text)
+    updated_at = Column(DateTime, server_default=func.now(), onupdate=func.now())
+
+
+class StoragePricingTemplate(Base):
+    """存储标准配置模板（9 大报价族 × 44 套标准模板）。"""
+    __tablename__ = "storage_pricing_template"
+
+    id = Column(Integer, primary_key=True, index=True)
+    sort_order = Column(Integer, nullable=False, default=0, index=True)
+    template_id = Column(String(64), nullable=False, unique=True, index=True)
+    family = Column(String(64), nullable=False, index=True)
+    name = Column(String(128), nullable=False)
+    standard_config = Column(Text)
+    std_unit_count = Column(Float)
+    full_unit_count = Column(Float)
+    unit_label = Column(String(32))
+    note = Column(Text)
+    updated_at = Column(DateTime, server_default=func.now(), onupdate=func.now())
+
+
+class StoragePricingBom(Base):
+    """存储标准配置 BOM：模板 × PN × 标准数量 / 满配数量。"""
+    __tablename__ = "storage_pricing_bom"
+
+    id = Column(Integer, primary_key=True, index=True)
+    sort_order = Column(Integer, nullable=False, default=0, index=True)
+    template_id = Column(String(64), nullable=False, index=True)
+    pn = Column(String(128), nullable=False)
+    qty = Column(Float, nullable=False, default=1.0)
+    full_qty = Column(Float)
+    is_scalable = Column(Boolean, nullable=False, default=False)
+    updated_at = Column(DateTime, server_default=func.now(), onupdate=func.now())
+
+
+class StoragePricingBrand(Base):
+    """存储品牌梯队系数（仅作用于核心底座，收敛于 0.90 ~ 1.20）。"""
+    __tablename__ = "storage_pricing_brand"
+
+    id = Column(Integer, primary_key=True, index=True)
+    sort_order = Column(Integer, nullable=False, default=0, index=True)
+    manufacturer = Column(String(128), nullable=False, unique=True, index=True)
+    tier_label = Column(String(64))
+    coefficient = Column(Float, nullable=False, default=1.0)
+    note = Column(Text)
+    updated_at = Column(DateTime, server_default=func.now(), onupdate=func.now())
+
+
+class StorageDevice(Base):
+    """存储设备库（价格列由引擎动态计算，不落库）。"""
+    __tablename__ = "storage_device"
+
+    id = Column(Integer, primary_key=True, index=True)
+    seq_no = Column(Integer, index=True)
+    standard_id = Column(String(64), unique=True, index=True)
+    source_row = Column(Integer, index=True)
+    manufacturer = Column(String(128), nullable=False, index=True)
+    series = Column(String(128), index=True)
+    model = Column(String(256), nullable=False, index=True)
+    category_3 = Column(String(64), index=True)
+    storage_family = Column(String(64), index=True)
+    template_id = Column(String(64), index=True)
+    original_price = Column(Float)
+    original_remark = Column(Text)
+    classify_basis = Column(Text)
+    verify_status = Column(String(64), default="模型初算")
+    spec_product_id = Column(Integer, index=True)
+    spec_match_method = Column(String(32))
+    rack_units = Column(Float)
+    max_drives = Column(Float)
+    port_count = Column(Float)
+    # 控制器显式计价（方案A）：标配控制器数覆盖（空=沿用模板标配）、官方最大控制器数、官方原文依据
+    controller_count = Column(Float)
+    max_controllers = Column(Float)
+    controller_basis = Column(Text)
+    is_archived = Column(Boolean, nullable=False, default=False, index=True)
+    archive_reason = Column(Text)
+    created_at = Column(DateTime, server_default=func.now())
+    updated_at = Column(DateTime, server_default=func.now(), onupdate=func.now())
+
+
+class StorageDeviceAdjustment(Base):
+    """存储型号默认配置调整（在标准模板基础上记录该型号自身的配置差异）。"""
+    __tablename__ = "storage_device_adjustment"
+
+    id = Column(Integer, primary_key=True, index=True)
+    standard_id = Column(String(64), nullable=False, index=True)
+    action = Column(String(16), nullable=False)  # 改数量 / 替换 / 新增 / 移除
+    pn = Column(String(128))
+    new_pn = Column(String(128))
+    qty = Column(Float)
+    reason = Column(Text, nullable=False)
+    operator = Column(String(64))
+    created_at = Column(DateTime, server_default=func.now())
