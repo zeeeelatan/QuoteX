@@ -9,11 +9,17 @@ from app.seed_xfusion_asp import DATA_FILE, load_catalog
 from app.xfusion_asp_rules import calc_line_amounts, summarize
 
 
+requires_catalog = pytest.mark.skipif(
+    not Path(DATA_FILE).is_file(), reason="超聚变 ASP 价目文件不入公开仓库"
+)
+
+
 @pytest.fixture(scope="session", autouse=True)
 def setup_database():
     yield
 
 
+@requires_catalog
 def test_catalog_covers_workbook_items():
     catalog = load_catalog()
     items = catalog["items"]
@@ -61,6 +67,7 @@ def test_unpriced_items_stay_out_of_totals():
     assert totals["taxed_total"] == Decimal("55.65")
 
 
+@requires_catalog
 def test_catalog_json_is_valid():
     raw = json.loads(DATA_FILE.read_text(encoding="utf-8"))
     assert raw["sheet"] == "政企（含运营商、金融行业）BOQ"

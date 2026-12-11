@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import logging
 from decimal import Decimal
 from pathlib import Path
 
@@ -10,6 +11,8 @@ from sqlalchemy.orm import Session
 from app.models.xfusion_asp import XfusionAspPriceItem
 from app.xfusion_asp_rules import TAX_MULTIPLIER
 
+
+logger = logging.getLogger(__name__)
 
 DATA_FILE = Path(__file__).resolve().parent / "data" / "xfusion_asp_catalog.json"
 
@@ -27,6 +30,10 @@ _ITEM_FIELDS = (
     "description",
     "sort_order",
 )
+
+
+def catalog_available() -> bool:
+    return DATA_FILE.is_file()
 
 
 def load_catalog() -> dict:
@@ -58,6 +65,11 @@ def price_taxed_of(price_untaxed):
 
 
 def ensure_xfusion_asp_catalog(db: Session) -> None:
+    # 价目文件是商业报价，不入公开仓库，需在服务器上单独放置。缺失时必须整体跳过：
+    # 下面会删除不在文件里的条目，按空目录处理会清空库里已有的价目。
+    if not catalog_available():
+        logger.warning("超聚变 ASP 价目文件不存在，跳过目录同步：%s", DATA_FILE)
+        return
     payload = load_catalog()
     existing = {
         item.item_code: item

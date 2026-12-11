@@ -20,11 +20,16 @@ from app.schemas.xfusion_asp import (
     XfusionAspQuoteOut,
     XfusionAspSectionOut,
 )
-from app.seed_xfusion_asp import ensure_xfusion_asp_catalog, load_catalog, price_taxed_of
+from app.seed_xfusion_asp import catalog_available, ensure_xfusion_asp_catalog, load_catalog, price_taxed_of
 from app.xfusion_asp_rules import TAX_RATE, calc_line_amounts, summarize
 
 
 router = APIRouter(prefix="/xfusion-asp", tags=["超聚变ASP框架报价"])
+
+
+def _require_catalog() -> None:
+    if not catalog_available():
+        raise HTTPException(status_code=503, detail="超聚变 ASP 价目文件未部署到服务器")
 
 
 def _to_item_out(item: XfusionAspPriceItem) -> XfusionAspItemOut:
@@ -48,6 +53,7 @@ def _to_item_out(item: XfusionAspPriceItem) -> XfusionAspItemOut:
 
 @router.get("/catalog", response_model=XfusionAspCatalogOut)
 def get_catalog(db: Session = Depends(get_db)):
+    _require_catalog()
     ensure_xfusion_asp_catalog(db)
     meta = load_catalog()
     items = (
@@ -90,6 +96,7 @@ def get_catalog(db: Session = Depends(get_db)):
 def quote(payload: XfusionAspQuoteIn, db: Session = Depends(get_db)):
     if not payload.lines:
         raise HTTPException(status_code=400, detail="请至少选择一条服务条目")
+    _require_catalog()
     ensure_xfusion_asp_catalog(db)
     codes = [line.item_code for line in payload.lines]
     found = {
