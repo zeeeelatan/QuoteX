@@ -1,0 +1,120 @@
+{
+  "spec_pn": "STO-SSD-SAS096",
+  "reviewed_at": "2026-12-12",
+  "listings": [],
+  "rejected": [
+    {
+      "price_cny": 3500,
+      "tax_included": true,
+      "condition": "标题写全新库存，未打开商品页",
+      "brand": "Dell/Kioxia",
+      "shop": "淘宝world列表未展示店名",
+      "title": "全新库存 Dell KPM6XRUG960G 0V9R60 SAS 24G SSD高速硬盘",
+      "url": "https://world.taobao.com/product/kpm6.htm",
+      "verified_by": "webfetch_search_snippet",
+      "page_notes": "现有可疑价。world列表页，无店铺、无item链接。浏览器打开被淘宝登录墙，未能核容量/接口/成色。"
+    },
+    {
+      "price_cny": 3000,
+      "tax_included": true,
+      "condition": "未写全新",
+      "brand": "Dell",
+      "shop": "1688店铺（商品已下架）",
+      "title": "戴尔原厂固态硬盘960G SSD适用R740 R640… DELL----960G SAS SSD",
+      "url": "https://detail.1688.com/offer/678051569700.html",
+      "verified_by": "playwright_pdp",
+      "page_notes": "WebFetch曾见SKU「DELL----960G SAS SSD ¥3000」。2026-12-12 Playwright打开页面标题为「商品已下架」。SATA SKU同页2000。下架且未标全新，不采。"
+    },
+    {
+      "price_cny": 3000,
+      "tax_included": true,
+      "condition": "未知",
+      "brand": "Samsung（错配）",
+      "shop": "ZOL挂淘宝槽",
+      "title": "Samsung/三星PM1633A 3.84T SAS接口EMC PM1643A服务器硬盘PM1643",
+      "url": "https://detail.zol.com.cn/1412/1411090/price.shtml",
+      "verified_by": "webfetch_pdp",
+      "page_notes": "PM1643 960GB比价页电商槽标题是3.84T PM1633A，不是960GB。综述页淘宝¥3000/参考价2599不能当960G成交。"
+    },
+    {
+      "price_cny": 2679,
+      "tax_included": true,
+      "condition": "参考价，非店铺成交",
+      "brand": "Samsung",
+      "shop": "ZOL参考报价",
+      "title": "三星PM1643A （960GB）",
+      "url": "https://detail.zol.com.cn/solid_state_drive/index1411042.shtml",
+      "verified_by": "webfetch_pdp",
+      "page_notes": "容量960GB、SAS接口写明。参考价2679、淘宝¥3000；比价页电商槽此前已证不是960GB。经销商1606–6750为获取底价。"
+    },
+    {
+      "price_cny": 2399,
+      "tax_included": true,
+      "condition": "参考价；经销商含置换回收",
+      "brand": "Samsung",
+      "shop": "ZOL参考报价/获取底价",
+      "title": "三星PM1653 960GB",
+      "url": "https://detail.zol.com.cn/solid_state_drive/index2029494.shtml",
+      "verified_by": "webfetch_pdp",
+      "page_notes": "产品页：960GB、SAS 24.0 Gbps。参考价2399。比价页https://detail.zol.com.cn/2030/2029494/price.shtml 四家「获取底价」2351、一家3919；含「算力服务器工厂(置换回收)」。不是京东/天猫全新标价。"
+    },
+    {
+      "price_cny": 3300,
+      "tax_included": true,
+      "condition": "目录「在产」，页上未写全新",
+      "brand": "Huawei",
+      "shop": "北京天地华瑞网络科技有限公司",
+      "title": "BOM:02312FRC ES3500S960GW2 ES3500S V5-960GB SAS 12Gb/s-读取密集型-2.5英寸",
+      "url": "http://www.shutonginfo.com/option_13/option_13_131491.html",
+      "verified_by": "webfetch_pdp",
+      "page_notes": "2026-12-12打开：960GB、SAS 12Gb/s读密集写明。渠道3300、旁注JD价格3960。同店02312FUD托架款同价。非京东商品页；京东自营「华为960GB SAS 12Gbps SSD」搜索可见标题，item页403未能核价。不计入可靠全新。"
+    },
+    {
+      "price_cny": 3300,
+      "tax_included": true,
+      "condition": "目录「在产」，页上未写全新",
+      "brand": "Huawei",
+      "shop": "北京天地华瑞网络科技有限公司",
+      "title": "BOM:02312FUD ES3500S960GW3 ES3500S V5-960GB SAS 12Gb/s-读取密集型-2.5英寸(3.5英寸托架)",
+      "url": "http://www.shutonginfo.com/option_13/option_13_131571.html",
+      "verified_by": "webfetch_pdp",
+      "page_notes": "与02312FRC同店同价，仅多托架。不作为独立样本。"
+    },
+    {
+      "price_cny": null,
+      "tax_included": true,
+      "condition": "未知",
+      "brand": "Samsung",
+      "shop": "小海豚固态硬盘批发铺小店",
+      "title": "三星堆三星PM1643/A 960G 1.92T 3.84T 7.68T SAS 12G企业级… PM1643A 960GB",
+      "url": "https://item.jd.com/10207063343836.html",
+      "verified_by": "webfetch_empty_plus_search",
+      "page_notes": "多容量SKU，页面不显示价格。不能拆出960GB全新单价。"
+    },
+    {
+      "price_cny": 5400,
+      "tax_included": true,
+      "condition": "议价，销量0",
+      "brand": "Kioxia",
+      "shop": "领券网转载，非商品页",
+      "title": "铠侠 KIOXIA KPM6VRUG960G 960G SA(议价）",
+      "url": "https://www.lingquan.net/cate/k/KPM6VRUG960G.html",
+      "verified_by": "webfetch",
+      "page_notes": "优惠券站摘要：5400与4304.91均为议价、0件。未给淘宝/京东item URL，未核PDP。"
+    },
+    {
+      "price_cny": 1068,
+      "tax_included": true,
+      "condition": "未知",
+      "brand": "无品牌",
+      "shop": "pcdetail转淘宝",
+      "title": "华为960G SAS固态硬盘 12GB",
+      "url": "https://pcdetail.taobao.com/VFVIVGU0TGVCeGFTV1hrRzRETG5WQT09.html",
+      "verified_by": "playwright_login_wall",
+      "page_notes": "打开即淘宝登录墙。标题把接口写成12GB、品牌无。价远低于华为目录3300，疑错配/拆机。"
+    }
+  ],
+  "median_cny": null,
+  "n_reliable": 0,
+  "notes": "2026-12-12复核STO-SSD-SAS096（960GB企业级SAS SSD）。可疑3500（Dell KPM6XRUG960G）仍只在淘宝world列表，登录墙无法开商品页，剔除。1688戴尔960G SAS SKU¥3000已下架。ZOL PM1643/PM1643A/PM1653均有960GB+SAS参数，但电商槽错配3.84T或仅为参考价/获取底价（含置换回收店），不计入。京东自营可见「华为960GB SAS 12Gbps SSD（含托架工包）」标题，item页403无价。天地华瑞目录ES3500S V5 960GB渠道3300/旁注京东3960，不是自营成交页。1688搜KPM6XRUG960G无对应SSD。领券网KPM6VRUG960G议价5400/4304未核PDP。可靠全新n=0，median_cny=null。量级：华为读密集960G SAS目录约3300–3960，与可疑3500同量级但未形成可下单核验样本。"
+}

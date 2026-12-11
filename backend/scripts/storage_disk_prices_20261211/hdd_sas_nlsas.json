@@ -1,0 +1,364 @@
+{
+  "collected_at": "2026-12-11",
+  "specs": [
+    {
+      "spec_pn": "STO-HDD-SAS06",
+      "description": "600GB 10K SAS 2.5\"",
+      "listings": [
+        {
+          "price_cny": 2199,
+          "tax_included": true,
+          "url": "https://item.jd.com/10105250140552.html",
+          "title": "希捷（SEAGATE）银河企业级硬盘 2.5英寸 SAS 10000rpm 12Gb/s 600GB 盒装【ST600MM0009】Exos 10E2400",
+          "shop": "京东 玥曈电脑办公专营店",
+          "brand": "Seagate",
+          "condition": "全新盒装"
+        },
+        {
+          "price_cny": 380,
+          "tax_included": true,
+          "url": "https://pcdetail.taobao.com/WVgrOGpPOENzMFZ4UThhMGlNWlozUT09.html",
+          "title": "Seagate/希捷 600G SAS 10K 12GB 2.5寸企业级硬盘 ST600MM0099",
+          "shop": "淘宝（店铺名未在索引页显示）",
+          "brand": "Seagate",
+          "condition": "全新"
+        },
+        {
+          "price_cny": 150,
+          "tax_included": true,
+          "url": "https://pcdetail.taobao.com/dmxsb1pNcFA1Wm5Vdkp3OVpPeHVkQT09.html",
+          "title": "HGST 600G 10K SAS 2.5寸机械硬盘 HUC109060CSS600",
+          "shop": "淘宝（店铺名未在索引页显示）",
+          "brand": "HGST",
+          "condition": "全新"
+        }
+      ],
+      "median_cny": 380,
+      "notes": "3条。京东盒装单价来自商品页促销文案「单件价￥2199」（展示价被遮成2??9，与2199一致），店铺玥曈电脑办公专营店，skuStatus在售。淘宝两条为索引页提取的标价，属性页写明成色全新；150元那条卖家把品牌写成EMC、缓存写成600G，属性自相矛盾，价格可能是拆机误标，已计入但拉低中位数。未登录，京东多数其它SKU价格被遮挡。"
+    },
+    {
+      "spec_pn": "STO-HDD-SAS09",
+      "description": "900GB 10K SAS 2.5\"",
+      "listings": [
+        {
+          "price_cny": 300,
+          "tax_included": true,
+          "url": "https://pcdetail.taobao.com/UkoySVpSeHZBNjllbWJvSEVnbUNRZz09.html",
+          "title": "IBM 74Y9270 74Y9272 HUC109090CSS600 900G SAS P6 P7小型机硬盘",
+          "shop": "淘宝（店铺名未在索引页显示）",
+          "brand": "HGST",
+          "condition": "全新"
+        }
+      ],
+      "median_cny": 300,
+      "notes": "仅1条明确全新。该盘为HGST Ultrastar C10K900的IBM OEM（HUC109090CSS600），属性：900G/2.5/SAS/10000转/成色全新，标价300。另见淘宝「近全新」ST900MM0168标价159（标题近全新，不计入）；京东逸点在线 HUC109090CSS600 在售但京东价被遮成9??，未登录读不出数字。不足2条。"
+    },
+    {
+      "spec_pn": "STO-HDD-SAS12",
+      "description": "1.2TB 10K SAS 2.5\"",
+      "listings": [
+        {
+          "price_cny": 2599,
+          "tax_included": true,
+          "url": "https://item.jd.com/10105250140553.html",
+          "title": "希捷（SEAGATE）银河企业级硬盘 2.5英寸 SAS 10000rpm 12Gb/s 1.2TB【ST1200MM0009/129】Exos 10E2400",
+          "shop": "京东 玥曈电脑办公专营店",
+          "brand": "Seagate",
+          "condition": "全新盒装"
+        },
+        {
+          "price_cny": 735.5,
+          "tax_included": true,
+          "url": "https://item.jd.com/10112709812505.html",
+          "title": "希捷Seagate ST1200MM0099 G2G54 1.2T SAS 10K 12G 2.5英寸服务器",
+          "shop": "京东 网络存储硬盘小店",
+          "brand": "Seagate",
+          "condition": "在售未标注拆机"
+        }
+      ],
+      "median_cny": 1667.25,
+      "notes": "2条京东在售价，页面JSON未遮挡或促销文案给出单价。735.50为jdPrice/salePrice原文，标题无拆机/二手（页面「二手」只是京东通用Tab）。淘宝新伟科技要得电脑同型号索引价489，标题未写全新，未计入。中位数为两价平均。"
+    },
+    {
+      "spec_pn": "STO-HDD-SAS18",
+      "description": "1.8TB 10K SAS",
+      "listings": [
+        {
+          "price_cny": 458,
+          "tax_included": true,
+          "url": "https://pcdetail.taobao.com/dmtkWXUwR3lVSklyVGdNVWR6YUlXZz09.html",
+          "title": "联想 浪潮 华为 希捷 1.8T 10K SAS 2.5 ST1800MM0129服务器硬盘",
+          "shop": "淘宝（店铺名未在索引页显示）",
+          "brand": "Seagate",
+          "condition": "全新"
+        },
+        {
+          "price_cny": 538,
+          "tax_included": true,
+          "url": "https://pcdetail.taobao.com/SDlkSUtGQlVWdE03UnE2QlNJOUp0dz09.html",
+          "title": "希捷1.8T SAS硬盘ST1800MM0129希捷1.8T 10K 2.5寸服务器硬盘银河",
+          "shop": "淘宝（店铺名未在索引页显示）",
+          "brand": "Seagate",
+          "condition": "全新"
+        },
+        {
+          "price_cny": 562,
+          "tax_included": true,
+          "url": "https://pcdetail.taobao.com/S2VEcXF5WS93dW5xaDdSemJWRzQ4dz09.html",
+          "title": "全新Seagate/希捷ST1800MM0129 1.8TB 10K 2.5寸SAS服务器硬盘",
+          "shop": "淘宝（店铺名未在索引页显示）",
+          "brand": "Seagate",
+          "condition": "全新"
+        },
+        {
+          "price_cny": 3299,
+          "tax_included": true,
+          "url": "https://item.jd.com/10105250140554.html",
+          "title": "希捷（SEAGATE）银河企业级硬盘 2.5英寸 SAS 10000rpm 12Gb/s 1.8TB 盒装【ST1800MM0129】Exos 10E2400",
+          "shop": "京东 玥曈电脑办公专营店",
+          "brand": "Seagate",
+          "condition": "全新盒装"
+        }
+      ],
+      "median_cny": 550,
+      "notes": "4条。淘宝渠道全新约458–562；京东盒装专营店促销文案单件价3299（展示价3??9）。562那条标题与型号为10K，卖家参数误写成7200转，仍按型号计入。另有标题「成色新」的480元未计入（成色新常指准新而非全新）。中位数550落在淘宝簇，不代表盒装渠道。"
+    },
+    {
+      "spec_pn": "STO-HDD-NLSAS2",
+      "description": "2TB 7.2K SAS 3.5\"",
+      "listings": [
+        {
+          "price_cny": 478,
+          "tax_included": true,
+          "url": "https://www.taobao.com/list/product/%E5%B8%8C%E6%8D%B7%E7%A1%AC%E7%9B%98sas.htm",
+          "title": "全新Seagate/希捷 ST2000NM0045 2t SAS 服务器硬盘磁盘陈列2tb",
+          "shop": "淘宝（列表页未给出店铺）",
+          "brand": "Seagate",
+          "condition": "全新"
+        }
+      ],
+      "median_cny": 478,
+      "notes": "仅1条标题写明全新的3.5寸SAS。型号ST2000NM0045为Exos 7E8 2TB 7.2K SAS。另见瀚辉电子399元、淘宝店安诚出品350元，标题都未写全新，未计入。京东同型号标题带「拆机」，已排除。不足2条。"
+    },
+    {
+      "spec_pn": "STO-HDD-NLSAS4",
+      "description": "4TB 7.2K SAS 3.5\"",
+      "listings": [
+        {
+          "price_cny": 700,
+          "tax_included": true,
+          "url": "https://pcdetail.taobao.com/K1hKRVZWSitnUWc3UmhLdUtJTlI3dz09.html",
+          "title": "全新 银河 EXOS 7E8 ST4000NM0025 4T SAS 3.5 12G 企业级硬盘",
+          "shop": "淘宝（店铺名未在索引页显示）",
+          "brand": "Seagate",
+          "condition": "全新"
+        },
+        {
+          "price_cny": 660,
+          "tax_included": true,
+          "url": "https://sg.world.taobao.com/product/sas4tb%E4%BC%81%E4%B8%9A.htm",
+          "title": "全新Seagate/希捷ST4000NM0023 SAS服务器企业硬盘4tb磁盘陈列 4t",
+          "shop": "淘宝（新加坡站列表，店铺未列出）",
+          "brand": "Seagate",
+          "condition": "全新"
+        },
+        {
+          "price_cny": 720,
+          "tax_included": true,
+          "url": "https://sg.world.taobao.com/product/sas4tb%E4%BC%81%E4%B8%9A.htm",
+          "title": "全新Seagate/希捷ST4000NM001B SAS服务器企业硬盘4tb磁盘陈列4t",
+          "shop": "淘宝（新加坡站列表，店铺未列出）",
+          "brand": "Seagate",
+          "condition": "全新"
+        },
+        {
+          "price_cny": 740,
+          "tax_included": true,
+          "url": "https://sg.world.taobao.com/product/sas4tb%E4%BC%81%E4%B8%9A.htm",
+          "title": "全新Seagate/希捷ST4000NM025B SAS服务器企业硬盘4tb磁盘陈列4t",
+          "shop": "淘宝（新加坡站列表，店铺未列出）",
+          "brand": "Seagate",
+          "condition": "全新"
+        },
+        {
+          "price_cny": 780,
+          "tax_included": true,
+          "url": "https://sg.world.taobao.com/product/sas4tb%E4%BC%81%E4%B8%9A.htm",
+          "title": "全新Seagate/希捷ST4000NM003A SAS服务器企业硬盘 4tb磁盘陈列4t",
+          "shop": "淘宝（新加坡站列表，店铺未列出）",
+          "brand": "Seagate",
+          "condition": "全新"
+        },
+        {
+          "price_cny": 820,
+          "tax_included": true,
+          "url": "https://sg.world.taobao.com/product/sas4tb%E4%BC%81%E4%B8%9A.htm",
+          "title": "全新Seagate/希捷ST4000NM005A SAS服务器企业硬盘4tb磁盘陈列 4t",
+          "shop": "淘宝（新加坡站列表，店铺未列出）",
+          "brand": "Seagate",
+          "condition": "全新"
+        },
+        {
+          "price_cny": 858,
+          "tax_included": true,
+          "url": "https://sg.world.taobao.com/product/sas4tb%E4%BC%81%E4%B8%9A.htm",
+          "title": "全新Seagate/希捷ST4000NM0025 SAS服务器企业硬盘4tb磁盘陈列4t",
+          "shop": "淘宝（新加坡站列表，店铺未列出）",
+          "brand": "Seagate",
+          "condition": "全新"
+        }
+      ],
+      "median_cny": 740,
+      "notes": "7条，均标题写明全新且单型号SAS。新加坡淘宝列表页于2026-12-11抓到，页头写2026年12月，标价为人民币（旁注SGD换算）。ST4000NM0023是上一代Constellation ES.3 6Gb SAS，仍是3.5寸7.2K企业SAS。多容量一口价（如2T–18T标1109、3–6TB标158）已排除。SATA型号ST4000NM0035未用。"
+    },
+    {
+      "spec_pn": "STO-HDD-NLSAS6",
+      "description": "6TB 7.2K SAS 3.5\"",
+      "listings": [
+        {
+          "price_cny": 950,
+          "tax_included": true,
+          "url": "https://item.jd.com/10093556940151.html",
+          "title": "希捷（SEAGATE）企业级硬盘 SAS接口 3.5英寸 银河机械硬盘 6TB ST6000NM0095",
+          "shop": "京东 逸点在线数码工作室",
+          "brand": "Seagate",
+          "condition": "在售未标注拆机"
+        },
+        {
+          "price_cny": 950,
+          "tax_included": true,
+          "url": "https://pcdetail.taobao.com/NXFPRlI2NlY0NHpVR0xWemRicnVFZz09.html",
+          "title": "全新 ST6000NM0095 1YZ210-004/003 6T SAS 3.5 6TB 服务器硬盘",
+          "shop": "淘宝（店铺名未在索引页显示）",
+          "brand": "Seagate",
+          "condition": "全新"
+        },
+        {
+          "price_cny": 868,
+          "tax_included": true,
+          "url": "https://guangtao.taobao.com/product-79d2828b1eecddce0816300a9811db56.html",
+          "title": "全新Seagate/希捷ST6000NM0095 SAS企业服务器硬盘 6tb",
+          "shop": "淘宝 跃通科技",
+          "brand": "Seagate",
+          "condition": "全新"
+        },
+        {
+          "price_cny": 800,
+          "tax_included": true,
+          "url": "https://pcdetail.taobao.com/ZFFwNTRMU0dYcDRKQThCK2RkSkg1QT09.html",
+          "title": "希捷ST6000NM0095 6T SAS 7.2K 3.5寸 V5 银河系企业级服务器硬盘",
+          "shop": "淘宝（店铺名未在索引页显示）",
+          "brand": "Seagate",
+          "condition": "全新"
+        },
+        {
+          "price_cny": 1052,
+          "tax_included": true,
+          "url": "https://guangtao.taobao.com/product-79d2828b1eecddce0816300a9811db56.html",
+          "title": "全新Seagate/希捷ST6000NM029A 6tb SAS企业服务器硬盘",
+          "shop": "淘宝 鸿泰电子科技",
+          "brand": "Seagate",
+          "condition": "全新"
+        },
+        {
+          "price_cny": 1058,
+          "tax_included": true,
+          "url": "https://guangtao.taobao.com/product-79d2828b1eecddce0816300a9811db56.html",
+          "title": "全新Seagate/希捷ST6000NM029A 6tb SAS企业服务器硬盘",
+          "shop": "淘宝 跃通科技",
+          "brand": "Seagate",
+          "condition": "全新"
+        }
+      ],
+      "median_cny": 950,
+      "notes": "6条明确单型号。京东950.00来自未遮挡的jdPrice/salePrice。ST6000NM0095/029A为Exos 7E8 6TB SAS。800元那条标题写SAS、型号是SAS，卖家参数却写成SATA，已注明。多容量一口价和标题带拆机的已排除。光淘页为淘宝聚合，价格为该页2026-12-11抓取。"
+    },
+    {
+      "spec_pn": "STO-HDD-NLSAS10",
+      "description": "10TB 7.2K SAS 3.5\"",
+      "listings": [
+        {
+          "price_cny": 3050,
+          "tax_included": true,
+          "url": "https://www.taobao.com/list/product/10tb%E6%9C%8D%E5%8A%A1%E5%99%A8%E7%A1%AC%E7%9B%98.htm",
+          "title": "全新Seagate/希捷ST10000NM018B SAS 服务器硬盘10tb磁盘陈列10t",
+          "shop": "淘宝（列表页未给出店铺）",
+          "brand": "Seagate",
+          "condition": "全新"
+        }
+      ],
+      "median_cny": 3050,
+      "notes": "仅1条标题写明全新。ST10000NM018B为Exos 7E10 10TB SAS。该列表页自带「2026年3月更新」，相对采集日可能偏旧。另见2026年10月淘宝列表：WUS721010AL5204标4199、HUH721010AL5200标2300，标题都未写全新，未计入。京东映联网络店同型号在售但价格被遮成3??5。不足2条。"
+    },
+    {
+      "spec_pn": "STO-HDD-NLSAS18",
+      "description": "18TB 7.2K SAS 3.5\"",
+      "listings": [
+        {
+          "price_cny": 2239,
+          "tax_included": true,
+          "url": "https://m.pconline.com.cn/p/pid1562947.html",
+          "title": "希捷 银河Exos X18 18TB 256M SAS 硬盘(ST18000NM004J)",
+          "shop": "太平洋IT商城 广州市天河区石牌邦伟电子经营部",
+          "brand": "Seagate",
+          "condition": "未标注（零售页，未见拆机）"
+        },
+        {
+          "price_cny": 3450,
+          "tax_included": true,
+          "url": "https://www.taobao.com/list/product/%E8%A5%BF%E6%95%B0%E7%A1%AC%E7%9B%98sas.htm",
+          "title": "WD西数18T 12G SAS WUH721818AL5204 大客户版正品 服务器硬盘",
+          "shop": "淘宝（列表页未给出店铺）",
+          "brand": "WD Ultrastar",
+          "condition": "正品"
+        }
+      ],
+      "median_cny": 2844.5,
+      "notes": "2条，都不是标题写「全新」的淘宝单品。2239为2026-12-11打开的太平洋商城页。3450来自淘宝「西数硬盘sas」列表（页头2026年10月），型号WUH721818AL5204是HC550 18TB SAS。东芝MG09SCA18TE商品页默认选中的是「准新拆机」1998，同页另有「全新国行五年质保」选项但价格未单独露出；另一列表显示同标题4999，无法对应到全新SKU，未计入。评价页1730与3450冲突，未采用评价页历史价。"
+    },
+    {
+      "spec_pn": "STO-HDD-NLSAS22",
+      "description": "22TB 7.2K SAS 3.5\"",
+      "listings": [
+        {
+          "price_cny": 5950,
+          "tax_included": true,
+          "url": "https://sg.world.taobao.com/product/22tbsas.htm",
+          "title": "4XB7A8802703 Lenovo存储硬盘 DE 22TB SAS 12Gb 7.2K 3.5寸原厂",
+          "shop": "淘宝（新加坡站列表，店铺未列出）",
+          "brand": "Lenovo OEM",
+          "condition": "原厂"
+        },
+        {
+          "price_cny": 6259,
+          "tax_included": true,
+          "url": "https://www.taobao.com/list/product/wap/%E8%A5%BF%E9%83%A8%E6%95%B0%E6%8D%AE%E6%B0%A6%E6%B0%94.htm",
+          "title": "WD/西部数据WUH722222AL5204 22T HC570 SAS企业级氦气服务器硬盘",
+          "shop": "淘宝（列表页未给出店铺）",
+          "brand": "WD Ultrastar",
+          "condition": "未标注全新"
+        },
+        {
+          "price_cny": 7499,
+          "tax_included": true,
+          "url": "https://guangtao.taobao.com/product-988a41f5ed78629c9bd4169d6572563e3b73bb6a7b48b66ccfb6c2618a1c79ba.html",
+          "title": "国行 Toshiba/东芝 MG10SFA22TE 22TB 氦气22T 企业级SAS机械硬盘",
+          "shop": "淘宝 深圳市正工存储科技有限公司",
+          "brand": "Toshiba",
+          "condition": "国行未标注全新"
+        },
+        {
+          "price_cny": 13300,
+          "tax_included": true,
+          "url": "https://pcdetail.taobao.com/aDNPRGdLQmdzNDFWcUM1OXN5b3Nsdz09.html",
+          "title": "全新 EXOS X22 ST22000NM000E 3HL203 22T SAS 3.5 22TB 硬盘",
+          "shop": "淘宝（店铺名未在索引页显示）",
+          "brand": "Seagate",
+          "condition": "全新"
+        }
+      ],
+      "median_cny": 6879,
+      "notes": "4条。ST22000NM000E经希捷Exos X22数据手册确认为12Gb/s SAS（SATA是ST22000NM001E）。13300那条属性栏把缓存写成256MB、单碟写成12GB，与X22规格不符，价格约为其它22TB SAS的两倍，可能是占位价，但页面写了全新，仍计入，因此中位数被抬高。多SKU页默认选中24TB且接口写成SATA的7299未当成22TB SAS。SATA的ST22000NM001E（3768）未用。"
+    }
+  ]
+}

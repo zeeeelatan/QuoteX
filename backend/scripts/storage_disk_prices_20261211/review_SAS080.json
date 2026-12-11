@@ -1,0 +1,87 @@
+{
+  "spec_pn": "STO-SSD-SAS080",
+  "reviewed_at": "2026-12-12",
+  "listings": [],
+  "rejected": [
+    {
+      "price_cny": 2680,
+      "tax_included": true,
+      "condition": "标题写全新，未打开商品页",
+      "brand": "Kioxia",
+      "shop": "淘宝world/list未展示店名",
+      "title": "全新铠侠PM6 800GB固态硬盘SAS接口24G企业级KPM61VUG800G",
+      "url": "https://www.taobao.com/list/product/%E9%93%A0%E4%BE%A0%E4%BC%81%E4%B8%9A%E7%BA%A7.htm",
+      "verified_by": "webfetch_search_snippet",
+      "page_notes": "现有可疑价。仅出现在淘宝world/list聚合页，无item.taobao.com/detail.tmall.com链接。浏览器打开world.taobao.com/product/kpm6.htm被强制登录，未能核SKU/成色/库存。"
+    },
+    {
+      "price_cny": 2273.76,
+      "tax_included": null,
+      "condition": "未写全新；详情写7200RPM",
+      "brand": "未标（标题Kioxia PN）",
+      "shop": "岳阳玖史商贸有限公司",
+      "title": "KPM61VUG800G SSD SAS PM6-V 800GB（随机读写（ IOPS，4KiB，QD3",
+      "url": "https://detail.1688.com/offer/1103654764196.html",
+      "verified_by": "playwright_pdp",
+      "page_notes": "已开商品页：接口=SAS、型号=KPM61VUG800G、容量栏机翻「清晰的-800GB-固态硬盘」。类型写成「内部振捣器」、转速7200RPM、适用家庭NAS、库存9999999、起订≥10000件。跨境机翻铺货，不可采。"
+    },
+    {
+      "price_cny": 3921,
+      "tax_included": null,
+      "condition": "未写全新；详情写7200RPM",
+      "brand": "未标（标题Kioxia PN）",
+      "shop": "东湖新技术开发区纵森百货店",
+      "title": "KPM61VUG800G SSD SAS PM6-V 800GB（随机读写（ IOPS，4KiB，QD3",
+      "url": "https://detail.1688.com/offer/1104906038180.html",
+      "verified_by": "playwright_pdp",
+      "page_notes": "与2273.76条同一套机翻模板（内部振捣器/7200RPM/库存9999999/起订≥9999）。入驻1年百货店，不是品牌授权。"
+    },
+    {
+      "price_cny": 4650,
+      "tax_included": true,
+      "condition": "目录「在产」，页上未写全新",
+      "brand": "Huawei",
+      "shop": "北京天地华瑞网络科技有限公司",
+      "title": "BOM:02312FRL ES3600S800GW2 ES3600S V5-800GB SAS 12Gb/s-读写混合型-2.5英寸",
+      "url": "http://www.shutonginfo.com/option_13/option_13_131521.html",
+      "verified_by": "webfetch_pdp",
+      "page_notes": "2026-12-12打开：容量800GB、SAS 12Gb/s、混合用途写明。渠道价4650并旁注JD价格5580。非京东/天猫成交页，成色未标全新；同店02312FUH托架款同价，不能当第二家。京东item页403频控，未能复核5580。"
+    },
+    {
+      "price_cny": 4650,
+      "tax_included": true,
+      "condition": "目录「在产」，页上未写全新",
+      "brand": "Huawei",
+      "shop": "北京天地华瑞网络科技有限公司",
+      "title": "BOM:02312FUH ES3600S800GW3 ES3600S V5-800GB SAS 12Gb/s-读写混合型-2.5英寸(3.5英寸托架)",
+      "url": "http://www.shutonginfo.com/option_13/option_13_131601.html",
+      "verified_by": "webfetch_pdp",
+      "page_notes": "与02312FRL同店同价，仅多3.5英寸托架。不作为独立样本。"
+    },
+    {
+      "price_cny": null,
+      "tax_included": true,
+      "condition": "未知",
+      "brand": "Samsung / Dell EMC",
+      "shop": "京东第三方（页面被拦）",
+      "title": "原奘0GW8T1 800G SAS SSD 12G MU混合型伺服器硬碟 MZILT800HBQAD3",
+      "url": "https://item.jd.com/10220840736527.html",
+      "verified_by": "playwright_blocked",
+      "page_notes": "京东PC频控403，无价格、无成色。公开渠道该PN多为拆机/翻新PM1645a，不能当全新。"
+    },
+    {
+      "price_cny": 2800,
+      "tax_included": true,
+      "condition": "供应商称全新，报价过期",
+      "brand": "Samsung",
+      "shop": "速亿兴科技",
+      "title": "三星PM1635 800G 2.5寸SAS企业级固态硬盘含税价",
+      "url": "https://www.suyxing.com/News/489.html",
+      "verified_by": "webfetch",
+      "page_notes": "2020-07-22新闻稿，不是在售商品页。"
+    }
+  ],
+  "median_cny": null,
+  "n_reliable": 0,
+  "notes": "2026-12-12复核STO-SSD-SAS080（800GB企业级SAS SSD）。优先京东自营/天猫旗舰未核到可下单全新价：搜索与item.jd.com均403频控。淘宝2680（KPM61VUG800G）仍只在list/world聚合页，按硬性规则剔除。1688两条KPM61VUG800G已开PDP，机翻错配（7200转/内部振捣器/万件起订），剔除。华为ES3600S V5 800GB（02312FRL/FUH）在天地华瑞目录页写明800GB+SAS 12G，渠道4650/旁注京东5580，但是配件目录而非自营商品页，且未能打开京东核价，不计入可靠全新。ZOL希捷1200 800GB标停产。海外eBay/DiscTech美元价不计入。可靠全新n=0，median_cny=null。量级：同容量华为混合SAS目录约4650，与库内可疑2680差一截，2680更像灰市/未核SKU。"
+}

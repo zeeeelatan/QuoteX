@@ -1,0 +1,107 @@
+{
+  "collected_at": "2026-12-12",
+  "specs": [
+    {
+      "spec_pn": "STO-SSD-SAS040",
+      "description": "400GB SAS SSD enterprise",
+      "listings": [],
+      "median_cny": null,
+      "notes": "2026-12-12复核：京东/ZOL/淘宝仍无标题写明全新的400GB SAS单容量标价。淘宝pm1635列表（https://world.taobao.com/product/pm1635.htm，2026-12）仍是未标成色的原装件：联想01GV761/MZILS400HEGR约950、HPE原装879386-001约600、原装一口价约680、联想4XB0K12258约1200，不计入。多容量底价（日立200G–3.84T约1219、PM1635/PM1643 800G/400G/1.6T约1399）不能拆到400GB。eBay港币/英镑全新是境外标价，不是国内含税零售。400GB企业级SAS在国内零售基本停产，中位数留空。"
+    },
+    {
+      "spec_pn": "STO-SSD-SAS048",
+      "description": "480GB SAS SSD",
+      "listings": [],
+      "median_cny": null,
+      "notes": "2026-12-12打开https://world.taobao.com/product/sas480g.htm：单容量多为零通电/健康度或未标成色（Kioxia KPM5XVUG480G约850–1100、Dell PM1633a 043PCJ约1100、08Y64H约810、pcdetail约799）。零通电已排除。戴尔PM1645a 800G/PM1633a 480G约569、以及跨容量底价约650–6859，不能拆到480GB。思科UCS-SD480G121X-EV约2200未写全新，未计入。Intel D3-S4620 480G与华为ES3521A是SATA，已排除。未见标题写明全新的单容量京东/天猫/淘宝标价。"
+    },
+    {
+      "spec_pn": "STO-SSD-SAS080",
+      "description": "800GB SAS SSD",
+      "listings": [
+        {
+          "price_cny": 2680,
+          "tax_included": true,
+          "url": "https://world.taobao.com/product/kpm6.htm",
+          "title": "全新铠侠PM6 800GB固态硬盘SAS接口24G企业级KPM61VUG800G",
+          "shop": "淘宝列表未展示店名",
+          "brand": "Kioxia",
+          "condition": "全新"
+        }
+      ],
+      "median_cny": 2680,
+      "notes": "2026-12-12同一条仍在kpm6列表与铠侠企业级列表，标价仍为2680，保留。同页PM1635a 800GB（Dell 0HF06W约1099–1350、联想01GV767约1899）未写全新，未计入。未找到第二条标题写明全新的800GB SAS单容量。京东商品价需登录，p.3.cn在本机SSL握手失败，未能复核第二家。量级：同列表全新KPM71RUG3T84 3.84TB SAS约5700，与库内3.84TB SAS约6500同量级，800GB标价2680不离谱。"
+    },
+    {
+      "spec_pn": "STO-SSD-SAS096",
+      "description": "960GB SAS SSD",
+      "listings": [
+        {
+          "price_cny": 3500,
+          "tax_included": true,
+          "url": "https://world.taobao.com/product/kpm6.htm",
+          "title": "全新库存 Dell KPM6XRUG960G 0V9R60 SAS 24G SSD高速硬盘",
+          "shop": "淘宝列表未展示店名",
+          "brand": "Dell/Kioxia",
+          "condition": "全新"
+        }
+      ],
+      "median_cny": 3500,
+      "notes": "2026-12-12去掉原先ZOL淘宝¥3000。比价页https://detail.zol.com.cn/1412/1411042/price.shtml上该电商槽的标题是「Samsung/三星PM1633A 3.84T SAS」，不是960GB，且写明暂无经销商报价；综述页的淘宝¥3000不能再当成960GB成交。保留的是kpm6列表里标题写全新库存的单料号KPM6XRUG960G（SAS 24Gb/s，不是SATA PM893，也不是12Gb的PM1643a）。同页「健康100零电」的KPM6WRUG960G约2500已排除。DELL 0K74WN PM1643A 960G约1900、NetApp X371A约950未写全新，未计入。ZOL PM1643A 960GB参考价仍为2679，只作量级，不计入。京东item.jd.com/10207063343836是960G/1.92T/3.84T/7.68T多容量，页面不显示价格。"
+    },
+    {
+      "spec_pn": "STO-SSD-SAS320",
+      "description": "3.2TB SAS SSD",
+      "listings": [],
+      "median_cny": null,
+      "notes": "2026-12-12国内零售仍没有标题写明全新的3.2TB SAS写密集单容量（PM1643a MZILT3T2HBLS、Kioxia PM6-V KPM61VUG3T20、PM7-V KPM71VUG3T20）。比特网KPM71VUG3T20参考价3950同时把耐久写成1DWPD，且远低于同页全新3.84TB SAS（KPM71RUG3T84约5700、未标成色同料号约9000），不采用。淘宝「3.2TB CM7-V KCMY1VUG3T20 ¥32800」是PCIe 5.0，不是SAS。京东能看到的3.2TB P5620是U.2 NVMe。按全新国内零售不可得处理，中位数留空。"
+    },
+    {
+      "spec_pn": "STO-SSD-SAS1536",
+      "description": "15.36TB SAS SSD",
+      "listings": [],
+      "median_cny": null,
+      "notes": "2026-12-12仍无标题写明全新的15.36TB SAS单容量。Kioxia KPM6XRUG15T3 SAS 24G约32000（https://world.taobao.com/product/kpm6.htm）未写全新，未计入。三星PM1633A 15.36TB「原装正品」约10600、WD SS530约16000未写全新；HPE PM1643a「拆新」约13000已排除。「PM6 15.36T SAS/U.2约19798」接口混写，不用。ZOL PM1653 15.36TB参考价18999、经销商带18619–21559，但参数栏容量误写成960GB，且不是店铺成交价。中位数留空。"
+    },
+    {
+      "spec_pn": "STO-SSD-NVME192",
+      "description": "1.92TB NVMe SSD enterprise U.2/U.3",
+      "listings": [
+        {
+          "price_cny": 3199,
+          "tax_included": true,
+          "url": "https://detail.zol.com.cn/1412/1411068/price.shtml",
+          "title": "三星PM9A3 U.2 1.92TB",
+          "shop": "三星内存京东企业购自营店",
+          "brand": "Samsung",
+          "condition": "全新"
+        },
+        {
+          "price_cny": 5500,
+          "tax_included": true,
+          "url": "https://world.taobao.com/product/%E9%8E%A7%E4%BF%A0%E4%BC%81%E6%A5%AD%E7%B4%9A.htm",
+          "title": "全新Kioxia铠侠 KCD8XPUG1T92 CD8P-R 1.92TB 2.5企业级固态硬盘",
+          "shop": "淘宝列表未展示店名",
+          "brand": "Kioxia",
+          "condition": "全新"
+        }
+      ],
+      "median_cny": 4349.5,
+      "notes": "2026-12-12 ZOL比价页（价格更新12-11 23:50）京东企业购自营仍为3199，保留并补上店名。同页易时代¥1099、华夏存储¥2005远低于参考价2879和经销商簇2547–3136，按错链不计入；经销商是获取底价，不计入。淘宝MZQL21T9HCJR-00B7C约4000、多容量底价约3000–3500未写全新或不能拆容量，未计入。新增淘宝标题写全新的单料号KCD8XPUG1T92（CD8P-R 2.5英寸企业级NVMe，PCIe 5.0，不是PM9A3）¥5500。中位数=(3199+5500)/2。未计入：P5520单料号SSDPF2KX019T1N1约6000未写全新；ZOL P5520 1.92TB只有参考价4399、无电商槽；pcdetail上「全新1.92T」是颜色选项，页面展示价对应7.68TB。量级：同列表全新KCD61LUL3T84 3.84TB U.2约8500，接近库内3.84TB NVMe约7500。航业算力PM9A3 1.92T含税6500是供应商聚合，不是京东/淘宝成交，未计入。什么值得买3266元是2024-11，已过期。京东自营商品页本身仍要登录才显示价格。"
+    },
+    {
+      "spec_pn": "STO-SSD-NVME1536",
+      "description": "15.36TB NVMe SSD enterprise",
+      "listings": [],
+      "median_cny": null,
+      "notes": "2026-12-12没有可单独核对的全新单盘价。ZOL PM9A3 15.36TB参考价19209；比价页电商槽仍是「三星PM983 960G/1.92T/3.84T ¥1099」，与7.68TB页同一条错链，且写明暂无经销商报价，丢弃。淘宝「PM9A3 15.36TB -2pcs ¥71288」不能拆成单盘。P5520单料号SSDPF2KX153T1N1约43500（https://world.taobao.com/product/Inteld7.htm，2026-12）未写全新，未计入。ZOL P5316 30.72TB比价页挂着「全新英特尔 P5316 15.36TB ¥3.6万」，数字与30.72TB参考价36000相同，无法判断是15.36TB成交还是参考价贴错，两个容量都不采用。CD8P-R 15.36T U.2标价9999999是占位。中位数留空。"
+    },
+    {
+      "spec_pn": "STO-SSD-NVME3072",
+      "description": "30.72TB NVMe SSD enterprise",
+      "listings": [],
+      "median_cny": null,
+      "notes": "2026-12-12撤掉原先35999/36000。ZOL产品页淘宝¥36000等于参考价36000；比价页https://detail.zol.com.cn/1403/1402687/price.shtml的链接标题是「全新英特尔 P5316 15.36TB U.2 ¥3.6万」，不是30.72TB，不能当成该容量成交。2024-04京东促销21599已过期。淘宝5316t列表（2026-12）有单料号SSDPF2NV307TZN1约75000，另一条同标题9999999为占位；标题未写全新，未计入。「15.36T/30.72T ¥56699」和「30.72T/61.44T ¥33000」「全新盒装15.36/30.72 ¥16500」都是多容量底价。镁光6500 ION 30.72T约30000未核到成色与是否单容量。按全新单容量国内零售不可得处理，中位数留空。"
+    }
+  ]
+}

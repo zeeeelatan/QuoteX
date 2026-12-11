@@ -1,0 +1,107 @@
+{
+  "spec_pn": "STO-HDD-SAS18",
+  "capacity": "1.8TB",
+  "reviewed_at": "2026-12-12",
+  "listings": [
+    {
+      "price_cny": 3299,
+      "tax_included": true,
+      "condition": "全新",
+      "brand": "希捷/SEAGATE",
+      "shop": "玥曈电脑办公专营店/希捷玥曈专卖店",
+      "title": "希捷（SEAGATE）银河企业级硬盘2.5英寸SAS 万转 10000rpm 12Gb/s HDD服务器机械硬盘 1.8TB 盒装【ST1800MM0129】 Exos 10E2400",
+      "url": "https://item.jd.com/10105250140554.html",
+      "verified_by": "WebFetch",
+      "page_notes": "2026-12-12 WebFetch 打开 https://item.m.jd.com/product/10105250140554.html：标题含10000rpm/SAS；已选「1.8TB 盒装【ST1800MM0129】，Exos 10E2400」；展示价¥3??9；店铺玥曈电脑办公专营店；现货在售。同页HTML priceFloor.limit_text「购买不超过20件时享受单件价￥3299」与3??9一致；product.isNewGoods=1；tax outputVAT:13。盒装全新含税标价。"
+    }
+  ],
+  "rejected": [
+    {
+      "url": "https://pcdetail.taobao.com/dmtkWXUwR3lVSklyVGdNVWR6YUlXZz09.html",
+      "reason": "原样本458元。搜索摘要容量「其他/other」、型号写成华为PN 02311FMR；浏览器打开跳登录墙，WebFetch空页。pcdetail短链无法核详情价/成色，不保留。"
+    },
+    {
+      "url": "https://pcdetail.taobao.com/SDlkSUtGQlVWdE03UnE2QlNJOUp0dz09.html",
+      "reason": "原样本538元。摘要写1.8TB/10000转/SAS/成色全新，但颜色分类为质保一年/二年/三年（拆机盘常见卖法）；浏览器跳登录，无法核详情。pcdetail短链不可靠，不保留。"
+    },
+    {
+      "url": "https://pcdetail.taobao.com/S2VEcXF5WS93dW5xaDdSemJWRzQ4dz09.html",
+      "reason": "原样本562元。标题ST1800MM0129 1.8TB 10K，参数原文「硬盘转速 7200转」与10K冲突；浏览器/WebFetch均登录墙。转速错配+短链，不保留。"
+    },
+    {
+      "url": "https://www.taobao.com/list/product/%E5%B8%8C%E6%8D%B7%E7%A1%AC%E7%9B%98exos.htm",
+      "reason": "列表页见ST1800MM0129 ￥578，无店铺、无商品详情URL。仅列表页无详情价，剔除。"
+    },
+    {
+      "url": "https://item.jd.com/10208119704337.html",
+      "reason": "藏心存储小店。已选「1.2TB，ST1800MM0129-1.8T-10K-12Gb-SAS」容量与型号互相矛盾；价¥1??9遮挡。错配，剔除。"
+    },
+    {
+      "url": "https://item.jd.com/100005623261.html",
+      "reason": "华为企业业务京东自营旗舰店。WebFetch标题「1.8TB SAS 10K 2.5英寸(含托架)」规格匹配，正品行货口径，但标价¥2??0遮挡且无单件价明文。返利网2200非商品页。无精确含税标价，不计入。"
+    },
+    {
+      "url": "https://item.jd.com/10127046564583.html",
+      "reason": "联想中软专卖店 00YK017【1.8T 10K SAS 12G】。标题规格匹配，价¥2??8遮挡，无单件价。"
+    },
+    {
+      "url": "https://item.jd.com/10127046564573.html",
+      "reason": "联想中软专卖店 00NA271【1.8T 10K SAS 12G】。标题规格匹配，价¥2??0遮挡，无单件价。"
+    },
+    {
+      "url": "https://item.jd.com/10105195022816.html",
+      "reason": "云慧电脑办公IT工作室。已选「1.8TB 10K SAS 2.5企业级」，价¥2??0遮挡，小店且无明文单价。"
+    },
+    {
+      "url": "https://item.jd.com/10027736369091.html",
+      "reason": "易贝易通服务器工作站专营店。已选「1.8T 10K 12GSAS 00YK017」，价¥2??9遮挡，无单件价。"
+    },
+    {
+      "url": "https://item.jd.com/10026027111800.html",
+      "reason": "得实惠电脑办公专营店 东芝AL15SEB18EQ。已选1.8TB、标题10500RPM SAS 2.5英寸，价¥1??9遮挡，无单件价。"
+    },
+    {
+      "url": "https://item.jd.com/10072209324784.html",
+      "reason": "奥伟电脑办公专营店 东芝AL15SEB18EQ 10500转 1.8TB SAS。价¥1??9遮挡，已选未在摘要中展开1.8TB确认价，无单件价。"
+    },
+    {
+      "url": "https://item.jd.com/10026611373869.html",
+      "reason": "得实惠电脑办公专营店 东芝AL14SEB18EQ。已选1.8TB SAS，价¥1??0遮挡，无单件价。"
+    },
+    {
+      "url": "https://www.suning.com/item/0070230292/10585227800.html",
+      "reason": "浏览器打开：标题「1.8TB 2.5寸 SAS接口 10000转 … 全新行货 ST1800MM0129」，价格「暂无报价」；参数栏容量写成2TB与标题1.8TB冲突。无在售标价。"
+    },
+    {
+      "url": "https://m.pconline.com.cn/shop336573/pid:15333118/product_detail.html",
+      "reason": "邦伟电子。详情页型号Exos 10E2400 ST1800MM0129、容量1.8T、转速10000rpm、接口SAS；标价1799元（标题促销1550）。全国联保但到店自提，页面未写全新/盒装，成色不明。不作为可靠全新在售。"
+    },
+    {
+      "url": "https://www.gys.cn/fuwuqipeijian/4555502918.html",
+      "reason": "供应商网四季畅想。ST1800MM0129 1.8T 10K SAS 2.5写明，￥2150（30–59个）为参考价、起订30、发票NO、包装清单NO。批发询价非零售全新标价。"
+    },
+    {
+      "url": "https://m.gys.cn/jixieyingpan/5378953690.html",
+      "reason": "供应商网宜之兴。00YK017/7XB7A00028 1.8T 10K SAS 2.5、￥1250 1块起批；正文MODEL写成ST1800NM0129（NL盘口径）与MM万转冲突；包装清单无、未标全新。PN/成色不可靠。"
+    },
+    {
+      "url": "https://www.dt-stor.com/11.html",
+      "reason": "道通存储知识页「参考价格（含税）¥1,150」，非可下单商品页；文内自述参考价。同站其它文把ST1800MM0129写成18TB/7200RPM/SATA，资料混乱。剔除。"
+    },
+    {
+      "url": "https://s.zol.com.cn/shop_211100/45515747.html",
+      "reason": "ZOL商城群晖禾力专营店。标题东芝1.8TB 10500转 SAS AL15SEB18EQ，标¥1506，但「限购0件」、主按钮「获取底价」、不支持七天无理由、未写全新。经销商询价/到店，不成交零售全新价。"
+    },
+    {
+      "url": "http://detail.zol.com.cn/1206/1205387/price.shtml",
+      "reason": "ZOL比价页当地参考价￥1569，经销商「获取底价」1506/1386，非商品成交标价。"
+    },
+    {
+      "url": "https://m.fanli.com/item/d100005623261",
+      "reason": "返利网聚合「到手价¥2200」对应华为京东SKU，非商品详情页，且京东页价被遮挡。不采。"
+    }
+  ],
+  "median_cny": null,
+  "n_reliable": 1,
+  "notes": "2026-12-12 用 WebFetch/浏览器打开远超5个候选详情页（京东移动端10105250140554/100005623261/10127046564583/10127046564573/10105195022816/10027736369091/10026027111800/10072209324784/10026611373869/10208119704337；苏宁ST1800MM0129；PConline邦伟15333118；gys两页；dt-stor；ZOL商城与比价；淘宝pcdetail登录墙）。原淘宝458/538/562全部剔除。仅京东玥曈盒装ST1800MM0129有可核验的明文含税全新价3299。可靠全新价<2，median_cny=null。其余要么价遮挡、要么暂无报价、要么成色不明/批发参考/容量转速错配。"
+}

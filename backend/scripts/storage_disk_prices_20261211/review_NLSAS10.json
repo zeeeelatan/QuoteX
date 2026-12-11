@@ -1,0 +1,67 @@
+{
+  "spec_pn": "STO-HDD-NLSAS10",
+  "reviewed_at": "2026-12-12",
+  "listings": [
+    {
+      "price_cny": 4199,
+      "tax_included": true,
+      "condition": "全新",
+      "brand": "WD",
+      "shop": "西部数据硬盘官方旗舰店",
+      "title": "西部数据（WD）企业级机械硬盘 WD Ultrastar 数据中心硬盘SAS接口 服务器nas数据储存盘 3.5英寸 10TB WUS721010AL5204",
+      "url": "https://item.m.jd.com/product/10150227962217.html",
+      "verified_by": "webfetch",
+      "page_notes": "2026-12-12 WebFetch 京东移动商详：sku 10150227962217，已选 10TB WUS721010AL5204，接口 SAS，isNewGoods=1，skuStatus=1，StockState=33 现货（预计明天发货后天送达），shopId=18299366 西部数据硬盘官方旗舰店（POP官方旗舰非自营），priceFloor.jdPrice 打码 4??9，tax inputVAT/outputVAT=13。同日打开中关村在线 https://detail.zol.com.cn/serverhd/index1374559.shtml 参数页：10TB/SAS 12Gb/s/7200/256MB，在售电商京东¥4199，与 4??9 形态一致，故取 4199。未登录读不到结算页明文。"
+    }
+  ],
+  "rejected": [
+    {
+      "price_cny": 3050,
+      "url": "https://www.taobao.com/list/product/10tb%E6%9C%8D%E5%8A%A1%E5%99%A8%E7%A1%AC%E7%9B%98.htm",
+      "reason": "淘宝列表页「全新Seagate/希捷ST10000NM018B SAS 服务器硬盘10tb」标价3050，页头写2026年3月更新，无店铺名、无商详；按规则不可靠。"
+    },
+    {
+      "price_cny": null,
+      "url": "https://item.jd.com/10208192498815.html",
+      "reason": "京东映联网络店 ST10000NM018B/ST10000NM003B 10TB SAS，默认 SKU 为黄色 ST10000NM003B；jdPrice 打码 3??5，一年质保、品牌写成 ASSEAGATE，灰市嫌疑，未解出明文价。"
+    },
+    {
+      "price_cny": 1759,
+      "url": "https://m.pconline.com.cn/p/pid1560787.html",
+      "reason": "太平洋IT商城 邦伟电子 WUS721010AL5204 10TB SAS 标1759、全国联保，未写全新；约为京东官方旗舰 4199 的 42%，页面有「请勿相信价格过低」警示，按清仓/成色不明剔除。"
+    },
+    {
+      "price_cny": 1679,
+      "url": "https://m.pconline.com.cn/shop336573/pid:15351438/product_detail.html",
+      "reason": "邦伟电子商详 ST10000NM013G Exos X18 10TB SAS 标1679，未写全新，平台警示价格过低；参数表接口写 SAS 但传输标准误写成 SATA 6.0G/s。"
+    },
+    {
+      "price_cny": 2959,
+      "url": "https://m.pconline.com.cn/shop336573/pid:15288932/product_detail.html",
+      "reason": "邦伟电子商详 ST10000NM0096 Exos 7E8/X10 10TB SAS 标2959（标题还写促销1890），未写全新，实体店自提，平台警示价格过低。"
+    },
+    {
+      "price_cny": 1650,
+      "url": "http://www.t955.com/Shop/Product.aspx?Code=0315",
+      "reason": "天逸商城 ST10000NM018B 零售价1650，库存0；WebFetch 超时。无货且非优先渠道。"
+    },
+    {
+      "price_cny": 2199,
+      "url": "https://www.dt-stor.com/yingpan/list.html?order=title&sort=asc",
+      "reason": "道通存储现页对 ST10000NM018B 已改为询价、无在售标价；旧缓存 2199 作废。"
+    },
+    {
+      "price_cny": 4099,
+      "url": "https://compare.fenxianglife.com/",
+      "reason": "粉象/东芝 MG10 10TB 约4099 对应 MG10ADA SATA（页面接口 SATA、型号 MG10ADA 系列），不是 NL-SAS。"
+    },
+    {
+      "price_cny": 1888,
+      "url": "https://pcdetail.taobao.com/",
+      "reason": "ST10000NM017B 为 Exos 7E10 SATA，不是 SAS/NL-SAS。"
+    }
+  ],
+  "median_cny": null,
+  "n_reliable": 1,
+  "notes": "规格仅计 10TB 7.2K SAS/NL-SAS（ST10000NM018B/003B、MG06SCA10TE、MG10SDA10TE、WUS721010AL5204 等）。ST10000NM017B 为 SATA 已剔除。淘宝 3050 仅列表无店铺，按任务要求剔除。京东自营 HC330 SAS、东芝 MG10SDA10TE 自营商详价均被打码且频控 403，未能解出第二第三条明文价。1688/淘宝商详跳登录。可靠全新仅 1 条，median_cny=null。"
+}

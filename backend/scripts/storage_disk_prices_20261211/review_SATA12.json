@@ -1,0 +1,98 @@
+{
+  "spec_pn": "STO-HDD-SATA12",
+  "reviewed_at": "2026-12-12",
+  "listings": [
+    {
+      "price_cny": 4259,
+      "tax_included": true,
+      "condition": "全新",
+      "brand": "WD",
+      "shop": "西部数据京东自营旗舰店",
+      "title": "西部数据（WD）NAS机械硬盘 WD Red Plus 西数红盘12TB 7200转512MB SATA CMR垂直 NAS专用硬盘 3.5英寸WD120EFGX",
+      "url": "https://item.m.jd.com/product/100233150120.html",
+      "verified_by": "webfetch+browser",
+      "page_notes": "原商品页 WebFetch：sku 100233150120，12TB/SATA/7200/512MB/WD120EFGX，isNewGoods=1，skuStatus=1，StockState=33 现货，承诺 12月12日达，shop 西部数据京东自营旗舰店，tax 13%，jdPrice 打码 4??9。浏览器打开什么值得买 https://www.smzdm.com/p/187656229/（2026-12-11，未标过期）：京东活动售价/实付 4259，去购买链 https://go.smzdm.com/9e9df9ee5c437f99/ca_aa_fx_163_187656229_0_1727_1519_0；点击后京东 PC 频控 403，未能在结算页再见明文。粉象 12TB 512MB「京东自营店」2026-12-11 亦为 4259，与 4??9 一致。取 4259。"
+    },
+    {
+      "price_cny": 4299,
+      "tax_included": true,
+      "condition": "全新",
+      "brand": "Seagate",
+      "shop": "希捷Seagate京东自营旗舰店",
+      "title": "希捷（SEAGATE）NAS硬盘 12TB 256MB 机械硬盘 CMR垂直 静音低耗 数据恢复服务 3.5英寸 希捷酷狼 ST12000VN0008",
+      "url": "https://item.m.jd.com/product/100008428638.html",
+      "verified_by": "webfetch",
+      "page_notes": "原商品页 WebFetch：12TB SATA NAS、希捷Seagate京东自营旗舰店、三年质保、正品行货带票、jdPrice 打码 4??9。粉象 https://compare.fenxianglife.com/p/seagate-3-5-ebkmrvmq4i.html 2026-12-12 00:09「12TB 7200rpm / 京东官方店」券后价 4299（同表天猫专卖店亦 4299）。4??9 与 4299 一致。SMZDM https://www.smzdm.com/p/183470408 同款 4289/4299 已标 10-05 过期，未采用该爆料价。取粉象当日京东官方店 4299。"
+    }
+  ],
+  "rejected": [
+    {
+      "price_cny": 4259,
+      "url": "https://www.smzdm.com/p/187656229/",
+      "reason": "不是剔除该价，而是同一条京东自营 WD120EFGX；已并入 listings 的原商品页 URL，避免 SMZDM 与京东重复计两条。"
+    },
+    {
+      "price_cny": 4289,
+      "url": "https://www.smzdm.com/p/183470408",
+      "reason": "酷狼 12TB 京东 4289/4299，页面明确「发布时间较久，价格可能已过期」（爆料日 10-05）。"
+    },
+    {
+      "price_cny": 3298.19,
+      "url": "https://www.smzdm.com/p/182907266",
+      "reason": "亚马逊中国 WD120EFGX，页标过期（09-24），含进口税 305.44。"
+    },
+    {
+      "price_cny": 2319,
+      "url": "https://m.pconline.com.cn/shop336573/pid:15338205/product_detail.html",
+      "reason": "邦伟电子商详 WD120EFBX 12TB SATA 7200 256MB 标2319、全国联保、实体店自提；未写全新；页印「请勿相信价格过低」；约为京东自营 4259 的 54%。"
+    },
+    {
+      "price_cny": 2730,
+      "url": "https://m.pconline.com.cn/p/pid1243247.html",
+      "reason": "邦伟电子 ST12000VN0008 标2730，未写全新，显著低于京东自营带票价。"
+    },
+    {
+      "price_cny": 2400,
+      "url": "https://m.pconline.com.cn/shop336573/pid:15370120/product_detail.html",
+      "reason": "邦伟电子 ST12000NT001 酷狼Pro 12TB 标2400，未写全新，平台警示价格过低。"
+    },
+    {
+      "price_cny": 1720,
+      "url": "https://m.pconline.com.cn/p/pid1992427.html",
+      "reason": "邦伟电子 N300 HDWG21C 12TB 标1720，过低且未写全新。"
+    },
+    {
+      "price_cny": 4099,
+      "url": "https://compare.fenxianglife.com/p/wd-plus-3-5-udddwu6tdj.html",
+      "reason": "粉象 12TB 512MB「京东第三方店铺」4099（12-11），未打开对应京东商详核店铺/成色；第三方优先度低于自营。"
+    },
+    {
+      "price_cny": 4159,
+      "url": "https://compare.fenxianglife.com/p/wd-plus-3-5-udddwu6tdj.html",
+      "reason": "粉象 12TB 512MB「京东旗舰店」4159，未打开原商品页。"
+    },
+    {
+      "price_cny": 3950,
+      "url": "https://pcdetail.taobao.com/M3cxSjYwRUlna1Bpb2szM2dNbi8vUT09.html",
+      "reason": "淘宝商详搜索摘要写 WD120EFGX 12TB SATA 全新 3950；浏览器跳登录，WebFetch 空页，店铺名未核。"
+    },
+    {
+      "price_cny": 4900,
+      "url": "https://pcdetail.taobao.com/WXU4eGlmYlViVWFIMlNCMExqY1BqUT09.html",
+      "reason": "淘宝商详摘要 4900 全新 WD120EFGX；登录墙，未核店铺。"
+    },
+    {
+      "price_cny": null,
+      "url": "https://item.m.jd.com/product/100317774908.html",
+      "reason": "东芝 MG09ACA12TE 12TB 企业级 SATA 东芝存储京东自营旗舰店，现货 12月12日达，价 4??9，未解明文。"
+    },
+    {
+      "price_cny": null,
+      "url": "https://item.m.jd.com/product/100046394046.html",
+      "reason": "酷狼Pro ST12000NT001 12TB 希捷自营，现货 12月12日达，价 4??9，未解明文。"
+    }
+  ],
+  "median_cny": 4279,
+  "n_reliable": 2,
+  "notes": "两条可靠全新均落在京东授权店 12TB 7.2K SATA NAS：红盘Plus WD120EFGX 自营 4259（SMZDM 12-11 未过期 + 原商详 4??9 现货 12-12），酷狼 ST12000VN0008 自营/官方 4299（粉象 12-12 京东官方店 + 原商详 4??9）。中位数 4279。未凑满 3 条：天猫旗舰未打开到未打码商详；太平洋邦伟 1720–2730 未标全新且显著偏低；淘宝商详登录墙。JD 去购买链因 PC 频控 403 未能在浏览器结算页复核 4259。"
+}

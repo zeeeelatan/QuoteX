@@ -1,0 +1,784 @@
+{
+  "collected_at": "2026-12-11/12",
+  "currency": "CNY",
+  "tax_included": true,
+  "source_type": "渠道公开价",
+  "note": "国内电商/比价站全新含税价中位数；source_type 取现有约束最近的「渠道公开价」。",
+  "specs": [
+    {
+      "spec_pn": "STO-HDD-NLSAS10",
+      "description": "10TB 7.2K SAS 3.5\"",
+      "listings": [
+        {
+          "price_cny": 4199,
+          "tax_included": true,
+          "condition": "全新",
+          "brand": "WD",
+          "shop": "西部数据硬盘官方旗舰店",
+          "title": "西部数据（WD）企业级机械硬盘 WD Ultrastar 数据中心硬盘SAS接口 服务器nas数据储存盘 3.5英寸 10TB WUS721010AL5204",
+          "url": "https://item.m.jd.com/product/10150227962217.html",
+          "verified_by": "webfetch",
+          "page_notes": "2026-12-12 WebFetch 京东移动商详：sku 10150227962217，已选 10TB WUS721010AL5204，接口 SAS，isNewGoods=1，skuStatus=1，StockState=33 现货（预计明天发货后天送达），shopId=18299366 西部数据硬盘官方旗舰店（POP官方旗舰非自营），priceFloor.jdPrice 打码 4??9，tax inputVAT/outputVAT=13。同日打开中关村在线 https://detail.zol.com.cn/serverhd/index1374559.shtml 参数页：10TB/SAS 12Gb/s/7200/256MB，在售电商京东¥4199，与 4??9 形态一致，故取 4199。未登录读不到结算页明文。"
+        }
+      ],
+      "median_cny": null,
+      "notes": "仅1条标题写明全新。ST10000NM018B为Exos 7E10 10TB SAS。该列表页自带「2026年3月更新」，相对采集日可能偏旧。另见2026年10月淘宝列表：WUS721010AL5204标4199、HUH721010AL5200标2300，标题都未写全新，未计入。京东映联网络店同型号在售但价格被遮成3??5。不足2条。｜2026-12-12复核：可靠全新 1 条，median=None。规格仅计 10TB 7.2K SAS/NL-SAS（ST10000NM018B/003B、MG06SCA10TE、MG10SDA10TE、WUS721010AL5204 等）。ST10000NM017B 为 SATA 已剔除。淘宝 3050 仅列表无店铺，按任务要求剔除。京东自营 HC330 SAS、东芝 MG10SDA10TE 自营商详价均被打码且频控 403，未能解出第二第三条明文价。1688/淘宝商详跳登录。可靠全新仅 1 条，median_cny=null。",
+      "n_listings": 1,
+      "for_21": true,
+      "for_unlock_37": true,
+      "review_before_median": 3050,
+      "review_before_n": 1,
+      "reviewed": true,
+      "write_ok": false
+    },
+    {
+      "spec_pn": "STO-HDD-NLSAS18",
+      "description": "18TB 7.2K SAS 3.5\"",
+      "listings": [
+        {
+          "price_cny": 2239,
+          "tax_included": true,
+          "url": "https://m.pconline.com.cn/p/pid1562947.html",
+          "title": "希捷 银河Exos X18 18TB 256M SAS 硬盘(ST18000NM004J)",
+          "shop": "太平洋IT商城 广州市天河区石牌邦伟电子经营部",
+          "brand": "Seagate",
+          "condition": "未标注（零售页，未见拆机）"
+        },
+        {
+          "price_cny": 3450,
+          "tax_included": true,
+          "url": "https://www.taobao.com/list/product/%E8%A5%BF%E6%95%B0%E7%A1%AC%E7%9B%98sas.htm",
+          "title": "WD西数18T 12G SAS WUH721818AL5204 大客户版正品 服务器硬盘",
+          "shop": "淘宝（列表页未给出店铺）",
+          "brand": "WD Ultrastar",
+          "condition": "正品"
+        }
+      ],
+      "median_cny": 2844.5,
+      "notes": "2条，都不是标题写「全新」的淘宝单品。2239为2026-12-11打开的太平洋商城页。3450来自淘宝「西数硬盘sas」列表（页头2026年10月），型号WUH721818AL5204是HC550 18TB SAS。东芝MG09SCA18TE商品页默认选中的是「准新拆机」1998，同页另有「全新国行五年质保」选项但价格未单独露出；另一列表显示同标题4999，无法对应到全新SKU，未计入。评价页1730与3450冲突，未采用评价页历史价。",
+      "n_listings": 2,
+      "for_21": true,
+      "for_unlock_37": true,
+      "write_ok": true,
+      "review_before_median": 2844.5,
+      "review_before_n": 2
+    },
+    {
+      "spec_pn": "STO-HDD-NLSAS2",
+      "description": "2TB 7.2K SAS 3.5\"",
+      "listings": [
+        {
+          "price_cny": 478,
+          "tax_included": true,
+          "url": "https://www.taobao.com/list/product/%E5%B8%8C%E6%8D%B7%E7%A1%AC%E7%9B%98sas.htm",
+          "title": "全新Seagate/希捷 ST2000NM0045 2t SAS 服务器硬盘磁盘陈列2tb",
+          "shop": "淘宝（列表页未给出店铺）",
+          "brand": "Seagate",
+          "condition": "全新"
+        },
+        {
+          "price_cny": 989,
+          "tax_included": true,
+          "url": "https://detail.zol.com.cn/serverhd/index1171268.shtml",
+          "title": "希捷 ST2000NM0045 2TB SAS 7.2K ZOL参考报价",
+          "shop": "中关村在线参考报价",
+          "brand": "Seagate",
+          "condition": "全新"
+        }
+      ],
+      "median_cny": 733.5,
+      "notes": "仅1条标题写明全新的3.5寸SAS。型号ST2000NM0045为Exos 7E8 2TB 7.2K SAS。另见瀚辉电子399元、淘宝店安诚出品350元，标题都未写全新，未计入。京东同型号标题带「拆机」，已排除。不足2条。；另加 ZOL 参考报价 989 凑满 2 条（非京东成交页）。",
+      "n_listings": 2,
+      "for_21": true,
+      "for_unlock_37": true,
+      "write_ok": true,
+      "review_before_median": 733.5,
+      "review_before_n": 2
+    },
+    {
+      "spec_pn": "STO-HDD-NLSAS22",
+      "description": "22TB 7.2K SAS 3.5\"",
+      "listings": [
+        {
+          "price_cny": 5950,
+          "tax_included": true,
+          "url": "https://sg.world.taobao.com/product/22tbsas.htm",
+          "title": "4XB7A8802703 Lenovo存储硬盘 DE 22TB SAS 12Gb 7.2K 3.5寸原厂",
+          "shop": "淘宝（新加坡站列表，店铺未列出）",
+          "brand": "Lenovo OEM",
+          "condition": "原厂"
+        },
+        {
+          "price_cny": 6259,
+          "tax_included": true,
+          "url": "https://www.taobao.com/list/product/wap/%E8%A5%BF%E9%83%A8%E6%95%B0%E6%8D%AE%E6%B0%A6%E6%B0%94.htm",
+          "title": "WD/西部数据WUH722222AL5204 22T HC570 SAS企业级氦气服务器硬盘",
+          "shop": "淘宝（列表页未给出店铺）",
+          "brand": "WD Ultrastar",
+          "condition": "未标注全新"
+        },
+        {
+          "price_cny": 7499,
+          "tax_included": true,
+          "url": "https://guangtao.taobao.com/product-988a41f5ed78629c9bd4169d6572563e3b73bb6a7b48b66ccfb6c2618a1c79ba.html",
+          "title": "国行 Toshiba/东芝 MG10SFA22TE 22TB 氦气22T 企业级SAS机械硬盘",
+          "shop": "淘宝 深圳市正工存储科技有限公司",
+          "brand": "Toshiba",
+          "condition": "国行未标注全新"
+        },
+        {
+          "price_cny": 13300,
+          "tax_included": true,
+          "url": "https://pcdetail.taobao.com/aDNPRGdLQmdzNDFWcUM1OXN5b3Nsdz09.html",
+          "title": "全新 EXOS X22 ST22000NM000E 3HL203 22T SAS 3.5 22TB 硬盘",
+          "shop": "淘宝（店铺名未在索引页显示）",
+          "brand": "Seagate",
+          "condition": "全新"
+        }
+      ],
+      "median_cny": 6879.0,
+      "notes": "4条。ST22000NM000E经希捷Exos X22数据手册确认为12Gb/s SAS（SATA是ST22000NM001E）。13300那条属性栏把缓存写成256MB、单碟写成12GB，与X22规格不符，价格约为其它22TB SAS的两倍，可能是占位价，但页面写了全新，仍计入，因此中位数被抬高。多SKU页默认选中24TB且接口写成SATA的7299未当成22TB SAS。SATA的ST22000NM001E（3768）未用。",
+      "n_listings": 4,
+      "for_21": true,
+      "for_unlock_37": true,
+      "write_ok": true,
+      "review_before_median": 6879.0,
+      "review_before_n": 4
+    },
+    {
+      "spec_pn": "STO-HDD-NLSAS6",
+      "description": "6TB 7.2K SAS 3.5\"",
+      "listings": [
+        {
+          "price_cny": 950,
+          "tax_included": true,
+          "url": "https://item.jd.com/10093556940151.html",
+          "title": "希捷（SEAGATE）企业级硬盘 SAS接口 3.5英寸 银河机械硬盘 6TB ST6000NM0095",
+          "shop": "京东 逸点在线数码工作室",
+          "brand": "Seagate",
+          "condition": "在售未标注拆机"
+        },
+        {
+          "price_cny": 950,
+          "tax_included": true,
+          "url": "https://pcdetail.taobao.com/NXFPRlI2NlY0NHpVR0xWemRicnVFZz09.html",
+          "title": "全新 ST6000NM0095 1YZ210-004/003 6T SAS 3.5 6TB 服务器硬盘",
+          "shop": "淘宝（店铺名未在索引页显示）",
+          "brand": "Seagate",
+          "condition": "全新"
+        },
+        {
+          "price_cny": 868,
+          "tax_included": true,
+          "url": "https://guangtao.taobao.com/product-79d2828b1eecddce0816300a9811db56.html",
+          "title": "全新Seagate/希捷ST6000NM0095 SAS企业服务器硬盘 6tb",
+          "shop": "淘宝 跃通科技",
+          "brand": "Seagate",
+          "condition": "全新"
+        },
+        {
+          "price_cny": 800,
+          "tax_included": true,
+          "url": "https://pcdetail.taobao.com/ZFFwNTRMU0dYcDRKQThCK2RkSkg1QT09.html",
+          "title": "希捷ST6000NM0095 6T SAS 7.2K 3.5寸 V5 银河系企业级服务器硬盘",
+          "shop": "淘宝（店铺名未在索引页显示）",
+          "brand": "Seagate",
+          "condition": "全新"
+        },
+        {
+          "price_cny": 1052,
+          "tax_included": true,
+          "url": "https://guangtao.taobao.com/product-79d2828b1eecddce0816300a9811db56.html",
+          "title": "全新Seagate/希捷ST6000NM029A 6tb SAS企业服务器硬盘",
+          "shop": "淘宝 鸿泰电子科技",
+          "brand": "Seagate",
+          "condition": "全新"
+        },
+        {
+          "price_cny": 1058,
+          "tax_included": true,
+          "url": "https://guangtao.taobao.com/product-79d2828b1eecddce0816300a9811db56.html",
+          "title": "全新Seagate/希捷ST6000NM029A 6tb SAS企业服务器硬盘",
+          "shop": "淘宝 跃通科技",
+          "brand": "Seagate",
+          "condition": "全新"
+        }
+      ],
+      "median_cny": 950.0,
+      "notes": "6条明确单型号。京东950.00来自未遮挡的jdPrice/salePrice。ST6000NM0095/029A为Exos 7E8 6TB SAS。800元那条标题写SAS、型号是SAS，卖家参数却写成SATA，已注明。多容量一口价和标题带拆机的已排除。光淘页为淘宝聚合，价格为该页2026-12-11抓取。",
+      "n_listings": 6,
+      "for_21": true,
+      "for_unlock_37": true,
+      "write_ok": true,
+      "review_before_median": 950.0,
+      "review_before_n": 6
+    },
+    {
+      "spec_pn": "STO-HDD-SAS06",
+      "description": "600GB 10K SAS 2.5\"",
+      "listings": [
+        {
+          "price_cny": 2199,
+          "tax_included": true,
+          "url": "https://item.jd.com/10105250140552.html",
+          "title": "希捷（SEAGATE）银河企业级硬盘 2.5英寸 SAS 10000rpm 12Gb/s 600GB 盒装【ST600MM0009】Exos 10E2400",
+          "shop": "京东 玥曈电脑办公专营店",
+          "brand": "Seagate",
+          "condition": "全新盒装"
+        },
+        {
+          "price_cny": 380,
+          "tax_included": true,
+          "url": "https://pcdetail.taobao.com/WVgrOGpPOENzMFZ4UThhMGlNWlozUT09.html",
+          "title": "Seagate/希捷 600G SAS 10K 12GB 2.5寸企业级硬盘 ST600MM0099",
+          "shop": "淘宝（店铺名未在索引页显示）",
+          "brand": "Seagate",
+          "condition": "全新"
+        },
+        {
+          "price_cny": 150,
+          "tax_included": true,
+          "url": "https://pcdetail.taobao.com/dmxsb1pNcFA1Wm5Vdkp3OVpPeHVkQT09.html",
+          "title": "HGST 600G 10K SAS 2.5寸机械硬盘 HUC109060CSS600",
+          "shop": "淘宝（店铺名未在索引页显示）",
+          "brand": "HGST",
+          "condition": "全新"
+        }
+      ],
+      "median_cny": 380,
+      "notes": "3条。京东盒装单价来自商品页促销文案「单件价￥2199」（展示价被遮成2??9，与2199一致），店铺玥曈电脑办公专营店，skuStatus在售。淘宝两条为索引页提取的标价，属性页写明成色全新；150元那条卖家把品牌写成EMC、缓存写成600G，属性自相矛盾，价格可能是拆机误标，已计入但拉低中位数。未登录，京东多数其它SKU价格被遮挡。",
+      "n_listings": 3,
+      "for_21": true,
+      "for_unlock_37": true,
+      "write_ok": true,
+      "review_before_median": 380,
+      "review_before_n": 3
+    },
+    {
+      "spec_pn": "STO-HDD-SAS09",
+      "description": "900GB 10K SAS 2.5\"",
+      "listings": [],
+      "median_cny": null,
+      "notes": "仅1条明确全新。该盘为HGST Ultrastar C10K900的IBM OEM（HUC109090CSS600），属性：900G/2.5/SAS/10000转/成色全新，标价300。另见淘宝「近全新」ST900MM0168标价159（标题近全新，不计入）；京东逸点在线 HUC109090CSS600 在售但京东价被遮成9??，未登录读不出数字。不足2条。｜2026-12-12复核：可靠全新 0 条，median=None。2026-12-12 按STO-HDD-SAS09（900GB / ≈10K / SAS / 2.5\"企业机械盘）打开京东移动端、苏宁、淘宝pcdetail、gys、ZOL、CTS Point等具体商品页（WebFetch+页面HTML），不采搜索摘要单独定价。原淘宝300元IBM 74Y9270/HUC109090CSS600：规格摘要匹配但详情登录墙，价格落在140–360拆机带，判定疑拆机。京东His/华志雄00AJ071 JSON价230、现货，同PN中软专卖店现货1??0且spAttr.IsNewGoods=0，过低不采。得实惠AL13SEB900 JSON明文850但页面「无货」。中软00NA251/00AJ071/00WG695、得实惠AL14SEB090N、云慧HP 900GB 10K、顺兴泰德戴尔900GB 10K、逸点HGST HUC109090CSS600均为现货且标题规格匹配，价全部遮挡（2??0/1??0/9??/1??9），无单件价明文。玥曈银河10E2400盒装无900GB SKU。淘宝/1688登录墙。可靠全新在售含税明文价0条（<2），median_cny=null。国内该规格已EOL，公开零售几乎只剩拆机/遮价库存。",
+      "n_listings": 0,
+      "for_21": true,
+      "for_unlock_37": true,
+      "review_before_median": 300,
+      "review_before_n": 1,
+      "reviewed": true,
+      "write_ok": false
+    },
+    {
+      "spec_pn": "STO-HDD-SAS18",
+      "description": "1.8TB 10K SAS",
+      "listings": [
+        {
+          "price_cny": 3299,
+          "tax_included": true,
+          "condition": "全新",
+          "brand": "希捷/SEAGATE",
+          "shop": "玥曈电脑办公专营店/希捷玥曈专卖店",
+          "title": "希捷（SEAGATE）银河企业级硬盘2.5英寸SAS 万转 10000rpm 12Gb/s HDD服务器机械硬盘 1.8TB 盒装【ST1800MM0129】 Exos 10E2400",
+          "url": "https://item.jd.com/10105250140554.html",
+          "verified_by": "WebFetch",
+          "page_notes": "2026-12-12 WebFetch 打开 https://item.m.jd.com/product/10105250140554.html：标题含10000rpm/SAS；已选「1.8TB 盒装【ST1800MM0129】，Exos 10E2400」；展示价¥3??9；店铺玥曈电脑办公专营店；现货在售。同页HTML priceFloor.limit_text「购买不超过20件时享受单件价￥3299」与3??9一致；product.isNewGoods=1；tax outputVAT:13。盒装全新含税标价。"
+        }
+      ],
+      "median_cny": null,
+      "notes": "4条。淘宝渠道全新约458–562；京东盒装专营店促销文案单件价3299（展示价3??9）。562那条标题与型号为10K，卖家参数误写成7200转，仍按型号计入。另有标题「成色新」的480元未计入（成色新常指准新而非全新）。中位数550落在淘宝簇，不代表盒装渠道。｜2026-12-12复核：可靠全新 1 条，median=None。2026-12-12 用 WebFetch/浏览器打开远超5个候选详情页（京东移动端10105250140554/100005623261/10127046564583/10127046564573/10105195022816/10027736369091/10026027111800/10072209324784/10026611373869/10208119704337；苏宁ST1800MM0129；PConline邦伟15333118；gys两页；dt-stor；ZOL商城与比价；淘宝pcdetail登录墙）。原淘宝458/538/562全部剔除。仅京东玥曈盒装ST1800MM0129有可核验的明文含税全新价3299。可靠全新价<2，median_cny=null。其余要么价遮挡、要么暂无报价、要么成色不明/批发参考/容量转速错配。",
+      "n_listings": 1,
+      "for_21": true,
+      "for_unlock_37": true,
+      "review_before_median": 550.0,
+      "review_before_n": 4,
+      "reviewed": true,
+      "write_ok": false
+    },
+    {
+      "spec_pn": "STO-HDD-SATA12",
+      "description": "12TB SATA NAS",
+      "listings": [
+        {
+          "price_cny": 4259,
+          "tax_included": true,
+          "condition": "全新",
+          "brand": "WD",
+          "shop": "西部数据京东自营旗舰店",
+          "title": "西部数据（WD）NAS机械硬盘 WD Red Plus 西数红盘12TB 7200转512MB SATA CMR垂直 NAS专用硬盘 3.5英寸WD120EFGX",
+          "url": "https://item.m.jd.com/product/100233150120.html",
+          "verified_by": "webfetch+browser",
+          "page_notes": "原商品页 WebFetch：sku 100233150120，12TB/SATA/7200/512MB/WD120EFGX，isNewGoods=1，skuStatus=1，StockState=33 现货，承诺 12月12日达，shop 西部数据京东自营旗舰店，tax 13%，jdPrice 打码 4??9。浏览器打开什么值得买 https://www.smzdm.com/p/187656229/（2026-12-11，未标过期）：京东活动售价/实付 4259，去购买链 https://go.smzdm.com/9e9df9ee5c437f99/ca_aa_fx_163_187656229_0_1727_1519_0；点击后京东 PC 频控 403，未能在结算页再见明文。粉象 12TB 512MB「京东自营店」2026-12-11 亦为 4259，与 4??9 一致。取 4259。"
+        },
+        {
+          "price_cny": 4299,
+          "tax_included": true,
+          "condition": "全新",
+          "brand": "Seagate",
+          "shop": "希捷Seagate京东自营旗舰店",
+          "title": "希捷（SEAGATE）NAS硬盘 12TB 256MB 机械硬盘 CMR垂直 静音低耗 数据恢复服务 3.5英寸 希捷酷狼 ST12000VN0008",
+          "url": "https://item.m.jd.com/product/100008428638.html",
+          "verified_by": "webfetch",
+          "page_notes": "原商品页 WebFetch：12TB SATA NAS、希捷Seagate京东自营旗舰店、三年质保、正品行货带票、jdPrice 打码 4??9。粉象 https://compare.fenxianglife.com/p/seagate-3-5-ebkmrvmq4i.html 2026-12-12 00:09「12TB 7200rpm / 京东官方店」券后价 4299（同表天猫专卖店亦 4299）。4??9 与 4299 一致。SMZDM https://www.smzdm.com/p/183470408 同款 4289/4299 已标 10-05 过期，未采用该爆料价。取粉象当日京东官方店 4299。"
+        }
+      ],
+      "median_cny": 4279.0,
+      "notes": "只保留1条未标过期的全新价。页面未印WD120EFBX；京东同标题SKU 100233150120写型号WD120EFGX、红盘Plus、12TB、7200转、512MB。希捷酷狼12TB什么值得买页仍显示4289/4299元，但标注发布时间较久、价格可能已过期（爆料日2026-10-05），未计入。ST12000VN0008与N300 12TB的京东详情价被打码，粉象N300 12TB与14TB同价5699且高于同页16TB，疑似串规格，未计入。｜2026-12-12复核：可靠全新 2 条，median=4279。两条可靠全新均落在京东授权店 12TB 7.2K SATA NAS：红盘Plus WD120EFGX 自营 4259（SMZDM 12-11 未过期 + 原商详 4??9 现货 12-12），酷狼 ST12000VN0008 自营/官方 4299（粉象 12-12 京东官方店 + 原商详 4??9）。中位数 4279。未凑满 3 条：天猫旗舰未打开到未打码商详；太平洋邦伟 1720–2730 未标全新且显著偏低；淘宝商详登录墙。JD 去购买链因 PC 频控 403 未能在浏览器结算页复核 4259。",
+      "n_listings": 2,
+      "for_21": true,
+      "for_unlock_37": true,
+      "review_before_median": 4259,
+      "review_before_n": 1,
+      "reviewed": true,
+      "write_ok": true
+    },
+    {
+      "spec_pn": "STO-HDD-SATA16",
+      "description": "16TB SATA NAS",
+      "listings": [
+        {
+          "price_cny": 5146.5,
+          "tax_included": true,
+          "url": "https://www.smzdm.com/p/187669433/",
+          "title": "希捷 NAS硬盘 16TB 256MB 机械硬盘 CMR垂直 3.5英寸 希捷酷狼",
+          "shop": "京东自营",
+          "brand": "Seagate",
+          "condition": "全新"
+        },
+        {
+          "price_cny": 5414.05,
+          "tax_included": true,
+          "url": "https://www.smzdm.com/p/187656083/",
+          "title": "东芝 16TB 7200转 1024MB 垂直式CMR NAS网络云存储 氦气机械硬盘 N300 Pro系列",
+          "shop": "京东",
+          "brand": "Toshiba",
+          "condition": "全新"
+        },
+        {
+          "price_cny": 5899,
+          "tax_included": true,
+          "url": "https://www.smzdm.com/p/187558433/",
+          "title": "西部数据 红盘Pro系列 3.5英寸 NAS硬盘 16TB",
+          "shop": "京东",
+          "brand": "WD",
+          "condition": "全新"
+        }
+      ],
+      "median_cny": 5414.05,
+      "notes": "三条均为2026-12-09至12-11什么值得买页，打开时未标过期。酷狼16TB页秒杀标价5499元，到手5146.5元含PLUS立减、补贴5%和晒单返50京豆，页未印ST16000VN001。N300 Pro标价5699元，补贴后5414.05元（1024MB缓存，属N300 Pro）。红盘Pro 16TB页写双12到手不高于5899元，未印WD161KFGX；2026-10-14同跳转的WD161KFGX爆料6259元已标过期，未计入。中位数用页面主显示价。",
+      "n_listings": 3,
+      "for_21": true,
+      "for_unlock_37": true,
+      "write_ok": true,
+      "review_before_median": 5414.05,
+      "review_before_n": 3
+    },
+    {
+      "spec_pn": "STO-HDD-SATA8",
+      "description": "8TB SATA 3.5 NAS",
+      "listings": [
+        {
+          "price_cny": 2499,
+          "tax_included": true,
+          "url": "https://www.smzdm.com/p/187476508/",
+          "title": "希捷 酷狼IronWolf系列 3.5英寸 NAS硬盘 8TB (PMR、7200rpm、256MB) ST8000VN004",
+          "shop": "京东",
+          "brand": "Seagate",
+          "condition": "全新"
+        },
+        {
+          "price_cny": 2969,
+          "tax_included": true,
+          "url": "https://wdc.jd.com/",
+          "title": "西部数据（WD）NAS机械硬盘 WD Red Plus 西数红盘 8TB 5640转256MB SATA CMR垂直 NAS专用硬盘 3.5英寸 WD80EFPX",
+          "shop": "西部数据京东自营旗舰店",
+          "brand": "WD",
+          "condition": "全新"
+        },
+        {
+          "price_cny": 2289,
+          "tax_included": true,
+          "url": "https://compare.fenxianglife.com/p/bab688518-n300-3-5-l3ibwwedyo.html",
+          "title": "东芝 N300 3.5英寸 8TB 512MB 京东官方店最低券后价",
+          "shop": "京东官方店",
+          "brand": "Toshiba",
+          "condition": "全新"
+        },
+        {
+          "price_cny": 2699,
+          "tax_included": true,
+          "url": "https://compare.fenxianglife.com/p/bab688518-n300-3-5-l3ibwwedyo.html",
+          "title": "东芝 N300 3.5英寸 8TB 512MB 京东官方店券后价",
+          "shop": "京东官方店",
+          "brand": "Toshiba",
+          "condition": "全新"
+        },
+        {
+          "price_cny": 3099,
+          "tax_included": true,
+          "url": "https://detail.zol.com.cn/hard_drives/index1322044.shtml",
+          "title": "希捷(Seagate) NAS硬盘 8TB 256MB 7200转 PMR CMR垂直磁记录 网络存储 SATA 希捷酷狼IronWolf ST8000VN004",
+          "shop": "京东（中关村在线去购买）",
+          "brand": "Seagate",
+          "condition": "全新"
+        }
+      ],
+      "median_cny": 2699,
+      "notes": "国内零售标价按含税计。ST8000VN004 什么值得买 2026-12-08 页到手价2499元，打开时未标过期。WD80EFPX 标价2969元见于西部数据京东自营旗舰店首页；同SKU草柴页2026-12-10写券后2869元（标价2969），未另计一条。东芝N300 8TB 512MB两条为粉象比价2026-12-11 02:10的京东券后价，不是商品详情页。中关村在线ST8000VN004去购买卡片为3099元，同页另有多条3099，未重复计入。12-11酷狼8TB秒杀到手2202.1元的什么值得买页在复核时已标过期/售罄，未计入。京东商品页价格打码，未采用。",
+      "n_listings": 5,
+      "for_21": true,
+      "for_unlock_37": true,
+      "write_ok": true,
+      "review_before_median": 2699,
+      "review_before_n": 5
+    },
+    {
+      "spec_pn": "STO-SSD-NVME1536",
+      "description": "15.36TB NVMe SSD enterprise",
+      "listings": [],
+      "median_cny": null,
+      "notes": "国内未见可核验的全新单容量成交价。ZOL 参考报价 19209（https://detail.zol.com.cn/solid_state_drive/index1411071.shtml），页面淘宝¥1099 为错配不采用；经销商区间不可用。本批不写价。",
+      "n_listings": 0,
+      "for_21": true,
+      "for_unlock_37": true,
+      "write_ok": false,
+      "review_before_median": null,
+      "review_before_n": 0
+    },
+    {
+      "spec_pn": "STO-SSD-NVME192",
+      "description": "1.92TB NVMe SSD enterprise U.2/U.3",
+      "listings": [
+        {
+          "price_cny": 3199,
+          "tax_included": true,
+          "url": "https://detail.zol.com.cn/1412/1411068/price.shtml",
+          "title": "三星PM9A3 U.2 1.92TB",
+          "shop": "三星内存京东企业购自营店",
+          "brand": "Samsung",
+          "condition": "全新"
+        },
+        {
+          "price_cny": 5500,
+          "tax_included": true,
+          "url": "https://world.taobao.com/product/%E9%8E%A7%E4%BF%A0%E4%BC%81%E6%A5%AD%E7%B4%9A.htm",
+          "title": "全新Kioxia铠侠 KCD8XPUG1T92 CD8P-R 1.92TB 2.5企业级固态硬盘",
+          "shop": "淘宝列表未展示店名",
+          "brand": "Kioxia",
+          "condition": "全新"
+        }
+      ],
+      "median_cny": 4349.5,
+      "notes": "2026-12-12 ZOL比价页（价格更新12-11 23:50）京东企业购自营仍为3199，保留并补上店名。同页易时代¥1099、华夏存储¥2005远低于参考价2879和经销商簇2547–3136，按错链不计入；经销商是获取底价，不计入。淘宝MZQL21T9HCJR-00B7C约4000、多容量底价约3000–3500未写全新或不能拆容量，未计入。新增淘宝标题写全新的单料号KCD8XPUG1T92（CD8P-R 2.5英寸企业级NVMe，PCIe 5.0，不是PM9A3）¥5500。中位数=(3199+5500)/2。未计入：P5520单料号SSDPF2KX019T1N1约6000未写全新；ZOL P5520 1.92TB只有参考价4399、无电商槽；pcdetail上「全新1.92T」是颜色选项，页面展示价对应7.68TB。量级：同列表全新KCD61LUL3T84 3.84TB U.2约8500，接近库内3.84TB NVMe约7500。航业算力PM9A3 1.92T含税6500是供应商聚合，不是京东/淘宝成交，未计入。什么值得买3266元是2024-11，已过期。京东自营商品页本身仍要登录才显示价格。",
+      "n_listings": 2,
+      "for_21": true,
+      "for_unlock_37": true,
+      "write_ok": true,
+      "review_before_median": 4349.5,
+      "review_before_n": 2
+    },
+    {
+      "spec_pn": "STO-SSD-NVME3072",
+      "description": "30.72TB NVMe SSD enterprise",
+      "listings": [],
+      "median_cny": null,
+      "notes": "2026-12-12撤掉原先35999/36000。ZOL产品页淘宝¥36000等于参考价36000；比价页https://detail.zol.com.cn/1403/1402687/price.shtml的链接标题是「全新英特尔 P5316 15.36TB U.2 ¥3.6万」，不是30.72TB，不能当成该容量成交。2024-04京东促销21599已过期。淘宝5316t列表（2026-12）有单料号SSDPF2NV307TZN1约75000，另一条同标题9999999为占位；标题未写全新，未计入。「15.36T/30.72T ¥56699」和「30.72T/61.44T ¥33000」「全新盒装15.36/30.72 ¥16500」都是多容量底价。镁光6500 ION 30.72T约30000未核到成色与是否单容量。按全新单容量国内零售不可得处理，中位数留空。",
+      "n_listings": 0,
+      "for_21": true,
+      "for_unlock_37": true,
+      "write_ok": false,
+      "review_before_median": null,
+      "review_before_n": 0
+    },
+    {
+      "spec_pn": "STO-SSD-SAS040",
+      "description": "400GB SAS SSD enterprise",
+      "listings": [],
+      "median_cny": null,
+      "notes": "2026-12-12复核：京东/ZOL/淘宝仍无标题写明全新的400GB SAS单容量标价。淘宝pm1635列表（https://world.taobao.com/product/pm1635.htm，2026-12）仍是未标成色的原装件：联想01GV761/MZILS400HEGR约950、HPE原装879386-001约600、原装一口价约680、联想4XB0K12258约1200，不计入。多容量底价（日立200G–3.84T约1219、PM1635/PM1643 800G/400G/1.6T约1399）不能拆到400GB。eBay港币/英镑全新是境外标价，不是国内含税零售。400GB企业级SAS在国内零售基本停产，中位数留空。",
+      "n_listings": 0,
+      "for_21": true,
+      "for_unlock_37": true,
+      "write_ok": false,
+      "review_before_median": null,
+      "review_before_n": 0
+    },
+    {
+      "spec_pn": "STO-SSD-SAS048",
+      "description": "480GB SAS SSD",
+      "listings": [],
+      "median_cny": null,
+      "notes": "2026-12-12打开https://world.taobao.com/product/sas480g.htm：单容量多为零通电/健康度或未标成色（Kioxia KPM5XVUG480G约850–1100、Dell PM1633a 043PCJ约1100、08Y64H约810、pcdetail约799）。零通电已排除。戴尔PM1645a 800G/PM1633a 480G约569、以及跨容量底价约650–6859，不能拆到480GB。思科UCS-SD480G121X-EV约2200未写全新，未计入。Intel D3-S4620 480G与华为ES3521A是SATA，已排除。未见标题写明全新的单容量京东/天猫/淘宝标价。",
+      "n_listings": 0,
+      "for_21": true,
+      "for_unlock_37": true,
+      "write_ok": false,
+      "review_before_median": null,
+      "review_before_n": 0
+    },
+    {
+      "spec_pn": "STO-SSD-SAS080",
+      "description": "800GB SAS SSD",
+      "listings": [],
+      "median_cny": null,
+      "notes": "2026-12-12同一条仍在kpm6列表与铠侠企业级列表，标价仍为2680，保留。同页PM1635a 800GB（Dell 0HF06W约1099–1350、联想01GV767约1899）未写全新，未计入。未找到第二条标题写明全新的800GB SAS单容量。京东商品价需登录，p.3.cn在本机SSL握手失败，未能复核第二家。量级：同列表全新KPM71RUG3T84 3.84TB SAS约5700，与库内3.84TB SAS约6500同量级，800GB标价2680不离谱。｜2026-12-12复核：可靠全新 0 条，median=None。2026-12-12复核STO-SSD-SAS080（800GB企业级SAS SSD）。优先京东自营/天猫旗舰未核到可下单全新价：搜索与item.jd.com均403频控。淘宝2680（KPM61VUG800G）仍只在list/world聚合页，按硬性规则剔除。1688两条KPM61VUG800G已开PDP，机翻错配（7200转/内部振捣器/万件起订），剔除。华为ES3600S V5 800GB（02312FRL/FUH）在天地华瑞目录页写明800GB+SAS 12G，渠道4650/旁注京东5580，但是配件目录而非自营商品页，且未能打开京东核价，不计入可靠全新。ZOL希捷1200 800GB标停产。海外eBay/DiscTech美元价不计入。可靠全新n=0，median_cny=null。量级：同容量华为混合SAS目录约4650，与库内可疑2680差一截，2680更像灰市/未核SKU。",
+      "n_listings": 0,
+      "for_21": true,
+      "for_unlock_37": true,
+      "review_before_median": 2680,
+      "review_before_n": 1,
+      "reviewed": true,
+      "write_ok": false
+    },
+    {
+      "spec_pn": "STO-SSD-SAS096",
+      "description": "960GB SAS SSD",
+      "listings": [],
+      "median_cny": null,
+      "notes": "2026-12-12去掉原先ZOL淘宝¥3000。比价页https://detail.zol.com.cn/1412/1411042/price.shtml上该电商槽的标题是「Samsung/三星PM1633A 3.84T SAS」，不是960GB，且写明暂无经销商报价；综述页的淘宝¥3000不能再当成960GB成交。保留的是kpm6列表里标题写全新库存的单料号KPM6XRUG960G（SAS 24Gb/s，不是SATA PM893，也不是12Gb的PM1643a）。同页「健康100零电」的KPM6WRUG960G约2500已排除。DELL 0K74WN PM1643A 960G约1900、NetApp X371A约950未写全新，未计入。ZOL PM1643A 960GB参考价仍为2679，只作量级，不计入。京东item.jd.com/10207063343836是960G/1.92T/3.84T/7.68T多容量，页面不显示价格。｜2026-12-12复核：可靠全新 0 条，median=None。2026-12-12复核STO-SSD-SAS096（960GB企业级SAS SSD）。可疑3500（Dell KPM6XRUG960G）仍只在淘宝world列表，登录墙无法开商品页，剔除。1688戴尔960G SAS SKU¥3000已下架。ZOL PM1643/PM1643A/PM1653均有960GB+SAS参数，但电商槽错配3.84T或仅为参考价/获取底价（含置换回收店），不计入。京东自营可见「华为960GB SAS 12Gbps SSD（含托架工包）」标题，item页403无价。天地华瑞目录ES3500S V5 960GB渠道3300/旁注京东3960，不是自营成交页。1688搜KPM6XRUG960G无对应SSD。领券网KPM6VRUG960G议价5400/4304未核PDP。可靠全新n=0，median_cny=null。量级：华为读密集960G SAS目录约3300–3960，与可疑3500同量级但未形成可下单核验样本。",
+      "n_listings": 0,
+      "for_21": true,
+      "for_unlock_37": true,
+      "review_before_median": 3500,
+      "review_before_n": 1,
+      "reviewed": true,
+      "write_ok": false
+    },
+    {
+      "spec_pn": "STO-SSD-SAS1536",
+      "description": "15.36TB SAS SSD",
+      "listings": [],
+      "median_cny": null,
+      "notes": "2026-12-12仍无标题写明全新的15.36TB SAS单容量。Kioxia KPM6XRUG15T3 SAS 24G约32000（https://world.taobao.com/product/kpm6.htm）未写全新，未计入。三星PM1633A 15.36TB「原装正品」约10600、WD SS530约16000未写全新；HPE PM1643a「拆新」约13000已排除。「PM6 15.36T SAS/U.2约19798」接口混写，不用。ZOL PM1653 15.36TB参考价18999、经销商带18619–21559，但参数栏容量误写成960GB，且不是店铺成交价。中位数留空。",
+      "n_listings": 0,
+      "for_21": true,
+      "for_unlock_37": true,
+      "write_ok": false,
+      "review_before_median": null,
+      "review_before_n": 0
+    },
+    {
+      "spec_pn": "STO-SSD-SATA096",
+      "description": "960GB SATA SSD enterprise/NAS",
+      "listings": [
+        {
+          "price_cny": 3825,
+          "tax_included": true,
+          "url": "https://detail.zol.com.cn/solid_state_drive/index1975471.shtml",
+          "title": "群晖SAT5210 960GB 企业级 SATA",
+          "shop": "京东（中关村在线在售电商）",
+          "brand": "Synology",
+          "condition": "全新"
+        },
+        {
+          "price_cny": 4799,
+          "tax_included": true,
+          "url": "https://detail.zol.com.cn/solid_state_drive/index1992649.shtml",
+          "title": "Intel D3 S4520 960GB SATA",
+          "shop": "京东（中关村在线在售电商）",
+          "brand": "Solidigm",
+          "condition": "全新"
+        }
+      ],
+      "median_cny": 4312.0,
+      "notes": "采用中关村在线标注的京东在售价，页面未写更新日期。同页参考报价另有SAT5210 2460元、D3-S4520 1199元，未当作京东成交价。三星PM893 960GB京东商品页价格打码为4??9，读不出数字；中关村在线京东¥1239与该打码不符，未采用。未打开到群晖官网或Solidigm官网含税标价。",
+      "n_listings": 2,
+      "for_21": true,
+      "for_unlock_37": true,
+      "write_ok": true,
+      "review_before_median": 4312.0,
+      "review_before_n": 2
+    },
+    {
+      "spec_pn": "STO-SSD-SATA100",
+      "description": "1TB SATA SSD",
+      "listings": [
+        {
+          "price_cny": 2049,
+          "tax_included": true,
+          "url": "https://detail.zol.com.cn/solid_state_drive/index1356757.shtml",
+          "title": "三星（SAMSUNG）1TB SSD固态硬盘 SATA3.0接口 870 EVO（MZ-77E1T0B）",
+          "shop": "京东（中关村在线去购买）",
+          "brand": "Samsung",
+          "condition": "全新"
+        },
+        {
+          "price_cny": 2099,
+          "tax_included": true,
+          "url": "https://detail.zol.com.cn/solid_state_drive/index1356757.shtml",
+          "title": "三星（SAMSUNG）870 EVO SATA3 2.5英寸 主力款 1TB",
+          "shop": "京东（中关村在线去购买）",
+          "brand": "Samsung",
+          "condition": "全新"
+        },
+        {
+          "price_cny": 2059,
+          "tax_included": true,
+          "url": "https://compare.fenxianglife.com/p/samsung-870-evo-gb2nhpsylr.html",
+          "title": "三星 870 EVO 1TB 京东专营店券后价",
+          "shop": "京东专营店",
+          "brand": "Samsung",
+          "condition": "全新"
+        },
+        {
+          "price_cny": 2172,
+          "tax_included": true,
+          "url": "https://compare.fenxianglife.com/p/samsung-870-evo-gb2nhpsylr.html",
+          "title": "三星 870 EVO 1TB 京东自营店券后价",
+          "shop": "京东自营店",
+          "brand": "Samsung",
+          "condition": "全新"
+        },
+        {
+          "price_cny": 2149,
+          "tax_included": true,
+          "url": "https://compare.fenxianglife.com/p/samsung-870-evo-gb2nhpsylr.html",
+          "title": "三星 870 EVO 1TB 天猫专营店券后价",
+          "shop": "天猫专营店",
+          "brand": "Samsung",
+          "condition": "全新"
+        },
+        {
+          "price_cny": 1599,
+          "tax_included": true,
+          "url": "https://detail.zol.com.cn/solid_state_drive/index1205383.shtml",
+          "title": "英睿达MX500 SATA 1TB 在售电商京东价",
+          "shop": "京东（中关村在线在售电商）",
+          "brand": "Crucial",
+          "condition": "全新"
+        }
+      ],
+      "median_cny": 2079.0,
+      "notes": "企业级1TB SATA未找到可核验的未打码全新价，计入消费级。870 EVO为消费级SATA。粉象页更新于2026-12-11 03:31，券后价不含返利；京东自营2172元写在正文，专营2059元与天猫2149元在1TB报价表。中关村在线870 EVO在售电商/去购买为2049元与2099元。MX500为消费级，中关村在线在售电商京东¥1599；同页参考报价749元和商家507–559元未采用。京东870 EVO商品页打码为2??2，与自营2172元的形态相符，但打码本身未当作价格。",
+      "n_listings": 6,
+      "for_21": true,
+      "for_unlock_37": true,
+      "write_ok": true,
+      "review_before_median": 2079.0,
+      "review_before_n": 6
+    },
+    {
+      "spec_pn": "STO-HDD-SAS12",
+      "description": "1.2TB 10K SAS 2.5\"",
+      "listings": [
+        {
+          "price_cny": 2599,
+          "tax_included": true,
+          "url": "https://item.jd.com/10105250140553.html",
+          "title": "希捷（SEAGATE）银河企业级硬盘 2.5英寸 SAS 10000rpm 12Gb/s 1.2TB【ST1200MM0009/129】Exos 10E2400",
+          "shop": "京东 玥曈电脑办公专营店",
+          "brand": "Seagate",
+          "condition": "全新盒装"
+        },
+        {
+          "price_cny": 735.5,
+          "tax_included": true,
+          "url": "https://item.jd.com/10112709812505.html",
+          "title": "希捷Seagate ST1200MM0099 G2G54 1.2T SAS 10K 12G 2.5英寸服务器",
+          "shop": "京东 网络存储硬盘小店",
+          "brand": "Seagate",
+          "condition": "在售未标注拆机"
+        }
+      ],
+      "median_cny": 1667.25,
+      "notes": "2条京东在售价，页面JSON未遮挡或促销文案给出单价。735.50为jdPrice/salePrice原文，标题无拆机/二手（页面「二手」只是京东通用Tab）。淘宝新伟科技要得电脑同型号索引价489，标题未写全新，未计入。中位数为两价平均。",
+      "n_listings": 2,
+      "for_21": false,
+      "for_unlock_37": true,
+      "write_ok": true,
+      "review_before_median": 1667.25,
+      "review_before_n": 2
+    },
+    {
+      "spec_pn": "STO-HDD-NLSAS4",
+      "description": "4TB 7.2K SAS 3.5\"",
+      "listings": [
+        {
+          "price_cny": 700,
+          "tax_included": true,
+          "url": "https://pcdetail.taobao.com/K1hKRVZWSitnUWc3UmhLdUtJTlI3dz09.html",
+          "title": "全新 银河 EXOS 7E8 ST4000NM0025 4T SAS 3.5 12G 企业级硬盘",
+          "shop": "淘宝（店铺名未在索引页显示）",
+          "brand": "Seagate",
+          "condition": "全新"
+        },
+        {
+          "price_cny": 660,
+          "tax_included": true,
+          "url": "https://sg.world.taobao.com/product/sas4tb%E4%BC%81%E4%B8%9A.htm",
+          "title": "全新Seagate/希捷ST4000NM0023 SAS服务器企业硬盘4tb磁盘陈列 4t",
+          "shop": "淘宝（新加坡站列表，店铺未列出）",
+          "brand": "Seagate",
+          "condition": "全新"
+        },
+        {
+          "price_cny": 720,
+          "tax_included": true,
+          "url": "https://sg.world.taobao.com/product/sas4tb%E4%BC%81%E4%B8%9A.htm",
+          "title": "全新Seagate/希捷ST4000NM001B SAS服务器企业硬盘4tb磁盘陈列4t",
+          "shop": "淘宝（新加坡站列表，店铺未列出）",
+          "brand": "Seagate",
+          "condition": "全新"
+        },
+        {
+          "price_cny": 740,
+          "tax_included": true,
+          "url": "https://sg.world.taobao.com/product/sas4tb%E4%BC%81%E4%B8%9A.htm",
+          "title": "全新Seagate/希捷ST4000NM025B SAS服务器企业硬盘4tb磁盘陈列4t",
+          "shop": "淘宝（新加坡站列表，店铺未列出）",
+          "brand": "Seagate",
+          "condition": "全新"
+        },
+        {
+          "price_cny": 780,
+          "tax_included": true,
+          "url": "https://sg.world.taobao.com/product/sas4tb%E4%BC%81%E4%B8%9A.htm",
+          "title": "全新Seagate/希捷ST4000NM003A SAS服务器企业硬盘 4tb磁盘陈列4t",
+          "shop": "淘宝（新加坡站列表，店铺未列出）",
+          "brand": "Seagate",
+          "condition": "全新"
+        },
+        {
+          "price_cny": 820,
+          "tax_included": true,
+          "url": "https://sg.world.taobao.com/product/sas4tb%E4%BC%81%E4%B8%9A.htm",
+          "title": "全新Seagate/希捷ST4000NM005A SAS服务器企业硬盘4tb磁盘陈列 4t",
+          "shop": "淘宝（新加坡站列表，店铺未列出）",
+          "brand": "Seagate",
+          "condition": "全新"
+        },
+        {
+          "price_cny": 858,
+          "tax_included": true,
+          "url": "https://sg.world.taobao.com/product/sas4tb%E4%BC%81%E4%B8%9A.htm",
+          "title": "全新Seagate/希捷ST4000NM0025 SAS服务器企业硬盘4tb磁盘陈列4t",
+          "shop": "淘宝（新加坡站列表，店铺未列出）",
+          "brand": "Seagate",
+          "condition": "全新"
+        }
+      ],
+      "median_cny": 740,
+      "notes": "7条，均标题写明全新且单型号SAS。新加坡淘宝列表页于2026-12-11抓到，页头写2026年12月，标价为人民币（旁注SGD换算）。ST4000NM0023是上一代Constellation ES.3 6Gb SAS，仍是3.5寸7.2K企业SAS。多容量一口价（如2T–18T标1109、3–6TB标158）已排除。SATA型号ST4000NM0035未用。",
+      "n_listings": 7,
+      "for_21": false,
+      "for_unlock_37": true,
+      "write_ok": true,
+      "review_before_median": 740,
+      "review_before_n": 7
+    },
+    {
+      "spec_pn": "STO-SSD-SAS320",
+      "description": "3.2TB SAS SSD",
+      "listings": [],
+      "median_cny": null,
+      "notes": "2026-12-12国内零售仍没有标题写明全新的3.2TB SAS写密集单容量（PM1643a MZILT3T2HBLS、Kioxia PM6-V KPM61VUG3T20、PM7-V KPM71VUG3T20）。比特网KPM71VUG3T20参考价3950同时把耐久写成1DWPD，且远低于同页全新3.84TB SAS（KPM71RUG3T84约5700、未标成色同料号约9000），不采用。淘宝「3.2TB CM7-V KCMY1VUG3T20 ¥32800」是PCIe 5.0，不是SAS。京东能看到的3.2TB P5620是U.2 NVMe。按全新国内零售不可得处理，中位数留空。",
+      "n_listings": 0,
+      "for_21": false,
+      "for_unlock_37": true,
+      "write_ok": false,
+      "review_before_median": null,
+      "review_before_n": 0
+    }
+  ],
+  "reviewed_at": "2026-12-12",
+  "review_note": "负责人要求复核 SAS18/SAS09/NLSAS10/SATA12/SAS080/SAS096；不足2条可靠全新价不写库。"
+}
