@@ -155,6 +155,8 @@ class DeviceUpdate(BaseModel):
     controller_count: Optional[float] = None
     max_controllers: Optional[float] = None
     controller_basis: Optional[str] = None
+    generation_coef: Optional[float] = None
+    generation_basis: Optional[str] = None
     is_archived: Optional[bool] = None
     archive_reason: Optional[str] = None
     bom_complete: Optional[bool] = None

@@ -194,6 +194,11 @@ class StoragePricingContext:
         b = self.brands.get(manufacturer.strip())
         return float(b.coefficient) if b and b.coefficient is not None else 1.0
 
+    @staticmethod
+    def get_generation_coef(device: Any) -> float:
+        val = getattr(device, "generation_coef", None)
+        return float(val) if val is not None else 1.0
+
     def _part_class(self, pn: str) -> str:
         pt = self.parts.get(pn)
         return (pt.part_class or "") if pt else ""
@@ -217,7 +222,7 @@ class StoragePricingContext:
         标配 / 满配合计只算默认选中项，新品价与备件价各一组；任一默认项缺价则该组合计为空。
         """
         options = self.device_options.get(device.standard_id or "", [])
-        coef = self.get_brand_coef(device.manufacturer)
+        coef = self.get_brand_coef(device.manufacturer) * self.get_generation_coef(device)
         group_meta = {g.name: g for g in self.option_groups}
         order = {g.name: i for i, g in enumerate(self.option_groups)}
 
@@ -472,7 +477,7 @@ class StoragePricingContext:
             return res
 
         tpl = self.templates.get(device.template_id) if device.template_id else None
-        coef = self.get_brand_coef(device.manufacturer)
+        coef = self.get_brand_coef(device.manufacturer) * self.get_generation_coef(device)
         bom_source = "device_bom" if own_boms else "template"
 
         # 配置器默认选中项：标配按标配数量，满配按上限（只改数量不换件），不再被模板或自动规则覆盖
@@ -716,6 +721,8 @@ class StoragePricingContext:
             "bom_complete": bom_complete,
             "price_source": price_source_label(has_device_bom, bom_complete, bom_source),
             "brand_coef": coef,
+            "generation_coef": getattr(device, "generation_coef", None),
+            "generation_basis": getattr(device, "generation_basis", None),
             "original_price": orig,
             "standard_price": std_price,
             "standard_exact": None if exact_std is None else round(exact_std, 2),

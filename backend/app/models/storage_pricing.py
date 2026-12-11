@@ -161,6 +161,9 @@ class StorageDevice(Base):
     controller_count = Column(Float)
     max_controllers = Column(Float)
     controller_basis = Column(Text)
+    # 代际系数：停产型号与在售同系列共用模板时，只乘在控制器和底座（apply_brand_coef 部件）上；空 = 1
+    generation_coef = Column(Float)
+    generation_basis = Column(Text)
     is_archived = Column(Boolean, nullable=False, default=False, index=True)
     archive_reason = Column(Text)
     # 型号 BOM 是否配齐：未配齐时整单走模板（保留自动推算），不使用型号 BOM

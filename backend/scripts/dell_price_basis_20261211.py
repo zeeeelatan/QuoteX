@@ -4,21 +4,18 @@
 并为标准配置页上、库内还没有的 Dell 具体件建档。新建部件不写价格，
 也不改已有部件的单价或公式。--apply 才写库，写前 pg_dump，可重复运行。
 
-试算：--report 只读库，按证据给出建议价并重算 3497 台，不写价格。
+试算：--report 按写库口径改会话、重算全库后回滚，写出新旧价工作簿。
+写库：--writeback 用同一口径提交，再逐台和试算工作簿比对，差异应为 0。
 
-口径（与证据表的 price_kind 一致，写在输出工作簿「口径」页）：
-- 取价只用标准订单码 pv_me5012_15246_vp 的新品行，以及证据里 source 为推算、
-  price_kind 为新品的控制器和机框。促销订单码和 price_kind=参考 不参与取值。
-- 机框用证据已标为新品的 8,982.33 美元（已扣默认维保和挡板，仍含电源）。
-  含维保残值在证据里标为参考，不作为建议价。
-- 戴尔官网价直接作新品价，不乘 0.55，也不乘戴尔品牌系数。
-  引擎仍会给控制器和底座乘品牌系数，所以试算时把部件单价先除以戴尔系数 1.15，
-  戴尔设备乘回去后等于官网价；其他品牌等于官网价 × 该品牌系数 / 1.15。
-- 规格件代表价 = 本次有戴尔建议价的具体件的中位数。其他品牌不参与中位数。
-- 同规格硬盘用该中位数，不乘品牌系数。
-- 停产代规格（SAS-2 初代、SAS-2 后继）= 在售 ME5012 价 × 库内公式里的代际比。
-- 仍挂在入门通用模板上的 ME4012、ME4024，整机再乘控制器与机框加权后的代际系数。
-- 没有覆盖到的规格件和部件保持现价，依据写「无 Dell 证据」。
+口径（负责人 2026-12-11 定，写在输出工作簿「口径」页）：
+- 只有控制器和机框用 Dell 价作新品价，不乘 0.55。控制器 = 证据 #416，机框 = 证据 #417。
+  乘品牌系数的控制器和底座，部件单价写成 Dell 价 / 戴尔系数 1.15，戴尔设备乘回去等于 Dell 价。
+- 停产代规格（SAS-2 初代、SAS-2 后继、SAS-2 机框）= 在售 Dell 价 × 库内公式里的代际比。
+- ME4012、ME4024 写 storage_device.generation_coef（控制器与机框加权后的代际系数），
+  引擎只乘在控制器和底座上；ME4084 照原口径不写。
+- 通用硬盘不用 Dell 价，保留库内现价；Dell 单盘价只留在 part_price_evidence。
+  新建的 Dell 硬盘具体件沿用所属规格件价，其余新建件保持未定价。
+- HBA、挡板、电源线、维保等其他 Dell 证据不写价；其他品牌具体件不改。
 """
 from __future__ import annotations
 
@@ -26,7 +23,6 @@ import argparse
 import hashlib
 import os
 import re
-import statistics
 import subprocess
 import sys
 from collections import defaultdict
@@ -48,7 +44,7 @@ from app.models.storage_pricing import (
     StoragePartClassParam,
     StoragePricingPart,
 )
-from app.storage_pricing.engine import _round100, load_storage_context
+from app.storage_pricing.engine import load_storage_context
 from app.storage_pricing.layers import LAYER_CONCRETE, LAYER_SPEC
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -424,194 +420,230 @@ def pg_dump(path: Path) -> None:
     subprocess.run(cmd, check=True, env=env)
 
 
-def median(values: List[float]) -> float:
-    return float(statistics.median(values))
+EVIDENCE_CTL_TITLE = "12Gb SAS 单控制器"
+EVIDENCE_FRM_TITLE = "ME5012 机框 210-BBII"
+# 只写这两个家族的 Dell 价：控制器、机框。硬盘、线缆、导轨、HBA、挡板、电源线、维保都不写价。
+PRICED_CLASSES = ("控制器模块", "控制框")
+GEN_MODEL_BASIS = (
+    "停产型号，与在售 {live} 共用入门通用模板。代际系数只乘控制器和底座，硬盘等通用件不打折。"
+    "系数 = (2×控制器×1/1.5 + 机框×1/1.1) / (2×控制器 + 机框)，用 ME5012 拆出的不含税人民币价加权"
+    "（证据 #{ctl_id}、#{frm_id}），保留 4 位小数。"
+)
 
 
-def build_price_book(catalog: Dict[str, Any], ctx) -> Dict[str, Any]:
-    """给出每个部件的戴尔口径建议价，以及试算时塞进引擎的单价（控制器和底座已除以戴尔系数）。"""
+def base_evidence(db: Session) -> Dict[str, PartPriceEvidence]:
+    rows = {}
+    for title in (EVIDENCE_CTL_TITLE, EVIDENCE_FRM_TITLE):
+        row = (
+            db.query(PartPriceEvidence)
+            .filter(PartPriceEvidence.pn == title, PartPriceEvidence.price_kind == "新品",
+                    PartPriceEvidence.source_type == "推算")
+            .one()
+        )
+        rows[title] = row
+    return rows
+
+
+def build_plan(catalog: Dict[str, Any], ctx, base: Dict[str, PartPriceEvidence]) -> Dict[str, Any]:
+    """写库计划：控制器、机框写 Dell 价；Dell 硬盘具体件沿用规格件现价；ME4012/ME4024 写代际系数。"""
     dell_coef = 1.15
-    brand = ctx.brands.get("戴尔&易安信/DELL&EMC")
+    brand = ctx.brands.get(BRAND_MFR["Dell"])
     if brand and brand.coefficient:
         dell_coef = float(brand.coefficient)
-    ctl = catalog["controller"]
-    frm = catalog["chassis"]
-    spec_price: Dict[str, float] = {}
-    spec_basis: Dict[str, str] = {}
-    for pn, factor in CTL_SPECS.items():
-        spec_price[pn] = ctl * factor
-        if factor == 1:
-            spec_basis[pn] = "ME5012 标准页拆出的 12Gb SAS 单控制器，在售入门混合档，不乘系数"
-        elif abs(factor - GEN_CTL_S2) < 1e-9:
-            spec_basis[pn] = "停产代：库内公式 SAS-3 入门控制器 = 初代 × 1.5，建议代际系数 1/1.5"
+    ctl_ev = base[EVIDENCE_CTL_TITLE]
+    frm_ev = base[EVIDENCE_FRM_TITLE]
+    ctl = float(ctl_ev.price_cny_ex_tax)
+    frm = float(frm_ev.price_cny_ex_tax)
+    if abs(ctl - catalog["controller"]) > 1e-6 or abs(frm - catalog["chassis"]) > 1e-6:
+        raise RuntimeError("库内推算证据与证据表的控制器或机框价不一致，先重新导入证据")
+
+    parts: Dict[str, Dict[str, Any]] = {}
+
+    def add(pn: str, ev: PartPriceEvidence, factor: float, factor_text: str, nature: str, basis: str) -> None:
+        part = ctx.parts.get(pn)
+        if part is None:
+            raise RuntimeError(f"部件库没有 {pn}")
+        if part.part_class not in PRICED_CLASSES:
+            raise RuntimeError(f"{pn} 不是控制器或机框，不写 Dell 价")
+        base_price = float(ev.price_cny_ex_tax)
+        dell_price = base_price * factor
+        if part.apply_brand_coef:
+            # 引擎会给控制器和底座乘品牌系数，先除以戴尔系数，戴尔设备乘回去等于 Dell 价。
+            formula = f"={base_price!r}{factor_text}/{dell_coef!r}"
+            value = None
         else:
-            spec_basis[pn] = "停产代：库内公式 SAS-2 后继 = 初代 × 1.3，相对在售 SAS-3 为 1.3/1.5"
-    for pn, factor in FRM_SPECS.items():
-        spec_price[pn] = frm * factor
-        if factor == 1:
-            spec_basis[pn] = "ME5012 标准页拆出的机框（已扣默认维保和挡板，仍含电源），在售入门混合 2U 档"
-        else:
-            spec_basis[pn] = "停产代：库内公式 SAS-3 入门机框 = 初代 × 1.1，建议代际系数 1/1.1"
-    by_spec: Dict[Tuple, List[float]] = defaultdict(list)
-    drive_concrete: Dict[str, float] = {}
-    for drive in catalog["drives"]:
-        key = (drive["gb"], drive["media"], drive["interface"])
-        by_spec[key].append(drive["cny"])
-        drive_concrete[drive["pn"]] = drive["cny"]
-    disk_spec_price: Dict[str, float] = {}
-    disk_basis: Dict[str, str] = {}
-    for (gb, media, interface), prices in by_spec.items():
-        pn = spec_pn_for_disk(gb, media, interface)
-        # 已有规格件优先沿用库内 PN（2.4TB / 8TB / 3.84TB 的编号不是按这个规则生成的）。
-        for existing, part in ctx.parts.items():
-            attrs = part.attrs or {}
-            if (part.layer == LAYER_SPEC and part.part_class == "硬盘"
-                    and attrs.get("capacity_gb") == gb and attrs.get("media") == media
-                    and attrs.get("interface") == interface):
-                pn = existing
-                break
-        mid = median(prices)
-        disk_spec_price[pn] = mid
-        disk_basis[pn] = f"Dell 同规格具体件中位数，{len(prices)} 个价格：{'、'.join(str(round(p, 2)) for p in prices)}"
-        spec_price[pn] = mid
-        spec_basis[pn] = disk_basis[pn]
-    for cable in catalog["cables"]:
-        spec_price[cable["spec_pn"]] = cable["cny"]
-        spec_basis[cable["spec_pn"]] = "ME5012 标准页数量组单价，促销页不采用"
-    for rail in catalog["rails"]:
-        spec_price[rail["spec_pn"]] = rail["cny"]
-        spec_basis[rail["spec_pn"]] = "相对「无导轨」的加价，即导轨单价"
+            formula = None
+            value = dell_price
+        parts[pn] = {
+            "dell_price": dell_price,
+            "formula": formula,
+            "value": value,
+            "nature": nature,
+            "base_evidence": ev,
+            "factor": factor,
+            "factor_text": factor_text,
+            "basis": basis,
+        }
 
-    def brand_coef(name: Optional[str]) -> float:
-        if not name:
-            return 1.0
-        mfr = BRAND_MFR.get(name)
-        row = ctx.brands.get(mfr) if mfr else None
-        if row and row.coefficient:
-            return float(row.coefficient)
-        return 1.0
+    add("STO-CTL-MOD-HYB-E", ctl_ev, 1.0, "", "A级官网实价",
+        "ME5012 标准页拆出的 12Gb SAS 单控制器，在售入门混合档，不乘 0.55，引擎单价 = Dell 价 / 戴尔系数")
+    add("STO-CTL-MOD-HYB-E-S3", ctl_ev, 1.0, "", "A级官网实价",
+        "同 STO-CTL-MOD-HYB-E：SAS-3 入门档就是 ME5012 这一档的细拆")
+    add("STO-CTL-MOD-HYB-E-S2", ctl_ev, GEN_CTL_S2, "/1.5", "同族代差推算",
+        "停产 SAS-2 初代：在售 Dell 价 × 1/1.5（库内公式 SAS-3 入门控制器 = 初代 × 1.5）")
+    add("STO-CTL-MOD-HYB-E-G2", ctl_ev, GEN_CTL_G2, "*1.3/1.5", "同族代差推算",
+        "停产 SAS-2 后继：在售 Dell 价 × 1.3/1.5（库内公式 SAS-2 后继 = 初代 × 1.3）")
+    add("STO-FRM-HYB-E", frm_ev, 1.0, "", "A级官网实价",
+        "ME5012 标准页拆出的机框（已扣默认维保和挡板，仍含电源），在售入门混合 2U 档")
+    add("STO-FRM-HYB-E-S3", frm_ev, 1.0, "", "A级官网实价",
+        "同 STO-FRM-HYB-E：SAS-3 入门机框就是 ME5012 这一档")
+    add("STO-FRM-HYB-E-S2", frm_ev, GEN_FRM_S2, "/1.1", "同族代差推算",
+        "停产 SAS-2 机框：在售 Dell 价 × 1/1.1（库内公式 SAS-3 入门机框 = 初代 × 1.1）")
+    add("403-BCPD", ctl_ev, 1.0, "", "A级官网实价",
+        "ME5012 标准页单控与双控差价，一个控制器 7,912 美元，不乘系数")
+    add("DELL-FRM-ME5012", frm_ev, 1.0, "", "A级官网实价",
+        "该件说明里的 210-BBII 就是这次拆出的 ME5012 机框。该件不乘品牌系数，单价直接写 Dell 价")
 
-    concrete_price: Dict[str, float] = {}
-    concrete_basis: Dict[str, str] = {}
-    concrete_price["403-BCPD"] = ctl
-    concrete_basis["403-BCPD"] = "标准页单控与双控差价，一个控制器 7,912 美元，不乘系数"
-    if catalog["spare"] is not None:
-        concrete_basis["403-BCPD"] += f"。备件为 Kahn 翻新价，折人民币 {catalog['spare']:.2f}，未扣英国增值税，可信低"
-    concrete_price["DELL-FRM-ME5012"] = frm
-    concrete_basis["DELL-FRM-ME5012"] = "该件说明里的 210-BBII 就是这次拆出的 ME5012 机框"
-    for pn, price in drive_concrete.items():
-        concrete_price[pn] = price
-        concrete_basis[pn] = "ME5012 标准页该型号盘的单价"
-    for cable in catalog["cables"]:
-        concrete_price[cable["pn"]] = cable["cny"]
-        concrete_basis[cable["pn"]] = spec_basis[cable["spec_pn"]]
-    for rail in catalog["rails"]:
-        concrete_price[rail["pn"]] = rail["cny"]
-        concrete_basis[rail["pn"]] = spec_basis[rail["spec_pn"]]
-
+    # Dell 硬盘具体件：不用 Dell 价，沿用所属规格件的现价（公式照抄，规格件改价时一起变）。
+    follow: Dict[str, Dict[str, Any]] = {}
+    unpriced: List[str] = []
     for pn, part in ctx.parts.items():
-        if pn in concrete_price or pn in KEEP_CURRENT_DELL:
+        if not (part.remark or "").startswith("D-069 ") or pn in parts:
             continue
-        if part.layer != LAYER_CONCRETE or not part.spec_pn or part.spec_pn not in spec_price:
-            continue
-        if part.part_class not in ("控制器模块", "控制框"):
-            continue
-        if (part.brand or "") == "Dell":
-            continue
-        base = spec_price[part.spec_pn]
-        coef = brand_coef(part.brand) / dell_coef
-        concrete_price[pn] = base * coef
-        concrete_basis[pn] = (
-            f"同档位 Dell 价 {base:.2f} × {part.brand} 品牌系数 "
-            f"{brand_coef(part.brand):.2f}/{dell_coef:.2f}"
-        )
+        spec = ctx.parts.get(part.spec_pn) if part.spec_pn else None
+        has_spec_price = spec is not None and ctx.part_prices.get(spec.pn) is not None
+        if part.part_class == "硬盘" and part.layer == LAYER_CONCRETE and has_spec_price:
+            follow[pn] = {
+                "spec_pn": spec.pn,
+                "formula": spec.price_formula,
+                "value": spec.price_value,
+                "nature": spec.price_nature,
+            }
+        else:
+            unpriced.append(pn)
 
-    model_coef = (2 * ctl * GEN_CTL_S2 + frm * GEN_FRM_S2) / (2 * ctl + frm)
+    model_coef = round((2 * ctl * GEN_CTL_S2 + frm * GEN_FRM_S2) / (2 * ctl + frm), 4)
     return {
         "dell_coef": dell_coef,
-        "spec_price": spec_price,
-        "spec_basis": spec_basis,
-        "concrete_price": concrete_price,
-        "concrete_basis": concrete_basis,
-        "spare": {"403-BCPD": catalog["spare"]} if catalog["spare"] is not None else {},
-        "model_coef": model_coef,
         "controller": ctl,
         "chassis": frm,
+        "ctl_evidence_id": ctl_ev.id,
+        "frm_evidence_id": frm_ev.id,
+        "parts": parts,
+        "follow": follow,
+        "unpriced": sorted(unpriced),
+        "model_coef": model_coef,
     }
 
 
-def suggestion_for(pn: str, part, book: Dict[str, Any]) -> Tuple[Optional[float], str, bool]:
-    """返回（建议价, 依据, 是否改了价）。建议价是戴尔口径或已乘好品牌系数的具体件价，还没除以 1.15。"""
-    if pn in book["concrete_price"]:
-        return book["concrete_price"][pn], book["concrete_basis"][pn], True
-    if part is not None and part.layer == LAYER_SPEC and pn in book["spec_price"]:
-        return book["spec_price"][pn], book["spec_basis"][pn], True
-    return None, "无 Dell 证据", False
+def _derived_evidence(db: Session, pn: str, row: Dict[str, Any]) -> Tuple[PartPriceEvidence, bool]:
+    ev: PartPriceEvidence = row["base_evidence"]
+    title = f"{pn} Dell 口径新品价"
+    found = (
+        db.query(PartPriceEvidence)
+        .filter(PartPriceEvidence.domain == "存储", PartPriceEvidence.pn == pn,
+                PartPriceEvidence.price_kind == "新品", PartPriceEvidence.source_type == "推算",
+                PartPriceEvidence.title == title)
+        .one_or_none()
+    )
+    factor_note = "" if row["factor"] == 1 else f"，乘代际比 {row['factor']:.4f}（{row['factor_text']}）"
+    fields = dict(
+        site=ev.site, order_code=ev.order_code, url=ev.url,
+        raw_price=None if ev.raw_price is None else float(ev.raw_price) * row["factor"],
+        currency=ev.currency, tax_included=ev.tax_included, fx_rate=ev.fx_rate,
+        price_cny_ex_tax=row["dell_price"],
+        derivation=f"= 证据 #{ev.id}（{ev.pn}）{factor_note}。{row['basis']}",
+        collected_at=ev.collected_at, confidence=ev.confidence,
+        note="D-069 写库：部件价格证据必须挂在本部件 PN 上，所以从基础推算行派生一行。",
+    )
+    if found is not None:
+        for k, v in fields.items():
+            setattr(found, k, v)
+        return found, False
+    new = PartPriceEvidence(domain="存储", pn=pn, price_kind="新品", source_type="推算", title=title, **fields)
+    db.add(new)
+    return new, True
 
 
-def trial_prices(ctx, book: Dict[str, Any]) -> Dict[str, Optional[float]]:
-    """复制一份部件单价。覆盖到的控制器和底座写入 戴尔口径价/戴尔系数，硬盘写入中位数。"""
-    prices = dict(ctx.part_prices)
-    dell_coef = book["dell_coef"]
-    for pn, price in book["spec_price"].items():
-        part = ctx.parts.get(pn)
-        if part is None:
-            continue
-        if part.apply_brand_coef and part.part_class in ("控制器模块", "控制框"):
-            prices[pn] = price / dell_coef
-        else:
-            prices[pn] = price
-    for pn, price in book["concrete_price"].items():
-        part = ctx.parts.get(pn)
-        if part is None or pn not in ctx.parts:
-            continue
-        if part.apply_brand_coef and part.part_class in ("控制器模块", "控制框"):
-            base = book["spec_price"].get(part.spec_pn)
-            if (part.brand or "") == "Dell":
-                prices[pn] = price / dell_coef
-            elif base is not None:
-                prices[pn] = base / dell_coef
-        else:
-            prices[pn] = price
-    return prices
-
-
-def compute_all(ctx, devices: List[StorageDevice], prices: Dict[str, Optional[float]]) -> Dict[int, Dict[str, Any]]:
-    saved = ctx.part_prices
-    ctx.part_prices = prices
-    try:
-        out = {}
-        for device in devices:
-            res = ctx.compute_device(device)
-            out[device.id] = res
-        return out
-    finally:
-        ctx.part_prices = saved
-
-
-def apply_model_generation(new: Dict[int, Dict[str, Any]], devices: List[StorageDevice], coef: float) -> Dict[int, str]:
-    by_model: Dict[str, List[StorageDevice]] = defaultdict(list)
-    for device in devices:
-        by_model[device.model].append(device)
-    notes = {}
+def apply_plan(db: Session, plan: Dict[str, Any], devices: List[StorageDevice]) -> Dict[str, int]:
+    """把计划写进会话并 flush。调用方决定提交还是回滚。"""
+    stamp = "2026-12-11"
+    created = 0
+    evidence: Dict[str, PartPriceEvidence] = {}
+    for pn, row in plan["parts"].items():
+        ev, is_new = _derived_evidence(db, pn, row)
+        evidence[pn] = ev
+        created += int(is_new)
+    db.flush()
+    for pn, row in plan["parts"].items():
+        part = db.query(StoragePricingPart).filter(StoragePricingPart.pn == pn).one()
+        part.price_formula = row["formula"]
+        part.price_value = row["value"]
+        part.price_nature = row["nature"]
+        part.price_source = f"Dell 官网 ME5012 标准页 {STANDARD_ORDER} 拆出（证据 #{evidence[pn].id}）"
+        part.price_date = stamp
+        part.price_evidence_id = evidence[pn].id
+        part.remark = (
+            f"D-069 写库：控制器和机框用 Dell 价作新品价，不乘 0.55。Dell 口径价 {row['dell_price']:.2f} 元。"
+            f"{row['basis']}。"
+        )
+    for pn, row in plan["follow"].items():
+        part = db.query(StoragePricingPart).filter(StoragePricingPart.pn == pn).one()
+        part.price_formula = row["formula"]
+        part.price_value = row["value"]
+        part.price_nature = row["nature"]
+        part.price_source = f"沿用规格件 {row['spec_pn']}"
+        part.price_date = stamp
+        part.price_evidence_id = None
+        part.remark = (
+            "D-069 新建。通用硬盘不用 Dell 价，新品价沿用所属规格件现价；"
+            "Dell 单盘价只留在 part_price_evidence 作参考，不关联到本件。PN 是选项标识，不是订购号。"
+        )
+    for pn in plan["unpriced"]:
+        part = db.query(StoragePricingPart).filter(StoragePricingPart.pn == pn).one()
+        part.remark = (
+            "D-069 新建。保持未定价：只有控制器和机框用 Dell 价，"
+            "硬盘、线缆、导轨的 Dell 价只留在 part_price_evidence 作参考，不关联到本件。"
+        )
+    by_model = {d.model: d for d in devices}
+    gen_devices = 0
     for old_name, live_name in DISCONTINUED_MODELS.items():
-        lives = by_model.get(live_name) or []
-        if not lives:
+        device = by_model.get(old_name)
+        if device is None:
             continue
-        live = lives[0]
-        live_res = new[live.id]
-        for device in by_model.get(old_name) or []:
-            res = new[device.id]
-            res["standard_price"] = _round100((live_res["standard_price"] or 0) * coef)
-            res["full_price"] = _round100((live_res["full_price"] or 0) * coef)
-            res["standard_exact"] = None if live_res["standard_exact"] is None else live_res["standard_exact"] * coef
-            res["full_exact"] = None if live_res["full_exact"] is None else live_res["full_exact"] * coef
-            notes[device.id] = (
-                f"停产型号，按同系列在售 {live_name} 的试算价 × {coef:.4f}。"
-                f"系数 = (2×控制器×1/1.5 + 机框×1/1.1) / (2×控制器 + 机框)，"
-                "分子分母都用 ME5012 拆出的不含税人民币价，硬盘不另打折。"
-            )
-    return notes
+        device.generation_coef = plan["model_coef"]
+        device.generation_basis = GEN_MODEL_BASIS.format(
+            live=live_name, ctl_id=plan["ctl_evidence_id"], frm_id=plan["frm_evidence_id"])
+        gen_devices += 1
+    db.flush()
+    return {
+        "priced": len(plan["parts"]), "followed": len(plan["follow"]), "unpriced": len(plan["unpriced"]),
+        "evidence_created": created, "generation_devices": gen_devices,
+    }
+
+
+def compute_all(ctx, devices: List[StorageDevice]) -> Dict[int, Dict[str, Any]]:
+    return {device.id: ctx.compute_device(device) for device in devices}
+
+
+def verify_against_report(path: Path, results: Dict[int, Dict[str, Any]]) -> int:
+    """写库后的全库测算与试算工作簿「型号」页的标配、满配建议价逐台比对，返回不一致台数。"""
+    ws = load_workbook(path)["型号"]
+    diffs = 0
+    seen = 0
+    for row in ws.iter_rows(min_row=2, values_only=True):
+        if row[0] is None:
+            continue
+        seen += 1
+        res = results.get(int(row[0]))
+        if res is None or res.get("standard_price") != row[8] or res.get("full_price") != row[11]:
+            diffs += 1
+            print(f"  不一致 id={row[0]} 试算 {row[8]}/{row[11]} 写库后 "
+                  f"{None if res is None else res.get('standard_price')}/{None if res is None else res.get('full_price')}")
+    if seen != len(results):
+        print(f"  台数不一致：工作簿 {seen}，库内 {len(results)}")
+        diffs += abs(seen - len(results))
+    return diffs
 
 
 def rate(old: Optional[float], new: Optional[float]) -> Optional[float]:
@@ -636,28 +668,27 @@ def style_header(ws, ncol: int) -> None:
             cell.border = THIN
 
 
-def write_report(path: Path, ctx, devices, old, new, book, notes, evidence_stats) -> Dict[str, Any]:
+def write_report(path: Path, ctx_old, ctx_new, devices, old, new, plan, notes, evidence_stats) -> Dict[str, Any]:
     wb = Workbook()
-    calibri = Font(name="Arial", size=10)
 
     ws = wb.active
     ws.title = "口径"
+    dc = plan["dell_coef"]
     lines = [
-        "Dell 价格基准试算口径（2026-12-11，只预览，没有写入部件价格）",
+        "Dell 价格基准试算与写库口径（2026-12-11，负责人已定）",
         "",
-        "1. 新品价取美国站标准订单码 pv_me5012_15246_vp 的 Dell Price。中国站这次没有阵列在线价。美元按证据里的 6.6706 折人民币，不含美国销售税，也不乘库内 0.55。",
-        "2. 控制器新品价是单控与双控的差价：7,912 美元，折人民币见部件页。两行在页面上标了 No longer available，差价仍印着，证据可信等级为中。",
-        f"3. 机框新品价用证据表里 price_kind=新品 的推算行：{book['chassis']:.2f} 元。计算式是起步价减去默认数量件、双控、默认 3 年 ProSupport 和挡板，电源差价为 0，仍留在机框里。含维保和挡板的残值在证据里是参考，不作为建议价。",
-        f"4. 戴尔品牌系数是 {book['dell_coef']:.2f}。试算型号价时，控制器和底座的引擎单价 = 建议价 / {book['dell_coef']:.2f}，引擎再乘各品牌系数。戴尔设备乘回去等于官网拆出价；其他品牌 = 同档位戴尔价 × 该品牌系数 / {book['dell_coef']:.2f}。硬盘、线缆、导轨不乘品牌系数。",
-        "5. 规格件代表价是挂在它下面、这次有戴尔建议价的具体件的中位数。其他品牌的推出价不参与中位数。2.4TB 10K SAS 有三笔，8TB 7.2K 有两笔（ISE 与 SED 取中位数）。",
-        "6. 在售锚是 ME5012，对应入门混合。通用档和 SAS-3 档都写成这个价：设备库把 ME5012 放在入门通用模板上，SAS-3 规格是同一档的细拆，库内 1.5 倍是未校准的公式。",
-        f"7. 停产代规格：SAS-2 初代控制器 × {GEN_CTL_S2:.4f}（1/1.5），SAS-2 后继控制器 × {GEN_CTL_G2:.4f}（1.3/1.5），SAS-2 机框 × {GEN_FRM_S2:.4f}（1/1.1）。依据是库内已有公式，不是促销页价格。",
-        f"8. ME4012、ME4024 仍挂在和 ME5012、ME5024 相同的入门通用模板上。型号建议价改为在售同系列试算价 × {book['model_coef']:.4f}。这个系数是控制器代际比和机框代际比按 ME5012 拆出的金额加权，硬盘不另打折。ME4084 的在售对应型号 ME5084 配置页没拆开，不乘代际系数。",
-        "9. 促销订单码、ME5084 未拆开的整机价、Unity 210-BEEK、PowerStore 1200T 都不进入部件建议价。10Gb 控制器 403-BCPF 和 ME5024 机框 210-BBOO 不是这次拆出的 SKU，保持现价。",
-        "10. 标准页上的硬盘、SAS 线和 2U 导轨已建具体件。证据没有给出这些选项的 Dell SKU，PN 用选项标识，备注里写明不是订购号。挡板、电源线、HBA、维保和挡片不建件。",
-        f"11. 证据入库：新写入 {evidence_stats.get('evidence_inserted', 0)} 行，已存在跳过 {evidence_stats.get('evidence_skipped', 0)} 行。新建部件 {evidence_stats.get('parts_created', 0)} 个。",
-        "12. 没有 Dell 证据的规格件和部件，建议价等于现价，依据为「无 Dell 证据」。变化率是建议价相对现价，现价是引擎里的部件单价（乘品牌系数之前）。",
-        "13. 2026-12-11 重新打开 ME5012 和 ME5224 配置页。未选中的硬盘只显示一个加价，数量最小为 1；选中后才显示 Qty 和每块价。ME5012 已选 12TB 是每块 2,792.89 美元，2.4TB 的 1,509 美元和 8TB 的 2,060.40 美元与这条单价衔接，都是单盘价，没有把维保算进去。3.84TB SSD 的 30,945.87 美元同样是单盘加价。促销页同一选项的目录价是 35,587.75 美元，等于 30,945.87×1.15；页面上的 13,370.82 到 18,560.54 美元是打折后的单盘价，不是更少的盘。少数促销页目录价正好是单盘目录价的 2 倍，那些行已改成单盘价，促销价仍不进入建议价。",
+        "1. 只有控制器和机框用 Dell 价作新品价。Dell 价取美国站标准订单码 pv_me5012_15246_vp，美元按证据里的 6.6706 折人民币，不含美国销售税，不乘库内 0.55。",
+        f"2. 控制器 Dell 价 {plan['controller']:.2f} 元（证据 #{plan['ctl_evidence_id']}，单控与双控差价 7,912 美元）。机框 Dell 价 {plan['chassis']:.2f} 元（证据 #{plan['frm_evidence_id']}，起步价扣默认数量件、双控、默认 ProSupport 和挡板，电源仍含在机框里）。",
+        f"3. 戴尔品牌系数是 {dc:.2f}。乘品牌系数的控制器和底座，部件单价写成 Dell 价 / {dc:.2f}，戴尔设备乘回去等于 Dell 价；其他品牌走同一规格件时 = Dell 价 × 该品牌系数 / {dc:.2f}。DELL-FRM-ME5012 本身不乘品牌系数，直接写 Dell 价。",
+        "4. 在售入门混合档的通用规格件和 SAS-3 规格件都写 ME5012 这一档的价。停产代规格件：SAS-2 初代控制器 × 1/1.5，SAS-2 后继控制器 × 1.3/1.5，SAS-2 机框 × 1/1.1，比值来自库内已有公式。",
+        f"5. ME4012、ME4024 与 ME5012、ME5024 共用入门通用模板。型号写代际系数 generation_coef = {plan['model_coef']:.4f}，只乘在控制器和底座上，硬盘等通用件不打折。系数 = (2×控制器×1/1.5 + 机框×1/1.1) / (2×控制器 + 机框)。ME4084 照原口径，不写代际系数。",
+        "6. 通用硬盘（HDD、SAS/NL-SAS、SSD 各容量）不用 Dell 价，新品价保留库内现价。Dell 的单盘价只留在 part_price_evidence 作参考，不关联到部件。",
+        f"7. 新建的 Dell 硬盘具体件里，所属规格件有价的 {len(plan['follow'])} 个沿用规格件现价（公式照抄）；其余 {len(plan['unpriced'])} 个新建件（新硬盘规格件、所属规格件没价的硬盘、线缆、导轨）保持未定价。",
+        "8. HBA、挡板、电源线、维保、挡片等其他 Dell 证据不写价，只留证据。HPE、NetApp 等其他品牌的具体控制器和机框沿用各自的目录价证据，不改。",
+        "9. 部件价格证据必须挂在本部件 PN 上，所以每个写价的部件从基础推算行派生一行 part_price_evidence（来源 推算、类型 新品），部件的 price_evidence_id 指向它。",
+        "10. DELL-CTL-ME5-10G-PAIR-CTL（10Gb iSCSI，SKU 不同）和 DELL-FRM-ME5024（配置页没拆开）保持现价。ME5084 整机价、促销订单码、Unity 210-BEEK、PowerStore 1200T 不进入部件价。",
+        f"11. 证据入库：新写入 {evidence_stats.get('evidence_inserted', 0)} 行，已存在跳过 {evidence_stats.get('evidence_skipped', 0)} 行。",
+        "12. 现价和新价都是引擎里的部件单价（乘品牌系数之前）。Dell 口径价是乘回戴尔系数后的 Dell 价。",
     ]
     for i, text in enumerate(lines, start=1):
         ws.cell(i, 1, text).font = FONT_H if i == 1 else FONT
@@ -665,49 +696,50 @@ def write_report(path: Path, ctx, devices, old, new, book, notes, evidence_stats
     ws.column_dimensions["A"].width = 140
     ws.row_dimensions[1].height = 24
 
-    part_headers = ["PN", "层级", "类别", "品牌", "所属规格件", "现价", "建议价", "变化率", "依据证据", "现备件价", "建议备件价"]
+    part_headers = ["PN", "层级", "类别", "品牌", "所属规格件", "现价", "新价", "变化率", "Dell 口径价", "证据", "依据"]
     parts_ws = wb.create_sheet("部件")
     specs_ws = wb.create_sheet("规格件")
     for sheet in (parts_ws, specs_ws):
         for c, h in enumerate(part_headers, start=1):
             sheet.cell(1, c, h)
     part_rows = []
-    spec_rows = []
-    for pn, part in sorted(ctx.parts.items(), key=lambda kv: (kv[1].part_class or "", kv[0])):
-        current = ctx.part_prices.get(pn)
-        suggested, basis, covered = suggestion_for(pn, part, book)
-        show = suggested if covered else current
-        spare_now = ctx.spare_prices.get(pn)
-        spare_new = book["spare"].get(pn)
-        part_rows.append((pn, part, current, show, basis if covered else "无 Dell 证据", spare_now, spare_new if spare_new is not None else spare_now, covered))
-        if part.layer == LAYER_SPEC:
-            spec_rows.append(part_rows[-1])
+    for pn, part in sorted(ctx_new.parts.items(), key=lambda kv: (kv[1].part_class or "", kv[0])):
+        row = plan["parts"].get(pn)
+        if row is not None:
+            basis, dell, ev = row["basis"], row["dell_price"], f"#{part.price_evidence_id}" if part.price_evidence_id else "派生推算行"
+        elif pn in plan["follow"]:
+            basis, dell, ev = f"通用硬盘不用 Dell 价，沿用规格件 {plan['follow'][pn]['spec_pn']} 现价", None, None
+        elif pn in plan["unpriced"]:
+            basis, dell, ev = "D-069 新建件，保持未定价", None, None
+        else:
+            basis, dell, ev = "无改动", None, None
+        part_rows.append((pn, part, ctx_old.part_prices.get(pn), ctx_new.part_prices.get(pn), dell, ev, basis))
 
     def fill_parts(sheet, rows):
-        for r, (pn, part, current, show, basis, spare_now, spare_new, _covered) in enumerate(rows, start=2):
+        for r, (pn, part, current, newp, dell, ev, basis) in enumerate(rows, start=2):
             sheet.cell(r, 1, pn)
             sheet.cell(r, 2, part.layer)
             sheet.cell(r, 3, part.part_class)
             sheet.cell(r, 4, part.brand)
             sheet.cell(r, 5, part.spec_pn)
             sheet.cell(r, 6, None if current is None else round(current, 2))
-            sheet.cell(r, 7, None if show is None else round(show, 2))
-            sheet.cell(r, 8, f'=IF(OR(F{r}="",F{r}=0),"",(G{r}-F{r})/F{r})')
-            sheet.cell(r, 9, basis)
-            sheet.cell(r, 10, None if spare_now is None else round(spare_now, 2))
-            sheet.cell(r, 11, None if spare_new is None else round(spare_new, 2))
-            if basis == "无 Dell 证据":
-                sheet.cell(r, 9).fill = FILL_NOTE
+            sheet.cell(r, 7, None if newp is None else round(newp, 2))
+            sheet.cell(r, 8, f'=IF(OR(F{r}="",F{r}=0,G{r}=""),"",(G{r}-F{r})/F{r})')
+            sheet.cell(r, 9, None if dell is None else round(dell, 2))
+            sheet.cell(r, 10, ev)
+            sheet.cell(r, 11, basis)
+            if basis == "无改动":
+                sheet.cell(r, 11).fill = FILL_NOTE
         style_header(sheet, len(part_headers))
-        for col, width in enumerate([28, 10, 14, 12, 28, 14, 14, 12, 72, 14, 14], start=1):
+        for col, width in enumerate([28, 10, 14, 12, 28, 14, 14, 12, 14, 12, 72], start=1):
             sheet.column_dimensions[get_column_letter(col)].width = width
         for r in range(2, sheet.max_row + 1):
-            for col in (6, 7, 10, 11):
+            for col in (6, 7, 9):
                 sheet.cell(r, col).number_format = '#,##0.00'
             sheet.cell(r, 8).number_format = '0.00%'
 
     fill_parts(parts_ws, part_rows)
-    fill_parts(specs_ws, spec_rows)
+    fill_parts(specs_ws, [r for r in part_rows if r[1].layer == LAYER_SPEC])
 
     model_headers = ["id", "标准号", "厂商", "系列", "型号", "家族", "模板",
                      "标配现价", "标配建议价", "标配变化率", "满配现价", "满配建议价", "满配变化率", "标配价差", "说明"]
@@ -823,23 +855,22 @@ def write_report(path: Path, ctx, devices, old, new, book, notes, evidence_stats
     uncovered = wb.create_sheet("未覆盖")
     for c, h in enumerate(["范围", "PN或型号", "现价", "原因"], start=1):
         uncovered.cell(1, c, h)
-    urows = []
-    for pn, part in sorted(ctx.parts.items()):
-        _suggested, basis, covered = suggestion_for(pn, part, book)
-        if covered:
-            continue
-        if part.layer == LAYER_SPEC:
-            urows.append(("规格件", pn, ctx.part_prices.get(pn), "无 Dell 证据，建议价保持现价"))
+    urows = [
+        ("规格件", pn, ctx_new.part_prices.get(pn), "无 Dell 证据，保持现价")
+        for pn, part in sorted(ctx_new.parts.items())
+        if part.layer == LAYER_SPEC and pn not in plan["parts"]
+    ]
     urows.extend([
-        ("部件", "挡板、电源线、HBA、盘位挡片、维保", None, "标准页上有价格，但不是这次要建的控制器、机框、硬盘、线缆、导轨，不建件也不取价。"),
+        ("部件", "通用硬盘（HDD、SAS/NL-SAS、SSD）", None, "负责人口径：不用 Dell 价，保留库内现价。Dell 单盘价只留在 part_price_evidence。"),
+        ("部件", "HBA、挡板、电源线、盘位挡片、维保、线缆、导轨", None, "只留证据，不写价。"),
         ("部件", "DELL-CTL-ME5-10G-PAIR-CTL", None, "库内是 10Gb iSCSI 控制器，本次拆出的是 12Gb SAS 403-BCPD，SKU 不同，保持现价。"),
         ("部件", "DELL-FRM-ME5024 / ME412 / ME424", None, "标准配置页没有打开，没有新价。"),
+        ("部件", "HPE、NetApp 等其他品牌具体控制器和机框", None, "沿用各自的目录价证据，不用 Dell 价覆盖。"),
         ("整机", "ME5084", None, "只有整机 Dell Price，选项没渲染，不拆进控制器和机框。"),
         ("整机", "ME5212 / ME5224 / ME5284 / ME512 / ME524 / ME584", None, "只有促销订单码。促销价只作参考证据，不参与取值。"),
         ("整机", "Unity XT 380 210-BEEK", None, "渠道价是另一只 DPE，没有拆成控制器和机框，不覆盖中端规格件。"),
-        ("整机", "PowerStore 1200T", None, "渠道页没有配置明细，证据不升为建议价。"),
-        ("整机", "PowerScale 及其他中高端", None, "没有可拆的 Dell 或渠道部件价，规格件保持现价。"),
-        ("代际", "ME4084", None, "在售对应的 ME5084 没拆开，不用 ME5012 的 2U 机框去推 84 盘型号。"),
+        ("整机", "PowerStore 1200T", None, "渠道页没有配置明细，证据不升为新品价。"),
+        ("代际", "ME4084", None, "照原口径：在售对应的 ME5084 没拆开，不写代际系数。"),
     ])
     for r, row in enumerate(urows, start=2):
         for c, value in enumerate(row, start=1):
@@ -911,7 +942,9 @@ def write_report(path: Path, ctx, devices, old, new, book, notes, evidence_stats
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--apply", action="store_true", help="备份后把证据和新建部件写入数据库")
-    parser.add_argument("--report", action="store_true", help="只读库，写出全库新旧价工作簿")
+    parser.add_argument("--report", action="store_true", help="试算写库口径并写出全库新旧价工作簿，最后回滚")
+    parser.add_argument("--writeback", action="store_true", help="备份后按同一口径写回部件新品价和代际系数，并与试算工作簿逐台比对")
+    parser.add_argument("--skip-dump", action="store_true", help="已手工 pg_dump 时，--writeback 不再重复备份")
     args = parser.parse_args()
     evidence = load_evidence_rows()
     catalog = component_catalog(evidence)
@@ -948,36 +981,65 @@ def main() -> None:
             for row in new_parts:
                 print(f"  新建 {row['layer']} {row['pn']} -> {row['spec_pn'] or row['part_class']}")
             stats = {"evidence_inserted": new_ev, "evidence_skipped": len(evidence) - new_ev, "parts_created": len(new_parts)}
-            if not args.report:
+            if not (args.report or args.writeback):
                 db.rollback()
                 return
 
-        if args.report or args.apply:
-            ctx = load_storage_context(db)
+        if args.report or args.apply or args.writeback:
             devices = (
                 db.query(StorageDevice)
                 .filter(StorageDevice.is_archived == False)  # noqa: E712
                 .order_by(StorageDevice.id)
                 .all()
             )
-            book = build_price_book(catalog, ctx)
-            # 新建但还没刷新进 context 的部件补进试算展示。它们不在任何 BOM 里。
-            for row in planned:
-                if row["pn"] not in ctx.parts:
-                    part = db.query(StoragePricingPart).filter(StoragePricingPart.pn == row["pn"]).one_or_none()
-                    if part is not None:
-                        ctx.parts[row["pn"]] = part
-                        ctx.part_prices.setdefault(row["pn"], None)
-                        ctx.spare_prices.setdefault(row["pn"], None)
-            old = compute_all(ctx, devices, dict(ctx.part_prices))
-            trial = trial_prices(ctx, book)
-            new = compute_all(ctx, devices, trial)
-            notes = apply_model_generation(new, devices, book["model_coef"])
-            summary = write_report(REPORT_XLSX, ctx, devices, old, new, book, notes, stats)
+            ctx_old = load_storage_context(db)
+            old = compute_all(ctx_old, devices)
+            plan = build_plan(catalog, ctx_old, base_evidence(db))
+            if args.writeback and not args.skip_dump:
+                dump = DUMP_DIR / f"before_writeback_{datetime.now().strftime('%H%M%S')}.dump"
+                pg_dump(dump)
+                print(f"已备份 {dump}")
+            wstats = apply_plan(db, plan, devices)
+            ctx_new = load_storage_context(db)
+            new = compute_all(ctx_new, devices)
+            print(
+                f"写价部件 {wstats['priced']}（派生证据新建 {wstats['evidence_created']}），"
+                f"沿用规格件价 {wstats['followed']}，保持未定价 {wstats['unpriced']}，代际系数型号 {wstats['generation_devices']}"
+            )
+            if args.writeback:
+                db.commit()
+                db.close()
+                db = SessionLocal()
+                fresh = (
+                    db.query(StorageDevice)
+                    .filter(StorageDevice.is_archived == False)  # noqa: E712
+                    .order_by(StorageDevice.id)
+                    .all()
+                )
+                after = compute_all(load_storage_context(db), fresh)
+                linked = db.query(StoragePricingPart).filter(StoragePricingPart.price_evidence_id.isnot(None)).count()
+                diffs = verify_against_report(REPORT_XLSX, after)
+                print(f"已写库。price_evidence_id 非空部件 {linked}。写库后与试算工作簿不一致 {diffs} 台")
+                if diffs:
+                    raise SystemExit(1)
+                return
+            notes = {
+                d.id: d.generation_basis + f" generation_coef = {d.generation_coef:.4f}"
+                for d in devices if d.generation_coef is not None
+            }
+            summary = write_report(REPORT_XLSX, ctx_old, ctx_new, devices, old, new, plan, notes, stats)
             print(f"试算设备 {summary['devices']} 台，标配或满配有变化 {summary['changed']} 台")
             print(f"标配合计 {summary['old_std']:.0f} -> {summary['new_std']:.0f} （{(summary['new_std']-summary['old_std'])/summary['old_std']:.2%}）")
             print(f"满配合计 {summary['old_full']:.0f} -> {summary['new_full']:.0f} （{(summary['new_full']-summary['old_full'])/summary['old_full']:.2%}）")
-            print(f"代际系数 {book['model_coef']:.4f}，未覆盖规格件 {summary['uncovered_specs']} 条")
+            print(f"代际系数 {plan['model_coef']:.4f}，未覆盖规格件 {summary['uncovered_specs']} 条")
+            for fam, (n, o, nn) in sorted(summary["family"].items(), key=lambda kv: -abs(kv[1][2] - kv[1][1])):
+                if abs(nn - o) > 0:
+                    print(f"  家族 {fam}: {n} 台 {o:.0f} -> {nn:.0f} （{nn - o:+.0f}）")
+            for br, (n, o, nn) in sorted(summary["brand"].items(), key=lambda kv: -abs(kv[1][2] - kv[1][1])):
+                if abs(nn - o) > 0:
+                    print(f"  品牌 {br}: {n} 台 {o:.0f} -> {nn:.0f} （{nn - o:+.0f}）")
+            for row in summary["top20"]:
+                print("  前20", row[0], row[1], row[2], row[3], row[4], f"{row[5]:+}", f"{row[6]:.2%}" if row[6] is not None else "")
             print(f"工作簿 {REPORT_XLSX}")
             db.rollback()
     except Exception:
