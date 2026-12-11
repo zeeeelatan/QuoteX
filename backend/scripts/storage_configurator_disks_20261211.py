@@ -240,14 +240,15 @@ class Planner:
         self.next_sort = max(p.sort_order or 0 for p in self.parts.values()) + 10
         before = json.loads(BEFORE_SNAPSHOT.read_text(encoding="utf-8"))
         self.orig_disk = {}
-        self.orig_sw: Dict[str, List[str]] = defaultdict(list)
+        self.orig_sw: Dict[str, List[Tuple[str, float, float]]] = defaultdict(list)
         self.orig_price = {sid: (s.get("standard_price"), s.get("full_price")) for sid, s in before.items()}
+        self.new_sw_parts: Dict[str, Dict[str, Any]] = {}
         for sid, snap in before.items():
             for pn, q, f in snap.get("bom") or []:
                 if pn.startswith(("STO-HDD-", "STO-SSD-")):
                     self.orig_disk[sid] = (pn, q, f)
                 elif pn.startswith("STO-SW-"):
-                    self.orig_sw[sid].append(f"{pn}×{q:g}/{f:g}")
+                    self.orig_sw[sid].append((pn, float(q), float(f)))
 
     def _sort(self) -> int:
         v = self.next_sort
@@ -314,6 +315,44 @@ class Planner:
             spec_priced=has_price,
         )
         self.new_parts[pn] = row
+        return pn
+
+    def brand_of(self, manufacturer: str) -> str:
+        m = (manufacturer or "").lower()
+        if "netapp" in m:
+            return "NetApp"
+        if "dell" in m or "易安信" in manufacturer:
+            return "Dell"
+        if "hpe" in m or "惠普" in manufacturer:
+            return "HPE"
+        if "synology" in m or "群晖" in manufacturer:
+            return "Synology"
+        if "qnap" in m or "威联通" in manufacturer:
+            return "QNAP"
+        return manufacturer.split("/")[0]
+
+    def sw_concrete_for(self, brand: str, spec_pn: str) -> str:
+        """原型号 BOM 的 STO-SW-* 规格件改挂品牌具体件，价格沿用规格件。"""
+        suffix = spec_pn.replace("STO-", "")
+        pn = f"{BRAND_PREFIX[brand]}-{suffix}"
+        if pn in self.parts and pn not in self.new_sw_parts:
+            return pn
+        if pn in self.new_sw_parts:
+            return pn
+        sp = self.parts[spec_pn]
+        price = self.spec_price(spec_pn)
+        row = dict(
+            pn=pn, part_class="软件许可", layer="具体件", spec_pn=spec_pn, brand=brand,
+            vendor_pn=pn, description=f"{brand} {sp.description}",
+            attrs=dict(sp.attrs or {}), apply_brand_coef=False, sort_order=self._sort(),
+            price_value=price.get("price_value"), price_formula=price.get("price_formula"),
+            price_nature=price.get("price_nature") or sp.price_nature,
+            price_source=f"沿用规格件 {spec_pn}（补回原型号 BOM 软件许可行）",
+            price_date=STAMP, spare_value=price.get("spare_value"), spare_formula=price.get("spare_formula"),
+            spare_nature=price.get("spare_nature"), spare_source=None, source_url=None,
+            source_kind="原型号BOM", alternates=[], spec_priced=True,
+        )
+        self.new_sw_parts[pn] = row
         return pn
 
     def candidates(self, sid: str, plan: Dict[str, Any]) -> Tuple[List[Dict[str, Any]], Dict[str, Any], str]:
@@ -406,12 +445,28 @@ class Planner:
                     f"可选；上限按本型号满配盘位 {orig_full:g}，平台官方上限 {platform_max if platform_max else '—'} 盘")
             options.append(dict(standard_id=sid, option_group=GROUP, select_type="数量", pn=r["pn"],
                                 is_default=is_def, default_qty=float(orig_std) if is_def else 0.0,
-                                max_qty=float(orig_full), sort_order=100 + i * 10, note=note, row=r))
+                                max_qty=float(orig_full), sort_order=100 + i * 10, note=note,
+                                row={**r, "kind": "硬盘"}))
+        # 补回原型号 BOM 的软件许可行（具体件挂规格件，默认选中，数量照原 BOM）
+        sw_opts = []
+        if (bool(rows) and spec_ok) and self.orig_sw.get(sid):
+            brand = self.brand_of(dev.manufacturer)
+            for j, (spec_pn, qty, full) in enumerate(self.orig_sw[sid]):
+                cpn = self.sw_concrete_for(brand, spec_pn)
+                sw_opts.append(dict(
+                    standard_id=sid, option_group="软件许可", select_type="数量", pn=cpn,
+                    is_default=True, default_qty=qty, max_qty=full, sort_order=200 + j * 10,
+                    note=f"补回两层改造前原型号 BOM 软件许可行 {spec_pn}×{qty:g}/{full:g}",
+                    row=dict(pn=cpn, spec_pn=spec_pn, vendor_pn=cpn, source_kind="原型号BOM",
+                             source_url=None, new=cpn in self.new_sw_parts, kind="软件许可",
+                             desc=self.parts[spec_pn].description),
+                ))
+            options.extend(sw_opts)
         self.models.append(dict(
             standard_id=sid, manufacturer=dev.manufacturer, series=dev.series, model=dev.model,
             scope=scope, orig=(orig_pn, orig_std, orig_full), default=default, exact=bool(exact),
             complete=bool(rows) and spec_ok, reason=reason, basis=basis, options=options,
-            platform_max=platform_max, platform_max_src=entry.get("max_drives_source"),
+            sw_opts=sw_opts, platform_max=platform_max, platform_max_src=entry.get("max_drives_source"),
             typical=entry.get("typical_config"),
         ))
 
@@ -434,21 +489,37 @@ PART_COLS = ("pn", "part_class", "layer", "spec_pn", "brand", "description", "at
              "spare_value", "spare_formula", "spare_nature", "spare_source")
 
 
-def apply_plan(db, pl: Planner) -> None:
+def apply_plan(db, pl: Planner, *, phase1: bool = False) -> None:
+    """写入规格件、具体件、选项与 bom_complete。
+
+    phase1=True：只给能补齐的型号写选项并标 bom_complete；硬盘具体件/规格件仍全写（含给第二段用的无价件）。
+    phase1=False：预览模式，75 个型号的选项都进事务，方便试算后回滚。
+    """
     for s in pl.new_specs.values():
+        if s["pn"] in pl.parts:
+            continue
         db.add(StoragePricingPart(apply_brand_coef=False, **{k: s[k] for k in
                                   ("pn", "part_class", "layer", "description", "attrs", "remark", "sort_order")}))
     db.flush()
-    for p in pl.new_parts.values():
-        alt = f"同规格可替换原厂 PN：{'、'.join(p['alternates'])}。" if p["alternates"] else ""
-        remark = (f"{REMARK_TAG}。原厂 PN {p['vendor_pn']}。新品价、备件价沿用规格件 {p['spec_pn']} 现价，"
-                  f"不用厂商官网价{'' if p['spec_priced'] else '（规格件暂无价）'}。{alt}"
-                  f"来源（{p['source_kind']}）：{p['source_url']}")
+    all_new = list(pl.new_parts.values()) + list(pl.new_sw_parts.values())
+    for p in all_new:
+        if p["pn"] in pl.parts:
+            continue
+        if p.get("part_class") == "软件许可":
+            remark = (f"{REMARK_TAG}。补回原型号 BOM 软件许可行，挂规格件 {p['spec_pn']}，"
+                      f"新品价沿用规格件现价。")
+        else:
+            alt = f"同规格可替换原厂 PN：{'、'.join(p['alternates'])}。" if p["alternates"] else ""
+            remark = (f"{REMARK_TAG}。原厂 PN {p['vendor_pn']}。新品价、备件价沿用规格件 {p['spec_pn']} 现价，"
+                      f"不用厂商官网价{'' if p['spec_priced'] else '（规格件暂无价）'}。{alt}"
+                      f"来源（{p['source_kind']}）：{p['source_url']}")
         db.add(StoragePricingPart(remark=remark, **{k: p.get(k) for k in PART_COLS}))
     db.flush()
     existing = {(o.standard_id, o.option_group, o.pn) for o in db.query(StorageDeviceOption).filter(
         StorageDeviceOption.standard_id.in_(list(MODEL_PLAN))).all()}
     for m in pl.models:
+        if phase1 and not m["complete"]:
+            continue
         for o in m["options"]:
             if (o["standard_id"], o["option_group"], o["pn"]) in existing:
                 continue
@@ -533,19 +604,23 @@ def write_xlsx(pl: Planner, old: Dict[str, Any], new: Dict[str, Any], path: Path
         ["其中：公开资料齐但默认盘规格件无现价", sum(1 for m in todo if m["reason"] and "没有现价" in m["reason"]), ""],
         ["其中：查不到公开资料", sum(1 for m in todo if m["reason"] and "没有查到" in m["reason"]), ""],
         ["新建硬盘具体件", len(pl.new_parts), f"其中挂有价规格件 {sum(1 for p in pl.new_parts.values() if p['spec_priced'])} 个"],
-        ["复用已有具体件（ME5012 Dell 配置页件）", len({o['pn'] for m in pl.models for o in m['options'] if not o['row']['new']}), ""],
+        ["新建软件许可具体件", len(pl.new_sw_parts), "补回原型号 BOM 的 STO-SW-* 行"],
+        ["复用已有具体件（ME5012 Dell 配置页件）",
+         len({o["pn"] for m in pl.models for o in m["options"]
+              if o["row"].get("kind") == "硬盘" and not o["row"]["new"]}), ""],
         ["新建硬盘规格件（无价）", len(pl.new_specs), "spec_pn 需要但库内没有的容量/接口组合"],
-        ["新增配置器硬盘选项行", sum(len(m["options"]) for m in pl.models), f"默认项 {sum(1 for m in pl.models if m['default'])} 行"],
+        ["新增配置器选项行（硬盘+软件许可）", sum(len(m["options"]) for m in pl.models if m["complete"]),
+         f"含软件许可 {sum(len(m.get('sw_opts') or []) for m in done)} 行"],
         ["补齐型号 标配新品价 旧（模板）合计", tot("std", "o"), ""],
         ["补齐型号 标配新品价 新（配置器）合计", tot("std", "n"), ""],
         ["补齐型号 标配差额合计", tot("std", "n") - tot("std", "o"), ""],
         ["补齐型号 满配新品价 旧（模板）合计", tot("full", "o"), ""],
         ["补齐型号 满配新品价 新（配置器）合计", tot("full", "n"), ""],
         ["补齐型号 满配差额合计", tot("full", "n") - tot("full", "o"), ""],
-        ["补齐型号中原 BOM 带软件许可行（STO-SW-*，本批不补）", sum(1 for m in done if pl.orig_sw.get(m["standard_id"])),
-         "配置器价因此低于两层改造前的型号 BOM 价"],
+        ["补齐型号中补回了软件许可行", sum(1 for m in done if pl.orig_sw.get(m["standard_id"])), ""],
         ["补齐型号中新配置器价与两层改造前型号 BOM 价一致", sum(
-            1 for t in changed if (t["n"]["std"], t["n"]["full"]) == pl.orig_price.get(t["m"]["standard_id"])), ""],
+            1 for t in changed if (t["n"]["std"], t["n"]["full"]) == pl.orig_price.get(t["m"]["standard_id"])),
+         "应对齐 38；对不上的见「试算_型号」与两层改造前差额列"],
         ["补齐型号中算得出备件价的（旧 / 新）",
          f"{sum(1 for t in changed if t['o']['spare_std'] is not None)} / "
          f"{sum(1 for t in changed if t['n']['spare_std'] is not None)}",
@@ -619,15 +694,17 @@ def write_xlsx(pl: Planner, old: Dict[str, Any], new: Dict[str, Any], path: Path
     for t in sorted(changed, key=lambda t: -abs(t["d_std"] or 0)):
         m, o, n = t["m"], t["o"], t["n"]
         pre_std, pre_full = pl.orig_price.get(m["standard_id"], (None, None))
+        sw_txt = "，".join(f"{pn}×{q:g}/{f:g}" for pn, q, f in pl.orig_sw.get(m["standard_id"], []))
         trial_rows.append([m["standard_id"], m["manufacturer"], m["model"], o["source"], n["source"],
                            o["std"], n["std"], t["d_std"], o["full"], n["full"], t["d_full"],
-                           pre_std, pre_full, _delta(pre_std, n["std"]), "，".join(pl.orig_sw.get(m["standard_id"], [])),
+                           pre_std, pre_full, _delta(pre_std, n["std"]), _delta(pre_full, n["full"]), sw_txt,
                            o["spare_std"], n["spare_std"], o["spare_full"], n["spare_full"], n["error"], o["bom"], n["bom"]])
     sheet("试算_型号", ["设备ID", "厂商", "型号", "旧取价来源", "新取价来源", "旧标配", "新标配", "标配差额",
-                      "旧满配", "新满配", "满配差额", "两层改造前标配（原型号BOM）", "两层改造前满配", "新标配−改造前",
-                      "原 BOM 软件许可行（本批不补）", "旧标配备件", "新标配备件", "旧满配备件", "新满配备件", "新价错误",
+                      "旧满配", "新满配", "满配差额", "两层改造前标配（原型号BOM）", "两层改造前满配",
+                      "新标配−改造前", "新满配−改造前", "补回的软件许可行",
+                      "旧标配备件", "新标配备件", "旧满配备件", "新满配备件", "新价错误",
                       "旧 BOM（PN×标配/满配）", "新 BOM（PN×标配/满配）"], trial_rows,
-          [11, 20, 16, 16, 10, 12, 12, 12, 12, 12, 12, 14, 14, 12, 30, 10, 10, 10, 10, 20, 80, 80])
+          [11, 20, 16, 16, 10, 12, 12, 12, 12, 12, 12, 14, 14, 12, 12, 30, 10, 10, 10, 10, 20, 80, 80])
 
     by_brand = defaultdict(lambda: [0, 0, 0, 0, 0])
     for t in changed:
@@ -666,9 +743,44 @@ def write_xlsx(pl: Planner, old: Dict[str, Any], new: Dict[str, Any], path: Path
     return {r[0]: r[1] for r in summary[1:]}
 
 
+def verify_phase1(db, pl: Planner, expected: Dict[str, Dict[str, Any]]) -> List[str]:
+    """写库后全库重算：38 个补齐型号须与试算一致；其他型号价格不变。"""
+    ctx = load_storage_context(db)
+    errs = []
+    done = {m["standard_id"] for m in pl.models if m["complete"]}
+    devices = db.query(StorageDevice).filter(StorageDevice.is_archived == False).all()  # noqa: E712
+    for d in devices:
+        res = ctx.compute_device(d)
+        std, full = res.get("standard_price"), res.get("full_price")
+        if d.standard_id in done:
+            exp = expected[d.standard_id]
+            if (std, full) != (exp["std"], exp["full"]):
+                errs.append(f"{d.standard_id} 写库后价 {std}/{full} ≠ 试算 {exp['std']}/{exp['full']}")
+            if res.get("price_source") != "配置器":
+                errs.append(f"{d.standard_id} 取价来源应为配置器，实际 {res.get('price_source')}")
+            if not d.bom_complete:
+                errs.append(f"{d.standard_id} bom_complete 应为 true")
+        else:
+            exp = expected.get(d.standard_id)
+            if exp and (std, full) != (exp["std"], exp["full"]):
+                errs.append(f"{d.standard_id} 不应变价：{exp['std']}/{exp['full']} → {std}/{full}")
+    return errs
+
+
+def snapshot_all(db) -> Dict[str, Dict[str, Any]]:
+    ctx = load_storage_context(db)
+    out = {}
+    for d in db.query(StorageDevice).filter(StorageDevice.is_archived == False).all():  # noqa: E712
+        res = ctx.compute_device(d)
+        out[d.standard_id] = dict(std=res.get("standard_price"), full=res.get("full_price"),
+                                  source=res.get("price_source"))
+    return out
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--write", action="store_true", help="负责人确认后写库（先 pg_dump）")
+    ap.add_argument("--write", action="store_true",
+                    help="第一段写库：135 硬盘具体件 + 软件许可具体件 + 38 个型号选项/bom_complete（先 pg_dump）")
     ap.add_argument("--xlsx", default=str(XLSX))
     args = ap.parse_args()
 
@@ -677,19 +789,43 @@ def main() -> None:
         pl = Planner(db).build()
         sids = list(MODEL_PLAN)
         old = price_rows(db, sids)
+        before_all = snapshot_all(db) if args.write else None
         if args.write:
             dump = ROOT / "backups" / f"pre_storage_disk_write_{datetime.now(TZ):%Y%m%d_%H%M%S}.dump"
             dump.parent.mkdir(parents=True, exist_ok=True)
             pg_dump(dump)
             print(f"已备份 → {dump}")
-        apply_plan(db, pl)
+        # 预览：事务内给 75 个都挂选项以便试算；写库：只写 38 个的选项
+        apply_plan(db, pl, phase1=False)
         new = price_rows(db, sids)
-        bad = [s for s in sids if any(m["standard_id"] == s and m["complete"] for m in pl.models) and new[s]["std"] is None]
+        bad = [s for s in sids if any(m["standard_id"] == s and m["complete"] for m in pl.models)
+               and new[s]["std"] is None]
         if bad:
             raise SystemExit(f"补齐后仍无配置器价：{bad}")
+        mismatch = [m["standard_id"] for m in pl.models if m["complete"]
+                    and (new[m["standard_id"]]["std"], new[m["standard_id"]]["full"])
+                    != pl.orig_price.get(m["standard_id"])]
+        print(f"与两层改造前型号 BOM 价对不上：{len(mismatch)} → {mismatch}")
+        for sid in mismatch:
+            pre = pl.orig_price[sid]
+            n = new[sid]
+            print(f"  {sid} 改造前 {pre} 配置器 {n['std']}/{n['full']} Δ标配 {_delta(pre[0], n['std'])} "
+                  f"BOM={n['bom']}")
         if args.write:
+            db.rollback()
+            # 重新写：只写 38 个选项
+            apply_plan(db, pl, phase1=True)
+            expected = dict(before_all)
+            for sid in sids:
+                if any(m["standard_id"] == sid and m["complete"] for m in pl.models):
+                    expected[sid] = dict(std=new[sid]["std"], full=new[sid]["full"], source="配置器")
+            errs = verify_phase1(db, pl, expected)
+            if errs:
+                db.rollback()
+                raise SystemExit("写库校验失败：\n" + "\n".join(errs[:30]))
             db.commit()
-            print("已写库")
+            print(f"已写库：硬盘具体件 {len(pl.new_parts)} + 软件许可 {len(pl.new_sw_parts)}，"
+                  f"规格件 {len(pl.new_specs)}，补齐 {sum(1 for m in pl.models if m['complete'])} 个型号")
         else:
             db.rollback()
         summary = write_xlsx(pl, old, new, Path(args.xlsx))
