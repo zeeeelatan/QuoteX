@@ -5,10 +5,11 @@
 以及按部件增删改替换的动态调价试算。
 """
 from sqlalchemy import (
-    Boolean, Column, DateTime, Float, Integer, String, Text, UniqueConstraint, func, text
+    Boolean, CheckConstraint, Column, DateTime, Float, ForeignKey, Integer, String, Text, UniqueConstraint, func, text
 )
 from sqlalchemy.dialects.postgresql import JSONB
 from app.database import Base
+from app.models import pricing_catalog as _pricing_catalog  # noqa: F401  part_price_evidence 外键目标
 
 
 class StoragePricingParam(Base):
@@ -57,6 +58,9 @@ class StoragePricingPart(Base):
     spec_pn = Column(String(128), index=True)
     brand = Column(String(128))
     attrs = Column(JSONB, nullable=False, default=dict, server_default=text("'{}'::jsonb"))
+    # 新品价 / 备件价所用价格证据（D-069），证据删除时置空
+    price_evidence_id = Column(Integer, ForeignKey("part_price_evidence.id", ondelete="SET NULL"))
+    spare_evidence_id = Column(Integer, ForeignKey("part_price_evidence.id", ondelete="SET NULL"))
     updated_at = Column(DateTime, server_default=func.now(), onupdate=func.now())
 
 
@@ -180,8 +184,34 @@ class StorageDeviceAdjustment(Base):
     created_at = Column(DateTime, server_default=func.now())
 
 
+class StorageDeviceOption(Base):
+    """存储型号配置器可选件（D-069）：默认选中项按标配数量计标配，按上限计满配，满配不换件。"""
+    __tablename__ = "storage_device_option"
+    __table_args__ = (
+        UniqueConstraint("standard_id", "option_group", "pn", name="uq_storage_device_option"),
+        CheckConstraint("select_type IN ('单选', '数量')", name="ck_storage_device_option_type"),
+        CheckConstraint(
+            "default_qty >= 0 AND (max_qty IS NULL OR max_qty >= default_qty)",
+            name="ck_storage_device_option_qty",
+        ),
+    )
+
+    id = Column(Integer, primary_key=True, index=True)
+    standard_id = Column(String(64), nullable=False, index=True)
+    option_group = Column(String(32), nullable=False)
+    select_type = Column(String(8), nullable=False)
+    pn = Column(String(128), nullable=False, index=True)
+    is_default = Column(Boolean, nullable=False, default=False)
+    default_qty = Column(Float, nullable=False, default=0.0)
+    max_qty = Column(Float)
+    sort_order = Column(Integer, nullable=False, default=0)
+    note = Column(Text)
+    created_at = Column(DateTime, server_default=func.now())
+    updated_at = Column(DateTime, server_default=func.now(), onupdate=func.now())
+
+
 class StorageDeviceBom(Base):
-    """存储型号自有标准配置与满配 BOM（D-067 第二步：独立于模板，引用共用部件库 PN）。"""
+    """存储型号自有 BOM（D-067，旧表）：D-069 起由 storage_device_option 取代，本表只读保留，引擎不再读取。"""
     __tablename__ = "storage_device_bom"
 
     id = Column(Integer, primary_key=True, index=True)

@@ -315,6 +315,24 @@ def check_device_bom_ref(pn: str, part) -> None:
         raise StorageLayerError(f"型号 BOM 只能引用具体件或独有件，{pn} 是{part.layer or '未标注层级'}")
 
 
+def check_device_option_ref(pn: str, part) -> None:
+    if part is None:
+        raise StorageLayerError(f"配置器可选件 {pn} 不在部件库中")
+    if (getattr(part, "layer", None) or "") not in DEVICE_BOM_LAYERS:
+        raise StorageLayerError(f"配置器可选件只能是具体件或独有件，{pn} 是{part.layer or '未标注层级'}")
+
+
+def check_evidence_ref(part, kind: str, evidence) -> None:
+    """部件记录的价格证据必须存在、属于存储、对应本部件且价格类型一致。"""
+    label = "新品价" if kind == "新品" else "备件价"
+    if evidence is None:
+        raise StorageLayerError(f"部件 {part.pn} 的{label}证据不存在")
+    if evidence.domain != "存储" or evidence.pn != part.pn:
+        raise StorageLayerError(f"部件 {part.pn} 的{label}证据 #{evidence.id} 不是该部件的存储证据")
+    if evidence.price_kind != kind:
+        raise StorageLayerError(f"部件 {part.pn} 的{label}证据 #{evidence.id} 是{evidence.price_kind}价")
+
+
 # ---------------------------------------------------------------------------
 # flush 前统一检查
 # ---------------------------------------------------------------------------
@@ -327,8 +345,10 @@ def _collect(session: Session, cls) -> List[Any]:
 
 
 def check_session(session: Session) -> None:
+    from app.models.pricing_catalog import PartPriceEvidence
     from app.models.storage_pricing import (
         StorageDeviceBom,
+        StorageDeviceOption,
         StoragePricingBom,
         StoragePricingPart,
     )
@@ -336,8 +356,9 @@ def check_session(session: Session) -> None:
     parts = _collect(session, StoragePricingPart)
     tpl_rows = _collect(session, StoragePricingBom)
     dev_rows = _collect(session, StorageDeviceBom)
+    opt_rows = _collect(session, StorageDeviceOption)
     deleted_parts = [o for o in session.deleted if isinstance(o, StoragePricingPart)]
-    if not (parts or tpl_rows or dev_rows or deleted_parts):
+    if not (parts or tpl_rows or dev_rows or opt_rows or deleted_parts):
         return
 
     with session.no_autoflush:
@@ -357,11 +378,17 @@ def check_session(session: Session) -> None:
         defs = load_param_defs(session)
         for p in parts:
             p.attrs = validate_part(p, lookup, defs)
+            for kind, attr in (("新品", "price_evidence_id"), ("备件", "spare_evidence_id")):
+                ev_id = getattr(p, attr, None)
+                if ev_id is not None:
+                    check_evidence_ref(p, kind, session.get(PartPriceEvidence, ev_id))
 
         for b in tpl_rows:
             check_template_bom_ref(b.pn, lookup(b.pn))
         for b in dev_rows:
             check_device_bom_ref(b.pn, lookup(b.pn))
+        for o in opt_rows:
+            check_device_option_ref(o.pn, lookup(o.pn))
 
         # 层级变动或删除后，既有引用仍须合规
         touched = [p.pn for p in parts if p.pn] + list(deleted_pns)
@@ -384,6 +411,10 @@ def check_session(session: Session) -> None:
         for b in session.query(StorageDeviceBom).filter(StorageDeviceBom.pn.in_(touched)).all():
             if id(b) not in deleted_dev:
                 check_device_bom_ref(b.pn, lookup(b.pn))
+        deleted_opt = {id(o) for o in session.deleted if isinstance(o, StorageDeviceOption)}
+        for o in session.query(StorageDeviceOption).filter(StorageDeviceOption.pn.in_(touched)).all():
+            if id(o) not in deleted_opt:
+                check_device_option_ref(o.pn, lookup(o.pn))
 
 
 @event.listens_for(Session, "before_flush")
@@ -397,6 +428,7 @@ def iter_layer_errors(
     template_boms: Iterable[Any],
     device_boms: Iterable[Any],
     defs_by_class: Mapping[str, Sequence[ParamDef]],
+    device_options: Iterable[Any] = (),
 ) -> List[str]:
     """全库体检：返回所有违规描述（不抛异常），供脚本预览与验收。"""
     by_pn = {p.pn: p for p in parts}
@@ -416,4 +448,9 @@ def iter_layer_errors(
             check_device_bom_ref(b.pn, by_pn.get(b.pn))
         except StorageLayerError as exc:
             errors.append(f"型号 {b.standard_id}：{exc}")
+    for o in device_options:
+        try:
+            check_device_option_ref(o.pn, by_pn.get(o.pn))
+        except StorageLayerError as exc:
+            errors.append(f"型号 {o.standard_id}：{exc}")
     return errors

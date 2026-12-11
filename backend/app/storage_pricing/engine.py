@@ -3,7 +3,8 @@
 核心特性：
 1. 三价分离：原整机价 / 标准配置参考价 / 满配参考价（百元取整）。
 2. 品牌系数仅作用于核心底座类部件（apply_brand_coef=True），通用硬盘/SSD/缓存/LTO/许可恒为 1.0。
-3. 整单二选一：有型号 BOM 用型号 BOM，否则用模板 BOM + 自动推算；只叠加前端临时试算调整（extra_adjustments），
+3. 整单二选一：型号配置器已配齐时用配置器默认选中项（标配按标配数量、满配按上限，D-069），
+   否则用模板 BOM + 自动推算；只叠加前端临时试算调整（extra_adjustments），
    持久化逐行调整 storage_device_adjustment 已停用（D-068）。
 4. 推算规则与服务器共用公式引擎：公式优先于固定值，循环引用与求值错误不得静默当 0。
 """
@@ -22,9 +23,10 @@ from app.pricing_formula import (
     SymbolTable,
     formula_names,
 )
+from app.models.pricing_catalog import DeviceOptionGroup
 from app.models.storage_pricing import (
     StorageDevice,
-    StorageDeviceBom,
+    StorageDeviceOption,
     StoragePricingBom,
     StoragePricingBrand,
     StoragePricingParam,
@@ -81,12 +83,15 @@ FC_PORT_BOUNDS = {
 MAX_SINGLE_BOX_DRIVES = 108
 
 
+SELECT_SINGLE = "单选"
+
+
 def price_source_label(has_device_bom: bool, bom_complete: bool, bom_source: Optional[str]) -> str:
     if bom_source is None:
         return "未定价"
     if bom_source == "device_bom":
-        return "型号BOM"
-    return "模板（型号BOM未配齐）" if has_device_bom and not bom_complete else "模板"
+        return "配置器"
+    return "模板（配置器未配齐）" if has_device_bom and not bom_complete else "模板"
 
 
 @dataclass
@@ -100,7 +105,9 @@ class StoragePricingContext:
     templates: Dict[str, StoragePricingTemplate] = field(default_factory=dict)
     boms: Dict[str, List[StoragePricingBom]] = field(default_factory=dict)
     brands: Dict[str, StoragePricingBrand] = field(default_factory=dict)
-    device_boms: Dict[str, List[StorageDeviceBom]] = field(default_factory=dict)
+    device_options: Dict[str, List[StorageDeviceOption]] = field(default_factory=dict)
+    option_groups: List[DeviceOptionGroup] = field(default_factory=list)
+    spare_prices: Dict[str, Optional[float]] = field(default_factory=dict)
     symbols: SymbolTable = field(default_factory=SymbolTable)
 
     def refresh_formulas(self) -> "StoragePricingContext":
@@ -130,6 +137,16 @@ class StoragePricingContext:
             except FormulaError as exc:
                 self.part_prices[pn] = None
                 self.part_errors[pn] = str(exc)
+        # 备件价只用于配置器展示，与新品价不互相换算（D-065）；求值失败视为缺价
+        self.spare_prices = {}
+        for pn, pt in self.parts.items():
+            try:
+                val = table.eval_cell(getattr(pt, "spare_formula", None), getattr(pt, "spare_value", None))
+                if val is not None:
+                    val *= table.conversion(getattr(pt, "spare_nature", None))
+                self.spare_prices[pn] = val
+            except FormulaError:
+                self.spare_prices[pn] = None
         return self
 
     def known_names(self) -> List[str]:
@@ -190,6 +207,117 @@ class StoragePricingContext:
                 return None, f"部件 {pn} 无法求值"
             return val, None
         return None, f"未知部件 {pn}"
+
+    def default_options(self, standard_id: Optional[str]) -> List[StorageDeviceOption]:
+        return [o for o in self.device_options.get(standard_id or "", []) if o.is_default]
+
+    def configurator_view(self, device: StorageDevice) -> Dict[str, Any]:
+        """按选项组展示型号配置器（Dell 式）：单选组给相对默认项的差价，数量组给每件单价与小计。
+
+        标配 / 满配合计只算默认选中项，新品价与备件价各一组；任一默认项缺价则该组合计为空。
+        """
+        options = self.device_options.get(device.standard_id or "", [])
+        coef = self.get_brand_coef(device.manufacturer)
+        group_meta = {g.name: g for g in self.option_groups}
+        order = {g.name: i for i, g in enumerate(self.option_groups)}
+
+        def unit_of(pn: str, spare: bool = False) -> Tuple[Optional[float], float]:
+            part = self.parts.get(pn)
+            c = coef if (part and part.apply_brand_coef) else 1.0
+            if spare:
+                return self.spare_prices.get(pn), c
+            val, err = self._unit_price(pn)
+            return (None if err else val), c
+
+        groups: Dict[str, Dict[str, Any]] = {}
+        raw: Dict[int, Tuple[Optional[float], Optional[float]]] = {}  # 未取整的含系数单价（新品、备件）
+        for o in sorted(options, key=lambda x: (order.get(x.option_group, len(order)), x.sort_order or 0, x.id or 0)):
+            g = groups.get(o.option_group)
+            if g is None:
+                meta = group_meta.get(o.option_group)
+                g = groups[o.option_group] = {
+                    "group": o.option_group,
+                    "select_type": o.select_type,
+                    "note": getattr(meta, "note", None),
+                    "options": [],
+                }
+            part = self.parts.get(o.pn)
+            unit, c = unit_of(o.pn)
+            spare_unit, _ = unit_of(o.pn, spare=True)
+            std_q = float(o.default_qty or 0.0)
+            full_q = float(o.max_qty if o.max_qty is not None else std_q)
+            row = {
+                "id": o.id,
+                "pn": o.pn,
+                "part_class": part.part_class if part else "",
+                "description": part.description if part else o.pn,
+                "layer": getattr(part, "layer", None) if part else None,
+                "is_default": bool(o.is_default),
+                "default_qty": std_q,
+                "max_qty": full_q,
+                "sort_order": o.sort_order,
+                "note": o.note,
+                "apply_brand_coef": bool(part.apply_brand_coef) if part else False,
+                "brand_coef": c,
+                "unit_price": None if unit is None else round(unit * c, 2),
+                "spare_unit_price": None if spare_unit is None else round(spare_unit * c, 2),
+                "subtotal": None if unit is None else round(unit * c * std_q, 2) if o.is_default else None,
+                "full_subtotal": None if unit is None else round(unit * c * full_q, 2) if o.is_default else None,
+                "delta": None,
+            }
+            raw[id(row)] = (None if unit is None else unit * c, None if spare_unit is None else spare_unit * c)
+            g["options"].append(row)
+
+        totals = {"standard": 0.0, "full": 0.0, "spare_standard": 0.0, "spare_full": 0.0}
+        missing = {"new": False, "spare": False}
+        for g in groups.values():
+            defaults = [x for x in g["options"] if x["is_default"]]
+            g_std = g_full = 0.0
+            g_missing = False
+            for x in defaults:
+                u, su = raw[id(x)]
+                if u is None:
+                    missing["new"] = g_missing = True
+                else:
+                    g_std += u * x["default_qty"]
+                    g_full += u * x["max_qty"]
+                if su is None:
+                    missing["spare"] = True
+                else:
+                    totals["spare_standard"] += su * x["default_qty"]
+                    totals["spare_full"] += su * x["max_qty"]
+            totals["standard"] += g_std
+            totals["full"] += g_full
+            g["standard_subtotal"] = None if g_missing else round(g_std, 2)
+            g["full_subtotal"] = None if g_missing else round(g_full, 2)
+            if g["select_type"] == SELECT_SINGLE and defaults:
+                base = defaults[0]
+                base_u = raw[id(base)][0]
+                for x in g["options"]:
+                    u = raw[id(x)][0]
+                    if x["is_default"] or u is None or base_u is None:
+                        continue
+                    x["delta"] = round((u - base_u) * base["default_qty"], 2)
+
+        has_options = bool(options)
+        bom_complete = getattr(device, "bom_complete", True) is not False
+        std_exact = None if missing["new"] or not has_options else totals["standard"]
+        full_exact = None if missing["new"] or not has_options else totals["full"]
+        spare_std = None if missing["spare"] or not has_options else totals["spare_standard"]
+        spare_full = None if missing["spare"] or not has_options else totals["spare_full"]
+        return {
+            "has_options": has_options,
+            "bom_complete": bom_complete,
+            "in_use": has_options and bom_complete and bool(self.default_options(device.standard_id)),
+            "brand_coef": coef,
+            "groups": list(groups.values()),
+            "standard_exact": None if std_exact is None else round(std_exact, 2),
+            "standard_price": _round100(std_exact),
+            "full_exact": None if full_exact is None else round(full_exact, 2),
+            "full_price": _round100(full_exact),
+            "spare_standard_exact": None if spare_std is None else round(spare_std, 2),
+            "spare_full_exact": None if spare_full is None else round(spare_full, 2),
+        }
 
     def _sync_engine_frames(self, working: List[Dict[str, Any]], locked_pns: set) -> None:
         """引擎机框数量 = ceil(控制器数 / 每框控制器数)；被显式调整过的机框不自动联动。"""
@@ -326,12 +454,16 @@ class StoragePricingContext:
         self,
         device: StorageDevice,
         extra_adjustments: Optional[List[Dict[str, Any]]] = None,
+        force_template: bool = False,
     ) -> Dict[str, Any]:
-        """计算单台存储设备的三价与 BOM 明细，支持型号自有 BOM（D-067）与附加试算调整。"""
-        has_device_bom = bool(self.device_boms.get(device.standard_id or ""))
+        """计算单台存储设备的三价与 BOM 明细：配置器已配齐时用默认选中项，否则模板兜底；可附加试算调整。
+
+        force_template=True 时忽略配置器，给出该型号的模板兜底价（详情页「标准配置模板」块）。
+        """
+        has_device_bom = bool(self.default_options(device.standard_id))
         bom_complete = getattr(device, "bom_complete", True) is not False
-        # 型号 BOM 未配齐（如原厂盘未补）时整单退回模板价，不与模板混拼
-        own_boms = (self.device_boms.get(device.standard_id or "") or []) if bom_complete else []
+        # 配置器未配齐（如原厂盘未补）时整单退回模板价，不与模板混拼
+        own_boms = self.default_options(device.standard_id) if bom_complete and not force_template else []
         if device.is_archived or ((not own_boms) and (not device.template_id or device.template_id not in self.templates)):
             reason = "已归档" if device.is_archived else "未归模板"
             res = self._unpriced_device(device, reason)
@@ -343,17 +475,19 @@ class StoragePricingContext:
         coef = self.get_brand_coef(device.manufacturer)
         bom_source = "device_bom" if own_boms else "template"
 
-        # Build mutable BOM list: 若型号已建自有 BOM，直接以型号自有标准/满配 BOM 为准，不再被模板或自动规则覆盖
+        # 配置器默认选中项：标配按标配数量，满配按上限（只改数量不换件），不再被模板或自动规则覆盖
         working: List[Dict[str, Any]] = []
         if own_boms:
-            for b in own_boms:
-                pcls = self._part_class(b.pn)
+            for o in own_boms:
+                pcls = self._part_class(o.pn)
+                std_q = float(o.default_qty or 0.0)
                 working.append({
-                    "pn": b.pn,
-                    "qty": float(b.qty or 0.0),
-                    "full_qty": float(b.full_qty if b.full_qty is not None else (b.qty or 0.0)),
-                    "is_scalable": bool(b.is_scalable),
-                    "sizing_rule": b.note or ("每2控配1框" if pcls == ENG_FRAME_CLASS else "型号自有BOM"),
+                    "pn": o.pn,
+                    "qty": std_q,
+                    "full_qty": float(o.max_qty if o.max_qty is not None else std_q),
+                    "is_scalable": o.select_type != SELECT_SINGLE,
+                    "sizing_rule": o.note or ("每2控配1框" if pcls == ENG_FRAME_CLASS else "型号配置器"),
+                    "option_group": o.option_group,
                 })
         else:
             for b in self.boms.get(device.template_id, []):
@@ -551,6 +685,7 @@ class StoragePricingContext:
                 "sizing_rule": item.get("sizing_rule"),
                 "std_qty": float(item.get("std_qty", item["qty"])),
                 "std_pn": item.get("std_pn"),
+                "option_group": item.get("option_group"),
                 "subtotal": None if unit_p is None else round(sub_std, 2),
                 "full_subtotal": None if unit_p is None else round(sub_full, 2),
                 "error": err,
@@ -585,6 +720,7 @@ class StoragePricingContext:
             "standard_price": std_price,
             "standard_exact": None if exact_std is None else round(exact_std, 2),
             "full_price": full_price,
+            "full_exact": None if exact_full is None else round(exact_full, 2),
             "base_price": None if unpriced else round(base_std, 2),
             "generic_price": None if unpriced else round(gen_std, 2),
             "price_ratio": ratio,
@@ -644,10 +780,13 @@ def load_storage_context(db: Session) -> StoragePricingContext:
     for br in db.query(StoragePricingBrand).order_by(StoragePricingBrand.sort_order, StoragePricingBrand.id).all():
         ctx.brands[br.manufacturer] = br
 
-    try:
-        for dbom in db.query(StorageDeviceBom).order_by(StorageDeviceBom.standard_id, StorageDeviceBom.sort_order, StorageDeviceBom.id).all():
-            ctx.device_boms.setdefault(dbom.standard_id, []).append(dbom)
-    except Exception:
-        pass
+    from app.storage_pricing.options import load_option_groups
+
+    ctx.option_groups = load_option_groups(db)
+    opts = db.query(StorageDeviceOption).order_by(
+        StorageDeviceOption.standard_id, StorageDeviceOption.sort_order, StorageDeviceOption.id,
+    ).all()
+    for o in opts:
+        ctx.device_options.setdefault(o.standard_id, []).append(o)
 
     return ctx.refresh_formulas()

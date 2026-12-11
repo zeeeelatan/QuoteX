@@ -34,9 +34,100 @@ export interface StoragePartOption {
   brand?: string | null
 }
 
-/** 型号 BOM 只能引用具体件或独有件；规格件只给模板 BOM 用。 */
+/** 配置器可选件只能引用具体件或独有件；规格件只给模板 BOM 用。 */
 export function isDeviceBomPart(p: StoragePartOption) {
   return p.layer === '具体件' || p.layer === '独有件'
+}
+
+export type OptionSelectType = '单选' | '数量'
+
+export interface StorageOptionGroupDef {
+  id: number
+  name: string
+  select_type: OptionSelectType
+  part_classes: string[]
+  sort_order: number
+  note?: string | null
+  option_count?: number
+}
+
+export interface StorageOptionView {
+  id: number
+  pn: string
+  part_class: string
+  description: string
+  layer?: StoragePartLayer | null
+  is_default: boolean
+  default_qty: number
+  max_qty: number
+  sort_order: number
+  note?: string | null
+  apply_brand_coef: boolean
+  brand_coef: number
+  unit_price: number | null
+  spare_unit_price: number | null
+  subtotal: number | null
+  full_subtotal: number | null
+  delta: number | null
+}
+
+export interface StorageOptionGroupView {
+  group: string
+  select_type: OptionSelectType
+  note?: string | null
+  options: StorageOptionView[]
+  standard_subtotal: number | null
+  full_subtotal: number | null
+}
+
+export interface StorageConfiguratorView {
+  has_options: boolean
+  bom_complete: boolean
+  in_use: boolean
+  brand_coef: number
+  groups: StorageOptionGroupView[]
+  standard_exact: number | null
+  standard_price: number | null
+  full_exact: number | null
+  full_price: number | null
+  spare_standard_exact: number | null
+  spare_full_exact: number | null
+}
+
+export interface StorageTemplateQuote {
+  template_id: string
+  template_name?: string | null
+  standard_config?: string | null
+  brand_coef: number
+  standard_price: number | null
+  standard_exact: number | null
+  full_price: number | null
+  full_exact: number | null
+  price_basis?: string | null
+  formula_error?: string | null
+  bom_lines: StorageBomLine[]
+}
+
+/** 取价来源的说明：配置器 / 模板兜底及原因。 */
+export function priceSourceNote(detail: Record<string, any>): string {
+  const tpl = detail.template_id ? `模板 ${detail.template_id}` : '模板'
+  switch (detail.price_source) {
+    case '配置器': return '按型号配置器默认选中项计价：标配按标配数量，满配按上限'
+    case '模板（配置器未配齐）': return `配置器未配齐，整单退回${tpl}兜底（含自动推算）`
+    case '模板': return `该型号还没有配置器，按${tpl}兜底（含自动推算）`
+    default: return detail.price_basis || '需人工定价'
+  }
+}
+
+/** 选项组的部件候选：组字典登记了部件类别时只列这些类别，否则列全部具体件 / 独有件。 */
+export function partsForGroup(parts: StoragePartOption[], group?: StorageOptionGroupDef | null) {
+  const pool = parts.filter(isDeviceBomPart)
+  if (!group || !group.part_classes?.length) return pool
+  return pool.filter(p => group.part_classes.includes(p.part_class || ''))
+}
+
+export function groupForClass(groups: StorageOptionGroupDef[], partClass?: string | null) {
+  return groups.find(g => partClass && g.part_classes?.includes(partClass)) || groups.find(g => g.name === '其他') || null
 }
 
 export interface BreakdownRow {
@@ -135,7 +226,6 @@ export function buildBreakdownRows(detail: Record<string, any>, lines: StorageBo
       detail,
     )
     const uniqueNotes = notes.join('；')
-    const priced = items.every(l => l.subtotal != null && l.unit_price != null)
     const missing = items.some(l => l.unit_price == null || l.subtotal == null)
     return {
       key: cls,

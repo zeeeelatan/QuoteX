@@ -14,9 +14,10 @@ from sqlalchemy.orm import Session
 
 from app.database import get_db
 from app.models.device_spec import DeviceSpecField, DeviceSpecProduct
+from app.models.pricing_catalog import DeviceOptionGroup, PartPriceEvidence
 from app.models.storage_pricing import (
     StorageDevice,
-    StorageDeviceBom,
+    StorageDeviceOption,
     StoragePricingBom,
     StoragePricingBrand,
     StoragePricingParam,
@@ -38,10 +39,17 @@ from app.storage_pricing.layers import (
     load_param_defs,
     spec_name,
 )
+from app.storage_pricing.options import (
+    DOMAIN_STORAGE,
+    SELECT_TYPES,
+    load_option_groups,
+    validate_option_rows,
+)
 
 router = APIRouter(prefix="/api/storage-pricing", tags=["存储设备定价模型"])
 
-ADJUSTMENT_RETIRED = "型号逐行调整已停用（D-068）：型号个性化请编辑型号 BOM，临时试算请用报价试算。"
+ADJUSTMENT_RETIRED = "型号逐行调整已停用（D-068）：型号个性化请编辑型号配置器的可选件。"
+DEVICE_BOM_RETIRED = "型号 BOM 已由型号配置器取代（D-069），请用 /devices/{id}/options 维护可选件；旧表只读保留。"
 
 
 def _commit(db: Session) -> None:
@@ -97,6 +105,8 @@ class PartUpdate(BaseModel):
     spec_pn: Optional[str] = None
     brand: Optional[str] = None
     attrs: Optional[Dict[str, Any]] = None
+    price_evidence_id: Optional[int] = None
+    spare_evidence_id: Optional[int] = None
 
 
 class TemplateUpdate(BaseModel):
@@ -150,16 +160,27 @@ class DeviceUpdate(BaseModel):
     bom_complete: Optional[bool] = None
 
 
-class DeviceBomRowIn(BaseModel):
+class DeviceOptionIn(BaseModel):
+    option_group: str
+    select_type: Optional[str] = None
     pn: str
-    qty: float = 1.0
-    full_qty: Optional[float] = None
-    is_scalable: bool = False
+    is_default: bool = False
+    default_qty: float = 0.0
+    max_qty: Optional[float] = None
+    sort_order: Optional[int] = None
     note: Optional[str] = None
 
 
-class DeviceBomSaveRequest(BaseModel):
-    rows: List[DeviceBomRowIn]
+class DeviceOptionSaveRequest(BaseModel):
+    options: List[DeviceOptionIn]
+
+
+class OptionGroupIn(BaseModel):
+    name: Optional[str] = None
+    select_type: Optional[str] = None
+    part_classes: Optional[List[str]] = None
+    sort_order: Optional[int] = None
+    note: Optional[str] = None
 
 
 def _snapshot_prices(db: Session) -> Dict[int, int]:
@@ -345,6 +366,8 @@ def _part_out(pt: StoragePricingPart, ctx, defs, child_counts: Optional[Dict[str
         "attrs": pt.attrs or {},
         "spec_name": spec_name(pt.part_class, pt.attrs, defs.get(pt.part_class or "", [])),
         "child_count": (child_counts or {}).get(pt.pn, 0),
+        "price_evidence_id": pt.price_evidence_id,
+        "spare_evidence_id": pt.spare_evidence_id,
     }
 
 
@@ -907,71 +930,183 @@ def get_device_detail(device_id: int, db: Session = Depends(get_db)):
         raise HTTPException(status_code=404, detail="存储设备不存在")
     ctx = load_storage_context(db)
     res = ctx.compute_device(device)
-    res["device_bom"] = [
-        {
-            "id": b.id,
-            "pn": b.pn,
-            "qty": b.qty,
-            "full_qty": b.full_qty if b.full_qty is not None else b.qty,
-            "is_scalable": bool(b.is_scalable),
-            "note": b.note or "",
-        }
-        for b in ctx.device_boms.get(device.standard_id or "", [])
-    ]
+    res["template_quote"] = _template_quote(ctx, device)
+    res["configurator"] = ctx.configurator_view(device)
     return _enrich_device_detail(db, device, res)
+
+
+_TEMPLATE_QUOTE_KEYS = (
+    "template_id", "template_name", "standard_config", "brand_coef", "standard_price", "standard_exact",
+    "full_price", "full_exact", "base_price", "generic_price", "price_basis", "formula_error",
+    "controller_qty", "controller_full_qty", "bom_lines",
+)
+
+
+def _template_quote(ctx, device: StorageDevice) -> Optional[Dict[str, Any]]:
+    """该型号按标准配置模板（含自动推算）得出的标配 / 满配价，不受配置器影响。"""
+    if not device.template_id or device.template_id not in ctx.templates or device.is_archived:
+        return None
+    tpl = ctx.compute_device(device, force_template=True)
+    return {k: tpl.get(k) for k in _TEMPLATE_QUOTE_KEYS}
+
+
+def _device_or_404(db: Session, device_id: int) -> StorageDevice:
+    device = db.query(StorageDevice).filter(StorageDevice.id == device_id).first()
+    if not device or not device.standard_id:
+        raise HTTPException(status_code=404, detail="存储设备不存在")
+    return device
 
 
 @router.post("/devices/{device_id}/bom/init-from-template")
 def init_device_bom_from_template(device_id: int):
-    """已停用：模板 BOM 只含规格件，型号 BOM 只能引用具体件或独有件，不能整份拷贝。"""
+    """已停用：模板 BOM 只含规格件，配置器只能引用具体件或独有件，不能整份拷贝。"""
     raise HTTPException(
         status_code=410,
-        detail="模板 BOM 只含规格件，不能拷贝为型号 BOM；请新建型号 BOM 并选择具体件或独有件。",
+        detail="模板 BOM 只含规格件，不能拷贝为配置器可选件；请为型号添加具体件或独有件。",
     )
 
 
 @router.put("/devices/{device_id}/bom")
-def save_device_bom(device_id: int, req: DeviceBomSaveRequest, db: Session = Depends(get_db)):
-    """保存该型号的自有标准配置与满配 BOM（D-067 第二步）。"""
-    device = db.query(StorageDevice).filter(StorageDevice.id == device_id).first()
-    if not device or not device.standard_id:
-        raise HTTPException(status_code=404, detail="存储设备不存在")
-    if not req.rows:
-        raise HTTPException(status_code=400, detail="型号自有 BOM 至少需要 1 行部件")
-    valid_pns = {pn for (pn,) in db.query(StoragePricingPart.pn).all()}
-    for r in req.rows:
-        if r.pn not in valid_pns:
-            raise HTTPException(status_code=400, detail=f"部件库不存在 PN: {r.pn}")
-        if r.qty < 0:
-            raise HTTPException(status_code=400, detail=f"部件 {r.pn} 标配数量不能为负")
-        fq = r.full_qty if r.full_qty is not None else r.qty
-        if fq < r.qty:
-            raise HTTPException(status_code=400, detail=f"部件 {r.pn} 满配数量({fq})不能小于标配数量({r.qty})")
-
-    db.query(StorageDeviceBom).filter(StorageDeviceBom.standard_id == device.standard_id).delete()
-    for idx, r in enumerate(req.rows, start=1):
-        db.add(StorageDeviceBom(
-            standard_id=device.standard_id,
-            sort_order=idx,
-            pn=r.pn,
-            qty=float(r.qty),
-            full_qty=float(r.full_qty if r.full_qty is not None else r.qty),
-            is_scalable=bool(r.is_scalable),
-            note=(r.note or "").strip() or None,
-        ))
-    _commit(db)
-    return get_device_detail(device_id, db)
+def save_device_bom(device_id: int):
+    raise HTTPException(status_code=410, detail=DEVICE_BOM_RETIRED)
 
 
 @router.delete("/devices/{device_id}/bom")
-def clear_device_bom(device_id: int, db: Session = Depends(get_db)):
-    """清空型号自有 BOM，回退到标准配置模板兜底。"""
-    device = db.query(StorageDevice).filter(StorageDevice.id == device_id).first()
-    if not device or not device.standard_id:
-        raise HTTPException(status_code=404, detail="存储设备不存在")
-    db.query(StorageDeviceBom).filter(StorageDeviceBom.standard_id == device.standard_id).delete()
+def clear_device_bom(device_id: int):
+    raise HTTPException(status_code=410, detail=DEVICE_BOM_RETIRED)
+
+
+@router.put("/devices/{device_id}/options")
+def save_device_options(device_id: int, req: DeviceOptionSaveRequest, db: Session = Depends(get_db)):
+    """整体保存该型号配置器的可选件；违反 D-068 层级约束或单选 / 数量规则时直接拒绝。"""
+    device = _device_or_404(db, device_id)
+    if not req.options:
+        raise HTTPException(status_code=400, detail="配置器至少需要 1 个可选件；要恢复模板兜底请用清空")
+    parts = {p.pn: p for p in db.query(StoragePricingPart).all()}
+    try:
+        rows = validate_option_rows([o.model_dump() for o in req.options], load_option_groups(db), parts.get)
+    except StorageLayerError as exc:
+        raise HTTPException(status_code=400, detail=str(exc))
+    db.query(StorageDeviceOption).filter(StorageDeviceOption.standard_id == device.standard_id).delete()
+    for r in rows:
+        db.add(StorageDeviceOption(standard_id=device.standard_id, **r))
     _commit(db)
     return get_device_detail(device_id, db)
+
+
+@router.delete("/devices/{device_id}/options")
+def clear_device_options(device_id: int, db: Session = Depends(get_db)):
+    """清空型号配置器，整单回退到标准配置模板兜底。"""
+    device = _device_or_404(db, device_id)
+    db.query(StorageDeviceOption).filter(StorageDeviceOption.standard_id == device.standard_id).delete()
+    _commit(db)
+    return get_device_detail(device_id, db)
+
+
+def _group_out(g: DeviceOptionGroup, used: Dict[str, int]) -> Dict[str, Any]:
+    return {
+        "id": g.id,
+        "domain": g.domain,
+        "name": g.name,
+        "select_type": g.select_type,
+        "part_classes": list(g.part_classes or []),
+        "sort_order": g.sort_order,
+        "note": g.note,
+        "option_count": used.get(g.name, 0),
+    }
+
+
+def _group_usage(db: Session) -> Dict[str, int]:
+    return dict(
+        db.query(StorageDeviceOption.option_group, func.count(StorageDeviceOption.id))
+        .group_by(StorageDeviceOption.option_group)
+        .all()
+    )
+
+
+@router.get("/option-groups")
+def list_option_groups(db: Session = Depends(get_db)):
+    """存储配置器的选项组字典。"""
+    used = _group_usage(db)
+    return [_group_out(g, used) for g in load_option_groups(db)]
+
+
+def _check_group_fields(req: OptionGroupIn) -> None:
+    if req.select_type is not None and req.select_type not in SELECT_TYPES:
+        raise HTTPException(status_code=400, detail=f"选项类型只能是 {'/'.join(SELECT_TYPES)}")
+    if req.name is not None and not req.name.strip():
+        raise HTTPException(status_code=400, detail="选项组名称不能为空")
+
+
+@router.post("/option-groups")
+def create_option_group(req: OptionGroupIn, db: Session = Depends(get_db)):
+    _check_group_fields(req)
+    if not req.name or not req.select_type:
+        raise HTTPException(status_code=400, detail="新增选项组需填写名称与选项类型")
+    name = req.name.strip()
+    if db.query(DeviceOptionGroup).filter(DeviceOptionGroup.domain == DOMAIN_STORAGE, DeviceOptionGroup.name == name).first():
+        raise HTTPException(status_code=400, detail=f"选项组「{name}」已存在")
+    max_sort = db.query(func.max(DeviceOptionGroup.sort_order)).filter(DeviceOptionGroup.domain == DOMAIN_STORAGE).scalar() or 0
+    g = DeviceOptionGroup(
+        domain=DOMAIN_STORAGE, name=name, select_type=req.select_type,
+        part_classes=list(req.part_classes or []),
+        sort_order=req.sort_order if req.sort_order is not None else max_sort + 10,
+        note=(req.note or "").strip() or None,
+    )
+    db.add(g)
+    _commit(db)
+    return _group_out(g, {})
+
+
+@router.put("/option-groups/{group_id}")
+def update_option_group(group_id: int, req: OptionGroupIn, db: Session = Depends(get_db)):
+    g = db.query(DeviceOptionGroup).filter(DeviceOptionGroup.id == group_id).first()
+    if not g:
+        raise HTTPException(status_code=404, detail="选项组不存在")
+    _check_group_fields(req)
+    used = _group_usage(db)
+    in_use = used.get(g.name, 0)
+    data = req.model_dump(exclude_unset=True)
+    if in_use and "name" in data and data["name"].strip() != g.name:
+        raise HTTPException(status_code=400, detail=f"选项组「{g.name}」已有 {in_use} 个可选件在用，不能改名")
+    if in_use and "select_type" in data and data["select_type"] != g.select_type:
+        raise HTTPException(status_code=400, detail=f"选项组「{g.name}」已有 {in_use} 个可选件在用，不能改选项类型")
+    for k, v in data.items():
+        if k == "name":
+            v = v.strip()
+        elif k == "part_classes":
+            v = list(v or [])
+        elif k == "note":
+            v = (v or "").strip() or None
+        setattr(g, k, v)
+    _commit(db)
+    return _group_out(g, used)
+
+
+@router.delete("/option-groups/{group_id}")
+def delete_option_group(group_id: int, db: Session = Depends(get_db)):
+    g = db.query(DeviceOptionGroup).filter(DeviceOptionGroup.id == group_id).first()
+    if not g:
+        raise HTTPException(status_code=404, detail="选项组不存在")
+    in_use = _group_usage(db).get(g.name, 0)
+    if in_use:
+        raise HTTPException(status_code=400, detail=f"选项组「{g.name}」已有 {in_use} 个可选件在用，不能删除")
+    db.delete(g)
+    _commit(db)
+    return {"id": group_id}
+
+
+@router.get("/price-evidence")
+def list_price_evidence(pn: Optional[str] = Query(None), db: Session = Depends(get_db)):
+    """存储部件的价格证据（只读；采价写库由脚本完成）。"""
+    q = db.query(PartPriceEvidence).filter(PartPriceEvidence.domain == DOMAIN_STORAGE)
+    if pn:
+        q = q.filter(PartPriceEvidence.pn == pn)
+    cols = [c.name for c in PartPriceEvidence.__table__.columns]
+    return [
+        {c: (v.isoformat() if hasattr(v, "isoformat") else v) for c in cols for v in [getattr(e, c)]}
+        for e in q.order_by(PartPriceEvidence.pn, PartPriceEvidence.id).all()
+    ]
 
 
 @router.put("/devices/{device_id}")

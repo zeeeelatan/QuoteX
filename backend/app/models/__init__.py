@@ -47,7 +47,9 @@ from .storage_pricing import (
     StoragePricingBrand,
     StorageDevice,
     StorageDeviceAdjustment,
+    StorageDeviceOption,
 )
+from .pricing_catalog import PartPriceEvidence, DeviceOptionGroup
 from .other_pricing import (
     OtherPricingParam,
     OtherPricingPart,

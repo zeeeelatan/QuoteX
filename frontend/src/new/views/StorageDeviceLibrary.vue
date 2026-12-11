@@ -5,7 +5,7 @@
         <div class="hero-copy">
           <p class="eyebrow">设备数据库</p>
           <h1>存储设备库 <span class="ver-badge">v1.0 标准配置模型</span></h1>
-          <p class="subtitle">9 大报价族 · 44 套标准配置模板 · 三价分离（原整机价 / 标准配置参考价 / 满配参考价）· 支持按部件实时调价试算</p>
+          <p class="subtitle">9 大报价族 · 44 套标准配置模板 · 三价分离（原整机价 / 标准配置参考价 / 满配参考价）· 型号配置器按选项组计价，未配齐时模板兜底</p>
         </div>
         <div v-if="summary" class="hero-stats">
           <div class="stat-pill">
@@ -179,17 +179,16 @@
                   <span v-if="detail.confidence" class="conf-badge large">{{ detail.confidence }} 级</span>
                 </strong>
                 <strong v-else class="muted">{{ detail.price_basis || '需人工定价' }}</strong>
-                <span v-if="detail.standard_price != null" class="basis-tag">标准配置</span>
-                <span class="conf-note">{{ detail.standard_config || '按同模板标准配置推算' }}</span>
+                <span v-if="detail.standard_price != null" class="basis-tag">{{ detail.bom_source === 'device_bom' ? '配置器' : '模板兜底' }}</span>
+                <span class="conf-note">{{ priceSourceNote(detail) }}</span>
               </div>
               <div class="price-side">
-                <div><label>修正后整机价（精确）</label><span>{{ moneyOrDash(detail.standard_exact) }}</span></div>
-                <div><label>部件合计</label><span>{{ moneyOrDash(detail.standard_exact) }}</span></div>
-                <div><label>品牌系数（核心底座）</label><span>{{ detail.brand_coef ?? '—' }}</span></div>
                 <div><label>满配参考价</label><span>{{ moneyOrDash(detail.full_price) }}</span></div>
+                <div><label>取价来源</label><span>{{ display(detail.price_source) }}</span></div>
+                <div><label>品牌系数（核心底座）</label><span>{{ detail.brand_coef ?? '—' }}</span></div>
                 <div><label>原整机价</label><span>{{ moneyOrDash(detail.original_price) }}</span></div>
-                <div>
-                  <label>修正/原价</label>
+                <div class="span-2">
+                  <label>参考价/原价</label>
                   <span :class="{ 'deviation-hit': ['偏高', '偏低'].includes(detail.price_deviation) }">
                     {{ detail.price_ratio != null ? (detail.price_ratio * 100).toFixed(1) + '%' : '—' }}
                     <template v-if="['偏高', '偏低'].includes(detail.price_deviation)">（{{ detail.price_deviation }}，请复核）</template>
@@ -197,39 +196,53 @@
                 </div>
               </div>
             </div>
-            <div v-if="detail.template_id && priceRows.length" class="breakdown">
-              <div v-for="row in priceRows" :key="row.key" class="bd-row">
-                <span class="bd-label">{{ row.label }}</span>
-                <span class="bd-note" :title="row.note">{{ row.note }}</span>
-                <span class="bd-val">{{ moneyOrDash(row.value) }}</span>
-              </div>
-              <div class="bd-row total">
-                <span class="bd-label">部件合计</span>
-                <span class="bd-note">模板 {{ detail.template_id }}<template v-if="detail.template_name"> · {{ detail.template_name }}</template> · 底座×{{ detail.brand_coef }}，通用×1.0</span>
-                <span class="bd-val">{{ moneyOrDash(detail.standard_exact) }}</span>
-              </div>
-            </div>
-            <p v-else-if="!detail.template_id" class="muted small">未套用标准配置模板，报价时需人工定价；原整机价仅作参考。</p>
+            <p v-if="!detail.template_id && detail.bom_source !== 'device_bom'" class="muted small">未套用标准配置模板，报价时需人工定价；原整机价仅作参考。</p>
             <p v-else-if="detail.price_basis === '需人工定价'" class="muted small">当前配置无法完整求值，报价时需人工定价；原整机价仅作参考。</p>
             <p v-if="detail.formula_error" class="warn-line">{{ detail.formula_error }}</p>
           </section>
 
-          <section v-if="(detail.template_id || detail.bom_source === 'device_bom') && detail.standard_id" class="drawer-section">
-            <h4>型号配置</h4>
+          <section class="drawer-section">
+            <h4>标准配置模板</h4>
+            <template v-if="tplQuote">
+              <div class="tpl-meta">
+                <span class="tpl-id">{{ tplQuote.template_id }}</span>
+                <span class="tpl-name">{{ tplQuote.template_name || '—' }}</span>
+                <span v-if="detail.bom_source !== 'device_bom'" class="basis-tag">当前取价</span>
+                <span v-else class="muted small">配置器已配齐，模板价仅作对照</span>
+              </div>
+              <div class="kv-grid four tpl-prices">
+                <div><label>模板标配价</label><span>{{ moneyOrDash(tplQuote.standard_price) }}</span></div>
+                <div><label>标配精确值</label><span>{{ moneyOrDash(tplQuote.standard_exact) }}</span></div>
+                <div><label>模板满配价</label><span>{{ moneyOrDash(tplQuote.full_price) }}</span></div>
+                <div><label>满配精确值</label><span>{{ moneyOrDash(tplQuote.full_exact) }}</span></div>
+              </div>
+              <p v-if="tplQuote.standard_config" class="muted small tpl-cfg">{{ tplQuote.standard_config }}</p>
+              <div v-if="tplRows.length" class="breakdown">
+                <div v-for="row in tplRows" :key="row.key" class="bd-row">
+                  <span class="bd-label">{{ row.label }}</span>
+                  <span class="bd-note" :title="row.note">{{ row.note }}</span>
+                  <span class="bd-val">{{ moneyOrDash(row.value) }}</span>
+                </div>
+                <div class="bd-row total">
+                  <span class="bd-label">部件合计</span>
+                  <span class="bd-note">底座×{{ tplQuote.brand_coef }}，通用×1.0</span>
+                  <span class="bd-val">{{ moneyOrDash(tplQuote.standard_exact) }}</span>
+                </div>
+              </div>
+              <p v-if="tplQuote.formula_error" class="warn-line">{{ tplQuote.formula_error }}</p>
+            </template>
+            <p v-else class="muted small">未套用标准配置模板。</p>
+          </section>
+
+          <section v-if="detail.standard_id && !detail.is_archived" class="drawer-section">
+            <h4>型号配置器</h4>
             <StorageConfigPanel
               :device-id="detail.id"
               :api-base="API_URL"
-              :template-id="detail.template_id"
-              :bom-source="detail.bom_source"
-              :has-device-bom="detail.has_device_bom"
-              :bom-complete="detail.bom_complete"
-              :device-bom="detail.device_bom || []"
-              :brand-coef="detail.brand_coef"
-              :controller-max="detail.max_controllers"
-              :standard-price="detail.standard_price"
-              :standard-exact="detail.standard_exact"
-              :lines="detail.bom_lines || []"
+              :configurator="detail.configurator || null"
+              :option-groups="optionGroups"
               :parts="allParts"
+              :template-id="detail.template_id"
               @changed="refreshDetail"
             />
           </section>
@@ -314,7 +327,10 @@ import axios from 'axios'
 import DeviceFilterRail from '../components/device-library/DeviceFilterRail.vue'
 import SpecDetailDrawer from '../components/server/SpecDetailDrawer.vue'
 import StorageConfigPanel from '../components/storage/StorageConfigPanel.vue'
-import { buildBreakdownRows, display, isUrl, moneyOrDash } from '../components/storage/storageConfig'
+import {
+  buildBreakdownRows, display, isUrl, moneyOrDash, priceSourceNote,
+  type StorageOptionGroupDef, type StorageTemplateQuote,
+} from '../components/storage/storageConfig'
 import '../styles/device-detail-drawer.css'
 
 const API_URL = import.meta.env.VITE_API_BASE_URL || 'http://localhost:5002'
@@ -366,7 +382,9 @@ const basicFields = [
   { key: 'controller_basis', label: '控制器规格依据', full: true },
 ]
 
-const priceRows = computed(() => buildBreakdownRows(detail.value || {}, detail.value?.bom_lines || []))
+const optionGroups = ref<StorageOptionGroupDef[]>([])
+const tplQuote = computed<StorageTemplateQuote | null>(() => detail.value?.template_quote || null)
+const tplRows = computed(() => (tplQuote.value ? buildBreakdownRows(detail.value || {}, tplQuote.value.bom_lines || []) : []))
 const specLimitFields = computed(() => detail.value?.spec_limit_fields || [])
 
 const BRAND_HUES = [212, 168, 262, 28, 340, 190, 128, 48]
@@ -407,14 +425,16 @@ function ratioClass(r: number | null | undefined) {
 }
 
 async function loadInit() {
-  const [sRes, tRes, pRes] = await Promise.all([
+  const [sRes, tRes, pRes, gRes] = await Promise.all([
     axios.get(`${API_URL}/api/storage-pricing/summary`),
     axios.get(`${API_URL}/api/storage-pricing/templates`),
     axios.get(`${API_URL}/api/storage-pricing/parts`),
+    axios.get(`${API_URL}/api/storage-pricing/option-groups`),
   ])
   summary.value = sRes.data
   templates.value = tRes.data
   allParts.value = pRes.data
+  optionGroups.value = gRes.data
 }
 
 function filterPayload() {
@@ -725,6 +745,15 @@ onMounted(async () => {
 .pager { display: flex; justify-content: flex-end; align-items: center; gap: 12px; font-size: 12px; color: var(--muted); margin-top: 0.85rem; }
 .actions { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
 .ctl-basis { margin: 0.65rem 0 0; font-size: 0.75rem; color: var(--muted); line-height: 1.55; }
+.price-side .span-2 { grid-column: 1 / -1; }
+.tpl-meta { display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; margin-bottom: 0.75rem; }
+.tpl-id {
+  font-family: "Space Grotesk", monospace; font-size: 0.8rem; padding: 2px 8px; border-radius: 6px;
+  background: rgba(47, 111, 237, 0.16); border: 1px solid rgba(47, 111, 237, 0.4); color: #cfe0ff;
+}
+.tpl-name { font-size: 0.88rem; color: #dbe6f7; }
+.tpl-prices { margin-bottom: 0.6rem; }
+.tpl-cfg { margin-bottom: 0.6rem; line-height: 1.55; }
 
 @media (max-width: 1100px) {
   .hero-inner { flex-direction: column; align-items: flex-start; }

@@ -3,7 +3,7 @@ import pytest
 
 from app.models.storage_pricing import (
     StorageDevice,
-    StorageDeviceBom,
+    StorageDeviceOption,
     StoragePricingBom,
     StoragePricingBrand,
     StoragePricingParam,
@@ -400,10 +400,14 @@ def test_device_own_bom_overrides_template_and_supports_trial(ctx):
     assert res_tpl["bom_source"] == "template"
 
     # 配置型号自有 BOM（显式 1 框 + 2 控 + 24/60 盘，不含通用缓存条）
-    ctx.device_boms["STO-T-OWNBOM"] = [
-        StorageDeviceBom(standard_id="STO-T-OWNBOM", sort_order=1, pn="STO-FRM-HYB-MC", qty=1, full_qty=1, is_scalable=False, note="DE460C"),
-        StorageDeviceBom(standard_id="STO-T-OWNBOM", sort_order=2, pn="STO-CTL-MOD-HYB-E", qty=2, full_qty=2, is_scalable=True, note="E2800双控"),
-        StorageDeviceBom(standard_id="STO-T-OWNBOM", sort_order=3, pn="STO-HDD-NLSAS8", qty=24, full_qty=60, is_scalable=True, note="显式24/60盘"),
+    def opt(sort, group, stype, pn, qty, full, note):
+        return StorageDeviceOption(standard_id="STO-T-OWNBOM", option_group=group, select_type=stype, pn=pn,
+                                   is_default=True, default_qty=qty, max_qty=full, sort_order=sort, note=note)
+
+    ctx.device_options["STO-T-OWNBOM"] = [
+        opt(1, "底座", "单选", "STO-FRM-HYB-MC", 1, 1, "DE460C"),
+        opt(2, "控制器", "单选", "STO-CTL-MOD-HYB-E", 2, 2, "E2800双控"),
+        opt(3, "硬盘", "数量", "STO-HDD-NLSAS8", 24, 60, "显式24/60盘"),
     ]
     try:
         res_own = ctx.compute_device(d)
@@ -417,7 +421,7 @@ def test_device_own_bom_overrides_template_and_supports_trial(ctx):
         res_trial = ctx.compute_device(d, extra_adjustments=[{"action": "改数量", "pn": "STO-HDD-NLSAS8", "qty": 48}])
         assert res_trial["standard_price"] > res_own["standard_price"]
     finally:
-        ctx.device_boms.pop("STO-T-OWNBOM", None)
+        ctx.device_options.pop("STO-T-OWNBOM", None)
 
 
 
