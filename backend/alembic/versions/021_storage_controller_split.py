@@ -32,6 +32,18 @@ NEW_COLUMNS = [
 ]
 
 
+def _create_without_future_fks(bind, table: sa.Table) -> None:
+    # 模型是当前版本，可能带有后续迁移才建的表的外键；这些外键由对应迁移补加。
+    existing = set(sa.inspect(bind).get_table_names())
+    if table.name in existing:
+        return
+    copy = table.to_metadata(sa.MetaData())
+    for fk in list(copy.foreign_key_constraints):
+        if fk.elements[0].target_fullname.split(".")[0] not in existing:
+            copy.constraints.discard(fk)
+    copy.create(bind=bind)
+
+
 def upgrade() -> None:
     bind = op.get_bind()
     for model in (
@@ -43,7 +55,7 @@ def upgrade() -> None:
         StorageDevice,
         StorageDeviceAdjustment,
     ):
-        model.__table__.create(bind=bind, checkfirst=True)
+        _create_without_future_fks(bind, model.__table__)
     cols = {c["name"] for c in sa.inspect(bind).get_columns("storage_device")}
     for name, col_type in NEW_COLUMNS:
         if name not in cols:
