@@ -3,7 +3,8 @@
 核心特性：
 1. 三价分离：原整机价 / 标准配置参考价 / 满配参考价（百元取整）。
 2. 品牌系数仅作用于核心底座类部件（apply_brand_coef=True），通用硬盘/SSD/缓存/LTO/许可恒为 1.0。
-3. 支持按型号持久化调整（StorageDeviceAdjustment）和前端临时试算调整（extra_adjustments）。
+3. 整单二选一：有型号 BOM 用型号 BOM，否则用模板 BOM + 自动推算；只叠加前端临时试算调整（extra_adjustments），
+   持久化逐行调整 storage_device_adjustment 已停用（D-068）。
 4. 推算规则与服务器共用公式引擎：公式优先于固定值，循环引用与求值错误不得静默当 0。
 """
 from __future__ import annotations
@@ -23,7 +24,6 @@ from app.pricing_formula import (
 )
 from app.models.storage_pricing import (
     StorageDevice,
-    StorageDeviceAdjustment,
     StorageDeviceBom,
     StoragePricingBom,
     StoragePricingBrand,
@@ -92,7 +92,6 @@ class StoragePricingContext:
     templates: Dict[str, StoragePricingTemplate] = field(default_factory=dict)
     boms: Dict[str, List[StoragePricingBom]] = field(default_factory=dict)
     brands: Dict[str, StoragePricingBrand] = field(default_factory=dict)
-    adjustments: Dict[str, List[StorageDeviceAdjustment]] = field(default_factory=dict)
     device_boms: Dict[str, List[StorageDeviceBom]] = field(default_factory=dict)
     symbols: SymbolTable = field(default_factory=SymbolTable)
 
@@ -457,17 +456,8 @@ class StoragePricingContext:
             item.setdefault("std_qty", item["qty"])
             item.setdefault("std_pn", item["pn"])
 
-        # Apply persisted adjustments + extra trial adjustments
-        all_adjs: List[Dict[str, Any]] = []
-        for a in self.adjustments.get(device.standard_id or "", []):
-            all_adjs.append({
-                "action": a.action,
-                "pn": a.pn,
-                "new_pn": a.new_pn,
-                "qty": a.qty,
-            })
-        if extra_adjustments:
-            all_adjs.extend(extra_adjustments)
+        # 持久化逐行调整已停用（D-068），个性化只在型号 BOM；这里只叠加前端临时试算
+        all_adjs: List[Dict[str, Any]] = list(extra_adjustments or [])
 
         locked_pns = set()
         ctl_touched = False
@@ -608,7 +598,7 @@ class StoragePricingContext:
 
 
 def load_storage_context(db: Session) -> StoragePricingContext:
-    """一次性加载全部存储定价参数、部件、模板、BOM、品牌系数与设备调整。"""
+    """一次性加载全部存储定价参数、部件、模板、BOM、品牌系数与型号 BOM。"""
     try:
         from app.storage_pricing.defaults import ensure_storage_schema
         ensure_storage_schema()
@@ -636,9 +626,6 @@ def load_storage_context(db: Session) -> StoragePricingContext:
 
     for br in db.query(StoragePricingBrand).order_by(StoragePricingBrand.sort_order, StoragePricingBrand.id).all():
         ctx.brands[br.manufacturer] = br
-
-    for adj in db.query(StorageDeviceAdjustment).order_by(StorageDeviceAdjustment.id).all():
-        ctx.adjustments.setdefault(adj.standard_id, []).append(adj)
 
     try:
         for dbom in db.query(StorageDeviceBom).order_by(StorageDeviceBom.standard_id, StorageDeviceBom.sort_order, StorageDeviceBom.id).all():

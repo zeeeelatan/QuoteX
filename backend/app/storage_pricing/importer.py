@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import io
+import json
 import re
 from typing import Any, Dict, Union
 
@@ -10,6 +11,7 @@ from sqlalchemy.orm import Session
 
 from app.models.storage_pricing import StoragePricingParam, StoragePricingPart
 from app.storage_pricing.defaults import ensure_storage_defaults
+from app.storage_pricing.exporter import LAYER_HEADERS
 
 _CELL_REF = re.compile(r"\$?([A-Z]+)\$?(\d+)$")
 
@@ -107,11 +109,12 @@ def import_workbook(db: Session, source: Union[str, bytes]) -> Dict[str, Any]:
     if "部件库" in wb.sheetnames:
         ws = wb["部件库"]
         # 支持本系统导出（E 列新品单价、F 列报价性质）以及旧版导出（E 列单价、F 列公式）
-        header = [_text(ws.cell(1, c).value) for c in range(1, 12)]
+        header = [_text(ws.cell(1, c).value) for c in range(1, 16)]
         pn_col = 1
         price_col = 5
         nature_col = 6 if "报价性质" in header else None
         formula_col = header.index("公式") + 1 if "公式" in header else None
+        layer_cols = {h: header.index(h) + 1 for h in LAYER_HEADERS if h in header}
         parts = {p.pn: p for p in db.query(StoragePricingPart).all()}
         last_part = db.query(StoragePricingPart).order_by(StoragePricingPart.sort_order.desc()).first()
         part_order = (last_part.sort_order if last_part else 0) + 1
@@ -150,5 +153,32 @@ def import_workbook(db: Session, source: Union[str, bytes]) -> Dict[str, Any]:
                 if nature:
                     pt.price_nature = nature
                 stats["parts_updated"] += 1
+            if layer_cols:
+                _apply_layer_cells(ws, r, layer_cols, pt)
         db.flush()
     return stats
+
+
+def _apply_layer_cells(ws, r: int, cols: Dict[str, int], pt: StoragePricingPart) -> None:
+    """回填两层字段；空单元格视为清空。类别参数为 JSON 对象，校验在 flush 时统一做。"""
+    def cell(h):
+        return _text(ws.cell(r, cols[h]).value) if h in cols else None
+
+    layer, spec_pn, brand, attrs = (cell(h) for h in LAYER_HEADERS)
+    if "层级" in cols:
+        pt.layer = layer or None
+    if "所属规格件" in cols:
+        pt.spec_pn = spec_pn or None
+    if "品牌" in cols:
+        pt.brand = brand or None
+    if "类别参数(JSON)" in cols:
+        if not attrs:
+            pt.attrs = {}
+        else:
+            try:
+                parsed = json.loads(attrs)
+            except json.JSONDecodeError:
+                raise ValueError(f"部件库第 {r} 行 {pt.pn} 的类别参数不是合法 JSON")
+            if not isinstance(parsed, dict):
+                raise ValueError(f"部件库第 {r} 行 {pt.pn} 的类别参数应为 JSON 对象")
+            pt.attrs = parsed

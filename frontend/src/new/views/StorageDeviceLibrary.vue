@@ -227,7 +227,6 @@
               :standard-price="detail.standard_price"
               :standard-exact="detail.standard_exact"
               :lines="detail.bom_lines || []"
-              :adjustments="detail.adjustments || []"
               :parts="allParts"
               @changed="refreshDetail"
             />

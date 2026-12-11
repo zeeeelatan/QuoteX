@@ -20,6 +20,8 @@ from app.models.storage_pricing import (
     StoragePricingPart,
     StoragePricingTemplate,
 )
+from app.storage_pricing.layers import LAYER_SPEC
+from app.storage_pricing.part_labels import SPEC_ATTRS
 
 # ---------------------------------------------------------------------------
 # 新参数：全部为公式，不写死数值，不改既有 P_STO_*。
@@ -431,6 +433,7 @@ def ensure_tier_templates(db: Session) -> Dict[str, int]:
         db.add(StoragePricingPart(
             sort_order=part_order, pn=pn, part_class=pcls, description=desc,
             apply_brand_coef=apply_bc, price_formula=pform, price_nature=nature, price_source=src,
+            layer=LAYER_SPEC, attrs=dict(SPEC_ATTRS.get(pn) or {}),
         ))
         part_order += 1
         present_parts.add(pn)

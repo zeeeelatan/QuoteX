@@ -5,8 +5,9 @@
 以及按部件增删改替换的动态调价试算。
 """
 from sqlalchemy import (
-    Boolean, Column, DateTime, Float, Integer, String, Text, func
+    Boolean, Column, DateTime, Float, Integer, String, Text, UniqueConstraint, func, text
 )
+from sqlalchemy.dialects.postgresql import JSONB
 from app.database import Base
 
 
@@ -51,6 +52,30 @@ class StoragePricingPart(Base):
     spare_source = Column(Text)
     spare_date = Column(String(32))
     remark = Column(Text)
+    # 两层粒度（D-068）：规格件 / 具体件 / 独有件；具体件经 spec_pn 挂到一个规格件
+    layer = Column(String(16), index=True)
+    spec_pn = Column(String(128), index=True)
+    brand = Column(String(128))
+    attrs = Column(JSONB, nullable=False, default=dict, server_default=text("'{}'::jsonb"))
+    updated_at = Column(DateTime, server_default=func.now(), onupdate=func.now())
+
+
+class StoragePartClassParam(Base):
+    """部件类别参数定义：每个 part_class 有哪些参数，保存部件时按此校验 attrs。"""
+    __tablename__ = "storage_part_class_param"
+    __table_args__ = (UniqueConstraint("part_class", "param_key", name="uq_storage_part_class_param"),)
+
+    id = Column(Integer, primary_key=True, index=True)
+    part_class = Column(String(64), nullable=False, index=True)
+    param_key = Column(String(64), nullable=False)
+    label = Column(String(64), nullable=False)
+    unit = Column(String(16))
+    value_type = Column(String(16), nullable=False, default="文本")  # 数值 / 枚举 / 文本 / 布尔
+    enum_values = Column(JSONB)
+    is_required = Column(Boolean, nullable=False, default=False)
+    is_spec_basis = Column(Boolean, nullable=False, default=False)
+    sort_order = Column(Integer, nullable=False, default=0)
+    note = Column(Text)
     updated_at = Column(DateTime, server_default=func.now(), onupdate=func.now())
 
 
@@ -167,3 +192,7 @@ class StorageDeviceBom(Base):
     note = Column(Text)
     created_at = Column(DateTime, server_default=func.now())
     updated_at = Column(DateTime, server_default=func.now(), onupdate=func.now())
+
+
+# 两层约束在 flush 前统一检查；导入放在末尾以免循环依赖
+from app.storage_pricing import layers as _storage_layers  # noqa: E402,F401

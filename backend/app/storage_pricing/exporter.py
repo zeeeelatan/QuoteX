@@ -5,6 +5,7 @@
 from __future__ import annotations
 
 import io
+import json
 import re
 from datetime import datetime
 from typing import Iterable, List, Optional
@@ -27,6 +28,7 @@ INPUT_FONT = Font(color="B8860B")
 WRAP = Alignment(wrap_text=True, vertical="top")
 
 _CELL_REF = re.compile(r"^[A-Z]{1,3}\d+$", re.I)
+LAYER_HEADERS = ("层级", "所属规格件", "品牌", "类别参数(JSON)")
 
 
 def _formula(text: Optional[str]) -> Optional[str]:
@@ -123,9 +125,10 @@ def _sheet_params(wb, ctx: StoragePricingContext, names: set):
 def _sheet_parts(wb, ctx: StoragePricingContext):
     ws = wb.create_sheet("部件库")
     headers = ["部件PN", "部件类", "说明", "乘品牌系数", "新品单价(元)", "报价性质",
-               "计价单价(元)", "来源说明", "备注"]
-    _header(ws, 1, headers, inputs=["部件PN", "部件类", "说明", "乘品牌系数", "新品单价(元)", "报价性质", "来源说明", "备注"],
-            widths=[18, 12, 40, 12, 16, 14, 16, 36, 36])
+               "计价单价(元)", "来源说明", "备注"] + list(LAYER_HEADERS)
+    _header(ws, 1, headers, inputs=["部件PN", "部件类", "说明", "乘品牌系数", "新品单价(元)", "报价性质", "来源说明", "备注",
+                                    *LAYER_HEADERS],
+            widths=[18, 12, 40, 12, 16, 14, 16, 36, 36, 10, 20, 12, 48])
     conv = "1"
     for nature, name in reversed(list(PRICE_NATURE_CONV.items())):
         conv = f'IF(F{{r}}="{nature}",{name},{conv})'
@@ -140,6 +143,10 @@ def _sheet_parts(wb, ctx: StoragePricingContext):
         ws[f"G{r}"] = f'=IF(E{r}="","",E{r}*{conv.format(r=r)})'
         ws.cell(r, 8, pt.price_source)
         ws.cell(r, 9, pt.remark)
+        ws.cell(r, 10, pt.layer)
+        ws.cell(r, 11, pt.spec_pn)
+        ws.cell(r, 12, pt.brand)
+        ws.cell(r, 13, json.dumps(pt.attrs, ensure_ascii=False) if pt.attrs else None)
 
 
 def _sheet_brands(wb, ctx: StoragePricingContext):

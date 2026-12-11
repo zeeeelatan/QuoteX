@@ -21,15 +21,7 @@ export interface StorageBomLine {
   error?: string | null
 }
 
-export interface StorageAdjustment {
-  id: number | null
-  action: AdjustAction
-  pn?: string | null
-  new_pn?: string | null
-  qty?: number | null
-  reason?: string | null
-  operator?: string | null
-}
+export type StoragePartLayer = '规格件' | '具体件' | '独有件'
 
 export interface StoragePartOption {
   pn: string
@@ -37,6 +29,14 @@ export interface StoragePartOption {
   description?: string | null
   computed_price?: number | null
   computed?: number | null
+  layer?: StoragePartLayer | null
+  spec_pn?: string | null
+  brand?: string | null
+}
+
+/** 型号 BOM 只能引用具体件或独有件；规格件只给模板 BOM 用。 */
+export function isDeviceBomPart(p: StoragePartOption) {
+  return p.layer === '具体件' || p.layer === '独有件'
 }
 
 export interface BreakdownRow {

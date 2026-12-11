@@ -124,7 +124,11 @@
           <tr>
             <th style="width:160px">部件 PN</th>
             <th style="width:100px">部件类</th>
+            <th style="width:96px">层级 ✎</th>
+            <th style="width:170px">所属规格件 ✎</th>
+            <th style="width:100px">品牌 ✎</th>
             <th style="width:220px">说明</th>
+            <th style="width:220px">类别参数 ✎</th>
             <th style="width:100px">乘品牌系数 ✎</th>
             <th style="width:160px">公式 / 固定价 ✎</th>
             <th class="al-right computed" style="width:120px">生效单价</th>
@@ -136,7 +140,42 @@
           <tr v-for="r in filteredRows" :key="r.id">
             <td class="mono">{{ r.pn }}</td>
             <td><span class="tag">{{ r.part_class }}</span></td>
-            <td>{{ r.description }}</td>
+            <td class="editable">
+              <select class="cell-select" :value="r.layer || ''" @change="savePartLayer(r, ($event.target as HTMLSelectElement).value)">
+                <option value="" disabled>未标注</option>
+                <option v-for="l in PART_LAYERS" :key="l" :value="l">{{ l }}</option>
+              </select>
+              <div v-if="r.layer === '规格件' && r.child_count" class="muted small-note">{{ r.child_count }} 个具体件</div>
+            </td>
+            <td :class="{ editable: r.layer === '具体件' }">
+              <select
+                v-if="r.layer === '具体件'"
+                class="cell-select mono"
+                :value="r.spec_pn || ''"
+                @change="savePart(r, { spec_pn: ($event.target as HTMLSelectElement).value })"
+              >
+                <option value="" disabled>选择规格件</option>
+                <option v-for="s in specOptions(r.part_class)" :key="s.pn" :value="s.pn">{{ s.pn }}</option>
+              </select>
+              <span v-else class="muted">—</span>
+            </td>
+            <td :class="{ editable: r.layer !== '规格件' }">
+              <input
+                v-if="r.layer !== '规格件'"
+                class="cell-input"
+                :value="r.brand || ''"
+                @change="savePart(r, { brand: ($event.target as HTMLInputElement).value })"
+              />
+              <span v-else class="muted">—</span>
+            </td>
+            <td>
+              {{ r.description }}
+              <div v-if="r.layer === '规格件' && r.spec_name" class="muted small-note">规格名：{{ r.spec_name }}</div>
+            </td>
+            <td class="editable attr-cell" @click="openAttrs(r)">
+              <span v-if="attrSummary(r)">{{ attrSummary(r) }}</span>
+              <span v-else class="err">未填写</span>
+            </td>
             <td class="editable">
               <select class="cell-select" :value="String(r.apply_brand_coef)" @change="savePart(r, { apply_brand_coef: ($event.target as HTMLSelectElement).value === 'true' })">
                 <option value="true">是(底座)</option>
@@ -335,6 +374,28 @@
       </template>
     </el-dialog>
 
+    <!-- 类别参数弹窗 -->
+    <el-dialog v-model="attrOpen" :title="`类别参数 · ${attrPart?.pn || ''}`" width="520px" class="sto-pricing-dialog" modal-class="sto-pricing-overlay">
+      <div v-if="attrPart" class="form-grid">
+        <template v-for="d in attrDefs" :key="d.param_key">
+          <label>{{ d.label }}<template v-if="d.unit">（{{ d.unit }}）</template><span v-if="d.is_required" class="err"> *</span><span v-if="d.is_spec_basis" class="muted"> 规格依据</span></label>
+          <el-select v-if="d.value_type === '枚举'" v-model="attrDraft[d.param_key]" clearable placeholder="请选择">
+            <el-option v-for="v in d.enum_values || []" :key="v" :label="v" :value="v" />
+          </el-select>
+          <el-input-number v-else-if="d.value_type === '数值'" v-model="attrDraft[d.param_key]" :min="0" controls-position="right" />
+          <el-switch v-else-if="d.value_type === '布尔'" v-model="attrDraft[d.param_key]" />
+          <el-input v-else v-model="attrDraft[d.param_key]" clearable />
+        </template>
+        <p v-if="!attrDefs.length" class="err">类别「{{ attrPart.part_class }}」没有类别参数定义</p>
+      </div>
+      <template #footer>
+        <div class="dialog-footer">
+          <el-button @click="attrOpen = false">取消</el-button>
+          <el-button type="primary" @click="submitAttrs">保存</el-button>
+        </div>
+      </template>
+    </el-dialog>
+
     <!-- 新增 BOM 弹窗 -->
     <el-dialog v-model="addBomOpen" title="新增标准配置 BOM 行" width="460px" class="sto-pricing-dialog" modal-class="sto-pricing-overlay">
       <div class="form-grid">
@@ -344,7 +405,7 @@
         </select>
         <label>部件 PN</label>
         <select v-model="bomDraft.pn" class="filter-select">
-          <option v-for="p in partOptions" :key="p.pn" :value="p.pn">{{ p.pn }} · {{ p.description }}</option>
+          <option v-for="p in partOptions.filter(p => p.layer === '规格件')" :key="p.pn" :value="p.pn">{{ p.pn }} · {{ p.description }}</option>
         </select>
         <label>标准数量</label>
         <input v-model.number="bomDraft.qty" type="number" class="cell-input" />
@@ -469,6 +530,7 @@ async function load(targetPage?: number) {
     } else {
       const res = await axios.get(`${API_URL}/api/storage-pricing/${props.sheetKey}`)
       rows.value = res.data
+      if (props.sheetKey === 'parts' && !Object.keys(classParams.value).length) await loadClassParams()
       if (props.sheetKey === 'boms' && !templateOptions.value.length) {
         const [tRes, pRes] = await Promise.all([
           axios.get(`${API_URL}/api/storage-pricing/templates`),
@@ -567,6 +629,76 @@ async function savePart(r: any, payload: Record<string, any>) {
   }
 }
 
+const PART_LAYERS = ['规格件', '具体件', '独有件'] as const
+
+interface ClassParamDef {
+  param_key: string
+  label: string
+  unit?: string | null
+  value_type: '数值' | '枚举' | '文本' | '布尔'
+  enum_values?: string[] | null
+  is_required: boolean
+  is_spec_basis: boolean
+}
+
+const classParams = ref<Record<string, ClassParamDef[]>>({})
+const attrOpen = ref(false)
+const attrPart = ref<any | null>(null)
+const attrDraft = ref<Record<string, any>>({})
+const attrDefs = computed(() => (attrPart.value && classParams.value[attrPart.value.part_class]) || [])
+
+async function loadClassParams() {
+  const res = await axios.get(`${API_URL}/api/storage-pricing/part-class-params`)
+  classParams.value = res.data.classes || {}
+}
+
+function specOptions(partClass: string) {
+  return rows.value.filter(p => p.layer === '规格件' && p.part_class === partClass)
+}
+
+function attrSummary(r: any) {
+  const defs = classParams.value[r.part_class] || []
+  const attrs = r.attrs || {}
+  return defs
+    .filter(d => attrs[d.param_key] !== undefined && attrs[d.param_key] !== null && attrs[d.param_key] !== '')
+    .map(d => {
+      const v = attrs[d.param_key]
+      if (d.value_type === '布尔') return v ? d.label : `无${d.label}`
+      return `${v}${d.unit && d.value_type === '数值' ? d.unit : ''}`
+    })
+    .join(' · ')
+}
+
+async function savePartLayer(r: any, layer: string) {
+  const payload: Record<string, any> = { layer }
+  if (layer !== '具体件') payload.spec_pn = null
+  if (layer === '规格件') payload.brand = null
+  await savePart(r, payload)
+}
+
+function openAttrs(r: any) {
+  attrPart.value = r
+  attrDraft.value = { ...(r.attrs || {}) }
+  attrOpen.value = true
+}
+
+async function submitAttrs() {
+  const missing = attrDefs.value.filter(d => {
+    const v = attrDraft.value[d.param_key]
+    return d.is_required && (v === undefined || v === null || v === '')
+  })
+  if (missing.length) return ElMessage.warning(`请填写：${missing.map(d => d.label).join('、')}`)
+  const attrs: Record<string, any> = {}
+  for (const d of attrDefs.value) {
+    const v = attrDraft.value[d.param_key]
+    if (v === undefined || v === null || v === '') continue
+    if (d.value_type === '数值' && Number.isNaN(Number(v))) return ElMessage.warning(`${d.label} 应为数值`)
+    attrs[d.param_key] = d.value_type === '数值' ? Number(v) : v
+  }
+  await savePart(attrPart.value, { attrs })
+  attrOpen.value = false
+}
+
 async function savePartPrice(r: any, raw: string) {
   const s = raw.trim()
   if (s.startsWith('=')) {
@@ -601,7 +733,8 @@ async function saveBom(r: any, payload: Record<string, any>) {
 
 function openAddBom() {
   if (templateOptions.value.length) bomDraft.value.template_id = groupFilter.value || templateOptions.value[0].template_id
-  if (partOptions.value.length) bomDraft.value.pn = partOptions.value[0].pn
+  const firstSpec = partOptions.value.find(p => p.layer === '规格件')
+  if (firstSpec) bomDraft.value.pn = firstSpec.pn
   addBomOpen.value = true
 }
 
@@ -924,6 +1057,8 @@ onMounted(() => load())
 .err { color: #f87171; display: inline-flex; align-items: center; gap: 2px; cursor: help; font-weight: 600; }
 .manual { color: #fbbf24; font-weight: 600; }
 .muted { color: #94a3b8; font-size: 0.78rem; }
+.small-note { display: block; font-size: 0.72rem; margin-top: 2px; }
+.attr-cell { cursor: pointer; font-size: 0.78rem; }
 .strong { font-weight: 600; color: #dbe6ff; }
 
 .icon-btn {

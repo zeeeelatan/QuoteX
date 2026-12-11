@@ -16,7 +16,6 @@ from app.database import get_db
 from app.models.device_spec import DeviceSpecField, DeviceSpecProduct
 from app.models.storage_pricing import (
     StorageDevice,
-    StorageDeviceAdjustment,
     StorageDeviceBom,
     StoragePricingBom,
     StoragePricingBrand,
@@ -33,8 +32,25 @@ from app.storage_pricing.defaults import (
 from app.storage_pricing.engine import load_storage_context
 from app.storage_pricing.exporter import export_workbook as export_storage_workbook
 from app.storage_pricing.importer import import_workbook as import_storage_workbook
+from app.storage_pricing.layers import (
+    LAYERS,
+    StorageLayerError,
+    load_param_defs,
+    spec_name,
+)
 
 router = APIRouter(prefix="/api/storage-pricing", tags=["存储设备定价模型"])
+
+ADJUSTMENT_RETIRED = "型号逐行调整已停用（D-068）：型号个性化请编辑型号 BOM，临时试算请用报价试算。"
+
+
+def _commit(db: Session) -> None:
+    """提交并把两层约束违规转成 400，整次写入回滚。"""
+    try:
+        db.commit()
+    except StorageLayerError as exc:
+        db.rollback()
+        raise HTTPException(status_code=400, detail=str(exc))
 
 
 class SimulateAdjustmentItem(BaseModel):
@@ -77,6 +93,10 @@ class PartUpdate(BaseModel):
     price_nature: Optional[str] = None
     price_source: Optional[str] = None
     remark: Optional[str] = None
+    layer: Optional[str] = None
+    spec_pn: Optional[str] = None
+    brand: Optional[str] = None
+    attrs: Optional[Dict[str, Any]] = None
 
 
 class TemplateUpdate(BaseModel):
@@ -129,15 +149,6 @@ class DeviceUpdate(BaseModel):
     archive_reason: Optional[str] = None
 
 
-class AdjustmentCreate(BaseModel):
-    action: str
-    pn: Optional[str] = None
-    new_pn: Optional[str] = None
-    qty: Optional[float] = None
-    reason: str = "人工调价"
-    operator: Optional[str] = "admin"
-
-
 class DeviceBomRowIn(BaseModel):
     pn: str
     qty: float = 1.0
@@ -174,7 +185,7 @@ def _diff_impact(before: Dict[int, int], after: Dict[int, int]) -> Dict[str, Any
 
 def _prepare_params(db: Session):
     ensure_storage_defaults(db)
-    db.commit()
+    _commit(db)
     return load_storage_context(db)
 
 
@@ -252,7 +263,7 @@ def create_param(req: ParamCreate, db: Session = Depends(get_db)):
         "name", "label", "section", "value", "formula", "note", "sort_order", "is_section",
     }})
     db.add(row)
-    db.commit()
+    _commit(db)
     db.refresh(row)
     after = _snapshot_prices(db)
     ctx = load_storage_context(db)
@@ -290,7 +301,7 @@ def update_param(param_id: int, req: ParamUpdate, db: Session = Depends(get_db))
     before = _snapshot_prices(db)
     for k, v in data.items():
         setattr(row, k, v)
-    db.commit()
+    _commit(db)
     after = _snapshot_prices(db)
     ctx = load_storage_context(db)
     return {"item": ctx.param_out(row), "impact": _diff_impact(before, after)}
@@ -308,32 +319,52 @@ def delete_param(param_id: int, db: Session = Depends(get_db)):
             raise HTTPException(status_code=400, detail=str(exc))
     before = _snapshot_prices(db)
     db.delete(row)
-    db.commit()
+    _commit(db)
     after = _snapshot_prices(db)
     return {"id": param_id, "impact": _diff_impact(before, after)}
+
+
+def _part_out(pt: StoragePricingPart, ctx, defs, child_counts: Optional[Dict[str, int]] = None) -> Dict[str, Any]:
+    return {
+        "id": pt.id,
+        "pn": pt.pn,
+        "part_class": pt.part_class,
+        "description": pt.description,
+        "apply_brand_coef": pt.apply_brand_coef,
+        "price_value": pt.price_value,
+        "price_formula": pt.price_formula,
+        "computed_price": ctx.part_prices.get(pt.pn),
+        "price_nature": pt.price_nature,
+        "price_source": pt.price_source,
+        "price_date": pt.price_date,
+        "remark": pt.remark,
+        "layer": pt.layer,
+        "spec_pn": pt.spec_pn,
+        "brand": pt.brand,
+        "attrs": pt.attrs or {},
+        "spec_name": spec_name(pt.part_class, pt.attrs, defs.get(pt.part_class or "", [])),
+        "child_count": (child_counts or {}).get(pt.pn, 0),
+    }
+
+
+@router.get("/part-class-params")
+def list_part_class_params(db: Session = Depends(get_db)):
+    """类别参数定义：前端按此渲染与校验部件的类别参数。"""
+    _prepare_params(db)
+    defs = load_param_defs(db)
+    return {
+        "layers": list(LAYERS),
+        "classes": {cls: [d.to_dict() for d in rows] for cls, rows in defs.items()},
+    }
 
 
 @router.get("/parts")
 def list_parts(db: Session = Depends(get_db)):
     ctx = load_storage_context(db)
+    defs = load_param_defs(db)
     rows = db.query(StoragePricingPart).order_by(StoragePricingPart.sort_order, StoragePricingPart.id).all()
-    return [
-        {
-            "id": pt.id,
-            "pn": pt.pn,
-            "part_class": pt.part_class,
-            "description": pt.description,
-            "apply_brand_coef": pt.apply_brand_coef,
-            "price_value": pt.price_value,
-            "price_formula": pt.price_formula,
-            "computed_price": ctx.part_prices.get(pt.pn),
-            "price_nature": pt.price_nature,
-            "price_source": pt.price_source,
-            "price_date": pt.price_date,
-            "remark": pt.remark,
-        }
-        for pt in rows
-    ]
+    child_counts = Counter(pt.spec_pn for pt in rows if pt.spec_pn)
+    return [_part_out(pt, ctx, defs, child_counts) for pt in rows]
 
 
 @router.put("/parts/{part_id}")
@@ -344,28 +375,17 @@ def update_part(part_id: int, req: PartUpdate, db: Session = Depends(get_db)):
     before = _snapshot_prices(db)
     data = apply_value_or_formula(req.model_dump(exclude_unset=True),
                                   value_key="price_value", formula_key="price_formula")
+    for key in ("spec_pn", "brand", "layer"):
+        if key in data and isinstance(data[key], str):
+            data[key] = data[key].strip() or None
     for k, v in data.items():
         setattr(pt, k, v)
-    db.commit()
+    _commit(db)
     after = _snapshot_prices(db)
     ctx = load_storage_context(db)
-    return {
-        "item": {
-            "id": pt.id,
-            "pn": pt.pn,
-            "part_class": pt.part_class,
-            "description": pt.description,
-            "apply_brand_coef": pt.apply_brand_coef,
-            "price_value": pt.price_value,
-            "price_formula": pt.price_formula,
-            "computed_price": ctx.part_prices.get(pt.pn),
-            "price_nature": pt.price_nature,
-            "price_source": pt.price_source,
-            "price_date": pt.price_date,
-            "remark": pt.remark,
-        },
-        "impact": _diff_impact(before, after),
-    }
+    children = db.query(StoragePricingPart).filter(StoragePricingPart.spec_pn == pt.pn).count()
+    item = _part_out(pt, ctx, load_param_defs(db), {pt.pn: children})
+    return {"item": item, "impact": _diff_impact(before, after)}
 
 
 @router.get("/templates")
@@ -406,7 +426,7 @@ def update_template(tpl_id: int, req: TemplateUpdate, db: Session = Depends(get_
         raise HTTPException(status_code=404, detail="模板不存在")
     for k, v in req.model_dump(exclude_unset=True).items():
         setattr(t, k, v)
-    db.commit()
+    _commit(db)
     ctx = load_storage_context(db)
     anchor = ctx.compute_template_anchor(t.template_id, brand_coef=1.0)
     return {
@@ -471,7 +491,7 @@ def create_bom(req: BomCreate, db: Session = Depends(get_db)):
         is_scalable=req.is_scalable,
     )
     db.add(b)
-    db.commit()
+    _commit(db)
     db.refresh(b)
     after = _snapshot_prices(db)
     return {"id": b.id, "impact": _diff_impact(before, after)}
@@ -485,7 +505,7 @@ def update_bom(bom_id: int, req: BomUpdate, db: Session = Depends(get_db)):
     before = _snapshot_prices(db)
     for k, v in req.model_dump(exclude_unset=True).items():
         setattr(b, k, v)
-    db.commit()
+    _commit(db)
     after = _snapshot_prices(db)
     return {"id": b.id, "impact": _diff_impact(before, after)}
 
@@ -497,7 +517,7 @@ def delete_bom(bom_id: int, db: Session = Depends(get_db)):
         raise HTTPException(status_code=404, detail="BOM 行不存在")
     before = _snapshot_prices(db)
     db.delete(b)
-    db.commit()
+    _commit(db)
     after = _snapshot_prices(db)
     return {"deleted": bom_id, "impact": _diff_impact(before, after)}
 
@@ -529,7 +549,7 @@ def update_brand(brand_id: int, req: BrandUpdate, db: Session = Depends(get_db))
     before = _snapshot_prices(db)
     for k, v in req.model_dump(exclude_unset=True).items():
         setattr(b, k, v)
-    db.commit()
+    _commit(db)
     after = _snapshot_prices(db)
     return {
         "item": {
@@ -886,18 +906,6 @@ def get_device_detail(device_id: int, db: Session = Depends(get_db)):
         raise HTTPException(status_code=404, detail="存储设备不存在")
     ctx = load_storage_context(db)
     res = ctx.compute_device(device)
-    res["adjustments"] = [
-        {
-            "id": a.id,
-            "action": a.action,
-            "pn": a.pn,
-            "new_pn": a.new_pn,
-            "qty": a.qty,
-            "reason": a.reason,
-            "operator": a.operator,
-        }
-        for a in ctx.adjustments.get(device.standard_id or "", [])
-    ]
     res["device_bom"] = [
         {
             "id": b.id,
@@ -913,31 +921,12 @@ def get_device_detail(device_id: int, db: Session = Depends(get_db)):
 
 
 @router.post("/devices/{device_id}/bom/init-from-template")
-def init_device_bom_from_template(device_id: int, db: Session = Depends(get_db)):
-    """从当前模板（含有效数量）拷贝生成该型号的自有标准/满配 BOM，拷贝后不再受模板改动覆盖。"""
-    device = db.query(StorageDevice).filter(StorageDevice.id == device_id).first()
-    if not device or not device.standard_id:
-        raise HTTPException(status_code=404, detail="存储设备不存在")
-    existing = db.query(StorageDeviceBom).filter(StorageDeviceBom.standard_id == device.standard_id).count()
-    if existing > 0:
-        raise HTTPException(status_code=400, detail="该型号已存在自有 BOM，请直接编辑")
-    ctx = load_storage_context(db)
-    computed = ctx.compute_device(device)
-    lines = computed.get("bom_lines") or []
-    if not lines:
-        raise HTTPException(status_code=400, detail="当前无可用模板 BOM 行可拷贝")
-    for idx, line in enumerate(lines, start=1):
-        db.add(StorageDeviceBom(
-            standard_id=device.standard_id,
-            sort_order=idx,
-            pn=line["pn"],
-            qty=float(line.get("qty") or 0.0),
-            full_qty=float(line.get("full_qty") if line.get("full_qty") is not None else (line.get("qty") or 0.0)),
-            is_scalable=bool(line.get("is_scalable")),
-            note=line.get("sizing_rule") or f"拷贝自模板 {device.template_id or ''}".strip(),
-        ))
-    db.commit()
-    return get_device_detail(device_id, db)
+def init_device_bom_from_template(device_id: int):
+    """已停用：模板 BOM 只含规格件，型号 BOM 只能引用具体件或独有件，不能整份拷贝。"""
+    raise HTTPException(
+        status_code=410,
+        detail="模板 BOM 只含规格件，不能拷贝为型号 BOM；请新建型号 BOM 并选择具体件或独有件。",
+    )
 
 
 @router.put("/devices/{device_id}/bom")
@@ -969,7 +958,7 @@ def save_device_bom(device_id: int, req: DeviceBomSaveRequest, db: Session = Dep
             is_scalable=bool(r.is_scalable),
             note=(r.note or "").strip() or None,
         ))
-    db.commit()
+    _commit(db)
     return get_device_detail(device_id, db)
 
 
@@ -980,7 +969,7 @@ def clear_device_bom(device_id: int, db: Session = Depends(get_db)):
     if not device or not device.standard_id:
         raise HTTPException(status_code=404, detail="存储设备不存在")
     db.query(StorageDeviceBom).filter(StorageDeviceBom.standard_id == device.standard_id).delete()
-    db.commit()
+    _commit(db)
     return get_device_detail(device_id, db)
 
 
@@ -998,7 +987,7 @@ def update_device(device_id: int, req: DeviceUpdate, db: Session = Depends(get_d
         device.storage_family = tpl.family
     for k, v in data.items():
         setattr(device, k, v)
-    db.commit()
+    _commit(db)
     after = _snapshot_prices(db)
     ctx = load_storage_context(db)
     return {"item": ctx.compute_device(device), "impact": _diff_impact(before, after)}
@@ -1015,52 +1004,18 @@ def simulate_device_quote(device_id: int, req: SimulateRequest, db: Session = De
 
 
 @router.post("/devices/{device_id}/adjustments")
-def add_device_adjustment(device_id: int, req: AdjustmentCreate, db: Session = Depends(get_db)):
-    device = db.query(StorageDevice).filter(StorageDevice.id == device_id).first()
-    if not device:
-        raise HTTPException(status_code=404, detail="存储设备不存在")
-    adj = StorageDeviceAdjustment(
-        standard_id=device.standard_id,
-        action=req.action,
-        pn=req.pn,
-        new_pn=req.new_pn,
-        qty=req.qty,
-        reason=req.reason,
-        operator=req.operator,
-    )
-    db.add(adj)
-    db.commit()
-    db.refresh(adj)
-    return get_device_detail(device_id, db)
-
+def add_device_adjustment(device_id: int):
+    raise HTTPException(status_code=410, detail=ADJUSTMENT_RETIRED)
 
 
 @router.put("/adjustments/{adj_id}")
-def update_device_adjustment(adj_id: int, req: AdjustmentCreate, db: Session = Depends(get_db)):
-    adj = db.query(StorageDeviceAdjustment).filter(StorageDeviceAdjustment.id == adj_id).first()
-    if not adj:
-        raise HTTPException(status_code=404, detail="调整记录不存在")
-    adj.action = req.action
-    adj.pn = req.pn
-    adj.new_pn = req.new_pn
-    adj.qty = req.qty
-    adj.reason = req.reason
-    adj.operator = req.operator
-    db.commit()
-    dev = db.query(StorageDevice).filter(StorageDevice.standard_id == adj.standard_id).first()
-    return get_device_detail(dev.id, db) if dev else {"item": {"id": adj_id}}
+def update_device_adjustment(adj_id: int):
+    raise HTTPException(status_code=410, detail=ADJUSTMENT_RETIRED)
 
 
 @router.delete("/adjustments/{adj_id}")
-def delete_device_adjustment(adj_id: int, db: Session = Depends(get_db)):
-    adj = db.query(StorageDeviceAdjustment).filter(StorageDeviceAdjustment.id == adj_id).first()
-    if not adj:
-        raise HTTPException(status_code=404, detail="调整记录不存在")
-    std_id = adj.standard_id
-    db.delete(adj)
-    db.commit()
-    dev = db.query(StorageDevice).filter(StorageDevice.standard_id == std_id).first()
-    return get_device_detail(dev.id, db) if dev else {"deleted": adj_id}
+def delete_device_adjustment(adj_id: int):
+    raise HTTPException(status_code=410, detail=ADJUSTMENT_RETIRED)
 
 
 @router.get("/export")
@@ -1084,6 +1039,7 @@ async def import_workbook(file: UploadFile = File(...), db: Session = Depends(ge
     try:
         stats = import_storage_workbook(db, payload)
     except ValueError as exc:
+        db.rollback()
         raise HTTPException(status_code=400, detail=str(exc))
-    db.commit()
+    _commit(db)
     return stats

@@ -107,6 +107,9 @@ def ensure_storage_defaults(db: Session) -> Dict[str, int]:
         db.flush()
 
     # 补齐档位/代数拆分模板（只插入缺失项，不改既有 P_STO_*，不改挂设备）
+    from app.storage_pricing.layers import ensure_class_params
+    stats["class_params_added"] = ensure_class_params(db)
+
     from app.storage_pricing.tier_templates import ensure_tier_templates
     tier_stats = ensure_tier_templates(db)
     for key, val in tier_stats.items():
