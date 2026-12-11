@@ -92,7 +92,8 @@ PARAM_FIELDS = ["id", "sort_order", "is_section", "section", "name", "label", "v
 PART_FIELDS = ["id", "sort_order", "pn", "alias", "part_class", "part_subclass", "exclusion_flag",
                "description", "key_param", "price_value", "price_formula", "price_type",
                "price_nature", "price_source", "price_date", "remark",
-               "spare_value", "spare_formula", "spare_nature", "spare_source", "spare_date"]
+               "spare_value", "spare_formula", "spare_nature", "spare_source", "spare_date",
+               "price_evidence_id", "spare_evidence_id"]
 CPU_FIELDS = ["id", "sort_order", "socket", "generation", "tier", "pn", "qty"]
 TPL_FIELDS = ["id", "sort_order", "template_id", "form", "socket", "base_generation", "evidence",
               "direct_models", "unit", "standard_config", "base_value", "base_formula", "note"]
@@ -211,9 +212,10 @@ RESOURCES: Dict[str, Resource] = {
         ServerPricingPart, PART_FIELDS,
         ["sort_order", "pn", "alias", "part_class", "part_subclass", "exclusion_flag", "description",
          "key_param", "price_value", "price_formula", "price_type", "price_nature", "price_source", "price_date",
-         "remark", "spare_value", "spare_formula", "spare_nature", "spare_source", "spare_date"],
+         "remark", "spare_value", "spare_formula", "spare_nature", "spare_source", "spare_date",
+         "price_evidence_id", "spare_evidence_id"],
         _ser_part, required=("pn",), formula_fields=("price_formula", "spare_formula"),
-        numeric=("price_value", "spare_value"), unique="pn",
+        numeric=("price_value", "spare_value", "price_evidence_id", "spare_evidence_id"), unique="pn",
     ),
     "cpu-maps": Resource(
         ServerPricingCpuMap, CPU_FIELDS, ["sort_order", "socket", "generation", "tier", "pn", "qty"],
@@ -391,13 +393,14 @@ DEVICE_FIELDS = [
     "original_remark", "sales_scope", "same_platform", "machine_type", "release_date", "date_basis",
     "eos_date", "eosl_date", "third_party", "third_party_note", "cpu_sockets", "memory_slots",
     "max_drives", "node_slots", "cpu_tdp", "source_url", "official_definition", "image_url", "cpu_pn_override",
-    "cpu_qty_override", "spec_product_id", "spec_match_method", "generation_basis", "chassis_family", "chassis_note",
+    "cpu_qty_override", "spec_product_id", "spec_match_method", "generation_basis", "generation_coef",
+    "chassis_family", "chassis_note",
 ]
 # 指定 CPU 改由型号层调整维护（阶段 5），两列只保留读取
 DEVICE_EDITABLE = [f for f in DEVICE_FIELDS
                    if f not in ("id", "spec_product_id", "spec_match_method", "cpu_pn_override", "cpu_qty_override")]
 DEVICE_NUMERIC = {"seq_no", "rack_units", "original_price", "cpu_sockets", "memory_slots", "max_drives",
-                  "node_slots", "cpu_tdp"}
+                  "node_slots", "cpu_tdp", "generation_coef"}
 DEVICE_FACETS = ["manufacturer", "series", "machine_class", "machine_type", "category_3", "tier",
                  "lifecycle_status", "third_party", "price_status", "confidence", "price_basis",
                  "price_deviation", "template_id", "spec_status", "generation_basis", "config_adjusted", "chassis_family"]

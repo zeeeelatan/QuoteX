@@ -5,7 +5,7 @@
 app.server_pricing.engine 在读取时统一求值，实现与原工作簿一致的联动。
 """
 from sqlalchemy import (
-    Boolean, Column, Date, DateTime, Float, Integer, String, Text, func
+    Boolean, Column, Date, DateTime, Float, ForeignKey, Integer, String, Text, func
 )
 from app.database import Base
 
@@ -55,6 +55,9 @@ class ServerPricingPart(Base):
     spare_nature = Column(String(32))
     spare_source = Column(Text)
     spare_date = Column(String(32))
+    # 新品价 / 备件价所用价格证据（D-069），与存储部件表同构
+    price_evidence_id = Column(Integer, ForeignKey("part_price_evidence.id", ondelete="SET NULL"))
+    spare_evidence_id = Column(Integer, ForeignKey("part_price_evidence.id", ondelete="SET NULL"))
     updated_at = Column(DateTime, server_default=func.now(), onupdate=func.now())
 
 
@@ -211,6 +214,8 @@ class ServerDevice(Base):
     spec_match_method = Column(String(32))
     # 代际依据：规格处理器 / 官方型号规则 / 补采核实 / 未核实（阶段 4）
     generation_basis = Column(String(32))
+    # 代际系数（D-069）：只乘底座，空 = 1；停产型号用在售同系列价 × 本系数
+    generation_coef = Column(Float)
     # 机箱家族（D-063）：同一家族的机箱与刀片 / 节点互相兼容；限制说明为该型号自身的例外（如仅 c7000）
     chassis_family = Column(String(64), index=True)
     chassis_note = Column(Text)

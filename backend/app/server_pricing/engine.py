@@ -83,13 +83,33 @@ QTY_RULES = (QTY_RULE_MEM, QTY_RULE_DATA, QTY_RULE_RAID)
 
 # 配置类型 = 模板 × 代际 × 档次（D-040）；ID 形如 CFG-R2-2S-D4-CL-STD
 TIER_CODE = {"入门": "ENT", "标准": "STD", "高配": "HIGH"}
-# 型号层 / 报价层调整（第 9.1 节）。CPU 只能替换或改数量；底座不能调整
+# 型号层 / 报价层调整（第 9.1 节）。CPU 只能替换或改数量；
+# 底座只能替换为部件类「底座」（Dell 独有底座 DELL-BASE-*，方案 B）
 ADJUST_ACTIONS = ("改数量", "替换", "新增", "移除")
 CPU_CLASSES = {"CPU", "计算模块"}
+BASE_PART_CLASS = "底座"
 # BOM 里有专属金额列的部件类；其余部件类（机箱部件等）计入「其他部件」
 BUCKET_CLASSES = {"内存", "硬盘", "RAID/HBA"} | CPU_CLASSES
 BASE_LINE = "底座"
 LAYER_MODEL, LAYER_QUOTE = "型号", "报价"
+# Dell 独有底座部件前缀：部件价已是 Dell 含税成交口径，品牌系数固定为 1（不再乘戴尔 0.86）
+DELL_BASE_PN_PREFIX = "DELL-BASE-"
+
+
+def is_dell_base_part(pn: Optional[str], part: Any = None) -> bool:
+    """Dell 独有底座部件（如 DELL-BASE-R760）：直接用 Dell 价，乘品牌系数 1。"""
+    token = (pn or "").strip().upper()
+    if not token.startswith(DELL_BASE_PN_PREFIX):
+        return False
+    if part is None:
+        return True
+    return ((getattr(part, "part_class", None) or "").strip() == BASE_PART_CLASS)
+
+
+def generation_coef_of(device: Any) -> float:
+    """型号代际系数：只乘底座，空值等于 1（照存储 037）。"""
+    val = getattr(device, "generation_coef", None)
+    return float(val) if val is not None else 1.0
 
 
 def config_type_id(template_id: Optional[str], generation: Optional[str], tier: Optional[str]) -> Optional[str]:
@@ -371,6 +391,7 @@ class PricingContext:
             "cpu_pn": None, "cpu_qty": None, "cpu_unit_price": None, "cpu_subtotal": None,
             "memory_price": None, "disk_price": None, "raid_price": None, "gpu_price": None, "other_price": None,
             "base_price": None, "anchor_price": None, "brand_coefficient": None,
+            "base_brand_coefficient": None, "generation_coef": None, "base_pn": None,
             "corrected_price": None, "corrected_ratio": None, "price_basis": None,
             "full_memory_price": None, "full_disk_price": None, "full_price": None,
             "pricing_scope": "适用", "price_status": "已计价", "reference_price": None,
@@ -433,11 +454,25 @@ class PricingContext:
             out["base_price"] = amt.base
             out["full_memory_price"] = dev_amt.full_memory
             out["full_disk_price"] = dev_amt.full_disk
+        # 底座被替换为部件时，以部件单价作为底座价；差额已在调整里按 0 处理，避免重复加减
+        base_line = next((x for x in res["lines"] if x.get("kind") == BASE_LINE), None)
+        if base_line is not None and base_line.get("change") == "替换":
+            out["base_price"] = base_line.get("unit_price")
+            out["base_pn"] = base_line.get("pn")
+        elif base_line is not None:
+            out["base_pn"] = base_line.get("pn")
         out["adjust_price"], out["adjust_full_price"] = res["delta"], res["full_delta"]
 
         gen = (d.generation or "").strip()
         k = 1.0 if (gen in BRAND_NEUTRAL_GENERATIONS or mclass in BRAND_NEUTRAL_CLASSES) else self.brand_coefficient(d.manufacturer)
         out["brand_coefficient"] = k
+        gen_coef = generation_coef_of(d)
+        out["generation_coef"] = None if getattr(d, "generation_coef", None) is None else gen_coef
+        base_part = self._parts.get(out["base_pn"]) if out.get("base_pn") else None
+        # Dell 独有底座：品牌系数 1；模板公式底座仍乘厂商系数。代际系数只乘底座（含模板路径）
+        base_k = 1.0 if is_dell_base_part(out.get("base_pn"), base_part) else k
+        out["base_brand_coefficient"] = base_k
+        base_scaled = _num(out["base_price"]) * gen_coef
 
         no_cpu = tpl is not None and tpl.socket == NO_CPU_SOCKET
         if (getattr(d, "generation_basis", None) or "") == GEN_UNVERIFIED and not no_cpu:
@@ -449,18 +484,21 @@ class PricingContext:
             warnings.append(f"规格可疑：{sockets:g} 路 {slots:g} 个内存槽")
 
         if amt is not None and out["cpu_subtotal"] is not None:
-            # 品牌系数只作用于国内价 CPU 和底座（D-033）；官网价 CPU、内存、硬盘、型号调整部件按统一价计入（D-052）
+            # 品牌系数只作用于国内价 CPU 和（非 Dell 独有）底座（D-033 / D-069 方案 B）；
+            # 官网价 CPU、内存、硬盘、型号调整部件按统一价计入（D-052）；代际系数只乘底座
             official = out["cpu_subtotal"] if self.is_official(out["cpu_pn"]) else 0.0
-            branded = out["cpu_subtotal"] - official + _num(out["base_price"])
+            cpu_branded = out["cpu_subtotal"] - official
             common = official + _num(out["raid_price"]) + _num(out["gpu_price"]) + _num(out["other_price"])
             adjust, adjust_full = out["adjust_price"], out["adjust_full_price"]
-            out["anchor_price"] = branded + common + _num(out["memory_price"]) + _num(out["disk_price"]) + adjust
+            out["anchor_price"] = (
+                cpu_branded + base_scaled + common + _num(out["memory_price"]) + _num(out["disk_price"]) + adjust)
             out["corrected_price"] = excel_round(
-                branded * k + common + _num(out["memory_price"]) + _num(out["disk_price"]) + adjust, 0)
+                cpu_branded * k + base_scaled * base_k + common
+                + _num(out["memory_price"]) + _num(out["disk_price"]) + adjust, 0)
             # 满配只放大不缩小
             out["full_price"] = max(out["corrected_price"], excel_round(
-                branded * k + common + _num(out["full_memory_price"]) + _num(out["full_disk_price"])
-                + adjust_full, 0))
+                cpu_branded * k + base_scaled * base_k + common
+                + _num(out["full_memory_price"]) + _num(out["full_disk_price"]) + adjust_full, 0))
         else:
             return self._manual(out, "缺CPU键" if out["cpu_pn"] == "缺CPU键" else "部件缺价")
         out["corrected_ratio"] = self._ratio(out["corrected_price"], q)
@@ -613,6 +651,14 @@ class PricingContext:
                 self._adjust_cpu(d, action, new_pn, qty, cpu, lines, layer)
                 continue
             unit = self.part_price(part_pn)
+            # 底座替换：价格走 base_price × 底座品牌系数路径，差额不计进统一价 adjust
+            if target is not None and target["kind"] == BASE_LINE and action == "替换":
+                new = self._line(BASE_LINE, new_pn, target["qty"], target["full_qty"], unit, target["rule"])
+                new.update(std_qty=target["std_qty"], std_pn=target["std_pn"], change="替换")
+                target.clear()
+                target.update(new)
+                item["delta"] = item["full_delta"] = 0.0
+                continue
             if official_config.applies(d) and (unit is None or (target is not None and target["unit_price"] is None)):
                 if action == "新增":
                     new = self._line("调整", pn, qty, qty, unit)
@@ -661,8 +707,8 @@ class PricingContext:
     def _adjust_error(self, action, pn, new_pn, qty, target, cpu, touched, layer, allow_unpriced=False) -> Optional[str]:
         if action not in ADJUST_ACTIONS:
             return "调整类型只能是 " + " / ".join(ADJUST_ACTIONS)
-        if pn == BASE_LINE:
-            return "底座不能调整"
+        if pn == BASE_LINE and action != "替换":
+            return "底座只能替换为底座部件，不能改数量或移除"
         key = pn or new_pn
         if key in touched and touched[key] == layer:
             return f"{key} 已有一条{layer}调整，请合并"
@@ -679,9 +725,12 @@ class PricingContext:
             if not new_pn or new_pn not in self._parts:
                 return f"部件库没有 {new_pn or '替换部件'}"
             new_cls = getattr(self._parts[new_pn], "part_class", None)
-            if target is None and not (new_cls in CPU_CLASSES and not pn and not cpu["pn"]):
+            if pn == BASE_LINE:
+                if new_cls != BASE_PART_CLASS:
+                    return f"底座只能替换为部件类「{BASE_PART_CLASS}」"
+            elif target is None and not (new_cls in CPU_CLASSES and not pn and not cpu["pn"]):
                 return f"配置中没有 {pn or '被替换部件'}"
-            if target is not None:
+            elif target is not None:
                 old_cls = target["part_class"]
                 same = (old_cls in CPU_CLASSES and new_cls in CPU_CLASSES) or old_cls == new_cls
                 if not same:

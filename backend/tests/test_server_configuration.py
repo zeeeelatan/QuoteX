@@ -21,6 +21,7 @@ PARTS = [
     _part("CPU-A", "CPU", 1000), _part("CPU-B", "CPU", 2000), _part("MEM4", "内存", 100, "DDR4"),
     _part("MEM5", "内存", 300, "DDR5"), _part("SSD", "硬盘", 150), _part("HDD", "硬盘", 200),
     _part("RAID", "RAID/HBA", 300), _part("GPU", "GPU", 5000, flag="GPU"),
+    _part("DELL-BASE-R760", "底座", 40000), _part("OTHER-BASE", "底座", 20000),
 ]
 TEMPLATE = NS(template_id="T-R2-2S-D4", socket="2S", base_formula=None, base_value=10000, evidence=None,
               direct_models=None, base_generation="SKL", form="2U机架双路", standard_config="")
@@ -94,7 +95,9 @@ def test_cpu_replacement_keeps_brand_coefficient():
     (_adj("改数量", "MEM4", qty=20), "内存 20 条 > 16 个槽"),
     (_adj("改数量", "CPU-A", qty=4), "CPU 4 颗 > 2 路"),
     (_adj("新增", "CPU-B", qty=1), "CPU 不能新增"),
-    (_adj("移除", "底座"), "底座不能调整"),
+    (_adj("移除", "底座"), "底座只能替换为底座部件"),
+    (_adj("改数量", "底座", qty=2), "底座只能替换为底座部件"),
+    (_adj("替换", "底座", "MEM4"), "底座只能替换为部件类"),
     (_adj("替换", "MEM4", "SSD"), "部件类不一致"),
     (_adj("新增", "MEM4", qty=2), "已在配置中"),
     (_adj("移除", "NOPE"), "配置中没有"),
@@ -102,6 +105,44 @@ def test_cpu_replacement_keeps_brand_coefficient():
 def test_invalid_model_adjustments_block_save(adj, message):
     errors = check_model_adjustments(_ctx(), _device(), [adj], adj)
     assert any(message in e for e in errors), errors
+
+
+def test_dell_base_part_uses_brand_coefficient_one():
+    """Dell 独有底座部件乘品牌系数 1，不再乘戴尔（此处厂商）0.86/1.5。"""
+    out = _ctx([_adj("替换", "底座", "DELL-BASE-R760", id=1)]).compute_device(_device(), with_lines=True)
+    # 标准：CPU 2000×1.5 + 底座 40000×1 + 内存 800 + 盘 550 + RAID 300
+    assert out["base_price"] == 40000
+    assert out["base_pn"] == "DELL-BASE-R760"
+    assert out["base_brand_coefficient"] == 1.0
+    assert out["brand_coefficient"] == 1.5
+    assert out["adjust_price"] == 0
+    assert out["corrected_price"] == (2000 * 1.5) + 40000 + 800 + 150 + 400 + 300
+
+
+def test_non_dell_base_part_keeps_brand_coefficient():
+    out = _ctx([_adj("替换", "底座", "OTHER-BASE", id=1)]).compute_device(_device())
+    assert out["base_brand_coefficient"] == 1.5
+    assert out["corrected_price"] == (2000 + 20000) * 1.5 + 800 + 150 + 400 + 300
+
+
+def test_generation_coef_only_scales_base():
+    """代际系数只乘底座；空值等于 1；模板路径（无型号调整）同样生效。"""
+    plain = _ctx().compute_device(_device())
+    assert _ctx().compute_device(_device(generation_coef=None))["corrected_price"] == plain["corrected_price"]
+    half = _ctx().compute_device(_device(generation_coef=0.5))
+    # 底座从 10000 变为 5000，再乘品牌 1.5 → 相对标准少 5000×1.5
+    assert half["generation_coef"] == 0.5
+    assert half["corrected_price"] == STANDARD - 5000 * 1.5
+    # 模板回退 / 无调整路径：只有 generation_coef，无底座替换
+    assert half["base_pn"] == "底座"
+    assert half["config_adjusted"] == "无"
+
+
+def test_generation_coef_with_dell_base_replacement():
+    out = _ctx([_adj("替换", "底座", "DELL-BASE-R760", id=1)]).compute_device(
+        _device(generation_coef=0.8))
+    # 底座 40000×0.8×1 + CPU 2000×1.5 + 其余
+    assert out["corrected_price"] == (2000 * 1.5) + 40000 * 0.8 + 800 + 150 + 400 + 300
 
 
 def test_duplicate_adjustment_on_same_line_blocked():
