@@ -266,3 +266,30 @@ def test_non_default_options_do_not_change_price(ctx):
     ctx.device_options["STO-1"].append(_opt("CTL-B", "底座", "单选", False, 1, 1, 9))
     after = ctx.compute_device(_dev())
     assert before["standard_exact"] == after["standard_exact"] and before["full_exact"] == after["full_exact"]
+
+
+# ---------------------------------------------------------------------------
+# 代际系数：只乘控制器和底座（apply_brand_coef 部件），配置器和模板兜底一致
+# ---------------------------------------------------------------------------
+def test_generation_coef_only_scales_base_parts_on_configurator(ctx):
+    res = ctx.compute_device(_dev(generation_coef=0.75))
+    c = 1.2 * 0.75
+    assert res["standard_exact"] == round(10000 * c + 2 * 5000 * c + 12 * 600, 2)
+    assert res["full_exact"] == round(10000 * c + 2 * 5000 * c + 24 * 600 + 2000, 2)
+    hdd = next(ln for ln in res["bom_lines"] if ln["pn"] == "HDD-8T")
+    assert hdd["brand_coef"] == 1.0 and hdd["subtotal"] == 7200.0
+    view = ctx.configurator_view(_dev(generation_coef=0.75))
+    assert view["standard_exact"] == res["standard_exact"] and view["full_exact"] == res["full_exact"]
+
+
+def test_generation_coef_applies_on_template_fallback(ctx):
+    res = ctx.compute_device(_dev(bom_complete=False, generation_coef=0.75))
+    assert res["bom_source"] == "template"
+    assert res["standard_exact"] == round(8000 * 1.2 * 0.75 + 6 * 100, 2)
+    assert res["generation_coef"] == 0.75
+    tpl = ctx.compute_device(_dev(generation_coef=0.75), force_template=True)
+    assert tpl["full_exact"] == round(8000 * 1.2 * 0.75 + 12 * 100, 2)
+
+
+def test_generation_coef_empty_means_one(ctx):
+    assert ctx.compute_device(_dev(generation_coef=None))["standard_exact"] == ctx.compute_device(_dev())["standard_exact"]
