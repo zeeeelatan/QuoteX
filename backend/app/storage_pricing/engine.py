@@ -81,6 +81,14 @@ FC_PORT_BOUNDS = {
 MAX_SINGLE_BOX_DRIVES = 108
 
 
+def price_source_label(has_device_bom: bool, bom_complete: bool, bom_source: Optional[str]) -> str:
+    if bom_source is None:
+        return "未定价"
+    if bom_source == "device_bom":
+        return "型号BOM"
+    return "模板（型号BOM未配齐）" if has_device_bom and not bom_complete else "模板"
+
+
 @dataclass
 class StoragePricingContext:
     params: Dict[str, float] = field(default_factory=dict)
@@ -320,10 +328,16 @@ class StoragePricingContext:
         extra_adjustments: Optional[List[Dict[str, Any]]] = None,
     ) -> Dict[str, Any]:
         """计算单台存储设备的三价与 BOM 明细，支持型号自有 BOM（D-067）与附加试算调整。"""
-        own_boms = self.device_boms.get(device.standard_id or "") or []
+        has_device_bom = bool(self.device_boms.get(device.standard_id or ""))
+        bom_complete = getattr(device, "bom_complete", True) is not False
+        # 型号 BOM 未配齐（如原厂盘未补）时整单退回模板价，不与模板混拼
+        own_boms = (self.device_boms.get(device.standard_id or "") or []) if bom_complete else []
         if device.is_archived or ((not own_boms) and (not device.template_id or device.template_id not in self.templates)):
             reason = "已归档" if device.is_archived else "未归模板"
-            return self._unpriced_device(device, reason)
+            res = self._unpriced_device(device, reason)
+            res.update(has_device_bom=has_device_bom, bom_complete=bom_complete,
+                       price_source=price_source_label(has_device_bom, bom_complete, None))
+            return res
 
         tpl = self.templates.get(device.template_id) if device.template_id else None
         coef = self.get_brand_coef(device.manufacturer)
@@ -563,6 +577,9 @@ class StoragePricingContext:
             "template_name": tpl.name if tpl else None,
             "standard_config": (tpl.standard_config if tpl else None),
             "bom_source": bom_source,
+            "has_device_bom": has_device_bom,
+            "bom_complete": bom_complete,
+            "price_source": price_source_label(has_device_bom, bom_complete, bom_source),
             "brand_coef": coef,
             "original_price": orig,
             "standard_price": std_price,

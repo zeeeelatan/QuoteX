@@ -34,6 +34,7 @@ sys.path.insert(0, str(ROOT / "backend"))
 
 from app.database import SessionLocal, engine  # noqa: E402
 from app.models.storage_pricing import (  # noqa: E402
+    StorageDevice,
     StorageDeviceBom,
     StoragePricingBom,
     StoragePricingParam,
@@ -225,7 +226,13 @@ def step_clear_sto_rows(db, log: List[str]) -> List[Dict]:
     for b in rows:
         out.append({"standard_id": b.standard_id, "pn": b.pn, "qty": b.qty, "full_qty": b.full_qty})
         db.delete(b)
-    log.append(f"清空型号 BOM 中的 STO- 行 {len(rows)} 行，涉及 {len({r['standard_id'] for r in out})} 个型号")
+    sids = {r["standard_id"] for r in out}
+    marked = 0
+    for d in db.query(StorageDevice).filter(StorageDevice.standard_id.in_(sids)).all() if sids else []:
+        if d.bom_complete is not False:
+            d.bom_complete = False
+            marked += 1
+    log.append(f"清空型号 BOM 中的 STO- 行 {len(rows)} 行，涉及 {len(sids)} 个型号，标为「未配齐」{marked} 个")
     return out
 
 
@@ -330,7 +337,14 @@ def main() -> None:
             ["未受第4、5条影响却有价格差异（必须为 0）", len(unexpected)],
             ["清空 STO- 行", len(cleared)], ["参数数值变化", len(param_changes)],
             ["既有部件单价/公式变化", len(price_changes)], ["两层约束违规", len(errors)],
+            ["标为「未配齐」的型号", sum(1 for v in after.values() if v.get("price_source") == "模板（型号BOM未配齐）")],
         ]
+        for (o, n), cnt in sorted(Counter((r["old_source"], r["new_source"]) for r in diff).items()):
+            summary.append([f"取价来源 {o} → {n}", cnt])
+        summary.append(["改造后未定价（改造前有价）",
+                        sum(1 for s, v in after.items() if v["standard_price"] is None and (before.get(s) or {}).get("standard_price") is not None)])
+        for line in summary[-6:]:
+            print(f"{line[0]}：{line[1]}")
         write_xlsx(diff, xlsx, summary)
         _append_detail_sheets(xlsx, split_rows, whole_rows)
         (BACKUP_DIR / f"report_{mode}.json").parent.mkdir(parents=True, exist_ok=True)

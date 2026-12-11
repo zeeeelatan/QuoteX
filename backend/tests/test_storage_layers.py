@@ -3,7 +3,13 @@ from types import SimpleNamespace
 
 import pytest
 
-from app.models.storage_pricing import StorageDevice, StorageDeviceBom, StoragePricingPart
+from app.models.storage_pricing import (
+    StorageDevice,
+    StorageDeviceBom,
+    StoragePricingBom,
+    StoragePricingPart,
+    StoragePricingTemplate,
+)
 from app.storage_pricing.engine import StoragePricingContext
 from app.storage_pricing.layers import (
     LAYER_CONCRETE,
@@ -188,3 +194,44 @@ def test_engine_ignores_persisted_adjustments():
     assert res["bom_source"] == "device_bom" and res["standard_exact"] == 200.0
     trial = ctx.compute_device(dev, extra_adjustments=[{"action": "改数量", "pn": "X1", "qty": 3}])
     assert trial["standard_exact"] == 300.0
+
+
+def _ctx_with_template_and_own_bom():
+    ctx = StoragePricingContext()
+    ctx.parts["S1"] = StoragePricingPart(pn="S1", part_class="硬盘", apply_brand_coef=False, price_value=50.0)
+    ctx.parts["X1"] = StoragePricingPart(pn="X1", part_class="硬盘", apply_brand_coef=False, price_value=100.0)
+    ctx.templates["T-1"] = StoragePricingTemplate(template_id="T-1", family="F", name="模板")
+    ctx.boms["T-1"] = [StoragePricingBom(template_id="T-1", pn="S1", qty=3, full_qty=6, is_scalable=False)]
+    ctx.device_boms["STO-1"] = [StorageDeviceBom(standard_id="STO-1", pn="X1", qty=1, full_qty=1)]
+    ctx.refresh_formulas()
+    return ctx
+
+
+def test_incomplete_device_bom_falls_back_to_whole_template():
+    ctx = _ctx_with_template_and_own_bom()
+    dev = StorageDevice(id=1, standard_id="STO-1", manufacturer="X", model="M", template_id="T-1",
+                        is_archived=False, bom_complete=False)
+    res = ctx.compute_device(dev)
+    assert res["bom_source"] == "template"
+    assert res["has_device_bom"] is True and res["bom_complete"] is False
+    assert res["price_source"] == "模板（型号BOM未配齐）"
+    assert [ln["pn"] for ln in res["bom_lines"]] == ["S1"]
+    assert res["standard_exact"] == 150.0
+
+
+def test_complete_device_bom_is_used_alone():
+    ctx = _ctx_with_template_and_own_bom()
+    dev = StorageDevice(id=1, standard_id="STO-1", manufacturer="X", model="M", template_id="T-1",
+                        is_archived=False, bom_complete=True)
+    res = ctx.compute_device(dev)
+    assert res["bom_source"] == "device_bom" and res["price_source"] == "型号BOM"
+    assert [ln["pn"] for ln in res["bom_lines"]] == ["X1"]
+    assert res["standard_exact"] == 100.0
+
+
+def test_incomplete_without_template_is_unpriced():
+    ctx = _ctx_with_template_and_own_bom()
+    dev = StorageDevice(id=1, standard_id="STO-1", manufacturer="X", model="M", template_id=None,
+                        is_archived=False, bom_complete=False)
+    res = ctx.compute_device(dev)
+    assert res["standard_price"] is None and res["price_source"] == "未定价"

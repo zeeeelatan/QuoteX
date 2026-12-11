@@ -21,6 +21,8 @@ const props = defineProps<{
   apiBase: string
   templateId?: string | null
   bomSource?: string | null
+  hasDeviceBom?: boolean
+  bomComplete?: boolean
   deviceBom?: Array<{ id?: number; pn: string; qty: number; full_qty?: number | null; is_scalable?: boolean; note?: string }>
   brandCoef?: number | null
   controllerMax?: number | null
@@ -36,6 +38,8 @@ const bomSaving = ref(false)
 const bomDraft = ref<DeviceBomDraftRow[]>([])
 
 const isOwnBom = computed(() => props.bomSource === 'device_bom')
+const hasOwnBom = computed(() => isOwnBom.value || !!props.hasDeviceBom)
+const bomIncomplete = computed(() => hasOwnBom.value && props.bomComplete === false)
 const bomParts = computed(() => props.parts.filter(isDeviceBomPart))
 
 function openBomEditor() {
@@ -98,6 +102,24 @@ async function clearOwnBom() {
   }
 }
 
+async function markBomComplete() {
+  try {
+    await ElMessageBox.confirm('确认该型号 BOM 已配齐？标记后整单改用型号 BOM 计价，不再走模板。', '标为已配齐', { type: 'warning' })
+  } catch {
+    return
+  }
+  bomSaving.value = true
+  try {
+    await axios.put(`${props.apiBase}/api/storage-pricing/devices/${props.deviceId}`, { bom_complete: true })
+    ElMessage.success('已标为已配齐，改用型号 BOM 计价')
+    emit('changed')
+  } catch (e: any) {
+    ElMessage.error(`操作失败: ${e?.response?.data?.detail || e.message}`)
+  } finally {
+    bomSaving.value = false
+  }
+}
+
 const lineState = (l: StorageBomLine) => {
   const chg = lineChange(l)
   return chg ? `chg-${chg}` : ''
@@ -109,12 +131,14 @@ const lineState = (l: StorageBomLine) => {
     <div class="meta-row">
       <div class="meta">
         <span class="cfg-id">{{ templateId || '无配置模板' }}</span>
-        <span v-if="isOwnBom" class="own-bom-pill">型号自有 BOM（独立于模板）</span>
+        <span v-if="isOwnBom" class="own-bom-pill">型号自有 BOM · 已配齐</span>
+        <span v-else-if="bomIncomplete" class="incomplete-pill">型号 BOM 未配齐 · 整单走模板</span>
         <span v-else class="muted small">沿用配置模板兜底</span>
       </div>
       <div class="actions">
-        <el-button size="small" type="primary" :loading="bomSaving" @click="openBomEditor">{{ isOwnBom ? '编辑型号BOM' : '新建型号BOM' }}</el-button>
-        <el-button v-if="isOwnBom" size="small" type="danger" plain :loading="bomSaving" @click="clearOwnBom">恢复模板兜底</el-button>
+        <el-button size="small" type="primary" :loading="bomSaving" @click="openBomEditor">{{ hasOwnBom ? '编辑型号BOM' : '新建型号BOM' }}</el-button>
+        <el-button v-if="bomIncomplete" size="small" type="success" :loading="bomSaving" @click="markBomComplete">标为已配齐</el-button>
+        <el-button v-if="hasOwnBom" size="small" type="danger" plain :loading="bomSaving" @click="clearOwnBom">恢复模板兜底</el-button>
       </div>
     </div>
 
@@ -215,6 +239,10 @@ const lineState = (l: StorageBomLine) => {
 .own-bom-pill {
   font-size: 0.72rem; padding: 2px 8px; border-radius: 999px;
   background: rgba(31, 157, 106, 0.18); border: 1px solid rgba(31, 157, 106, 0.45); color: #6ee7b7;
+}
+.incomplete-pill {
+  font-size: 0.72rem; padding: 2px 8px; border-radius: 999px;
+  background: rgba(201, 133, 26, 0.2); border: 1px solid rgba(201, 133, 26, 0.5); color: #f0c27a;
 }
 .bom-editor-list { display: flex; flex-direction: column; gap: 10px; }
 .bom-editor-row { display: flex; gap: 8px; align-items: center; }

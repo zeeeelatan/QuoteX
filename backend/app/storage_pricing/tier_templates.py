@@ -21,7 +21,12 @@ from app.models.storage_pricing import (
     StoragePricingTemplate,
 )
 from app.storage_pricing.layers import LAYER_SPEC
-from app.storage_pricing.part_labels import SPEC_ATTRS
+from app.storage_pricing.part_labels import SPEC_ATTRS, SPEC_SPLITS, split_attrs
+
+# (模板, 基础规格件) -> 拆细后的 -S2 规格件
+SPLIT_BOM_PN: Dict[Tuple[str, str], str] = {
+    (tid, base): new for new, base, _desc, tids in SPEC_SPLITS for tid in tids
+}
 
 # ---------------------------------------------------------------------------
 # 新参数：全部为公式，不写死数值，不改既有 P_STO_*。
@@ -439,6 +444,24 @@ def ensure_tier_templates(db: Session) -> Dict[str, int]:
         present_parts.add(pn)
         stats["parts_added"] += 1
 
+    for new_pn, base_pn, desc, _tpls in SPEC_SPLITS:
+        if new_pn in present_parts:
+            continue
+        db.flush()
+        base = db.query(StoragePricingPart).filter(StoragePricingPart.pn == base_pn).first()
+        if base is None:
+            continue
+        db.add(StoragePricingPart(
+            sort_order=part_order, pn=new_pn, part_class=base.part_class, description=desc,
+            apply_brand_coef=base.apply_brand_coef, price_value=base.price_value,
+            price_formula=base.price_formula, price_nature=base.price_nature,
+            price_source=f"拆细自 {base_pn}，沿用其单价公式",
+            layer=LAYER_SPEC, attrs=split_attrs(new_pn, base_pn),
+        ))
+        part_order += 1
+        present_parts.add(new_pn)
+        stats["parts_added"] += 1
+
     present_tpls = {t for (t,) in db.query(StoragePricingTemplate.template_id).all() if t}
     tpl_order = _next_sort(db, StoragePricingTemplate, StoragePricingTemplate.sort_order)
     existing_bom_tpls = {
@@ -458,6 +481,8 @@ def ensure_tier_templates(db: Session) -> Dict[str, int]:
         if tid in existing_bom_tpls:
             continue
         for bi, (pn, qs, qf, sc) in enumerate(bom_list, start=1):
+            if SPLIT_BOM_PN.get((tid, pn)) in present_parts:
+                pn = SPLIT_BOM_PN[(tid, pn)]
             db.add(StoragePricingBom(
                 sort_order=bi, template_id=tid, pn=pn,
                 qty=float(qs), full_qty=float(qf), is_scalable=bool(sc),

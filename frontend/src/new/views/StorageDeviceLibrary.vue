@@ -221,6 +221,8 @@
               :api-base="API_URL"
               :template-id="detail.template_id"
               :bom-source="detail.bom_source"
+              :has-device-bom="detail.has_device_bom"
+              :bom-complete="detail.bom_complete"
               :device-bom="detail.device_bom || []"
               :brand-coef="detail.brand_coef"
               :controller-max="detail.max_controllers"
@@ -359,6 +361,7 @@ const basicFields = [
   { key: 'template_name', label: '模板名称' },
   { key: 'rack_units', label: '机架高度(U)' },
   { key: 'verify_status', label: '核实状态' },
+  { key: 'price_source', label: '取价来源' },
   { key: 'classify_basis', label: '分类依据', full: true },
   { key: 'controller_basis', label: '控制器规格依据', full: true },
 ]

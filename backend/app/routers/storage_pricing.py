@@ -147,6 +147,7 @@ class DeviceUpdate(BaseModel):
     controller_basis: Optional[str] = None
     is_archived: Optional[bool] = None
     archive_reason: Optional[str] = None
+    bom_complete: Optional[bool] = None
 
 
 class DeviceBomRowIn(BaseModel):

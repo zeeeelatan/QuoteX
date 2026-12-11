@@ -159,6 +159,8 @@ class StorageDevice(Base):
     controller_basis = Column(Text)
     is_archived = Column(Boolean, nullable=False, default=False, index=True)
     archive_reason = Column(Text)
+    # 型号 BOM 是否配齐：未配齐时整单走模板（保留自动推算），不使用型号 BOM
+    bom_complete = Column(Boolean, nullable=False, default=True, server_default=text("true"))
     created_at = Column(DateTime, server_default=func.now())
     updated_at = Column(DateTime, server_default=func.now(), onupdate=func.now())
 

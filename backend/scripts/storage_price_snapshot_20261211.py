@@ -71,6 +71,7 @@ def take_snapshot(db) -> Dict[str, Dict[str, Any]]:
             "model": d.model,
             "template_id": d.template_id,
             "bom_source": res.get("bom_source"),
+            "price_source": res.get("price_source"),
             "standard_price": res.get("standard_price"),
             "full_price": res.get("full_price"),
             "standard_spare": std_spare,
@@ -79,6 +80,14 @@ def take_snapshot(db) -> Dict[str, Dict[str, Any]]:
             "bom": [[ln["pn"], ln["qty"], ln["full_qty"]] for ln in lines],
         }
     return out
+
+
+def _source(snap: Dict[str, Any]) -> Optional[str]:
+    if not snap:
+        return None
+    if snap.get("price_source"):
+        return snap["price_source"]
+    return {"device_bom": "型号BOM", "template": "模板"}.get(snap.get("bom_source"), "未定价")
 
 
 def _reason(old: Dict[str, Any], new: Dict[str, Any], split_pns: set) -> str:
@@ -92,8 +101,8 @@ def _reason(old: Dict[str, Any], new: Dict[str, Any], split_pns: set) -> str:
         split = sorted(old_pns & split_pns)
         if split:
             reasons.append("整机件拆分：" + "、".join(split))
-    if old.get("bom_source") != new.get("bom_source"):
-        reasons.append(f"取价来源 {old.get('bom_source')} → {new.get('bom_source')}")
+    if _source(old) != _source(new):
+        reasons.append(f"取价来源 {_source(old)} → {_source(new)}")
     if not reasons and old_pns != new_pns:
         reasons.append("BOM 行变化")
     return "；".join(reasons) or "未识别原因"
@@ -113,6 +122,8 @@ def compare(before: Dict[str, Any], after: Dict[str, Any], split_pns: set) -> Li
             "manufacturer": new.get("manufacturer") or old.get("manufacturer"),
             "model": new.get("model") or old.get("model"),
             "reason": _reason(old, new, split_pns),
+            "old_source": _source(old),
+            "new_source": _source(new),
             "price_changed": changed_price,
         }
         for k in PRICE_KEYS:
@@ -135,6 +146,7 @@ def write_xlsx(rows: List[Dict[str, Any]], path: Path, summary: List[List[Any]])
     ws.title = "受影响型号"
     header = [
         ("standard_id", "设备ID"), ("manufacturer", "厂商"), ("model", "型号"), ("reason", "改动原因"),
+        ("old_source", "旧取价来源"), ("new_source", "新取价来源"),
         ("old_standard_price", "旧标配新品价"), ("new_standard_price", "新标配新品价"), ("delta_standard_price", "标配差额"),
         ("old_full_price", "旧满配新品价"), ("new_full_price", "新满配新品价"), ("delta_full_price", "满配差额"),
         ("old_standard_spare", "旧标配备件价"), ("new_standard_spare", "新标配备件价"), ("delta_standard_spare", "标配备件差额"),
@@ -146,8 +158,8 @@ def write_xlsx(rows: List[Dict[str, Any]], path: Path, summary: List[List[Any]])
         c.font = Font(bold=True)
     for r in rows:
         ws.append([r.get(k) for k, _ in header])
-    ws.freeze_panes = "E2"
-    for col, width in zip("ABCDEFGHIJKLMNOPQR", (12, 22, 22, 50, 14, 14, 12, 14, 14, 12, 14, 14, 12, 14, 14, 12, 80, 80)):
+    ws.freeze_panes = "G2"
+    for col, width in zip("ABCDEFGHIJKLMNOPQRST", (12, 22, 22, 50, 20, 20, 14, 14, 12, 14, 14, 12, 14, 14, 12, 14, 14, 12, 80, 80)):
         ws.column_dimensions[col].width = width
     ws2 = wb.create_sheet("摘要")
     for line in summary:
