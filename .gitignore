@@ -80,3 +80,10 @@ docker-compose.override.yml
 # 备份与示例（若再次出现）
 *.zip
 _backup_*
+
+# 采集证据、运行输出与本地报价单
+/pilot/
+/output/
+/未命名/
+/*.xlsx
+/docs/数据纠偏记录/

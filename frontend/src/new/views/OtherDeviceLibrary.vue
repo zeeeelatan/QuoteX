@@ -5,7 +5,7 @@
       :facet-options="facetOptions"
       :filters="filters"
       :active-filter-count="activeFilterCount"
-      :default-open="['other_family', 'manufacturer']"
+      :default-open="['other_family', 'manufacturer', 'spec_status']"
       @toggle="toggleFilter"
       @clear="clearFilters"
     />
@@ -58,7 +58,7 @@
               <td><span class="tpl-tag">{{ d.template_id }}</span> {{ d.template_name }}</td>
               <td><span class="verify-tag" :class="verifyClass(d.verify_status)">{{ d.verify_status }}</span></td>
               <td class="num mono muted">{{ fmtMoney(d.original_price) }}</td>
-              <td class="num mono price-main">{{ fmtMoney(d.standard_price) }}</td>
+              <td class="num mono price-main-cell">{{ fmtMoney(d.standard_price) }}</td>
               <td class="num mono">{{ fmtMoney(d.full_price) }}</td>
               <td class="num mono" :class="ratioClass(d.price_ratio)">
                 {{ d.price_ratio != null ? `${d.price_ratio.toFixed(2)}×` : '—' }}
@@ -257,12 +257,13 @@ const keyword = ref('')
 const detail = ref<any>(null)
 const specOverlayOpen = ref(false)
 
-const filters = reactive<Record<string, string[]>>({ other_family: [], manufacturer: [], template_id: [], verify_status: [] })
+const filters = reactive<Record<string, string[]>>({ other_family: [], manufacturer: [], template_id: [], verify_status: [], spec_status: [] })
 const facetDefs = [
   { key: 'other_family', label: '报价族' },
   { key: 'manufacturer', label: '厂商' },
   { key: 'template_id', label: '标准模板' },
   { key: 'verify_status', label: '核实状态' },
+  { key: 'spec_status', label: '规格映射' },
 ] as const
 
 const facetOptions = computed(() => {
@@ -282,6 +283,14 @@ const facetOptions = computed(() => {
     manufacturer: mk(d => d.manufacturer),
     template_id: mk(d => d.template_id, v => tplName.get(v) || v),
     verify_status: mk(d => d.verify_status),
+    spec_status: (() => {
+      const mapped = allDevicesCache.value.filter(d => d.spec_product_id != null).length
+      const unmapped = allDevicesCache.value.length - mapped
+      const items = []
+      if (mapped) items.push({ value: '已映射', count: mapped, label: '已映射' })
+      if (unmapped) items.push({ value: '未映射', count: unmapped, label: '未映射' })
+      return items
+    })(),
   }
 })
 
@@ -337,6 +346,11 @@ function applyLocalFilter(targetPage = 1) {
     if (filters.manufacturer.length && !filters.manufacturer.includes(d.manufacturer)) return false
     if (filters.template_id.length && !filters.template_id.includes(d.template_id)) return false
     if (filters.verify_status.length && !filters.verify_status.includes(d.verify_status)) return false
+    if (filters.spec_status.length) {
+      const mapped = d.spec_product_id != null
+      const keep = (filters.spec_status.includes('已映射') && mapped) || (filters.spec_status.includes('未映射') && !mapped)
+      if (!keep) return false
+    }
     if (kw) {
       const hay = `${d.standard_id} ${d.manufacturer} ${d.series || ''} ${d.model} ${d.other_family}`.toLowerCase()
       if (!hay.includes(kw)) return false
@@ -407,21 +421,37 @@ onMounted(loadInit)
 </script>
 
 <style scoped>
-.device-lib-page { display: grid; grid-template-columns: 248px minmax(0, 1fr); height: 100%; background: #0f141d; color: #e8eef8; overflow: hidden; }
+.device-lib-page {
+  --bg: #0f141d;
+  --panel: #161d2a;
+  --panel-2: #1b2433;
+  --line: #2a3548;
+  --text: #e8eef8;
+  --muted: #8fa0b8;
+  --accent: #2f6fed;
+  display: grid;
+  grid-template-columns: 248px minmax(0, 1fr);
+  flex: 1;
+  min-height: 100%;
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  overflow: hidden;
+}
 .main-pane { display: flex; flex-direction: column; gap: 12px; padding: 18px 22px; overflow: hidden; min-width: 0; }
 .pane-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 14px; flex-wrap: wrap; }
 .pane-head h1 { margin: 0; font-size: 20px; display: flex; align-items: center; gap: 8px; }
 .ver-badge { font-size: 11px; padding: 2px 9px; border-radius: 999px; background: #1e3a8a; color: #93c5fd; font-weight: 500; }
 .sub { margin: 4px 0 0; font-size: 12px; color: #8fa0b8; }
-.kpi-strip { display: flex; gap: 10px; }
+.kpi-strip { display: flex; gap: 10px; flex-wrap: wrap; }
 .kpi { padding: 7px 12px; border-radius: 10px; background: #161d2a; border: 1px solid #2a3548; display: flex; flex-direction: column; align-items: flex-end; }
 .k-val { font-size: 15px; font-weight: 700; color: #38bdf8; }
 .k-lbl { font-size: 11px; color: #8fa0b8; }
 .toolbar { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
 .search-input { width: 280px; height: 34px; padding: 0 12px; border-radius: 8px; border: 1px solid #2a3548; background: #161d2a; color: #f1f5f9; font-size: 13px; }
-.table-wrap { flex: 1; overflow: auto; border: 1px solid #2a3548; border-radius: 10px; background: #121925; }
+.table-wrap { flex: 1; min-height: 0; overflow: auto; border: 1px solid #2a3548; border-radius: 10px; background: #121925; }
 .dev-table { width: 100%; border-collapse: collapse; font-size: 13px; }
-.dev-table th { position: sticky; top: 0; background: #161d2a; color: #8fa0b8; padding: 9px 10px; text-align: left; font-weight: 600; border-bottom: 1px solid #2a3548; }
+.dev-table th { position: sticky; top: 0; z-index: 1; background: #161d2a; color: #8fa0b8; padding: 9px 10px; text-align: left; font-weight: 600; border-bottom: 1px solid #2a3548; white-space: nowrap; }
 .dev-table td { padding: 8px 10px; border-bottom: 1px solid #1e293b; }
 .dev-table tr.clickable:hover { background: #1b2433; cursor: pointer; }
 .model-name { font-weight: 600; color: #f8fafc; }
@@ -434,9 +464,18 @@ onMounted(loadInit)
 .num { text-align: right !important; }
 .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
 .muted { color: #8fa0b8; }
-.price-main { color: #38bdf8; font-weight: 700; }
+.price-main-cell { color: #38bdf8; font-weight: 700; }
 .ratio-ok { color: #34d399; }
 .ratio-warn { color: #f87171; }
 .pager { display: flex; justify-content: flex-end; align-items: center; gap: 12px; font-size: 12px; color: #8fa0b8; }
-@media (max-width: 960px) { .device-lib-page { grid-template-columns: 1fr; } }
+.actions { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+@media (max-width: 960px) {
+  .device-lib-page {
+    grid-template-columns: 1fr;
+    height: auto;
+    overflow: visible;
+  }
+  .main-pane { overflow: visible; }
+  .table-wrap { max-height: 70vh; }
+}
 </style>

@@ -16,6 +16,7 @@ from sqlalchemy.orm import Session
 from app.models.server_pricing import ServerDevice, ServerDeviceAdjustment
 from .calibration import ConfigPricer
 from .config_parser import parse_title
+from . import official_config
 from .engine import (
     ADJUST_ACTIONS, BASE_LINE, CPU_CLASSES, LAYER_MODEL, LAYER_QUOTE, PricingContext, config_type_id, excel_round,
 )
@@ -61,6 +62,9 @@ def config_types(ctx: PricingContext, devices: List[Any]) -> List[Dict[str, Any]
             "price_min": prices[0] if prices else None, "price_max": prices[-1] if prices else None,
             "sample_models": "、".join(m.model.replace("\n", " ") for m, _ in members[:3]),
         })
+        if official_config.applies(d0):
+            calculated = ctx.compute_device(d0)
+            rows[-1].update({key: calculated[value] for key,value in {"base":"base_price","memory":"memory_price","disk":"disk_price","raid":"raid_price","gpu":"gpu_price","other":"other_price","standard_amount":"anchor_price"}.items()})
     rows.sort(key=lambda r: (-r["device_count"], r["config_type_id"]))
     return rows
 
@@ -103,7 +107,7 @@ def config_type_detail(ctx: PricingContext, devices: List[Any], cfg_id: str) -> 
     return {"config_type_id": cfg_id, "template_id": d0.template_id, "generation": d0.generation,
             "tier": d0.tier, "form": tpl.form if tpl else None, "socket": tpl.socket if tpl else None,
             "standard_config": tpl.standard_config if tpl else None, "lines": lines,
-            "standard_amount": _standard_amount(cpu, amt), "devices": out_devices}
+            "standard_amount": (ctx.compute_device(d0)["anchor_price"] if official_config.applies(d0) else _standard_amount(cpu, amt)), "devices": out_devices}
 
 
 def _type_line(ctx, kind, pn, qty, unit, rule, note):
@@ -243,7 +247,8 @@ def quote_price(ctx: PricingContext, device, adjustments: Optional[List[Dict[str
     result: Dict[str, Any] = {"model_price": model["corrected_price"], "model_confidence": model["confidence"],
                               "model": model, "quote_price": None, "basis": None, "warnings": [],
                               "items": [], "lines": None, "parsed": None, "notes": []}
-    if model["corrected_price"] is None:
+    from .official_config import applies as explicit_config
+    if model["corrected_price"] is None and not (explicit_config(device) and not (text and text.strip())):
         result["warnings"].append(f"型号默认配置无法计价：{model['price_basis']}")
         return result
     if text and text.strip():
@@ -254,6 +259,9 @@ def quote_price(ctx: PricingContext, device, adjustments: Optional[List[Dict[str
     result.update(quote_price=out["corrected_price"], basis="型号默认配置 + 报价层调整",
                   items=[i for i in out["adjustments"] if i["layer"] == LAYER_QUOTE],
                   lines=out.get("config_lines"), quote=out)
+    if explicit_config(device):
+        result["warnings"] = out["warnings"]
+        return result
     result["warnings"] = [w + ("（报价层只提示，请复核型号规格）" if w.startswith("配置超出规格") else "")
                           for w in out["warnings"] if w not in model["warnings"]]
     return result

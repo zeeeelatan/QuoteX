@@ -18,6 +18,7 @@ _TIER = r"(?:Gold|Silver|Platinum|Bronze|金牌|银牌|铂金|铜牌)\s*"
 def _scalable(gen_cn: str, gen_en: str, digit: str) -> str:
     """第 N 代可扩展处理器的中英文多种语序，以及带档次前缀的四位型号。"""
     return (rf"{gen_en}[\s-]*Gen\S*\s*(?:Intel\S*\s*)?Xeon"
+            rf"|Xeon[®™]?\s+(?:(?:Bronze|Silver|Gold|Platinum|Scalable|or|and)[,\s]+)*Gen(?:eration)?\s+{digit}\b"
             rf"|第\s*{gen_cn}\s*代\S*\s*(?:智能)?\s*(?:英特尔\S*\s*)?至强|至强\S*\s*第\s*{gen_cn}\s*代"
             rf"|可\S展处理器\s*{gen_cn}代|{_TIER}[3-8]{digit}\d\d|Xeon\S*\s*8{digit}\d\d\b"
             rf"|[3-8]{digit}00[^。|]{{0,20}}可扩展")

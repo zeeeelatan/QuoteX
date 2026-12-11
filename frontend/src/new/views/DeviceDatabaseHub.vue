@@ -33,13 +33,49 @@
         </div>
         <span class="material-symbols-outlined hub-arrow">arrow_forward</span>
       </button>
+
+      <button type="button" class="hub-card" @click="$emit('open', 'facility-devices')">
+        <span class="material-symbols-outlined hub-icon">bolt</span>
+        <div class="hub-copy">
+          <h2>动环设备库</h2>
+          <p>UPS电源、精密空调、机柜/微模块、柴发、配电/PDU与动环监控的标准配置参考价、型号配置与实际配置试算。</p>
+        </div>
+        <span class="material-symbols-outlined hub-arrow">arrow_forward</span>
+      </button>
+
+      <button type="button" class="hub-card" @click="$emit('open', 'security-devices')">
+        <span class="material-symbols-outlined hub-icon">shield</span>
+        <div class="hub-copy">
+          <h2>安全设备库</h2>
+          <p>防火墙/UTM、IPS/IDS/抗DDoS、安全审计/堡垒机/漏扫、VPN/网闸与WAF/态势感知的标准配置参考价与试算。</p>
+        </div>
+        <span class="material-symbols-outlined hub-arrow">arrow_forward</span>
+      </button>
+
+      <button type="button" class="hub-card" @click="$emit('open', 'network-devices')">
+        <span class="material-symbols-outlined hub-icon">lan</span>
+        <div class="hub-copy">
+          <h2>网络设备库</h2>
+          <p>以太网交换机、路由器、无线AP/AC、负载均衡与程控/光传输设备的标准配置参考价、型号配置与实际配置试算。</p>
+        </div>
+        <span class="material-symbols-outlined hub-arrow">arrow_forward</span>
+      </button>
+
+      <button type="button" class="hub-card" @click="$emit('open', 'software-devices')">
+        <span class="material-symbols-outlined hub-icon">terminal</span>
+        <div class="hub-copy">
+          <h2>软件产品库</h2>
+          <p>商业操作系统、数据库、中间件、虚拟化/超融合、备份双活、网络SDN与开源软件支持基准的参考价与实际规模试算。</p>
+        </div>
+        <span class="material-symbols-outlined hub-arrow">arrow_forward</span>
+      </button>
     </div>
   </div>
 </template>
 
 <script setup lang="ts">
 defineEmits<{
-  open: [view: 'server-devices' | 'storage-devices' | 'other-devices']
+  open: [view: 'server-devices' | 'storage-devices' | 'other-devices' | 'facility-devices' | 'security-devices' | 'network-devices' | 'software-devices']
 }>()
 </script>
 

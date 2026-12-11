@@ -35,6 +35,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "backend"))
 
 from app.database import SessionLocal
+from app.storage_pricing.tier_templates import classify_netapp_e_series, classify_reason_prefix
 from app.models.device_spec import DeviceSpecField, DeviceSpecProduct
 from app.models.storage_pricing import (
     StorageDevice,
@@ -181,6 +182,10 @@ def parse_max_drives(txt: str, rack_u: float | None = None) -> float | None:
     cleaned = _strip_negation_clauses(txt)
     if not cleaned:
         return None
+
+    # 剥离对比句（如 AFF A400 的「同站 C250 会明确写 24 drive slots」）与扩展柜描述（如「扩展柜 2U12/2U25/4U24」）
+    cleaned = re.sub(r"[（(][^（）()]*(?:同站|未列出内置盘位|扩展柜)[^（）()]*[）)]", " ", cleaned)
+    cleaned = re.sub(r"(?:同站|未列出内置盘位|扩展柜)[^，,。；;]*", " ", cleaned)
 
     # 剥离启动盘/系统盘/OS盘（含紧随其后的括注如「2个为系统盘（2×3.5” NVMe）」）、外部货架/磁盘柜/磁盘框数、以及整系统级联扩展上限
     cleaned = re.sub(
@@ -358,6 +363,145 @@ def parse_port_count(txt: str, template_id: str | None = None) -> float | None:
     if fallback_vals:
         return float(max(fallback_vals))
     return None
+
+
+# 官方规格已核实但采集原文留空/模糊的定向补正（避免盲猜，仅限已核验型号）
+VERIFIED_SPEC_OVERRIDES: dict[str, dict] = {
+    "AFF A150": {"cache_gb": 64.0, "media_type": "SAS"},
+    "AFF A200": {"cache_gb": 64.0, "media_type": "SAS"},
+    "AFF A220": {"cache_gb": 64.0, "media_type": "SAS"},
+    "AFF A250": {"cache_gb": 128.0, "media_type": "NVMe"},
+}
+
+
+def parse_cache_gb(txt: str, model: str = "") -> float | None:
+    """从任务11「标准/最大缓存(GB)」提取系统/双控内存缓存上限（GB）。"""
+    mu = (model or "").strip().upper()
+    if mu in VERIFIED_SPEC_OVERRIDES and "cache_gb" in VERIFIED_SPEC_OVERRIDES[mu]:
+        return VERIFIED_SPEC_OVERRIDES[mu]["cache_gb"]
+    if not txt or any(k in txt for k in ("不适用", "无缓存", "未公布", "未列出")):
+        return None
+
+    # 剥离 NVRAM / Flash Cache / SSD 缓存 / L2 缓存 等非 DRAM 内存缓存段
+    cleaned = re.sub(
+        r"(?:\+|另含|另有|外加|含)?\s*\d+(?:\.\d+)?\s*(?:TB|GB|GiB|TiB)\s*(?:NVMe\s*)?(?:NVRAM|NVMEM|Flash\s*Cache|SSD\s*缓存|L2\s*缓存|写缓存)[^，,。；;）)]*",
+        " ",
+        txt,
+        flags=re.IGNORECASE,
+    )
+    cleaned = re.sub(r"[（(][^（）()]*(?:NVRAM|NVMEM|Flash\s*Cache|集群总计|cluster)[^（）()]*[）)]", " ", cleaned, flags=re.IGNORECASE)
+
+    # 先查「每控/单控 X GB」并乘以 2（仅当原文没有直接给出系统/双控总缓存时兜底）
+    per_ctl_vals: list[float] = []
+    for m in re.finditer(r"(?:每控|单控|per\s+controller)\s*[:：]?\s*(\d+(?:\.\d+)?)\s*(TB|TiB|GB|GiB)", cleaned, re.IGNORECASE):
+        v = float(m.group(1))
+        unit = m.group(2).upper()
+        gb = v * 1024.0 if unit.startswith("T") else v
+        if 4.0 <= gb <= 16384.0:
+            per_ctl_vals.append(gb * 2.0)
+
+    # 剥离「每控/单控」字样再提取系统/双控总缓存
+    sys_clean = re.sub(r"(?:每控|单控|per\s+controller)[^，,。；;）)]*", " ", cleaned, flags=re.IGNORECASE)
+    sys_vals: list[float] = []
+    for m in re.finditer(r"(?<!\d)(\d+(?:\.\d+)?)\s*(TB|TiB|GB|GiB)\b", sys_clean, re.IGNORECASE):
+        v = float(m.group(1))
+        unit = m.group(2).upper()
+        gb = v * 1024.0 if unit.startswith("T") else v
+        if 4.0 <= gb <= 32768.0:
+            sys_vals.append(gb)
+
+    if sys_vals:
+        return round(max(sys_vals), 1)
+    if per_ctl_vals:
+        return round(max(per_ctl_vals), 1)
+    return None
+
+
+def parse_media_type(med_txt: str, sub_txt: str = "", drv_txt: str = "", model: str = "") -> str | None:
+    """归类为标准介质协议：NVMe / SAS / Hybrid / NL-SAS / SATA / LTO。"""
+    mu = (model or "").strip().upper()
+    if mu in VERIFIED_SPEC_OVERRIDES and "media_type" in VERIFIED_SPEC_OVERRIDES[mu]:
+        return VERIFIED_SPEC_OVERRIDES[mu]["media_type"]
+    m_all = f"{med_txt or ''}".strip()
+    if not m_all or m_all.startswith("不适用"):
+        return None
+    mu_m = m_all.upper()
+    if "LTO" in mu_m or "磁带" in (sub_txt or ""):
+        return "LTO"
+    if any(k in m_all for k in ("混闪", "混合")) or ("SSD" in mu_m and "HDD" in mu_m):
+        return "Hybrid"
+    if any(k in m_all for k in ("全NVMe", "端到端NVMe", "纯NVMe")) or (
+        "NVME" in mu_m and "SAS" not in mu_m and "SATA" not in mu_m and "HDD" not in mu_m
+    ):
+        return "NVMe"
+    if any(k in m_all for k in ("全SAS", "SAS SSD", "全闪")):
+        return "SAS"
+    if "NL-SAS" in mu_m or "NLSAS" in mu_m:
+        return "NL-SAS"
+    if "SAS" in mu_m:
+        return "SAS"
+    if "SATA" in mu_m:
+        return "SATA"
+    return None
+
+
+def parse_port_speed_gb(port_txt: str, family: str = "", model: str = "") -> float | None:
+    """提取交换机核实最大端口速率（Gbps）：FC 4/8/16/32/64G，IB 40/56/100/200/400G。"""
+    txt = f"{port_txt or ''} {model or ''}".strip()
+    if not txt or (port_txt or "").startswith("不适用"):
+        return None
+    u = txt.upper()
+    if family == "IB交换机" or any(k in u for k in ("INFINIBAND", "QUANTUM", "SB7", "SB8", "QM8", "QM9", "SX6", "MIS", "NDR", "HDR", "EDR", "FDR")):
+        if "NDR" in u or re.search(r"(?<!\d)400\s*G", u):
+            return 400.0
+        if "HDR" in u or re.search(r"(?<!\d)200\s*G", u):
+            return 200.0
+        if "EDR" in u or re.search(r"(?<!\d)100\s*G", u):
+            return 100.0
+        if "FDR" in u or re.search(r"(?<!\d)56\s*G", u):
+            return 56.0
+        if "QDR" in u or re.search(r"(?<!\d)40\s*G", u):
+            return 40.0
+    if family == "SAN交换机" or "FC" in u:
+        # 排除 1GbE / 10GbE 管理口
+        fc_clean = re.sub(r"\d+\s*GbE\b|\d+\s*GE\b", " ", u, flags=re.IGNORECASE)
+        speeds = [int(m.group(1)) for m in re.finditer(r"(?<!\d)(4|8|16|32|64)\s*G(?:B|BPS|BIT)?\b", fc_clean)]
+        if speeds:
+            return float(max(speeds))
+    return None
+
+
+def parse_tape_specs(tape_txt: str, med_txt: str = "") -> tuple[float | None, float | None, str | None]:
+    """提取磁带库最大驱动器数、最大槽位数与最高 LTO 代际。"""
+    txt = (tape_txt or "").strip()
+    comb = f"{txt} {med_txt or ''}"
+    lto_nums = [int(m.group(1)) for m in re.finditer(r"LTO[-\s]?([1-9])\b", comb, re.IGNORECASE)]
+    lto_gen = f"LTO-{max(lto_nums)}" if lto_nums else None
+
+    if not txt or txt.startswith("不适用"):
+        return None, None, lto_gen
+
+    drv_vals: list[int] = []
+    for pat in (
+        r"(?:最多|最大|支持|up\s+to)?\s*(?:\d+\s*[–\-~～至]\s*)?(\d{1,3})\s*(?:个|台)?\s*(?:半高|全高|HH|FH|LTO[-\d]*\s*)?(?:驱动器|磁带机|drives?)",
+    ):
+        for m in re.finditer(pat, txt, re.IGNORECASE):
+            v = int(m.group(1))
+            if 1 <= v <= 192:
+                drv_vals.append(v)
+
+    slot_vals: list[int] = []
+    for pat in (
+        r"(?:最多|最大|支持|up\s+to)?\s*(?:\d+\s*[–\-~～至]\s*)?(\d{1,5})\s*(?:个)?\s*(?:槽位|磁带槽|卡槽|槽|slots?|cartridges?)",
+    ):
+        for m in re.finditer(pat, txt, re.IGNORECASE):
+            v = int(m.group(1))
+            if 8 <= v <= 20000:
+                slot_vals.append(v)
+
+    max_drv = float(max(drv_vals)) if drv_vals else None
+    max_slots = float(max(slot_vals)) if slot_vals else None
+    return max_drv, max_slots, lto_gen
 
 
 def pick_hyb_tier(orig: float, sub: str, u_txt: str, drv_txt: str) -> str:
@@ -546,6 +690,7 @@ def decide_template_fix(
     tape_txt: str = "",
     rack_u: float | None = None,
     max_drv: float | None = None,
+    cache_gb: float | None = None,
 ) -> tuple[str, str] | None:
     if d.standard_id in EXPLICIT_TEMPLATE_FIXES:
         return EXPLICIT_TEMPLATE_FIXES[d.standard_id]
@@ -553,12 +698,49 @@ def decide_template_fix(
     fam = (d.storage_family or "").strip()
     tpl = (d.template_id or "").strip()
     orig = float(d.original_price or 0.0)
+    mu = (d.model or "").upper()
+    mu_norm = mu.replace("3PAR-", "3PAR ").replace("FAS-", "FAS")
+    eff_u = rack_u if rack_u is not None else getattr(d, "rack_units", None)
+    eff_cache = cache_gb if cache_gb is not None else getattr(d, "cache_gb", None)
     _, parsed_max_ctl = parse_controller_spec(ctl_txt)
     eff_max_ctl = parsed_max_ctl if parsed_max_ctl is not None else getattr(d, "max_controllers", None)
     is_dual_ctl = eff_max_ctl is not None and int(round(eff_max_ctl)) == 2
 
+    # P0 旗舰双控豁免：单机箱 HA 双控但具备旗舰级缓存(≥512GB)/4U+百万级底座的旗舰机型，不因「口径2双控限档」被强降
+    is_flagship_dual = (
+        (eff_cache is not None and eff_cache >= 512.0)
+        or (eff_u is not None and eff_u >= 4.0 and orig >= 1_000_000)
+        or any(k in mu_norm for k in (
+            "AFF A800", "AFF A900", "FLASHSYSTEM 9500", "DS8880", "DS89",
+            "VSP G1500", "VSP F1500", "VSP 5", "G5200", "G5600", "DORADO 8000", "DORADO 18",
+        ))
+    )
+
+    # P0 明确错档纠正（解决 AFF A250 vs C250 倒挂、FlashSystem 5200 错挂 T-AFA-H、FAS-8xxx 连字符漏匹配、以及曾被旧口径2误降的旗舰双控恢复）
+    if "AFF A250" in mu_norm and tpl == "T-AFA-E":
+        return "T-AFA-M", "P0错档纠偏：AFF A250 为 2U24 端到端 NVMe + 128GB 缓存 + 4 PCIe 槽，升级至 T-AFA-M（消除与 AFF C250 倒挂）"
+    if "FLASHSYSTEM 52" in mu_norm and tpl == "T-AFA-H":
+        return "T-AFA-M", "P0错档纠偏：FlashSystem 5200 为 1U12 入门/中端 NVMe 阵列，从 T-AFA-H 归位至 T-AFA-M"
+    if any(k in mu_norm for k in ("FAS8700", "FAS8300")) and tpl == "T-HYB-M":
+        return "T-HYB-ENT", "P0错档纠偏：修复 FAS- 连字符漏匹配，归位至旗舰混合阵列(T-HYB-ENT)"
+    if any(k in mu_norm for k in ("FAS8200", "FAS8080", "FAS8060", "FAS8040", "FAS8020")) and tpl == "T-HYB-M":
+        return "T-HYB-H", "P0错档纠偏：修复 FAS- 连字符漏匹配，归位至高端混合阵列(T-HYB-H)"
+    if is_flagship_dual and tpl in ("T-AFA-H", "T-HYB-H") and ("口径2" in (d.classify_basis or "")):
+        if any(k in mu_norm for k in ("FLASHSYSTEM 9500", "G5600", "VSP 5600", "VSP 5500", "DORADO 18")):
+            return "T-AFA-ULTRA", "P0旗舰双控恢复：取消旧口径2机械降档，恢复超旗舰全闪模板(T-AFA-ULTRA)"
+        if tpl == "T-AFA-H":
+            return "T-AFA-ENT", "P0旗舰双控恢复：取消旧口径2机械降档，恢复旗舰全闪模板(T-AFA-ENT)"
+        return "T-HYB-ENT", "P0旗舰双控恢复：取消旧口径2机械降档，恢复旗舰混合模板(T-HYB-ENT)"
+
+    # 档位/代数分档优先于笼统的 4U60→T-HYB-M-CAP：仅当型号可可靠映射时改挂，否则继续原规则。
+    _tier_hit = classify_netapp_e_series(d.manufacturer, getattr(d, "series", "") or "", d.model, max_drv if max_drv is not None else getattr(d, "max_drives", None))
+    if _tier_hit:
+        _tid, _reason = _tier_hit
+        if _tid != tpl:
+            return _tid, classify_reason_prefix(_reason)
+
     def _cap_dual_ctl(target: str, reason: str) -> tuple[str, str]:
-        if is_dual_ctl and target in ("T-HYB-ENT", "T-AFA-ENT", "T-AFA-ULTRA"):
+        if is_dual_ctl and (not is_flagship_dual) and target in ("T-HYB-ENT", "T-AFA-ENT", "T-AFA-ULTRA"):
             downgraded = "T-AFA-H" if target in ("T-AFA-ENT", "T-AFA-ULTRA") else "T-HYB-H"
             return downgraded, f"{reason}；口径2双控限档至{downgraded}"
         return target, reason
@@ -643,10 +825,10 @@ def decide_template_fix(
                 if eff_drv is not None and eff_drv >= 8:
                     return "T-NAS-DT8", f"任务11核实：本机 {int(eff_drv)} 盘高盘位桌面/塔式 NAS，归位至 T-NAS-DT8"
 
-    # 6. 口径 2（选项 A）：挂在 ENT/ULTRA 但核实为双控(max_controllers=2)的机型降档至高端双控 T-AFA-H / T-HYB-H
-    if tpl in ("T-HYB-ENT", "T-AFA-ENT", "T-AFA-ULTRA") and is_dual_ctl:
+    # 6. 口径 2（选项 A）：挂在 ENT/ULTRA 但核实为非旗舰双控(max_controllers=2)的机型降档至高端双控 T-AFA-H / T-HYB-H
+    if tpl in ("T-HYB-ENT", "T-AFA-ENT", "T-AFA-ULTRA") and is_dual_ctl and not is_flagship_dual:
         target = "T-AFA-H" if tpl in ("T-AFA-ENT", "T-AFA-ULTRA") else "T-HYB-H"
-        return target, f"口径2纠偏：任务11核实最大控制器数为2（双控），从多控旗舰({tpl})降档至高端双控({target})"
+        return target, f"口径2纠偏：任务11核实最大控制器数为2（非旗舰双控），从多控旗舰({tpl})降档至高端双控({target})"
 
     return None
 
@@ -791,6 +973,7 @@ def main():
             u_txt = str(wsA.cell(r, hdrA["机架高度(U)/形态"]).value or "").strip()
             sub = str(wsA.cell(r, hdrA["核实设备子类"]).value or "").strip()
             ctl_txt = str(wsA.cell(r, hdrA["控制器/引擎数"]).value or "").strip()
+            cache_txt = str(wsA.cell(r, hdrA["标准/最大缓存(GB)"]).value or "").strip()
             drv_txt = str(wsA.cell(r, hdrA["本机盘位数与规格(如4U48盘)"]).value or "").strip()
             med = str(wsA.cell(r, hdrA["介质类型(全NVMe/全SAS/混闪/NL-SAS/LTO)"]).value or "").strip()
             port_txt = str(wsA.cell(r, hdrA["端口数与速率(交换机必填)"]).value or "").strip()
@@ -910,11 +1093,16 @@ def main():
                 # 先计算解析结果；先做模板纠偏再以最新 template_id 解析 port_count，确保 FC 导向器/盒式口径一致
                 u_num = parse_rack_u(u_txt)
                 drv_num = parse_max_drives(drv_txt, u_num)
+                cache_num = parse_cache_gb(cache_txt, model=d.model)
+                media_val = parse_media_type(med, sub_txt=sub, drv_txt=drv_txt, model=d.model)
+                tape_drv, tape_slots, lto_gen = parse_tape_specs(tape_txt, med_txt=med)
+                ctl_std, ctl_max = parse_controller_spec(ctl_txt)
 
                 # 模板错挂纠偏
                 fix = decide_template_fix(
                     d, sub, med, u_txt, drv_txt, port_txt, sheet_d_recs.get(sid, ""),
                     ctl_txt=ctl_txt, tape_txt=tape_txt, rack_u=u_num, max_drv=drv_num,
+                    cache_gb=cache_num,
                 )
                 if fix:
                     target_tpl, reason = fix
@@ -927,6 +1115,7 @@ def main():
                         tpl_fix_samples.append((sid, d.manufacturer.split("/")[0], d.model, old_tpl, target_tpl, reason))
 
                 port_num = parse_port_count(port_txt, template_id=d.template_id)
+                speed_num = parse_port_speed_gb(port_txt, family=d.storage_family or "", model=d.model)
 
                 # 当新解析结果为 None 时，将库内先前被误写入的脏值清空归 None（幂等清洗）
                 if d.rack_units != u_num:
@@ -938,6 +1127,33 @@ def main():
                 if d.port_count != port_num:
                     d.port_count = port_num
                     changes["port_count_updated"] += 1
+                if d.cache_gb != cache_num:
+                    d.cache_gb = cache_num
+                    changes["cache_gb_updated"] += 1
+                if d.media_type != media_val:
+                    d.media_type = media_val
+                    changes["media_type_updated"] += 1
+                if d.port_speed_gb != speed_num:
+                    d.port_speed_gb = speed_num
+                    changes["port_speed_updated"] += 1
+                if d.tape_max_drives != tape_drv:
+                    d.tape_max_drives = tape_drv
+                    changes["tape_drives_updated"] += 1
+                if d.tape_max_slots != tape_slots:
+                    d.tape_max_slots = tape_slots
+                    changes["tape_slots_updated"] += 1
+                if d.lto_gen != lto_gen:
+                    d.lto_gen = lto_gen
+                    changes["lto_gen_updated"] += 1
+                if ctl_txt:
+                    new_ctl_std = float(ctl_std) if ctl_std is not None else None
+                    new_ctl_max = float(ctl_max) if ctl_max is not None else None
+                    if d.controller_count != new_ctl_std:
+                        d.controller_count = new_ctl_std
+                        changes["controller_count_updated"] += 1
+                    if d.max_controllers != new_ctl_max:
+                        d.max_controllers = new_ctl_max
+                        changes["max_controllers_updated"] += 1
 
         db.flush()
         after_acc = eval_accuracy(db)

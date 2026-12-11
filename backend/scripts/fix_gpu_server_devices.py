@@ -8,7 +8,7 @@
    GPU 模组按 GPU 价格表另计。底座沿用八卡机箱底座 B_GPU8。
 2. 新增 CPU 对照 GPU8|ICX、GPU8|AMD9。
 3. 逐台修正模板与代际；XE8640 为 HGX 四卡，保留四卡 GPU 模板，只修代际。
-4. 新增浪潮 NF5280M7（中标公告出现，设备库缺失）。
+4. NF NF5280M7 于 2026-12-01 删除，不再新增。
 
 用法（在 backend 目录）：
     venv/bin/python scripts/fix_gpu_server_devices.py          # 预览，不写库
@@ -72,17 +72,8 @@ DEVICE_FIXES: dict[int, tuple[str, dict]] = {
     7583: ("问天 WA7785A G3", dict(template_id="T-HGX8-D5", _note=HGX)),
 }
 
-NEW_DEVICES = [
-    dict(manufacturer=INSPUR, series="NF", model="NF NF5280M7", alias="NF5280M7", scenario="云端",
-         category_1="硬件", category_2="主机设备", category_3="X86服务器", machine_class="主流机架(1-2路)",
-         template_id="T-2U2S-D5", tier="标准", generation="SPR", rack_units=2, device_grade="中",
-         verify_status="官方型号", original_remark="X86服务器", machine_type="机架服务器",
-         release_date="2023-01", date_basis="官网发布", third_party="是",
-         third_party_note="支持第三方维保（配件与原厂规格兼容）", cpu_sockets=2, memory_slots=32, max_drives=24,
-         cpu_tdp=350, source_url="https://www.inspur.com/lcjtww/2526894/2526897/2526911/3044963/index.html",
-         official_definition="通用机架服务器",
-         correction_note=f"{TODAY} 新增：中标公告出现（东北林业大学 2025-07），设备库缺失；至强第四/五代 2U 双路"),
-]
+# NF NF5280M7 于 2026-12-01 删除，重跑本脚本不再创建。
+NEW_DEVICES = []
 
 
 def main() -> None:

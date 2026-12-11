@@ -30,6 +30,7 @@ from app.pricing_formula import (
     validate_formula as validate_named_formula,
 )
 from app.server_pricing.chassis import full_box_spec
+from app.server_pricing import official_config
 
 # 国产 CPU 代际：锚价已含品牌差异，品牌系数固定为 1
 BRAND_NEUTRAL_GENERATIONS = {
@@ -411,6 +412,9 @@ class PricingContext:
         if with_lines:
             out["config_lines"] = res["lines"]
 
+        if official_config.applies(d):
+            return official_config.finish(self, d, out, tpl, res)
+
         cpu = res["cpu"]
         out["cpu_pn"] = cpu["pn"] or "缺CPU键"
         out["cpu_qty"], out["cpu_unit_price"], out["cpu_source"] = cpu["qty"], cpu["unit"], cpu["source"]
@@ -543,7 +547,9 @@ class PricingContext:
             q = float(row.qty or 0)
             rule = (getattr(row, "qty_rule", None) or "").strip()
             qty, full = q, q
-            if amt.by_spec:
+            if official_config.applies(d):
+                full = official_config.full_quantity(rule, q)
+            elif amt.by_spec:
                 if rule == QTY_RULE_MEM and slots is not None:
                     qty = float(math.ceil(slots / 2))
                     full = max(qty, slots)
@@ -592,7 +598,7 @@ class PricingContext:
             if target is None and action == "替换" and not pn and \
                     getattr(self._parts.get(new_pn), "part_class", None) in CPU_CLASSES:
                 target = next((x for x in lines if x["kind"] == "CPU"), None)
-            err = self._adjust_error(action, pn, new_pn, qty, target, cpu, touched, layer)
+            err = self._adjust_error(action, pn, new_pn, qty, target, cpu, touched, layer, official_config.applies(d))
             if err:
                 item["error"] = err
                 errors.append(f"{layer}调整无效：{action} {pn or new_pn}（{err}）")
@@ -607,6 +613,20 @@ class PricingContext:
                 self._adjust_cpu(d, action, new_pn, qty, cpu, lines, layer)
                 continue
             unit = self.part_price(part_pn)
+            if official_config.applies(d) and (unit is None or (target is not None and target["unit_price"] is None)):
+                if action == "新增":
+                    new = self._line("调整", pn, qty, qty, unit)
+                    new.update(std_qty=0.0, std_pn=None, change="新增")
+                    lines.insert(len(lines)-1,new)
+                elif action == "移除":
+                    target.update(qty=0.0, full_qty=0.0, subtotal=0.0, change="移除")
+                elif action == "改数量":
+                    target.update(qty=qty, full_qty=max(qty,target["full_qty"]), subtotal=None, change="改数量")
+                else:
+                    new=self._line(target["kind"],new_pn,target["qty"],target["full_qty"],unit,target["rule"])
+                    new.update(std_qty=target["std_qty"],std_pn=target["std_pn"],change="替换")
+                    target.clear();target.update(new)
+                continue
             if action == "新增":
                 item["delta"] = item["full_delta"] = qty * unit
                 line = self._line("调整", pn, qty, qty, unit)
@@ -631,10 +651,14 @@ class PricingContext:
             delta += item["delta"]
             full_delta += item["full_delta"]
         errors += self._capacity_errors(d, lines, cpu)
+        if official_config.applies(d):
+            for line in lines:
+                if (line.get("rule") or "").startswith("满配:") and line["qty"] > float(line["rule"].split(":",1)[1]):
+                    errors.append(f"配置超出选定盘笼/内存方案：{line['pn']} 数量 {line['qty']:g} > {line['rule']}")
         return {"cpu": cpu, "lines": lines, "items": items, "errors": errors,
                 "delta": delta, "full_delta": full_delta}
 
-    def _adjust_error(self, action, pn, new_pn, qty, target, cpu, touched, layer) -> Optional[str]:
+    def _adjust_error(self, action, pn, new_pn, qty, target, cpu, touched, layer, allow_unpriced=False) -> Optional[str]:
         if action not in ADJUST_ACTIONS:
             return "调整类型只能是 " + " / ".join(ADJUST_ACTIONS)
         if pn == BASE_LINE:
@@ -671,6 +695,8 @@ class PricingContext:
             return "数量必须为正数" if action == "新增" else "数量不能为负"
         if action == "改数量" and target is not None and target["kind"] == "CPU" and qty == 0:
             return "CPU 数量不能为 0"
+        if allow_unpriced:
+            return None
         price_pn = new_pn if action == "替换" else pn
         if action in ("新增", "替换") and self.part_price(price_pn) is None:
             return f"部件库缺少 {price_pn} 单价"

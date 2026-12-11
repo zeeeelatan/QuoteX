@@ -293,3 +293,6 @@ Detailed specification: [.agents/rules/device-pricing-architecture.md](.agents/r
 3. **Spec-First & No Blind Copying**:
    - Always verify official specs & sources before extracting standard templates.
    - Reference the host/storage **UX & calculation paradigm**, but extract price factors strictly from each category's own specs—never blindly copy server price factors or break existing storage/server pricing logic.
+4. **手册有而库中无的整机型号直接新建**:
+   - 官网手册、安装指导或彩页点名的整机型号如果设备库没有，直接新建该行，不要留空等下一次。
+   - 只写入该型号自己那一列或正文明确写出的规格。没有槽位、高度、端口、电源或价格时保持空，不从同系列其他型号抄，不把订购表里的电源模块、主控、网板、线卡和子卡建成整机。

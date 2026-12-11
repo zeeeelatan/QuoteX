@@ -45,6 +45,10 @@ from app.routers import device_spec
 from app.routers import server_pricing
 from app.routers import storage_pricing
 from app.routers import other_pricing
+from app.routers import facility_pricing
+from app.routers import security_pricing
+from app.routers import network_pricing
+from app.routers import software_pricing
 from app.seed_default_user import ensure_default_user
 
 app = FastAPI(title="智能报价系统API")
@@ -380,3 +384,7 @@ app.include_router(device_spec.router)
 app.include_router(server_pricing.router)
 app.include_router(storage_pricing.router)
 app.include_router(other_pricing.router)
+app.include_router(facility_pricing.router)
+app.include_router(security_pricing.router)
+app.include_router(network_pricing.router)
+app.include_router(software_pricing.router)

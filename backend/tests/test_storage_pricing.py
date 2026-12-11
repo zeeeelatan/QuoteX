@@ -3,6 +3,7 @@ import pytest
 
 from app.models.storage_pricing import (
     StorageDevice,
+    StorageDeviceBom,
     StoragePricingBom,
     StoragePricingBrand,
     StoragePricingParam,
@@ -13,9 +14,13 @@ from app.storage_pricing.controller_spec import parse_controller_spec
 from app.storage_pricing.engine import StoragePricingContext
 from scripts.apply_task11_storage_calibration_20261127 import (
     decide_template_fix,
+    parse_cache_gb,
     parse_max_drives,
+    parse_media_type,
     parse_port_count,
+    parse_port_speed_gb,
     parse_rack_u,
+    parse_tape_specs,
 )
 from scripts.build_storage_pricing_v1_20261126 import (
     BRANDS_DEF,
@@ -55,9 +60,9 @@ def ctx():
 
 
 def test_template_and_part_definitions_complete(ctx):
-    assert len(ctx.templates) == 44
-    assert len(ctx.parts) == 64
-    assert sum(1 for n in ctx.params if n.startswith("P_STO_")) == 64
+    assert len(ctx.templates) == 56
+    assert len(ctx.parts) == 75
+    assert sum(1 for n in ctx.params if n.startswith("P_STO_")) == 75
     assert all(n in ctx.params for n in ("CONV_PUBLIC", "CONV_CHANNEL", "CONV_LIST", "DEV_HIGH", "DEV_LOW", "CALIBRATED"))
     assert ctx.params["CONV_PUBLIC"] == ctx.params["CONV_CHANNEL"] == ctx.params["CONV_LIST"] == 1.0
     assert ctx.params["DEV_HIGH"] == 2.0 and ctx.params["DEV_LOW"] == 0.5
@@ -319,17 +324,148 @@ def test_p1_collision_fixes_and_template_reclassification():
 
     d_e5460 = StorageDevice(standard_id="STO-TEST-E5460", manufacturer="NetApp/NetApp", model="E5460", storage_family="混合阵列", template_id="T-HYB-M", original_price=350000)
     fix_e = decide_template_fix(d_e5460, "高密度 SAS 2.0 控制器-驱动器托盘", "混闪", "4U 机架", "官方运输说明写明 60 drives", "", "", rack_u=4.0, max_drv=60.0)
-    assert fix_e is not None and fix_e[0] == "T-HYB-M-CAP"
+    assert fix_e is not None and fix_e[0] == "T-HYB-M-CAP-S2"
 
-    d_a800 = StorageDevice(standard_id="STO-TEST-A800", manufacturer="NetApp/NetApp", model="AFF A800", storage_family="全闪阵列", template_id="T-AFA-ENT", original_price=1500000, max_controllers=2.0)
-    fix_2c = decide_template_fix(d_a800, "全闪阵列（AFF）", "全NVMe", "4U", "4U48", "", "", ctl_txt="双控（Single Chassis HA Pair，2 HA controllers）")
+    # P0 旗舰双控豁免：AFF A800（4U48/1.28TB缓存/150万）不得被口径2机械降档
+    d_a800 = StorageDevice(standard_id="STO-TEST-A800", manufacturer="NetApp/NetApp", model="AFF A800", storage_family="全闪阵列", template_id="T-AFA-ENT", original_price=1500000, max_controllers=2.0, cache_gb=1280.0)
+    assert decide_template_fix(d_a800, "全闪阵列（AFF）", "全NVMe", "4U", "4U48", "", "", ctl_txt="双控（Single Chassis HA Pair，2 HA controllers）", cache_gb=1280.0) is None
+
+    # 非旗舰 2U 双控（低缓存/低价）误挂 ENT 仍按口径2降档至 T-AFA-H
+    d_nonflag = StorageDevice(standard_id="STO-TEST-2U2C", manufacturer="NetApp/NetApp", model="MidArray 300", storage_family="全闪阵列", template_id="T-AFA-ENT", original_price=500000, max_controllers=2.0, cache_gb=128.0)
+    fix_2c = decide_template_fix(d_nonflag, "全闪阵列", "全NVMe", "2U", "2U24", "", "", ctl_txt="双控", rack_u=2.0, cache_gb=128.0)
     assert fix_2c is not None and fix_2c[0] == "T-AFA-H"
 
     # 多控旗舰（如 HPE XP8 最高12控）不得被口径2误降档
     d_xp8 = StorageDevice(standard_id="STO-TEST-XP8", manufacturer="惠普&慧与/HP&HPE", model="XP8", storage_family="混合阵列", template_id="T-HYB-ENT", original_price=2500000)
     assert decide_template_fix(d_xp8, "旗舰企业级存储（HPE XP8）", "混闪", "42U", "", "", "", ctl_txt="官方：Controllers 2（Base）、2*/4（Performance，由Base升级按2控递增）、最高12（3对DKC）") is None
 
-    # 1-pass 幂等：双控但错挂在 T-HYB-ENT 的全闪阵列一步直接归位 T-AFA-H
-    d_hybent_afa = StorageDevice(standard_id="STO-TEST-1PASS", manufacturer="NetApp/NetApp", model="AFF Test", storage_family="混合阵列", template_id="T-HYB-ENT", original_price=1600000, max_controllers=2.0)
-    fix_1p = decide_template_fix(d_hybent_afa, "旗舰全闪阵列", "全NVMe", "4U", "4U24", "", "", ctl_txt="双控")
+    # 1-pass 幂等：非旗舰双控但错挂在 T-HYB-ENT 的全闪阵列一步直接归位 T-AFA-H
+    d_hybent_afa = StorageDevice(standard_id="STO-TEST-1PASS", manufacturer="NetApp/NetApp", model="AFF Test", storage_family="混合阵列", template_id="T-HYB-ENT", original_price=600000, max_controllers=2.0)
+    fix_1p = decide_template_fix(d_hybent_afa, "旗舰全闪阵列", "全NVMe", "2U", "2U24", "", "", ctl_txt="双控", rack_u=2.0, cache_gb=128.0)
     assert fix_1p is not None and fix_1p[0] == "T-AFA-H"
+
+
+def test_p0_p1_price_collision_fixes_and_dynamic_factors(ctx):
+    # P0 分类纠偏：AFF A250 / FlashSystem 5200 / FAS-8xxx 连字符归一化
+    assert classify_storage_device("NetApp/NetApp", "AFF A", "AFF A250", "SAN存储", "")[0] == "T-AFA-M"
+    assert classify_storage_device("国际商业机器/IBM", "FlashSystem", "FlashSystem 5200", "SAN存储", "")[0] == "T-AFA-M"
+    assert classify_storage_device("NetApp/NetApp", "FAS", "FAS-8700", "SAN存储", "")[0] == "T-HYB-ENT"
+    assert classify_storage_device("NetApp/NetApp", "FAS", "FAS-8200", "SAN存储", "")[0] == "T-HYB-H"
+
+    # P0 正则纠偏：剥离集群节点数与对比句盘位
+    assert parse_controller_spec("双控（HA对）；集群可扩展2–24节点") == (None, 2)
+    assert parse_max_drives("4U 控制框（同站 C250 会明确写 24 drive slots）", 4.0) is None
+    assert parse_max_drives("扩展柜 2U12/2U25/4U24", 2.0) is None
+
+    # P1 解析器
+    assert parse_cache_gb("1.28 TB（另含 128 GB NVRAM）") == 1310.7
+    assert parse_cache_gb("每控 64 GB") == 128.0
+    assert parse_cache_gb("", model="AFF A250") == 128.0
+    assert parse_media_type("全NVMe") == "NVMe"
+    assert parse_media_type("全闪（AFF；具体NVMe/SAS以概览为准）", model="AFF A250") == "NVMe"
+    assert parse_port_speed_gb("48×32G FC SFP+ 端口", family="SAN交换机") == 32.0
+    assert parse_port_speed_gb("40口 HDR 200Gb/s InfiniBand", family="IB交换机") == 200.0
+    assert parse_tape_specs("最多支持 6 个 LTO-8 驱动器，120 个槽位", "LTO-8") == (6.0, 120.0, "LTO-8")
+
+    # P1 引擎动态驱动：AFF A150(64G SAS) < AFF C250(128G SAS) < AFF A250(128G NVMe)
+    d_a150 = StorageDevice(id=901, standard_id="STO-T-A150", manufacturer="NetApp/NetApp", model="AFF A150", template_id="T-AFA-E", max_drives=24.0, cache_gb=64.0, media_type="SAS")
+    d_c250 = StorageDevice(id=902, standard_id="STO-T-C250", manufacturer="NetApp/NetApp", model="AFF C250", template_id="T-AFA-M", max_drives=24.0, cache_gb=128.0, media_type="SAS")
+    d_a250 = StorageDevice(id=903, standard_id="STO-T-A250", manufacturer="NetApp/NetApp", model="AFF A250", template_id="T-AFA-M", max_drives=24.0, cache_gb=128.0, media_type="NVMe")
+    r_a150 = ctx.compute_device(d_a150)
+    r_c250 = ctx.compute_device(d_c250)
+    r_a250 = ctx.compute_device(d_a250)
+    assert r_a150["standard_price"] < r_c250["standard_price"] < r_a250["standard_price"]
+    assert r_a150["full_price"] < r_c250["full_price"] < r_a250["full_price"]
+
+    # 校验 A150 64GB 缓存封顶为 2 条 32G，A250 切换为 STO-SSD-NVME384
+    a150_cache = next(x for x in r_a150["bom_lines"] if x["pn"] == "STO-CACHE-32G")
+    assert a150_cache["qty"] == 2.0 and a150_cache["full_qty"] == 2.0
+    assert any(x["pn"] == "STO-SSD-NVME384" for x in r_a250["bom_lines"])
+
+    # 磁带库驱动器数与旧代 LTO 切换
+    d_lib = StorageDevice(id=904, standard_id="STO-T-LIB", manufacturer="惠普&慧与/HP&HPE", model="MSL4048", template_id="T-LIB-S", tape_max_drives=4.0, lto_gen="LTO-4")
+    r_lib = ctx.compute_device(d_lib)
+    drv_line = next(x for x in r_lib["bom_lines"] if x["pn"] == "STO-TAPE-OLD")
+    assert drv_line["qty"] == 2.0 and drv_line["full_qty"] == 4.0
+
+
+def test_device_own_bom_overrides_template_and_supports_trial(ctx):
+    # D-067 第二步：型号自有 BOM 优先于模板且不受模板级 max_drives/cache_gb 覆写，仍支持报价试算
+    d = StorageDevice(
+        id=999, standard_id="STO-T-OWNBOM", manufacturer="NetApp/NetApp", model="E2860",
+        template_id="T-HYB-M-CAP", max_drives=60.0, cache_gb=128.0,
+    )
+    # 无自有 BOM 时走模板兜底
+    res_tpl = ctx.compute_device(d)
+    assert res_tpl["bom_source"] == "template"
+
+    # 配置型号自有 BOM（显式 1 框 + 2 控 + 24/60 盘，不含通用缓存条）
+    ctx.device_boms["STO-T-OWNBOM"] = [
+        StorageDeviceBom(standard_id="STO-T-OWNBOM", sort_order=1, pn="STO-FRM-HYB-MC", qty=1, full_qty=1, is_scalable=False, note="DE460C"),
+        StorageDeviceBom(standard_id="STO-T-OWNBOM", sort_order=2, pn="STO-CTL-MOD-HYB-E", qty=2, full_qty=2, is_scalable=True, note="E2800双控"),
+        StorageDeviceBom(standard_id="STO-T-OWNBOM", sort_order=3, pn="STO-HDD-NLSAS8", qty=24, full_qty=60, is_scalable=True, note="显式24/60盘"),
+    ]
+    try:
+        res_own = ctx.compute_device(d)
+        assert res_own["bom_source"] == "device_bom"
+        assert len(res_own["bom_lines"]) == 3
+        assert not any(x["pn"] == "STO-CACHE-32G" for x in res_own["bom_lines"])
+        # 确认未被 max_drives=60 强改为 30 盘，严格尊重自有 BOM 的 24 盘
+        hdd = next(x for x in res_own["bom_lines"] if x["pn"] == "STO-HDD-NLSAS8")
+        assert hdd["qty"] == 24.0 and hdd["full_qty"] == 60.0
+        # 确认报价试算 extra_adjustments 仍生效
+        res_trial = ctx.compute_device(d, extra_adjustments=[{"action": "改数量", "pn": "STO-HDD-NLSAS8", "qty": 48}])
+        assert res_trial["standard_price"] > res_own["standard_price"]
+    finally:
+        ctx.device_boms.pop("STO-T-OWNBOM", None)
+
+
+
+def test_netapp_e_series_tier_templates_are_distinct(ctx):
+    """E2660/E2760/E2860/E5460/E5760 不得再共用同一模板和同一标准/满配价。"""
+    cases = [
+        ("E2600", "E2660", "T-HYB-E-CAP-S2A"),
+        ("E2700", "E2760", "T-HYB-E-CAP-S2B"),
+        ("E2800", "E2860", "T-HYB-E-CAP-S3"),
+        ("E5400", "E5460", "T-HYB-M-CAP-S2"),
+        ("E5700", "E5760", "T-HYB-M-CAP-S3"),
+    ]
+    tids = []
+    stds = []
+    fulls = []
+    for series, model, expected in cases:
+        tid = classify_storage_device("NetApp/NetApp", series, model, "SAN存储", "")[0]
+        assert tid == expected, f"{model} expected {expected}, got {tid}"
+        tids.append(tid)
+        d = StorageDevice(
+            id=910 + len(tids),
+            standard_id=f"STO-T-{model}",
+            manufacturer="NetApp/NetApp",
+            model=model,
+            template_id=tid,
+            max_drives=60.0,
+        )
+        r = ctx.compute_device(d)
+        assert r["standard_price"] is not None and r["full_price"] is not None
+        stds.append(r["standard_price"])
+        fulls.append(r["full_price"])
+    assert len(set(tids)) == 5
+    assert len(set(stds)) == 5
+    assert len(set(fulls)) == 5
+    # 入门三代应递增；中端 SAS-3 高于中端 SAS-2
+    assert stds[0] < stds[1] < stds[2]
+    assert fulls[0] < fulls[1] < fulls[2]
+    assert stds[3] < stds[4]
+    assert fulls[3] < fulls[4]
+
+    # 12 盘与全闪分档，且 EF 不落入混合新模板
+    assert classify_storage_device("NetApp/NetApp", "E2600", "E2612", "SAN存储", "")[0] == "T-HYB-E-S2A"
+    assert classify_storage_device("NetApp/NetApp", "E2700", "E2712", "SAN存储", "")[0] == "T-HYB-E-S2B"
+    assert classify_storage_device("NetApp/NetApp", "E2800", "E2812", "SAN存储", "")[0] == "T-HYB-E-S3"
+    assert classify_storage_device("NetApp/NetApp", "E5600", "E5600", "SAN存储", "")[0] == "T-HYB-M-S2"
+    assert classify_storage_device("NetApp/NetApp", "EF", "EF560", "SAN存储", "")[0] == "T-AFA-M-S2"
+    assert classify_storage_device("NetApp/NetApp", "EF", "EF570", "SAN存储", "")[0] == "T-AFA-M-S3"
+
+    # 无法可靠映射的型号仍走原规则（FAS 不进 E 分档；其它品牌同型号字面不改挂）
+    assert classify_storage_device("NetApp/NetApp", "FAS", "FAS-8700", "SAN存储", "")[0] == "T-HYB-ENT"
+    assert classify_storage_device("戴尔&易安信/DELL&EMC", "E-Series", "E2660", "SAN存储", "")[0] != "T-HYB-E-CAP-S2A"

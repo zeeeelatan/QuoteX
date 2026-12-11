@@ -15,8 +15,26 @@ LICENSE_PARAM_NAMES = ("P_STO_SW_HIGH", "P_STO_SW_ENT", "P_STO_SW_AFA_ENT")
 LICENSE_SECTION = "软件许可"
 
 
+_SCHEMA_VERIFIED = False
+
+
 def ensure_storage_schema() -> None:
-    """补 is_section 列，并把参数名改为可空（分组标题行没有名称）。可重复执行。"""
+    """补 is_section 列，并把参数名改为可空（分组标题行没有名称）。仅在缺失时执行 DDL，避免与活跃事务死锁。"""
+    global _SCHEMA_VERIFIED
+    if _SCHEMA_VERIFIED:
+        return
+    with engine.connect() as conn:
+        row = conn.execute(text(
+            "SELECT is_nullable FROM information_schema.columns "
+            "WHERE table_name = 'storage_pricing_param' AND column_name = 'is_section'"
+        )).first()
+        name_row = conn.execute(text(
+            "SELECT is_nullable FROM information_schema.columns "
+            "WHERE table_name = 'storage_pricing_param' AND column_name = 'name'"
+        )).first()
+        if row is not None and (name_row is None or name_row[0] == "YES"):
+            _SCHEMA_VERIFIED = True
+            return
     with engine.begin() as conn:
         conn.execute(text(
             "ALTER TABLE storage_pricing_param "
@@ -25,6 +43,7 @@ def ensure_storage_schema() -> None:
         conn.execute(text(
             "ALTER TABLE storage_pricing_param ALTER COLUMN name DROP NOT NULL"
         ))
+    _SCHEMA_VERIFIED = True
 
 
 def _has_section_row(db: Session, label: str) -> bool:
@@ -86,6 +105,12 @@ def ensure_storage_defaults(db: Session) -> Dict[str, int]:
         stats["sections_added"] += 1
     if any(stats.values()):
         db.flush()
+
+    # 补齐档位/代数拆分模板（只插入缺失项，不改既有 P_STO_*，不改挂设备）
+    from app.storage_pricing.tier_templates import ensure_tier_templates
+    tier_stats = ensure_tier_templates(db)
+    for key, val in tier_stats.items():
+        stats[f"tier_{key}"] = val
     return stats
 
 

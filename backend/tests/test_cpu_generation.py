@@ -59,3 +59,15 @@ def test_weak_evidence_keeps_same_platform():
     fields = [("芯片组", "Intel C621")]
     assert proposed_generation("CL", fields) == (None, None)
     assert proposed_generation("HSW", fields)[0] == "SKL"
+
+
+def test_sr590_latest_supported_generation_before_compatibility_note():
+    fields = [("Processor", "Up to two Intel Xeon Bronze, Silver, Gold, or Platinum Gen 2 "
+               "processors of up to 150 W TDP. 1st Gen Intel Xeon processors are also supported.")]
+    assert classify(fields)[0] == "CL"
+    assert classify(fields)[2] is True
+    assert proposed_generation("SKL", fields)[0] == "CL"
+
+
+def test_pcie_generation_is_not_cpu_generation():
+    assert classify_text("Intel Xeon Scalable processors with PCIe Gen 4 slots")[0] == "SKL"

@@ -17,6 +17,7 @@ from app.models.device_spec import DeviceSpecField, DeviceSpecProduct
 from app.models.storage_pricing import (
     StorageDevice,
     StorageDeviceAdjustment,
+    StorageDeviceBom,
     StoragePricingBom,
     StoragePricingBrand,
     StoragePricingParam,
@@ -112,6 +113,15 @@ class DeviceUpdate(BaseModel):
     storage_family: Optional[str] = None
     verify_status: Optional[str] = None
     classify_basis: Optional[str] = None
+    rack_units: Optional[float] = None
+    max_drives: Optional[float] = None
+    port_count: Optional[float] = None
+    cache_gb: Optional[float] = None
+    media_type: Optional[str] = None
+    port_speed_gb: Optional[float] = None
+    tape_max_drives: Optional[float] = None
+    tape_max_slots: Optional[float] = None
+    lto_gen: Optional[str] = None
     controller_count: Optional[float] = None
     max_controllers: Optional[float] = None
     controller_basis: Optional[str] = None
@@ -126,6 +136,18 @@ class AdjustmentCreate(BaseModel):
     qty: Optional[float] = None
     reason: str = "人工调价"
     operator: Optional[str] = "admin"
+
+
+class DeviceBomRowIn(BaseModel):
+    pn: str
+    qty: float = 1.0
+    full_qty: Optional[float] = None
+    is_scalable: bool = False
+    note: Optional[str] = None
+
+
+class DeviceBomSaveRequest(BaseModel):
+    rows: List[DeviceBomRowIn]
 
 
 def _snapshot_prices(db: Session) -> Dict[int, int]:
@@ -529,6 +551,7 @@ STORAGE_DEVICE_FACETS = [
     "series",
     "template_id",
     "verify_status",
+    "spec_status",
     "rack_units",
     "max_drives",
     "max_controllers",
@@ -569,7 +592,7 @@ def _parse_device_filters(raw: Optional[str]) -> Dict[str, List[str]]:
     return {
         k: [str(x) for x in v]
         for k, v in data.items()
-        if k in _STORAGE_FACET_COLS and isinstance(v, list) and v
+        if k in STORAGE_DEVICE_FACETS and isinstance(v, list) and v
     }
 
 
@@ -613,6 +636,14 @@ def _apply_storage_device_filters(
         query = query.filter(StorageDevice.is_archived == False)
     for key, vals in filters.items():
         if key == skip:
+            continue
+        if key == "spec_status":
+            clauses = []
+            if "已映射" in vals:
+                clauses.append(StorageDevice.spec_product_id.isnot(None))
+            if "未映射" in vals:
+                clauses.append(StorageDevice.spec_product_id.is_(None))
+            query = query.filter(or_(*clauses) if clauses else StorageDevice.id == -1)
             continue
         col = _STORAGE_FACET_COLS.get(key)
         if col is None:
@@ -701,6 +732,23 @@ def device_facets(
     }
     out: Dict[str, List[Dict[str, Any]]] = {}
     for key in STORAGE_DEVICE_FACETS:
+        if key == "spec_status":
+            base = _apply_storage_device_filters(
+                db.query(StorageDevice),
+                filters=filters,
+                keyword=kw,
+                include_archived=include_archived,
+                skip=key,
+            )
+            mapped = base.filter(StorageDevice.spec_product_id.isnot(None)).count()
+            unmapped = base.filter(StorageDevice.spec_product_id.is_(None)).count()
+            items = []
+            if mapped:
+                items.append({"value": "已映射", "count": mapped})
+            if unmapped:
+                items.append({"value": "未映射", "count": unmapped})
+            out[key] = items
+            continue
         col = _STORAGE_FACET_COLS[key]
         query = _apply_storage_device_filters(
             db.query(col, func.count(StorageDevice.id)),
@@ -850,7 +898,90 @@ def get_device_detail(device_id: int, db: Session = Depends(get_db)):
         }
         for a in ctx.adjustments.get(device.standard_id or "", [])
     ]
+    res["device_bom"] = [
+        {
+            "id": b.id,
+            "pn": b.pn,
+            "qty": b.qty,
+            "full_qty": b.full_qty if b.full_qty is not None else b.qty,
+            "is_scalable": bool(b.is_scalable),
+            "note": b.note or "",
+        }
+        for b in ctx.device_boms.get(device.standard_id or "", [])
+    ]
     return _enrich_device_detail(db, device, res)
+
+
+@router.post("/devices/{device_id}/bom/init-from-template")
+def init_device_bom_from_template(device_id: int, db: Session = Depends(get_db)):
+    """从当前模板（含有效数量）拷贝生成该型号的自有标准/满配 BOM，拷贝后不再受模板改动覆盖。"""
+    device = db.query(StorageDevice).filter(StorageDevice.id == device_id).first()
+    if not device or not device.standard_id:
+        raise HTTPException(status_code=404, detail="存储设备不存在")
+    existing = db.query(StorageDeviceBom).filter(StorageDeviceBom.standard_id == device.standard_id).count()
+    if existing > 0:
+        raise HTTPException(status_code=400, detail="该型号已存在自有 BOM，请直接编辑")
+    ctx = load_storage_context(db)
+    computed = ctx.compute_device(device)
+    lines = computed.get("bom_lines") or []
+    if not lines:
+        raise HTTPException(status_code=400, detail="当前无可用模板 BOM 行可拷贝")
+    for idx, line in enumerate(lines, start=1):
+        db.add(StorageDeviceBom(
+            standard_id=device.standard_id,
+            sort_order=idx,
+            pn=line["pn"],
+            qty=float(line.get("qty") or 0.0),
+            full_qty=float(line.get("full_qty") if line.get("full_qty") is not None else (line.get("qty") or 0.0)),
+            is_scalable=bool(line.get("is_scalable")),
+            note=line.get("sizing_rule") or f"拷贝自模板 {device.template_id or ''}".strip(),
+        ))
+    db.commit()
+    return get_device_detail(device_id, db)
+
+
+@router.put("/devices/{device_id}/bom")
+def save_device_bom(device_id: int, req: DeviceBomSaveRequest, db: Session = Depends(get_db)):
+    """保存该型号的自有标准配置与满配 BOM（D-067 第二步）。"""
+    device = db.query(StorageDevice).filter(StorageDevice.id == device_id).first()
+    if not device or not device.standard_id:
+        raise HTTPException(status_code=404, detail="存储设备不存在")
+    if not req.rows:
+        raise HTTPException(status_code=400, detail="型号自有 BOM 至少需要 1 行部件")
+    valid_pns = {pn for (pn,) in db.query(StoragePricingPart.pn).all()}
+    for r in req.rows:
+        if r.pn not in valid_pns:
+            raise HTTPException(status_code=400, detail=f"部件库不存在 PN: {r.pn}")
+        if r.qty < 0:
+            raise HTTPException(status_code=400, detail=f"部件 {r.pn} 标配数量不能为负")
+        fq = r.full_qty if r.full_qty is not None else r.qty
+        if fq < r.qty:
+            raise HTTPException(status_code=400, detail=f"部件 {r.pn} 满配数量({fq})不能小于标配数量({r.qty})")
+
+    db.query(StorageDeviceBom).filter(StorageDeviceBom.standard_id == device.standard_id).delete()
+    for idx, r in enumerate(req.rows, start=1):
+        db.add(StorageDeviceBom(
+            standard_id=device.standard_id,
+            sort_order=idx,
+            pn=r.pn,
+            qty=float(r.qty),
+            full_qty=float(r.full_qty if r.full_qty is not None else r.qty),
+            is_scalable=bool(r.is_scalable),
+            note=(r.note or "").strip() or None,
+        ))
+    db.commit()
+    return get_device_detail(device_id, db)
+
+
+@router.delete("/devices/{device_id}/bom")
+def clear_device_bom(device_id: int, db: Session = Depends(get_db)):
+    """清空型号自有 BOM，回退到标准配置模板兜底。"""
+    device = db.query(StorageDevice).filter(StorageDevice.id == device_id).first()
+    if not device or not device.standard_id:
+        raise HTTPException(status_code=404, detail="存储设备不存在")
+    db.query(StorageDeviceBom).filter(StorageDeviceBom.standard_id == device.standard_id).delete()
+    db.commit()
+    return get_device_detail(device_id, db)
 
 
 @router.put("/devices/{device_id}")

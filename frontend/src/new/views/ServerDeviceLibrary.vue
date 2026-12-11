@@ -386,12 +386,26 @@
 
           <section class="drawer-section">
             <h4>规格上限</h4>
+            <div class="kv-grid">
+              <div><label>核验产品系列</label><span>{{ display(detail.spec_review?.identity?.series) }}</span></div>
+              <div><label>型号家族机器类型编码</label><span>{{ detail.spec_review?.identity?.machine_types?.join(' / ') || '—' }}</span></div>
+              <div class="full"><label>身份核验口径</label><span>{{ detail.spec_review?.identity?.scope || '待核实系列、型号、机器类型编码与代际' }}</span></div>
+            </div>
             <div class="kv-grid four">
               <div><label>CPU 插槽</label><span>{{ display(detail.cpu_sockets) }}</span></div>
               <div><label>内存槽数</label><span>{{ display(detail.memory_slots) }}</span></div>
               <div><label>最大硬盘位</label><span>{{ display(detail.max_drives) }}</span></div>
               <div><label>CPU 功耗(W)</label><span>{{ display(detail.cpu_tdp) }}</span></div>
               <div v-if="detail.node_slots != null"><label>刀片槽位 / 节点数</label><span>{{ display(detail.node_slots) }}</span></div>
+            </div>
+            <div class="kv-grid">
+              <div class="full"><label>盘位分型核验</label><span>{{ detail.spec_review?.pricing_note || '—（待补尺寸、位置、背板及互斥配置）' }}</span></div>
+              <div v-for="(bay, index) in (detail.spec_review?.drive_options || [])" :key="index" class="full">
+                <label>{{ bay.size }} 英寸 · {{ bay.position }}</label>
+                <span>{{ bay.max_count == null ? '数量待核实' : `最多 ${bay.max_count} 个` }} · {{ bay.backplane }} · {{ bay.status }}</span>
+              </div>
+              <div class="full"><label>核验来源</label><span>{{ detail.spec_review ? `${detail.spec_review.source_grade} · ${detail.spec_review.document_version} · ${detail.spec_review.source}` : '—' }}</span></div>
+              <div class="full"><label>同配置比较待补项</label><span>{{ detail.spec_review?.pending?.join('、') || '—' }}</span></div>
             </div>
           </section>
 

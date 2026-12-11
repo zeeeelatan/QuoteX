@@ -76,6 +76,9 @@ MEM_SLOT_PATTERNS = [
 ]
 
 DRIVE_PATTERNS = [
+    # 明确的整机盘位上限优先于下面逐项列出的前置/后置盘笼数量。
+    re.compile(r"(?:up to|maximum|max\.?)\s+(\d{1,3})\s+(?:SFF\s+|LFF\s+)?"
+               r"(?:hot[- ]swap\s+|simple[- ]swap\s+)?drive bays?\b", re.I),
     re.compile(rf"(\d{{1,3}}|{EN_WORD})\s*(?:x|×|个|块)?\s*(?:\d\.\d|2\.5|3\.5)\s*(?:-|\s)?(?:inch|in\.?|英寸|\"|”|寸)",
                re.I),
     re.compile(r"(\d{1,3})\s*(?:个|块)?\s*(?:热插拔)?\s*(?:硬盘(?:槽位|位|架位|槽)|盘位|drive bays?|bays)", re.I),

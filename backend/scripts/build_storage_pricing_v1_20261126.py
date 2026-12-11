@@ -190,7 +190,7 @@ PARTS = [
 ]
 
 # ---------------------------------------------------------------------------
-# 3. 44 套标准配置模板 + BOM（每条 BOM: (pn, std_qty, full_qty, is_scalable)）
+# 3. 标准配置模板 + BOM（含档位/代数拆分模板）（每条 BOM: (pn, std_qty, full_qty, is_scalable)）
 # ---------------------------------------------------------------------------
 TEMPLATES_DEF = [
     # 1. 混合阵列 (5) — 方案A：控制框/引擎机框 + 可伸缩控制器模块
@@ -356,6 +356,12 @@ TEMPLATES_DEF = [
     ]),
 ]
 
+# 档位/代数拆分模板：追加到原 44 套之后，旧模板保留作兜底。
+from app.storage_pricing.tier_templates import TIER_PARAMS, TIER_PARTS, TIER_TEMPLATES
+PARAMS = list(PARAMS) + list(TIER_PARAMS)
+PARTS = list(PARTS) + list(TIER_PARTS)
+TEMPLATES_DEF = list(TEMPLATES_DEF) + list(TIER_TEMPLATES)
+
 # ---------------------------------------------------------------------------
 # 4. 品牌梯队系数（仅作用于核心底座，收敛于 0.90 ~ 1.20）
 # ---------------------------------------------------------------------------
@@ -515,8 +521,13 @@ def classify_storage_device(mfr: str, series: str, model: str, cat3: str, remark
             return "T-SDS-CLU3", "分布式起步集群(3节点)", False, None
         return "T-SDS-NODE", "分布式存储单节点", False, None
 
-    # 12. 全闪存 vs 混合阵列（严格排除「混合闪存」误判为全闪；统一 3PAR- 连字符；修复 PowerStore 500T / 5600 / 8000 碰撞）
-    mu_norm = mu.replace("3PAR-", "3PAR ")
+    # 12. 全闪存 vs 混合阵列（严格排除「混合闪存」误判为全闪；统一 3PAR-/FAS- 连字符；修复 PowerStore 500T / 5600 / 8000 / AFF A250 / FlashSystem 5200 碰撞）
+    mu_norm = mu.replace("3PAR-", "3PAR ").replace("FAS-", "FAS")
+    from app.storage_pricing.tier_templates import classify_netapp_e_series, classify_reason_prefix
+    _tier_hit = classify_netapp_e_series(mfr, series, model)
+    if _tier_hit:
+        _tid, _reason = _tier_hit
+        return _tid, classify_reason_prefix(_reason), False, None
     is_hybrid_explicit = any(k in txt for k in ["混合闪存", "混闪", "混合阵列", "混合存储"])
     is_afa = (not is_hybrid_explicit) and (
         "全闪" in txt
@@ -544,7 +555,7 @@ def classify_storage_device(mfr: str, series: str, model: str, cat3: str, remark
         "ETERNUS DX8", "DX8700", "DX8900", "UNISTOR CF22", "UNISTOR X18", "AS18000", "HF18000",
     ])
     is_high = any(k in mu_norm for k in [
-        "6800", "6900", "9000", "V7000", "V5030", "V5100", "V5200", "V5300", "FLASHSYSTEM 52", "FLASHSYSTEM 53",
+        "6800", "6900", "9000", "V7000", "V5030", "V5100", "V5200", "V5300", "FLASHSYSTEM 53",
         "UNITY 6", "UNITY XT 6", "UNITY XT 8", "VNX7", "VNX8", "VNX5600", "VNX8000", "SC8000", "SC9000", "SC7020",
         "POWERSTORE 5000", "POWERSTORE 7000", "POWERSTORE 9000",
         "3PAR 8000", "3PAR 84", "3PAR 74", "3PAR 94", "3PAR S94", "NIMBLE HF6", "NIMBLE AF6", "NIMBLE AF8",
@@ -553,10 +564,10 @@ def classify_storage_device(mfr: str, series: str, model: str, cat3: str, remark
         "FAS80", "FAS82", "AFF A400", "AFF A700",
         "VSP G600", "VSP G700", "VSP G800", "VSP G900", "VSP F700", "VSP F900", "DX500", "DX600", "ZFS", "ZS5", "ZS7", "ZS9",
     ])
-    is_entry = (not is_ent) and any(k in mu for k in [
+    is_entry = (not is_ent) and any(k in mu_norm for k in [
         "MSA 1", "MSA 2", "MSA1", "MSA2", "MSA P2000", "P2000 G", "ME40", "ME50", "MD32", "MD34", "MD36", "MD38", "PS4", "SCV2", "SCV3",
         "DE2000", "DS2200", "DS4200", "S2200", "S2600", "2200 V", "2600 V", "V3500", "V3700", "DS3200", "DS3400", "DS3500",
-        "FAS22", "FAS25", "FAS26", "FAS27", "AFF A150", "AFF A200", "AFF A220", "AFF A250", "AFF C190",
+        "FAS22", "FAS25", "FAS26", "FAS27", "AFF A150", "AFF A200", "AFF A220", "AFF C190",
         "DX60", "DX80", "DX90", "DX100", "AS21", "AS22", "AS26", "MS25", "E2700", "E2800", "SURENAS", "入门",
     ])
 

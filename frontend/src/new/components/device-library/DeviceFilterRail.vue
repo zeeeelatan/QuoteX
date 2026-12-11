@@ -54,7 +54,7 @@ const emit = defineEmits<{
 }>()
 
 const openFacets = reactive<Record<string, boolean>>(
-  Object.fromEntries(props.facetDefs.map(f => [f.key, props.defaultOpen.includes(f.key)])),
+  Object.fromEntries((props.facetDefs || []).map(f => [f.key, (props.defaultOpen || []).includes(f.key)])),
 )
 
 function toggleOpen(key: string) {

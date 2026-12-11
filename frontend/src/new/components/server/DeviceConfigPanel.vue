@@ -13,6 +13,7 @@ const props = defineProps<{ deviceId: number }>()
 const emit = defineEmits<{ (e: 'changed'): void }>()
 
 interface DeviceConfig {
+  configuration_note?: string
   config_type_id: string | null
   brand_coefficient: number | null
   adjust_price: number
@@ -116,9 +117,10 @@ const lineState = (l: ConfigLine) => (l.change ? `chg-${l.change}` : '')
         </div>
       </div>
 
+      <p v-if="config.configuration_note" class="muted small">{{ config.configuration_note }}</p>
       <table class="line-table">
         <thead>
-          <tr><th>部件</th><th>规则</th><th class="num">标准</th><th class="num">型号</th><th class="num">单价</th><th class="num">小计</th></tr>
+          <tr><th>部件</th><th>规则</th><th class="num">标准</th><th class="num">型号</th><th class="num">满配</th><th class="num">单价</th><th class="num">小计</th></tr>
         </thead>
         <tbody>
           <tr v-for="l in lines" :key="l.kind + l.pn" :class="lineState(l)">
@@ -135,6 +137,7 @@ const lineState = (l: ConfigLine) => (l.change ? `chg-${l.change}` : '')
             <td class="rule">{{ l.rule || '—' }}</td>
             <td class="num">{{ fmtQty(l.std_qty) }}</td>
             <td class="num strong">{{ fmtQty(l.qty) }}</td>
+            <td class="num">{{ fmtQty(l.full_qty) }}</td>
             <td class="num">{{ fmtMoney(l.unit_price) }}</td>
             <td class="num">{{ fmtMoney(l.subtotal) }}</td>
           </tr>

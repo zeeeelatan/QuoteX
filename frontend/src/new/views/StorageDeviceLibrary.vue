@@ -214,12 +214,14 @@
             <p v-if="detail.formula_error" class="warn-line">{{ detail.formula_error }}</p>
           </section>
 
-          <section v-if="detail.template_id && detail.standard_id" class="drawer-section">
+          <section v-if="(detail.template_id || detail.bom_source === 'device_bom') && detail.standard_id" class="drawer-section">
             <h4>型号配置</h4>
             <StorageConfigPanel
               :device-id="detail.id"
               :api-base="API_URL"
               :template-id="detail.template_id"
+              :bom-source="detail.bom_source"
+              :device-bom="detail.device_bom || []"
               :brand-coef="detail.brand_coef"
               :controller-max="detail.max_controllers"
               :standard-price="detail.standard_price"
@@ -248,7 +250,14 @@
               <div><label>官方标配控制器</label><span>{{ display(detail.controller_count) }}</span></div>
               <div><label>最大控制器数</label><span>{{ display(detail.max_controllers) }}</span></div>
               <div><label>最大盘位数</label><span>{{ display(detail.max_drives) }}</span></div>
+              <div><label>缓存上限(GB)</label><span>{{ detail.cache_gb != null ? `${detail.cache_gb} GB` : '—' }}</span></div>
+              <div><label>介质协议</label><span>{{ display(detail.media_type) }}</span></div>
               <div><label>端口数上限</label><span>{{ display(detail.port_count) }}</span></div>
+              <div><label>端口速率(Gbps)</label><span>{{ detail.port_speed_gb != null ? `${detail.port_speed_gb}G` : '—' }}</span></div>
+              <div v-if="detail.tape_max_drives != null || detail.tape_max_slots != null || detail.lto_gen">
+                <label>带库驱动器/槽位/LTO</label>
+                <span>{{ [detail.tape_max_drives != null ? `${detail.tape_max_drives}驱` : null, detail.tape_max_slots != null ? `${detail.tape_max_slots}槽` : null, detail.lto_gen].filter(Boolean).join(' / ') || '—' }}</span>
+              </div>
             </div>
             <p v-if="detail.controller_basis" class="ctl-basis">官方控制器规格：{{ detail.controller_basis }}</p>
             <div v-if="specLimitFields.length" class="kv-grid" style="margin-top: 0.85rem;">
@@ -330,6 +339,7 @@ const facetDefs = [
   { key: 'series', label: '设备系列' },
   { key: 'template_id', label: '标准模板' },
   { key: 'verify_status', label: '核实状态' },
+  { key: 'spec_status', label: '规格映射' },
   { key: 'rack_units', label: '机架高度' },
   { key: 'max_drives', label: '盘位规模' },
   { key: 'max_controllers', label: '最大控制器' },

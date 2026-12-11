@@ -32,6 +32,15 @@ def test_english_number_words():
     assert (f.memory_slots, f.max_drives) == (18, 16)
 
 
+def test_sr590_explicit_bay_limit_over_individual_drive_cages():
+    f = extract([("Drive bays", 'Up to 16 SFF hot-swap drive bays: '
+                  '8x 2.5" SAS/SATA + 8x 2.5" SAS/SATA. '
+                  'Up to 14 LFF hot-swap drive bays: '
+                  '12x 3.5" SAS/SATA (front) + 2x 3.5" SAS/SATA (rear)')])
+    assert f.max_drives == 16
+    assert "16 SFF" in f.evidence["最大盘位"]
+
+
 def test_logical_drives_and_bladesystem_ignored():
     f = extract([("Form factor", "Rack (2U) – supported in HP BladeSystem enclosures"),
                  ("RAID", "Up to 64 logical drives")])

@@ -24,6 +24,7 @@ from app.pricing_formula import (
 from app.models.storage_pricing import (
     StorageDevice,
     StorageDeviceAdjustment,
+    StorageDeviceBom,
     StoragePricingBom,
     StoragePricingBrand,
     StoragePricingParam,
@@ -56,7 +57,12 @@ CTL_PER_ENGINE = 2
 # 不按单框本机盘位数覆盖，避免 2U24 机头被腰斩。
 SINGLE_BOX_DRIVE_TEMPLATES = {
     "T-HYB-E", "T-HYB-M", "T-HYB-M-CAP",
+    "T-HYB-E-S2A", "T-HYB-E-S2B", "T-HYB-E-S3",
+    "T-HYB-E-CAP-S2A", "T-HYB-E-CAP-S2B", "T-HYB-E-CAP-S3",
+    "T-HYB-M-S2", "T-HYB-M-S3",
+    "T-HYB-M-CAP-S2", "T-HYB-M-CAP-S3",
     "T-AFA-E", "T-AFA-M",
+    "T-AFA-M-S2", "T-AFA-M-S3",
     "T-JBOD-12", "T-JBOD-24", "T-JBOD-4U24", "T-JBOD-60", "T-JBOD-ENT",
     "T-NAS-DT2", "T-NAS-DT4", "T-NAS-DT8", "T-NAS-RACK", "T-NVR-STO",
     "T-SDS-NODE",
@@ -87,6 +93,7 @@ class StoragePricingContext:
     boms: Dict[str, List[StoragePricingBom]] = field(default_factory=dict)
     brands: Dict[str, StoragePricingBrand] = field(default_factory=dict)
     adjustments: Dict[str, List[StorageDeviceAdjustment]] = field(default_factory=dict)
+    device_boms: Dict[str, List[StorageDeviceBom]] = field(default_factory=dict)
     symbols: SymbolTable = field(default_factory=SymbolTable)
 
     def refresh_formulas(self) -> "StoragePricingContext":
@@ -313,70 +320,138 @@ class StoragePricingContext:
         device: StorageDevice,
         extra_adjustments: Optional[List[Dict[str, Any]]] = None,
     ) -> Dict[str, Any]:
-        """计算单台存储设备的三价与 BOM 明细，支持附加试算调整。"""
-        if device.is_archived or not device.template_id or device.template_id not in self.templates:
+        """计算单台存储设备的三价与 BOM 明细，支持型号自有 BOM（D-067）与附加试算调整。"""
+        own_boms = self.device_boms.get(device.standard_id or "") or []
+        if device.is_archived or ((not own_boms) and (not device.template_id or device.template_id not in self.templates)):
             reason = "已归档" if device.is_archived else "未归模板"
             return self._unpriced_device(device, reason)
 
-        tpl = self.templates[device.template_id]
+        tpl = self.templates.get(device.template_id) if device.template_id else None
         coef = self.get_brand_coef(device.manufacturer)
+        bom_source = "device_bom" if own_boms else "template"
 
-        # Build mutable BOM list from template
+        # Build mutable BOM list: 若型号已建自有 BOM，直接以型号自有标准/满配 BOM 为准，不再被模板或自动规则覆盖
         working: List[Dict[str, Any]] = []
-        for b in self.boms.get(device.template_id, []):
-            pcls = self._part_class(b.pn)
-            working.append({
-                "pn": b.pn,
-                "qty": float(b.qty or 0.0),
-                "full_qty": float(b.full_qty if b.full_qty is not None else (b.qty or 0.0)),
-                "is_scalable": bool(b.is_scalable),
-                "sizing_rule": "每2控配1框" if pcls == ENG_FRAME_CLASS else None,
-            })
+        if own_boms:
+            for b in own_boms:
+                pcls = self._part_class(b.pn)
+                working.append({
+                    "pn": b.pn,
+                    "qty": float(b.qty or 0.0),
+                    "full_qty": float(b.full_qty if b.full_qty is not None else (b.qty or 0.0)),
+                    "is_scalable": bool(b.is_scalable),
+                    "sizing_rule": b.note or ("每2控配1框" if pcls == ENG_FRAME_CLASS else "型号自有BOM"),
+                })
+        else:
+            for b in self.boms.get(device.template_id, []):
+                pcls = self._part_class(b.pn)
+                working.append({
+                    "pn": b.pn,
+                    "qty": float(b.qty or 0.0),
+                    "full_qty": float(b.full_qty if b.full_qty is not None else (b.qty or 0.0)),
+                    "is_scalable": bool(b.is_scalable),
+                    "sizing_rule": "每2控配1框" if pcls == ENG_FRAME_CLASS else None,
+                })
 
-        # 型号级硬件上限驱动 1：单框盘位数 max_drives -> 动态计算半配(标配)与满配盘数
-        max_drv = getattr(device, "max_drives", None)
-        if (
-            device.template_id in SINGLE_BOX_DRIVE_TEMPLATES
-            and max_drv is not None
-            and 2 <= max_drv <= MAX_SINGLE_BOX_DRIVES
-        ):
-            drv_cap = int(round(max_drv))
-            is_full_default = device.template_id in FULL_BY_DEFAULT_DRIVE_TEMPLATES
-            drv_std = drv_cap if is_full_default else int(math.ceil(drv_cap / 2))
-            for item in working:
-                if self._part_class(item["pn"]) == "硬盘" and item["is_scalable"]:
-                    item["qty"] = float(drv_std)
-                    item["full_qty"] = float(drv_cap)
-                    item["sizing_rule"] = f"本机{drv_cap}盘满配" if is_full_default else f"本机{drv_cap}盘半配"
-                    break  # 仅作用于主数据盘（如 T-SDS-NODE 不覆盖 SSD 缓存盘）
-
-        # 型号级硬件上限驱动 2：SAN 交换机核实端口数 port_count -> 动态驱动满配光模块数（按模板档位下限保护）
-        port_cnt = getattr(device, "port_count", None)
-        if port_cnt is not None and device.template_id in FC_PORT_BOUNDS:
-            p_cap = int(round(port_cnt))
-            lo, hi = FC_PORT_BOUNDS[device.template_id]
-            if lo <= p_cap <= hi:
+        # 仅在「沿用模板兜底」模式下启用型号级硬件上限自动推算；已建「型号自有 BOM」时以显式 BOM 为准
+        if not own_boms:
+            # 型号级硬件上限驱动 1：单框盘位数 max_drives -> 动态计算半配(标配)与满配盘数
+            max_drv = getattr(device, "max_drives", None)
+            if (
+                device.template_id in SINGLE_BOX_DRIVE_TEMPLATES
+                and max_drv is not None
+                and 2 <= max_drv <= MAX_SINGLE_BOX_DRIVES
+            ):
+                drv_cap = int(round(max_drv))
+                is_full_default = device.template_id in FULL_BY_DEFAULT_DRIVE_TEMPLATES
+                drv_std = drv_cap if is_full_default else int(math.ceil(drv_cap / 2))
                 for item in working:
-                    if item["pn"] == "STO-SFP-FC":
-                        item["full_qty"] = float(p_cap)
-                        item["sizing_rule"] = f"本机{p_cap}口满配"
+                    if self._part_class(item["pn"]) == "硬盘" and item["is_scalable"]:
+                        item["qty"] = float(drv_std)
+                        item["full_qty"] = float(drv_cap)
+                        item["sizing_rule"] = f"本机{drv_cap}盘满配" if is_full_default else f"本机{drv_cap}盘半配"
+                        break  # 仅作用于主数据盘（如 T-SDS-NODE 不覆盖 SSD 缓存盘）
+            elif (
+                device.template_id in ("T-AFA-H", "T-HYB-H")
+                and max_drv is not None
+                and 48 < max_drv <= MAX_SINGLE_BOX_DRIVES
+            ):
+                # 高密高端控制框若本机盘位超过模板满配48盘，允许向上扩展满配上限（不向下腰斩2U24机头）
+                drv_cap = int(round(max_drv))
+                for item in working:
+                    if self._part_class(item["pn"]) == "硬盘" and item["is_scalable"]:
+                        item["full_qty"] = float(drv_cap)
+                        item["sizing_rule"] = f"本机{drv_cap}盘高密满配"
                         break
 
-        # 方案A：型号级控制器数覆盖（官方规格核实的单控型号等），引擎机框随之联动
-        ctl_override = getattr(device, "controller_count", None)
-        if ctl_override is not None:
-            for item in working:
-                if self._part_class(item["pn"]) == CTL_MODULE_CLASS:
-                    item["qty"] = float(ctl_override)
-                    item["full_qty"] = float(max(item["full_qty"], ctl_override))
-                    item["sizing_rule"] = f"官方{int(round(ctl_override))}控"
-            # 单控/少控型号：满配不超过官方最大控制器数
-            max_ctl = getattr(device, "max_controllers", None)
-            if max_ctl:
+            # 型号级硬件上限驱动 2：SAN 交换机核实端口数 port_count -> 动态驱动满配光模块数（按模板档位下限保护）
+            port_cnt = getattr(device, "port_count", None)
+            if port_cnt is not None and device.template_id in FC_PORT_BOUNDS:
+                p_cap = int(round(port_cnt))
+                lo, hi = FC_PORT_BOUNDS[device.template_id]
+                if lo <= p_cap <= hi:
+                    for item in working:
+                        if item["pn"] == "STO-SFP-FC":
+                            item["full_qty"] = float(p_cap)
+                            item["sizing_rule"] = f"本机{p_cap}口满配"
+                            break
+
+            # 型号级硬件上限驱动 3（P1）：核实缓存容量 cache_gb -> 动态驱动 STO-CACHE-32G 并按物理上限封顶
+            cache_gb = getattr(device, "cache_gb", None)
+            if cache_gb is not None and 8.0 <= cache_gb <= 32768.0:
+                cap_dimms = max(1, min(256, int(round(cache_gb / 32.0))))
+                # ≤128GB（4条32G）多为固定内存入门/中入门机型，按实配上限计；>128GB 按半配标配 / 上限满配
+                std_dimms = cap_dimms if cap_dimms <= 4 else max(2, int(math.ceil(cap_dimms / 2)))
+                cache_label = f"{int(round(cache_gb))}GB" if cache_gb < 1024 else f"{round(cache_gb / 1024.0, 2):g}TB"
+                for item in working:
+                    if item["pn"] == "STO-CACHE-32G":
+                        item["qty"] = float(std_dimms)
+                        item["full_qty"] = float(cap_dimms)
+                        item["sizing_rule"] = f"核实{cache_label}缓存上限" if cap_dimms <= 4 else f"核实{cache_label}缓存半配"
+                        break
+
+            # 型号级硬件上限驱动 4（P1）：介质协议 media_type='NVMe' -> 自动将 SAS SSD 切换为 NVMe SSD
+            media_type = getattr(device, "media_type", None)
+            if media_type == "NVMe" and "STO-SSD-NVME384" in self.parts:
+                for item in working:
+                    if item["pn"] == "STO-SSD-SAS384":
+                        item["pn"] = "STO-SSD-NVME384"
+                        prev_rule = item.get("sizing_rule")
+                        item["sizing_rule"] = f"{prev_rule} · 全NVMe介质" if prev_rule else "全NVMe介质"
+
+            # 型号级硬件上限驱动 5（P1）：磁带库最大驱动器数 tape_max_drives 与旧代 LTO 切换
+            tape_drv = getattr(device, "tape_max_drives", None)
+            lto_gen = getattr(device, "lto_gen", None)
+            if device.template_id in ("T-LIB-S", "T-LIB-M", "T-LIB-L"):
+                for item in working:
+                    if item["pn"] == "STO-LTO-DRV":
+                        if lto_gen in ("LTO-2", "LTO-3", "LTO-4") and "STO-TAPE-OLD" in self.parts:
+                            item["pn"] = "STO-TAPE-OLD"
+                            item["sizing_rule"] = f"{lto_gen}旧代驱动器"
+                        if tape_drv is not None and 1 <= tape_drv <= 64:
+                            d_full = int(round(tape_drv))
+                            d_std = max(1, int(math.ceil(d_full / 2)))
+                            item["qty"] = float(d_std)
+                            item["full_qty"] = float(d_full)
+                            prev_rule = item.get("sizing_rule")
+                            item["sizing_rule"] = f"{prev_rule} · 本机{d_full}驱半配" if prev_rule else f"本机{d_full}驱半配"
+                        break
+
+            # 方案A：型号级控制器数覆盖（官方规格核实的单控型号等），引擎机框随之联动
+            ctl_override = getattr(device, "controller_count", None)
+            if ctl_override is not None:
                 for item in working:
                     if self._part_class(item["pn"]) == CTL_MODULE_CLASS:
-                        item["full_qty"] = float(max(item["qty"], min(item["full_qty"], max_ctl)))
-            self._sync_engine_frames(working, set())
+                        item["qty"] = float(ctl_override)
+                        item["full_qty"] = float(max(item["full_qty"], ctl_override))
+                        item["sizing_rule"] = f"官方{int(round(ctl_override))}控"
+                # 单控/少控型号：满配不超过官方最大控制器数
+                max_ctl = getattr(device, "max_controllers", None)
+                if max_ctl:
+                    for item in working:
+                        if self._part_class(item["pn"]) == CTL_MODULE_CLASS:
+                            item["full_qty"] = float(max(item["qty"], min(item["full_qty"], max_ctl)))
+                self._sync_engine_frames(working, set())
 
         for item in working:
             item.setdefault("std_qty", item["qty"])
@@ -493,10 +568,11 @@ class StoragePricingContext:
             "series": device.series,
             "model": device.model,
             "category_3": device.category_3,
-            "storage_family": device.storage_family or tpl.family,
+            "storage_family": device.storage_family or (tpl.family if tpl else None),
             "template_id": device.template_id,
-            "template_name": tpl.name,
-            "standard_config": tpl.standard_config,
+            "template_name": tpl.name if tpl else None,
+            "standard_config": (tpl.standard_config if tpl else None),
+            "bom_source": bom_source,
             "brand_coef": coef,
             "original_price": orig,
             "standard_price": std_price,
@@ -516,6 +592,12 @@ class StoragePricingContext:
             "rack_units": getattr(device, "rack_units", None),
             "max_drives": getattr(device, "max_drives", None),
             "port_count": getattr(device, "port_count", None),
+            "cache_gb": getattr(device, "cache_gb", None),
+            "media_type": getattr(device, "media_type", None),
+            "port_speed_gb": getattr(device, "port_speed_gb", None),
+            "tape_max_drives": getattr(device, "tape_max_drives", None),
+            "tape_max_slots": getattr(device, "tape_max_slots", None),
+            "lto_gen": getattr(device, "lto_gen", None),
             "is_archived": False,
             "archive_reason": None,
             "classify_basis": device.classify_basis,
@@ -557,5 +639,11 @@ def load_storage_context(db: Session) -> StoragePricingContext:
 
     for adj in db.query(StorageDeviceAdjustment).order_by(StorageDeviceAdjustment.id).all():
         ctx.adjustments.setdefault(adj.standard_id, []).append(adj)
+
+    try:
+        for dbom in db.query(StorageDeviceBom).order_by(StorageDeviceBom.standard_id, StorageDeviceBom.sort_order, StorageDeviceBom.id).all():
+            ctx.device_boms.setdefault(dbom.standard_id, []).append(dbom)
+    except Exception:
+        pass
 
     return ctx.refresh_formulas()

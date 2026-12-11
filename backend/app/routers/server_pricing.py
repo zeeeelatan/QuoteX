@@ -28,6 +28,7 @@ from app.server_pricing.engine import (
 )
 from app.server_pricing.exporter import export_workbook
 from app.server_pricing.importer import TIERS, import_workbook, map_specs, normalize_existing
+from app.server_pricing.first_pass_review import read_profile
 
 router = APIRouter(prefix="/server-pricing", tags=["服务器定价模型"])
 
@@ -544,9 +545,11 @@ def device_detail(device_id: int, db: Session = Depends(get_db)):
             "bom": [{**_columns(b, BOM_FIELDS), **ctx.bom_line(b)} for b in ctx._bom_by_tpl.get(tpl.template_id, [])],
         }
     row["spec"] = None
+    row["spec_review"] = None
     if d.spec_product_id:
         s = db.get(DeviceSpecProduct, d.spec_product_id)
         if s is not None:
+            row["spec_review"] = read_profile(s.fields)
             row["spec"] = {"id": s.id, "product_code": s.product_code, "manufacturer": s.manufacturer,
                            "series": s.series, "model": s.model, "collection_result": s.collection_result,
                            "field_count": s.field_count, "page_url": s.page_url}

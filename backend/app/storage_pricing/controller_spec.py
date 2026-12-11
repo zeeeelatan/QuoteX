@@ -46,8 +46,14 @@ def parse_controller_spec(text: Optional[str]) -> Tuple[Optional[int], Optional[
     if single_only:
         return 1, 1
 
-    # 剥离「按2控递增」等增量步长描述，避免误把步长当作最大控制器数
+    # 剥离「按2控递增」步长及「集群可扩展2–24节点 / NAS可1–24节点」等集群规模描述，避免误作单机最大控制器数
     t_clean = re.sub(r"按\s*\d{1,2}\s*控\s*递增", " ", t)
+    t_clean = re.sub(
+        r"(?:集群(?:可扩展|最多|最大|支持)?|scale-?out|cluster|NAS\s*可|SAN\s*可)[^，,。；;）)]*?\d{1,2}\s*(?:[–\-~～至]\s*\d{1,2})?\s*(?:个)?\s*(?:节点|nodes?)",
+        " ",
+        t_clean,
+        flags=re.IGNORECASE,
+    )
 
     # 2. 显式「最大/最多/最高 N 控」（含「最高12（3对DKC）」等写法）
     m = re.search(r"(?:最大|最多|最高)\s*(?:支持|可扩展到?)?\s*(\d{1,2})\s*(?:个)?\s*(?:控|控制器|节点|[（(]\s*\d+\s*对\s*(?:DKC|控制器|节点))", t_clean)
@@ -67,8 +73,8 @@ def parse_controller_spec(text: Optional[str]) -> Tuple[Optional[int], Optional[
     if ctl_vals:
         return None, _valid(max(ctl_vals))
 
-    # 5. 纯区间「2-24」「2~8」「2 -16个」
-    m = re.search(r"(?<![\d.])(\d{1,2})\s*[–\-~～]\s*(\d{1,2})(?![\d.])", t)
+    # 5. 纯区间「2-24」「2~8」「2 -16个」（使用剥离集群节点后的 t_clean）
+    m = re.search(r"(?<![\d.])(\d{1,2})\s*[–\-~～]\s*(\d{1,2})(?![\d.])", t_clean)
     if m and int(m.group(1)) <= int(m.group(2)):
         return None, _valid(int(m.group(2)))
 

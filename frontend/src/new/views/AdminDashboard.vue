@@ -296,6 +296,98 @@
                 <span v-show="!sidebarCollapsed" class="nav-text">{{ item.title }}</span>
               </a>
             </template>
+
+            <button
+              v-show="!sidebarCollapsed"
+              type="button"
+              class="nav-subgroup-title"
+              @click="facilityPricingGroupOpen = !facilityPricingGroupOpen"
+            >
+              <span>动环定价模型</span>
+              <span class="material-symbols-outlined nav-caret" :class="{ open: facilityPricingGroupOpen }">expand_more</span>
+            </button>
+            <template v-if="facilityPricingGroupOpen || sidebarCollapsed">
+              <a
+                v-for="item in facilityPricingNav"
+                :key="item.module"
+                href="#"
+                class="nav-item nav-child"
+                :class="{ active: activeModule === item.module }"
+                @click.prevent="switchModule(item.module)"
+              >
+                <span class="material-symbols-outlined">{{ item.icon }}</span>
+                <span v-show="!sidebarCollapsed" class="nav-text">{{ item.title }}</span>
+              </a>
+            </template>
+
+            <button
+              v-show="!sidebarCollapsed"
+              type="button"
+              class="nav-subgroup-title"
+              @click="securityPricingGroupOpen = !securityPricingGroupOpen"
+            >
+              <span>安全定价模型</span>
+              <span class="material-symbols-outlined nav-caret" :class="{ open: securityPricingGroupOpen }">expand_more</span>
+            </button>
+            <template v-if="securityPricingGroupOpen || sidebarCollapsed">
+              <a
+                v-for="item in securityPricingNav"
+                :key="item.module"
+                href="#"
+                class="nav-item nav-child"
+                :class="{ active: activeModule === item.module }"
+                @click.prevent="switchModule(item.module)"
+              >
+                <span class="material-symbols-outlined">{{ item.icon }}</span>
+                <span v-show="!sidebarCollapsed" class="nav-text">{{ item.title }}</span>
+              </a>
+            </template>
+
+            <button
+              v-show="!sidebarCollapsed"
+              type="button"
+              class="nav-subgroup-title"
+              @click="networkPricingGroupOpen = !networkPricingGroupOpen"
+            >
+              <span>网络定价模型</span>
+              <span class="material-symbols-outlined nav-caret" :class="{ open: networkPricingGroupOpen }">expand_more</span>
+            </button>
+            <template v-if="networkPricingGroupOpen || sidebarCollapsed">
+              <a
+                v-for="item in networkPricingNav"
+                :key="item.module"
+                href="#"
+                class="nav-item nav-child"
+                :class="{ active: activeModule === item.module }"
+                @click.prevent="switchModule(item.module)"
+              >
+                <span class="material-symbols-outlined">{{ item.icon }}</span>
+                <span v-show="!sidebarCollapsed" class="nav-text">{{ item.title }}</span>
+              </a>
+            </template>
+
+            <button
+              v-show="!sidebarCollapsed"
+              type="button"
+              class="nav-subgroup-title"
+              @click="softwarePricingGroupOpen = !softwarePricingGroupOpen"
+            >
+              <span>软件定价模型</span>
+              <span class="material-symbols-outlined nav-caret" :class="{ open: softwarePricingGroupOpen }">expand_more</span>
+            </button>
+            <template v-if="softwarePricingGroupOpen || sidebarCollapsed">
+              <a
+                v-for="item in softwarePricingNav"
+                :key="item.module"
+                href="#"
+                class="nav-item nav-child"
+                :class="{ active: activeModule === item.module }"
+                @click.prevent="switchModule(item.module)"
+              >
+                <span class="material-symbols-outlined">{{ item.icon }}</span>
+                <span v-show="!sidebarCollapsed" class="nav-text">{{ item.title }}</span>
+              </a>
+            </template>
           </div>
         </div>
 
@@ -477,6 +569,26 @@
           <OtherPricingSheet :key="activeModule" :sheet-key="activeModule.slice(4)" />
         </div>
 
+        <!-- 动环定价模型 -->
+        <div v-else-if="activeModule.startsWith('fac-')" class="module-content full-height">
+          <FacilityPricingSheet :key="activeModule" :sheet-key="activeModule.slice(4)" />
+        </div>
+
+        <!-- 安全定价模型 -->
+        <div v-else-if="activeModule.startsWith('sec-')" class="module-content full-height">
+          <SecurityPricingSheet :key="activeModule" :sheet-key="activeModule.slice(4)" />
+        </div>
+
+        <!-- 网络定价模型 -->
+        <div v-else-if="activeModule.startsWith('net-')" class="module-content full-height">
+          <NetworkPricingSheet :key="activeModule" :sheet-key="activeModule.slice(4)" />
+        </div>
+
+        <!-- 软件定价模型 -->
+        <div v-else-if="activeModule.startsWith('sw-')" class="module-content full-height">
+          <SoftwarePricingSheet :key="activeModule" :sheet-key="activeModule.slice(3)" />
+        </div>
+
         <!-- 系统模块 -->
         <!-- 系统设置 -->
         <div v-show="activeModule === 'settings'" class="module-content">
@@ -529,7 +641,67 @@ import ServerPricingSheet from '../components/admin/ServerPricingSheet.vue'
 import ServerConfigTypes from '../components/admin/ServerConfigTypes.vue'
 import StoragePricingSheet from '../components/admin/StoragePricingSheet.vue'
 import OtherPricingSheet from '../components/admin/OtherPricingSheet.vue'
+import FacilityPricingSheet from '../components/admin/FacilityPricingSheet.vue'
+import SecurityPricingSheet from '../components/admin/SecurityPricingSheet.vue'
+import NetworkPricingSheet from '../components/admin/NetworkPricingSheet.vue'
+import SoftwarePricingSheet from '../components/admin/SoftwarePricingSheet.vue'
 import { SERVER_PRICING_SHEETS } from '../components/admin/serverPricingSheets'
+
+const SOFTWARE_PRICING_META: Array<{ key: string; title: string; icon: string; desc: string }> = [
+  { key: 'params', title: '推算规则', icon: 'functions', desc: '软件定价七级逻辑阶梯参数（62项底座、授权扩展包与开源支持基数），修改后实时联动全库 925 条软件台账' },
+  { key: 'parts', title: '授权组件库', icon: 'extension', desc: '57 个标准软件组件与授权包 PN；仅商业基础底座乘厂商梯队系数，扩容单元与开源支持包恒为 1.0' },
+  { key: 'templates', title: '标准配置模板', icon: 'dashboard_customize', desc: '7 大软件报价族 × 39 套标准配置模板（严格单调递增，零价格倒挂）' },
+  { key: 'boms', title: '标准配置BOM', icon: 'list_alt', desc: '各软件模板标准起配数量 vs 企业集群规模参考数量清单，支持实际核数/容量/网元试算' },
+  { key: 'brands', title: '厂商系数', icon: 'workspace_premium', desc: '69 家软件厂商商业/开源梯队系数（含原表拼写笔误与并购更名治理标注）' },
+  { key: 'devices', title: '软件产品库', icon: 'terminal', desc: '925 条软件台账全量映射（827 条独立计价软件 + 98 条随硬件附带/跨类一体机）' },
+]
+const softwarePricingNav = SOFTWARE_PRICING_META.map(x => ({
+  module: `sw-${x.key}`,
+  title: x.title,
+  icon: x.icon,
+}))
+
+const NETWORK_PRICING_META: Array<{ key: string; title: string; icon: string; desc: string }> = [
+  { key: 'params', title: '推算规则', icon: 'functions', desc: '网络设备通用线卡/光模块/AP许可与核心主机/机箱底座基准单价，修改后实时联动部件、模板及 14,059 台设备参考价' },
+  { key: 'parts', title: '部件库', icon: 'memory', desc: '网络部件 PN 单价库；底座类乘品牌系数，业务板卡/光模块/冗余电源/PoE升级/AP许可/负载均衡软件恒为 1.0' },
+  { key: 'templates', title: '标准配置模板', icon: 'dashboard_customize', desc: '5 大报价族 × 24 套标准配置模板（以太网交换机 / 路由器 / 无线网络设备 / 负载均衡 / 程控与光传输及其他）' },
+  { key: 'boms', title: '标准配置BOM', icon: 'list_alt', desc: '各模板细化部件清单（半配 vs 满配），支持按框式槽位数 / AC最大管理AP数 / 双冗余电源动态驱动' },
+  { key: 'brands', title: '品牌系数', icon: 'workspace_premium', desc: '厂商梯队系数（0.88~1.25），仅作用于核心网络主机/框式机箱底座，不乘通用扩展件' },
+  { key: 'devices', title: '网络设备库', icon: 'lan', desc: '14,059 台网络设备三价分离视图（原价 / 标配参考价 / 满配参考价）' },
+]
+const networkPricingNav = NETWORK_PRICING_META.map(x => ({
+  module: `net-${x.key}`,
+  title: x.title,
+  icon: x.icon,
+}))
+
+const SECURITY_PRICING_META: Array<{ key: string; title: string; icon: string; desc: string }> = [
+  { key: 'params', title: '推算规则', icon: 'functions', desc: '安全设备通用模块/板卡/许可与核心底座基准单价，修改后实时联动部件、模板及 6,930 台设备参考价' },
+  { key: 'parts', title: '部件库', icon: 'memory', desc: '安全部件 PN 单价库；底座类乘品牌系数，业务板卡/接口卡/特征库许可/冗余电源/审计盘恒为 1.0' },
+  { key: 'templates', title: '标准配置模板', icon: 'dashboard_customize', desc: '5 大报价族 × 22 套标准配置模板（防火墙与UTM / IPS与抗DDoS / 安全审计与堡垒机 / VPN与网闸 / WAF与态势感知）' },
+  { key: 'boms', title: '标准配置BOM', icon: 'list_alt', desc: '各模板细化部件清单（半配 vs 满配），支持按框式槽位数 / 吞吐量Gbps / 审计存储TB / 冗余电源动态驱动' },
+  { key: 'brands', title: '品牌系数', icon: 'workspace_premium', desc: '厂商梯队系数（0.92~1.25），仅作用于核心安全主机/机箱底座，不乘通用扩展件' },
+  { key: 'devices', title: '安全设备库', icon: 'shield', desc: '6,930 台安全设备三价分离视图（原价 / 标配参考价 / 满配参考价）' },
+]
+const securityPricingNav = SECURITY_PRICING_META.map(x => ({
+  module: `sec-${x.key}`,
+  title: x.title,
+  icon: x.icon,
+}))
+
+const FACILITY_PRICING_META: Array<{ key: string; title: string; icon: string; desc: string }> = [
+  { key: 'params', title: '推算规则', icon: 'functions', desc: '动环设备通用模块与核心底座基准单价，修改后实时联动部件、模板及 5,586 台设备参考价' },
+  { key: 'parts', title: '部件库', icon: 'memory', desc: '动环部件 PN 单价库；底座类乘品牌系数，功率模块/制冷核心/电池/支路恒为 1.0' },
+  { key: 'templates', title: '标准配置模板', icon: 'dashboard_customize', desc: '6 大报价族 × 22 套标准配置模板（UPS / 精密空调 / 机柜与微模块 / 柴发 / 配电PDU / 动环监控）' },
+  { key: 'boms', title: '标准配置BOM', icon: 'list_alt', desc: '各模板细化部件清单（半配 vs 满配），支持按 kVA / 制冷量kW / 柴发kW 动态驱动' },
+  { key: 'brands', title: '品牌系数', icon: 'workspace_premium', desc: '厂商梯队系数（0.85~1.25），仅作用于核心底座，不乘通用扩展组件' },
+  { key: 'devices', title: '动环设备库', icon: 'bolt', desc: '5,586 台动环设备三价分离视图（原价 / 标配参考价 / 满配参考价）' },
+]
+const facilityPricingNav = FACILITY_PRICING_META.map(x => ({
+  module: `fac-${x.key}`,
+  title: x.title,
+  icon: x.icon,
+}))
 
 const OTHER_PRICING_META: Array<{ key: string; title: string; icon: string; desc: string }> = [
   { key: 'params', title: '推算规则', icon: 'functions', desc: '其它设备通用模块与核心底座基准单价，修改后实时联动部件、模板及 128 台设备参考价' },
@@ -597,8 +769,12 @@ const pricingModelNavOpen = ref(true)
 const serverPricingGroupOpen = ref(true)
 const storagePricingGroupOpen = ref(true)
 const otherPricingGroupOpen = ref(true)
+const facilityPricingGroupOpen = ref(true)
+const securityPricingGroupOpen = ref(true)
+const networkPricingGroupOpen = ref(true)
+const softwarePricingGroupOpen = ref(true)
 const isPricingSectionActive = computed(() =>
-  activeModule.value.startsWith('sp-') || activeModule.value.startsWith('sto-') || activeModule.value.startsWith('oth-')
+  activeModule.value.startsWith('sp-') || activeModule.value.startsWith('sto-') || activeModule.value.startsWith('oth-') || activeModule.value.startsWith('fac-') || activeModule.value.startsWith('sec-') || activeModule.value.startsWith('net-') || activeModule.value.startsWith('sw-')
 )
 
 function togglePricingModelNav() {
@@ -636,6 +812,10 @@ const moduleTitles: Record<string, string> = {
   ...Object.fromEntries(SERVER_PRICING_ORDER.map(k => [`sp-${k}`, `服务器定价模型 · ${sheetMeta(k).title}`])),
   ...Object.fromEntries(STORAGE_PRICING_META.map(x => [`sto-${x.key}`, `存储定价模型 · ${x.title}`])),
   ...Object.fromEntries(OTHER_PRICING_META.map(x => [`oth-${x.key}`, `其它设备定价模型 · ${x.title}`])),
+  ...Object.fromEntries(FACILITY_PRICING_META.map(x => [`fac-${x.key}`, `动环定价模型 · ${x.title}`])),
+  ...Object.fromEntries(SECURITY_PRICING_META.map(x => [`sec-${x.key}`, `安全定价模型 · ${x.title}`])),
+  ...Object.fromEntries(NETWORK_PRICING_META.map(x => [`net-${x.key}`, `网络定价模型 · ${x.title}`])),
+  ...Object.fromEntries(SOFTWARE_PRICING_META.map(x => [`sw-${x.key}`, `软件定价模型 · ${x.title}`])),
 }
 
 const moduleDescriptions: Record<string, string> = {
@@ -664,6 +844,10 @@ const moduleDescriptions: Record<string, string> = {
   ...Object.fromEntries(SERVER_PRICING_ORDER.map(k => [`sp-${k}`, SERVER_PRICING_DESCRIPTIONS[k]])),
   ...Object.fromEntries(STORAGE_PRICING_META.map(x => [`sto-${x.key}`, x.desc])),
   ...Object.fromEntries(OTHER_PRICING_META.map(x => [`oth-${x.key}`, x.desc])),
+  ...Object.fromEntries(FACILITY_PRICING_META.map(x => [`fac-${x.key}`, x.desc])),
+  ...Object.fromEntries(SECURITY_PRICING_META.map(x => [`sec-${x.key}`, x.desc])),
+  ...Object.fromEntries(NETWORK_PRICING_META.map(x => [`net-${x.key}`, x.desc])),
+  ...Object.fromEntries(SOFTWARE_PRICING_META.map(x => [`sw-${x.key}`, x.desc])),
 }
 
 // Toast notification
@@ -701,6 +885,18 @@ function switchModule(module: string) {
   } else if (module.startsWith('oth-')) {
     pricingModelNavOpen.value = true
     otherPricingGroupOpen.value = true
+  } else if (module.startsWith('fac-')) {
+    pricingModelNavOpen.value = true
+    facilityPricingGroupOpen.value = true
+  } else if (module.startsWith('sec-')) {
+    pricingModelNavOpen.value = true
+    securityPricingGroupOpen.value = true
+  } else if (module.startsWith('net-')) {
+    pricingModelNavOpen.value = true
+    networkPricingGroupOpen.value = true
+  } else if (module.startsWith('sw-')) {
+    pricingModelNavOpen.value = true
+    softwarePricingGroupOpen.value = true
   }
 }
 

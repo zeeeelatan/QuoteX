@@ -121,6 +121,13 @@ class StorageDevice(Base):
     rack_units = Column(Float)
     max_drives = Column(Float)
     port_count = Column(Float)
+    # P1 核实定价因子：缓存上限(GB) / 介质协议 / 交换机端口速率(Gbps) / 磁带库驱动器与槽位及LTO代际
+    cache_gb = Column(Float)
+    media_type = Column(String(32))
+    port_speed_gb = Column(Float)
+    tape_max_drives = Column(Float)
+    tape_max_slots = Column(Float)
+    lto_gen = Column(String(16))
     # 控制器显式计价（方案A）：标配控制器数覆盖（空=沿用模板标配）、官方最大控制器数、官方原文依据
     controller_count = Column(Float)
     max_controllers = Column(Float)
@@ -144,3 +151,19 @@ class StorageDeviceAdjustment(Base):
     reason = Column(Text, nullable=False)
     operator = Column(String(64))
     created_at = Column(DateTime, server_default=func.now())
+
+
+class StorageDeviceBom(Base):
+    """存储型号自有标准配置与满配 BOM（D-067 第二步：独立于模板，引用共用部件库 PN）。"""
+    __tablename__ = "storage_device_bom"
+
+    id = Column(Integer, primary_key=True, index=True)
+    standard_id = Column(String(64), nullable=False, index=True)
+    sort_order = Column(Integer, nullable=False, default=0, index=True)
+    pn = Column(String(128), nullable=False)
+    qty = Column(Float, nullable=False, default=1.0)
+    full_qty = Column(Float)
+    is_scalable = Column(Boolean, nullable=False, default=False)
+    note = Column(Text)
+    created_at = Column(DateTime, server_default=func.now())
+    updated_at = Column(DateTime, server_default=func.now(), onupdate=func.now())
