@@ -657,6 +657,7 @@ def write_report(path: Path, ctx, devices, old, new, book, notes, evidence_stats
         "10. 标准页上的硬盘、SAS 线和 2U 导轨已建具体件。证据没有给出这些选项的 Dell SKU，PN 用选项标识，备注里写明不是订购号。挡板、电源线、HBA、维保和挡片不建件。",
         f"11. 证据入库：新写入 {evidence_stats.get('evidence_inserted', 0)} 行，已存在跳过 {evidence_stats.get('evidence_skipped', 0)} 行。新建部件 {evidence_stats.get('parts_created', 0)} 个。",
         "12. 没有 Dell 证据的规格件和部件，建议价等于现价，依据为「无 Dell 证据」。变化率是建议价相对现价，现价是引擎里的部件单价（乘品牌系数之前）。",
+        "13. 2026-12-11 重新打开 ME5012 和 ME5224 配置页。未选中的硬盘只显示一个加价，数量最小为 1；选中后才显示 Qty 和每块价。ME5012 已选 12TB 是每块 2,792.89 美元，2.4TB 的 1,509 美元和 8TB 的 2,060.40 美元与这条单价衔接，都是单盘价，没有把维保算进去。3.84TB SSD 的 30,945.87 美元同样是单盘加价。促销页同一选项的目录价是 35,587.75 美元，等于 30,945.87×1.15；页面上的 13,370.82 到 18,560.54 美元是打折后的单盘价，不是更少的盘。少数促销页目录价正好是单盘目录价的 2 倍，那些行已改成单盘价，促销价仍不进入建议价。",
     ]
     for i, text in enumerate(lines, start=1):
         ws.cell(i, 1, text).font = FONT_H if i == 1 else FONT
