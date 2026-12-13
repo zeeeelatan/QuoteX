@@ -7,7 +7,7 @@
   python backend/scripts/spec_backfill_pilot_20261213.py excel --results <results.json>
 
 apply 不加 --apply 时只做判定预览并回滚。加上 --apply 会先 pg_dump，再下载 PDF、补规格、改名。
-删除候选和未命中不改库。
+删除候选用 archive 软删除：is_archived=true，理由写明型号不存在和查过的地址。没有该字段的表只列候选。未命中不改库。
 """
 from __future__ import annotations
 
@@ -352,6 +352,30 @@ def merge_alias(current: str | None, original: str, extra: str | None) -> str:
     return "; ".join(parts)
 
 
+def archive_reason_text(item: dict) -> str:
+    urls = "；".join(str(url) for url in (item.get("searched_urls") or []) if url)
+    basis = (item.get("basis") or "").strip()
+    text = f"型号不存在。{basis}"
+    if urls:
+        text += f" 查过：{urls}"
+    return text[:4000]
+
+
+def archive_one(db: Session, item: dict) -> str:
+    """软删除错误型号。没有 is_archived 的表不改行，返回「否」。"""
+    model = library_model(item["library"])
+    if not hasattr(model, "is_archived"):
+        return "否"
+    device = db.query(model).filter(model.standard_id == item["standard_id"]).one()
+    original = item.get("model") or ""
+    alias = getattr(device, "alias", None) or ""
+    if device.model != original and original not in alias:
+        raise RuntimeError(f"{item['standard_id']} 型号已变化: {device.model}")
+    device.is_archived = True
+    device.archive_reason = archive_reason_text(item)
+    return "是"
+
+
 def library_model(library: str):
     for name, model, _category, _archived in LIBRARIES:
         if name == library:
@@ -627,7 +651,7 @@ def write_excel(rows: list[dict], dest: Path = EXCEL_PATH) -> None:
     _autosize(params, {1: 10, 2: 16, 3: 28, 4: 28, 5: 16, 6: 24, 7: 28, 8: 64})
     params.auto_filter.ref = f"A1:H{max(2, param_row - 1)}"
 
-    delete_headers = ["设备库", "standard_id", "品牌", "原型号", "查过的地址", "判断理由", "置信度"]
+    delete_headers = ["设备库", "standard_id", "品牌", "原型号", "查过的地址", "判断理由", "置信度", "已归档"]
     for col, header in enumerate(delete_headers, 1):
         _write_cell(deleted.cell(1, col), header, header=True)
     delete_row = 2
@@ -639,18 +663,19 @@ def write_excel(rows: list[dict], dest: Path = EXCEL_PATH) -> None:
             item.get("library") or "", item.get("standard_id") or "", item.get("manufacturer") or "",
             item.get("model") or "", "\n".join(str(url) for url in urls),
             item.get("basis") or "", item.get("confidence") or "",
+            item.get("archived") or "",
         ]
         for col, value in enumerate(values, 1):
             _write_cell(deleted.cell(delete_row, col), value)
         delete_row += 1
-    _autosize(deleted, {1: 10, 2: 16, 3: 28, 4: 28, 5: 64, 6: 64, 7: 12})
-    deleted.auto_filter.ref = f"A1:G{max(2, delete_row - 1)}"
+    _autosize(deleted, {1: 10, 2: 16, 3: 28, 4: 28, 5: 64, 6: 64, 7: 12, 8: 12})
+    deleted.auto_filter.ref = f"A1:H{max(2, delete_row - 1)}"
 
     summary["A1"] = "规格补采试点 · 修改映射核对"
     summary["A1"].font = TITLE_FONT
     summary["A2"] = (
         f"库 device_inventory_ai_quote_test。抽样 {DATE}，种子 {SEED}。"
-        "命中 = 完全匹配 + 写法偏差改名 + 系列级参数。删除候选本轮未删除。数量均由明细表计数。"
+        "命中 = 完全匹配 + 写法偏差改名 + 系列级参数。删除候选在有 is_archived 的库中软删除，主机表没有该字段则只列候选。数量均由明细表计数。"
     )
     summary["A2"].font = NOTE_FONT
     summary.merge_cells("A2:J2")
@@ -726,9 +751,32 @@ def write_excel(rows: list[dict], dest: Path = EXCEL_PATH) -> None:
     print("excel", dest)
 
 
+def archive_deletes(path: Path) -> list[dict]:
+    """把结果里的删除候选软删除，并重写核对表。"""
+    rows = load_results(path)
+    dump_database()
+    db = SessionLocal()
+    try:
+        for item in rows:
+            if item.get("disposition") != DELETE:
+                continue
+            with db.begin_nested():
+                item["archived"] = archive_one(db, item)
+            print(item.get("standard_id"), item.get("model"), item["archived"])
+        db.commit()
+    except Exception:
+        db.rollback()
+        raise
+    finally:
+        db.close()
+    path.write_text(json.dumps(rows, ensure_ascii=False, indent=2), encoding="utf-8")
+    write_excel(rows)
+    return rows
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("command", choices=("sample", "apply", "excel"))
+    parser.add_argument("command", choices=("sample", "apply", "excel", "archive"))
     parser.add_argument("--results")
     parser.add_argument("--apply", action="store_true")
     args = parser.parse_args()
@@ -738,6 +786,9 @@ def main() -> None:
     if not args.results:
         raise SystemExit("需要 --results")
     path = Path(args.results)
+    if args.command == "archive":
+        archive_deletes(path)
+        return
     if args.command == "apply":
         rows = apply_results(path, args.apply)
         if args.apply:
