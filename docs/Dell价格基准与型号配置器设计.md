@@ -119,3 +119,25 @@
 - 写库时 ME4012、ME4024 的系数按当时锚点重算：`(2×控制器×1/1.5 + 机框×1/1.1) / (2×控制器 + 机框)`。改用 ME5212 默认配置器后建议值约 0.7416（试算预览，待确认后写库）。ME4084 照原口径不写。
 
 脚本 `backend/scripts/dell_price_basis_20261211.py`：`--report` 按本口径试算后回滚并出差异表，`--writeback` 提交后逐台与差异表比对，差异应为 0。
+
+## 7. 存储 Dell 价只挂 Dell 自有件（负责人 2026-12-13 确认）
+
+上一版把 ME5212 默认配置器拆出的含税价写进了入门混合**共用规格件**（`STO-CTL-MOD-HYB-E*`、`STO-FRM-HYB-E*`），所有走该模板的品牌都被带高。D-068 约束下不能再靠共用规格或已停用的逐行调整做品牌差异化。
+
+### 7.1 落法
+
+| 对象 | 做法 |
+|---|---|
+| 共用规格件 `STO-CTL-MOD-HYB-E` / `-S3` / `-S2` / `-G2`、`STO-FRM-HYB-E` / `-S3` / `-S2` | 恢复写 Dell 价之前的 `=P_STO_*` 公式与参数（控制器基准 20000、机框 15000） |
+| Dell 具体件 `403-BCPD`、`DELL-FRM-ME5012`、`DELL-FRM-ME5024` | 只在这些自有件上挂 ME5212 默认配置器含税价（证据挂本 PN；`DELL-FRM-ME5024` 暂同 ME5012 机框额，待 24 盘框独立证据） |
+| ME5 在售（ME5012 / ME5024 / ME5212 / ME5224） | 型号配置器默认项引用上述具体件（控 + 框；硬盘沿用或从同源型号复制） |
+| ME4012 / ME4024 | 同一批 Dell 自有件 + `generation_coef=0.7416`；机框与控制器同构为 `apply_brand_coef=True`（公式 =含税价/1.15），代际系数同时作用于控和框 |
+| 更老 Dell 线（MD3xxx、EqualLogic PS4xxx、Storage Center SCv 等） | 不建专属配置器、不乘代际系数；继续走模板，随共用规格件回到原价 |
+
+模板仍只引用规格件；配置器仍只引用具体件 / 独有件；不恢复 `storage_device_adjustment`。
+
+### 7.2 验收与脚本
+
+- 试算（不写库）：`backend/scripts/dell_storage_own_parts_trial_20261213.py` → `outputs/存储Dell价只落Dell自有件_试算_YYYYMMDD.xlsx`
+- 写库：`backend/scripts/dell_storage_own_parts_writeback_20261213.py --write`（写前 `pg_dump`；写后与试算表标配/满配逐台差应为 0；其他品牌相对写 Dell 价之前应为 0；主机价格不变）
+- 备份目录：`pilot/Dell价格基准_20261213/`
