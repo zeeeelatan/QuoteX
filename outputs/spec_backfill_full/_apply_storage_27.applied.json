@@ -1,0 +1,1653 @@
+[
+  {
+    "standard_id": "STO-00784",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "PowerVault",
+    "model": "PowerVault 210S",
+    "disposition": "系列级参数",
+    "official_model": "PowerVault 210S and 211S",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://www.dell.com/support/product-details/en-ie/product/powervault-210s/resources/manuals",
+    "pdf_url": "https://dl.dell.com/manuals/common/powervault-lvd-200s_user%27s%20guide_en-us.pdf",
+    "fields": [
+      {
+        "section": "磁盘",
+        "name": "SCSI hard-disk drives",
+        "value": "support for up to 12 4-, 9-, or 18-GB 3.5-inch SCSI hard-disk drives"
+      },
+      {
+        "section": "磁盘",
+        "name": "Ultra3",
+        "value": "Support for up to 12 1.0-inch (only) Ultra3 SCSI hard-disk drives when using an SMM or SEMM, and an approved Ultra3 SCSI or RAID controller."
+      },
+      {
+        "section": "背板",
+        "name": "配置",
+        "value": "The SCSI backplane can be configured as a 12-drive (1 x 12) backplane or electrically split into two separate six-drive (2 x 6) backplanes."
+      },
+      {
+        "section": "接口",
+        "name": "Ultra2 SCSI (LVD) or Ultra3 SCSI",
+        "value": "68-pin connector in a nonredundant configuration, and two 68-pin connectors in a redundant configuration (or Ultra2/Ultra3 cluster mode for ESEM and SEMM)"
+      },
+      {
+        "section": "背板",
+        "name": "SCSI hard-disk drive connection sockets",
+        "value": "12 80-pin connectors"
+      },
+      {
+        "section": "电源",
+        "name": "Wattage",
+        "value": "340 W/460 W peak (optional 340-W and 460-W power supply is available)"
+      },
+      {
+        "section": "电源",
+        "name": "Voltage",
+        "value": "90 to 135 V at 60 Hz; 180 to 265 V at 50 Hz"
+      },
+      {
+        "section": "外形",
+        "name": "Height",
+        "value": "13.3 cm (5.25 inches)"
+      },
+      {
+        "section": "外形",
+        "name": "Width",
+        "value": "44.6 cm (17.55 inches)"
+      },
+      {
+        "section": "外形",
+        "name": "Depth",
+        "value": "43.2 cm (17.0 inches)"
+      },
+      {
+        "section": "外形",
+        "name": "Weight",
+        "value": "34.0 kg (75.0 lb) maximum with all components installed"
+      },
+      {
+        "section": "安装",
+        "name": "机架",
+        "value": "For information on how to install your Dell PowerVault 200S and 210S storage systems in a rack, see the documentation that is included with your rack installation kit."
+      }
+    ],
+    "summary": "戴尔 2000 年安装服务指南把 210S 与 211S 放在同一张 Table A-2，12 盘、80 针背板和 340 W/460 W 电源是这张表的共用规格；机架安装章节点名 200S 和 210S。",
+    "basis": "pdftotext 自 powervault-lvd-200s_user's guide_en-us.pdf。封面为 Dell PowerVault 200S, 201S, 210S, and 211S Storage Systems Installation and Service Guide，© 2000 Dell Computer Corporation，Initial release 20 Nov 1998，Last revised 14 Mar 2000。目录 Table A-1 是 PowerVault 200S and 201S（A-1，最多 8 块盘），Table A-2 是 PowerVault 210S and 211S（A-3，最多 12 块 4/9/18 GB 盘、12 个 80-pin 接口）。A-1 的 8 盘和 36-GB 没有写入。引言把 Ultra3 与 1x12 / 2x6 背板写在 “The PowerVault 210S and 211S storage systems offer the following features”。第 2 章写明 200S and 210S 装入机架，201S and 211S 的塔式句没有写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://dl.dell.com/manuals/common/powervault-lvd-200s_user%27s%20guide_en-us.pdf",
+      "https://www.dell.com/support/product-details/en-ie/product/powervault-210s/resources/manuals",
+      "https://downloads.dell.com/manuals/common/powervault-lvd-200s_user%27s%20guide_en-us.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "PowerVault 210S",
+    "alias_written": "",
+    "pdf_filename": "存储-戴尔_易安信/powervault-lvd-200s_user_s_guide_en-us.pdf",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 3852,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-00785",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "PowerVault",
+    "model": "PowerVault 211S",
+    "disposition": "系列级参数",
+    "official_model": "PowerVault 210S and 211S",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://www.dell.com/support/product-details/en-ie/product/powervault-210s/resources/manuals",
+    "pdf_url": "https://dl.dell.com/manuals/common/powervault-lvd-200s_user%27s%20guide_en-us.pdf",
+    "fields": [
+      {
+        "section": "磁盘",
+        "name": "SCSI hard-disk drives",
+        "value": "support for up to 12 4-, 9-, or 18-GB 3.5-inch SCSI hard-disk drives"
+      },
+      {
+        "section": "磁盘",
+        "name": "Ultra3",
+        "value": "Support for up to 12 1.0-inch (only) Ultra3 SCSI hard-disk drives when using an SMM or SEMM, and an approved Ultra3 SCSI or RAID controller."
+      },
+      {
+        "section": "背板",
+        "name": "配置",
+        "value": "The SCSI backplane can be configured as a 12-drive (1 x 12) backplane or electrically split into two separate six-drive (2 x 6) backplanes."
+      },
+      {
+        "section": "接口",
+        "name": "Ultra2 SCSI (LVD) or Ultra3 SCSI",
+        "value": "68-pin connector in a nonredundant configuration, and two 68-pin connectors in a redundant configuration (or Ultra2/Ultra3 cluster mode for ESEM and SEMM)"
+      },
+      {
+        "section": "背板",
+        "name": "SCSI hard-disk drive connection sockets",
+        "value": "12 80-pin connectors"
+      },
+      {
+        "section": "电源",
+        "name": "Wattage",
+        "value": "340 W/460 W peak (optional 340-W and 460-W power supply is available)"
+      },
+      {
+        "section": "电源",
+        "name": "Voltage",
+        "value": "90 to 135 V at 60 Hz; 180 to 265 V at 50 Hz"
+      },
+      {
+        "section": "外形",
+        "name": "Height",
+        "value": "13.3 cm (5.25 inches)"
+      },
+      {
+        "section": "外形",
+        "name": "Width",
+        "value": "44.6 cm (17.55 inches)"
+      },
+      {
+        "section": "外形",
+        "name": "Depth",
+        "value": "43.2 cm (17.0 inches)"
+      },
+      {
+        "section": "外形",
+        "name": "Weight",
+        "value": "34.0 kg (75.0 lb) maximum with all components installed"
+      },
+      {
+        "section": "安装",
+        "name": "塔式",
+        "value": "This chapter describes how to install the Dell PowerVault 201S and 211S storage systems in a free-standing, vertical configuration, also called a tower."
+      }
+    ],
+    "summary": "211S 与 210S 共用 Table A-2 的 12 盘规格；第 3 章把 201S 和 211S 写成独立塔式安装。",
+    "basis": "同一份 200S/201S/210S/211S 安装服务指南。Table A-2 标题是 PowerVault 210S and 211S，盘数、接口、电源和外形没有按 210S/211S 再分行，所以记系列级参数。第 3 章原句点名 201S and 211S 为 free-standing, vertical configuration, also called a tower。200S and 210S 的机架安装句没有写入。Table A-1 的 8 盘规格没有写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://dl.dell.com/manuals/common/powervault-lvd-200s_user%27s%20guide_en-us.pdf",
+      "https://www.dell.com/support/product-details/en-ie/product/powervault-210s/resources/manuals"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "PowerVault 211S",
+    "alias_written": "",
+    "pdf_filename": "存储-戴尔_易安信/powervault-lvd-200s_user_s_guide_en-us.pdf",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 3853,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-00786",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "PowerVault",
+    "model": "PowerVault 220S",
+    "disposition": "完全匹配",
+    "official_model": "PowerVault 220S",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://www.dell.com/support/product-details/en-us/product/powervault-220s/resources/manuals",
+    "pdf_url": "https://dl.dell.com/manuals/common/powervault-220s_service%20manual_en-us.pdf",
+    "fields": [
+      {
+        "section": "磁盘",
+        "name": "SCSI hard drives",
+        "value": "support for up to fourteen 1-inch-by-3.5-inch LVD Ultra 160 and Ultra 320 SCSI hot-plug hard drives, at speeds of 10K or 15K rpm and capacities of 18 GB, 36 GB, 73 GB, 146 GB, or 300 GB"
+      },
+      {
+        "section": "总线",
+        "name": "Configuration",
+        "value": "one 14-device SCSI bus (joined-bus mode); one clustered 13-device SCSI bus (cluster mode); two independent 7-device SCSI buses (split-bus mode)"
+      },
+      {
+        "section": "接口",
+        "name": "SCSI connector",
+        "value": "68-pin shielded P-type SCSI for connection to host"
+      },
+      {
+        "section": "背板",
+        "name": "Hard drives",
+        "value": "fourteen 80-pin SCA-2 connectors"
+      },
+      {
+        "section": "电源",
+        "name": "Wattage",
+        "value": "600 W"
+      },
+      {
+        "section": "电源",
+        "name": "Voltage",
+        "value": "100–240 V rated (actual 85–264 V)"
+      },
+      {
+        "section": "外形",
+        "name": "Height",
+        "value": "13.26 cm (5.22 inches)"
+      },
+      {
+        "section": "外形",
+        "name": "Width",
+        "value": "44.58 cm (17.55 inches)"
+      },
+      {
+        "section": "外形",
+        "name": "Depth",
+        "value": "50.8 cm (20 inches)"
+      },
+      {
+        "section": "环境",
+        "name": "Operating",
+        "value": "10° to 35°C (50° to 95°F)"
+      },
+      {
+        "section": "外形",
+        "name": "版本",
+        "value": "Tower or rack versions (3 units [U] [19 inches])."
+      },
+      {
+        "section": "外形",
+        "name": "Weight",
+        "value": "32.4 kg (71.5 lb) maximum redundant configuration with all hard drives installed"
+      }
+    ],
+    "summary": "PowerVault 220S 服务手册的规格表把重量单独写成 32.4 kg，14 盘 Ultra160/320 和 600 W 电源是 220S/221S 共用行。",
+    "basis": "pdftotext 自 powervault-220s_service manual_en-us.pdf。封面 Dell PowerVault 220S and 221S Systems Service Manual，© 2001-2004，Initial release 17 Sep 2001，Last revised 25 Oct 2004。Technical Specifications 的重量分成两行，只取 PowerVault 220S 的 32.4 kg (71.5 lb)。PowerVault 221S 的 42.2 kg 没有写入。盘位、总线、电源和外形尺寸在表内没有按型号再分列。概述写 Tower or rack versions (3 units [U] [19 inches])。用户指南里较旧的 18/36/73/146 GB 容量没有并入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://dl.dell.com/manuals/common/powervault-220s_service%20manual_en-us.pdf",
+      "https://dl.dell.com/manuals/common/powervault-220s_user%27s%20guide_en-us.pdf",
+      "https://i.dell.com/sites/doccontent/shared-content/solutions/en/Documents/pvaul_221s_us.pdf",
+      "https://www.dell.com/support/product-details/en-us/product/powervault-220s/resources/manuals"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "PowerVault 220S",
+    "alias_written": "",
+    "pdf_filename": "存储-戴尔_易安信/powervault-220s_service_manual_en-us.pdf",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 3854,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-00787",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "PowerVault",
+    "model": "PowerVault 221S",
+    "disposition": "完全匹配",
+    "official_model": "PowerVault 221S",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://www.dell.com/support/product-details/en-us/product/powervault-220s/resources/manuals",
+    "pdf_url": "https://dl.dell.com/manuals/common/powervault-220s_service%20manual_en-us.pdf",
+    "fields": [
+      {
+        "section": "磁盘",
+        "name": "SCSI hard drives",
+        "value": "support for up to fourteen 1-inch-by-3.5-inch LVD Ultra 160 and Ultra 320 SCSI hot-plug hard drives, at speeds of 10K or 15K rpm and capacities of 18 GB, 36 GB, 73 GB, 146 GB, or 300 GB"
+      },
+      {
+        "section": "总线",
+        "name": "Configuration",
+        "value": "one 14-device SCSI bus (joined-bus mode); one clustered 13-device SCSI bus (cluster mode); two independent 7-device SCSI buses (split-bus mode)"
+      },
+      {
+        "section": "接口",
+        "name": "SCSI connector",
+        "value": "68-pin shielded P-type SCSI for connection to host"
+      },
+      {
+        "section": "背板",
+        "name": "Hard drives",
+        "value": "fourteen 80-pin SCA-2 connectors"
+      },
+      {
+        "section": "电源",
+        "name": "Wattage",
+        "value": "600 W"
+      },
+      {
+        "section": "电源",
+        "name": "Voltage",
+        "value": "100–240 V rated (actual 85–264 V)"
+      },
+      {
+        "section": "外形",
+        "name": "Height",
+        "value": "13.26 cm (5.22 inches)"
+      },
+      {
+        "section": "外形",
+        "name": "Width",
+        "value": "44.58 cm (17.55 inches)"
+      },
+      {
+        "section": "外形",
+        "name": "Depth",
+        "value": "50.8 cm (20 inches)"
+      },
+      {
+        "section": "环境",
+        "name": "Operating",
+        "value": "10° to 35°C (50° to 95°F)"
+      },
+      {
+        "section": "外形",
+        "name": "版本",
+        "value": "Tower or rack versions (3 units [U] [19 inches])."
+      },
+      {
+        "section": "外形",
+        "name": "Weight",
+        "value": "42.2 kg (93.0 lb) maximum redundant configuration with all hard drives installed"
+      }
+    ],
+    "summary": "同一本 220S/221S 服务手册把 PowerVault 221S 的满配重量写成 42.2 kg，其余 14 盘和 600 W 规格与 220S 共用。",
+    "basis": "pdftotext 自同一本 Service Manual。重量表只取 PowerVault 221S 行 42.2 kg (93.0 lb)。220S 的 32.4 kg 没有写入。2008-04-22 的 PowerVault 221S 环境数据表（监管型号 AMP01）也把 PV221S 最大重量写成 42.2 kg，与服务手册一致；该表里的 PV220S 行没有写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://dl.dell.com/manuals/common/powervault-220s_service%20manual_en-us.pdf",
+      "https://i.dell.com/sites/doccontent/shared-content/solutions/en/Documents/pvaul_221s_us.pdf",
+      "https://dl.dell.com/manuals/common/powervault-220s_user%27s%20guide_en-us.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "PowerVault 221S",
+    "alias_written": "",
+    "pdf_filename": "存储-戴尔_易安信/powervault-220s_service_manual_en-us.pdf",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 3855,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-00788",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "PowerVault",
+    "model": "PowerVault 715N",
+    "disposition": "待核",
+    "official_model": "PowerVault 715N",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-715n_service%20manual_en-us.pdf",
+    "pdf_url": "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-715n_service%20manual_en-us.pdf",
+    "fields": [
+      {
+        "section": "处理器",
+        "name": "Microprocessor type",
+        "value": "Intel Celeron microprocessor with an internal bus speed of at least 850 MHz or an Intel Pentium III microprocessor with an internal bus speed of at least 1 GHz"
+      },
+      {
+        "section": "外形",
+        "name": "机箱",
+        "value": "1-U chassis"
+      },
+      {
+        "section": "内存",
+        "name": "Minimum RAM",
+        "value": "256 MB for early systems with a SN1A system board, or 384 MB for later systems with a SN1B system board"
+      },
+      {
+        "section": "磁盘",
+        "name": "IDE hard drives",
+        "value": "four 1-inch, internal hard drives with capacities of at least 40 GB"
+      },
+      {
+        "section": "磁盘",
+        "name": "连接",
+        "value": "Four IDE hard drives connected to four IDE master channels in a software RAID configuration"
+      },
+      {
+        "section": "网络",
+        "name": "NIC",
+        "value": "two RJ-45 connectors for connection to internal embedded NICs (Intel 82559 10/100 Ethernet controllers)"
+      },
+      {
+        "section": "协议",
+        "name": "支持",
+        "value": "Protocol support for TCP/IP, DHCP (client support), DNS (client support), NIS (client support), IPX, CIFS, NFS, and IPV6."
+      },
+      {
+        "section": "系统",
+        "name": "操作系统",
+        "value": "Microsoft Windows Powered operating system with Service Pack 2."
+      },
+      {
+        "section": "电源",
+        "name": "Wattage",
+        "value": "one 162-W power supply"
+      },
+      {
+        "section": "电源",
+        "name": "Input voltage",
+        "value": "100- to 240-V at 47–63 Hz, autoranging"
+      },
+      {
+        "section": "外形",
+        "name": "Height",
+        "value": "4.2 cm (1.6 inches)"
+      },
+      {
+        "section": "外形",
+        "name": "Weight",
+        "value": "9.5 kg (21 lb) maximum configuration"
+      }
+    ],
+    "summary": "PowerVault 715N 服务手册把这台 NAS 写成 1U、四块至少 40 GB 的 IDE 盘、软件 RAID，以及 162 W 电源。",
+    "basis": "pdftotext 自 powervault-715n_service manual_en-us.pdf。标题 Dell PowerVault 715N Systems Service Manual，© 2002 Dell Computer Corporation，Initial release 9 Nov 2001，Last revised 6 May 2002。Technical Specifications 与 System Features 都写在 715N 名下。Width 42.5 cm 与 Depth 46.3 cm 因条数限制没有写入。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "高",
+    "searched_urls": [
+      "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-715n_service%20manual_en-us.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-00789",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "PowerVault",
+    "model": "PowerVault 725N",
+    "disposition": "待核",
+    "official_model": "PowerVault 725N",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-725n_service%20manual_en-us.pdf",
+    "pdf_url": "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-725n_service%20manual_en-us.pdf",
+    "fields": [
+      {
+        "section": "外形",
+        "name": "机箱",
+        "value": "1-U rack-mountable chassis."
+      },
+      {
+        "section": "处理器",
+        "name": "Processor type",
+        "value": "Intel Celeron processor with a speed of at least 1.7 GHz or Intel Pentium 4 processor with a speed of 2.0 GHz, 2.4 GHz, or 2.6 GHz"
+      },
+      {
+        "section": "内存",
+        "name": "Minimum RAM",
+        "value": "384 MB"
+      },
+      {
+        "section": "内存",
+        "name": "Architecture",
+        "value": "PC-2100 SDRAM"
+      },
+      {
+        "section": "磁盘",
+        "name": "Hard drives",
+        "value": "four 1-inch, internal IDE hard drives, each with capacities of not less than 40 GB"
+      },
+      {
+        "section": "网络",
+        "name": "NIC",
+        "value": "Two integrated Broadcom 10/100/1000 BASE-T NICs with RJ45 Ethernet ports."
+      },
+      {
+        "section": "扩展",
+        "name": "Expansion slots",
+        "value": "one PCI 64-bit, 33 MHz and one PCI-X 64-bit, 133 MHz"
+      },
+      {
+        "section": "系统",
+        "name": "操作系统",
+        "value": "The system supports the Microsoft Windows Powered operating system."
+      },
+      {
+        "section": "电源",
+        "name": "Wattage",
+        "value": "250 W or 230W"
+      },
+      {
+        "section": "电源",
+        "name": "Voltage",
+        "value": "100–240 VAC, 50–60 Hz"
+      },
+      {
+        "section": "外形",
+        "name": "Height",
+        "value": "4.2 cm (1.66 inches)"
+      },
+      {
+        "section": "外形",
+        "name": "Weight",
+        "value": "12.27 kg (27 lb), maximum configuration"
+      }
+    ],
+    "summary": "PowerVault 725N 服务手册规格表写明 1U、四块不少于 40 GB 的 IDE 盘、384 MB 起配和 250 W 或 230 W 电源。",
+    "basis": "pdftotext 自 powervault-725n_service manual_en-us.pdf。标题 Dell PowerVault 725N Systems Service Manual，© 2003 Dell Inc.，Initial Release 15 Nov 2002，Last revised 25 Aug 2003。硬盘与处理器取 Technical Specifications 表。Broadcom 网口和 Windows Powered 取同一手册的 System Features。运行温度有海平面与 10000 英尺两档，条数用满后没有写入。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "高",
+    "searched_urls": [
+      "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-725n_service%20manual_en-us.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-00790",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "PowerVault",
+    "model": "PowerVault 745N",
+    "disposition": "完全匹配",
+    "official_model": "PowerVault 745N",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-745n_administrator%20guide_en-us.pdf",
+    "pdf_url": "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-745n_administrator%20guide_en-us.pdf",
+    "fields": [
+      {
+        "section": "配置",
+        "name": "供货形态",
+        "value": "Your NAS system is available from Dell in either a software-RAID, a hardware-RAID, or an external storage configuration."
+      },
+      {
+        "section": "RAID",
+        "name": "软件 RAID",
+        "value": "In a software-RAID hard-drive configuration NAS system, the RAID functionality is configured by the Microsoft Windows Storage Server 2003 operating system."
+      },
+      {
+        "section": "RAID",
+        "name": "硬件 RAID",
+        "value": "In a hardware-RAID hard-drive configuration NAS system, the hard drives are controlled by a Cost Effective RAID Controller (CERC)- Serial ATA (SATA) card installed in a PCI expansion slot inside the NAS system."
+      },
+      {
+        "section": "RAID",
+        "name": "外置存储",
+        "value": "In an external storage configuration, the internal hard drives are controlled by the operating system and the external hard drives are controlled by a Dell PowerEdge Expandable RAID Controller (PERC) card in a PCI expansion slot."
+      },
+      {
+        "section": "磁盘",
+        "name": "软件 RAID 盘数",
+        "value": "The NAS system in a software RAID configuration contains four SATA hard drives."
+      },
+      {
+        "section": "系统",
+        "name": "操作系统",
+        "value": "Working copies of the Microsoft Windows Storage Server 2003 operating system and boot sectors are installed on two hard drives that are in a RAID 1 mirrored configuration."
+      },
+      {
+        "section": "数据",
+        "name": "默认 RAID",
+        "value": "Data can be stored on all four SATA hard drives in partitions that are configured as RAID 5 by default."
+      },
+      {
+        "section": "控制器",
+        "name": "判定",
+        "value": "If the system has a CERC-SATA RAID controller card installed in a PCI expansion slot as explained in the Installation and Troubleshooting Guide, the NAS system has hardware RAID."
+      }
+    ],
+    "summary": "PowerVault 745N 管理员指南写明软件 RAID 为四块 SATA 盘，系统为 Windows Storage Server 2003，硬件 RAID 使用 CERC-SATA。",
+    "basis": "pdftotext 自 powervault-745n_administrator guide_en-us.pdf。标题 Dell PowerVault 745N NAS Systems Administrator's Guide，© 2004 Dell Inc.，Initial release 18 Feb 2004。安装排障指南指向单独的 User's Guide 才有 technical specifications；dl.dell.com 上编号 user's guide2 至 guide8 打开的是重装系统或 Storage Manager 说明，没有规格表。处理器频率和机箱尺寸没有从第三方手册站抄入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-745n_administrator%20guide_en-us.pdf",
+      "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-745n_user%27s%20guide_en-us.pdf",
+      "https://www.dell.com/support/product-details/en-ca/product/powervault-745n/docs"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "PowerVault 745N",
+    "alias_written": "",
+    "pdf_filename": "存储-戴尔_易安信/powervault-745n_administrator_guide_en-us.pdf",
+    "field_count": 8,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 3858,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-00791",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "PowerVault",
+    "model": "PowerVault 750N",
+    "disposition": "待核",
+    "official_model": "PowerVault 750N",
+    "source_kind": "三方",
+    "source_name": "Manualzilla",
+    "page_url": "https://manualzilla.com/doc/7445403/dell-powervault-755n-system-information",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "外形",
+        "name": "形态",
+        "value": "The PowerVault 750N NAS appliance, which can be a tower or rack mounted system, uses a split bus and has eight drives."
+      },
+      {
+        "section": "磁盘",
+        "name": "介质仓",
+        "value": "Two drives are in the drive media bay and six drives are in the drive internal bay."
+      },
+      {
+        "section": "系统",
+        "name": "操作系统盘",
+        "value": "The operating system is installed on the two drives in the media bay, which are configured as mirrored RAID 1 drives."
+      },
+      {
+        "section": "数据",
+        "name": "数据盘",
+        "value": "Data is stored on the remaining six drives that are configured as RAID 5 drives."
+      },
+      {
+        "section": "系统",
+        "name": "操作系统",
+        "value": "The Microsoft Windows Powered operating system and boot sectors are installed on two RAID 1 (mirrored) hard-disk drives."
+      },
+      {
+        "section": "管理",
+        "name": "无头",
+        "value": "These systems are “headless” systems that are managed through the onboard Ethernet connection; they operate without a keyboard, monitor, or mouse."
+      },
+      {
+        "section": "控制器",
+        "name": "RAID 卡",
+        "value": "Dell PowerEdge Expandable RAID Controller 3/Dual Channel (PERC 3/DC) and PERC 3/QC controllers that are included with the PowerVault 750N or 755N NAS appliance."
+      },
+      {
+        "section": "接口",
+        "name": "SCSI 速率",
+        "value": "Each channel supports SCSI data transfer rates of up to 160 megabytes (MB) per second per channel."
+      },
+      {
+        "section": "虚拟盘",
+        "name": "每控制器",
+        "value": "You can create a maximum of 40 virtual disks per controller."
+      }
+    ],
+    "summary": "Manualzilla 转载的 2001 年戴尔管理员指南把 PowerVault 750N 写成塔式或机架、共八块盘，介质仓两块做 RAID 1，其余六块做 RAID 5。",
+    "basis": "dl.dell.com 与 downloads.dell.com 上的 powervault-750n 管理员指南、服务手册和用户指南链接返回失败。Manualzilla 页面转载 Dell PowerVault 750N and 755N NAS Appliances System Administrator's Guide，文内 June 2001、P/N 7E309 Rev. A00、www.dell.com。只采用点名 750N 的八盘段落。755N 的五盘、机架句没有写入。外置柜建议的 11 块盘 RAID-5 没有写入。置信度低。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "低",
+    "searched_urls": [
+      "https://manualzilla.com/doc/7445403/dell-powervault-755n-system-information",
+      "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-750n_administrator%20guide_en-us.pdf",
+      "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-750n_service%20manual_en-us.pdf",
+      "https://downloads.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-750n_admin%20guide_en-us.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 9,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-00792",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "PowerVault",
+    "model": "PowerVault 755N",
+    "disposition": "待核",
+    "official_model": "PowerVault 755N",
+    "source_kind": "三方",
+    "source_name": "Manualzilla",
+    "page_url": "https://manualzilla.com/doc/7445403/dell-powervault-755n-system-information",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "外形",
+        "name": "形态",
+        "value": "The PowerVault 755N NAS appliance, which is a rack mounted system, uses a split bus and has five drives."
+      },
+      {
+        "section": "磁盘",
+        "name": "盘位",
+        "value": "One drive is in the drive media bay and four drives are in the standard bay."
+      },
+      {
+        "section": "系统",
+        "name": "操作系统盘",
+        "value": "The operating system is installed on two mirrored RAID 1 drives."
+      },
+      {
+        "section": "数据",
+        "name": "数据盘",
+        "value": "Data is stored on the remaining three drives that are configured as RAID 5 drives."
+      },
+      {
+        "section": "系统",
+        "name": "操作系统",
+        "value": "The Microsoft Windows Powered operating system and boot sectors are installed on two RAID 1 (mirrored) hard-disk drives."
+      },
+      {
+        "section": "管理",
+        "name": "无头",
+        "value": "These systems are “headless” systems that are managed through the onboard Ethernet connection; they operate without a keyboard, monitor, or mouse."
+      },
+      {
+        "section": "控制器",
+        "name": "RAID 卡",
+        "value": "Dell PowerEdge Expandable RAID Controller 3/Dual Channel (PERC 3/DC) and PERC 3/QC controllers that are included with the PowerVault 750N or 755N NAS appliance."
+      },
+      {
+        "section": "接口",
+        "name": "SCSI 速率",
+        "value": "Each channel supports SCSI data transfer rates of up to 160 megabytes (MB) per second per channel."
+      }
+    ],
+    "summary": "同一份转载指南把 PowerVault 755N 写成机架、分总线、五块盘：两块镜像装系统，其余三块 RAID 5 放数据。",
+    "basis": "来源与 750N 相同，P/N 7E309，June 2001。只采用点名 755N 的五盘段落。750N 的八盘和塔式句没有写入。戴尔原文 PDF 链接返回失败，所以 source_kind 记三方、置信度低。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "低",
+    "searched_urls": [
+      "https://manualzilla.com/doc/7445403/dell-powervault-755n-system-information",
+      "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-755n_administrator%20guide_en-us.pdf",
+      "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-755n_service%20manual_en-us.pdf",
+      "https://downloads.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-755n_administrator%20guide_en-us.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 8,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-00793",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "PowerVault",
+    "model": "PowerVault 770N",
+    "disposition": "待核",
+    "official_model": "PowerVault 770N",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-770n_user%27s%20guide6_en-us.pdf",
+    "pdf_url": "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-770n_user%27s%20guide6_en-us.pdf",
+    "fields": [
+      {
+        "section": "处理器",
+        "name": "微处理器",
+        "value": "One or two Intel Xeon microprocessors with 512 KB cache."
+      },
+      {
+        "section": "磁盘",
+        "name": "硬盘",
+        "value": "Support for up to eight 1-inch, internal Ultra320 or Ultra160 SCSI hard drives."
+      },
+      {
+        "section": "磁盘",
+        "name": "介质仓",
+        "value": "Support for two additional hard drives in the system's media bay."
+      },
+      {
+        "section": "RAID",
+        "name": "级别",
+        "value": "Support for RAID levels 0, 1, 5, and 10."
+      },
+      {
+        "section": "网络",
+        "name": "NIC",
+        "value": "One integrated 10/100/1000 NIC, which provides an Ethernet interface."
+      },
+      {
+        "section": "系统",
+        "name": "操作系统",
+        "value": "Your system supports the Microsoft Windows Powered operating system."
+      },
+      {
+        "section": "电源",
+        "name": "电源",
+        "value": "Up to two hot-pluggable, 730-W power supplies with optional 1 + 1 redundant configuration."
+      },
+      {
+        "section": "规格",
+        "name": "Hard drives",
+        "value": "up to eight 1-inch, internal Ultra320 SCSI"
+      },
+      {
+        "section": "规格",
+        "name": "Wattage",
+        "value": "730 W (AC)"
+      },
+      {
+        "section": "外形",
+        "name": "机架高度",
+        "value": "21.7 cm (8.56 inches [5 U])"
+      },
+      {
+        "section": "外形",
+        "name": "机架重量",
+        "value": "40.9 kg (90 lb), maximum configuration"
+      },
+      {
+        "section": "外形",
+        "name": "塔式高度",
+        "value": "44.5 cm (17.5 inches)"
+      }
+    ],
+    "summary": "PowerVault 770N 用户指南写明一或两颗 Xeon、最多八块 Ultra320/Ultra160 盘，另可在介质仓加两块盘，机架高度 5U。",
+    "basis": "pdftotext 自 powervault-770n_user's guide6_en-us.pdf。标题 Dell PowerVault 770N NAS Systems User's Guide，© 2002 Dell Computer Corporation。System Features 写 Ultra320 or Ultra160 以及介质仓另两块盘；Technical Specifications 的硬盘单元格只写 up to eight 1-inch, internal Ultra320 SCSI，两句都保留。机架宽度 48.0 cm、深度 62.9 cm 和塔式重量没有写入。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "高",
+    "searched_urls": [
+      "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-770n_user%27s%20guide6_en-us.pdf",
+      "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-770n_user%27s%20guide6_zh-cn.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-00794",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "PowerVault",
+    "model": "PowerVault 775N",
+    "disposition": "待核",
+    "official_model": "PowerVault 775N",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-775n_service%20manual_en-us.pdf",
+    "pdf_url": "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-775n_service%20manual_en-us.pdf",
+    "fields": [
+      {
+        "section": "处理器",
+        "name": "微处理器",
+        "value": "One or two Intel Xeon microprocessors with an internal operating speed of at least 1.8 GHz, a 512 KB cache, and a front-side (external) bus speed of 400 MHz."
+      },
+      {
+        "section": "内存",
+        "name": "最小内存",
+        "value": "A minimum of 512 MB of system memory."
+      },
+      {
+        "section": "磁盘",
+        "name": "SCSI hard drives",
+        "value": "up to five 1-inch, internal Ultra3 SCSI"
+      },
+      {
+        "section": "磁盘",
+        "name": "特性",
+        "value": "Support for up to five 1-inch, internal Ultra3 SCSI hard drives with hot-plug capability."
+      },
+      {
+        "section": "RAID",
+        "name": "板载",
+        "value": "An integrated RAID on motherboard (ROMB) incorporates a 128-MB cache memory module, a RAID battery, and a RAID key."
+      },
+      {
+        "section": "网络",
+        "name": "NIC",
+        "value": "Two integrated 10/100/1000 NICs, which provide an Ethernet interface."
+      },
+      {
+        "section": "系统",
+        "name": "操作系统",
+        "value": "Your system supports the Microsoft Windows Powered operating system."
+      },
+      {
+        "section": "电源",
+        "name": "电源",
+        "value": "Up to two hot-pluggable, 500-W AC or DC power supplies in a 1 + 1 redundant configuration."
+      },
+      {
+        "section": "电源",
+        "name": "Wattage",
+        "value": "500 W (AC)"
+      },
+      {
+        "section": "外形",
+        "name": "Height",
+        "value": "8.56 cm (3.375 inches)"
+      },
+      {
+        "section": "外形",
+        "name": "Depth",
+        "value": "69.85 cm (27.5 inches)"
+      },
+      {
+        "section": "外形",
+        "name": "Weight",
+        "value": "maximum 25 kg (55 lbs)"
+      }
+    ],
+    "summary": "PowerVault 775N 服务手册写明最多两颗 1.8 GHz 起的 Xeon、五块可热插拔 Ultra3 SCSI 盘和 500 W 冗余电源。",
+    "basis": "pdftotext 自 powervault-775n_service manual_en-us.pdf。标题 Dell PowerVault 775N Systems Service Manual，Initial release 2 Jul 2002。硬盘单元格是 up to five 1-inch, internal Ultra3 SCSI。System Features 的热插拔句和 ROMB 128 MB 缓存写在同一本手册。宽度 48.26 cm 没有写入。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "高",
+    "searched_urls": [
+      "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-775n_service%20manual_en-us.pdf",
+      "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-775n_user%27s%20guide13_en-us.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-00800",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Storage",
+    "model": "NAS120",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "戴尔 PowerVault 与 NX 资料里没有型号 NAS120。",
+    "basis": "检索 NAS120、PowerVault NAS120 和 Storage NAS120，没有落到戴尔产品页或规格 PDF。NX 家族手册出现的是 NX1950、NX300、NX3200、NX430 等型号。EMC NS-120 与 NAS120 不是大小写、空格或连字符差异，不改名，也没有抄 NS-120 的盘位。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://i.dell.com/sites/csdocuments/shared-content_data-sheets_documents/en/ss652_powervault_nx300.pdf",
+      "https://i.dell.com/sites/doccontent/shared-content/data-sheets/en/Documents/DS615_PowerVault_MD_NX_Family_Brochure.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-00801",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Storage",
+    "model": "NAS700",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "戴尔资料里没有型号 NAS700。",
+    "basis": "检索 NAS700、PowerVault NAS700 和 Storage NAS700，没有官方产品页。PowerVault NX 与 FluidFS 手册写的是 NX300、NX3500、NX3600，不是 NAS700。没有把这些型号的容量写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://i.dell.com/sites/content/shared-content/data-sheets/en/Documents/FluidFSOverview.pdf",
+      "https://i.dell.com/sites/doccontent/shared-content/data-sheets/en/Documents/DS615_PowerVault_MD_NX_Family_Brochure.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-03278",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Storage Center",
+    "model": "SC1430",
+    "disposition": "删除候选",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://i.dell.com/sites/doccontent/shared-content/solutions/en/Documents/pedge_sc1430_dcta_us.pdf",
+    "pdf_url": "https://i.dell.com/sites/doccontent/shared-content/solutions/en/Documents/pedge_sc1430_dcta_us.pdf",
+    "fields": [],
+    "summary": "戴尔环境数据表把 SC1430 标成 PowerEdge 服务器，不是 Storage Center 存储阵列。",
+    "basis": "pdftotext 自 pedge_sc1430_dcta_us.pdf。页首 PRODUCT: PowerEdge SC1430，REGULATORY MODEL: DCTA，EFFECTIVE DATE: April 18, 2008。全文没有 Storage Center。支持页产品名也是 PowerEdge SC1430，操作系统列表是服务器系统。服务器尺寸和硬盘接口没有写入存储规格。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://i.dell.com/sites/doccontent/shared-content/solutions/en/Documents/pedge_sc1430_dcta_us.pdf",
+      "https://www.dell.com/support/product-details/en-ed/product/poweredge-1430sc/resources/manuals",
+      "https://www.dell.com/support/home/en-us/drivers/supportedos/poweredge-1430sc",
+      "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-1430sc_owner%27s%20manual_en-us.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "命名不符",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "archived": "是",
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-03279",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Storage Center",
+    "model": "SC2000",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "入门指南的型号是 SCv2000 与 SCv2020，没有一行叫 SC2000。",
+    "basis": "pdftotext 自 storage-sc2000_setup-guide_en-us.pdf。封面 Dell Storage Center SCv2000 and SCv2020 Storage System Getting Started Guide，Regulatory Model E09J, E10J，2016-12 Rev. A00。驱动行分成 SCv2000 的 12 块 3.5 英寸和 SCv2020 的 24 块 2.5 英寸，没有 SC2000 行。链接路径里的 storage-sc2000 是系列入口。少一个 v 不属于大小写、空格、连字符或订货码前后缀，不改名，也没有抄 SCv2000 的 12 盘行。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://dl.dell.com/topicspdf/storage-sc2000_setup-guide_en-us.pdf",
+      "https://www.dell.com/support/kbdoc/en-us/000178218/scv2000-series-compellent-reference-articles"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-03280",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Storage Center",
+    "model": "SC2020",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "同一本入门指南把 24 盘型号写成 SCv2020，不是 SC2020。",
+    "basis": "Getting Started Guide 规格表的 2.5 英寸 24 盘行标题是 SCv2020。正文没有不带 v 的 SC2020。多出的 v 不能按写法偏差删掉，本库另有 SCv2020 条目。SCv2020 的盘数、深度和重量没有写入 SC2020。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://dl.dell.com/topicspdf/storage-sc2000_setup-guide_en-us.pdf",
+      "https://www.dell.com/support/manuals/en-us/storage-sc2000/scv2000scv2020gsg/technical-specifications?guid=guid-0787b85d-bf9b-4888-a3bb-e8b21a19316b&lang=en-us"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-03272",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Storage Center",
+    "model": "SC230",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "戴尔 SC 扩展柜与阵列手册里没有 SC230。",
+    "basis": "检索 SC230 与 Storage Center SC230，没有产品页。SCv2000 入门指南的扩展柜是 SC100 和 SC120，SC7020 规格书列出的扩展柜是 SC200、SC220、SC280、SC400、SC420。没有把 SC220 或 SC200 的盘位写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://dl.dell.com/topicspdf/storage-sc2000_setup-guide_en-us.pdf",
+      "https://i.dell.com/sites/doccontent/shared-content/data-sheets/en/Documents/dell_storage_SC7020_spec_China.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-03281",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Storage Center",
+    "model": "SC3020",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "用户手册的型号是 SCv3020，全文没有不带 v 的 SC3020。",
+    "basis": "pdftotext 自 storage-scv3000,storage-scv3020_Owners-Manual_en-us.pdf。标题 Dell SCv3000 and SCv3020 Storage System Owner's Manual，文档号 680-137-001，Revision A，October 2017。规格表驱动行是 SCv3020 Up to 30 2.5-in. SAS。全文检索没有独立的 SC3020。不改名，30 盘、150 盘上限和重量没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://dl.dell.com/topicspdf/storage-scv3000,storage-scv3020_Owners-Manual_en-us.pdf",
+      "https://www.dell.com/support/kbdoc/en-us/000178226/scv3000-series-compellent-reference-articles"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-03285",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Storage Center",
+    "model": "SC7000",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "戴尔中端阵列写的是 SC7020，没有 SC7000。",
+    "basis": "SC7020 用户手册和规格书的型号是 SC7020 / SC7020F。7000 与 7020 数字不同，不能按写法偏差改名。检索没有 SC7000 产品页。SC7020 的 30 盘和 500 盘上限没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://dl.dell.com/topicspdf/sc7020-om_en-us_en-us.pdf",
+      "https://www.dell.com/support/kbdoc/en-us/000178219/sc7020-series-compellent-reference-articles",
+      "https://i.dell.com/sites/doccontent/shared-content/data-sheets/en/Documents/dell_storage_SC7020_spec_China.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-03294",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Storage Center",
+    "model": "SCv2020",
+    "disposition": "完全匹配",
+    "official_model": "SCv2020",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://www.dell.com/support/manuals/en-us/storage-sc2000/scv2000scv2020gsg/technical-specifications?guid=guid-0787b85d-bf9b-4888-a3bb-e8b21a19316b&lang=en-us",
+    "pdf_url": "https://dl.dell.com/topicspdf/storage-sc2000_setup-guide_en-us.pdf",
+    "fields": [
+      {
+        "section": "磁盘",
+        "name": "SAS hard drives",
+        "value": "SCv2020: Up to 24 2.5-inch SAS hot-swappable hard drives (6.0 Gbps), six drive minimum"
+      },
+      {
+        "section": "扩展",
+        "name": "扩展柜",
+        "value": "The SCv2020 supports up to 12 SC100 expansion enclosures or 6 SC120 expansion enclosures."
+      },
+      {
+        "section": "容量",
+        "name": "单链",
+        "value": "Storage Center supports up to 168 drives in one redundant-path SAS chain"
+      },
+      {
+        "section": "控制器",
+        "name": "IO",
+        "value": "Up to two hot-swappable storage controllers with the following IO options: Two 16 Gbps Fibre Channel ports; Four 8 Gbps Fibre Channel ports; Two 10 Gbps iSCSI ports; Four 1 Gbps iSCSI ports; Four 12 Gbps SAS ports"
+      },
+      {
+        "section": "RAID",
+        "name": "管理",
+        "value": "RAID management using Dell Storage Manager Client 2016 R2"
+      },
+      {
+        "section": "电源",
+        "name": "Wattage",
+        "value": "580 W (maximum wattage: 584 W)"
+      },
+      {
+        "section": "电源",
+        "name": "Voltage",
+        "value": "100–240 VAC (7.6–3.0 A)"
+      },
+      {
+        "section": "外形",
+        "name": "Height",
+        "value": "8.79 cm (3.46 in.)"
+      },
+      {
+        "section": "外形",
+        "name": "Width",
+        "value": "48.2 cm (18.98 in.)"
+      },
+      {
+        "section": "外形",
+        "name": "Depth",
+        "value": "SCv2020: 52.3 cm (20.59 in.)"
+      },
+      {
+        "section": "外形",
+        "name": "Weight",
+        "value": "SCv2020: 24 kg (53 lb)"
+      },
+      {
+        "section": "环境",
+        "name": "Operating",
+        "value": "10°C to 35°C (50°F to 95°F) with a maximum temperature gradation of 20°C per hour"
+      }
+    ],
+    "summary": "SCv2000/SCv2020 入门指南把 SCv2020 写成最多 24 块 2.5 英寸 SAS 盘，深度 52.3 cm，最大重量 24 kg。",
+    "basis": "pdftotext 自 storage-sc2000_setup-guide_en-us.pdf。封面 Dell Storage Center SCv2000 and SCv2020 Storage System Getting Started Guide，2016-12，Rev. A00，Regulatory Model E09J, E10J，没有写明哪个监管型号对应 SCv2020。只取标了 SCv2020 的驱动、扩展柜、深度和重量行。SCv2000 的 12 块 3.5 英寸盘、深度 57.6 cm 和 28.9 kg 没有写入。168 盘和控制器 IO 是该表里未按型号拆开的句子。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://dl.dell.com/topicspdf/storage-sc2000_setup-guide_en-us.pdf",
+      "https://dl.dell.com/topicspdf/storage-sc2000_owners-manual_en-us.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "SCv2020",
+    "alias_written": "",
+    "pdf_filename": "存储-戴尔_易安信/storage-sc2000_setup-guide_en-us.pdf",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 3888,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-03295",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Storage Center",
+    "model": "SCv2080",
+    "disposition": "完全匹配",
+    "official_model": "SCv2080",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://www.dell.com/support/manuals/en-us/storage-sc2080/scv2080om/technical-specifications?guid=guid-6a2b3d5c-c4c2-4d06-9459-57cec4f981e2&lang=en-us",
+    "pdf_url": "https://dl.dell.com/topicspdf/storage-sc2080_owners-manual_en-us.pdf",
+    "fields": [
+      {
+        "section": "磁盘",
+        "name": "SAS hard drives",
+        "value": "Up to 84 3.5-inch SAS hot-swappable hard drives (6.0 Gbps)"
+      },
+      {
+        "section": "磁盘",
+        "name": "排列",
+        "value": "The SCv2080 storage system supports up to 84 3.5-inch hot-swappable SAS hard drives installed in a two-drawer, three-row, 14-column configuration."
+      },
+      {
+        "section": "控制器",
+        "name": "配置",
+        "value": "The SCv2080 ships with two redundant power supply units, five redundant cooling fans, and up to two redundant storage controllers."
+      },
+      {
+        "section": "控制器",
+        "name": "IO",
+        "value": "Two hot-swappable storage controllers with the following IO options: Two 16 Gbps Fibre Channel ports; Four 8 Gbps Fibre Channel ports; Two 10 Gbps iSCSI ports; Four 1 Gbps iSCSI ports; Four 12 Gbps SAS ports"
+      },
+      {
+        "section": "扩展",
+        "name": "SC180",
+        "value": "Storage Center supports up to 168 drives on a single redundant-path SAS chain. The SCv2080 storage system supports one SC180."
+      },
+      {
+        "section": "RAID",
+        "name": "管理",
+        "value": "RAID management using Dell Storage Client 2015 R1"
+      },
+      {
+        "section": "电源",
+        "name": "Wattage",
+        "value": "2.8 kW"
+      },
+      {
+        "section": "电源",
+        "name": "Voltage",
+        "value": "200–240 VAC (16 A)"
+      },
+      {
+        "section": "外形",
+        "name": "Height",
+        "value": "22.23 cm (8.8 inches)"
+      },
+      {
+        "section": "外形",
+        "name": "Depth",
+        "value": "96 cm (38 inches)"
+      },
+      {
+        "section": "外形",
+        "name": "Weight",
+        "value": "130.1 kg (287 lb)"
+      },
+      {
+        "section": "环境",
+        "name": "Operating",
+        "value": "10°C to 35°C (50°F to 95°F) with a maximum temperature gradation of 20°C per hour"
+      }
+    ],
+    "summary": "SCv2080 用户手册规格表写明最多 84 块 3.5 英寸 SAS 盘、可加一台 SC180、电源 2.8 kW、最大重量 130.1 kg。",
+    "basis": "pdftotext 自 storage-sc2080_owners-manual_en-us.pdf。标题 Dell Storage Center SCv2080 Storage System Owner's Manual，文档号 J4580，Revision A02，June 2016。规格表只针对 SCv2080。深度取 front surface to rear surface 的 96 cm；安装耳到后端面的 91.44 cm 和无机重量 62.1 kg 没有写入。散热单元格 pdftotext 为 191-147 W，未采用。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://dl.dell.com/topicspdf/storage-sc2080_owners-manual_en-us.pdf",
+      "https://dl.dell.com/topicspdf/storage-sc2080_deployment-guide_en-us.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "SCv2080",
+    "alias_written": "",
+    "pdf_filename": "存储-戴尔_易安信/storage-sc2080_owners-manual_en-us.pdf",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 3889,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-03298",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Storage Center",
+    "model": "SCv4020",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "戴尔手册的型号是 SC4020，没有 SCv4020。",
+    "basis": "Dell 支持库手册标题是 SC4020 Storage System Owner's Manual，技术规格写的是 an SC4020 storage system。多出来的 v 不属于可改名范围。SC4020 的 24 块 2.5 英寸盘、580 W 和 24 kg 没有写入。topicspdf 上的 sc4020-om_en-us.pdf 下载失败，依据是戴尔手册页。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.dell.com/support/manuals/en-us/dell-compellent-sc4020/sc4020om/technical-specifications?guid=guid-347d62c2-6448-4a49-b7ca-f5768991f561&lang=en-us",
+      "https://dl.dell.com/topicspdf/sc4020-om_en-us.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-03408",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Storage Center",
+    "model": "SCv5020",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "规格书标题是 SC5020，全文没有 SCv5020。",
+    "basis": "pdftotext 自 SC5020-spec-sheet-DellEMC.pdf。标题 DELL EMC SC SERIES SC5020 STORAGE ARRAY。全文检索没有 SCv5020。多一个 v 不改名。SC5020 规格书里的 3U、30 个 2.5 英寸盘位、128GB 内存和 222 盘上限没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://i.dell.com/sites/doccontent/shared-content/data-sheets/en/Documents/SC5020-spec-sheet-DellEMC.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00802",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Storage NX",
+    "model": "NX1950",
+    "disposition": "待核",
+    "official_model": "PowerVault NX1950",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-nx1950_setup%20guide4_es-mx.pdf",
+    "pdf_url": "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-nx1950_setup%20guide4_es-mx.pdf",
+    "fields": [
+      {
+        "section": "处理器",
+        "name": "Processor type",
+        "value": "Two dual-core Intel Xeon processors 5100 Sequence"
+      },
+      {
+        "section": "系统",
+        "name": "操作系统",
+        "value": "Your system supports Microsoft Windows Unified Data Storage Server 2003 Standard and Enterprise x64 Editions operating system."
+      },
+      {
+        "section": "内存",
+        "name": "Minimum RAM",
+        "value": "4 GB (four 1 GB modules)"
+      },
+      {
+        "section": "内存",
+        "name": "Maximum RAM",
+        "value": "8 GB"
+      },
+      {
+        "section": "磁盘",
+        "name": "SAS hard drives",
+        "value": "Two 3.5-inch, internal, hot-plug, (optional) with backplane support"
+      },
+      {
+        "section": "磁盘",
+        "name": "系统盘",
+        "value": "15000 rpm hard drives configured into a RAID1 array for fault tolerant operating system operations."
+      },
+      {
+        "section": "接口",
+        "name": "Storage",
+        "value": "Two x4 SAS or two LC Fibre Channel ports"
+      },
+      {
+        "section": "网络",
+        "name": "NIC",
+        "value": "Four RJ-45 (for integrated 1-GB NICs)"
+      },
+      {
+        "section": "电源",
+        "name": "冗余",
+        "value": "Two hot-pluggable, 670-W power supplies in a 1 + 1 redundant configuration."
+      },
+      {
+        "section": "外形",
+        "name": "Height",
+        "value": "4.29 cm (1.69 in)"
+      },
+      {
+        "section": "外形",
+        "name": "Depth",
+        "value": "76.2 cm (30 in)"
+      },
+      {
+        "section": "外形",
+        "name": "Weight",
+        "value": "17.69 kg (39 lb)"
+      }
+    ],
+    "summary": "PowerVault NX1950 入门指南写明两颗双核 Xeon 5100、4 GB 起可到 8 GB、两块热插拔 SAS 系统盘做 RAID 1，以及 670 W 冗余电源。",
+    "basis": "pdftotext 自 powervault-nx1950_setup guide4_es-mx.pdf。文内英文标题 Dell PowerVault NX1950 Systems Getting Started With Your System，Model EMU01，September 2006，P/N NR698 Rev. A00。规格取英文 Technical Specifications 与 System Features。同站点 en-us setup guide 打开的是接线说明，没有这张规格表。特性里的网卡还写了 2-Gbps，规格表单元格是 1-GB NICs，字段用规格表。宽度 48.26 cm 没有写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-nx1950_setup%20guide4_es-mx.pdf",
+      "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-nx1950_setup%20guide_en-us.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00804",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Storage NX",
+    "model": "NX300",
+    "disposition": "待核",
+    "official_model": "PowerVault NX300",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://i.dell.com/sites/csdocuments/shared-content_data-sheets_documents/en/ss652_powervault_nx300.pdf",
+    "pdf_url": "https://i.dell.com/sites/csdocuments/shared-content_data-sheets_documents/en/ss652_powervault_nx300.pdf",
+    "fields": [
+      {
+        "section": "系统",
+        "name": "Operating System",
+        "value": "Windows Storage Server 2008 R2 (Standard Edition and Workgroup Edition)"
+      },
+      {
+        "section": "协议",
+        "name": "File Access Protocols",
+        "value": "CIFS, NFS, FTP"
+      },
+      {
+        "section": "外形",
+        "name": "Form Factor",
+        "value": "1U rack-mount system"
+      },
+      {
+        "section": "处理器",
+        "name": "Processors",
+        "value": "Supported Single, quad-core 5506 Westmere processors"
+      },
+      {
+        "section": "内存",
+        "name": "Memory",
+        "value": "6 GB DDR3"
+      },
+      {
+        "section": "磁盘",
+        "name": "Internal Storage",
+        "value": "Up to 4, 3.5” SATA"
+      },
+      {
+        "section": "容量",
+        "name": "Max Internal Capacity",
+        "value": "8 TB raw (With 2TB SATA)"
+      },
+      {
+        "section": "磁盘",
+        "name": "Drives Supported",
+        "value": "SATA (7.2K): 250 GB, 500 GB, 1TB, 2TB"
+      },
+      {
+        "section": "RAID",
+        "name": "RAID Controller",
+        "value": "H700 (internal drives)"
+      },
+      {
+        "section": "RAID",
+        "name": "出厂选项",
+        "value": "R1 + R5/R1 + R6"
+      },
+      {
+        "section": "可用性",
+        "name": "Availability",
+        "value": "Hot-plug hard drives, Hot-plug power (optional)"
+      },
+      {
+        "section": "集群",
+        "name": "Cluster Support",
+        "value": "No"
+      }
+    ],
+    "summary": "戴尔 PowerVault NX300 数据表把它写成 1U、Windows Storage Server 2008 R2，表内最大原始容量 8 TB，最多四块 3.5 英寸 SATA。",
+    "basis": "pdftotext 自 ss652_powervault_nx300.pdf。页眉 Dell PowerVault NX300，© 2010 Dell Inc.，文内编号 SS652_PowerVault_NX300_091709_051011。规格取表内单元格。正文另有 its maximum 4TB capacity，与表内 8 TB raw (With 2TB SATA) 不一致，4TB 句没有写入字段。处理器单元格原文是 Supported Single, quad-core 5506 Westmere processors。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://i.dell.com/sites/csdocuments/shared-content_data-sheets_documents/en/ss652_powervault_nx300.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  }
+]
