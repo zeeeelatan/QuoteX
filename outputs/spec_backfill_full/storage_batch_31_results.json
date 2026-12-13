@@ -1,0 +1,1427 @@
+[
+  {
+    "standard_id": "STO-02714",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "日立/HDS",
+    "series": "NAS",
+    "model": "NAS 1300C",
+    "disposition": "待核",
+    "official_model": "1300c",
+    "source_kind": "三方",
+    "source_name": "联想商城",
+    "page_url": "https://item.lenovo.com.cn/product/5750.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "节点",
+        "name": "NAS 节点数量",
+        "value": "2"
+      },
+      {
+        "section": "处理器",
+        "name": "每节点CPU数量",
+        "value": "2"
+      },
+      {
+        "section": "内存",
+        "name": "每节点内存数量",
+        "value": "8G"
+      },
+      {
+        "section": "接口",
+        "name": "每节点FC接口（1/2/4G ）数量",
+        "value": "4"
+      },
+      {
+        "section": "网络",
+        "name": "每节点以太网端口数量",
+        "value": "20"
+      },
+      {
+        "section": "容量",
+        "name": "集群支持系统容量",
+        "value": "512TB"
+      },
+      {
+        "section": "文件系统",
+        "name": "文件系统数量",
+        "value": "256"
+      },
+      {
+        "section": "文件系统",
+        "name": "文件系统大小",
+        "value": "16TB"
+      },
+      {
+        "section": "性能",
+        "name": "系统最大IOP/s性能指标",
+        "value": "159000 OPS"
+      },
+      {
+        "section": "协议",
+        "name": "FTP并行访问数量",
+        "value": "500"
+      },
+      {
+        "section": "配额",
+        "name": "磁盘配额支持能力",
+        "value": "支持"
+      },
+      {
+        "section": "协议",
+        "name": "协议支持能力",
+        "value": "CIFS、NFS、FTP、NDMP、SNMP, NTP, SMTP, ssh/ssl"
+      }
+    ],
+    "summary": "联想商城 Lenovo-HDS Essential NAS 规格表单列 1300c：每节点内存 8G，最大 159000 OPS，集群容量 512TB。库内写法是 NAS 1300C。",
+    "basis": "页面标题为 Lenovo-HDS Essential NAS。技术规格表头是 Lenovo-HDS Essential NAS，随后三列型号为 1100c、1300c、1500c。1300c 列：NAS 节点数量 2，每节点CPU数量 2，每节点内存数量 8G，每节点FC接口（1/2/4G ）数量 4，每节点以太网端口数量 20，集群支持系统容量 512TB，文件系统数量 256，文件系统大小 16TB，系统最大IOP/s性能指标 159000 OPS，FTP并行访问数量 500，磁盘配额支持能力 支持。协议支持能力整格写 CIFS、NFS、FTP、NDMP、SNMP, NTP, SMTP, ssh/ssl，没有按型号再分行。1100c 的 4G、120000 OPS 和 1500c 的 16G、174000 OPS 没有写入。日立评论 PDF r2008_02_104 只写 Essential NAS Platform 的 Max. 16-Gbyte memory/NAS node，没有点名 1300c，未采用。The Register 2008-03-04 把 1300c 写成 16GB RAM，与本表 8G 不一致，未采用。库内型号把系列名 NAS 粘在 1300C 前，且 C 与表头 1300c 大小写不同，不改名。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://item.lenovo.com.cn/product/5750.html",
+      "https://www.hitachi.com/content/dam/hitachi/global/en/insights/media/hitachihyoron/2008/r2008_02/r2008_02_104.pdf",
+      "https://www.theregister.com/off-prem/2008/03/04/hds-flaunts-swollen-nas-and-search-suite/945353",
+      "https://www.manuallib.com/file/2061396/"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02715",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "日立/HDS",
+    "series": "NAS",
+    "model": "NAS 2200",
+    "disposition": "待核",
+    "official_model": "Hitachi High performance NAS Platform 2200",
+    "source_kind": "三方",
+    "source_name": "SPEC",
+    "page_url": "https://spec.org/sfs97r1/results/res2007q3/sfs97r1-20070614-00288.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "型号",
+        "name": "Model Name",
+        "value": "Hitachi High performance NAS Platform 2200, 2 node active/active cluster"
+      },
+      {
+        "section": "处理器",
+        "name": "Processor",
+        "value": "1.2 GHz PPC 7457B + FPGAs"
+      },
+      {
+        "section": "处理器",
+        "name": "# of Processors",
+        "value": "2 core, 2 chip, 1 core/chip + 14 FPGAs"
+      },
+      {
+        "section": "缓存",
+        "name": "Primary Cache",
+        "value": "64KBD(I+D) on chip per cpu"
+      },
+      {
+        "section": "缓存",
+        "name": "Secondary Cache",
+        "value": "512KB(I+D) on chip per cpu"
+      },
+      {
+        "section": "缓存",
+        "name": "Other Cache",
+        "value": "16 GB in Hitachi High performance NAS Platform servers"
+      },
+      {
+        "section": "内存",
+        "name": "Memory Size",
+        "value": "47.6 GB in Hitachi High performance NAS Platform servers (not including other_cache_size and NVRAM), 80 GB in HDS USP 1100"
+      },
+      {
+        "section": "内存",
+        "name": "NVRAM Size",
+        "value": "4 GB in Hitachi High performance NAS Platform servers"
+      },
+      {
+        "section": "内存",
+        "name": "NVRAM Description",
+        "value": "72 hour battery backed"
+      },
+      {
+        "section": "网络",
+        "name": "Network Controller Desc.",
+        "value": "6-port, 1Gbps Ethernet, aggregated"
+      },
+      {
+        "section": "接口",
+        "name": "Disk Controller",
+        "value": "Integrated quad port 4Gbps FC"
+      },
+      {
+        "section": "集群",
+        "name": "cluster links",
+        "value": "Hitachi High performance NAS Platform servers were directly connected with dual 10Gb Ethernet cluster links."
+      }
+    ],
+    "summary": "SPEC 提交的被测型号写明 Hitachi High performance NAS Platform 2200，两节点主动/主动集群，处理器 1.2 GHz PPC 7457B，集群链路为双 10Gb 以太网。",
+    "basis": "SPECsfs97_R1.v3 结果页 Vendor 为 Hitachi Data Systems，Model Name 为 Hitachi High performance NAS Platform 2200, 2 node active/active cluster。Hardware Available February 2006，Date Tested May 2007。处理器、缓存、内存、NVRAM、网口和 Disk Controller 取自该提交的配置表。Memory Size 单元格后半句 80 GB in HDS USP 1100 是后端阵列，不是 2200 自身内存。Other Notes 写 high memory option installed，以及 14 (7 per Hitachi High performance NAS Platform) FPGAs for NFS，总 FPGA 24 (12 per node)；盘数 384 和 Seagate 146GB 写在 USP 1100 配置里，没有写入。日立生命周期页把该机记为 HNAS 2200，只有 GA / 停售 / EOSL 日期，没有硬件表。库内型号把系列名 NAS 粘在 2200 前，不改名。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://spec.org/sfs97r1/results/res2007q3/sfs97r1-20070614-00288.html",
+      "https://knowledge.hitachivantara.com/portal/app/portlets/results/viewsolution.jsp?solutionid=242403050063946",
+      "https://kb.hitachivantara.com/portal/app/portlets/results/view2.jsp?k2dockey=242403040002249"
+    ],
+    "alias": "HNAS 2200",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02725",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "日立/HDS",
+    "series": "Thunder",
+    "model": "9990",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "日立 Lightning 9900 / 9900 V 规格表里没有型号 9990。",
+    "basis": "pdftotext 自 DISK-378-06 June 2002，规格表只有 Lightning 9960 与 Lightning 9910。pdftotext 自 DISK-432-03 December 2004，规格表只有 Lightning 9980V 与 Lightning 9970V。没有名为 9990 或 Thunder 9990 的列。Sun StorEdge 9990 资料没有写入，也没有把 9960、9910 或 USP 的容量抄过来。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.unylogix.com/data_storage/raid_san/hitachi/pdf/product_desc_9900-2002-12-02.pdf",
+      "https://www.spectra.com/wp-content/uploads/9900v_DS.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02726",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "日立/HDS",
+    "series": "Thunder",
+    "model": "Thunder7700E",
+    "disposition": "待核",
+    "official_model": "Freedom Storage 7700E",
+    "source_kind": "三方",
+    "source_name": "Unylogix",
+    "page_url": "https://www.unylogix.com/data_storage/raid_san/hitachi/hitachi_former/7700espec.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "控制器",
+        "name": "Number of CHIP pairs",
+        "value": "Up to 4"
+      },
+      {
+        "section": "接口",
+        "name": "Physical interfaces per subsystem Maximum",
+        "value": "32"
+      },
+      {
+        "section": "接口",
+        "name": "Fibre interfaces",
+        "value": "Up to 100"
+      },
+      {
+        "section": "缓存",
+        "name": "Nonvolatile cache",
+        "value": "256MB to 16GB"
+      },
+      {
+        "section": "控制器",
+        "name": "Number of ACP pairs",
+        "value": "Up to 4"
+      },
+      {
+        "section": "带宽",
+        "name": "Multiple-bus architecture internal bandwidth",
+        "value": "744MB/sec"
+      },
+      {
+        "section": "磁盘",
+        "name": "Array frames per subsystem",
+        "value": "Up to 4"
+      },
+      {
+        "section": "磁盘",
+        "name": "Spare drives per subsystem (maximum)",
+        "value": "8"
+      },
+      {
+        "section": "外形",
+        "name": "Control frame Height",
+        "value": "1,790mm (70.5 in.)"
+      },
+      {
+        "section": "外形",
+        "name": "Control frame Width (with two side panels)",
+        "value": "750mm (29.5 in.)"
+      },
+      {
+        "section": "外形",
+        "name": "Control frame Weight",
+        "value": "410kg (903 lbs)"
+      },
+      {
+        "section": "电源",
+        "name": "Control frame Power",
+        "value": "1.7kVA"
+      }
+    ],
+    "summary": "Unylogix 转载的规格页标题是 Freedom Storage 7700E：非易失缓存 256MB 到 16GB，控制框高 1,790mm，内部带宽 744MB/sec。",
+    "basis": "页面标题 Unylogix - Freedom Storage 7700e Specifications，正文标题 Freedom Storage 7700E Specifications，并有 Hitachi Freedom 7700E Architecture。控制框：CHIP pairs Up to 4，接口 Maximum 32，Fibre interfaces Up to 100，Nonvolatile cache 256MB to 16GB，ACP pairs Up to 4，internal bandwidth 744MB/sec。阵列框最多 Up to 4，热备最多 8。控制框 Height 1,790mm (70.5 in.)，Width 750mm (29.5 in.)，Depth 800mm (31.5 in.)，Weight 410kg (903 lbs)，Heat 1.6kW，Power 1.7kVA。阵列框 Weight 437kg (963 lbs) 的脚注是 1,430GB、RAID-5+、36GB HDD，没有写入控制框字段。页面没有出现 Thunder。库内把 Thunder 粘在 7700E 前，不改名。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.unylogix.com/data_storage/raid_san/hitachi/hitachi_former/7700espec.html",
+      "https://www.techmonitor.ai/technology/hitachi_launches_worlds_largest_storage_system/"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02732",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "日立/HDS",
+    "series": "Thunder",
+    "model": "Thunder9595V",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "Thunder 9500 V 规格表的型号列是 9520V、9530V、9570V、9585V，没有 9595V。",
+    "basis": "pdftotext 自 DISK-420-04 December 2004。规格表四列标题为 Thunder 9520V、Thunder 9530V、Thunder 9570V、Thunder 9585V。商标行另写 Thunder 9580V。全文没有 9595V。日立 BladeSymphony 9500V 页面列出的是 9530V、9570V、9585V，也没有 9595V。9585V 的盘位和缓存没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.spectra.com/wp-content/uploads/9500v_pb.pdf",
+      "https://www.hitachi.co.jp/products/bladesymphony/product/9500v_spec.html",
+      "http://www.tgs.co.kr/data/hitachi/9580v.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02733",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "日立/HDS",
+    "series": "Thunder",
+    "model": "Thunder9910",
+    "disposition": "待核",
+    "official_model": "Lightning 9910",
+    "source_kind": "三方",
+    "source_name": "Unylogix",
+    "page_url": "https://www.unylogix.com/data_storage/raid_san/hitachi/pdf/product_desc_9900-2002-12-02.pdf",
+    "pdf_url": "https://www.unylogix.com/data_storage/raid_san/hitachi/pdf/product_desc_9900-2002-12-02.pdf",
+    "fields": [
+      {
+        "section": "磁盘",
+        "name": "Number of disk drives (with spares)",
+        "value": "5 to 48"
+      },
+      {
+        "section": "容量",
+        "name": "Total raw capacity per system",
+        "value": "8.3TB"
+      },
+      {
+        "section": "缓存",
+        "name": "Data Cache Maximum",
+        "value": "16GB"
+      },
+      {
+        "section": "缓存",
+        "name": "Data Cache Minimum",
+        "value": "1GB"
+      },
+      {
+        "section": "容量",
+        "name": "Maximum usable capacity for RAID-5 Open Systems",
+        "value": "5.6TB"
+      },
+      {
+        "section": "接口",
+        "name": "Physical Interfaces per System Maximum",
+        "value": "24"
+      },
+      {
+        "section": "控制器",
+        "name": "Number of CHIP pairs",
+        "value": "Up to 3"
+      },
+      {
+        "section": "带宽",
+        "name": "Hi-Star switched-fabric architecture maximum internal bandwidth",
+        "value": "3.2GB/sec"
+      },
+      {
+        "section": "磁盘",
+        "name": "Hot spares (maximum)",
+        "value": "4"
+      },
+      {
+        "section": "接口",
+        "name": "Fibre Channel (fiber-optic cable)",
+        "value": "0, 4, 8, 12, 16, 20, or 24"
+      },
+      {
+        "section": "外形",
+        "name": "Height",
+        "value": "1,790mm (70.5 in.)"
+      },
+      {
+        "section": "外形",
+        "name": "Width (with two side panels)",
+        "value": "700mm (27.6 in.)"
+      }
+    ],
+    "summary": "2002 年产品说明的 Lightning 9910 列写 5 到 48 块盘、裸容量 8.3TB、数据缓存最大 16GB、内部带宽 3.2GB/sec。",
+    "basis": "pdftotext 自 DISK-378-06 June 2002，©2002 Hitachi Data Systems，规格表标题 Lightning 9900 Series—Technical Specifications。列顺序是 Lightning 9960、Lightning 9910。9910 列：盘 5 to 48，热备最多 4，裸容量 8.3TB，RAID-5 Open Systems 5.6TB，缓存 Maximum 16GB、Minimum 1GB、Increments 1GB，CHIP pairs Up to 3，接口 Maximum 24，Fibre Channel 0, 4, 8, 12, 16, 20, or 24，ACP pairs 1，Hi-Star 带宽 3.2GB/sec。外形列标题是 Integrated Control & Array Frame：Height 1,790mm (70.5 in.)，Width 700mm (27.6 in.)，Depth 800mm (31.5 in.)。9960 的 512 盘、88.3TB、32GB 缓存和 6.4GB/sec 没有写入。商标行把 Lightning 9900 与 Thunder 9200 分成两个商标。库内系列名 Thunder 粘在 9910 前，不改名。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.unylogix.com/data_storage/raid_san/hitachi/pdf/product_desc_9900-2002-12-02.pdf",
+      "https://unylogix.com/data_storage/raid_san/hitachi/9900_spec.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02734",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "日立/HDS",
+    "series": "Thunder",
+    "model": "Thunder9960",
+    "disposition": "待核",
+    "official_model": "Lightning 9960",
+    "source_kind": "三方",
+    "source_name": "Unylogix",
+    "page_url": "https://www.unylogix.com/data_storage/raid_san/hitachi/pdf/product_desc_9900-2002-12-02.pdf",
+    "pdf_url": "https://www.unylogix.com/data_storage/raid_san/hitachi/pdf/product_desc_9900-2002-12-02.pdf",
+    "fields": [
+      {
+        "section": "磁盘",
+        "name": "Number of disk drives (with spares)",
+        "value": "5 to 512"
+      },
+      {
+        "section": "容量",
+        "name": "Total raw capacity per system",
+        "value": "88.3TB"
+      },
+      {
+        "section": "缓存",
+        "name": "Data Cache Maximum",
+        "value": "32GB"
+      },
+      {
+        "section": "缓存",
+        "name": "Data Cache Minimum",
+        "value": "2GB"
+      },
+      {
+        "section": "容量",
+        "name": "Maximum usable capacity for RAID-5 Open Systems",
+        "value": "64.3TB"
+      },
+      {
+        "section": "接口",
+        "name": "Physical Interfaces per System Maximum",
+        "value": "32"
+      },
+      {
+        "section": "控制器",
+        "name": "Number of CHIP pairs",
+        "value": "Up to 4"
+      },
+      {
+        "section": "带宽",
+        "name": "Hi-Star switched-fabric architecture maximum internal bandwidth",
+        "value": "6.4GB/sec"
+      },
+      {
+        "section": "磁盘",
+        "name": "Hot spares (maximum)",
+        "value": "16"
+      },
+      {
+        "section": "磁盘",
+        "name": "Array frames per system",
+        "value": "up to 6"
+      },
+      {
+        "section": "接口",
+        "name": "Fibre Channel (fiber-optic cable)",
+        "value": "0, 4, 8, 12, 16, 20, 24, 28, or 32"
+      },
+      {
+        "section": "外形",
+        "name": "Width (with two side panels)",
+        "value": "750mm (29.5 in.)"
+      }
+    ],
+    "summary": "同一份 2002 年说明的 Lightning 9960 列写 5 到 512 块盘、裸容量 88.3TB、数据缓存最大 32GB、内部带宽 6.4GB/sec。",
+    "basis": "同一份 DISK-378-06。9960 是左列：盘 5 to 512，热备最多 16，裸容量 88.3TB，RAID-5 Open Systems 64.3TB，缓存 Maximum 32GB、Minimum 2GB、Increments 2GB，逻辑设备 Up to 4,096，CHIP pairs Up to 4，接口 Maximum 32，Fibre Channel 0, 4, 8, 12, 16, 20, 24, 28, or 32，阵列框 up to 6，ACP pairs Up to 4，Hi-Star 带宽 6.4GB/sec。控制框 Width 750mm (29.5 in.)，Height 1,790mm (70.5 in.)。9910 的 48 盘、8.3TB 和 16GB 缓存没有写入。库内 Thunder 前缀不改名。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.unylogix.com/data_storage/raid_san/hitachi/pdf/product_desc_9900-2002-12-02.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02735",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "日立/HDS",
+    "series": "Thunder",
+    "model": "Thunder9970",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "Lightning 9900 V 规格表只有 Lightning 9970V 和 Lightning 9980V，没有不带 V 的 9970。",
+    "basis": "pdftotext 自 DISK-432-03 December 2004。正文写 It is available in two models: the Lightning 9970V single-cabinet system and the Lightning 9980V multi-cabinet system。规格表列名是 Lightning 9980V 与 Lightning 9970V。没有 Thunder 9970 或不带 V 的 9970 列。V 是这一代的型号标记，没有把 9970V 列的 128 盘和 64GB 缓存写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.spectra.com/wp-content/uploads/9900v_DS.pdf",
+      "https://www.unylogix.com/data_storage/raid_san/hitachi/9900v_product_desc.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02736",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "日立/HDS",
+    "series": "Thunder",
+    "model": "Thunder9970V",
+    "disposition": "待核",
+    "official_model": "Lightning 9970V",
+    "source_kind": "三方",
+    "source_name": "Spectra",
+    "page_url": "https://www.spectra.com/wp-content/uploads/9900v_DS.pdf",
+    "pdf_url": "https://www.spectra.com/wp-content/uploads/9900v_DS.pdf",
+    "fields": [
+      {
+        "section": "磁盘",
+        "name": "Number of disk drives (with spares)",
+        "value": "5 to 128"
+      },
+      {
+        "section": "容量",
+        "name": "Total raw capacity per system (w/146GB)",
+        "value": "17.5TB"
+      },
+      {
+        "section": "缓存",
+        "name": "Data cache Maximum",
+        "value": "64GB"
+      },
+      {
+        "section": "缓存",
+        "name": "Data cache Minimum",
+        "value": "2GB"
+      },
+      {
+        "section": "容量",
+        "name": "Maximum usable capacity for RAID-5 (7+1) Open Systems",
+        "value": "15TB"
+      },
+      {
+        "section": "接口",
+        "name": "Physical Interfaces per system Maximum",
+        "value": "48"
+      },
+      {
+        "section": "控制器",
+        "name": "Number of CHIP pairs",
+        "value": "Up to 3"
+      },
+      {
+        "section": "带宽",
+        "name": "Aggregate bandwidth (data)",
+        "value": "5.3GB/sec"
+      },
+      {
+        "section": "磁盘",
+        "name": "Maximum number of RAID groups/system",
+        "value": "31 (with 4 spares)"
+      },
+      {
+        "section": "接口",
+        "name": "Fibre Channel (fiber-optic cable)",
+        "value": "0, 8, 16, 24, 32, 48"
+      },
+      {
+        "section": "接口",
+        "name": "Maximum Virtual Storage Ports",
+        "value": "6,144"
+      },
+      {
+        "section": "磁盘",
+        "name": "Spare drives per system (maximum)",
+        "value": "4"
+      }
+    ],
+    "summary": "DISK-432-03 的 Lightning 9970V 列写 5 到 128 块盘、146GB 盘裸容量 17.5TB、数据缓存最大 64GB、数据带宽 5.3GB/sec。",
+    "basis": "pdftotext 自 spectra 上的 Hitachi Lightning 9900 V Series 资料，页脚 ©2004 Hitachi Data Systems，DISK-432-03 December 2004。规格表右列是 Lightning 9970V：盘 5 to 128，裸容量 17.5TB，RAID-5 Open Systems 15TB，z/OS-compatible 14.1TB，RAID 组 31 (with 4 spares)，缓存 Maximum 64GB、Minimum 2GB、Increments 2GB，CHIP pairs Up to 3，接口 Maximum 48，Fibre Channel 0, 8, 16, 24, 32, 48，Interface Speed 2Gbit/sec，虚拟端口 6,144，数据带宽 5.3GB/sec，控制带宽 2.6GB/sec，阵列框 N/A，热备最多 4，ACP pairs 1 or 2。9980V 的 1024 盘、147.5TB、128GB 缓存和 10.6GB/sec 没有写入。库内 Thunder 不是该资料使用的 Lightning 商标，不改名。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.spectra.com/wp-content/uploads/9900v_DS.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02737",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "日立/HDS",
+    "series": "Thunder",
+    "model": "Thunder9980",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "Lightning 9900 V 只有 Lightning 9980V，没有不带 V 的 9980。",
+    "basis": "同一份 DISK-432-03 只列 Lightning 9970V 与 Lightning 9980V。没有 Thunder 9980 列。没有把 9980V 的 1024 盘或 128GB 缓存写入不带 V 的型号。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.spectra.com/wp-content/uploads/9900v_DS.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02738",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "日立/HDS",
+    "series": "Thunder",
+    "model": "Thunder9980V",
+    "disposition": "待核",
+    "official_model": "Lightning 9980V",
+    "source_kind": "三方",
+    "source_name": "Spectra",
+    "page_url": "https://www.spectra.com/wp-content/uploads/9900v_DS.pdf",
+    "pdf_url": "https://www.spectra.com/wp-content/uploads/9900v_DS.pdf",
+    "fields": [
+      {
+        "section": "磁盘",
+        "name": "Number of disk drives (with spares)",
+        "value": "5 to 1024"
+      },
+      {
+        "section": "容量",
+        "name": "Total raw capacity per system (w/146GB)",
+        "value": "147.5TB"
+      },
+      {
+        "section": "缓存",
+        "name": "Data cache Maximum",
+        "value": "128GB"
+      },
+      {
+        "section": "缓存",
+        "name": "Data cache Minimum",
+        "value": "4GB"
+      },
+      {
+        "section": "容量",
+        "name": "Maximum usable capacity for RAID-5 (7+1) Open Systems",
+        "value": "127.8TB"
+      },
+      {
+        "section": "接口",
+        "name": "Physical Interfaces per system Maximum",
+        "value": "64"
+      },
+      {
+        "section": "控制器",
+        "name": "Number of CHIP pairs",
+        "value": "Up to 4"
+      },
+      {
+        "section": "带宽",
+        "name": "Aggregate bandwidth (data)",
+        "value": "10.6GB/sec"
+      },
+      {
+        "section": "磁盘",
+        "name": "Maximum number of RAID groups/system",
+        "value": "254 (with 8 spares)"
+      },
+      {
+        "section": "磁盘",
+        "name": "Array frames per system",
+        "value": "Up to 4"
+      },
+      {
+        "section": "接口",
+        "name": "Fibre Channel (fiber-optic cable)",
+        "value": "0, 8, 16, 24, 32, 48, 64"
+      },
+      {
+        "section": "接口",
+        "name": "Maximum Virtual Storage Ports",
+        "value": "8,192"
+      }
+    ],
+    "summary": "同一份资料的 Lightning 9980V 列写 5 到 1024 块盘、裸容量 147.5TB、数据缓存最大 128GB、数据带宽 10.6GB/sec。",
+    "basis": "同一份 DISK-432-03，左列 Lightning 9980V：盘 5 to 1024，裸容量 147.5TB，RAID-5 Open Systems 127.8TB，z/OS-compatible 119TB，RAID 组 254 (with 8 spares)，下一行 252 (with 16 spares) 仍在左列，缓存 Maximum 128GB、Minimum 4GB、Increments 4GB，CHIP pairs Up to 4，接口 Maximum 64，Fibre Channel 0, 8, 16, 24, 32, 48, 64，虚拟端口 8,192，数据带宽 10.6GB/sec，控制带宽 5.3GB/sec，阵列框 Up to 4，热备最多 16。9970V 的 128 盘、17.5TB 和 64GB 缓存没有写入。库内 Thunder 前缀不改名。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.spectra.com/wp-content/uploads/9900v_DS.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02739",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "日立/HDS",
+    "series": "Thunder",
+    "model": "Thunder9990V",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "Lightning 9900 V 规格表没有 9990V。",
+    "basis": "DISK-432-03 的型号只有 Lightning 9970V 和 Lightning 9980V。没有 Thunder 9990V 或 Lightning 9990V 列。没有把 9980V 或 USP V 的容量写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.spectra.com/wp-content/uploads/9900v_DS.pdf",
+      "https://www.spectra.com/wp-content/uploads/hitachi-usp-v-datasheet.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02740",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "日立/HDS",
+    "series": "USP",
+    "model": "NSC55",
+    "disposition": "完全匹配",
+    "official_model": "NSC55",
+    "source_kind": "三方",
+    "source_name": "Spectra",
+    "page_url": "https://www.spectra.com/wp-content/uploads/tagmastore_usp.pdf",
+    "pdf_url": "https://www.spectra.com/wp-content/uploads/tagmastore_usp.pdf",
+    "fields": [
+      {
+        "section": "带宽",
+        "name": "Aggregate Bandwidth (GB/sec)",
+        "value": "12.1"
+      },
+      {
+        "section": "带宽",
+        "name": "Data Bandwidth (GB/sec)",
+        "value": "8.5"
+      },
+      {
+        "section": "缓存",
+        "name": "Data Cache Maximum (GB)",
+        "value": "64"
+      },
+      {
+        "section": "接口",
+        "name": "Fibre Channel Host Ports",
+        "value": "16-48"
+      },
+      {
+        "section": "接口",
+        "name": "FICON Ports",
+        "value": "0-16"
+      },
+      {
+        "section": "磁盘",
+        "name": "Number (minimum/maximum)",
+        "value": "0-240"
+      },
+      {
+        "section": "容量",
+        "name": "Internal Capacity Maximum (300GB disks)",
+        "value": "69"
+      },
+      {
+        "section": "容量",
+        "name": "External Capacity",
+        "value": "16PB"
+      },
+      {
+        "section": "分区",
+        "name": "Private Virtual Storage Machines",
+        "value": "8"
+      },
+      {
+        "section": "磁盘",
+        "name": "Array Frames Number",
+        "value": "Up to two racks"
+      },
+      {
+        "section": "外形",
+        "name": "Height",
+        "value": "1,999mm; 78.7in."
+      },
+      {
+        "section": "外形",
+        "name": "Weight",
+        "value": "Max. 251.3kg; 554.2 lbs"
+      }
+    ],
+    "summary": "TagmaStore 规格表的 NSC55 列写聚合带宽 12.1GB/sec、缓存最大 64GB、FC 主机端口 16-48、外接容量 16PB。",
+    "basis": "pdftotext 自 DISK-543-01 May 2006，© 2006 Hitachi Data Systems。正文有 Model NSC55。规格表列顺序为 NSC55、USP100（表头该列印成 UPS100）ENTRY、USP600 ENHANCED、USP1100 HIGH-END。NSC55 列：Data Bandwidth 8.5，Control Bandwidth 3.6，Aggregate Bandwidth 12.1，缓存 Maximum 64，FC 16-48，FICON 0-16，ESCON 0-16，盘 0-240，热备 1/4，内部容量 Maximum (300GB disks) 69，外接 16PB，虚拟存储机 8，阵列框 Up to two racks。外形第一列 Network Storage Controller：Height 1,999mm; 78.7in.，Width 605mm; 23.8in.，Depth 897mm; 35.3in.，Weight Max. 251.3kg; 554.2 lbs，Heat 1.67KW，Power 1.86KVA。USP100 的 23.5GB/sec 和 32PB 没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.spectra.com/wp-content/uploads/tagmastore_usp.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02741",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "日立/HDS",
+    "series": "USP",
+    "model": "USP",
+    "disposition": "系列级参数",
+    "official_model": "USP100, USP600, and USP1100",
+    "source_kind": "三方",
+    "source_name": "Spectra",
+    "page_url": "https://www.spectra.com/wp-content/uploads/tagmastore_usp.pdf",
+    "pdf_url": "https://www.spectra.com/wp-content/uploads/tagmastore_usp.pdf",
+    "fields": [
+      {
+        "section": "型号",
+        "name": "Three models",
+        "value": "With three models to choose from—USP100, USP600, and USP1100"
+      },
+      {
+        "section": "功能",
+        "name": "services",
+        "value": "Each Universal Storage Platform carries universal data and storage services, including replication across heterogeneous platforms."
+      },
+      {
+        "section": "容量",
+        "name": "external storage",
+        "value": "Universal Storage Platform delivers up to 32PB of storage"
+      },
+      {
+        "section": "磁盘",
+        "name": "Hard Disks (GB) Type",
+        "value": "73, 146, 300"
+      },
+      {
+        "section": "分区",
+        "name": "Private Virtual Storage Machines",
+        "value": "32"
+      },
+      {
+        "section": "逻辑卷",
+        "name": "Logical Devices Supported Open Systems",
+        "value": "16,384"
+      },
+      {
+        "section": "逻辑卷",
+        "name": "Logical Devices Supported z/OS",
+        "value": "65,536"
+      },
+      {
+        "section": "可用性",
+        "name": "Hi-Track Support Package",
+        "value": "Standard"
+      }
+    ],
+    "summary": "资料把 Universal Storage Platform 分成 USP100、USP600、USP1100 三个型号；三列相同的是外接 32PB、盘型 73/146/300GB 和虚拟存储机 32。",
+    "basis": "同一份 DISK-543-01。原文 With three models to choose from—USP100, USP600, and USP1100。另句 Universal Storage Platform delivers up to 32PB of storage while the Network Storage Controller provides up to 16PB of storage。USP100、USP600、USP1100 三列相同的有：硬盘类型 73, 146, 300，外接容量 32PB，Private Virtual Storage Machines 32，开放系统逻辑设备 16,384，z/OS 逻辑设备 65,536，Hi-Track Standard。概述里的 Up to 81GB/sec、332TB 和 256GB cache 与 USP1100 列相同，没有当作无型号的 USP 规格写入。各列不同的缓存、盘数和带宽没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.spectra.com/wp-content/uploads/tagmastore_usp.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02743",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "日立/HDS",
+    "series": "USP",
+    "model": "USP VM",
+    "disposition": "完全匹配",
+    "official_model": "Universal Storage Platform VM",
+    "source_kind": "三方",
+    "source_name": "ThomasNet",
+    "page_url": "https://cdn.thomasnet.com/ccp/10018941/100916.pdf",
+    "pdf_url": "https://cdn.thomasnet.com/ccp/10018941/100916.pdf",
+    "fields": [
+      {
+        "section": "外形",
+        "name": "Racks (Cabinets)",
+        "value": "Integrated Control/Drive Group Rack and 1 optional Drive Group Rack"
+      },
+      {
+        "section": "带宽",
+        "name": "Number of switches",
+        "value": "2"
+      },
+      {
+        "section": "带宽",
+        "name": "Aggregate bandwidth (GB/sec)",
+        "value": "13.3"
+      },
+      {
+        "section": "性能",
+        "name": "Aggregate IOPS",
+        "value": "1.2M"
+      },
+      {
+        "section": "缓存",
+        "name": "Maximum cache memory",
+        "value": "128GB"
+      },
+      {
+        "section": "缓存",
+        "name": "Maximum control memory",
+        "value": "16GB"
+      },
+      {
+        "section": "接口",
+        "name": "Maximum Fibre Channel host ports",
+        "value": "48"
+      },
+      {
+        "section": "接口",
+        "name": "Fibre Channel port performance",
+        "value": "4Gb/sec"
+      },
+      {
+        "section": "接口",
+        "name": "Maximum IBM FICON host ports",
+        "value": "24"
+      },
+      {
+        "section": "磁盘",
+        "name": "Number of disks per system (min/max)",
+        "value": "0-240"
+      },
+      {
+        "section": "容量",
+        "name": "Maximum Internal Raw Capacity Maximum (1TB disks)",
+        "value": "236.3TB"
+      },
+      {
+        "section": "容量",
+        "name": "Maximum internal and external capacity",
+        "value": "96PB"
+      }
+    ],
+    "summary": "2009 年 Universal Storage Platform VM 资料写聚合带宽 13.3GB/sec、缓存最大 128GB、FC 端口最多 48、内外容量最大 96PB。",
+    "basis": "pdftotext 自 Hitachi Data Systems 资料，标题 Hitachi Universal Storage Platform VM，页脚 © Hitachi Data Systems Corporation 2009，DS-004-G DG August 2009。规格表标题 Universal Storage Platform VM Specifications，没有第二型号列。交换机 2，聚合带宽 13.3，Aggregate IOPS 1.2M，缓存模块 1-8、模块 8 or 16GB、最大 128GB，控制内存最大 16GB，Director 1-3，FC 每 Director 8 or 16、端口性能 4Gb/sec、最多 48，FICON 24，ESCON 24，盘 0-240，1TB 盘内部裸容量 236.3TB，内外容量 96PB，Virtual Storage Machines 16 max。USP V 资料里的 106GB/sec 和 512GB 缓存没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://cdn.thomasnet.com/ccp/10018941/100916.pdf",
+      "https://www.spectra.com/wp-content/uploads/hitachi-usp-v-datasheet.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02744",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "日立/HDS",
+    "series": "USP",
+    "model": "USP100",
+    "disposition": "完全匹配",
+    "official_model": "USP100",
+    "source_kind": "三方",
+    "source_name": "Spectra",
+    "page_url": "https://www.spectra.com/wp-content/uploads/tagmastore_usp.pdf",
+    "pdf_url": "https://www.spectra.com/wp-content/uploads/tagmastore_usp.pdf",
+    "fields": [
+      {
+        "section": "带宽",
+        "name": "Aggregate Bandwidth (GB/sec)",
+        "value": "23.5"
+      },
+      {
+        "section": "带宽",
+        "name": "Data Bandwidth (GB/sec)",
+        "value": "17"
+      },
+      {
+        "section": "缓存",
+        "name": "Data Cache Maximum (GB)",
+        "value": "64"
+      },
+      {
+        "section": "接口",
+        "name": "Fibre Channel Host Ports",
+        "value": "0-128"
+      },
+      {
+        "section": "接口",
+        "name": "Virtual Ports",
+        "value": "Up to 16,384"
+      },
+      {
+        "section": "接口",
+        "name": "FICON Ports",
+        "value": "0-64"
+      },
+      {
+        "section": "磁盘",
+        "name": "Number (minimum/maximum)",
+        "value": "5-256"
+      },
+      {
+        "section": "磁盘",
+        "name": "Array Frames Number",
+        "value": "0, 1"
+      },
+      {
+        "section": "容量",
+        "name": "Internal Capacity Maximum (300GB disks)",
+        "value": "74"
+      },
+      {
+        "section": "容量",
+        "name": "Maximum Usable Capacity RAID-5 (TB) Open Systems",
+        "value": "62.4"
+      },
+      {
+        "section": "容量",
+        "name": "External Capacity",
+        "value": "32PB"
+      },
+      {
+        "section": "磁盘",
+        "name": "Spare Drives per System Minimum/Maximum",
+        "value": "1/8"
+      }
+    ],
+    "summary": "正文型号是 USP100。该列聚合带宽 23.5GB/sec，缓存最大 64GB，盘数 5-256，300GB 盘内部容量最大 74。",
+    "basis": "同一份 DISK-543-01。正文 Model USP100，以及 With three models to choose from—USP100, USP600, and USP1100。规格表该列上方印成 UPS100，副标题 ENTRY，数值列在 NSC55 右侧。USP100 列：Data Bandwidth 17，Control 6.5，Aggregate 23.5，缓存 Base 4、Maximum 64，FC 0-128，虚拟端口 Up to 16,384，FICON 0-64，ESCON 0-64，盘 5-256，阵列框 0, 1，热备 1/8，内部容量 Minimum (73GB disks) 0.286、Maximum (300GB disks) 74，RAID-5 Open Systems 62.4，外接 32PB。USP600 的 40.5GB/sec、128GB 缓存和 512 盘没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.spectra.com/wp-content/uploads/tagmastore_usp.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02745",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "日立/HDS",
+    "series": "USP",
+    "model": "USP100 Entry",
+    "disposition": "删除候选",
+    "official_model": "",
+    "source_kind": "三方",
+    "source_name": "Spectra",
+    "page_url": "https://www.spectra.com/wp-content/uploads/tagmastore_usp.pdf",
+    "pdf_url": "https://www.spectra.com/wp-content/uploads/tagmastore_usp.pdf",
+    "fields": [],
+    "summary": "资料只列 USP100、USP600、USP1100 三个型号，ENTRY 是 USP100 那一列的副标题。",
+    "basis": "DISK-543-01 写 With three models to choose from—USP100, USP600, and USP1100。规格表头是 UPS100、USP600、USP1100，下一行副标题是 ENTRY、ENHANCED、HIGH-END。没有第四个型号 USP100 Entry。ENTRY 是 USP100 列的副标题被粘到型号后面。该列的 64GB 缓存和 5-256 盘已记在 USP100，这里不重复写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.spectra.com/wp-content/uploads/tagmastore_usp.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "拼接错误"
+  },
+  {
+    "standard_id": "STO-02746",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "日立/HDS",
+    "series": "USP",
+    "model": "USP1100 High-end",
+    "disposition": "删除候选",
+    "official_model": "",
+    "source_kind": "三方",
+    "source_name": "Spectra",
+    "page_url": "https://www.spectra.com/wp-content/uploads/tagmastore_usp.pdf",
+    "pdf_url": "https://www.spectra.com/wp-content/uploads/tagmastore_usp.pdf",
+    "fields": [],
+    "summary": "HIGH-END 是 USP1100 列的副标题，不是另一个型号名。",
+    "basis": "同一句列出的三个型号是 USP100、USP600 和 USP1100。规格表 USP1100 列的副标题是 HIGH-END。库内字符串把 USP1100 和 High-end 拼在一起。没有单独的 USP1100 High-end 行。USP1100 列的 256GB 缓存、129-1152 盘和 81GB/sec 没有写入这条拼接名。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.spectra.com/wp-content/uploads/tagmastore_usp.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "拼接错误"
+  },
+  {
+    "standard_id": "STO-02747",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "日立/HDS",
+    "series": "USP",
+    "model": "USP400",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "Universal Storage Platform 的三个型号是 USP100、USP600、USP1100，没有 USP400。",
+    "basis": "DISK-543-01 写 With three models to choose from—USP100, USP600, and USP1100。规格表没有 USP400 列。没有把 USP100 或 USP600 的盘数和缓存写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.spectra.com/wp-content/uploads/tagmastore_usp.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02748",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "日立/HDS",
+    "series": "USP",
+    "model": "USP600",
+    "disposition": "完全匹配",
+    "official_model": "USP600",
+    "source_kind": "三方",
+    "source_name": "Spectra",
+    "page_url": "https://www.spectra.com/wp-content/uploads/tagmastore_usp.pdf",
+    "pdf_url": "https://www.spectra.com/wp-content/uploads/tagmastore_usp.pdf",
+    "fields": [
+      {
+        "section": "带宽",
+        "name": "Aggregate Bandwidth (GB/sec)",
+        "value": "40.5"
+      },
+      {
+        "section": "带宽",
+        "name": "Data Bandwidth (GB/sec)",
+        "value": "34"
+      },
+      {
+        "section": "缓存",
+        "name": "Data Cache Maximum (GB)",
+        "value": "128*"
+      },
+      {
+        "section": "接口",
+        "name": "Fibre Channel Host Ports",
+        "value": "0-192"
+      },
+      {
+        "section": "接口",
+        "name": "Virtual Ports",
+        "value": "Up to 24,576"
+      },
+      {
+        "section": "磁盘",
+        "name": "Number (minimum/maximum)",
+        "value": "64-512"
+      },
+      {
+        "section": "磁盘",
+        "name": "Array Frames Number",
+        "value": "1, 2"
+      },
+      {
+        "section": "控制器",
+        "name": "Back-end Directors Number",
+        "value": "2"
+      },
+      {
+        "section": "容量",
+        "name": "Internal Capacity Maximum (300GB disks)",
+        "value": "148"
+      },
+      {
+        "section": "容量",
+        "name": "Maximum Usable Capacity RAID-5 (TB) Open Systems",
+        "value": "128.8"
+      },
+      {
+        "section": "容量",
+        "name": "External Capacity",
+        "value": "32PB"
+      },
+      {
+        "section": "磁盘",
+        "name": "Spare Drives per System Minimum/Maximum",
+        "value": "1/16"
+      }
+    ],
+    "summary": "USP600 列写聚合带宽 40.5GB/sec，数据缓存最大 128GB（脚注可升到 256GB），盘数 64-512。",
+    "basis": "同一份 DISK-543-01。正文有 Model USP600，规格表该列副标题 ENHANCED。USP600 列：Data Bandwidth 34，Control 6.5，Aggregate 40.5，缓存 Base 16、Maximum 128*，脚注 *Upgradable to 256GB，FC 0-192，虚拟端口 Up to 24,576，FICON 0-96，后端 Director 数量 2，盘 64-512，阵列框 1, 2，热备 1/16，内部容量 Maximum (300GB disks) 148，RAID-5 Open Systems 128.8，外接 32PB。USP100 的 64GB 和 USP1100 的 256GB、1152 盘没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.spectra.com/wp-content/uploads/tagmastore_usp.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02749",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "日立/HDS",
+    "series": "USP",
+    "model": "USP600 Enhanced",
+    "disposition": "删除候选",
+    "official_model": "",
+    "source_kind": "三方",
+    "source_name": "Spectra",
+    "page_url": "https://www.spectra.com/wp-content/uploads/tagmastore_usp.pdf",
+    "pdf_url": "https://www.spectra.com/wp-content/uploads/tagmastore_usp.pdf",
+    "fields": [],
+    "summary": "ENHANCED 是 USP600 列的副标题，不是另一个型号。",
+    "basis": "三个型号的原文是 USP100、USP600 和 USP1100。规格表 USP600 列副标题为 ENHANCED。库内 USP600 Enhanced 把型号和副标题拼在一起。USP600 列的带宽和盘数已记在 USP600，这里不重复写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.spectra.com/wp-content/uploads/tagmastore_usp.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "拼接错误"
+  },
+  {
+    "standard_id": "STO-02750",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "日立/HDS",
+    "series": "USP",
+    "model": "V",
+    "disposition": "待核",
+    "official_model": "Universal Storage Platform V",
+    "source_kind": "三方",
+    "source_name": "Spectra",
+    "page_url": "https://www.spectra.com/wp-content/uploads/hitachi-usp-v-datasheet.pdf",
+    "pdf_url": "https://www.spectra.com/wp-content/uploads/hitachi-usp-v-datasheet.pdf",
+    "fields": [
+      {
+        "section": "外形",
+        "name": "Frames (Cabinets)",
+        "value": "Integrated Control/Drive Group Frame and 1 to 4 optional Drive Group Frames"
+      },
+      {
+        "section": "带宽",
+        "name": "Number of switches",
+        "value": "8"
+      },
+      {
+        "section": "带宽",
+        "name": "Aggregate bandwidth (GB/sec)",
+        "value": "106"
+      },
+      {
+        "section": "性能",
+        "name": "Aggregate IOPS",
+        "value": "Over 4 million"
+      },
+      {
+        "section": "缓存",
+        "name": "Maximum cache memory",
+        "value": "512GB"
+      },
+      {
+        "section": "缓存",
+        "name": "Module capacity",
+        "value": "8 or 16GB"
+      },
+      {
+        "section": "接口",
+        "name": "Maximum Fibre Channel host ports",
+        "value": "224"
+      },
+      {
+        "section": "接口",
+        "name": "Fibre Channel port performance",
+        "value": "4Gb/sec"
+      },
+      {
+        "section": "接口",
+        "name": "Maximum IBM FICON host ports",
+        "value": "112"
+      },
+      {
+        "section": "磁盘",
+        "name": "Number of disks per system (min/max)",
+        "value": "4-1,152"
+      },
+      {
+        "section": "容量",
+        "name": "Maximum Usable Capacity — RAID-5 Open systems (1TB disks)",
+        "value": "986.0TB"
+      },
+      {
+        "section": "容量",
+        "name": "Maximum internal and external capacity",
+        "value": "247PB"
+      }
+    ],
+    "summary": "2009 年 Universal Storage Platform V 资料写 8 个交换、聚合带宽 106GB/sec、缓存最大 512GB、FC 端口最多 224。",
+    "basis": "pdftotext 自 Hitachi Universal Storage Platform V 资料，作者 Hitachi Data Systems，页脚 © Hitachi Data Systems Corporation 2009，DS-008-H DG August 2009。规格表标题 Universal Storage Platform V Specifications，没有 VM 列。交换机 8，聚合带宽 106，Aggregate IOPS Over 4 million，缓存模块 1-32、模块容量 8 or 16GB、最大 512GB，控制内存最大 28GB，Director 1-14，FC 最多 224、4Gb/sec，FICON 112，ESCON 112，盘 4-1,152，热备 1-40，RAID-5 Open systems (1TB disks) 986.0TB，内外容量 247PB，Virtual Storage Machines 32 max。2007 年 DISK-626-00 把最大缓存写成 256GB、300GB 盘裸容量最大 332TB，数字没有并进本条。库内型号只有 V，不改成完整产品名。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.spectra.com/wp-content/uploads/hitachi-usp-v-datasheet.pdf",
+      "https://www.spectra.com/wp-content/uploads/usp-v.pdf"
+    ],
+    "alias": "USP V",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02751",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "日立/HDS",
+    "series": "USP",
+    "model": "VM",
+    "disposition": "待核",
+    "official_model": "Universal Storage Platform VM",
+    "source_kind": "三方",
+    "source_name": "ThomasNet",
+    "page_url": "https://cdn.thomasnet.com/ccp/10018941/100916.pdf",
+    "pdf_url": "https://cdn.thomasnet.com/ccp/10018941/100916.pdf",
+    "fields": [
+      {
+        "section": "外形",
+        "name": "Racks (Cabinets)",
+        "value": "Integrated Control/Drive Group Rack and 1 optional Drive Group Rack"
+      },
+      {
+        "section": "带宽",
+        "name": "Number of switches",
+        "value": "2"
+      },
+      {
+        "section": "带宽",
+        "name": "Aggregate bandwidth (GB/sec)",
+        "value": "13.3"
+      },
+      {
+        "section": "性能",
+        "name": "Aggregate IOPS",
+        "value": "1.2M"
+      },
+      {
+        "section": "缓存",
+        "name": "Maximum cache memory",
+        "value": "128GB"
+      },
+      {
+        "section": "缓存",
+        "name": "Maximum control memory",
+        "value": "16GB"
+      },
+      {
+        "section": "接口",
+        "name": "Maximum Fibre Channel host ports",
+        "value": "48"
+      },
+      {
+        "section": "接口",
+        "name": "Fibre Channel port performance",
+        "value": "4Gb/sec"
+      },
+      {
+        "section": "接口",
+        "name": "Maximum IBM FICON host ports",
+        "value": "24"
+      },
+      {
+        "section": "磁盘",
+        "name": "Number of disks per system (min/max)",
+        "value": "0-240"
+      },
+      {
+        "section": "容量",
+        "name": "Maximum Internal Raw Capacity Maximum (1TB disks)",
+        "value": "236.3TB"
+      },
+      {
+        "section": "容量",
+        "name": "Maximum internal and external capacity",
+        "value": "96PB"
+      }
+    ],
+    "summary": "资料标题是 Universal Storage Platform VM：带宽 13.3GB/sec、缓存最大 128GB、盘数 0-240。库内型号只写了 VM。",
+    "basis": "同一份 DS-004-G DG August 2009，标题 Hitachi Universal Storage Platform VM。规格全部来自 Universal Storage Platform VM Specifications 这一张表，没有从 USP V 的 512GB 缓存或 224 个 FC 端口抄入。库内型号是 VM，完整产品名没有按大小写或空格改写。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://cdn.thomasnet.com/ccp/10018941/100916.pdf"
+    ],
+    "alias": "USP VM",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02789",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "日立/HDS",
+    "series": "VTL",
+    "model": "VTL5000",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "日立 2006 年虚拟磁带库公告里的名称是 VTF Open、VTF Mainframe 和 ProtecTIER VT，没有 VTL5000。",
+    "basis": "检索 Hitachi VTL5000 与 HDS VTL 5000，没有落到日立产品页或规格 PDF。2006-07-10 公告列出的是 VTF Open、ProtecTIER VT 和 VTF Mainframe。众志和达 SureSave VTL5000 是另一家厂商，规格没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.webwire.com/ViewPressRel.asp?aId=16401",
+      "https://storage.it168.com/a2008/0507/186/000000186455.shtml"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02790",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "日立/HDS",
+    "series": "VTP",
+    "model": "VTF OPEN",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有找到可核对到 VTF OPEN 这一硬件型号的规格表。",
+    "basis": "检索 VTF OPEN、VTF Open 和 HDS VTP，没有规格 PDF。2006-07-10 公告把 VTF Open 写成虚拟磁带库方案中的名称，页面是新闻稿，没有端口、缓存或容量表，字段没有从新闻稿抄入。库内系列是 VTP。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.webwire.com/ViewPressRel.asp?aId=16401",
+      "https://storage.it168.com/a2008/0507/186/000000186455.shtml"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  }
+]
