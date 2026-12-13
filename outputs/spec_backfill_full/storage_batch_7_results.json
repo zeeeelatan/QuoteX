@@ -1,0 +1,1126 @@
+[
+  {
+    "standard_id": "STO-01561",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor S3100",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "SmartVirtualization 兼容表点到 OceanStor S3100，但没有该型号自己的规格表。",
+    "basis": "浏览器打开 enterprise.huawei.com 的旧存储产品页会跳到 https://e.huawei.com/en/ 首页，当前存储目录没有 S3100。支持网站《OceanStor V500R007 SmartVirtualization特性指南》检索结果的表 1-2 把 OceanStor S3100/S3200/S6800 写成仅 FC 连接，文档名里还有《OceanStor S3100 S3200 S6800存储设备信息收集指导书》，只能说明型号曾存在，没有缓存、盘数或端口规格。支持网站打开时停在安全校验，公告和特性页正文未能在浏览器里再次展开。不把 S3900、S6800T 或其他列抄过来。没有完整官方型号清单证明该型号不存在，不记删除候选。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://enterprise.huawei.com/ru/products/itapp/storage/index.htm",
+      "https://e.huawei.com/en/",
+      "https://support.huawei.com/enterprise/en/doc/EDOC1100179763/6fa4895c/showing-array-models-supported-by-the-ultrapath",
+      "https://support.huawei.com/enterprise/zh/doc/EDOC1000181447/3e6e4b7e",
+      "https://support.huawei.com/enterprise/zh/data-storage/it-product-line-common-product-pid-7703527"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01562",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor S3200",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "S3200 与 S3100、S6800 一起出现在兼容说明里，没有单独规格页。",
+    "basis": "与 S3100 同一处：SmartVirtualization 表 1-2 将 OceanStor S3100/S3200/S6800 列为仅支持 FC 的异构存储，支持文档标题含这三款的信息收集指导书。企业官网现行存储目录和已打开的产品规格页没有 S3200 列。浏览器访问旧产品 URL 被重定向到 e.huawei.com 首页。没有规格数字可抄，也不把相邻型号的列当作 S3200。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://enterprise.huawei.com/ru/products/itapp/storage/index.htm",
+      "https://e.huawei.com/en/",
+      "https://support.huawei.com/enterprise/en/doc/EDOC1100179763/6fa4895c/showing-array-models-supported-by-the-ultrapath",
+      "https://support.huawei.com/enterprise/zh/doc/EDOC1000181447/3e6e4b7e",
+      "https://support.huawei.com/enterprise/zh/data-storage/it-product-line-common-product-pid-7703527"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01563",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor S3900",
+    "disposition": "完全匹配",
+    "official_model": "OceanStor S3900",
+    "source_kind": "官网",
+    "source_name": "Huawei Enterprise",
+    "page_url": "http://enterprise.huawei.com/ru/products/itapp/storage/san-product/hw-198250.htm",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Hardware Specifications",
+        "name": "Cache",
+        "value": "8GB, 16GB, 32GB"
+      },
+      {
+        "section": "Hardware Specifications",
+        "name": "Number of controllers",
+        "value": "2"
+      },
+      {
+        "section": "Hardware Specifications",
+        "name": "Frontend port type",
+        "value": "8Gb FC, 1/10GE(iSCSI)"
+      },
+      {
+        "section": "Hardware Specifications",
+        "name": "Backend port type",
+        "value": "SAS2.0 wide port"
+      },
+      {
+        "section": "Hardware Specifications",
+        "name": "Onboard IO port",
+        "value": "8*8Gb Frontend FC and 4*SAS2.0 backend wide port"
+      },
+      {
+        "section": "Hardware Specifications",
+        "name": "Maximum IO Modules",
+        "value": "2"
+      },
+      {
+        "section": "Hardware Specifications",
+        "name": "Maximum disks",
+        "value": "288"
+      },
+      {
+        "section": "Hardware Specifications",
+        "name": "Supported disk types",
+        "value": "SAS/SATA/SSD"
+      },
+      {
+        "section": "Software Features",
+        "name": "Host quantity",
+        "value": "512"
+      },
+      {
+        "section": "Software Features",
+        "name": "Lun quantity",
+        "value": "2048"
+      },
+      {
+        "section": "Software Features",
+        "name": "Snapshot quantity",
+        "value": "1024"
+      },
+      {
+        "section": "Physical Specifications",
+        "name": "Weigh",
+        "value": "Control Enclosure≤23.9kg"
+      }
+    ],
+    "summary": "OceanStor S3900/S5900 产品页规格表有独立的 S3900 列：双控，缓存 8/16/32GB，最多 288 块盘。",
+    "basis": "页面标题为 OceanStor S3900/S5900，表头 Model 下 S3900 与 S5900 分列。上述字段都取 S3900 这一列，不取 S5900 的 24/48/96GB、1152 盘和 Onboard IO port None。控制框尺寸单元格 colspan 同时覆盖两列，原文是 582mm*446mm*86.1mm，没有拆成单独一列，未写入。浏览器打开该 URL 会跳到 e.huawei.com 首页；规格表来自该主机仍返回的产品 HTML。",
+    "confidence": "高",
+    "searched_urls": [
+      "http://enterprise.huawei.com/ru/products/itapp/storage/san-product/hw-198250.htm",
+      "http://enterprise.huawei.com/ru/products/itapp/storage/index.htm",
+      "https://e.huawei.com/en/",
+      "https://support.huawei.com/enterprise/zh/bulletins-product/ENEWS2000004940"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01564",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor S5100",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "UltraPath 支持列表里有 HUAWEI S5100，企业官网没有 S5100 规格表。",
+    "basis": "OceanStor UltraPath for Solaris 用户指南的 show supportarraylist 示例列出 HUAWEI S5100，与 S5300、S5500、S5600 分开，也与 Dorado5100 不是同一个字符串。enterprise 存储目录里的 Dorado5100 是全闪型号，不能改名套用。S5000 停产公告写的是 S5300、S5500、S5600、S6800E，没有 S5100 的规格。博客和转载表没有 S5100 列。不记删除候选。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://enterprise.huawei.com/ru/products/itapp/storage/index.htm",
+      "https://e.huawei.com/en/",
+      "https://support.huawei.com/enterprise/en/doc/EDOC1100179763/6fa4895c/showing-array-models-supported-by-the-ultrapath",
+      "http://enterprise.huawei.com/nla/products/itapp/storage/san-product/hw-357231.htm",
+      "https://support.huawei.com/enterprise/en/bulletins-product/ENEWS1000005480"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01565",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor S5300",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "停产公告写明 OceanStor S5300 已停止服务，公开页面没有可核对的规格表。",
+    "basis": "华为公告 ENEWS1000005480、ENEWS1000008779 将 OceanStor S5300、S5500、S5600、S6800E 列为 S5000 系列，EOM 2011-12-31，EOS 2016-12-31。维护手册目录也点名这四款，正文是例行维护，没有分型号规格。企业官网现行目录没有 S5300 产品页。新闻稿和博客转载的缓存、盘数互相不一致，不能当规格来源。不把 S5500T 或 S3900 的列抄到 S5300。停产本身按仍未找到记录。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://support.huawei.com/enterprise/en/bulletins-product/ENEWS1000005480",
+      "https://support.huawei.com/enterprise/en/bulletins-product/ENEWS1000008779",
+      "https://support.huawei.com/enterprise/en/flash-storage/oceanstor-s5300-pid-14599",
+      "http://enterprise.huawei.com/ru/products/itapp/storage/index.htm",
+      "https://www.manualslib.com/manual/2051157/Huawei-Oceanstor-S5000-Series.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01566",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor S5500",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "停产公告中的 OceanStor S5500 没有规格表；S5500T 是另一款，不能改名。",
+    "basis": "ENEWS1000005480 与 ENEWS1000008779 将 OceanStor S5500 与 S5300、S5600、S6800E 并列停产。企业官网规格表标题是 OceanStor S2600T/S5500T/S5600T/S5800T，型号列是 S5500T，多一个 T，不是大小写或连字符差异。未抄 S5500T 的 528 盘、8 GB/16 GB 缓存。没有找到 S5500 自己的规格列。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://support.huawei.com/enterprise/en/bulletins-product/ENEWS1000005480",
+      "https://support.huawei.com/enterprise/en/bulletins-product/ENEWS1000008779",
+      "http://enterprise.huawei.com/nla/products/itapp/storage/san-product/hw-357234.htm",
+      "http://enterprise.huawei.com/ru/products/itapp/storage/index.htm"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01568",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor S5500T V2",
+    "disposition": "待核",
+    "official_model": "OceanStor S5500T",
+    "source_kind": "官网",
+    "source_name": "Huawei Enterprise",
+    "page_url": "http://enterprise.huawei.com/nla/products/itapp/storage/san-product/hw-357234.htm",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网规格表的型号是 OceanStor S5500T，没有写成 S5500T V2。",
+    "basis": "产品页标题为 OceanStor S2600T/S5500T/S5600T/S5800T，S5500T 列写明每控制器缓存 8 GB/16 GB、最多 528 块盘、板载 4 x 8 Gbit/s FC。支持文档同时存在 V100R002、V100R005、V200R001、V200R002，V2 对不上其中某一版的完整版本号。V2 不是空格、连字符或全半角差异，不能改名为 S5500T，也不把 S5500T 列抄进 V2。",
+    "confidence": "中",
+    "searched_urls": [
+      "http://enterprise.huawei.com/nla/products/itapp/storage/san-product/hw-357234.htm",
+      "http://enterprise.huawei.com/ucmf/groups/entpublic/documents/enterprise_webasset/hw_131848.pdf",
+      "https://support.huawei.com/enterprise/en/flash-storage/oceanstor-s5500t-pid-8576640",
+      "https://e.huawei.com/en/"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01569",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor S5600",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "停产公告里的 OceanStor S5600 没有规格列；S5600T 不能当作同一型号。",
+    "basis": "ENEWS1000005480、ENEWS1000008779 写的是 OceanStor S5600，与 S5300、S5500、S6800E 同批 EOS。T 系列规格表的列名是 S5600T，表头 colspan 为 2，缓存 12 GB/24 GB、最多 1152 块盘，多出的 T 不能按写法偏差去掉。未找到 S5600 自己的规格页。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://support.huawei.com/enterprise/en/bulletins-product/ENEWS1000005480",
+      "https://support.huawei.com/enterprise/en/bulletins-product/ENEWS1000008779",
+      "http://enterprise.huawei.com/nla/products/itapp/storage/san-product/hw-357234.htm",
+      "http://enterprise.huawei.com/ru/products/itapp/storage/index.htm"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01572",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor S5900",
+    "disposition": "完全匹配",
+    "official_model": "OceanStor S5900",
+    "source_kind": "官网",
+    "source_name": "Huawei Enterprise",
+    "page_url": "http://enterprise.huawei.com/ru/products/itapp/storage/san-product/hw-198250.htm",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Hardware Specifications",
+        "name": "Cache",
+        "value": "24GB, 48GB, 96GB"
+      },
+      {
+        "section": "Hardware Specifications",
+        "name": "Number of controllers",
+        "value": "2"
+      },
+      {
+        "section": "Hardware Specifications",
+        "name": "Frontend port type",
+        "value": "8Gb FC, 1/10GE(iSCSI)"
+      },
+      {
+        "section": "Hardware Specifications",
+        "name": "Backend port type",
+        "value": "4Gb FC or SAS2.0 wide port"
+      },
+      {
+        "section": "Hardware Specifications",
+        "name": "Onboard IO port",
+        "value": "None"
+      },
+      {
+        "section": "Hardware Specifications",
+        "name": "Maximum IO Modules",
+        "value": "10"
+      },
+      {
+        "section": "Hardware Specifications",
+        "name": "Maximum disks",
+        "value": "1152"
+      },
+      {
+        "section": "Hardware Specifications",
+        "name": "Supported disk types",
+        "value": "FC/SAS/SATA/SSD"
+      },
+      {
+        "section": "Software Features",
+        "name": "Host quantity",
+        "value": "1024"
+      },
+      {
+        "section": "Software Features",
+        "name": "Lun quantity",
+        "value": "4096"
+      },
+      {
+        "section": "Software Features",
+        "name": "Snapshot quantity",
+        "value": "2048"
+      },
+      {
+        "section": "Physical Specifications",
+        "name": "Weigh",
+        "value": "Control Enclosure≤43.6kg"
+      }
+    ],
+    "summary": "同一张 OceanStor S3900/S5900 规格表里，S5900 列是双控、缓存 24/48/96GB、最多 1152 块盘。",
+    "basis": "只抄 S5900 列。S3900 的 8/16/32GB、288 盘、板载 8*8Gb FC 不写入。尺寸行 colspan 覆盖两列，控制框写成 582mm*446mm*86.1mm，没有 S5900 单独尺寸，未写入。重量单元格是 S5900 自己的 Control Enclosure≤43.6kg。浏览器打开该 URL 会跳到 e.huawei.com 首页，表来自原地址返回的 HTML。",
+    "confidence": "高",
+    "searched_urls": [
+      "http://enterprise.huawei.com/ru/products/itapp/storage/san-product/hw-198250.htm",
+      "http://enterprise.huawei.com/ru/products/itapp/storage/san-product/hw-198260.htm",
+      "https://support.huawei.com/enterprise/zh/bulletins-product/ENEWS2000004940",
+      "https://e.huawei.com/en/"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01573",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor S6800",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "兼容表把 S6800 与 S6800E、S6800T 分开列出，没有 S6800 的规格列。",
+    "basis": "SmartVirtualization 表 1-2 将 OceanStor S6800 与 S3100、S3200 写在仅 FC 的一行，另一行单独写 OceanStor S6800E。T 系列规格表的列是 S6800T，多一个 T。停产公告停的是 S6800E，不是不带后缀的 S6800。三处名称都不同，不能互相抄规格。未找到标题就是 OceanStor S6800 的规格表。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://support.huawei.com/enterprise/zh/doc/EDOC1000181447/3e6e4b7e",
+      "http://enterprise.huawei.com/nla/products/itapp/storage/san-product/hw-357234.htm",
+      "https://support.huawei.com/enterprise/en/bulletins-product/ENEWS1000008779",
+      "http://enterprise.huawei.com/ru/products/itapp/storage/index.htm"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01574",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor S6800E",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "OceanStor S6800E 在停产公告和维护手册名称中出现，没有规格表。",
+    "basis": "ENEWS1000005480、ENEWS1000008779 写明 HUAWEI OceanStor S6800E 与 S5300、S5500、S5600 一起于 2016-12-31 EOS。OceanStor S5000 Series Routine Maintenance 的适用范围包含 S6800E，正文没有分型号硬件规格。UltraPath 列表有 HUAWEI S6800E。企业官网规格页没有 S6800E 列。不把 S6800T 的 96 GB/192 GB、1440 盘抄过来。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://support.huawei.com/enterprise/en/bulletins-product/ENEWS1000005480",
+      "https://support.huawei.com/enterprise/en/bulletins-product/ENEWS1000008779",
+      "https://www.manualslib.com/manual/2051157/Huawei-Oceanstor-S5000-Series.html",
+      "https://support.huawei.com/enterprise/en/doc/EDOC1100179763/6fa4895c/showing-array-models-supported-by-the-ultrapath",
+      "http://enterprise.huawei.com/ru/products/itapp/storage/index.htm"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01575",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor S6800T",
+    "disposition": "完全匹配",
+    "official_model": "OceanStor S6800T",
+    "source_kind": "官网",
+    "source_name": "Huawei Enterprise",
+    "page_url": "http://enterprise.huawei.com/nla/products/itapp/storage/san-product/hw-357234.htm",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "SAN storage engine",
+        "name": "Storage controller architecture",
+        "value": "Multi-controller SAN architecture"
+      },
+      {
+        "section": "SAN storage engine",
+        "name": "Cache per controller",
+        "value": "96 GB/192 GB"
+      },
+      {
+        "section": "SAN storage engine",
+        "name": "Front-end port types",
+        "value": "8 Gbit/s FC, 1 Gbit/s iSCSI, 10 Gbit/s iSCSI (TOE), 10 Gbit/s FCoE"
+      },
+      {
+        "section": "SAN storage engine",
+        "name": "Back-end port types",
+        "value": "4 x 6 Gbit/s SAS 2.0 wide ports"
+      },
+      {
+        "section": "SAN storage engine",
+        "name": "Onboard I/O ports per controller",
+        "value": "No onboard I/O port"
+      },
+      {
+        "section": "SAN storage engine",
+        "name": "Max. number of I/O ports per controller",
+        "value": "24"
+      },
+      {
+        "section": "SAN storage engine",
+        "name": "Max. number of disks",
+        "value": "1440"
+      },
+      {
+        "section": "SAN storage engine",
+        "name": "Disk types",
+        "value": "SAS, NL SAS, SSD"
+      },
+      {
+        "section": "SAN storage engine",
+        "name": "Max. number of snapshots",
+        "value": "2048"
+      },
+      {
+        "section": "File engine",
+        "name": "Number of file engine nodes",
+        "value": "2, 4, 6, 8"
+      },
+      {
+        "section": "File engine",
+        "name": "Cache size per node",
+        "value": "24 GB"
+      },
+      {
+        "section": "Physical specifications",
+        "name": "Power consumption",
+        "value": "4 U controller enclosure ≤ 830 W 2 U disk enclosure ≤ 307 W 4 U disk enclosure ≤ 527 W"
+      }
+    ],
+    "summary": "T 系列规格表最右列是 S6800T：每控制器缓存 96 GB/192 GB，最多 1440 块盘，控制框功耗 ≤ 830 W。",
+    "basis": "页面标题为 OceanStor S2600T/S5500T/S5600T/S5800T，表头仍有独立的 S6800T 列。S5600T 表头 colspan 为 2。S6800T 的缓存、最大 I/O 端口 24、最大盘数 1440、快照 2048、文件引擎节点 2/4/6/8、文件节点缓存 24 GB、控制框 ≤830 W 都是该列自己的单元格。板载 I/O 的 No onboard I/O port 覆盖 S5600T、S5800T 和 S6800T，按该单元格写入。未抄 S5500T 的 8 GB/16 GB 和 528 盘。同目录白皮书 hw_131848.pdf 用 pdftotext 读取，只写到 S6800T 最高 192GB 内存，没有这张分列规格表，字段以产品页表格为准。浏览器打开该 URL 会跳到 e.huawei.com 的 404。",
+    "confidence": "高",
+    "searched_urls": [
+      "http://enterprise.huawei.com/nla/products/itapp/storage/san-product/hw-357234.htm",
+      "http://enterprise.huawei.com/ucmf/groups/entpublic/documents/enterprise_webasset/hw_131848.pdf",
+      "https://support.huawei.cn/enterprise/zh/flash-storage/oceanstor-s6800t-pid-8576623",
+      "https://e.huawei.com/es/allproduct"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01576",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor S6900",
+    "disposition": "完全匹配",
+    "official_model": "OceanStor S6900",
+    "source_kind": "官网",
+    "source_name": "Huawei Enterprise",
+    "page_url": "http://enterprise.huawei.com/ru/products/itapp/storage/san-product/hw-198260.htm",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Hardware Specifications",
+        "name": "Cache",
+        "value": "48GB, 96GB, 192GB"
+      },
+      {
+        "section": "Hardware Specifications",
+        "name": "Number of controllers",
+        "value": "2"
+      },
+      {
+        "section": "Hardware Specifications",
+        "name": "Frontend port type",
+        "value": "8GB FC, 1/10GE(iSCSI)"
+      },
+      {
+        "section": "Hardware Specifications",
+        "name": "Backend port type",
+        "value": "4GB FC or SAS2.0 wide port"
+      },
+      {
+        "section": "Hardware Specifications",
+        "name": "Onboard IO port",
+        "value": "None"
+      },
+      {
+        "section": "Hardware Specifications",
+        "name": "Maximum IO Modules",
+        "value": "12"
+      },
+      {
+        "section": "Hardware Specifications",
+        "name": "Maximum disks",
+        "value": "1440"
+      },
+      {
+        "section": "Hardware Specifications",
+        "name": "Supported disk types",
+        "value": "FC/SAS/SATA/SSD"
+      },
+      {
+        "section": "Software Features",
+        "name": "Host quantity",
+        "value": "1024"
+      },
+      {
+        "section": "Software Features",
+        "name": "Lun quantity",
+        "value": "4096"
+      },
+      {
+        "section": "Physical Specifications",
+        "name": "Size",
+        "value": "Control Enclosure(H*W*D):502mm*446mm*175mm"
+      },
+      {
+        "section": "Physical Specifications",
+        "name": "Weigh",
+        "value": "Control Enclosure≤43.6kg"
+      }
+    ],
+    "summary": "OceanStor S6900 产品页只有这一列：双控，缓存 48/96/192GB，最多 1440 块盘，控制框 502mm*446mm*175mm。",
+    "basis": "页面标题 OceanStor S6900，规格表 Model 只有 S6900。前端端口原文写 8GB FC，后端写 4GB FC，按单元格原文抄，不改成 8Gb。不与 S5900 或 S6800T 的数字混用。浏览器打开该 URL 会跳到 e.huawei.com 首页，表来自原地址 HTML。",
+    "confidence": "高",
+    "searched_urls": [
+      "http://enterprise.huawei.com/ru/products/itapp/storage/san-product/hw-198260.htm",
+      "http://enterprise.huawei.com/ru/products/itapp/storage/index.htm",
+      "https://support.huawei.com/enterprise/en/bulletins-product/ENEWS1000005476",
+      "https://e.huawei.com/en/"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01577",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor S8000",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "UltraPath 把 HUAWEI S8000 和 S8000-I 分成两行，没有 S8000 规格表。",
+    "basis": "UltraPath 与 UltraPath-NVMe 指南的支持阵列示例同时出现 HUAWEI S8000 和 HUAWEI S8000-I。-I 不是空格或连字符，不能把 S8000 改成 S8000-I，也不能抄 S8000-I。企业官网存储目录没有 S8000 产品页。未找到缓存、盘位或端口规格。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://support.huawei.com/enterprise/en/doc/EDOC1100179763/6fa4895c/showing-array-models-supported-by-the-ultrapath",
+      "https://support.huawei.com/enterprise/en/doc/EDOC1100354090/fae719ba/showing-array-models-supported-by-the-ultrapath-nvme",
+      "http://enterprise.huawei.com/ru/products/itapp/storage/index.htm",
+      "https://e.huawei.com/en/"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01578",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor S8100",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "企业官网目录没有 OceanStor S8100，第三方专题只有一段没有数字的简介。",
+    "basis": "enterprise.huawei.com 俄语和拉美存储目录的产品列表没有 S8100。DOIT 存储专题页只有 S8100 的高端存储简介，没有规格表，编码也残缺，不作为规格来源。UltraPath 列表有 S8000、S8000-I，没有 S8100。不把 S8000 或 18000 系列的规格抄过来。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://enterprise.huawei.com/ru/products/itapp/storage/index.htm",
+      "http://enterprise.huawei.com/nla/products/itapp/storage/index.htm",
+      "https://www.dostor.com/subject/huawei20130313/product.html",
+      "https://support.huawei.com/enterprise/en/doc/EDOC1100354090/fae719ba/showing-array-models-supported-by-the-ultrapath-nvme"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-03139",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor T3200",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "停止服务公告把 T3200 V100R002 列在 OceanStor T3000 下面，没有规格表。",
+    "basis": "支持网站公告《OceanStor T3000 V100R002停止服务提醒公告》写明 OceanStor T3000 V100R002 包括 T3500 V100R002 和 T3200 V100R002，2015-12-31 停止服务。公告没有缓存、盘位或接口。企业官网存储目录没有 T3200 产品页。T 系列统一存储规格表是 S2200T/S2600T/S5500T 等，不是 T3200。不抄这些列。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://support.huawei.com/enterprise/zh/bulletins-product/ENEWS1000002693",
+      "http://enterprise.huawei.com/ru/products/itapp/storage/index.htm",
+      "http://enterprise.huawei.com/nla/products/itapp/storage/san-product/hw-357234.htm",
+      "https://e.huawei.com/en/"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-03140",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor T3500",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "T3500 出现在 T3000 停止服务公告和串口指导标题里，没有规格表。",
+    "basis": "ENEWS1000002693 将 T3500 V100R002 列为 OceanStor T3000 V100R002 的组成部分，2015-12-31 EOS。支持文档标题还有「T3500（T3000 V100R001）产品如何进入串口界面」，只说明这个名称存在。企业官网没有 T3500 规格页。未采用文档分享站上的 CPU、盘位转载。不把 S5500T 或其他 T 系列列抄过来。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://support.huawei.com/enterprise/zh/bulletins-product/ENEWS1000002693",
+      "https://support.huawei.com/enterprise/zh/data-storage/it-product-line-common-product-pid-7703527",
+      "http://enterprise.huawei.com/ru/products/itapp/storage/index.htm",
+      "https://e.huawei.com/en/"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01579",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor V1000",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "UltraPath 列出 V1500、V1500N、V1800，没有名为 V1000 的阵列，也没有 V1000 规格页。",
+    "basis": "企业官网存储目录没有 OceanStor V1000。UltraPath 支持阵列示例有 HUAWEI V1500、V1500N、V1800，没有 V1000。这份列表是多路径软件支持的阵列，不是完整产品目录，不能据此删除。未找到把 V1000 当作单一型号并给出规格的官网页面，也不把 V1500 或 V1800 的描述抄到 V1000。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://support.huawei.com/enterprise/en/doc/EDOC1100179763/6fa4895c/showing-array-models-supported-by-the-ultrapath",
+      "http://enterprise.huawei.com/ru/products/itapp/storage/index.htm",
+      "http://enterprise.huawei.com/nla/products/itapp/storage/index.htm",
+      "https://e.huawei.com/en/"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01580",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor V1500N",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "UltraPath 把 V1500N 和 V1500 分成两行，没有 V1500N 的规格表。",
+    "basis": "OceanStor UltraPath for Solaris 与 UltraPath-NVMe 指南的示例都单独列出 HUAWEI V1500N，旁边还有 V1500、V1800。N 不是空格或连字符，不能改成 V1500，也不能抄 V1500。企业官网存储目录没有 V1500N 产品页。未找到该型号的端口、缓存或盘数。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://support.huawei.com/enterprise/en/doc/EDOC1100179763/6fa4895c/showing-array-models-supported-by-the-ultrapath",
+      "https://support.huawei.com/enterprise/en/doc/EDOC1100354090/fae719ba/showing-array-models-supported-by-the-ultrapath-nvme",
+      "http://enterprise.huawei.com/ru/products/itapp/storage/index.htm",
+      "https://e.huawei.com/en/"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01581",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor V1800",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "UltraPath 列出 HUAWEI V1800，企业官网没有 V1800 规格页。",
+    "basis": "两份 UltraPath 指南的支持阵列示例都有 HUAWEI V1800，与 V1500、V1500N 分行。enterprise 存储目录没有 V1800。未找到可核对到该型号的规格表或 PDF。不使用文档分享站上的转述。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://support.huawei.com/enterprise/en/doc/EDOC1100179763/6fa4895c/showing-array-models-supported-by-the-ultrapath",
+      "https://support.huawei.com/enterprise/en/doc/EDOC1100354090/fae719ba/showing-array-models-supported-by-the-ultrapath-nvme",
+      "http://enterprise.huawei.com/ru/products/itapp/storage/index.htm",
+      "https://e.huawei.com/en/"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01582",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor VIS6300",
+    "disposition": "完全匹配",
+    "official_model": "OceanStor VIS6300",
+    "source_kind": "官网",
+    "source_name": "Huawei Enterprise",
+    "page_url": "http://enterprise.huawei.com/ru/products/itapp/storage/san-product/hw-198277.htm",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Hardware Specifications",
+        "name": "Architecture",
+        "value": "Multi-node cluster with load balancing Active-active"
+      },
+      {
+        "section": "Hardware Specifications",
+        "name": "Number of nodes",
+        "value": "2 (standard), 8 (maximum)"
+      },
+      {
+        "section": "Hardware Specifications",
+        "name": "Processors per node",
+        "value": "64-bit Multi-core CPU"
+      },
+      {
+        "section": "Hardware Specifications",
+        "name": "Cache per node",
+        "value": "4 GB (standard),32 GB (maximum)"
+      },
+      {
+        "section": "Hardware Specifications",
+        "name": "Service ports per node",
+        "value": "Twelve 4Gbps FC ports or twelve 1 Gbit/s GE ports"
+      },
+      {
+        "section": "Physical Specifications",
+        "name": "Power supply and consumption",
+        "value": "AC 200V-240V (50/60Hz) ≤480W DC -48V~-60V ≤480W"
+      },
+      {
+        "section": "Physical Specifications",
+        "name": "Dimensions (H x W x D)",
+        "value": "446mm(W)×600mm(D)×175mm(H)"
+      },
+      {
+        "section": "Physical Specifications",
+        "name": "Weight",
+        "value": "42kg"
+      },
+      {
+        "section": "Physical Specifications",
+        "name": "Operating temperature",
+        "value": "5℃～40℃"
+      },
+      {
+        "section": "Physical Specifications",
+        "name": "Operating humidity",
+        "value": "20%～80% (non-condensing)"
+      }
+    ],
+    "summary": "OceanStor VIS6000 规格表的 VIS6300 列写每节点缓存 4 GB 标配、32 GB 最大，另有一列功耗 ≤480W、重量 42kg。",
+    "basis": "页面标题是 OceanStor VIS6000，表头 VIS6300 为 colspan=2。缓存 4 GB (standard),32 GB (maximum) 只覆盖 VIS6300 的两子列，不覆盖 VIS6600 的 8 GB/32 GB。功耗 ≤480W 和重量 42kg 只在 VIS6300 的第一子列；第二子列与 VIS6600 共用 ≤680W 和 46kg，未写入 VIS6300。拉美站 hw-144586 同一表结构下，VIS6300 缓存写成 8 GB (standard),8 GB (maximum)，端口写成最多 8 个 8Gbit/s FC 加 4 个 1Gbit/s IP，与本页不同，所以置信度为中，字段只取俄语产品页。浏览器打开该 URL 会跳到 e.huawei.com 首页。",
+    "confidence": "中",
+    "searched_urls": [
+      "http://enterprise.huawei.com/ru/products/itapp/storage/san-product/hw-198277.htm",
+      "http://enterprise.huawei.com/nla/products/itapp/storage/vis-product/hw-144586.htm",
+      "http://enterprise.huawei.com/ru/products/itapp/storage/index.htm",
+      "https://e.huawei.com/en/"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01583",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor VIS6600",
+    "disposition": "完全匹配",
+    "official_model": "OceanStor VIS6600",
+    "source_kind": "官网",
+    "source_name": "Huawei Enterprise",
+    "page_url": "http://enterprise.huawei.com/ru/products/itapp/storage/san-product/hw-198277.htm",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Hardware Specifications",
+        "name": "Architecture",
+        "value": "Multi-node cluster with load balancing Active-active"
+      },
+      {
+        "section": "Hardware Specifications",
+        "name": "Number of nodes",
+        "value": "2 (standard), 8 (maximum)"
+      },
+      {
+        "section": "Hardware Specifications",
+        "name": "Processors per node",
+        "value": "64-bit Multi-core CPU"
+      },
+      {
+        "section": "Hardware Specifications",
+        "name": "Cache per node",
+        "value": "8 GB (standard), 32 GB (maximum)"
+      },
+      {
+        "section": "Hardware Specifications",
+        "name": "Service ports per node",
+        "value": "Twelve 4Gbps FC ports or twelve 1 Gbit/s GE ports"
+      },
+      {
+        "section": "Physical Specifications",
+        "name": "Power supply and consumption",
+        "value": "AC 200V-240V (50/60Hz) ≤680W DC -48V~-60V ≤680W"
+      },
+      {
+        "section": "Physical Specifications",
+        "name": "Dimensions (H x W x D)",
+        "value": "446mm(W)×600mm(D)×175mm(H)"
+      },
+      {
+        "section": "Physical Specifications",
+        "name": "Weight",
+        "value": "46kg"
+      },
+      {
+        "section": "Physical Specifications",
+        "name": "Operating temperature",
+        "value": "5℃～40℃"
+      },
+      {
+        "section": "Physical Specifications",
+        "name": "Operating humidity",
+        "value": "20%～80% (non-condensing)"
+      }
+    ],
+    "summary": "同一张 VIS6000 表里，VIS6600 列的每节点缓存是 8 GB 标配、32 GB 最大，重量 46kg。",
+    "basis": "缓存单元格只属于 VIS6600，不取 VIS6300 的 4 GB/32 GB。功耗 ≤680W 与重量 46kg 的单元格 colspan 还盖住 VIS6300 表头下没有名字的第二子列，VIS6600 这一列的值就是这组数字。端口行 colspan 覆盖 VIS6300 和 VIS6600。拉美站 hw-144586 的 VIS6600 缓存同样是 8 GB 标配、32 GB 最大，但业务端口写成最多 8 个 8Gbit/s FC 和 4 个 1Gbit/s IP，因此置信度为中，字段只取俄语产品页。不抄 VIS6600T 的 48 GB 和 8 Gbit/s 端口。",
+    "confidence": "中",
+    "searched_urls": [
+      "http://enterprise.huawei.com/ru/products/itapp/storage/san-product/hw-198277.htm",
+      "http://enterprise.huawei.com/nla/products/itapp/storage/vis-product/hw-144586.htm",
+      "http://enterprise.huawei.com/nla/products/itapp/storage/san-product/hw-357230.htm",
+      "https://e.huawei.com/en/"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01584",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor VIS6600T",
+    "disposition": "完全匹配",
+    "official_model": "OceanStor VIS6600T",
+    "source_kind": "官网",
+    "source_name": "Huawei Enterprise",
+    "page_url": "http://enterprise.huawei.com/nla/products/itapp/storage/san-product/hw-357230.htm",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Hardware Specifications",
+        "name": "Architecture",
+        "value": "Load balanced multi-node cluster, Active-Active"
+      },
+      {
+        "section": "Hardware Specifications",
+        "name": "Node quantity",
+        "value": "2 (standard configuration) and 8 (maximum configuration)"
+      },
+      {
+        "section": "Hardware Specifications",
+        "name": "Processors per node",
+        "value": "Multiple 64-bit cores"
+      },
+      {
+        "section": "Hardware Specifications",
+        "name": "Cache per node",
+        "value": "48 GB"
+      },
+      {
+        "section": "Hardware Specifications",
+        "name": "Service ports per node",
+        "value": "A maximum of 20 x 8 Gbit/s Fibre Channel ports, 20 x 1GE ports, and 8 x 10GE ports"
+      },
+      {
+        "section": "Software Specifications",
+        "name": "Basic features",
+        "value": "Storage virtualization Load balancing and failover among links Multi-node clustering"
+      },
+      {
+        "section": "Software Specifications",
+        "name": "Value-added functions",
+        "value": "Heterogeneous volume mirroring Snapshot Data replication"
+      },
+      {
+        "section": "Physical Features",
+        "name": "Power consumption",
+        "value": "AC: 200 V to 240 V (50/60 Hz) ≤ 866 W DC: –48 V to –60V ≤ 866 W"
+      },
+      {
+        "section": "Physical Features",
+        "name": "Dimensions (H x W x D)",
+        "value": "175 mm x 446 mm x 502 mm"
+      },
+      {
+        "section": "Physical Features",
+        "name": "Weight",
+        "value": "43.6 kg"
+      },
+      {
+        "section": "Physical Features",
+        "name": "Operating ambient temperature",
+        "value": "5 C to 40 C (altitude < 1800 m), 5 C to 30 C (altitude = 1800 m to 3000 m)"
+      },
+      {
+        "section": "Physical Features",
+        "name": "Operating ambient humidity",
+        "value": "5% RH to 90% RH (non-condensing)"
+      }
+    ],
+    "summary": "OceanStor VIS6600T 单型号页：每节点缓存 48 GB，每节点最多 20 个 8 Gbit/s FC、20 个 1GE 和 8 个 10GE。",
+    "basis": "拉美英文规格表 Model 只有 VIS6600T。俄语页 hw-345415 的数字一致：缓存 48 Гб，端口 Максимум 20 х 8 Гбит/с、20 х 1GE、8 х 10 GE，功耗 ≤ 866 Вт，尺寸 175 мм x 446 мм x 502 мм，重量 43,6 кг。字段取英文表原文。不抄 VIS6600 的 8 GB/32 GB 和 4Gbps 端口。浏览器打开该 URL 会离开旧站。",
+    "confidence": "高",
+    "searched_urls": [
+      "http://enterprise.huawei.com/nla/products/itapp/storage/san-product/hw-357230.htm",
+      "http://enterprise.huawei.com/ru/products/itapp/storage/san-product/hw-345415.htm",
+      "https://support.huawei.cn/enterprise/zh/flash-storage/oceanstor-vis6600t-pid-8581409",
+      "https://e.huawei.com/en/"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01585",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor VTL Solution（企业增强版）",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网 VTL 产品页列出的是 VTL3500、VTL6000、VTL6900，没有「VTL Solution（企业增强版）」。",
+    "basis": "企业官网存储目录和已打开的 VTL 产品页型号是 OceanStor VTL3500、VTL6000，以及 VTL6900 的 VTL6900-IS、VTL6900-I、VTL6900-AIO、VTL6900-SOLO、VTL6900-HAS、VTL6900-HA。这些页面没有「企业增强版」或 VTL Solution 这个字符串。它也不等于其中某一款的大小写或括号写法，不能改名，也没有一份声明已穷尽全部型号的官方清单，不记删除候选。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://enterprise.huawei.com/ru/products/itapp/storage/index.htm",
+      "http://enterprise.huawei.com/ru/products/itapp/storage/san-product/hw-198283.htm",
+      "http://enterprise.huawei.com/ru/products/itapp/storage/san-product/hw-198289.htm",
+      "http://enterprise.huawei.com/ru/products/itapp/storage/vis-product/hw-265036.htm",
+      "https://e.huawei.com/en/"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01586",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor VTL3500",
+    "disposition": "完全匹配",
+    "official_model": "OceanStor VTL3500",
+    "source_kind": "官网",
+    "source_name": "Huawei Enterprise",
+    "page_url": "http://enterprise.huawei.com/ru/products/itapp/storage/san-product/hw-198283.htm",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Specifications",
+        "name": "Type of disks",
+        "value": "1TB/2TB SATA disk (7,200 rpm)"
+      },
+      {
+        "section": "Specifications",
+        "name": "Type and number of host ports",
+        "value": "Two 4 Gb/s FC ports + two 1 Gb/s iSCSI ports, or two 1 Gb/s iSCSI ports"
+      },
+      {
+        "section": "Specifications",
+        "name": "Maximum number of disks",
+        "value": "24"
+      },
+      {
+        "section": "Specifications",
+        "name": "Number of virtual tape libraries",
+        "value": "128"
+      },
+      {
+        "section": "Specifications",
+        "name": "Number of virtual tape drives",
+        "value": "1024"
+      },
+      {
+        "section": "Specifications",
+        "name": "Number of virtual tapes",
+        "value": "65535"
+      },
+      {
+        "section": "Specifications",
+        "name": "Data compression ratio",
+        "value": "2:1"
+      },
+      {
+        "section": "Specifications",
+        "name": "De-duplication",
+        "value": "Optional"
+      },
+      {
+        "section": "Performance",
+        "name": "Backup performance",
+        "value": "400 Mbit/S"
+      },
+      {
+        "section": "Power supply",
+        "name": "AC",
+        "value": "200 V–240 V"
+      },
+      {
+        "section": "Physical specifications",
+        "name": "Dimensions (height/width/depth)",
+        "value": "4 U/440 mm/685 mm"
+      },
+      {
+        "section": "Power consumption",
+        "name": "AC power supply",
+        "value": "< 550 W"
+      }
+    ],
+    "summary": "OceanStor VTL3500 单列表：最多 24 块 1TB/2TB SATA，虚拟带库 128 个，备份性能原文为 400 Mbit/S。",
+    "basis": "页面标题和表头都是 OceanStor VTL3500，没有相邻型号列。备份性能按单元格原文 400 Mbit/S 抄录。主机端口是 Two 4 Gb/s FC + two 1 Gb/s iSCSI，或 two 1 Gb/s iSCSI。不采用其他站点上不同的端口数和功耗。浏览器打开该 URL 会跳到 e.huawei.com 首页，表来自原地址 HTML。",
+    "confidence": "高",
+    "searched_urls": [
+      "http://enterprise.huawei.com/ru/products/itapp/storage/san-product/hw-198283.htm",
+      "http://enterprise.huawei.com/ru/products/itapp/storage/san-product/hw-198289.htm",
+      "https://support.huawei.com/enterprise/en/scale-out-storage/oceanstor-vtl3500-pid-3990495",
+      "https://e.huawei.com/en/"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  }
+]
