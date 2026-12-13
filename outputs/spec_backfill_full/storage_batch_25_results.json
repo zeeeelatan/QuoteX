@@ -1,0 +1,1640 @@
+[
+  {
+    "standard_id": "STO-03158",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "PowerSwitch",
+    "model": "S5296F",
+    "disposition": "待核",
+    "official_model": "S5296F-ON",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://www.dell.com/support/manuals/en-us/networking-s5296f-on/s5200-on_install_pub/introduction?guid=guid-a0e1656a-ceb0-4be8-a67c-bcc9e08125cd&lang=en-us",
+    "pdf_url": "https://dl.dell.com/topicspdf/s5200f-on_setup_pub_en-us.pdf",
+    "fields": [
+      {
+        "section": "端口",
+        "name": "S5296F-ON",
+        "value": "ninety-six 25GbE SFP28 ports and eight 100GbE QSFP28 ports"
+      },
+      {
+        "section": "面板",
+        "name": "I/O-side view",
+        "value": "Ninety-six 25GbE SFP28 ports"
+      },
+      {
+        "section": "面板",
+        "name": "I/O-side view QSFP28",
+        "value": "Eight 100GbE QSFP28 ports"
+      },
+      {
+        "section": "外形",
+        "name": "Height",
+        "value": "S5296F-ON: 3.42 (87 mm)"
+      },
+      {
+        "section": "外形",
+        "name": "Width",
+        "value": "S5296F-ON: 16.6 inches (422 mm)"
+      },
+      {
+        "section": "外形",
+        "name": "Depth",
+        "value": "S5296F-ON: 20.1 inches (511 mm)"
+      },
+      {
+        "section": "外形",
+        "name": "Chassis weight with factory-installed components",
+        "value": "S5296F-ON: 33.3 lbs (15.1 kg)—PSUs and fans"
+      },
+      {
+        "section": "散热",
+        "name": "Maximum thermal output",
+        "value": "S5296F-ON: 893W = 3047 BTU/Hr"
+      },
+      {
+        "section": "电源",
+        "name": "Power supply",
+        "value": "S5296F-ON: 100–240 VAC 50/60 Hz"
+      },
+      {
+        "section": "电源",
+        "name": "Maximum current draw per system",
+        "value": "S5296F-ON: 8.2A@110VAC and 4.1A@220VAC"
+      },
+      {
+        "section": "电源",
+        "name": "Maximum power consumption",
+        "value": "S5296F-ON: 893W maximum"
+      },
+      {
+        "section": "电源",
+        "name": "Typical power consumption",
+        "value": "S5296F-ON: 607W typical"
+      }
+    ],
+    "summary": "戴尔安装指南把该机写成 S5296F-ON，96 个 25GbE SFP28 和 8 个 100GbE QSFP28；设置指南给出高度 3.42（87 mm）、重量 33.3 磅、最大功耗 893W。",
+    "basis": "安装指南页面（July 2023）有单独一行：S5296F-ON: ninety-six 25GbE SFP28 ports and eight 100GbE QSFP28 ports；I/O 侧视图第 2、3 项写 Ninety-six 25GbE SFP28 ports 和 Eight 100GbE QSFP28 ports。同页把 S5232F-ON、S5248F-ON、S5296F-ON 放在一组的配置清单没有写入。pdftotext 自 s5200f-on_setup_pub_en-us.pdf，Table 1 高度行原文是 S5296F-ON: 3.42 (87 mm)，没有补 inches。宽度、深度、重量、893W = 3047 BTU/Hr、100–240 VAC 50/60 Hz、8.2A@110VAC and 4.1A@220VAC、893W maximum、607W typical 都取自该型号自己的行。监管型号 E26W / E26W001 和直流 22.3A @40VDC 没有写入。库内型号是 S5296F，官网营销型号是 S5296F-ON；-ON 不是 -AC、-DC 或 -BND，不改名。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://dl.dell.com/topicspdf/s5200f-on_setup_pub_en-us.pdf",
+      "https://www.dell.com/support/manuals/en-us/networking-s5296f-on/s5200-on_install_pub/introduction?guid=guid-a0e1656a-ceb0-4be8-a67c-bcc9e08125cd&lang=en-us",
+      "https://www.dell.com/support/product-details/en-us/product/networking-s5296f-on/resources/manuals",
+      "https://www.delltechnologies.com/asset/en-us/products/networking/technical-support/dell_emc_networking-s5200_on_spec_sheet.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "alias": "128T LTOSDLT (Tape Library)",
+    "delete_proof": "",
+    "standard_id": "STO-00683",
+    "series": "PowerVault",
+    "model": "128T LTOSDLT (Tape Library)",
+    "disposition": "写法偏差改名",
+    "official_model": "128T LTO/SDLT (Tape Library)",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://web.archive.org/web/20061101000000/http://support.dell.com/support/edocs/stor-sys/128T/en/User_Service/specs.htm",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "机械",
+        "name": "Average tape access time",
+        "value": "15 seconds"
+      },
+      {
+        "section": "机械",
+        "name": "Average tape exchange time",
+        "value": "46 seconds"
+      },
+      {
+        "section": "可靠性",
+        "name": "MTBF",
+        "value": "100,000 Hours (robotics only) 50,000 Hours (including drives)"
+      },
+      {
+        "section": "可靠性",
+        "name": "MSBF (robotics)",
+        "value": "1,000,000 swaps(a) (robotics)"
+      },
+      {
+        "section": "电源",
+        "name": "Line voltage",
+        "value": "100-127/200-240 VAC Auto-selecting"
+      },
+      {
+        "section": "电源",
+        "name": "Line frequency",
+        "value": "50-60 HZ"
+      },
+      {
+        "section": "电源",
+        "name": "Power consumption",
+        "value": "Typical: 175W, Max: 200W"
+      },
+      {
+        "section": "环境",
+        "name": "Operating",
+        "value": "10° to 35° C"
+      },
+      {
+        "section": "外形",
+        "name": "Height",
+        "value": "216 mm (8.5 inches)"
+      },
+      {
+        "section": "外形",
+        "name": "Width",
+        "value": "442 mm (17.4 inches)"
+      },
+      {
+        "section": "外形",
+        "name": "Depth",
+        "value": "696 mm (27.4 inches)"
+      },
+      {
+        "section": "外形",
+        "name": "Weight (net)",
+        "value": "40.9 kg (90 lbs) with drives and without media"
+      }
+    ],
+    "summary": "戴尔用户指南规格表的列名是 PowerVault 128T，平均换带 46 秒，宽 17.4 英寸，净重 40.9 kg。",
+    "basis": "互联网档案馆 2006-11-01 请求跳到 2009-02-02 的 support.dell.com 页面，标题 Technical Specifications: Dell PowerVault 128T Tape Library User and Service Guide。Library Specifications 表头是 PowerVault 128T。Storage capacity 单元格是空的，没有补。同页 Ultrium Drive Specifications 写 15 MB/second 和 200 GB，那是 Ultrium 驱动器小节，没有写入。现网手册页只挂 LTO Media Handbook，原 edocs 地址直接打开已不可用。库内 128T LTOSDLT 与支持页产品名 128T LTO/SDLT 只差斜杠。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://web.archive.org/web/20061101000000/http://support.dell.com/support/edocs/stor-sys/128T/en/User_Service/specs.htm",
+      "https://www.dell.com/support/product-details/en-ie/product/powervault-lto-128t/resources/manuals",
+      "https://dl.dell.com/manuals/common/powervault-lto-110t_reference%20guide_en-us.pdf"
+    ]
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "alias": "",
+    "delete_proof": "",
+    "standard_id": "STO-00684",
+    "series": "PowerVault",
+    "model": "200S (SCSI)",
+    "disposition": "系列级参数",
+    "official_model": "200S (SCSI)",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://dl.dell.com/manuals/common/powervault-lvd-200s_user's%20guide_en-us.pdf",
+    "pdf_url": "https://dl.dell.com/manuals/common/powervault-lvd-200s_user's%20guide_en-us.pdf",
+    "fields": [
+      {
+        "section": "安装",
+        "name": "机架",
+        "value": "For information on how to install your Dell PowerVault 200S and 210S storage systems in a rack, see the documentation that is included with your rack installation kit."
+      },
+      {
+        "section": "磁盘",
+        "name": "Ultra2",
+        "value": "Support for up to eight 1.0-inch or 1.6-inch Ultra2 low voltage differential (LVD) SCSI hard-disk drives"
+      },
+      {
+        "section": "磁盘",
+        "name": "Ultra3",
+        "value": "Support for up to eight 1.0-inch or 1.6-inch Ultra3 SCSI hard-disk drives when using an ESM, SMM, or SEMM, and an approved Ultra3 SCSI or RAID controller."
+      },
+      {
+        "section": "背板",
+        "name": "配置",
+        "value": "The SCSI backplane can be configured as an eight-drive (1 x 8) backplane or electrically split into two separate four-drive (2 x 4) backplanes."
+      },
+      {
+        "section": "磁盘",
+        "name": "SCSI hard-disk drives",
+        "value": "support for up to eight 4-, 9-, 18-, or 36-GB 3.5-inch SCSI hard-disk drives"
+      },
+      {
+        "section": "背板",
+        "name": "SCSI hard-disk drive connection sockets",
+        "value": "eight 80-pin connectors"
+      },
+      {
+        "section": "电源",
+        "name": "Voltage",
+        "value": "90 to 135 V at 60 Hz; 180 to 265 V at 50 Hz"
+      },
+      {
+        "section": "外形",
+        "name": "Height",
+        "value": "13.3 cm (5.25 inches)"
+      },
+      {
+        "section": "外形",
+        "name": "Width",
+        "value": "44.6 cm (17.55 inches)"
+      },
+      {
+        "section": "外形",
+        "name": "Depth",
+        "value": "43.2 cm (17.0 inches)"
+      },
+      {
+        "section": "外形",
+        "name": "Weight",
+        "value": "34.0 kg (75.0 lb) maximum with all components installed"
+      },
+      {
+        "section": "环境",
+        "name": "Operating",
+        "value": "10º to 35ºC (50º to 95ºF)"
+      }
+    ],
+    "summary": "安装服务指南把 200S 和 201S 放在同一节，最多 8 块 Ultra2/Ultra3 盘，附录容量写到 36 GB；200S 与 210S 同属机架安装。",
+    "basis": "pdftotext 自 PowerVault 200S、201S、210S、211S Installation and Service Guide。PDF 关键词含 PowerVault 200S (SCSI)。目录 Table A-1 是 PowerVault 200S and 201S，正文先写 The PowerVault 200S and 201S storage systems offer the following features，再写最多八块盘。12 块盘和 4/9/18 GB 那一表在 A-2 页之后，属于 210S/211S，没有写入。机架句同时点名 200S 和 210S。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://dl.dell.com/manuals/common/powervault-lvd-200s_user's%20guide_en-us.pdf"
+    ]
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "alias": "",
+    "delete_proof": "",
+    "standard_id": "STO-00686",
+    "series": "PowerVault",
+    "model": "210S (SCSI)",
+    "disposition": "系列级参数",
+    "official_model": "210S (SCSI)",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://dl.dell.com/manuals/common/powervault-lvd-200s_user's%20guide_en-us.pdf",
+    "pdf_url": "https://dl.dell.com/manuals/common/powervault-lvd-200s_user's%20guide_en-us.pdf",
+    "fields": [
+      {
+        "section": "安装",
+        "name": "机架",
+        "value": "For information on how to install your Dell PowerVault 200S and 210S storage systems in a rack, see the documentation that is included with your rack installation kit."
+      },
+      {
+        "section": "磁盘",
+        "name": "Ultra2",
+        "value": "Support for up to 12 1.0-inch (only) Ultra2 LVD SCSI hard-disk drives"
+      },
+      {
+        "section": "磁盘",
+        "name": "Ultra3",
+        "value": "Support for up to 12 1.0-inch (only) Ultra3 SCSI hard-disk drives when using an SMM or SEMM, and an approved Ultra3 SCSI or RAID controller."
+      },
+      {
+        "section": "背板",
+        "name": "配置",
+        "value": "The SCSI backplane can be configured as a 12-drive (1 x 12) backplane or electrically split into two separate six-drive (2 x 6) backplanes."
+      },
+      {
+        "section": "磁盘",
+        "name": "SCSI hard-disk drives",
+        "value": "support for up to 12 4-, 9-, or 18-GB 3.5-inch SCSI hard-disk drives"
+      },
+      {
+        "section": "背板",
+        "name": "SCSI hard-disk drive connection sockets",
+        "value": "12 80-pin connectors"
+      },
+      {
+        "section": "接口",
+        "name": "Ultra2 SCSI (LVD) or Ultra3 SCSI",
+        "value": "68-pin connector in a nonredundant configuration, and two 68-pin connectors in a redundant configuration (or Ultra2/Ultra3 cluster mode for ESEM and SEMM)"
+      },
+      {
+        "section": "电源",
+        "name": "Voltage",
+        "value": "90 to 135 V at 60 Hz; 180 to 265 V at 50 Hz"
+      },
+      {
+        "section": "电源",
+        "name": "Heat dissipation",
+        "value": "990 BTUs (nominal)"
+      },
+      {
+        "section": "外形",
+        "name": "Height",
+        "value": "13.3 cm (5.25 inches)"
+      },
+      {
+        "section": "外形",
+        "name": "Depth",
+        "value": "43.2 cm (17.0 inches)"
+      },
+      {
+        "section": "外形",
+        "name": "Weight",
+        "value": "34.0 kg (75.0 lb) maximum with all components installed"
+      }
+    ],
+    "summary": "同一本安装服务指南把 210S 和 211S 放在一起，只支持 1.0 英寸盘、最多 12 块，附录容量写到 18 GB；210S 与 200S 同属机架安装。",
+    "basis": "pdftotext 自同一本 2xxS Installation and Service Guide。PDF 关键词含 PowerVault 210S (SCSI)。目录 Table A-2 是 PowerVault 210S and 211S。12 块盘的容量行没有 36 GB，36 GB 只出现在前面的八盘表。塔式安装章节写的是 201S 和 211S，没有记到 210S。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://dl.dell.com/manuals/common/powervault-lvd-200s_user's%20guide_en-us.pdf"
+    ]
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "alias": "",
+    "delete_proof": "",
+    "standard_id": "STO-00687",
+    "series": "PowerVault",
+    "model": "211S (SCSI)",
+    "disposition": "系列级参数",
+    "official_model": "211S (SCSI)",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://dl.dell.com/manuals/common/powervault-lvd-200s_user's%20guide_en-us.pdf",
+    "pdf_url": "https://dl.dell.com/manuals/common/powervault-lvd-200s_user's%20guide_en-us.pdf",
+    "fields": [
+      {
+        "section": "安装",
+        "name": "塔式",
+        "value": "This chapter describes how to install the Dell PowerVault 201S and 211S storage systems in a free-standing, vertical configuration, also called a tower."
+      },
+      {
+        "section": "磁盘",
+        "name": "Ultra2",
+        "value": "Support for up to 12 1.0-inch (only) Ultra2 LVD SCSI hard-disk drives"
+      },
+      {
+        "section": "磁盘",
+        "name": "Ultra3",
+        "value": "Support for up to 12 1.0-inch (only) Ultra3 SCSI hard-disk drives when using an SMM or SEMM, and an approved Ultra3 SCSI or RAID controller."
+      },
+      {
+        "section": "背板",
+        "name": "配置",
+        "value": "The SCSI backplane can be configured as a 12-drive (1 x 12) backplane or electrically split into two separate six-drive (2 x 6) backplanes."
+      },
+      {
+        "section": "磁盘",
+        "name": "SCSI hard-disk drives",
+        "value": "support for up to 12 4-, 9-, or 18-GB 3.5-inch SCSI hard-disk drives"
+      },
+      {
+        "section": "背板",
+        "name": "SCSI hard-disk drive connection sockets",
+        "value": "12 80-pin connectors"
+      },
+      {
+        "section": "电源",
+        "name": "Voltage",
+        "value": "90 to 135 V at 60 Hz; 180 to 265 V at 50 Hz"
+      },
+      {
+        "section": "电源",
+        "name": "Heat dissipation",
+        "value": "990 BTUs (nominal)"
+      },
+      {
+        "section": "外形",
+        "name": "Height",
+        "value": "13.3 cm (5.25 inches)"
+      },
+      {
+        "section": "外形",
+        "name": "Width",
+        "value": "44.6 cm (17.55 inches)"
+      },
+      {
+        "section": "外形",
+        "name": "Depth",
+        "value": "43.2 cm (17.0 inches)"
+      },
+      {
+        "section": "外形",
+        "name": "Weight",
+        "value": "34.0 kg (75.0 lb) maximum with all components installed"
+      }
+    ],
+    "summary": "211S 与 201S 写在塔式安装一章，盘位规格与 210S 共用 12 盘、1.0 英寸、容量到 18 GB 的那一节。",
+    "basis": "pdftotext 自同一本指南。PDF 关键词含 PowerVault 211S (SCSI)。塔式句点名 201S 和 211S。盘位句写 The PowerVault 210S and 211S storage systems。八盘和 36 GB 属于 200S/201S 的 Table A-1，没有写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://dl.dell.com/manuals/common/powervault-lvd-200s_user's%20guide_en-us.pdf"
+    ]
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "alias": "",
+    "delete_proof": "",
+    "standard_id": "STO-00688",
+    "series": "PowerVault",
+    "model": "220S (SCSI)",
+    "disposition": "系列级参数",
+    "official_model": "220S (SCSI)",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://dl.dell.com/manuals/common/powervault-220s_service%20manual_en-us.pdf",
+    "pdf_url": "https://dl.dell.com/manuals/common/powervault-220s_service%20manual_en-us.pdf",
+    "fields": [
+      {
+        "section": "安装",
+        "name": "外形",
+        "value": "the PV220S which fits within an industry standard 19 inch rack"
+      },
+      {
+        "section": "外形",
+        "name": "Weight",
+        "value": "32.4 kg (71.5 lb) maximum redundant configuration with all hard drives installed"
+      },
+      {
+        "section": "磁盘",
+        "name": "SCSI hard drives",
+        "value": "support for up to fourteen 1-inch-by-3.5-inch LVD Ultra 160 and Ultra 320 SCSI hot-plug hard drives, at speeds of 10K or 15K rpm and capacities of 18 GB, 36 GB, 73 GB, 146 GB, or 300 GB"
+      },
+      {
+        "section": "总线",
+        "name": "Configuration",
+        "value": "one 14-device SCSI bus (joined-bus mode); one clustered 13-device SCSI bus (cluster mode); two independent 7-device SCSI buses (split-bus mode)"
+      },
+      {
+        "section": "背板",
+        "name": "Hard drives",
+        "value": "fourteen 80-pin SCA-2 connectors"
+      },
+      {
+        "section": "电源",
+        "name": "Wattage",
+        "value": "600 W"
+      },
+      {
+        "section": "电源",
+        "name": "Voltage",
+        "value": "100–240 V rated (actual 85–264 V)"
+      },
+      {
+        "section": "外形",
+        "name": "Height",
+        "value": "13.26 cm (5.22 inches)"
+      },
+      {
+        "section": "外形",
+        "name": "Width",
+        "value": "44.58 cm (17.55 inches)"
+      },
+      {
+        "section": "外形",
+        "name": "Depth",
+        "value": "50.8 cm (20 inches)"
+      },
+      {
+        "section": "环境",
+        "name": "Operating",
+        "value": "10° to 35°C (50° to 95°F)"
+      },
+      {
+        "section": "环境",
+        "name": "BTU per hour",
+        "value": "2750"
+      }
+    ],
+    "summary": "服务手册的重量行把 220S 写成 32.4 kg；SCSI 参考指南写 PV220S 装进 19 英寸机架。盘位、电源和尺寸与 221S 写在同一张规格表。",
+    "basis": "pdftotext 自 PowerVault 220S and 221S Systems Service Manual。PDF 关键词含 PowerVault 220S (SCSI)。Technical Specifications 的重量分成 PowerVault 220S 与 PowerVault 221S 两行，本条只取 32.4 kg。十四盘、600 W 和 13.26 cm 高度没有按型号拆开。机架句来自 Optimizing Dell SCSI Solutions 参考指南：the PV220S which fits within an industry standard 19 inch rack。221S 的 42.2 kg 和 floor tower 没有写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://dl.dell.com/manuals/common/powervault-220s_service%20manual_en-us.pdf",
+      "https://dl.dell.com/manuals/common/powervault-220s_white%20papers_en-us.pdf"
+    ]
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "alias": "",
+    "delete_proof": "",
+    "standard_id": "STO-00689",
+    "series": "PowerVault",
+    "model": "221S (SCSI)",
+    "disposition": "系列级参数",
+    "official_model": "221S (SCSI)",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://dl.dell.com/manuals/common/powervault-220s_service%20manual_en-us.pdf",
+    "pdf_url": "https://dl.dell.com/manuals/common/powervault-220s_service%20manual_en-us.pdf",
+    "fields": [
+      {
+        "section": "安装",
+        "name": "外形",
+        "value": "the PV221S which is a free standing floor tower"
+      },
+      {
+        "section": "外形",
+        "name": "Weight",
+        "value": "42.2 kg (93.0 lb) maximum redundant configuration with all hard drives installed"
+      },
+      {
+        "section": "磁盘",
+        "name": "SCSI hard drives",
+        "value": "support for up to fourteen 1-inch-by-3.5-inch LVD Ultra 160 and Ultra 320 SCSI hot-plug hard drives, at speeds of 10K or 15K rpm and capacities of 18 GB, 36 GB, 73 GB, 146 GB, or 300 GB"
+      },
+      {
+        "section": "总线",
+        "name": "Configuration",
+        "value": "one 14-device SCSI bus (joined-bus mode); one clustered 13-device SCSI bus (cluster mode); two independent 7-device SCSI buses (split-bus mode)"
+      },
+      {
+        "section": "背板",
+        "name": "Hard drives",
+        "value": "fourteen 80-pin SCA-2 connectors"
+      },
+      {
+        "section": "电源",
+        "name": "Wattage",
+        "value": "600 W"
+      },
+      {
+        "section": "电源",
+        "name": "Voltage",
+        "value": "100–240 V rated (actual 85–264 V)"
+      },
+      {
+        "section": "外形",
+        "name": "Height",
+        "value": "13.26 cm (5.22 inches)"
+      },
+      {
+        "section": "外形",
+        "name": "Width",
+        "value": "44.58 cm (17.55 inches)"
+      },
+      {
+        "section": "外形",
+        "name": "Depth",
+        "value": "50.8 cm (20 inches)"
+      },
+      {
+        "section": "环境",
+        "name": "Operating",
+        "value": "10° to 35°C (50° to 95°F)"
+      },
+      {
+        "section": "环境",
+        "name": "BTU per hour",
+        "value": "2750"
+      }
+    ],
+    "summary": "服务手册的重量行把 221S 写成 42.2 kg；SCSI 参考指南写 PV221S 是落地塔式。盘位和电源与 220S 共用同一张表。",
+    "basis": "同一本 220S/221S 服务手册。PDF 关键词含 PowerVault 221S (SCSI)。重量只取 PowerVault 221S 的 42.2 kg。塔式句来自同一份 SCSI 参考指南：the PV221S which is a free standing floor tower。220S 的 32.4 kg 和 19 inch rack 没有写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://dl.dell.com/manuals/common/powervault-220s_service%20manual_en-us.pdf",
+      "https://dl.dell.com/manuals/common/powervault-220s_white%20papers_en-us.pdf"
+    ]
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "alias": "",
+    "delete_proof": "",
+    "standard_id": "STO-00690",
+    "series": "PowerVault",
+    "model": "DP100",
+    "disposition": "完全匹配",
+    "official_model": "DP100",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-dp500_reference%20guide2_en-us.pdf",
+    "pdf_url": "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-dp500_reference%20guide2_en-us.pdf",
+    "fields": [
+      {
+        "section": "平台",
+        "name": "PowerVault Platform",
+        "value": "PowerVault 100"
+      },
+      {
+        "section": "固件",
+        "name": "BIOS Version Supported",
+        "value": "A05 or later"
+      },
+      {
+        "section": "磁盘",
+        "name": "Internal Hard Drive Support",
+        "value": "Up to four 3.5-inch hot-swappable SATA hard drives"
+      },
+      {
+        "section": "RAID",
+        "name": "PERC 5/i",
+        "value": "Yes"
+      },
+      {
+        "section": "RAID",
+        "name": "PERC 6/i",
+        "value": "No"
+      },
+      {
+        "section": "RAID",
+        "name": "PERC 6/E",
+        "value": "No"
+      },
+      {
+        "section": "扩展",
+        "name": "PowerVault MD1000",
+        "value": "No"
+      },
+      {
+        "section": "系统",
+        "name": "Microsoft Windows Storage Server 2003 R2 Workgroup Edition x64 with SP2",
+        "value": "Yes"
+      }
+    ],
+    "summary": "2009 年 3 月 Data Protection Solution 支持矩阵把 DP100 单列，平台 PowerVault 100，内置盘为 Up to four 3.5-inch hot-swappable SATA hard drives。",
+    "basis": "pdftotext 自 powervault-dp500_reference guide2，标题 Dell PowerVault Data Protection Solution Support Matrix，March 2009，Rev. A03。Table 1、Table 2、Table 3、Table 4、Table 12 都有 DP100、DP500、DP600 分列。本条只取 DP100 那一列。文首 NOTE 写 PowerVault Data Protection Solutions support only SATA hot-swappable hard drives，是三款共用，没有单独再写一行。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-dp500_reference%20guide2_en-us.pdf"
+    ]
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "alias": "",
+    "delete_proof": "",
+    "standard_id": "STO-00691",
+    "series": "PowerVault",
+    "model": "DP500",
+    "disposition": "完全匹配",
+    "official_model": "DP500",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-dp500_reference%20guide2_en-us.pdf",
+    "pdf_url": "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-dp500_reference%20guide2_en-us.pdf",
+    "fields": [
+      {
+        "section": "平台",
+        "name": "PowerVault Platform",
+        "value": "PowerVault 500"
+      },
+      {
+        "section": "固件",
+        "name": "BIOS Version Supported",
+        "value": "2.0.1 or later"
+      },
+      {
+        "section": "磁盘",
+        "name": "Internal Hard Drive Support",
+        "value": "Up to six 3.5-inch hot-swappable SATA hard drives"
+      },
+      {
+        "section": "RAID",
+        "name": "PERC 5/i",
+        "value": "No"
+      },
+      {
+        "section": "RAID",
+        "name": "PERC 6/i",
+        "value": "Yes"
+      },
+      {
+        "section": "RAID",
+        "name": "PERC 6/E",
+        "value": "Yes"
+      },
+      {
+        "section": "扩展",
+        "name": "PowerVault MD1000",
+        "value": "Yes"
+      },
+      {
+        "section": "系统",
+        "name": "Microsoft Windows Storage Server 2003 R2 Standard Edition x64 with SP2",
+        "value": "Yes"
+      }
+    ],
+    "summary": "2009 年 3 月 Data Protection Solution 支持矩阵把 DP500 单列，平台 PowerVault 500，内置盘为 Up to six 3.5-inch hot-swappable SATA hard drives。",
+    "basis": "pdftotext 自 powervault-dp500_reference guide2，标题 Dell PowerVault Data Protection Solution Support Matrix，March 2009，Rev. A03。Table 1、Table 2、Table 3、Table 4、Table 12 都有 DP100、DP500、DP600 分列。本条只取 DP500 那一列。文首 NOTE 写 PowerVault Data Protection Solutions support only SATA hot-swappable hard drives，是三款共用，没有单独再写一行。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-dp500_reference%20guide2_en-us.pdf"
+    ]
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "alias": "",
+    "delete_proof": "",
+    "standard_id": "STO-00692",
+    "series": "PowerVault",
+    "model": "DP600",
+    "disposition": "完全匹配",
+    "official_model": "DP600",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-dp500_reference%20guide2_en-us.pdf",
+    "pdf_url": "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-dp500_reference%20guide2_en-us.pdf",
+    "fields": [
+      {
+        "section": "平台",
+        "name": "PowerVault Platform",
+        "value": "PowerVault 600"
+      },
+      {
+        "section": "固件",
+        "name": "BIOS Version Supported",
+        "value": "2.0.1 or later"
+      },
+      {
+        "section": "磁盘",
+        "name": "Internal Hard Drive Support",
+        "value": "Up to eight 3.5-inch hot-swappable SATA hard drives"
+      },
+      {
+        "section": "RAID",
+        "name": "PERC 5/i",
+        "value": "No"
+      },
+      {
+        "section": "RAID",
+        "name": "PERC 6/i",
+        "value": "Yes"
+      },
+      {
+        "section": "RAID",
+        "name": "PERC 6/E",
+        "value": "Yes"
+      },
+      {
+        "section": "扩展",
+        "name": "PowerVault MD1000",
+        "value": "Yes"
+      },
+      {
+        "section": "系统",
+        "name": "Microsoft Windows Storage Server 2003 R2 Standard Edition x64 with SP2",
+        "value": "Yes"
+      }
+    ],
+    "summary": "2009 年 3 月 Data Protection Solution 支持矩阵把 DP600 单列，平台 PowerVault 600，内置盘为 Up to eight 3.5-inch hot-swappable SATA hard drives。",
+    "basis": "pdftotext 自 powervault-dp500_reference guide2，标题 Dell PowerVault Data Protection Solution Support Matrix，March 2009，Rev. A03。Table 1、Table 2、Table 3、Table 4、Table 12 都有 DP100、DP500、DP600 分列。本条只取 DP600 那一列。文首 NOTE 写 PowerVault Data Protection Solutions support only SATA hot-swappable hard drives，是三款共用，没有单独再写一行。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-dp500_reference%20guide2_en-us.pdf"
+    ]
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "alias": "",
+    "delete_proof": "",
+    "standard_id": "STO-00744",
+    "series": "PowerVault",
+    "model": "NF100",
+    "disposition": "完全匹配",
+    "official_model": "NF100",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://i.dell.com/sites/csdocuments/Business_solutions_brochures_Documents/en/dell-nx4-storage-portfolio-brochure-en.pdf",
+    "pdf_url": "https://i.dell.com/sites/csdocuments/Business_solutions_brochures_Documents/en/dell-nx4-storage-portfolio-brochure-en.pdf",
+    "fields": [
+      {
+        "section": "概述",
+        "name": "Description",
+        "value": "The Dell PowerVault NF100 is a convenient and cost-effective entry-level Network Attached Storage solution built for file sharing that brings rich functionality and simplicity to your small office environment."
+      },
+      {
+        "section": "系统",
+        "name": "Operating System",
+        "value": "Windows Storage Server Express, Workgroup"
+      },
+      {
+        "section": "外形",
+        "name": "Form Factor",
+        "value": "Tower"
+      },
+      {
+        "section": "处理器",
+        "name": "Number of Processors",
+        "value": "1"
+      },
+      {
+        "section": "处理器",
+        "name": "Processors Supported",
+        "value": "Intel Xeon Dual-Core Processor"
+      },
+      {
+        "section": "磁盘",
+        "name": "Internal Storage",
+        "value": "2 or 4"
+      },
+      {
+        "section": "磁盘",
+        "name": "Drives Supported",
+        "value": "SATA"
+      },
+      {
+        "section": "网络",
+        "name": "Network Connectivity",
+        "value": "1Gb Ethernet"
+      },
+      {
+        "section": "冗余",
+        "name": "Hot-Swappable Drives",
+        "value": "No"
+      },
+      {
+        "section": "冗余",
+        "name": "Power Supplies/Fans",
+        "value": "No"
+      },
+      {
+        "section": "RAID",
+        "name": "RAID Controllers",
+        "value": "No"
+      },
+      {
+        "section": "协议",
+        "name": "iSCSI Integrated for Application Data Storage",
+        "value": "No"
+      }
+    ],
+    "summary": "戴尔 NAS 产品册把 NF100 单列，外形 Tower，内置存储格写 2 or 4。",
+    "basis": "pdftotext 自 dell-nx4-storage-portfolio-brochure-en.pdf，页脚 ©2007 Dell Inc.。对照表从左到右是 NF100、NF500、NF600。本条只取 NF100 列。NX1950 和 NX4 的列没有写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://i.dell.com/sites/csdocuments/Business_solutions_brochures_Documents/en/dell-nx4-storage-portfolio-brochure-en.pdf"
+    ]
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "alias": "",
+    "delete_proof": "",
+    "standard_id": "STO-00745",
+    "series": "PowerVault",
+    "model": "NF500",
+    "disposition": "完全匹配",
+    "official_model": "NF500",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://i.dell.com/sites/csdocuments/Business_solutions_brochures_Documents/en/dell-nx4-storage-portfolio-brochure-en.pdf",
+    "pdf_url": "https://i.dell.com/sites/csdocuments/Business_solutions_brochures_Documents/en/dell-nx4-storage-portfolio-brochure-en.pdf",
+    "fields": [
+      {
+        "section": "概述",
+        "name": "Description",
+        "value": "The Dell PowerVault NF500 is a high-density, rack mounted Network Attached Storage Solution optimized for advanced file and print sharing."
+      },
+      {
+        "section": "系统",
+        "name": "Operating System",
+        "value": "Windows Storage Server Workgroup, Standard, Enterprise"
+      },
+      {
+        "section": "外形",
+        "name": "Form Factor",
+        "value": "2U Rack"
+      },
+      {
+        "section": "处理器",
+        "name": "Number of Processors",
+        "value": "2"
+      },
+      {
+        "section": "处理器",
+        "name": "Processors Supported",
+        "value": "Intel Xeon Dual-Core and Quad-Core Processors"
+      },
+      {
+        "section": "磁盘",
+        "name": "Internal Storage",
+        "value": "6"
+      },
+      {
+        "section": "磁盘",
+        "name": "Drives Supported",
+        "value": "SAS and SATA"
+      },
+      {
+        "section": "网络",
+        "name": "Network Connectivity",
+        "value": "1Gb Ethernet"
+      },
+      {
+        "section": "冗余",
+        "name": "Hot-Swappable Drives",
+        "value": "Yes"
+      },
+      {
+        "section": "冗余",
+        "name": "Power Supplies/Fans",
+        "value": "Yes"
+      },
+      {
+        "section": "RAID",
+        "name": "RAID Controllers",
+        "value": "No"
+      },
+      {
+        "section": "协议",
+        "name": "iSCSI Integrated for Application Data Storage",
+        "value": "No**"
+      }
+    ],
+    "summary": "戴尔 NAS 产品册把 NF500 单列，外形 2U Rack，内置存储格写 6。",
+    "basis": "pdftotext 自 dell-nx4-storage-portfolio-brochure-en.pdf，页脚 ©2007 Dell Inc.。对照表从左到右是 NF100、NF500、NF600。本条只取 NF500 列。NX1950 和 NX4 的列没有写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://i.dell.com/sites/csdocuments/Business_solutions_brochures_Documents/en/dell-nx4-storage-portfolio-brochure-en.pdf"
+    ]
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "alias": "",
+    "delete_proof": "",
+    "standard_id": "STO-00746",
+    "series": "PowerVault",
+    "model": "NF600",
+    "disposition": "完全匹配",
+    "official_model": "NF600",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://i.dell.com/sites/csdocuments/Business_solutions_brochures_Documents/en/dell-nx4-storage-portfolio-brochure-en.pdf",
+    "pdf_url": "https://i.dell.com/sites/csdocuments/Business_solutions_brochures_Documents/en/dell-nx4-storage-portfolio-brochure-en.pdf",
+    "fields": [
+      {
+        "section": "概述",
+        "name": "Description",
+        "value": "The Dell PowerVault NF600 is a high-capacity Network Attached Storage solution that offers customers flexible deployment options and is optimized to advanced file and print sharing."
+      },
+      {
+        "section": "系统",
+        "name": "Operating System",
+        "value": "Windows Storage Server Standard, Enterprise"
+      },
+      {
+        "section": "外形",
+        "name": "Form Factor",
+        "value": "Tower or 5U Rack"
+      },
+      {
+        "section": "处理器",
+        "name": "Number of Processors",
+        "value": "2"
+      },
+      {
+        "section": "处理器",
+        "name": "Processors Supported",
+        "value": "Intel Xeon Dual-Core and Quad-Core Processors"
+      },
+      {
+        "section": "磁盘",
+        "name": "Internal Storage",
+        "value": "10"
+      },
+      {
+        "section": "磁盘",
+        "name": "Drives Supported",
+        "value": "SAS and SATA"
+      },
+      {
+        "section": "网络",
+        "name": "Network Connectivity",
+        "value": "1Gb Ethernet"
+      },
+      {
+        "section": "冗余",
+        "name": "Hot-Swappable Drives",
+        "value": "Yes"
+      },
+      {
+        "section": "冗余",
+        "name": "Power Supplies/Fans",
+        "value": "Yes"
+      },
+      {
+        "section": "RAID",
+        "name": "RAID Controllers",
+        "value": "No"
+      },
+      {
+        "section": "协议",
+        "name": "iSCSI Integrated for Application Data Storage",
+        "value": "No**"
+      }
+    ],
+    "summary": "戴尔 NAS 产品册把 NF600 单列，外形 Tower or 5U Rack，内置存储格写 10。",
+    "basis": "pdftotext 自 dell-nx4-storage-portfolio-brochure-en.pdf，页脚 ©2007 Dell Inc.。对照表从左到右是 NF100、NF500、NF600。本条只取 NF600 列。NX1950 和 NX4 的列没有写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://i.dell.com/sites/csdocuments/Business_solutions_brochures_Documents/en/dell-nx4-storage-portfolio-brochure-en.pdf"
+    ]
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "alias": "",
+    "delete_proof": "",
+    "standard_id": "STO-00747",
+    "series": "PowerVault",
+    "model": "PowerVault 100T (IDE Tape Drive)",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "挂在 powervault-ide-100t 下的 PDF 是一台塔式服务器的入门指南，正文没有 100T，也没有磁带机容量。",
+    "basis": "pdftotext 自 powervault-ide-100t_reference guide2。PDF 关键词含 powervault ide 100t，正文标题是 Getting Started With Your System，处理器写 Intel Core 2 Duo、Celeron D 或 Pentium 4。Drives 表里磁带只有一行：Tape drive / One optional IDE in optical drive bay。这一行没有写出 100T，也不能当成磁带机自己的容量或接口规格。420 W 和 8 GB 内存属于该服务器，没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-ide-100t_reference%20guide2_en-us.pdf"
+    ]
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "alias": "",
+    "delete_proof": "",
+    "standard_id": "STO-00748",
+    "series": "PowerVault",
+    "model": "PowerVault 100T DAT72",
+    "disposition": "完全匹配",
+    "official_model": "Powervault 100T DAT72",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-122t-vs80_reference%20guide9_en-us.pdf",
+    "pdf_url": "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-122t-vs80_reference%20guide9_en-us.pdf",
+    "fields": [
+      {
+        "section": "介质",
+        "name": "Media Type",
+        "value": "DAT72/Black"
+      },
+      {
+        "section": "容量",
+        "name": "Capacity Native",
+        "value": "36 GB"
+      },
+      {
+        "section": "介质",
+        "name": "Backward Media Compatibility",
+        "value": "Reads/writes DDS4 and DDS3 media written by DDS4 or DDS3 drives"
+      },
+      {
+        "section": "介质",
+        "name": "Cleaning Module",
+        "value": "DDS Cleaning Media/Black"
+      },
+      {
+        "section": "介质",
+        "name": "General",
+        "value": "4 MM helical tape"
+      },
+      {
+        "section": "固件",
+        "name": "Firmware Revision",
+        "value": "A16J"
+      },
+      {
+        "section": "固件",
+        "name": "Tape Drive Platform",
+        "value": "Standalone"
+      }
+    ],
+    "summary": "兼容性矩阵的 DAT72 行写原生容量 36 GB、黑色 DAT72 介质，固件表把型号写成 Powervault 100T DAT72，版本 A16J。",
+    "basis": "pdftotext 自 powervault-122t-vs80_reference guide9，Dell PowerVault Compatibility Matrix。DDS/DAT Drives 表里 100T DAT72 与上一行 100T DDS4 的 20 GB 分开。固件表第一列是 Powervault 100T DAT72，Revision A16J，日期 17-Apr-09，平台 Standalone。DDS4 的 20 GB 没有写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-122t-vs80_reference%20guide9_en-us.pdf"
+    ]
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "alias": "",
+    "delete_proof": "",
+    "standard_id": "STO-00749",
+    "series": "PowerVault",
+    "model": "PowerVault 100T TR40",
+    "disposition": "待核",
+    "official_model": "100T TR40",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-122t-vs80_reference%20guide9_en-us.pdf",
+    "pdf_url": "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-122t-vs80_reference%20guide9_en-us.pdf",
+    "fields": [
+      {
+        "section": "介质",
+        "name": "Media Type/Color",
+        "value": "Travan 40/Black"
+      },
+      {
+        "section": "容量",
+        "name": "Capacity Native",
+        "value": "20 GB"
+      },
+      {
+        "section": "介质",
+        "name": "Backward Media Compatibility",
+        "value": "Reads Travan 20 media written by TR5 drive"
+      },
+      {
+        "section": "介质",
+        "name": "Cleaning Module",
+        "value": "Dry Process Head Cleaning Cartridge"
+      }
+    ],
+    "summary": "兼容性矩阵 Travan 表里 100T TR40 的原生容量是 20 GB，介质是黑色 Travan 40。",
+    "basis": "同一份 Compatibility Matrix 的 Travan Drives 表。上一行是 Travan 100T TR5，容量 10 GB。TR40 行容量是 20 GB，介质 Travan 40/Black。库内型号前面多了 PowerVault，不在可改名的订货码前后缀里，不改名。TR5 的 10 GB 没有写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-122t-vs80_reference%20guide9_en-us.pdf"
+    ]
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "alias": "",
+    "delete_proof": "",
+    "standard_id": "STO-00750",
+    "series": "PowerVault",
+    "model": "PowerVault 110T",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "110T 在戴尔文档里是一整组磁带机，没有一份只叫 PowerVault 110T、又不带 LTO、DLT 或 SDLT 后缀的规格表。",
+    "basis": "用户指南和兼容性矩阵里出现的是 110T LTO-2、110T LTO-3、110T DLT7000、110T DLT VS80、110T SDLT 220、110T SDLT 320 等分行。没有把其中某一行的容量写到不带驱动器后缀的 110T 上。系列名 PowerVault 已经在系列字段里，型号再以 PowerVault 开头，按规则记待核，不删除。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-lto2-110t_user's%20guide_en-us.pdf",
+      "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-110t-lto3_user's%20guide_en-us.pdf",
+      "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-sdlt-110t320_user's%20guide_en-us.pdf",
+      "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-122t-vs80_reference%20guide9_en-us.pdf"
+    ]
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "alias": "",
+    "delete_proof": "",
+    "standard_id": "STO-00751",
+    "series": "PowerVault",
+    "model": "PowerVault 110T DLT VS80 (Tape Drive)",
+    "disposition": "待核",
+    "official_model": "110T DLT VS80",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-122t-vs80_reference%20guide9_en-us.pdf",
+    "pdf_url": "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-122t-vs80_reference%20guide9_en-us.pdf",
+    "fields": [
+      {
+        "section": "介质",
+        "name": "Media Type/Color",
+        "value": "DLT Tape IV/Dark brown"
+      },
+      {
+        "section": "容量",
+        "name": "Capacity Native",
+        "value": "40 GB"
+      },
+      {
+        "section": "介质",
+        "name": "Backward Media Compatibility",
+        "value": "Reads DLT Tape IV media written by DLT 4000 drive"
+      },
+      {
+        "section": "介质",
+        "name": "Cleaning Module/Color",
+        "value": "DLT VS Cleaning Media/Brown"
+      },
+      {
+        "section": "外形",
+        "name": "General",
+        "value": "DLT1 and DLT VS80 are the same drive with the exception of the VS80 form factor being half height"
+      }
+    ],
+    "summary": "兼容性矩阵把 110T DLT1 和 110T DLT VS80 写在同一行，原生 40 GB，并写明 VS80 是半高。",
+    "basis": "同一份 Compatibility Matrix 的 DLT/VS Drives 表。该行驱动器类型折行写成 110T DLT1 and 110T DLT VS80。下一行 110T DLT VS160 是 80 GB，没有写入。库内型号多了 PowerVault 前缀和 (Tape Drive)，不改名。文件名 powervault-110t-dlt1 的用户指南正文是 DLT VS160，不能当作 VS80。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-122t-vs80_reference%20guide9_en-us.pdf",
+      "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-110t-dlt1_user's%20guide_en-us.pdf"
+    ]
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "alias": "",
+    "delete_proof": "",
+    "standard_id": "STO-00752",
+    "series": "PowerVault",
+    "model": "PowerVault 110T DLT7000 (Tape Drive)",
+    "disposition": "待核",
+    "official_model": "110T DLT7000",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-122t-vs80_reference%20guide9_en-us.pdf",
+    "pdf_url": "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-122t-vs80_reference%20guide9_en-us.pdf",
+    "fields": [
+      {
+        "section": "介质",
+        "name": "Media Type/Color",
+        "value": "DLT Tape IV/Dark brown"
+      },
+      {
+        "section": "容量",
+        "name": "Capacity Native",
+        "value": "35 GB"
+      },
+      {
+        "section": "介质",
+        "name": "Backward Media Compatibility",
+        "value": "Reads DLT Tape IV media written by DLT 4000 drive"
+      },
+      {
+        "section": "介质",
+        "name": "Cleaning Module/Color",
+        "value": "DLT Cleaning Media III/Cream"
+      },
+      {
+        "section": "介质",
+        "name": "General",
+        "value": "1/2\" linear tape"
+      }
+    ],
+    "summary": "兼容性矩阵的 110T DLT7000 行写原生容量 35 GB，介质是深棕色 DLT Tape IV。",
+    "basis": "同一份 Compatibility Matrix。DLT4000 行是 20 GB，DLT 8000 行是 40 GB，都没有写入。库内型号多了 PowerVault 和 (Tape Drive)，不改名。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-122t-vs80_reference%20guide9_en-us.pdf"
+    ]
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "alias": "",
+    "delete_proof": "",
+    "standard_id": "STO-00753",
+    "series": "PowerVault",
+    "model": "PowerVault 110T LTO (Tape Drive)",
+    "disposition": "待核",
+    "official_model": "PowerVault 110T LTO",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://dl.dell.com/manuals/common/powervault-lto-110t_reference%20guide_en-us.pdf",
+    "pdf_url": "https://dl.dell.com/manuals/common/powervault-lto-110t_reference%20guide_en-us.pdf",
+    "fields": [
+      {
+        "section": "容量",
+        "name": "Capacity Native/Compressed",
+        "value": "100 GB/200 GB"
+      },
+      {
+        "section": "性能",
+        "name": "Native Speed",
+        "value": "15 MB/s"
+      },
+      {
+        "section": "介质",
+        "name": "Primary Media",
+        "value": "Ultrium-1"
+      },
+      {
+        "section": "外形",
+        "name": "Physical Device Description",
+        "value": "Single air intake at the bottom of the drive; Eject button at top right corner; Status lights (vertical) – Power – Activity – Error – Status"
+      },
+      {
+        "section": "系统",
+        "name": "Supported Systems",
+        "value": "PowerVault 110T LTO (table top and internal standalone); PowerVault 122T; PowerVault 136T; PowerVault 114T"
+      }
+    ],
+    "summary": "LTO 介质手册 Table 1 第一列是 PowerVault 110T LTO，原生/压缩 100/200 GB，原生速度 15 MB/s，Ultrium-1。",
+    "basis": "pdftotext 自 Dell PowerVault Tape Systems LTO Media Handbook，March 2011，Rev. A03。Table 1 有三列：PowerVault 110T LTO、PowerVault 110T LTO-1、PowerVault 110T LTO-1。容量和速度三列相同，外形和 Supported Systems 只取第一列。后两列的七段显示和 132T 驱动 sled 没有写入。库内多了 (Tape Drive)，不改名。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://dl.dell.com/manuals/common/powervault-lto-110t_reference%20guide_en-us.pdf"
+    ]
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "alias": "",
+    "delete_proof": "",
+    "standard_id": "STO-00754",
+    "series": "PowerVault",
+    "model": "PowerVault 110T LTO2 (Tape Drive)",
+    "disposition": "待核",
+    "official_model": "PowerVault 110T LTO-2",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-lto2-110t_user's%20guide_en-us.pdf",
+    "pdf_url": "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-lto2-110t_user's%20guide_en-us.pdf",
+    "fields": [
+      {
+        "section": "型号",
+        "name": "Model Number",
+        "value": "LTO2-EX1"
+      },
+      {
+        "section": "容量",
+        "name": "Formatted cartridge capacity",
+        "value": "up to 200 GB (400 GB assuming 2:1 compression ratio)"
+      },
+      {
+        "section": "性能",
+        "name": "Sustained data transfer rate",
+        "value": "35 MB per second (70 MB per second assuming 2:1 compression ratio)"
+      },
+      {
+        "section": "外形",
+        "name": "安装",
+        "value": "The drive can be integrated into a server (internal model) or can be provided as a separately packaged desktop unit (external model)."
+      },
+      {
+        "section": "接口",
+        "name": "SCSI Bus Interface",
+        "value": "Ultra160 low voltage differential SCSI bus (LVD) with a burst transfer rate of 160 MB/sec"
+      },
+      {
+        "section": "接口",
+        "name": "连接器",
+        "value": "high density, 68-pin, D-Shell (HD-68) connector"
+      },
+      {
+        "section": "特性",
+        "name": "Capacity",
+        "value": "200GB (native), 400GB (compressed*) on a single LTO tape"
+      },
+      {
+        "section": "特性",
+        "name": "接口",
+        "value": "Ultra 160 Low Voltage Differential (LVD) SCSI interface"
+      },
+      {
+        "section": "特性",
+        "name": "兼容",
+        "value": "Backward Read and Write Compatibility with Generation 1 Cartridges"
+      }
+    ],
+    "summary": "LTO-2 用户指南写型号 LTO2-EX1，格式化容量最高 200 GB，持续传输 35 MB/s，Ultra160 LVD。",
+    "basis": "pdftotext 自 powervault-lto2-110t 用户指南，Model Number LTO2-EX1，Initial release May 2003。概述标题是 Dell PowerVault 110T LTO-2 tape drive。介质手册 Table 2 里 LTO-2-L 的 24 MB/s 没有写入。库内是 LTO2 且带 (Tape Drive)，与 LTO-2 的连字符和括号后缀对不上，不改名。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-lto2-110t_user's%20guide_en-us.pdf",
+      "https://dl.dell.com/manuals/common/powervault-lto-110t_reference%20guide_en-us.pdf"
+    ]
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "alias": "PowerVault 110T LTO2L",
+    "delete_proof": "",
+    "standard_id": "STO-00755",
+    "series": "PowerVault",
+    "model": "PowerVault 110T LTO2L",
+    "disposition": "写法偏差改名",
+    "official_model": "PowerVault 110T LTO-2-L",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://dl.dell.com/manuals/common/powervault-lto-110t_reference%20guide_en-us.pdf",
+    "pdf_url": "https://dl.dell.com/manuals/common/powervault-lto-110t_reference%20guide_en-us.pdf",
+    "fields": [
+      {
+        "section": "容量",
+        "name": "Capacity (Native/Compressed)",
+        "value": "200 GB/400 GB"
+      },
+      {
+        "section": "性能",
+        "name": "Native Speed",
+        "value": "24 MB/s"
+      },
+      {
+        "section": "介质",
+        "name": "Primary Media",
+        "value": "Ultrium-2"
+      }
+    ],
+    "summary": "LTO 介质手册把 PowerVault 110T LTO-2-L 分成 Certance 和 Tandberg 两列，两列都是 200 GB/400 GB、24 MB/s、Ultrium-2。",
+    "basis": "同一本 LTO Media Handbook 的 Table 2。PowerVault 110T LTO2 列是 35 MB/s，没有写入。Certance 列写 Int drive has full height expander，Tandberg 列写 Half height，两列外形不同，没有合并成一条。库内 LTO2L 与 LTO-2-L 只差连字符。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://dl.dell.com/manuals/common/powervault-lto-110t_reference%20guide_en-us.pdf"
+    ]
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "alias": "PowerVault 110T LTO3",
+    "delete_proof": "",
+    "standard_id": "STO-00756",
+    "series": "PowerVault",
+    "model": "PowerVault 110T LTO3",
+    "disposition": "写法偏差改名",
+    "official_model": "PowerVault 110T LTO-3",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-110t-lto3_user's%20guide_en-us.pdf",
+    "pdf_url": "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-110t-lto3_user's%20guide_en-us.pdf",
+    "fields": [
+      {
+        "section": "容量",
+        "name": "Formatted cartridge capacity",
+        "value": "up to 400 GB (800 GB assuming 2:1 compression ratio)"
+      },
+      {
+        "section": "性能",
+        "name": "Data transfer rate",
+        "value": "80 MB per second (135 MB per second at maximum compression)"
+      },
+      {
+        "section": "外形",
+        "name": "安装",
+        "value": "The drive can be integrated into a system (internal model) or can be provided as a separately packaged desktop unit (external model)."
+      },
+      {
+        "section": "接口",
+        "name": "SCSI Bus Interface",
+        "value": "Ultra160 low voltage differential (LVD) SCSI bus with a burst transfer rate of 160 MB per second"
+      },
+      {
+        "section": "接口",
+        "name": "连接器",
+        "value": "high-density, 68-pin, D-Shell (HD-68) connector"
+      },
+      {
+        "section": "特性",
+        "name": "Capacity",
+        "value": "400 GB (native), 800 GB (compressed*) on a single LTO tape"
+      },
+      {
+        "section": "特性",
+        "name": "Data transfer rate",
+        "value": "80 MB per second (native), 135 MB per second (compressed*)"
+      },
+      {
+        "section": "缓存",
+        "name": "read/write cache memory",
+        "value": "128 MB of read/write cache memory"
+      },
+      {
+        "section": "接口",
+        "name": "接口类型",
+        "value": "Ultra160 LVD SCSI interface"
+      }
+    ],
+    "summary": "LTO-3 用户指南写格式化容量最高 400 GB，传输 80 MB/s，缓存 128 MB，Ultra160 LVD。",
+    "basis": "pdftotext 自 powervault-110t-lto3 用户指南。概述写 The Dell PowerVault 110T LTO-3 tape drive (called Generation 3)。介质手册 Table 3 的 LTO-3-060 是 60 MB/s、LTO-3-080 另有一列，没有写入。库内 LTO3 与 LTO-3 只差连字符。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-110t-lto3_user's%20guide_en-us.pdf",
+      "https://dl.dell.com/manuals/common/powervault-lto-110t_reference%20guide_en-us.pdf"
+    ]
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "alias": "",
+    "delete_proof": "",
+    "standard_id": "STO-00757",
+    "series": "PowerVault",
+    "model": "PowerVault 110T SDLT220 (Tape Drive)",
+    "disposition": "待核",
+    "official_model": "110T SDLT 220",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-122t-vs80_reference%20guide9_en-us.pdf",
+    "pdf_url": "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-122t-vs80_reference%20guide9_en-us.pdf",
+    "fields": [
+      {
+        "section": "介质",
+        "name": "Media Type/Color",
+        "value": "SDLT Tape I/Green"
+      },
+      {
+        "section": "容量",
+        "name": "Capacity Native",
+        "value": "110 GB"
+      },
+      {
+        "section": "介质",
+        "name": "Backward Media Compatibility",
+        "value": "Reads DLT Tape IV media written by DLT 8000, DLT 7000, DLT 4000, or DLT1/VS180 drives"
+      },
+      {
+        "section": "介质",
+        "name": "Cleaning Module/Color",
+        "value": "SDLT Cleaning Media/Off-white"
+      },
+      {
+        "section": "介质",
+        "name": "General",
+        "value": "SDLT 220 requires new SDLT media"
+      }
+    ],
+    "summary": "兼容性矩阵的 110T SDLT 220 行写原生容量 110 GB，绿色 SDLT Tape I，并写明需要新的 SDLT 介质。",
+    "basis": "同一份 Compatibility Matrix。下一行 110T SDLT 320 是 160 GB，没有写入。SDLT 320 用户指南里的 11.0 MB/second 是 320 驱动器读 220 介质的反向读速率，不是 220 自己的规格，没有写入。库内 SDLT220 与 SDLT 220 多了 PowerVault 和 (Tape Drive)，不改名。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-122t-vs80_reference%20guide9_en-us.pdf",
+      "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-sdlt-110t320_user's%20guide_en-us.pdf"
+    ]
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "alias": "",
+    "delete_proof": "",
+    "standard_id": "STO-00758",
+    "series": "PowerVault",
+    "model": "PowerVault 110T SDLT320 (Tape Drive)",
+    "disposition": "待核",
+    "official_model": "PowerVault 110T SDLT 320",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-sdlt-110t320_user's%20guide_en-us.pdf",
+    "pdf_url": "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-sdlt-110t320_user's%20guide_en-us.pdf",
+    "fields": [
+      {
+        "section": "容量",
+        "name": "Formatted cartridge capacity",
+        "value": "160 GB (320 GB assuming a 2:1 compression ratio)"
+      },
+      {
+        "section": "性能",
+        "name": "Sustained user data transfer rate",
+        "value": "16 MB/s (up to 32 MB/s with 2:1 compression)"
+      },
+      {
+        "section": "外形",
+        "name": "Form factor",
+        "value": "5.25-inch, full-height form factor"
+      },
+      {
+        "section": "介质",
+        "name": "介质",
+        "value": "primarily uses Super DLTtape cartridges"
+      },
+      {
+        "section": "特性",
+        "name": "Capacity",
+        "value": "160 GB (native), 320 GB (compressed*) on a single Super DLTtape cartridge"
+      },
+      {
+        "section": "特性",
+        "name": "Sustained transfer rate",
+        "value": "16 MB/s (native)"
+      },
+      {
+        "section": "接口",
+        "name": "SCSI",
+        "value": "Low Voltage Differential (LVD) Ultra 2 SCSI interface"
+      },
+      {
+        "section": "接口",
+        "name": "Burst transfer rate",
+        "value": "80 MB/second"
+      },
+      {
+        "section": "技术",
+        "name": "记录",
+        "value": "Laser Guided Magnetic Recording"
+      }
+    ],
+    "summary": "SDLT 320 用户指南写格式化容量 160 GB，持续传输 16 MB/s，5.25 英寸全高，Ultra 2 LVD。",
+    "basis": "pdftotext 自 powervault-sdlt-110t320 用户指南，Date of release October 2002。概述写 Dell PowerVault 110T SDLT 320 tape drive。文中提到可兼容 Dell PowerVault 110T SDLT 220 的模式，没有把 220 的 110 GB 写进来。库内 SDLT320 与 SDLT 320 多了括号后缀 (Tape Drive)，不改名。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-sdlt-110t320_user's%20guide_en-us.pdf",
+      "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_powervault/powervault-122t-vs80_reference%20guide9_en-us.pdf"
+    ]
+  }
+]
