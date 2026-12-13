@@ -12,6 +12,7 @@ from app.spec_lookup import (
     compact,
     generate_variants,
     model_in_text,
+    naming_equivalent,
     prefix_only_difference,
     same_exact,
     search_queries,
@@ -72,3 +73,35 @@ def test_model_must_appear_in_datasheet_text():
     text = "7800R3 is another chassis. The 7500R3 table lists 7512R and DCS-7512R3."
     assert model_in_text(text, "7512-R3", "DCS-7512R3")
     assert not model_in_text(text, "7516R3")
+
+
+def test_generation_spellings_match_and_different_generations_do_not():
+    assert naming_equivalent("DL380 Gen6", "DL380 G6")
+    assert naming_equivalent("DL380 Generation 8", "DL380 G8")
+    assert naming_equivalent("ProLiant DL380 Gen8", "DL380 G8")
+    assert naming_equivalent("S5700 V2", "S5700 版本2")
+    assert naming_equivalent("S5700-V2", "S5700 Ver.2")
+    assert naming_equivalent("７５１２-Ｒ３", "7512R3")
+    assert naming_equivalent("S5720-32X-EI", "S5720-32X-EI-AC")
+    assert naming_equivalent("S5720-32X-EI-BND", "LS-S5720-32X-EI")
+    assert naming_equivalent("SecPath F1000-AK1150", "F1000-AK1150")
+    assert naming_equivalent("S510048PEI(DC)", "S5100-48P-EI")
+    assert not naming_equivalent("DL380 Gen6", "DL380 Gen8")
+    assert not naming_equivalent("DL380 Gen8", "DL380p Gen8")
+    assert not naming_equivalent("DL380 Gen8", "DL380e Gen8")
+    assert not naming_equivalent("S5700 V2", "S5700 V5")
+    assert not naming_equivalent("7512R3", "7516R3")
+
+
+def test_ambiguous_gen8_does_not_rename_to_p_or_e():
+    assert classify_match(
+        "DL380 Gen8", "DL380 G8", in_series_table=False, per_model_column=True, same_product=True, found_page=True,
+    ) == RENAME
+    assert classify_match(
+        "DL380 Gen8", "DL380p Gen8", in_series_table=True, per_model_column=True, same_product=True, found_page=True,
+    ) == PENDING
+
+
+def test_generation_spelling_counts_as_seen_in_text():
+    assert model_in_text("HPE ProLiant DL380 G6 quickspecs", "DL380 Gen6")
+    assert not model_in_text("HPE ProLiant DL380p Gen8 quickspecs", "DL380 Gen8")

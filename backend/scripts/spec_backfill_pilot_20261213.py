@@ -92,13 +92,25 @@ LABELS = {
     "pending": PENDING, "待核": PENDING,
 }
 
-# 经销商、说明书聚合站和社区帖不写入规格库。品牌已登记官网时，链接必须落在该域名上。
+# 这些域名不是官网。官网判定仍然拒绝它们；第二轮起，核对到具体型号时可以按三方来源写入。
 BLOCKED_HOST_MARKERS = (
     "guidessimo.com", "manuallib.com", "npcdn.net", "router-switch.com",
     "networktelecom.ru", "netsystemvn.com", "yurisk.info", "andovercg.com",
     "netwell.ru", "asit.it", "gwdg.de", "ocr.ca", "mtender.gov.md",
     "c-link.vn", "vault.centos.org", "ws824.org",
 )
+
+# 论坛、百科、问答没有规格表，三方来源也不收。
+FORUM_HOST_MARKERS = (
+    "wikipedia.org", "zhihu.com", "reddit.com", "youtube.com",
+    "baike.baidu.com", "tieba.baidu.com", "zhidao.baidu.com", "csdn.net",
+    "stackoverflow.com", "v2ex.com",
+)
+
+ROUND2_BATCH = "规格补采试点第二轮_20261213"
+ROUND2_EXCEL = ROOT / "outputs" / "规格补采_修改映射表_试点第二轮_20261213.xlsx"
+ROUND1_HITS = 40
+ROUND1_TOTAL = 200
 
 FONT = Font(name="Arial", size=10)
 HEADER_FONT = Font(name="Arial", size=10, bold=True, color="FFFFFF")
@@ -213,12 +225,24 @@ def normalize_label(value: str | None) -> str:
     return LABELS.get(key, LABELS.get(key.casefold(), PENDING if key else NOT_FOUND))
 
 
+def confidence_is_low(value: str | None) -> bool:
+    return (value or "").strip().casefold() in {"low", "低"}
+
+
+def source_kind(item: dict) -> str:
+    raw = (item.get("source_kind") or item.get("source_type") or "").strip()
+    if raw in {"三方", "第三方", "third_party", "third-party"}:
+        return "三方"
+    return "官网"
+
+
 def decide(item: dict) -> str:
-    """采集结果再过一遍写法距离。低置信度和对不上的改名改为待核。"""
+    """采集结果再过一遍写法距离。官网低置信度改为待核；三方来源允许低置信度写入。"""
     label = normalize_label(item.get("disposition"))
     if label in (DELETE, NOT_FOUND, PENDING):
         return label
-    if (item.get("confidence") or "").casefold() == "low":
+    third_party = source_kind(item) == "三方"
+    if confidence_is_low(item.get("confidence")) and not third_party:
         item["basis"] = (item.get("basis") or "") + " 采集置信度为低，不写入。"
         return PENDING
     official = (item.get("official_model") or "").strip()
@@ -279,16 +303,43 @@ def host_is_official(host: str, manufacturer: str | None) -> bool:
     return False
 
 
-def official_source(item: dict) -> tuple[str, str]:
-    """返回可用的官网页面和官网 PDF。第三方转载链接留空。"""
+def host_is_forum(host: str) -> bool:
+    if not host or host.startswith("community."):
+        return True
+    return any(marker in host for marker in FORUM_HOST_MARKERS)
+
+
+def resolve_source(item: dict) -> tuple[str, str, str]:
+    """返回页面、PDF 和来源类型。官网链接优先，三方不覆盖官网字段。"""
     page = (item.get("page_url") or "").strip()
     pdf = (item.get("pdf_url") or "").strip()
     manufacturer = item.get("manufacturer")
-    if not host_is_official(url_host(page), manufacturer):
+    official_page = page if host_is_official(url_host(page), manufacturer) else ""
+    official_pdf = pdf if host_is_official(url_host(pdf), manufacturer) else ""
+    if official_page or official_pdf:
+        item["source_kind"] = "官网"
+        item["page_url"] = official_page
+        item["pdf_url"] = official_pdf
+        if confidence_is_low(item.get("confidence")):
+            item["confidence"] = "中"
+        return official_page, official_pdf, "官网"
+    if source_kind(item) != "三方":
+        return "", "", "官网"
+    if not (item.get("source_name") or "").strip():
+        return "", "", "三方"
+    if host_is_forum(url_host(page)) and host_is_forum(url_host(pdf)):
+        return "", "", "三方"
+    if page and host_is_forum(url_host(page)):
         page = ""
-    if not host_is_official(url_host(pdf), manufacturer):
+    if pdf and host_is_forum(url_host(pdf)):
         pdf = ""
-    return page, pdf
+    if not page and not pdf:
+        return "", "", "三方"
+    item["source_kind"] = "三方"
+    item["page_url"] = page
+    item["pdf_url"] = pdf
+    item["confidence"] = "低"
+    return page, pdf, "三方"
 
 
 def fetch_url_text(url: str) -> str:
@@ -315,9 +366,11 @@ def verify_source(item: dict, pdf_cache: dict[str, str]) -> tuple[bool, str, str
         return False, "没有可写入的规格字段", None
     official = (item.get("official_model") or "").strip()
     names = [item.get("model") or "", official]
-    page_url, pdf_url = official_source(item)
+    page_url, pdf_url, kind = resolve_source(item)
     if not page_url and not pdf_url:
-        return False, "链接不是该厂商官网，未写入", None
+        if kind == "三方":
+            return False, "三方来源缺少来源名称、完整地址，或地址是论坛百科", None
+        return False, "没有可用的官网或三方规格地址，未写入", None
     pdf_rel = None
     text = ""
     if pdf_url:
@@ -334,6 +387,9 @@ def verify_source(item: dict, pdf_cache: dict[str, str]) -> tuple[bool, str, str
         except (subprocess.CalledProcessError, ValueError, OSError) as exc:
             text = ""
             item["pdf_error"] = str(exc)[:300]
+    browser_text = item.get("browser_text") or ""
+    if browser_text and model_in_text(browser_text, *names):
+        return True, "", pdf_rel
     if not model_in_text(text, *names) and page_url:
         text = fetch_url_text(page_url)
     if model_in_text(text, *names):
@@ -420,6 +476,8 @@ def apply_one(db: Session, item: dict, pdf_rel: str | None) -> None:
 
     spec = db.get(DeviceSpecProduct, device.spec_product_id) if device.spec_product_id else None
     if spec and spec.collection_result not in PLACEHOLDERS and (spec.page_url or "") and (spec.field_count or 0) > 0:
+        if item.get("source_kind") == "三方" and (spec.channel_type or "") != "三方":
+            raise RuntimeError(f"已有官网规格页 {spec.id}，三方不覆盖")
         raise RuntimeError(f"已有规格页 {spec.id}，不覆盖")
     if spec is None:
         spec = DeviceSpecProduct(
@@ -443,7 +501,7 @@ def apply_one(db: Session, item: dict, pdf_rel: str | None) -> None:
             field_value=field["value"],
             sort_order=index,
         ))
-    spec.batch = BATCH
+    spec.batch = item.get("batch") or BATCH
     spec.manufacturer = device.manufacturer
     spec.series = device.series
     spec.model = device.model
@@ -452,11 +510,17 @@ def apply_one(db: Session, item: dict, pdf_rel: str | None) -> None:
     spec.site = (item.get("site") or "")[:128]
     spec.page_url = item.get("page_url") or item.get("pdf_url")
     spec.collect_date = DATE
-    spec.channel_type = "官网"
-    spec.channel_note = label[:64]
+    if item.get("source_kind") == "三方":
+        spec.channel_type = "三方"
+        spec.site = (item.get("source_name") or item.get("site") or "")[:128]
+        spec.channel_note = f"三方 {spec.site}"[:64]
+        spec.remark = f"来源名称：{spec.site}。地址：{spec.page_url}。{(item.get('basis') or '')}"[:4000]
+    else:
+        spec.channel_type = "官网"
+        spec.channel_note = label[:64]
+        spec.remark = (item.get("basis") or "")[:4000]
     spec.pdf_filename = pdf_rel
     spec.field_count = len(fields)
-    spec.remark = (item.get("basis") or "")[:4000]
     device.spec_product_id = spec.id
     device.spec_match_method = METHOD
     if hasattr(device, "source_url"):
@@ -498,10 +562,28 @@ def load_results(path: Path) -> list[dict]:
     return data
 
 
-def apply_results(path: Path, write: bool) -> list[dict]:
+def miss_reason(item: dict) -> str:
+    label = item.get("disposition")
+    if label in HIT_DISPOSITIONS or label == DELETE:
+        return ""
+    basis = item.get("basis") or ""
+    if label == NOT_FOUND:
+        return "官网和三方库都没有该型号的规格"
+    if any(token in basis for token in ("两款", "无法确定", "不能确定", "DL380p", "DL380e")):
+        return "系列里有多款，不能确定是哪一款"
+    if any(token in basis for token in ("渲染", "浏览器")):
+        return "页面需要浏览器渲染，正文里没有看到型号"
+    if any(token in basis for token in ("论坛", "百科", "三方来源缺少")):
+        return "只有论坛百科或地址不完整"
+    if any(token in basis for token in ("正文", "没有该型号", "对不上")):
+        return "打开了页面但正文对不上这个型号"
+    return "有相近页面，但不能确认是同一个产品"
+
+
+def apply_results(path: Path, write: bool, *, merge_sample: bool = True, batch: str | None = None) -> list[dict]:
     rows = load_results(path)
     by_id = {row["standard_id"]: row for row in rows}
-    if SAMPLE_PATH.is_file():
+    if merge_sample and SAMPLE_PATH.is_file():
         for sample_row in json.loads(SAMPLE_PATH.read_text(encoding="utf-8")):
             item = by_id.get(sample_row["standard_id"])
             if item is None:
@@ -535,7 +617,17 @@ def apply_results(path: Path, write: bool) -> list[dict]:
             item.setdefault("alias_written", "")
             item.setdefault("pdf_filename", "")
             item.setdefault("field_count", len(item["fields"]))
+            if batch:
+                item["batch"] = batch
+            if item["disposition"] == DELETE and write:
+                try:
+                    with db.begin_nested():
+                        item["archived"] = archive_one(db, item)
+                except Exception as exc:
+                    item["archived"] = "否"
+                    item["basis"] = ((item.get("basis") or "") + f" 归档未执行：{exc}").strip()
             if item["disposition"] not in HIT_DISPOSITIONS:
+                item["miss_reason"] = miss_reason(item)
                 continue
             if not write:
                 item["preview"] = True
@@ -553,6 +645,8 @@ def apply_results(path: Path, write: bool) -> list[dict]:
                 item["disposition"] = PENDING
                 item["basis"] = ((item.get("basis") or "") + f" 写库未执行：{exc}").strip()
                 item["written"] = False
+        for item in rows:
+            item["miss_reason"] = miss_reason(item)
         if write:
             db.commit()
         else:
@@ -751,6 +845,239 @@ def write_excel(rows: list[dict], dest: Path = EXCEL_PATH) -> None:
     print("excel", dest)
 
 
+MISS_REASONS = (
+    "官网和三方库都没有该型号的规格",
+    "系列里有多款，不能确定是哪一款",
+    "页面需要浏览器渲染，正文里没有看到型号",
+    "只有论坛百科或地址不完整",
+    "打开了页面但正文对不上这个型号",
+    "有相近页面，但不能确认是同一个产品",
+)
+
+
+def write_excel_round2(rows: list[dict], dest: Path = ROUND2_EXCEL) -> None:
+    """第二轮核对表。汇总用公式计第二轮命中率、两轮合计命中率和未命中原因。"""
+    detail_headers = [
+        "设备库", "standard_id", "品牌", "原型号", "处理方式", "新型号", "写入的别名",
+        "规格来源链接", "PDF文件名", "补了多少个参数字段", "关键参数摘要", "判定依据", "置信度",
+        "来源类型", "来源名称", "未命中原因",
+    ]
+    wb = Workbook()
+    summary = wb.active
+    summary.title = "汇总"
+    detail = wb.create_sheet("明细")
+    params = wb.create_sheet("参数明细")
+    deleted = wb.create_sheet("删除候选")
+    third = wb.create_sheet("三方来源")
+
+    for col, header in enumerate(detail_headers, 1):
+        _write_cell(detail.cell(1, col), header, header=True)
+    for row_index, item in enumerate(rows, 2):
+        values = [
+            item.get("library") or "",
+            item.get("standard_id") or "",
+            item.get("manufacturer") or "",
+            item.get("model") or "",
+            item.get("disposition") or "",
+            item.get("new_model") or "",
+            item.get("alias_written") or "",
+            item.get("page_url") or item.get("pdf_url") or "",
+            item.get("pdf_filename") or "",
+            int(item.get("field_count") or len(item.get("fields") or [])),
+            item.get("summary") or "",
+            item.get("basis") or "",
+            item.get("confidence") or "",
+            item.get("source_kind") or "",
+            item.get("source_name") or "",
+            item.get("miss_reason") or "",
+        ]
+        for col, value in enumerate(values, 1):
+            _write_cell(detail.cell(row_index, col), value)
+    last_detail = max(2, len(rows) + 1)
+    _autosize(detail, {
+        1: 10, 2: 16, 3: 28, 4: 28, 5: 16, 6: 28, 7: 36, 8: 42, 9: 36,
+        10: 18, 11: 42, 12: 48, 13: 12, 14: 12, 15: 24, 16: 42,
+    })
+    detail.auto_filter.ref = f"A1:P{last_detail}"
+
+    param_headers = ["设备库", "standard_id", "品牌", "原型号", "处理方式", "规格小节", "字段名", "字段值"]
+    for col, header in enumerate(param_headers, 1):
+        _write_cell(params.cell(1, col), header, header=True)
+    param_row = 2
+    for item in rows:
+        for field in item.get("fields") or []:
+            values = [
+                item.get("library") or "", item.get("standard_id") or "", item.get("manufacturer") or "",
+                item.get("model") or "", item.get("disposition") or "", field.get("section") or "",
+                field.get("name") or "", field.get("value") or "",
+            ]
+            for col, value in enumerate(values, 1):
+                _write_cell(params.cell(param_row, col), value)
+            param_row += 1
+    _autosize(params, {1: 10, 2: 16, 3: 28, 4: 28, 5: 16, 6: 24, 7: 28, 8: 64})
+    params.auto_filter.ref = f"A1:H{max(2, param_row - 1)}"
+
+    delete_headers = ["设备库", "standard_id", "品牌", "原型号", "查过的地址", "判断理由", "置信度", "已归档"]
+    for col, header in enumerate(delete_headers, 1):
+        _write_cell(deleted.cell(1, col), header, header=True)
+    delete_row = 2
+    for item in rows:
+        if item.get("disposition") != DELETE:
+            continue
+        urls = item.get("searched_urls") or []
+        values = [
+            item.get("library") or "", item.get("standard_id") or "", item.get("manufacturer") or "",
+            item.get("model") or "", "\n".join(str(url) for url in urls),
+            item.get("basis") or "", item.get("confidence") or "",
+            item.get("archived") or "",
+        ]
+        for col, value in enumerate(values, 1):
+            _write_cell(deleted.cell(delete_row, col), value)
+        delete_row += 1
+    _autosize(deleted, {1: 10, 2: 16, 3: 28, 4: 28, 5: 64, 6: 64, 7: 12, 8: 12})
+    deleted.auto_filter.ref = f"A1:H{max(2, delete_row - 1)}"
+
+    third_headers = [
+        "设备库", "standard_id", "品牌", "原型号", "新型号", "来源名称", "完整地址",
+        "PDF文件名", "补了多少个参数字段", "关键参数摘要", "判定依据", "置信度",
+    ]
+    for col, header in enumerate(third_headers, 1):
+        _write_cell(third.cell(1, col), header, header=True)
+    third_row = 2
+    for item in rows:
+        if item.get("source_kind") != "三方" or not item.get("written"):
+            continue
+        values = [
+            item.get("library") or "", item.get("standard_id") or "", item.get("manufacturer") or "",
+            item.get("model") or "", item.get("new_model") or item.get("model") or "",
+            item.get("source_name") or "", item.get("page_url") or item.get("pdf_url") or "",
+            item.get("pdf_filename") or "", int(item.get("field_count") or 0),
+            item.get("summary") or "", item.get("basis") or "", item.get("confidence") or "",
+        ]
+        for col, value in enumerate(values, 1):
+            _write_cell(third.cell(third_row, col), value)
+        third_row += 1
+    _autosize(third, {1: 10, 2: 16, 3: 28, 4: 28, 5: 28, 6: 24, 7: 64, 8: 36, 9: 18, 10: 42, 11: 48, 12: 12})
+    third.auto_filter.ref = f"A1:L{max(2, third_row - 1)}"
+
+    summary["A1"] = "规格补采试点第二轮 · 修改映射核对"
+    summary["A1"].font = TITLE_FONT
+    summary["A2"] = (
+        "第二轮只重跑第一轮未命中的型号。命中 = 完全匹配 + 写法偏差改名 + 系列级参数。"
+        "三方来源置信度为低，不覆盖官网字段。删除候选软删除。数量由明细表和三方来源表计数。"
+    )
+    summary["A2"].font = NOTE_FONT
+    summary.merge_cells("A2:J2")
+    headers = ["设备库", EXACT, RENAME, SERIES, DELETE, NOT_FOUND, PENDING, "合计", "命中数", "命中率"]
+    for col, header in enumerate(headers, 1):
+        _write_cell(summary.cell(4, col), header, header=True)
+    libraries = list(QUOTA)
+    for offset, library in enumerate(libraries):
+        row = 5 + offset
+        _write_cell(summary.cell(row, 1), library)
+        for col in range(2, 8):
+            cell = summary.cell(row, col)
+            cell.value = f"=COUNTIFS(明细!$A:$A,$A{row},明细!$E:$E,{get_column_letter(col)}$4)"
+            cell.font = FONT
+            cell.alignment = WRAP
+        summary.cell(row, 8).value = f"=SUM(B{row}:G{row})"
+        summary.cell(row, 9).value = f"=SUM(B{row}:D{row})"
+        summary.cell(row, 10).value = f'=IF(H{row}=0,"",I{row}/H{row})'
+        summary.cell(row, 10).number_format = "0.0%"
+        for col in range(8, 11):
+            summary.cell(row, col).font = FONT
+    total_row = 5 + len(libraries)
+    _write_cell(summary.cell(total_row, 1), "第二轮合计")
+    for col in range(2, 10):
+        letter = get_column_letter(col)
+        summary.cell(total_row, col).value = f"=SUM({letter}5:{letter}{total_row - 1})"
+        summary.cell(total_row, col).font = Font(name="Arial", size=10, bold=True)
+    summary.cell(total_row, 10).value = f'=IF(H{total_row}=0,"",I{total_row}/H{total_row})'
+    summary.cell(total_row, 10).number_format = "0.0%"
+    summary.cell(total_row, 10).font = Font(name="Arial", size=10, bold=True)
+
+    combined = total_row + 2
+    summary.cell(combined, 1).value = "两轮合计"
+    summary.cell(combined, 1).font = Font(name="Arial", size=12, bold=True)
+    labels = (
+        (combined + 1, "第一轮已写入命中", ROUND1_HITS),
+        (combined + 2, "试点型号总数", ROUND1_TOTAL),
+    )
+    for row, label, value in labels:
+        _write_cell(summary.cell(row, 1), label)
+        cell = summary.cell(row, 2)
+        cell.value = value
+        cell.font = FONT
+    _write_cell(summary.cell(combined + 3, 1), "第二轮命中")
+    summary.cell(combined + 3, 2).value = f"=I{total_row}"
+    summary.cell(combined + 3, 2).font = FONT
+    _write_cell(summary.cell(combined + 4, 1), "两轮合计命中")
+    summary.cell(combined + 4, 2).value = f"=B{combined + 1}+B{combined + 3}"
+    summary.cell(combined + 4, 2).font = Font(name="Arial", size=10, bold=True)
+    _write_cell(summary.cell(combined + 5, 1), "第二轮命中率")
+    summary.cell(combined + 5, 2).value = f"=J{total_row}"
+    summary.cell(combined + 5, 2).number_format = "0.0%"
+    summary.cell(combined + 5, 2).font = FONT
+    _write_cell(summary.cell(combined + 6, 1), "两轮合计命中率")
+    summary.cell(combined + 6, 2).value = f'=IF(B{combined + 2}=0,"",B{combined + 4}/B{combined + 2})'
+    summary.cell(combined + 6, 2).number_format = "0.0%"
+    summary.cell(combined + 6, 2).font = Font(name="Arial", size=10, bold=True)
+    _write_cell(summary.cell(combined + 7, 1), "三方来源写入")
+    summary.cell(combined + 7, 2).value = '=COUNTA(三方来源!B:B)-1'
+    summary.cell(combined + 7, 2).font = FONT
+    _write_cell(summary.cell(combined + 8, 1), "三方占第二轮命中")
+    summary.cell(combined + 8, 2).value = f'=IF(B{combined + 3}=0,"",B{combined + 7}/B{combined + 3})'
+    summary.cell(combined + 8, 2).number_format = "0.0%"
+    summary.cell(combined + 8, 2).font = FONT
+    _write_cell(summary.cell(combined + 9, 1), "三方占两轮命中")
+    summary.cell(combined + 9, 2).value = f'=IF(B{combined + 4}=0,"",B{combined + 7}/B{combined + 4})'
+    summary.cell(combined + 9, 2).number_format = "0.0%"
+    summary.cell(combined + 9, 2).font = FONT
+
+    reason_title = combined + 11
+    summary.cell(reason_title, 1).value = "仍未命中按原因"
+    summary.cell(reason_title, 1).font = Font(name="Arial", size=12, bold=True)
+    _write_cell(summary.cell(reason_title + 1, 1), "原因", header=True)
+    _write_cell(summary.cell(reason_title + 1, 2), "数量", header=True)
+    first_reason = reason_title + 2
+    for offset, reason in enumerate(MISS_REASONS):
+        row = first_reason + offset
+        _write_cell(summary.cell(row, 1), reason)
+        cell = summary.cell(row, 2)
+        cell.value = f'=COUNTIF(明细!P:P,A{row})'
+        cell.font = FONT
+    other_row = first_reason + len(MISS_REASONS)
+    _write_cell(summary.cell(other_row, 1), "其它未命中")
+    summary.cell(other_row, 2).value = (
+        f"=COUNTIF(明细!E:E,\"{NOT_FOUND}\")+COUNTIF(明细!E:E,\"{PENDING}\")"
+        f"-SUM(B{first_reason}:B{other_row - 1})"
+    )
+    summary.cell(other_row, 2).font = FONT
+    _write_cell(summary.cell(other_row + 1, 1), "未命中合计")
+    summary.cell(other_row + 1, 2).value = (
+        f"=COUNTIF(明细!E:E,\"{NOT_FOUND}\")+COUNTIF(明细!E:E,\"{PENDING}\")"
+    )
+    summary.cell(other_row + 1, 2).font = Font(name="Arial", size=10, bold=True)
+
+    summary.column_dimensions["A"].width = 42
+    summary.column_dimensions["B"].width = 18
+    for letter in "CDEFGHIJ":
+        summary.column_dimensions[letter].width = 16
+    summary.row_dimensions[2].height = 32
+    summary.freeze_panes = "A5"
+    summary.page_setup.orientation = "landscape"
+    summary.page_setup.fitToPage = True
+    summary.page_setup.fitToWidth = 1
+    summary.page_setup.fitToHeight = 0
+    summary.page_setup.paperSize = summary.PAPERSIZE_A4
+    summary.oddFooter.right.text = "第 &P 页"
+    summary.sheet_properties.pageSetUpPr.fitToPage = True
+
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    wb.save(dest)
+    print("excel", dest)
+
+
 def archive_deletes(path: Path) -> list[dict]:
     """把结果里的删除候选软删除，并重写核对表。"""
     rows = load_results(path)
@@ -779,6 +1106,7 @@ def main() -> None:
     parser.add_argument("command", choices=("sample", "apply", "excel", "archive"))
     parser.add_argument("--results")
     parser.add_argument("--apply", action="store_true")
+    parser.add_argument("--round2", action="store_true")
     args = parser.parse_args()
     if args.command == "sample":
         write_sample()
@@ -790,9 +1118,19 @@ def main() -> None:
         archive_deletes(path)
         return
     if args.command == "apply":
-        rows = apply_results(path, args.apply)
-        if args.apply:
+        rows = apply_results(
+            path,
+            args.apply,
+            merge_sample=not args.round2,
+            batch=ROUND2_BATCH if args.round2 else None,
+        )
+        if args.round2 and args.apply:
+            write_excel_round2(rows)
+        elif args.apply:
             write_excel(rows)
+        return
+    if args.round2:
+        write_excel_round2(load_results(path))
         return
     write_excel(load_results(path))
 

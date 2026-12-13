@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import re
 import subprocess
+import unicodedata
 from pathlib import Path
 from urllib.parse import unquote, urlparse
 
@@ -66,6 +67,10 @@ KNOWN_PREFIX_COMPACT = frozenset({
     "dcs", "ls", "h3c", "rg", "ws", "fg", "fgt", "sg", "tl", "dgs", "des", "dir", "af", "ac", "mp",
 })
 
+# 订货码后缀。必须带着连字符或空格出现在型号尾部，避免把型号内部的 ac 切掉。
+# -AC 与 -DC 只在能确认是同一产品的电源选配写法时才改名；两款独立订货型号不在这里自动合并。
+KNOWN_ORDER_SUFFIXES = frozenset({"ac", "dc", "bnd"})
+
 # 产品页经常是前端渲染，PDF 仍优先用 curl。这些域名的 HTML 读不到正文时改用浏览器。
 JS_RENDER_HOSTS = (
     "h3c.com",
@@ -77,16 +82,63 @@ JS_RENDER_HOSTS = (
 _WS = re.compile(r"\s+")
 _HYPHEN = re.compile(r"[-‐‑‒–—―＿_]+")
 _COMPACT = re.compile(r"[^0-9a-z\u4e00-\u9fff]+")
+# 代际写法：Gen6 / G6 / Generation 6 同代等价。数字不同（Gen6 与 Gen8）不相等。
+_GEN_PHRASE = re.compile(r"(?<![a-z0-9])(?:generation|gen)\s*0*([0-9]{1,2})(?![0-9])")
+_GEN_SHORT = re.compile(r"(?<![a-z])g0*([0-9]{1,2})(?![0-9a-z])")
+_GEN_GLUED = re.compile(r"(?<=[0-9])g0*([0-9]{1,2})(?![0-9a-z])")
+# 华为等：V2 / Ver.2 / 版本2 同代等价。V2 与 V5 不相等。
+_VER_PHRASE = re.compile(r"(?<![a-z0-9])(?:版本|ver(?:sion)?)\s*\.?\s*0*([0-9]{1,2})(?![0-9])")
+_VER_SHORT = re.compile(r"(?<![a-z0-9])v0*([0-9]{1,2})(?![0-9a-z])")
+_ORDER_SUFFIX = re.compile(
+    r"(?:[-_\s]|\()(?:" + "|".join(sorted(KNOWN_ORDER_SUFFIXES, key=len, reverse=True)) + r")\)?$"
+)
+_FAMILY_PREFIX = re.compile(r"^(?:proliant|secpath|quidway)\s+")
 
 
 def fold(value: str | None) -> str:
-    """大小写与空白折叠。连字符保留，用来区分完全匹配和写法偏差。"""
-    return _WS.sub(" ", (value or "").replace("\u3000", " ")).strip().casefold()
+    """大小写、全半角与空白折叠。连字符保留，用来区分完全匹配和写法偏差。"""
+    text = unicodedata.normalize("NFKC", value or "").replace("\u3000", " ")
+    return _WS.sub(" ", text).strip().casefold()
 
 
 def compact(value: str | None) -> str:
     """去掉空格、连字符和其它符号，只留字母数字和汉字。"""
     return _COMPACT.sub("", fold(value))
+
+
+def _normalize_generation(text: str) -> str:
+    """把同一代的几种写法收成 genN / vN。不把 gen6 收成 gen8，也不删掉代际。"""
+    text = _GEN_PHRASE.sub(lambda match: f"gen{match.group(1)}", text)
+    text = _GEN_SHORT.sub(lambda match: f"gen{match.group(1)}", text)
+    text = _GEN_GLUED.sub(lambda match: f"gen{match.group(1)}", text)
+    text = _VER_PHRASE.sub(lambda match: f"v{match.group(1)}", text)
+    text = _VER_SHORT.sub(lambda match: f"v{match.group(1)}", text)
+    return text
+
+
+def _strip_order_decorations(text: str) -> str:
+    """去掉家族名前缀和尾部订货码后缀。代际数字保留。"""
+    previous = None
+    while text and text != previous:
+        previous = text
+        text = _FAMILY_PREFIX.sub("", text).strip()
+        text = _ORDER_SUFFIX.sub("", text).strip(" -_")
+    return text
+
+
+def canonical_compact(value: str | None) -> str:
+    """写法等价用的紧凑串：全半角、代际写法、订货码前后缀都折掉。"""
+    text = _strip_order_decorations(_normalize_generation(fold(value)))
+    packed = _COMPACT.sub("", text)
+    changed = True
+    while changed and packed:
+        changed = False
+        for prefix in sorted(KNOWN_PREFIX_COMPACT, key=len, reverse=True):
+            if packed.startswith(prefix) and len(packed) - len(prefix) >= 3:
+                packed = packed[len(prefix):]
+                changed = True
+                break
+    return packed
 
 
 def brand_rule(manufacturer: str | None) -> dict | None:
@@ -174,6 +226,7 @@ def generate_variants(manufacturer: str | None, model: str | None, series: str |
     series_name = (series or "").strip()
     if series_name and fold(series_name) not in fold(raw):
         candidates.append(f"{series_name} {stripped or raw}")
+    candidates.extend(equivalent_surface_forms(raw))
 
     result: list[str] = []
     seen: set[str] = set()
@@ -247,12 +300,56 @@ def prefix_only_difference(library_model: str | None, official_model: str | None
     return len(short) >= 3 and extra in KNOWN_PREFIX_COMPACT
 
 
-def spelling_close(library_model: str | None, official_model: str | None) -> bool:
-    """可以改名的写法距离：去掉符号后相同，或只多一个已知订货码前缀。
+def equivalent_surface_forms(model: str | None) -> list[str]:
+    """同一代际的几种表面写法，用来搜索和核对正文。不生成另一代的型号。"""
+    raw = (model or "").strip()
+    if not raw:
+        return []
+    text = fold(raw)
+    forms = [raw, text]
+    for pattern, spoken in (
+        (_GEN_PHRASE, ("gen{n}", "g{n}", "generation {n}")),
+        (_GEN_SHORT, ("gen{n}", "g{n}", "generation {n}")),
+        (_GEN_GLUED, ("gen{n}", "g{n}", "generation {n}")),
+        (_VER_PHRASE, ("v{n}", "版本{n}", "ver.{n}")),
+        (_VER_SHORT, ("v{n}", "版本{n}", "ver.{n}")),
+    ):
+        for match in pattern.finditer(text):
+            number = match.group(1)
+            start, end = match.span()
+            for template in spoken:
+                forms.append(text[:start] + template.format(n=number) + text[end:])
+    result: list[str] = []
+    seen: set[str] = set()
+    for item in forms:
+        key = fold(item)
+        if key and key not in seen:
+            seen.add(key)
+            result.append(item.strip())
+    return result
 
-    槽位数、代际尾码不同（7512R3 与 7516R3）不在这里面，即使采集人认为是同一产品也改成待核。
+
+def naming_equivalent(library_model: str | None, official_model: str | None) -> bool:
+    """厂商命名习惯上的同一产品。
+
+    等价：大小写、空格、连字符、全半角；Gen6 / G6 / Generation 6；V2 / 版本2 / Ver.2；
+    已知订货码前缀和尾部 -AC / -DC / -BND。
+    不等价：代际数字不同，槽位数不同，DL380 与 DL380p / DL380e 这种中间多出来的产品字母。
     """
-    return same_compact(library_model, official_model) or prefix_only_difference(library_model, official_model)
+    if same_compact(library_model, official_model) or prefix_only_difference(library_model, official_model):
+        return True
+    left = canonical_compact(library_model)
+    right = canonical_compact(official_model)
+    return len(left) >= 3 and left == right
+
+
+def spelling_close(library_model: str | None, official_model: str | None) -> bool:
+    """可以改名的写法距离。
+
+    槽位数或代际数字不同（7512R3 与 7516R3，Gen6 与 Gen8，V2 与 V5）不在这里面。
+    采集人认为是同一产品也不够，距离对不上就保持待核，不改名。
+    """
+    return naming_equivalent(library_model, official_model)
 
 
 def classify_match(
@@ -294,17 +391,25 @@ def needs_browser(url: str | None) -> bool:
 
 
 def model_in_text(text: str | None, *models: str | None) -> bool:
-    """正文里能否看到该型号。过短的紧凑串要求整词出现，避免一位数字误命中。"""
+    """正文里能否看到该型号。过短的紧凑串要求整词出现，避免一位数字误命中。
+
+    同一代际的表面写法和订货码前后缀也算看到。DL380 不能靠这个去命中 DL380p。
+    """
     folded = fold(text)
     packed = compact(text)
     if not folded:
         return False
     for model in models:
-        token = fold(model)
-        packed_model = compact(model)
-        if len(packed_model) >= 4 and packed_model in packed:
-            return True
-        if len(token) >= 3 and re.search(rf"(?<![0-9a-z]){re.escape(token)}(?![0-9a-z])", folded):
+        for form in equivalent_surface_forms(model) or [model or ""]:
+            token = fold(form)
+            packed_model = compact(form)
+            if len(packed_model) >= 4 and packed_model in packed:
+                return True
+            if len(token) >= 3 and re.search(rf"(?<![0-9a-z]){re.escape(token)}(?![0-9a-z])", folded):
+                return True
+        peeled = canonical_compact(model)
+        original = compact(model)
+        if peeled and peeled != original and len(peeled) >= 4 and peeled in packed:
             return True
     return False
 
