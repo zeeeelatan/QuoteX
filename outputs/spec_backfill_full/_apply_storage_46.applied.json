@@ -1,0 +1,1306 @@
+[
+  {
+    "standard_id": "STO-03531",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "Pure Storage/Pure storage",
+    "series": "FA",
+    "model": "FA-X20R2-ETH",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "2018 年 FlashArray//X 彩页有 //X20 的 R2 规格行，正文没有订货码 FA-X20R2-ETH，这一行没有写入。",
+    "basis": "pdftotext -layout 解析 SHI 转载的 Pure 彩页《FlashArray X: 100% NVMe Shared Accelerated Storage》（© 2018 Pure Storage, Inc.，文档号 ps_ds10p_flasharray_ltr_05）。规格表有 //X20 行：Up to 275 TB / 251.8 TiB effective capacity，Up to 87 TB / 80.3 TiB raw capacity，3U，620 – 688 Watts (nominal – peak)。脚注写 Stated //X specifications are applicable to //X R2 versions。全文没有 FA-X20R2-ETH，也没有把 -ETH 写成 //X20 的订货后缀，这一行没有写入。2020 年数据表 //X20 行是 Up to 314TB，脚注写 applicable to //X R3 versions。现行数据表型号行是 //X20 R5。这两列都不是本订货码，没有写入。经销商价目表同时出现 FA-X20R2-ETH 与 FA-X20R2-FC，只有价格没有规格，页面没有说明 -ETH 与 -FC 是同一型号的选配写法，不改名。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.content.shi.com/SHIcom/ContentAttachmentImages/SharedResources/PDFs/PureStorage/purestorage-032519-flasharray-accelerated-storage.pdf",
+      "https://cdn2.hubspot.net/hubfs/4423734/marketing/vendor%20insights/Pure%20Storage/data%20sheets/ds-flasharray-x.pdf",
+      "https://www.everpuredata.com/content/dam/pdf/en/datasheets/ds-flasharray-x.pdf",
+      "https://support.purestorage.com/category/m_flasharray_hardware",
+      "https://webobjects2.cdw.com/is/content/CDW/cdw/on-domain-cdw/industries/state-and-local/texas-dir-data-storage-networking-equipment/dir-pure-price-list-16-may-20191.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-03518",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "Storage FlashSystem",
+    "model": "FlashSystem 5015",
+    "disposition": "完全匹配",
+    "official_model": "FlashSystem 5015",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://www-api.ibm.com/adobe/assets/urn:aaid:aem:1cd4d6c9-c1e0-480c-af82-ea2815a41338/original/as/ibm-flashsystem-family-technical-specifications.pdf",
+    "pdf_url": "https://www-api.ibm.com/adobe/assets/urn:aaid:aem:1cd4d6c9-c1e0-480c-af82-ea2815a41338/original/as/ibm-flashsystem-family-technical-specifications.pdf",
+    "fields": [
+      {
+        "section": "IBM FlashSystem Family",
+        "name": "Machine Type",
+        "value": "4680"
+      },
+      {
+        "section": "IBM FlashSystem Family",
+        "name": "Controller Models",
+        "value": "2P2 (12-drive); 2P4 (24-drive)"
+      },
+      {
+        "section": "IBM FlashSystem Family",
+        "name": "Processors",
+        "value": "2 Intel Xeon CPUs; 2 cores each"
+      },
+      {
+        "section": "IBM FlashSystem Family",
+        "name": "Memory",
+        "value": "32GB; 64GB"
+      },
+      {
+        "section": "IBM FlashSystem Family",
+        "name": "Height",
+        "value": "2U"
+      },
+      {
+        "section": "IBM FlashSystem Family",
+        "name": "Connectivity (standard)",
+        "value": "1 Gb/s iSCSI"
+      },
+      {
+        "section": "IBM FlashSystem Family",
+        "name": "Connectivity (optional)",
+        "value": "16 Gb/s FC; 10 Gb/s iSCSI; 12 Gb/s SAS"
+      },
+      {
+        "section": "IBM FlashSystem Family",
+        "name": "Max I/O ports (optional)",
+        "value": "8"
+      },
+      {
+        "section": "IBM FlashSystem Family",
+        "name": "Max IOPS (4K read hit)",
+        "value": "400k"
+      },
+      {
+        "section": "IBM FlashSystem Family",
+        "name": "Max bandwidth (256K read miss)",
+        "value": "8 GB/s"
+      },
+      {
+        "section": "Dimensions",
+        "name": "Control enclosure",
+        "value": "Height: 8.7 cm (3.4 in.); Width: 48.3 cm (19.0 in.); Depth: 55.6 cm (21.9 in.)"
+      },
+      {
+        "section": "Weight",
+        "name": "Fully configured",
+        "value": "Fully configured (12 drives): 28.3Kg; Fully configured (24 drives): 27.3Kg"
+      }
+    ],
+    "summary": "IBM FlashSystem 家族技术规格表有 FlashSystem 5015 自己的一列，机型 4680，2U，标准接口 1 Gb/s iSCSI，4K 读命中最高 400k IOPS，256K 读未命中带宽 8 GB/s。",
+    "basis": "pdftotext -layout 解析 IBM《IBM FlashSystem Portfolio Technical Specifications》。表头列为 FlashSystem 5015，与库内型号一致。只取该列：Machine Type 4680，Controller Models 2P2 (12-drive) 与 2P4 (24-drive)，2 Intel Xeon CPUs、2 cores each，Memory 32GB 与 64GB，Height 2U，标准连接 1 Gb/s iSCSI，可选 16 Gb/s FC、10 Gb/s iSCSI、12 Gb/s SAS，Max I/O ports 8，Max IOPS (4K read hit) 400k，Max bandwidth (256K read miss) 8 GB/s，控制柜尺寸与 12 盘、24 盘满配重量。同表 5045 的 6 cores、10 Gb/s iSCSI 标准口、1.2M IOPS、12 GB/s 没有写入。文末 Supported Media 写明 Refer to individual product Sales Manuals for drive availability under each product，介质容量表没有按型号分列，没有写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www-api.ibm.com/adobe/assets/urn:aaid:aem:1cd4d6c9-c1e0-480c-af82-ea2815a41338/original/as/ibm-flashsystem-family-technical-specifications.pdf",
+      "https://www.ibm.com/products/flashsystem-5000",
+      "https://www.redbooks.ibm.com/redpapers/pdfs/redp5630.pdf",
+      "https://www.ibm.com/docs/en/flashsystem-5x00/8.7.0?topic=50x5-system-overview"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "FlashSystem 5015",
+    "alias_written": "FlashSystem 5015 NL-SAS硬盘140TB;FlashSystem 5015 NL-SAS硬盘70TB;FlashSystem 5015 SAS硬盘20TB;FlashSystem 5015 SAS硬盘45TB;FlashSystem 5015 全闪存13TB;FlashSystem 5015 全闪存30TB;FlashSystem 5015 全闪存40TB",
+    "pdf_filename": "存储-国际商业机器/ibm-flashsystem-family-technical-specifications.pdf",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 44931,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-03519",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "Storage FlashSystem",
+    "model": "FlashSystem 5200",
+    "disposition": "待核",
+    "official_model": "IBM FlashSystem 5200",
+    "source_kind": "官网",
+    "source_name": "IBM Redbooks",
+    "page_url": "https://www.redbooks.ibm.com/redpapers/pdfs/redp5617.pdf",
+    "pdf_url": "https://www.redbooks.ibm.com/redpapers/pdfs/redp5617.pdf",
+    "fields": [
+      {
+        "section": "控制柜",
+        "name": "形态",
+        "value": "The IBM FlashSystem 5200 control enclosure is a 1U rack-mounted NVMe flash memory enclosure that is based on IBM flash technology."
+      },
+      {
+        "section": "控制柜",
+        "name": "结构",
+        "value": "Two canisters that are placed side by side; 12 NVMe drive slots; Six enclosure fan assemblies"
+      },
+      {
+        "section": "控制柜",
+        "name": "机型",
+        "value": "4662 model 6H2: IBM FlashSystem 5200 NVMe control enclosure; 4662 model UH6: IBM FlashSystem 5200 NVMe control enclosure utility model"
+      },
+      {
+        "section": "接口",
+        "name": "协议",
+        "value": "The IBM FlashSystem 5200 control enclosures support FC Protocol (FCP and FC-NVMe), iSCSI, NVMe over RDMA, and NVMe over TCP protocol interfaces."
+      },
+      {
+        "section": "性能",
+        "name": "单系统",
+        "value": "The IBM FlashSystem 5200 system can deliver up to 1.5 million IOPS, with latency down to 50 µs and a maximum bandwidth of 21 Gbps from a single system."
+      },
+      {
+        "section": "控制器",
+        "name": "处理器与内存",
+        "value": "eight Intel core processors with up to 256 GB of memory per node, and a built-in compression accelerator for hardware-assisted compression"
+      },
+      {
+        "section": "Table 3",
+        "name": "One Enclosure",
+        "value": "Number of CPUs 2; Maximum cache memory (GB) 512; Max NVMe 12 drive capacity (TB) 460; Inclusive onboard Ethernet ports 4; Max PCIe ports (FC / Ethernet) 8/4"
+      },
+      {
+        "section": "外形",
+        "name": "Height",
+        "value": "43.5 mm (1.71 in.); 1U Rack Standard"
+      },
+      {
+        "section": "外形",
+        "name": "Width",
+        "value": "446 mm (17.56 in.); 19-inch Rack Standard"
+      },
+      {
+        "section": "外形",
+        "name": "Depth",
+        "value": "816 mm (30.31in.); from rack mounting flange to power supply handle"
+      },
+      {
+        "section": "外形",
+        "name": "Weight",
+        "value": "Empty: 15.9 kg (30.0 lb); Fully configured: approx. 19.5 kg (43 lb) including 4 PCIe cards and 12 drives"
+      },
+      {
+        "section": "电源",
+        "name": "Electrical power",
+        "value": "Voltage range: 200–240 V AC; Frequency: 50–60 Hz; 525 W, typical operation"
+      }
+    ],
+    "summary": "IBM Redpaper 把本型号写成 IBM FlashSystem 5200，1U 控制柜，12 个 NVMe 盘位，单系统最高 150 万 IOPS、延迟 50 µs、带宽 21 Gbps。",
+    "basis": "pdftotext -layout 解析 IBM Redpaper REDP-5617《IBM Storage FlashSystem 5200 Product Guide》（© 2021, 2023）。正文型号为 IBM FlashSystem 5200，库内 FlashSystem 5200 只少了厂商前缀 IBM，不改名。规格取控制柜自身：1U、两个 canister、12 个 NVMe 槽、机型 4662-6H2 与 4662-UH6、主机协议、单系统性能、每节点内存，以及 Table 3 的 One Enclosure 行。扩展柜 12G/24G/92G 和四控制柜集群的 6 million IOPS、84 Gbps 没有写入。Table 3 的 460 TB 是该控制柜 12 盘 NVMe 容量上限，不是某个容量订货行。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.redbooks.ibm.com/redpapers/pdfs/redp5617.pdf",
+      "https://www.redbooks.ibm.com/redpapers/pdfs/redp5630.pdf",
+      "https://www.ibm.com/docs/en/flashsystem-5x00/8.5.0?topic=to-system-overview-1"
+    ],
+    "alias": "IBM Storage FlashSystem 5200",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-03520",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "PowerScale",
+    "model": "PowerScale A200",
+    "disposition": "待核",
+    "official_model": "Isilon A200",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://web.archive.org/web/20230328015611/https://www.delltechnologies.com/asset/en-us/products/storage/technical-support/h16072-ss-powerscale-archive-nodes.pdf",
+    "pdf_url": "https://web.archive.org/web/20230328015611/https://www.delltechnologies.com/asset/en-us/products/storage/technical-support/h16072-ss-powerscale-archive-nodes.pdf",
+    "fields": [
+      {
+        "section": "概述",
+        "name": "单机箱容量",
+        "value": "The A200 provides between 120 TB to 960 TB per chassis"
+      },
+      {
+        "section": "CLUSTER ATTRIBUTES",
+        "name": "Cluster capacity",
+        "value": "120 TB to 60.4 PB"
+      },
+      {
+        "section": "Isilon A200 Archive Specifications",
+        "name": "HDD drives (3.5\") per chassis",
+        "value": "60"
+      },
+      {
+        "section": "Isilon A200 Archive Specifications",
+        "name": "Operating system",
+        "value": "OneFS 8.1 or later except for self-encrypting drive options which require OneFS 8.1.0.1 or later."
+      },
+      {
+        "section": "Isilon A200 Archive Specifications",
+        "name": "Number of nodes per chassis",
+        "value": "4"
+      },
+      {
+        "section": "Isilon A200 Archive Specifications",
+        "name": "ECC memory (per node)",
+        "value": "16 GB or 64 GB"
+      },
+      {
+        "section": "Isilon A200 Archive Specifications",
+        "name": "Cache (per node)",
+        "value": "solid state drives (400 GB SSD for 2, 4 and 8 TB HDD and 800 GB SSD for 12 TB HDD); 1 or 2"
+      },
+      {
+        "section": "Isilon A200 Archive Specifications",
+        "name": "Front-end networking (per node)",
+        "value": "2 x 10GbE (SFP+) or 2 x 25GbE (SFP28)"
+      },
+      {
+        "section": "Isilon A200 Archive Specifications",
+        "name": "Infrastructure networking (per node)",
+        "value": "2 InfiniBand connections with QDR links or 2 X 10GbE (SFP+)"
+      },
+      {
+        "section": "Isilon A200 Archive Specifications",
+        "name": "Max Power Consumption @ 200~240v (per chassis)",
+        "value": "1060 Watts (@25°C)"
+      },
+      {
+        "section": "DIMENSIONS / WEIGHT",
+        "name": "A200 and A300",
+        "value": "Height: 7” (17.8 cm); Width: 17.6” (44.8 cm); Depth: (front NEMA rail to rear 2.5” SSD cover ejector): 35.8” (91.0 cm); Depth: (front of bezel to rear 2.5” SSD cover ejector): 37.6” (95.5 cm)"
+      },
+      {
+        "section": "DIMENSIONS / WEIGHT",
+        "name": "max weights per Chassis/node",
+        "value": "A200: 240 lbs. (108.9 kg)"
+      }
+    ],
+    "summary": "戴尔 PowerScale 归档家族规格书把该节点写成 Isilon A200，每机箱 4 节点、60 块 3.5 英寸盘，单机箱 120 TB 到 960 TB。",
+    "basis": "pdftotext -layout 解析戴尔官网规格书存档（2023-03-28 抓取的 h16072-ss-powerscale-archive-nodes.pdf），页脚 Reference Number: H16072.24，© 2022 Dell Inc. or its subsidiaries。现行该地址 curl 返回 403。概述条目写的是 Isilon A200，规格段标题是 Isilon A200 Archive Specifications。同一页 PowerScale A300、A3000 与 Isilon A2000 的容量、内存、网口和功耗没有写入。外形段写明 A200 and A300，重量行单独点名 A200: 240 lbs。库内 PowerScale A200 与规格书的 Isilon A200 差在产品族用词，不是代际数字或槽位数；规格书没有另一列叫 PowerScale A200。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://web.archive.org/web/20230328015611/https://www.delltechnologies.com/asset/en-us/products/storage/technical-support/h16072-ss-powerscale-archive-nodes.pdf",
+      "https://www.delltechnologies.com/asset/en-us/products/storage/technical-support/h16072-ss-powerscale-archive-nodes.pdf",
+      "https://www.gotomojo.com/wp-content/uploads/2022/09/powerscale-archive-family-spec-sheet.pdf",
+      "https://www.dell.com/en-uk/dt/storage/isilon/isilon-a200-archive-nas-storage.htm"
+    ],
+    "alias": "PowerScale A200",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-03521",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "PowerScale",
+    "model": "PowerScale A2000",
+    "disposition": "待核",
+    "official_model": "Isilon A2000",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://web.archive.org/web/20230328015611/https://www.delltechnologies.com/asset/en-us/products/storage/technical-support/h16072-ss-powerscale-archive-nodes.pdf",
+    "pdf_url": "https://web.archive.org/web/20230328015611/https://www.delltechnologies.com/asset/en-us/products/storage/technical-support/h16072-ss-powerscale-archive-nodes.pdf",
+    "fields": [
+      {
+        "section": "概述",
+        "name": "单机箱容量",
+        "value": "The A2000 stores up to 1280 TB per chassis and scales to 80 PB in a single cluster."
+      },
+      {
+        "section": "CLUSTER ATTRIBUTES",
+        "name": "Cluster capacity",
+        "value": "800 TB to 80.6 PB"
+      },
+      {
+        "section": "Isilon A2000 Archive Specifications",
+        "name": "HDD drives (3.5\") per chassis",
+        "value": "80"
+      },
+      {
+        "section": "Isilon A2000 Archive Specifications",
+        "name": "Self-encrypting drive (SED HDD) FIPS 140-2 compliant option",
+        "value": "Yes"
+      },
+      {
+        "section": "Isilon A2000 Archive Specifications",
+        "name": "Operating system",
+        "value": "OneFS 8.1 or later except for self-encrypting drive options which require OneFS 8.1.0.1 or later."
+      },
+      {
+        "section": "Isilon A2000 Archive Specifications",
+        "name": "Number of nodes per chassis",
+        "value": "4"
+      },
+      {
+        "section": "Isilon A2000 Archive Specifications",
+        "name": "ECC memory (per node)",
+        "value": "16 GB or 64 GB"
+      },
+      {
+        "section": "Isilon A2000 Archive Specifications",
+        "name": "Front-end networking (per node)",
+        "value": "2 x 10GbE (SFP+) or 2 x 25GbE (SFP28)"
+      },
+      {
+        "section": "Isilon A2000 Archive Specifications",
+        "name": "Infrastructure networking (per node)",
+        "value": "2 InfiniBand connections with QDR links or 2 X 10GbE (SFP+)"
+      },
+      {
+        "section": "Isilon A2000 Archive Specifications",
+        "name": "Max Power Consumption @ 200~240v (per chassis)",
+        "value": "1120 Watts (@25°C)"
+      },
+      {
+        "section": "DIMENSIONS / WEIGHT",
+        "name": "A2000 and A3000",
+        "value": "Height: 7” (17.8 cm); Width: 17.6” (44.8 cm); Depth: (front NEMA rail to rear 2.5” SSD cover ejector): 40.4” (102.6 cm); Depth: (front of bezel to rear 2.5” SSD cover ejector): 42.2” (107.1 cm)"
+      },
+      {
+        "section": "DIMENSIONS / WEIGHT",
+        "name": "max weights per Chassis/node",
+        "value": "A2000: 285 lbs. (129.3 kg)"
+      }
+    ],
+    "summary": "同一份归档规格书把该节点写成 Isilon A2000，每机箱 80 块盘、4 个节点，单机箱最高 1280 TB。",
+    "basis": "pdftotext -layout 解析同一份戴尔官网存档 H16072.24。概述条目是 Isilon A2000，规格段标题是 Isilon A2000 Archive Specifications。缓存句里写着 2、4、8 TB 硬盘的那段与 A2000 表头的 10/12/16 TB 对不上，没有写入。A200 的 60 盘，以及 A300、A3000 的 96 GB 内存和功耗没有写入。外形段写明 A2000 and A3000，重量行点名 A2000: 285 lbs。库内 PowerScale A2000 与 Isilon A2000 差在产品族用词。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://web.archive.org/web/20230328015611/https://www.delltechnologies.com/asset/en-us/products/storage/technical-support/h16072-ss-powerscale-archive-nodes.pdf",
+      "https://www.delltechnologies.com/asset/en-us/products/storage/technical-support/h16072-ss-powerscale-archive-nodes.pdf",
+      "https://www.gotomojo.com/wp-content/uploads/2022/09/powerscale-archive-family-spec-sheet.pdf",
+      "https://www.dell.com/en-uk/dt/storage/isilon/isilon-a200-archive-nas-storage.htm"
+    ],
+    "alias": "PowerScale A2000",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-03522",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "PowerScale",
+    "model": "PowerScale A300",
+    "disposition": "待核",
+    "official_model": "PowerScale A300",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://web.archive.org/web/20230328015611/https://www.delltechnologies.com/asset/en-us/products/storage/technical-support/h16072-ss-powerscale-archive-nodes.pdf",
+    "pdf_url": "https://web.archive.org/web/20230328015611/https://www.delltechnologies.com/asset/en-us/products/storage/technical-support/h16072-ss-powerscale-archive-nodes.pdf",
+    "fields": [
+      {
+        "section": "概述",
+        "name": "容量",
+        "value": "The A300 provides between 120 TB to 1.2 PB per chassis and scales to 75 PB in a single cluster."
+      },
+      {
+        "section": "概述",
+        "name": "数据缩减",
+        "value": "The A300 includes inline compression and deduplication capabilities"
+      },
+      {
+        "section": "PowerScale A300 Archive Specifications",
+        "name": "HDD drives (3.5\") per chassis",
+        "value": "60"
+      },
+      {
+        "section": "PowerScale A300 Archive Specifications",
+        "name": "Self-encrypting drive (SED HDD) FIPS 140-2 compliant option",
+        "value": "Yes, except 20 TB drives"
+      },
+      {
+        "section": "PowerScale A300 Archive Specifications",
+        "name": "Operating system",
+        "value": "OneFS 9.2.1 or later"
+      },
+      {
+        "section": "PowerScale A300 Archive Specifications",
+        "name": "Number of nodes per chassis",
+        "value": "4"
+      },
+      {
+        "section": "PowerScale A300 Archive Specifications",
+        "name": "ECC memory (per node)",
+        "value": "96 GB"
+      },
+      {
+        "section": "PowerScale A300 Archive Specifications",
+        "name": "Cache (per node) solid state drives (800GB, 1.6TB, 3.2TB, 7.68 TB)",
+        "value": "1 or 2; Capacity and number of SSDs determined by HDD size and count"
+      },
+      {
+        "section": "PowerScale A300 Archive Specifications",
+        "name": "Front-end networking (per node)",
+        "value": "2 x 100 GbE (QSFP28) or 2 x 25GbE (SFP28)"
+      },
+      {
+        "section": "PowerScale A300 Archive Specifications",
+        "name": "Infrastructure networking (per node)",
+        "value": "2 InfiniBand connections with QDR links or 2 X 100 GbE (QSFP28) or 2 X 25GbE (SFP28)"
+      },
+      {
+        "section": "PowerScale A300 Archive Specifications",
+        "name": "Max Power Consumption @ 200~240v (per chassis)",
+        "value": "1070 Watts (@25°C)"
+      },
+      {
+        "section": "DIMENSIONS / WEIGHT",
+        "name": "max weights per Chassis/node",
+        "value": "A300: 252.2 lbs (114.4 kg)"
+      }
+    ],
+    "summary": "规格书型号就是 PowerScale A300，4 节点共 60 块盘，每节点 96 GB，单机箱 120 TB 到 1.2 PB。",
+    "basis": "pdftotext -layout 解析同一份戴尔官网存档 H16072.24。概述与规格段标题都是 PowerScale A300，与库内型号一致。单盘容量分列（2 TB 到 20 TB 对应的 120 TB、240 TB 等）没有逐列抄成基型号的一个容量，容量取概述里对该型号写出的区间。A200 的 16 GB or 64 GB、10GbE 和 A3000 的 80 盘、1230 Watts 没有写入。重量行点名 A300: 252.2 lbs。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "高",
+    "searched_urls": [
+      "https://web.archive.org/web/20230328015611/https://www.delltechnologies.com/asset/en-us/products/storage/technical-support/h16072-ss-powerscale-archive-nodes.pdf",
+      "https://www.delltechnologies.com/asset/en-us/products/storage/technical-support/h16072-ss-powerscale-archive-nodes.pdf",
+      "https://www.gotomojo.com/wp-content/uploads/2022/09/powerscale-archive-family-spec-sheet.pdf",
+      "https://www.dell.com/en-uk/dt/storage/isilon/isilon-a200-archive-nas-storage.htm"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-03523",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "PowerScale",
+    "model": "PowerScale A3000",
+    "disposition": "待核",
+    "official_model": "PowerScale A3000",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://web.archive.org/web/20230328015611/https://www.delltechnologies.com/asset/en-us/products/storage/technical-support/h16072-ss-powerscale-archive-nodes.pdf",
+    "pdf_url": "https://web.archive.org/web/20230328015611/https://www.delltechnologies.com/asset/en-us/products/storage/technical-support/h16072-ss-powerscale-archive-nodes.pdf",
+    "fields": [
+      {
+        "section": "概述",
+        "name": "容量",
+        "value": "The A3000 stores up to 1.6 PB per chassis and scales to 100 PB in a single cluster."
+      },
+      {
+        "section": "概述",
+        "name": "数据缩减",
+        "value": "The A3000 includes inline compression and deduplication capabilities"
+      },
+      {
+        "section": "PowerScale A3000 Archive Specifications",
+        "name": "HDD drives (3.5\") per chassis",
+        "value": "80"
+      },
+      {
+        "section": "PowerScale A3000 Archive Specifications",
+        "name": "Self-encrypting drive (SED HDD) FIPS 140-2 compliant option",
+        "value": "Yes, except 20 TB drives"
+      },
+      {
+        "section": "PowerScale A3000 Archive Specifications",
+        "name": "Operating system",
+        "value": "OneFS 9.2.1 or later"
+      },
+      {
+        "section": "PowerScale A3000 Archive Specifications",
+        "name": "Number of nodes per chassis",
+        "value": "4"
+      },
+      {
+        "section": "PowerScale A3000 Archive Specifications",
+        "name": "ECC memory (per node)",
+        "value": "96 GB"
+      },
+      {
+        "section": "PowerScale A3000 Archive Specifications",
+        "name": "Cache (per node) solid state drives (800GB, 3.2TB, 7.68 TB)",
+        "value": "1 or 2; Capacity and number of SSDs determined by HDD size and count"
+      },
+      {
+        "section": "PowerScale A3000 Archive Specifications",
+        "name": "Front-end networking (per node)",
+        "value": "2 x 100 GbE (QSFP28) or 2 x 25GbE (SFP28)"
+      },
+      {
+        "section": "PowerScale A3000 Archive Specifications",
+        "name": "Max Power Consumption @ 200~240v (per chassis)",
+        "value": "1230 Watts (@25°C)"
+      },
+      {
+        "section": "PowerScale A3000 Archive Specifications",
+        "name": "Typical thermal rating",
+        "value": "4197 BTU/hr"
+      },
+      {
+        "section": "DIMENSIONS / WEIGHT",
+        "name": "max weights per Chassis/node",
+        "value": "A3000: 303 lbs. (137.4 kg)"
+      }
+    ],
+    "summary": "规格书型号就是 PowerScale A3000，每机箱 80 块盘、4 个节点，单机箱最高 1.6 PB，每节点 96 GB。",
+    "basis": "pdftotext -layout 解析同一份戴尔官网存档 H16072.24，段标题为 PowerScale A3000 Archive Specifications，与库内型号一致。12/16/20 TB 硬盘分列上的 960、1.28 PB、1.6 PB 没有单独写成某一个容量订货；容量取概述里对该型号写出的 up to 1.6 PB per chassis。A300 的 60 盘和 1070 Watts、A2000 的 16 GB or 64 GB 没有写入。重量行点名 A3000: 303 lbs。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "高",
+    "searched_urls": [
+      "https://web.archive.org/web/20230328015611/https://www.delltechnologies.com/asset/en-us/products/storage/technical-support/h16072-ss-powerscale-archive-nodes.pdf",
+      "https://www.delltechnologies.com/asset/en-us/products/storage/technical-support/h16072-ss-powerscale-archive-nodes.pdf",
+      "https://www.gotomojo.com/wp-content/uploads/2022/09/powerscale-archive-family-spec-sheet.pdf",
+      "https://www.dell.com/en-uk/dt/storage/isilon/isilon-a200-archive-nas-storage.htm"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-03524",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "XtremIO",
+    "model": "X2-R",
+    "disposition": "待核",
+    "official_model": "X2-R",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://web.archive.org/web/20220122031412/https://www.delltechnologies.com/asset/en-us/products/storage/technical-support/h16094-xtremio-x2-specification-sheet-ss.pdf",
+    "pdf_url": "https://web.archive.org/web/20220122031412/https://www.delltechnologies.com/asset/en-us/products/storage/technical-support/h16094-xtremio-x2-specification-sheet-ss.pdf",
+    "fields": [
+      {
+        "section": "2TB drives / X2-R",
+        "name": "Effective Capacity [TB] 1 Brick Cluster",
+        "value": "738"
+      },
+      {
+        "section": "2TB drives / X2-R",
+        "name": "Power Consumption (steady state) [VA] 1 Brick Cluster",
+        "value": "1400-1700"
+      },
+      {
+        "section": "2TB drives / X2-R",
+        "name": "Cooling Requirements [BTU/Hr] 1 Brick Cluster",
+        "value": "4,800-5,800"
+      },
+      {
+        "section": "2TB drives / X2-R",
+        "name": "CPU 1 Brick Cluster",
+        "value": "Haswell, dual socket (48 cores)"
+      },
+      {
+        "section": "2TB drives / X2-R",
+        "name": "RAM 1 Brick Cluster",
+        "value": "2TB"
+      },
+      {
+        "section": "4TB drives / X2-R",
+        "name": "Effective Capacity [TB] 1 Brick Cluster",
+        "value": "1220"
+      },
+      {
+        "section": "4TB drives / X2-R",
+        "name": "Power Consumption (steady state) [VA] 1 Brick Cluster",
+        "value": "1400-1700"
+      },
+      {
+        "section": "4TB drives / X2-R",
+        "name": "CPU 1 Brick Cluster",
+        "value": "Haswell, dual socket (48 cores)"
+      },
+      {
+        "section": "4TB drives / X2-R",
+        "name": "RAM 1 Brick Cluster",
+        "value": "2TB"
+      },
+      {
+        "section": "脚注",
+        "name": "4TB drives",
+        "value": "4TB drives are supported in X2-R SSD enclosures, up to 60 X 4TB SSDs per enclosure"
+      },
+      {
+        "section": "System Specifications",
+        "name": "Weight (excluding rack) 1 Brick Cluster",
+        "value": "95Kg/209lb"
+      },
+      {
+        "section": "X2 Brick Array Controller",
+        "name": "Power Consumption (typical, @25C) X2-R",
+        "value": "500VA"
+      }
+    ],
+    "summary": "XtremIO X2 规格书有 X2-R 自己的列。1 个 X-Brick、2TB 盘时有效容量 738 TB，4TB 盘时 1220 TB，控制器典型功耗 500VA。",
+    "basis": "pdftotext -layout 解析戴尔官网规格书存档（2022-01-22 抓取的 h16094-xtremio-x2-specification-sheet-ss.pdf），页脚 © 2020 Dell Inc. or its subsidiaries，Reference Number: H16094.5。开头写 Specifications below supported starting with version 6.3。现行该地址 curl 返回 403。2TB drives 表在 X2-R 下的 1 Brick Cluster 列是有效容量 738、功耗 1400-1700 VA、散热 4,800-5,800 BTU/Hr、Haswell dual socket (48 cores)、RAM 2TB。4TB drives 表头只有 X2-R，1 Brick Cluster 有效容量 1220。脚注 2 写 4TB drives are supported in X2-R SSD enclosures, up to 60 X 4TB SSDs per enclosure。脚注 4 写 These are X2-R values，1 Brick 不含机柜重量 95Kg/209lb。控制器行原文是 Power Consumption (typical, @25C) [X2-S/X2-R] 450VA / 500VA，只取 X2-R 的 500VA。X2-T 单砖 369 TB、1400-1550 VA 和 X2-S 各列没有写入。2/3/4 Brick 扩展列没有写入。有效容量脚注 7 写 Datasheet numbers are a representative example at 6:1。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "高",
+    "searched_urls": [
+      "https://web.archive.org/web/20220122031412/https://www.delltechnologies.com/asset/en-us/products/storage/technical-support/h16094-xtremio-x2-specification-sheet-ss.pdf",
+      "https://www.delltechnologies.com/asset/en-us/products/storage/technical-support/h16094-xtremio-x2-specification-sheet-ss.pdf",
+      "https://www.gotomojo.com/wp-content/uploads/2019/07/Dell-EMC-XtremIO-X2-Spec-Sheet.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-03525",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "XtremIO",
+    "model": "X2-T",
+    "disposition": "完全匹配",
+    "official_model": "X2-T",
+    "source_kind": "三方",
+    "source_name": "GotoMojo",
+    "page_url": "https://www.gotomojo.com/wp-content/uploads/2019/07/Dell-EMC-XtremIO-X2-Spec-Sheet.pdf",
+    "pdf_url": "https://www.gotomojo.com/wp-content/uploads/2019/07/Dell-EMC-XtremIO-X2-Spec-Sheet.pdf",
+    "fields": [
+      {
+        "section": "脚注",
+        "name": "SSD",
+        "value": "X2-T can support up to 36 SSDs"
+      },
+      {
+        "section": "2TB drives / X2-T",
+        "name": "Effective Capacity [TB] Single Brick",
+        "value": "369"
+      },
+      {
+        "section": "2TB drives / X2-T",
+        "name": "Power Consumption (steady state) [VA]",
+        "value": "1400-1550"
+      },
+      {
+        "section": "2TB drives / X2-T",
+        "name": "Cooling Requirements [BTU/Hr]",
+        "value": "4,800-5,300"
+      },
+      {
+        "section": "2TB drives / X2-T",
+        "name": "CPU",
+        "value": "Haswell, dual socket (48 cores)"
+      },
+      {
+        "section": "2TB drives / X2-T",
+        "name": "RAM",
+        "value": "1.28TB or 2TB"
+      }
+    ],
+    "summary": "同一份 XtremIO X2 规格书有 X2-T Single Brick 列，有效容量 369 TB，功耗 1400-1550 VA，最多 36 块 SSD。",
+    "basis": "pdftotext -layout 解析同一份 © 2019 Dell XtremIO X2 规格书。2TB drives 表第一列标题是 X2-T Single Brick：有效容量 369、功耗 1400-1550、散热 4,800-5,300、Haswell dual socket (48 cores)、RAM 1.28TB or 2TB。脚注 1 写 X2-T can support up to 36 SSDs。脚注 8 写 Depends on ship date，对应 RAM。4TB drives 表头是 X2-R，1220 TB 和最多 60 块 4TB SSD 没有写入。脚注 4 写重量是 X2-R values，95Kg 没有写入。多砖集群列没有写入。来源为 GotoMojo 转载，记三方。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.gotomojo.com/wp-content/uploads/2019/07/Dell-EMC-XtremIO-X2-Spec-Sheet.pdf",
+      "https://www.delltechnologies.com/asset/en-us/products/storage/technical-support/h16094-xtremio-x2-specification-sheet.pdf",
+      "https://cdn.blueally.com/sanstorageworks/datasheets/xtremio-x2-next-generation-all-flash-array-ds.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "X2-T",
+    "alias_written": "X2-T（1.92TB）",
+    "pdf_filename": "存储-戴尔_易安信/Dell-EMC-XtremIO-X2-Spec-Sheet.pdf",
+    "field_count": 6,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 44932,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-03532",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "昆腾/Quantum",
+    "series": "DXi-V",
+    "model": "DXi V1000",
+    "disposition": "完全匹配",
+    "official_model": "DXi V1000",
+    "source_kind": "官网",
+    "source_name": "Quantum",
+    "page_url": "https://qsupport.quantum.com/kb/flare/Content/dxi/V-Series_Downloads/QSGs/6-67611-05_RevA_DXiV-Series_2.3.2.2_Quick_Start_Guide.pdf",
+    "pdf_url": "https://qsupport.quantum.com/kb/flare/Content/dxi/V-Series_Downloads/QSGs/6-67611-05_RevA_DXiV-Series_2.3.2.2_Quick_Start_Guide.pdf",
+    "fields": [
+      {
+        "section": "型号对照",
+        "name": "Available Capacity",
+        "value": "1 – 2 TB"
+      },
+      {
+        "section": "型号对照",
+        "name": "Evaluation Capacity",
+        "value": "256 GB for 30 days"
+      },
+      {
+        "section": "型号对照",
+        "name": "Replication",
+        "value": "1:1 source-to-target"
+      },
+      {
+        "section": "型号对照",
+        "name": "Performance",
+        "value": "1 TB/hour"
+      },
+      {
+        "section": "型号对照",
+        "name": "System Resources",
+        "value": "4 GB RAM/2 CPUs"
+      },
+      {
+        "section": "Licenses",
+        "name": "Enterprise Edition",
+        "value": "An Enterprise Edition license has 1 TB of storage capacity. You can expand the license to 2 TB of storage capacity."
+      },
+      {
+        "section": "Licenses",
+        "name": "Standard Edition",
+        "value": "The Standard Edition license of the DXi V1000 has 1 TB of storage."
+      },
+      {
+        "section": "Pre-Installation Checklist",
+        "name": "Host Server",
+        "value": "Server system with at least an i7 quad-core Intel processor. DXi V1000: 2 virtual CPU cores required. Note: AMD processors are not supported."
+      },
+      {
+        "section": "Pre-Installation Checklist",
+        "name": "Virtual Server",
+        "value": "DXi V1000: One or more ESX4, ESXi4, or ESXi5.x servers that are part of a vSphere vCenter cluster or on a VMware Workstation 9."
+      },
+      {
+        "section": "Pre-Installation Checklist",
+        "name": "Ethernet",
+        "value": "A 1 GbE or 10 GbE Ethernet port for data movement on the DXi host server."
+      },
+      {
+        "section": "DXi V-Series Deployments",
+        "name": "Deployment",
+        "value": "For DXi V1000 appliances, Quantum also supports deployment from VMware Workstation and Fusion."
+      },
+      {
+        "section": "Licenses",
+        "name": "Disk space",
+        "value": "Keep in mind that DXi V1000 will eventually require 2 TB of disk space."
+      }
+    ],
+    "summary": "Quantum 支持站快速指南把 DXi V1000 列为虚拟备份设备，可用容量 1–2 TB，性能 1 TB/hour，资源为 4 GB RAM/2 CPUs。",
+    "basis": "pdftotext -layout 解析 Quantum 官方文档 6-67611-05 Rev A（November 2015），正文型号列标题为 DXi V1000。Available Capacity、Evaluation Capacity、Replication、Performance、System Resources 只取该列，未取 DXi V2000、DXi V4000 列。许可证段点名 DXi V1000 的 Enterprise Edition 与 Standard Edition。安装检查表里 Host Server 的 i7 与 AMD 说明写在 DXi V1000 的 2 virtual CPU cores 同一条下；千兆/万兆网口一句没有按型号拆开，同页适用于本机。VMware Workstation 与 Fusion 一句点名 DXi V1000。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://qsupport.quantum.com/kb/flare/Content/dxi/V-Series_Downloads/QSGs/6-67611-05_RevA_DXiV-Series_2.3.2.2_Quick_Start_Guide.pdf",
+      "https://qsupport.quantum.com/freedownloads/dxiv1000/2.2.1/6-67611-03_Quick%20Start%20Guide_DXi%20V-Series_RevA.pdf",
+      "https://qsupport.quantum.com/freedownloads/dxiv1000/2.2.1/6-67612-03_Users%20Guide_2.2.1_DXi%20V-Series_RevA.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "DXi V1000",
+    "alias_written": "DXi V1000-1TB",
+    "pdf_filename": "存储-昆腾/6-67611-05_RevA_DXiV-Series_2.3.2.2_Quick_Start_Guide.pdf",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 44933,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-03526",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "火蓝存储/hoodblue",
+    "series": "TS",
+    "model": "TS5012",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "火蓝官网产品名是带后缀的订货型号，没有不带后缀的 TS5012。",
+    "basis": "hoodblue.com 高性能存储列表的产品名是 TS5012-RP，标题为 TS5012-RP_网络存储器1代，简介写火蓝12盘位网络存储器、英特尔至强8核处理器、2*RJ-45 1GbE，2*SFP+ 10GbE。同站还有 TS5012-CN、TS5012-DFS、TS5012-2DFS，没有不带后缀的 TS5012。-RP 与 -CN 是不同处理器的订货型号，页面没有说明它们是 TS5012 的电源选配写法，不改名，简介里的处理器和网口没有写入。中关村在线没有标题为火蓝存储TS5012的参数页。能对上的是 TS5012-192TB 和 TS5012-RP-48TB，对比页有一列写成火蓝存储TS5012，其十二盘位、216TB 和 670*444*87.6mm 与这两条容量订货相同，不能确认是不带后缀的 TS5012，没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.hoodblue.com/product_lists_7535.html",
+      "https://www.hoodblue.com/product_view_578.html",
+      "https://www.hoodblue.com/product_view_576.html",
+      "https://www.hoodblue.com/product_view_631.html",
+      "https://www.hoodblue.com/product_view_633.html",
+      "https://www.hoodblue.com/product_view_740.html",
+      "https://www.hoodblue.com/product_lists_7512.html",
+      "https://detail.zol.com.cn/1393/1392502/param.shtml",
+      "https://detail.zol.com.cn/1394/1393045/param.shtml",
+      "https://detail.zol.com.cn/pk/1366693_1389780.shtml"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-03527",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "火蓝存储/hoodblue",
+    "series": "TS",
+    "model": "TS5024",
+    "disposition": "待核",
+    "official_model": "火蓝存储TS5024",
+    "source_kind": "三方",
+    "source_name": "中关村在线",
+    "page_url": "https://detail.zol.com.cn/1392/1391581/param.shtml",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "主要性能",
+        "name": "接口",
+        "value": "USB接口，2xRJ-45 1GbE，2xSFP+10GbE， VGA接口"
+      },
+      {
+        "section": "主要性能",
+        "name": "硬盘盘位",
+        "value": "24盘位"
+      },
+      {
+        "section": "主要性能",
+        "name": "硬盘类型",
+        "value": "3.5寸(或2.5寸)SATA，SAS，SSD"
+      },
+      {
+        "section": "主要性能",
+        "name": "热插拔",
+        "value": "支持"
+      },
+      {
+        "section": "主要性能",
+        "name": "最大存储容量",
+        "value": "432TB，单盘最大支持18TB"
+      },
+      {
+        "section": "主要性能",
+        "name": "RAID",
+        "value": "支持阵列模式 RAID 0，1，5，6，10，50，60"
+      },
+      {
+        "section": "主要性能",
+        "name": "处理器",
+        "value": "Intel Xeon Sliver 4208 8核16线程"
+      },
+      {
+        "section": "主要性能",
+        "name": "产品内存",
+        "value": "32GB DDR4 ECC RDIMM，内存可扩充128GB（32GB*4）"
+      },
+      {
+        "section": "其它性能",
+        "name": "外形设计",
+        "value": "机架式4U"
+      },
+      {
+        "section": "其它性能",
+        "name": "产品尺寸",
+        "value": "695*433*176.5mm"
+      },
+      {
+        "section": "其它性能",
+        "name": "产品重量",
+        "value": "19kg"
+      },
+      {
+        "section": "其它性能",
+        "name": "产品电源",
+        "value": "单电/1+1冗电 读取功耗：202W，待机功耗：79W"
+      }
+    ],
+    "summary": "中关村在线参数页把型号写成火蓝存储TS5024，24盘位，最大432TB，机架式4U。",
+    "basis": "火蓝官网高性能存储列表和产品页的型号是 TS5024-RP、TS5024-CN、TS5024-2DFS、TS5024-5FC，没有不带后缀的 TS5024，那些后缀页的处理器和网口没有写入。中关村在线参数页标题是火蓝存储TS5024参数，正文产品名是火蓝存储TS5024，与库内 TS5024 只多了厂商名。同页「同系列产品」把火蓝存储TS5024 与火蓝存储TS5024-RP-96TB、TS5024-RP-144TB 分成不同商品，只取 TS5024 这一条的参数表。处理器原文是 Intel Xeon Sliver 4208，按页面原文保留。TS5024-RP 容量订货的硬盘容量没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.hoodblue.com/product_lists_7535.html",
+      "https://www.hoodblue.com/product_view_576.html",
+      "https://www.hoodblue.com/product_lists_7512.html",
+      "https://www.hoodblue.com/product_view_738.html",
+      "https://detail.zol.com.cn/1392/1391581/param.shtml"
+    ],
+    "alias": "HOODBLUE TS5024",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-03528",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "火蓝存储/hoodblue",
+    "series": "TS",
+    "model": "TS5036",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "火蓝官网产品名是带后缀的订货型号，没有不带后缀的 TS5036。",
+    "basis": "高性能存储列表产品名是 TS5036-RP，简介为火蓝36盘位网络存储器、英特尔至强8核处理器、2*RJ-45 1GbE，2*SFP+ 10GbE。同站另有 TS5036-CN、TS5036-2DFS，没有不带后缀的 TS5036。不把带后缀型号的参数写入。中关村在线检索没有火蓝存储TS5036参数页。邻近页是火蓝存储TS6036-504TB，型号数字不同，其三十六盘位和 Xeon 4214 没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.hoodblue.com/product_lists_7535.html",
+      "https://www.hoodblue.com/product_view_578.html",
+      "https://www.hoodblue.com/product_view_576.html",
+      "https://www.hoodblue.com/product_view_631.html",
+      "https://www.hoodblue.com/product_view_633.html",
+      "https://www.hoodblue.com/product_view_740.html",
+      "https://www.hoodblue.com/product_lists_7512.html",
+      "https://detail.zol.com.cn/1393/1392513/param.shtml"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-03529",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "火蓝存储/hoodblue",
+    "series": "TS",
+    "model": "TS5048",
+    "disposition": "待核",
+    "official_model": "火蓝存储TS5048",
+    "source_kind": "三方",
+    "source_name": "中关村在线",
+    "page_url": "https://detail.zol.com.cn/1392/1391710/param.shtml",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "主要性能",
+        "name": "接口",
+        "value": "USB接口，2xRJ-45 1GbE，2xSFP+10GbE， VGA接口"
+      },
+      {
+        "section": "主要性能",
+        "name": "硬盘盘位",
+        "value": "四十八盘位"
+      },
+      {
+        "section": "主要性能",
+        "name": "硬盘类型",
+        "value": "3.5寸(或2.5寸)SATA，SAS，SSD"
+      },
+      {
+        "section": "主要性能",
+        "name": "最大存储容量",
+        "value": "864TB，单盘最大支持18TB"
+      },
+      {
+        "section": "主要性能",
+        "name": "RAID",
+        "value": "支持阵列模式 RAID 0，1，5，6，10，50，60"
+      },
+      {
+        "section": "主要性能",
+        "name": "网络传输协议",
+        "value": "千兆、万兆网络接口"
+      },
+      {
+        "section": "主要性能",
+        "name": "处理器",
+        "value": "Intel Xeon Sliver 4208 8核16线程"
+      },
+      {
+        "section": "主要性能",
+        "name": "产品内存",
+        "value": "32GB DDR4 ECC RDIMM，内存可扩充128GB（32GB*4）"
+      },
+      {
+        "section": "其它性能",
+        "name": "外形设计",
+        "value": "机架式8U"
+      },
+      {
+        "section": "其它性能",
+        "name": "产品尺寸",
+        "value": "1390*866*353mm"
+      },
+      {
+        "section": "其它性能",
+        "name": "产品重量",
+        "value": "23.5kg"
+      },
+      {
+        "section": "其它性能",
+        "name": "产品电源",
+        "value": "单电/1+1冗电 读取功耗：308W，待机功耗：155W"
+      }
+    ],
+    "summary": "中关村在线参数页把型号写成火蓝存储TS5048，四十八盘位，最大864TB，机架式8U。",
+    "basis": "火蓝官网高性能存储列表没有 TS5048，龙芯列表的产品名是 TS5048-CN，英文产品列表另有 TS5048-RP。-CN 与 -RP 是不同订货型号，页面没有说明它们等于不带后缀的 TS5048，那些页的参数没有写入。中关村在线参数页标题是火蓝存储TS5048参数，正文产品名是火蓝存储TS5048，与库内 TS5048 只多了厂商名。同页列出的火蓝存储TS5048-RP-288TB 是另一条容量订货，没有写入。处理器原文是 Intel Xeon Sliver 4208。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.hoodblue.com/product_lists_7535.html",
+      "https://www.hoodblue.com/product_lists_7512.html",
+      "https://www.hoodblue.com/product_view_740.html",
+      "http://www.hoodblue.com/product_lists_5370_p4.html",
+      "https://detail.zol.com.cn/1392/1391710/param.shtml"
+    ],
+    "alias": "HOODBLUE TS5048",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-03530",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "火蓝存储/hoodblue",
+    "series": "TS",
+    "model": "TS5060",
+    "disposition": "待核",
+    "official_model": "火蓝存储TS5060",
+    "source_kind": "三方",
+    "source_name": "中关村在线",
+    "page_url": "https://detail.zol.com.cn/1392/1391713/param.shtml",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "主要性能",
+        "name": "接口",
+        "value": "USB接口，2xRJ-45 1GbE，2xSFP+10GbE， VGA接口"
+      },
+      {
+        "section": "主要性能",
+        "name": "硬盘盘位",
+        "value": "六十盘位"
+      },
+      {
+        "section": "主要性能",
+        "name": "硬盘类型",
+        "value": "3.5寸(或2.5寸)SATA，SAS，SSD"
+      },
+      {
+        "section": "主要性能",
+        "name": "热插拔",
+        "value": "支持"
+      },
+      {
+        "section": "主要性能",
+        "name": "最大存储容量",
+        "value": "1080TB，单盘最大支持18TB"
+      },
+      {
+        "section": "主要性能",
+        "name": "RAID",
+        "value": "支持阵列模式 RAID 0，1，5，6，10，50，60"
+      },
+      {
+        "section": "主要性能",
+        "name": "处理器",
+        "value": "Intel Xeon Sliver 4208 8核16线程"
+      },
+      {
+        "section": "主要性能",
+        "name": "产品内存",
+        "value": "32GB DDR4 ECC RDIMM，内存可扩充128GB（32GB*4）"
+      },
+      {
+        "section": "其它性能",
+        "name": "外形设计",
+        "value": "机架式4U"
+      },
+      {
+        "section": "其它性能",
+        "name": "产品尺寸",
+        "value": "864*480*175mm"
+      },
+      {
+        "section": "其它性能",
+        "name": "产品重量",
+        "value": "26.5kg"
+      },
+      {
+        "section": "其它性能",
+        "name": "产品电源",
+        "value": "单电/1+1冗电 读取功耗：328W，待机功耗：165W"
+      }
+    ],
+    "summary": "中关村在线参数页把型号写成火蓝存储TS5060，六十盘位，最大1080TB，机架式4U。",
+    "basis": "火蓝官网高性能存储列表的产品名是 TS5060-RP，简介写 2*英特尔至强8核处理器。同站另有 TS5060-CN。没有不带后缀的 TS5060，双路至强和龙芯页的参数没有写入。中关村在线参数页标题是火蓝存储TS5060参数，正文产品名是火蓝存储TS5060，与库内 TS5060 只多了厂商名。同页「同系列产品」把火蓝存储TS5060 与火蓝存储TS5060-RP-600TB、TS5060-RP-240TB 分成不同商品，只取 TS5060 这一条。处理器原文是 Intel Xeon Sliver 4208 8核16线程，不是官网 TS5060-RP 简介里的双路至强。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.hoodblue.com/product_lists_7535.html",
+      "https://www.hoodblue.com/product_view_633.html",
+      "https://www.hoodblue.com/product_lists_7512.html",
+      "https://www.hoodblue.com/product_view_741.html",
+      "https://detail.zol.com.cn/1392/1391713/param.shtml"
+    ],
+    "alias": "HOODBLUE TS5060",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-03533",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "艾美加/Aimeijia",
+    "series": "StorCenter",
+    "model": "StorCenter px4-300d",
+    "disposition": "完全匹配",
+    "official_model": "StorCenter px4-300d",
+    "source_kind": "三方",
+    "source_name": "Sears",
+    "page_url": "https://i.sears.com/s/d/pdf/mp-tc/null/prod_ec_758903601",
+    "pdf_url": "https://i.sears.com/s/d/pdf/mp-tc/null/prod_ec_758903601",
+    "fields": [
+      {
+        "section": "Features",
+        "name": "Capacity",
+        "value": "0 – 12TB. 4 x SATA HDD bays."
+      },
+      {
+        "section": "Specifications",
+        "name": "Form factor",
+        "value": "Desktop form factor"
+      },
+      {
+        "section": "Specifications",
+        "name": "Processor",
+        "value": "Intel Atom Dual Core CPU at 1.8GHz with 2GB RAM"
+      },
+      {
+        "section": "Specifications",
+        "name": "Drives",
+        "value": "4 x 3.5” Hot swap SATA-II Server Class hard disk drives"
+      },
+      {
+        "section": "Specifications",
+        "name": "RAID Levels",
+        "value": "RAID 0, 1, 10, 5, and 5+hot spare"
+      },
+      {
+        "section": "Features",
+        "name": "Network File Protocols Supported",
+        "value": "CIFS/SMB/Rally (Microsoft), NFS (Linux/UNIX), AFP/Bonjour (Apple), FTP, SFTP, TFTP, HTTP, HTTPS, WebDAV, Windows DFS, SNMP."
+      },
+      {
+        "section": "Specifications",
+        "name": "Ethernet",
+        "value": "2 x RJ45 10/100/1000Mbps (GbE) Ethernet ports"
+      },
+      {
+        "section": "Specifications",
+        "name": "USB",
+        "value": "1 x USB 3.0 and 2 x USB 2.0 ports (to connect external HDD, printers, UPS, Bluetooth dongle)"
+      },
+      {
+        "section": "Specifications",
+        "name": "iSCSI LUNs",
+        "value": "up to 256 LUNs"
+      },
+      {
+        "section": "Specifications",
+        "name": "AC Voltage",
+        "value": "100-240 VAC"
+      },
+      {
+        "section": "Weight and Dimensions",
+        "name": "Unit",
+        "value": "257mm x 176mm x 222mm"
+      },
+      {
+        "section": "Weight and Dimensions",
+        "name": "Weight",
+        "value": "8.71 lbs (3.95 kg) with no HDDs"
+      }
+    ],
+    "summary": "Iomega 产品发布说明的型号是 StorCenter px4-300d，桌面型，4 个 SATA 盘位，容量范围 0–12TB，Atom 双核、2GB 内存。",
+    "basis": "pdftotext -layout 解析 Sears 上的 Iomega Product Release Information，标题为 Iomega StorCenter px4-300d Network Storage, Server Class Series。Features 写 Capacity: 0 – 12TB. 4 x SATA HDD bays，这是该型号自己的容量范围和盘位数，含 diskless。Specifications 写 Desktop form factor、Intel Atom Dual Core CPU at 1.8GHz with 2GB RAM、4 x 3.5” Hot swap SATA-II、RAID 0, 1, 10, 5, and 5+hot spare、2 x RJ45、1 x USB 3.0 and 2 x USB 2.0、iSCSI LUNs up to 256、AC Voltage 100-240 VAC。外形 257mm x 176mm x 222mm，只取 with no HDDs 的 8.71 lbs。Ordering Information 里 2TB/4TB/8TB/12TB 各行的 2 x 1TB、4 x 3TB 以及 2 盘、4 盘重量没有写入。MicroAge 转载的 px 系列表（pxDS-0711-01）产品行也是 StorCenter px4-300d。库内型号与该行一致。文档由经销商页面转载，记三方。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://i.sears.com/s/d/pdf/mp-tc/null/prod_ec_758903601",
+      "https://microage.com/wp-content/uploads/2016/02/Iomega-StorCenter-px-Series-data-sheet.pdf",
+      "https://download.lenovo.com/lenovoemc/na/en/app/answers/detail/a_id/26380.html"
+    ],
+    "alias": "StorCenter px4-300d Network Storage",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "StorCenter px4-300d",
+    "alias_written": "StorCenter px4-300d(12TB)",
+    "pdf_filename": "存储-艾美加/prod_ec_758903601.pdf",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 44934,
+    "miss_reason": ""
+  }
+]

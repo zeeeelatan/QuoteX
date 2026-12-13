@@ -1,0 +1,130 @@
+[
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "standard_id": "STO-03531",
+    "manufacturer": "Pure Storage/Pure storage",
+    "series": "FA",
+    "model": "FA-X20R2-ETH"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "standard_id": "STO-03518",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "Storage FlashSystem",
+    "model": "FlashSystem 5015"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "standard_id": "STO-03519",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "Storage FlashSystem",
+    "model": "FlashSystem 5200"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "standard_id": "STO-03520",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "PowerScale",
+    "model": "PowerScale A200"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "standard_id": "STO-03521",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "PowerScale",
+    "model": "PowerScale A2000"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "standard_id": "STO-03522",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "PowerScale",
+    "model": "PowerScale A300"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "standard_id": "STO-03523",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "PowerScale",
+    "model": "PowerScale A3000"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "standard_id": "STO-03524",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "XtremIO",
+    "model": "X2-R"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "standard_id": "STO-03525",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "XtremIO",
+    "model": "X2-T"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "standard_id": "STO-03532",
+    "manufacturer": "昆腾/Quantum",
+    "series": "DXi-V",
+    "model": "DXi V1000"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "standard_id": "STO-03526",
+    "manufacturer": "火蓝存储/hoodblue",
+    "series": "TS",
+    "model": "TS5012"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "standard_id": "STO-03527",
+    "manufacturer": "火蓝存储/hoodblue",
+    "series": "TS",
+    "model": "TS5024"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "standard_id": "STO-03528",
+    "manufacturer": "火蓝存储/hoodblue",
+    "series": "TS",
+    "model": "TS5036"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "standard_id": "STO-03529",
+    "manufacturer": "火蓝存储/hoodblue",
+    "series": "TS",
+    "model": "TS5048"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "standard_id": "STO-03530",
+    "manufacturer": "火蓝存储/hoodblue",
+    "series": "TS",
+    "model": "TS5060"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "standard_id": "STO-03533",
+    "manufacturer": "艾美加/Aimeijia",
+    "series": "StorCenter",
+    "model": "StorCenter px4-300d"
+  }
+]

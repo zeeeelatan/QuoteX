@@ -8,7 +8,8 @@
     "存储": 1101
   },
   "done": [
-    "主机"
+    "主机",
+    "存储"
   ],
   "server": {
     "processed": 178,
@@ -22,7 +23,7 @@
     "delete": 0,
     "commit": "a20624b"
   },
-  "next": "存储",
+  "next": "软件",
   "storage_applied_batches": [
     1,
     2,
@@ -68,11 +69,26 @@
     42,
     43,
     44,
-    45
+    45,
+    46
   ],
   "storage_apply": {
     "batch": 1,
     "written": 3,
     "note": "skip archived; verify may demote to 待核"
+  },
+  "storage": {
+    "processed": 1113,
+    "exact": 152,
+    "rename": 35,
+    "series": 25,
+    "hits": 212,
+    "third": 66,
+    "not_found": 358,
+    "pending": 534,
+    "delete": 9,
+    "archived": 9,
+    "written": 212,
+    "db_batch_count": 212
   }
 }
