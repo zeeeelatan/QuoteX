@@ -1,0 +1,1459 @@
+[
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "standard_id": "STO-01118",
+    "series": "System Storage",
+    "model": "Converged Switch",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://www.ibm.com/support/pages/space/product-lifecycle/ibm_product_lifecycle_list.csv",
+    "summary": "“Converged Switch”在 IBM 生命周期清单里对应不止一款交换机，裸名称对不上单一型号。",
+    "basis": "IBM 产品生命周期清单同时有 IBM Storage Networking (3758-B32)、IBM Storage Networking (3758-L32)，以及 IBM Storage Networking Converged Switch VDX6730-32 (3759-C32)、VDX6730-76 (3759-C76)。Redbook SG24-7935 把 3758-B32/L32 写成 IBM Converged Switch B32。库内只有 Converged Switch，不能判定是 B32、L32 还是 VDX6730。未把 B32 的 24 个 10GbE 端口或 VDX 的端口数抄进来。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.ibm.com/support/pages/space/product-lifecycle/ibm_product_lifecycle_list.csv",
+      "https://www.redbooks.ibm.com/abstracts/sg247935.html",
+      "https://www.redbooks.ibm.com/redbooks/pdfs/sg247935.pdf"
+    ],
+    "pdf_url": "",
+    "alias": "",
+    "delete_proof": "",
+    "fields": []
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "standard_id": "STO-01120",
+    "series": "System Storage",
+    "model": "DS2200",
+    "disposition": "仍未找到",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://public.dhe.ibm.com/systems/support/system_x_pdf/00y8827.pdf",
+    "pdf_url": "https://public.dhe.ibm.com/systems/support/system_x_pdf/00y8827.pdf",
+    "summary": "IBM DS 系列公开型号清单和生命周期表里没有 DS2200，也没有找到该型号的规格页。",
+    "basis": "《DS and DCS Series Hard Disk Drive and Storage Enclosure Installation and Migration Guide》列出的 DS 型号是 DS3200、DS3300、DS3400、DS3512、DS3524、DS4100、DS4300、DS4400、DS4500、DS4700、DS4800、DS3950、DS5020、DS5100、DS5300，没有 DS2200。DS5000 Hardware Guide 与 IBM 产品生命周期清单检索也没有 DS2200。同名机型出现在联想 Storage S2200 / ThinkSystem DS2200，不是 IBM 公告型号，未把联想规格抄过来。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://public.dhe.ibm.com/systems/support/system_x_pdf/00y8827.pdf",
+      "https://www.redbooks.ibm.com/redbooks/pdfs/sg248023.pdf",
+      "https://www.ibm.com/support/pages/space/product-lifecycle/ibm_product_lifecycle_list.csv"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "fields": [],
+    "official_model": ""
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "standard_id": "STO-01121",
+    "series": "System Storage",
+    "model": "DS300",
+    "disposition": "完全匹配",
+    "official_model": "IBM TotalStorage DS300",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://www.redbooks.ibm.com/abstracts/sg247121.html",
+    "pdf_url": "https://www.redbooks.ibm.com/redbooks/pdfs/sg247121.pdf",
+    "fields": [
+      {
+        "section": "型号",
+        "name": "Machine/Models",
+        "value": "1701-1RL, 1701-1RS, 1701-2RD"
+      },
+      {
+        "section": "端口",
+        "name": "Host connectivity",
+        "value": "1-2 1GB iSCSI per controller"
+      },
+      {
+        "section": "控制器",
+        "name": "Controller",
+        "value": "Single or dual active 1 GB iSCSI RAID Controllers"
+      },
+      {
+        "section": "RAID",
+        "name": "RAID support",
+        "value": "0, 1, 5, 10, 50"
+      },
+      {
+        "section": "容量",
+        "name": "Capacity (max based on 300 GB Ultra320 HDDs)",
+        "value": "min 36 GB, max 4.2 TB; 14 HDD max"
+      },
+      {
+        "section": "硬盘",
+        "name": "Drive interface",
+        "value": "Ultra320 SCSI"
+      },
+      {
+        "section": "容量",
+        "name": "Logical drives",
+        "value": "512 max per subsystem"
+      },
+      {
+        "section": "接口",
+        "name": "SCSI buses",
+        "value": "2 internal"
+      },
+      {
+        "section": "尺寸",
+        "name": "Height",
+        "value": "128 mm (5.0 in)"
+      },
+      {
+        "section": "尺寸",
+        "name": "Depth",
+        "value": "584 mm (23.0 in.)"
+      },
+      {
+        "section": "尺寸",
+        "name": "Width",
+        "value": "442 mm (17.4 in)"
+      },
+      {
+        "section": "电源",
+        "name": "Heat output",
+        "value": "558 watts (1903.96 Btu/hr)"
+      }
+    ],
+    "summary": "IBM TotalStorage DS300 就是机器类型 1701，主机口是 iSCSI。",
+    "basis": "Redbook SG24-7121 表 3-1 的 DS300 列写 Machine/Models 1701-1RL、1701-1RS、1701-2RD，Host connectivity 为 1-2 1GB iSCSI per controller，容量 min 36 GB、max 4.2 TB、14 HDD max，RAID 0/1/5/10/50，Ultra320 SCSI。Hardware Maintenance Manual 25K8190 的 Table 1 标题是 DS300 storage subsystems operating specifications，高度 128 mm、深 584 mm、宽 442 mm、散热 558 watts。未抄同一张表里 DS400 列的 Fibre Channel 和 12 TB。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.redbooks.ibm.com/redbooks/pdfs/sg247121.pdf",
+      "https://public.dhe.ibm.com/systems/support/system_x_pdf/25k8190.pdf",
+      "https://public.dhe.ibm.com/systems/support/system_x_pdf/31r1649.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "standard_id": "STO-01130",
+    "series": "System Storage",
+    "model": "DS400",
+    "disposition": "完全匹配",
+    "official_model": "IBM TotalStorage DS400",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://www.redbooks.ibm.com/abstracts/sg247121.html",
+    "pdf_url": "https://www.redbooks.ibm.com/redbooks/pdfs/sg247121.pdf",
+    "fields": [
+      {
+        "section": "型号",
+        "name": "Machine/Models",
+        "value": "1700-1RS, 1700-2RD"
+      },
+      {
+        "section": "端口",
+        "name": "Host connectivity",
+        "value": "Two 2GB Fibre Channel per controller"
+      },
+      {
+        "section": "控制器",
+        "name": "Controller",
+        "value": "Single or dual active 2 GB FC RAID Controllers"
+      },
+      {
+        "section": "RAID",
+        "name": "RAID support",
+        "value": "0, 1, 5, 10, 50"
+      },
+      {
+        "section": "容量",
+        "name": "Capacity (max based on 300 GB Ultra320 HDDs)",
+        "value": "min 36 GB, max 12 TB with 2 EXP400 Expansion Units; 40 HDD max"
+      },
+      {
+        "section": "硬盘",
+        "name": "Drive interface",
+        "value": "Ultra320 SCSI"
+      },
+      {
+        "section": "RAID",
+        "name": "RAID 0, 1, or 5",
+        "value": "16 drives max per array"
+      },
+      {
+        "section": "RAID",
+        "name": "RAID 10 or 50",
+        "value": "40 drives max per array"
+      },
+      {
+        "section": "接口",
+        "name": "SCSI buses",
+        "value": "2 internal, 2 external"
+      },
+      {
+        "section": "尺寸",
+        "name": "Height",
+        "value": "128 mm (5.0 in)"
+      },
+      {
+        "section": "尺寸",
+        "name": "Depth",
+        "value": "584 mm (23.0 in.)"
+      },
+      {
+        "section": "尺寸",
+        "name": "Width",
+        "value": "442 mm (17.4 in)"
+      }
+    ],
+    "summary": "IBM TotalStorage DS400 是机器类型 1700，主机口是 2Gb Fibre Channel。",
+    "basis": "Redbook SG24-7121 表 3-1 的 DS400 列写 Machine/Models 1700-1RS、1700-2RD，Host connectivity 为 Two 2GB Fibre Channel per controller，容量 min 36 GB、max 12 TB with 2 EXP400 Expansion Units、40 HDD max。HMM 25K8190 写明 model 1700-1RS 带一个 Fibre Channel RAID controller，1700-2RD 带两个；Table 5 标题是 DS400 storage subsystems operating specifications，高度 128 mm、深 584 mm、宽 442 mm。未使用 DS300 列的 iSCSI 和 4.2 TB。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.redbooks.ibm.com/redbooks/pdfs/sg247121.pdf",
+      "https://public.dhe.ibm.com/systems/support/system_x_pdf/25k8190.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "standard_id": "STO-01153",
+    "series": "System Storage",
+    "model": "DS5520",
+    "disposition": "仍未找到",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://www.redbooks.ibm.com/redbooks/pdfs/sg248023.pdf",
+    "pdf_url": "https://www.redbooks.ibm.com/redbooks/pdfs/sg248023.pdf",
+    "summary": "IBM DS5000 系列写明的型号是 DS5020、DS5100、DS5300，没有 DS5520 的规格页。",
+    "basis": "DS5000 Series Hardware Guide 写 “These products are named DS5020, DS5100, and DS5300”。硬盘迁移指南把 DS5000 列为 DS3950、DS5020、DS5100、DS5300。生命周期清单和产品指南检索没有 DS5520。DS5020 的数字与 DS5520 不同，没有改名，也没有把 DS5020 的端口和盘位数抄过来。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.redbooks.ibm.com/redbooks/pdfs/sg248023.pdf",
+      "https://public.dhe.ibm.com/systems/support/system_x_pdf/00y8827.pdf",
+      "https://www.ibm.com/support/pages/space/product-lifecycle/ibm_product_lifecycle_list.csv"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "fields": [],
+    "official_model": ""
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "standard_id": "STO-01154",
+    "series": "System Storage",
+    "model": "DS6000 EXP",
+    "disposition": "系列级参数",
+    "official_model": "DS6000 expansion enclosure (1750-EX1 / 1750-EX2)",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://www.redbooks.ibm.com/abstracts/sg246781.html",
+    "pdf_url": "https://www.redbooks.ibm.com/redbooks/pdfs/sg246781.pdf",
+    "fields": [
+      {
+        "section": "型号",
+        "name": "1750-EX1",
+        "value": "Expansion unit (old model)"
+      },
+      {
+        "section": "型号",
+        "name": "1750-EX2",
+        "value": "Expansion unit (new model)"
+      },
+      {
+        "section": "控制器",
+        "name": "Expansion controller cards",
+        "value": "Two expansion controller cards; each card has two 2 Gbps inbound ports, two 2 Gbps outbound ports, and one Fibre Channel switch"
+      },
+      {
+        "section": "硬盘",
+        "name": "Disk enclosure",
+        "value": "holds up to 16 Fibre Channel DDMs"
+      },
+      {
+        "section": "电源",
+        "name": "Power supplies",
+        "value": "Two AC/DC power supplies with imbedded enclosure cooling units"
+      },
+      {
+        "section": "接口",
+        "name": "Attachment",
+        "value": "Support for attachment to DS6800 Model 1750-5xx"
+      },
+      {
+        "section": "尺寸",
+        "name": "Form factor",
+        "value": "3U Electrical Industries Association (EIA) self-contained unit, mounted in a standard 19 inch rack"
+      }
+    ],
+    "summary": "DS6000 EXP 不是单一订货号，对应扩展柜 1750-EX1 和 1750-EX2。",
+    "basis": "Redbook SG24-6781 表 1-1 把 DS6800 1750-EX1 写成 Expansion unit (old model)，1750-EX2 写成 Expansion unit (new model)，并说明新型号与 1750-EX1 功能相同。小节 “DS6800 expansion unit 1750-EXx overview” 写每个扩展柜有两块扩展控制卡、每卡两个 2 Gbps 入端口和两个 2 Gbps 出端口、一个 Fibre Channel switch、最多 16 个 Fibre Channel DDM、两套 AC/DC 电源，高度 3U，可装 19 英寸机柜。库内名称 DS6000 EXP 没有区分 EX1 与 EX2，按扩展柜系列记录。未把控制柜 1750-511/522 的主机端口和 PowerPC 处理器抄进来。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.redbooks.ibm.com/redbooks/pdfs/sg246781.pdf",
+      "https://www.ibm.com/support/pages/node/7092481"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "standard_id": "STO-01155",
+    "series": "System Storage",
+    "model": "DS6610",
+    "disposition": "仍未找到",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://www.redbooks.ibm.com/redbooks/pdfs/sg246781.pdf",
+    "pdf_url": "https://www.redbooks.ibm.com/redbooks/pdfs/sg246781.pdf",
+    "summary": "DS6000 系列公开的磁盘系统型号是 DS6800，没有 DS6610。",
+    "basis": "Redbook SG24-6781 写 DS6000 series consists of the DS6800，机器类型是 1750-511、1750-522、1750-EX1、1750-EX2。生命周期清单有这四条，没有 DS6610。未把 DS6800 的 16 盘位和控制柜参数记到 DS6610。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.redbooks.ibm.com/redbooks/pdfs/sg246781.pdf",
+      "https://www.ibm.com/support/pages/space/product-lifecycle/ibm_product_lifecycle_list.csv"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "fields": [],
+    "official_model": ""
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "standard_id": "STO-01169",
+    "series": "System Storage",
+    "model": "EXN2000",
+    "disposition": "完全匹配",
+    "official_model": "EXN2000 (2863-001)",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://www.ibm.com/docs/en/n-series-expansion?topic=units-mechanical-differences",
+    "fields": [
+      {
+        "section": "型号",
+        "name": "Machine type-model",
+        "value": "2863-001"
+      },
+      {
+        "section": "尺寸",
+        "name": "Height",
+        "value": "Storage expansion units are 3U high."
+      },
+      {
+        "section": "硬盘",
+        "name": "Drive bays",
+        "value": "Holds 0 to 14 3.5-inch FC-AL disk drives or SATA disk drives."
+      },
+      {
+        "section": "接口",
+        "name": "Link speed",
+        "value": "2 Gb: EXN2000/ESH/ESH2/ESH4, EXN1000"
+      },
+      {
+        "section": "接口",
+        "name": "Connector",
+        "value": "Uses SFP technology without utilizing the serial number information."
+      }
+    ],
+    "summary": "IBM 文档把 EXN2000 定为机器类型 2863-001，链路速度单独写成 2 Gb。",
+    "basis": "IBM Documentation 导航标题是 EXN2000 (2863 - 001) Storage Expansion Unit Publications。Mechanical differences 表的 FC 列写 3U、0 to 14 3.5-inch FC-AL disk drives or SATA disk drives、SFP；速度格原文是 “2 Gb: EXN2000/ESH/ESH2/ESH4, EXN1000”。3U 和 14 盘位是 FC 扩展柜这一列的共用描述，速度格点名了 EXN2000。未抄 SAS 列的 4U、24 盘和 QSFP。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.ibm.com/docs/en/n-series-expansion?topic=units-mechanical-differences",
+      "https://www.ibm.com/docs/en/n-series-expansion?topic=information-exn2000-2863-001-storage-expansion-unit-publications",
+      "https://www.ibm.com/docs/en/n-series-expansion?topic=ieseu-important-differences-between-exn3000-exn100020004000-storage-expansion-units"
+    ],
+    "pdf_url": "",
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "standard_id": "STO-03249",
+    "series": "System Storage",
+    "model": "EXP15",
+    "disposition": "完全匹配",
+    "official_model": "IBM Netfinity EXP15 Type 3520",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://public.dhe.ibm.com/systems/support/system_x_pdf/19k2483.pdf",
+    "pdf_url": "https://public.dhe.ibm.com/systems/support/system_x_pdf/19k2483.pdf",
+    "fields": [
+      {
+        "section": "型号",
+        "name": "Machine type",
+        "value": "EXP15 - Type 3520 (Model 2RU, 2RX)"
+      },
+      {
+        "section": "接口",
+        "name": "Host interface",
+        "value": "SCSI (LVD or SE)"
+      },
+      {
+        "section": "硬盘",
+        "name": "Hard disk drives",
+        "value": "Supports up to ten hard disk drives"
+      },
+      {
+        "section": "硬盘",
+        "name": "Channels",
+        "value": "Supports 2 channels per expansion unit; supports 5 hard disk drives per channel"
+      },
+      {
+        "section": "尺寸",
+        "name": "Depth",
+        "value": "57.9 cm (22.8 in.)"
+      },
+      {
+        "section": "尺寸",
+        "name": "Height",
+        "value": "13.2 cm (5.20 in.)"
+      },
+      {
+        "section": "尺寸",
+        "name": "Width",
+        "value": "48.2 mm (18.97 in.)"
+      },
+      {
+        "section": "重量",
+        "name": "Weight",
+        "value": "Typical expansion unit as shipped: 39 kg (86 lb)"
+      },
+      {
+        "section": "电源",
+        "name": "Maximum configuration",
+        "value": "0.39 kVA"
+      },
+      {
+        "section": "电源",
+        "name": "Heat output, maximum configuration",
+        "value": "1333.8 BTU (390 watts)"
+      }
+    ],
+    "summary": "IBM Netfinity EXP15 的机器类型是 3520，最多 10 个硬盘。",
+    "basis": "HMM S10L-9839-02 的 EXP15 章标题是 Netfinity EXP15 Type 3520，封面写 EXP15 - Type 3520 (Model 2RU, 2RX)。该章 Features 写 SCSI (LVD or SE)、最多十个硬盘、每柜 2 个通道、每通道 5 个硬盘。同章 Specifications 写深 57.9 cm、高 13.2 cm、宽 “48.2 mm (18.97 in.)”、出厂重量 39 kg、最大 0.39 kVA、最大散热 1333.8 BTU。宽度原文就是 mm。未使用后面 EXP200 章的 56.3 cm / 22.5 kg，也未使用 EXP500 章的尺寸。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://public.dhe.ibm.com/systems/support/system_x_pdf/19k2483.pdf",
+      "https://public.dhe.ibm.com/systems/support/system_x_pdf/09n1393.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "standard_id": "STO-03251",
+    "series": "System Storage",
+    "model": "EXP200",
+    "disposition": "完全匹配",
+    "official_model": "IBM Netfinity EXP200 Type 3530",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://public.dhe.ibm.com/systems/support/system_x_pdf/19k2483.pdf",
+    "pdf_url": "https://public.dhe.ibm.com/systems/support/system_x_pdf/19k2483.pdf",
+    "fields": [
+      {
+        "section": "型号",
+        "name": "Machine type",
+        "value": "EXP200 - Type 3530 (Model 1RU, 1RX)"
+      },
+      {
+        "section": "接口",
+        "name": "Host interface",
+        "value": "SCSI (Ultra2 or Ultra)"
+      },
+      {
+        "section": "硬盘",
+        "name": "Disk array",
+        "value": "Supports disk array technology (Ultra2 disk drives only)"
+      },
+      {
+        "section": "硬盘",
+        "name": "Hard disk drives",
+        "value": "Supports up to ten hard disk drives"
+      },
+      {
+        "section": "硬盘",
+        "name": "Channels",
+        "value": "Supports 2 channels per expansion unit; supports 5 hard disk drives per channel"
+      },
+      {
+        "section": "尺寸",
+        "name": "Depth",
+        "value": "56.3 cm (22.2 in.)"
+      },
+      {
+        "section": "尺寸",
+        "name": "Height",
+        "value": "12.8 cm (5 in.)"
+      },
+      {
+        "section": "尺寸",
+        "name": "Width",
+        "value": "44.7 mm (17.6 in.)"
+      },
+      {
+        "section": "重量",
+        "name": "Weight",
+        "value": "Typical expansion unit as shipped: 22.5 kg (49.5 lb)"
+      },
+      {
+        "section": "电源",
+        "name": "Maximum configuration",
+        "value": "0.36 kVA"
+      }
+    ],
+    "summary": "IBM Netfinity EXP200 的机器类型是 3530，接口是 Ultra2 或 Ultra SCSI。",
+    "basis": "同一本 HMM 的 EXP200 章标题是 Netfinity EXP200 Type 3530，封面写 EXP200 - Type 3530 (Model 1RU, 1RX)。该章写 Supports disk array technology (Ultra2 disk drives only)、SCSI (Ultra2 or Ultra)、最多十个硬盘、2 通道、每通道 5 盘。该章 Specifications 写深 56.3 cm、高 12.8 cm、宽 “44.7 mm (17.6 in.)”、出厂重量 22.5 kg、最大 0.36 kVA。未使用 EXP15 章的 57.9 cm / 39 kg，也未使用后文标明 EXP500 的 44.7 cm 规格。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://public.dhe.ibm.com/systems/support/system_x_pdf/19k2483.pdf",
+      "https://www.ibm.com/support/pages/hard-drive-accessories-ibm-exp200-type-3530"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "standard_id": "STO-03260",
+    "series": "System Storage",
+    "model": "EXP2512",
+    "disposition": "完全匹配",
+    "official_model": "IBM System Storage EXP2512 Express Storage Enclosure",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://www.ibm.com/support/pages/installation-users-and-maintenance-guide-ibm-system-storage-exp2512-express-storage-enclosure-and-system-storage-exp2524-express-storage-enclosure",
+    "pdf_url": "https://public.dhe.ibm.com/systems/support/system_x_pdf/00ad120.pdf",
+    "fields": [
+      {
+        "section": "硬盘",
+        "name": "Maximum hard disk drives",
+        "value": "EXP2512: 12"
+      },
+      {
+        "section": "硬盘",
+        "name": "Drive type",
+        "value": "SAS and nearline SAS"
+      },
+      {
+        "section": "尺寸",
+        "name": "Height",
+        "value": "8.7 cm (3.4 in.)"
+      },
+      {
+        "section": "尺寸",
+        "name": "Depth",
+        "value": "55.6 cm (21.9 in.)"
+      },
+      {
+        "section": "尺寸",
+        "name": "Width",
+        "value": "44.6 cm (17.6 in.)"
+      },
+      {
+        "section": "电源",
+        "name": "AC power supplies",
+        "value": "two 800-watt ac power supplies"
+      },
+      {
+        "section": "接口",
+        "name": "SAS interface",
+        "value": "Two 26-pin, mini-SAS connectors per ESM"
+      },
+      {
+        "section": "电源",
+        "name": "Heat output, maximum configuration",
+        "value": "821 Btu (240 watts)"
+      },
+      {
+        "section": "环境",
+        "name": "Operating temperature",
+        "value": "10° to 35°C (50° to 95°F)"
+      },
+      {
+        "section": "噪音",
+        "name": "Sound power (operating)",
+        "value": "6.1 bels"
+      }
+    ],
+    "summary": "IBM System Storage EXP2512 是 12 盘位 SAS / nearline SAS 扩展柜。",
+    "basis": "安装维护指南 00AD120 开篇写 “The EXP2512 supports up to 12 SAS or nearline SAS hard disk drives.” Table 3 单独一行是 EXP2512: 12，紧接 Drive type: SAS and nearline SAS。高度 8.7 cm、深 55.6 cm、宽 44.6 cm、两套 800 瓦电源和 mini-SAS 接口写在 EXP2500 共用栏，文档说明该表覆盖 EXP2512 与 EXP2524。噪音一行写明 For maximum system configurations (12 hard disk drives installed)，对应 12 盘配置。未抄 EXP2524: 24 和 Solid State 那一行。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://public.dhe.ibm.com/systems/support/system_x_pdf/00ad120.pdf",
+      "https://www.ibm.com/support/pages/installation-users-and-maintenance-guide-ibm-system-storage-exp2512-express-storage-enclosure-and-system-storage-exp2524-express-storage-enclosure"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "standard_id": "STO-03261",
+    "series": "System Storage",
+    "model": "EXP2524",
+    "disposition": "完全匹配",
+    "official_model": "IBM System Storage EXP2524 Express Storage Enclosure",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://www.ibm.com/support/pages/installation-users-and-maintenance-guide-ibm-system-storage-exp2512-express-storage-enclosure-and-system-storage-exp2524-express-storage-enclosure",
+    "pdf_url": "https://public.dhe.ibm.com/systems/support/system_x_pdf/00ad120.pdf",
+    "fields": [
+      {
+        "section": "硬盘",
+        "name": "Maximum hard disk drives",
+        "value": "EXP2524: 24"
+      },
+      {
+        "section": "硬盘",
+        "name": "Drive type",
+        "value": "SAS, nearline SAS, and Solid State"
+      },
+      {
+        "section": "尺寸",
+        "name": "Height",
+        "value": "8.7 cm (3.4 in.)"
+      },
+      {
+        "section": "尺寸",
+        "name": "Depth",
+        "value": "55.6 cm (21.9 in.)"
+      },
+      {
+        "section": "尺寸",
+        "name": "Width",
+        "value": "44.6 cm (17.6 in.)"
+      },
+      {
+        "section": "电源",
+        "name": "AC power supplies",
+        "value": "two 800-watt ac power supplies"
+      },
+      {
+        "section": "接口",
+        "name": "SAS interface",
+        "value": "Two 26-pin, mini-SAS connectors per ESM"
+      },
+      {
+        "section": "电源",
+        "name": "Heat output, maximum configuration",
+        "value": "821 Btu (240 watts)"
+      },
+      {
+        "section": "环境",
+        "name": "Operating temperature",
+        "value": "10° to 35°C (50° to 95°F)"
+      },
+      {
+        "section": "重量",
+        "name": "Fully configured unit",
+        "value": "26.7 kg (58.8 lb)"
+      }
+    ],
+    "summary": "IBM System Storage EXP2524 是 24 盘位扩展柜，支持 SAS、nearline SAS 和固态盘。",
+    "basis": "同一本 00AD120 写 “The EXP2524 supports up to 24 SAS, nearline SAS, or Solid State hard disk drives.” Table 3 的 EXP2524 行是 24，Drive type 为 SAS, nearline SAS, and Solid State。尺寸、800 瓦双电源和 mini-SAS 在 EXP2500 共用栏。噪音条目写的是 12 hard disk drives installed，没有记到 EXP2524。未抄 EXP2512 的 12 盘和 “SAS and nearline SAS” 那一行。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://public.dhe.ibm.com/systems/support/system_x_pdf/00ad120.pdf",
+      "https://public.dhe.ibm.com/systems/support/system_x_pdf/68y9460.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "standard_id": "STO-03253",
+    "series": "System Storage",
+    "model": "EXP360",
+    "disposition": "仍未找到",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://public.dhe.ibm.com/systems/support/system_x_pdf/00y8827.pdf",
+    "pdf_url": "https://public.dhe.ibm.com/systems/support/system_x_pdf/00y8827.pdf",
+    "summary": "IBM 扩展柜清单里有 EXP300、EXP400、EXP500、EXP700 等，没有 EXP360。",
+    "basis": "硬盘与扩展柜迁移指南列出的扩展柜包括 EXP500、EXP700、EXP100、EXP810、EXP710、EXP5000、EXP5060、EXP3524、EXP3512。另有 EXP15 Type 3520、EXP200 Type 3530、EXP400、EXP3000、EXP2512、EXP2524 的 IBM 手册。检索 EXP360 没有 IBM 存储扩展柜页面。未把 EXP300 或 EXP400 的盘位数抄过来。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://public.dhe.ibm.com/systems/support/system_x_pdf/00y8827.pdf",
+      "https://public.dhe.ibm.com/systems/support/system_x_pdf/exp400_f_042704.pdf",
+      "https://www.ibm.com/support/pages/space/product-lifecycle/ibm_product_lifecycle_list.csv"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "fields": [],
+    "official_model": ""
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "standard_id": "STO-03254",
+    "series": "System Storage",
+    "model": "EXP400",
+    "disposition": "完全匹配",
+    "official_model": "IBM EXP400 Storage Expansion Enclosure",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://public.dhe.ibm.com/systems/support/system_x_pdf/exp400_f_042704.pdf",
+    "pdf_url": "https://public.dhe.ibm.com/systems/support/system_x_pdf/exp400_f_042704.pdf",
+    "fields": [
+      {
+        "section": "型号",
+        "name": "Model",
+        "value": "IBM EXP400 Storage Expansion Enclosure"
+      },
+      {
+        "section": "型号",
+        "name": "Part number",
+        "value": "17331RU, 17331RX, 17332RX (DC power version)"
+      },
+      {
+        "section": "硬盘",
+        "name": "HDD bays",
+        "value": "14 hot-swap, slim-high, Ultra320 SCSI"
+      },
+      {
+        "section": "容量",
+        "name": "Physical disk storage capacity",
+        "value": "2 TB"
+      },
+      {
+        "section": "接口",
+        "name": "BUS",
+        "value": "Supports twin tail or split"
+      },
+      {
+        "section": "模块",
+        "name": "Enclosure Services Module (ESM)",
+        "value": "1 standard, 1 optional"
+      },
+      {
+        "section": "尺寸",
+        "name": "Form factor",
+        "value": "3U"
+      },
+      {
+        "section": "尺寸",
+        "name": "Depth metric",
+        "value": "519 mm"
+      },
+      {
+        "section": "尺寸",
+        "name": "Height metric",
+        "value": "127.5 mm"
+      },
+      {
+        "section": "尺寸",
+        "name": "Width metric",
+        "value": "444 mm"
+      },
+      {
+        "section": "重量",
+        "name": "Weight metric",
+        "value": "34.5 Kg"
+      },
+      {
+        "section": "电源",
+        "name": "Power supplies",
+        "value": "dual hot-swap 500W redundant power supplies with integrated fan assemblies"
+      }
+    ],
+    "summary": "IBM EXP400 是 3U、14 个 Ultra320 SCSI 热插拔盘位的扩展柜。",
+    "basis": "IBM 2004 年 4 月数据表标题是 IBM EXP400 External SCSI Storage Enclosure，规格表 Model 为 IBM EXP400 Storage Expansion Enclosure，零件号 17331RU、17331RX、17332RX (DC power version)，HDD bays 为 14 hot-swap, slim-high, Ultra320 SCSI，物理容量 2 TB，3U，深 519 mm、高 127.5 mm、宽 444 mm、重量 34.5 Kg。正文写 dual hot-swap 500W redundant power supplies。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://public.dhe.ibm.com/systems/support/system_x_pdf/exp400_f_042704.pdf",
+      "https://public.dhe.ibm.com/systems/support/system_x_pdf/90p3548.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "standard_id": "STO-01174",
+    "series": "System Storage",
+    "model": "FC5877",
+    "disposition": "写法偏差改名",
+    "official_model": "FC 5877",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://www.redbooks.ibm.com/redpapers/pdfs/redp4924.pdf",
+    "pdf_url": "https://www.redbooks.ibm.com/redpapers/pdfs/redp4924.pdf",
+    "alias": "12X I/O Drawer PCIe, No Disk",
+    "fields": [
+      {
+        "section": "型号",
+        "name": "Product name",
+        "value": "12X I/O Drawer PCIe, No Disk (FC 5877)"
+      },
+      {
+        "section": "硬盘",
+        "name": "DASD",
+        "value": "0"
+      },
+      {
+        "section": "插槽",
+        "name": "PCI slots",
+        "value": "10 x PCIe"
+      },
+      {
+        "section": "硬盘",
+        "name": "Disk bays",
+        "value": "does not support disk bays"
+      },
+      {
+        "section": "插槽",
+        "name": "Cassettes",
+        "value": "10 generation-3 cassettes"
+      },
+      {
+        "section": "尺寸",
+        "name": "Mounting",
+        "value": "19-inch, rack-mountable, I/O expansion drawers"
+      },
+      {
+        "section": "尺寸",
+        "name": "Physical dimensions",
+        "value": "444.5 mm (17.5 in.) wide by 177.8 mm (7.0 in.) high by 711.2 mm (28.0 in.) deep"
+      },
+      {
+        "section": "接口",
+        "name": "Attachment",
+        "value": "12X double data rate (DDR) cables"
+      },
+      {
+        "section": "接口",
+        "name": "Requirements for the Power 770 and Power 780",
+        "value": "GX++ adapter card (FC 1808 CCIN 2BC3)"
+      },
+      {
+        "section": "升级",
+        "name": "Upgrade",
+        "value": "Feature FC 5877 cannot be upgraded to FC 5802"
+      }
+    ],
+    "summary": "FC5877 是 IBM 特性码 FC 5877，正式名称是 12X I/O Drawer PCIe, No Disk。",
+    "basis": "Redpaper REDP-4924 表 2-23 的 5877 行写 DASD 0、PCI slots 10 x PCIe。正文把该特性称为 “12X I/O Drawer PCIe, No Disk (FC 5877)”，并写 “Feature FC 5877 is the same as FC 5802, except it does not support disk bays” 以及 cannot be upgraded to FC 5802。开篇同时点名 FC 5802 and FC 5877 为 19-inch rack-mountable，可装 10 generation-3 cassettes。尺寸句紧接在 “does not support any disk bays” 之后。未抄 FC 5802 行的 18 x SAS disk drive bays，也未采用标成 only FC 5802 的 18 个盘位。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.redbooks.ibm.com/redpapers/pdfs/redp4924.pdf",
+      "https://public.dhe.ibm.com/systems/power/docs/hw/p7/p7ecy.pdf",
+      "https://www.ibm.com/docs/en/power7/9117-MMC?topic=units-5802-5877-expansion"
+    ],
+    "delete_proof": ""
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "standard_id": "STO-01175",
+    "series": "System Storage",
+    "model": "M7 6173L",
+    "disposition": "仍未找到",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://www.ibm.com/support/pages/system/files/inline-files/ProactiveSystemCheck.pdf",
+    "pdf_url": "https://www.ibm.com/support/pages/system/files/inline-files/ProactiveSystemCheck.pdf",
+    "summary": "IBM 清单里的 6173 是 TS3100/TS3200 的 2UL 和 4UL，不是 M7 6173L。",
+    "basis": "IBM Proactive System Check 支持清单写 6173 2UL 和 6173 4UL，产品名是 System Storage TS3100 / TS3200 for Lenovo。没有 M7 6173L 这一行。FlashSystem 与 SAN Volume Controller 机器类型表里也没有 6173L。未把 6173-2UL 或 6173-4UL 的磁带库规格记到这个型号。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.ibm.com/support/pages/system/files/inline-files/ProactiveSystemCheck.pdf",
+      "https://www.ibm.com/docs/en/sanvolumecontroller/8.5.0?topic=system-applicable-machine-types-models",
+      "https://www.ibm.com/support/pages/space/product-lifecycle/ibm_product_lifecycle_list.csv"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "fields": [],
+    "official_model": ""
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "standard_id": "STO-01176",
+    "series": "System Storage",
+    "model": "N3000",
+    "disposition": "系列级参数",
+    "official_model": "IBM System Storage N3000",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://www.redbooks.ibm.com/abstracts/sg247840.html",
+    "pdf_url": "https://www.redbooks.ibm.com/redbooks/pdfs/sg247840.pdf",
+    "fields": [
+      {
+        "section": "系列",
+        "name": "Positioning",
+        "value": "IBM System Storage N series 3000 systems, which address the entry-level segment"
+      },
+      {
+        "section": "系列",
+        "name": "Role",
+        "value": "designed to provide primary and auxiliary storage for midsize enterprises"
+      },
+      {
+        "section": "硬盘",
+        "name": "Drive attachment",
+        "value": "internal controller support for Serial-Attached SCSI (SAS) or SATA drives"
+      },
+      {
+        "section": "接口",
+        "name": "I/O",
+        "value": "expandable I/O connectivity, and onboard remote management"
+      },
+      {
+        "section": "软件",
+        "name": "Gateway feature",
+        "value": "Gateway feature is not available"
+      },
+      {
+        "section": "软件",
+        "name": "MetroCluster feature",
+        "value": "MetroCluster feature is not available"
+      },
+      {
+        "section": "型号",
+        "name": "N3150",
+        "value": "Model A15: Single-node; Model A25: Dual-node, Active/Active HA Pair"
+      },
+      {
+        "section": "型号",
+        "name": "N3220",
+        "value": "Model A12: Single-node; Model A22: Dual-node, Active/Active HA Pair"
+      },
+      {
+        "section": "型号",
+        "name": "N3240",
+        "value": "Model A14: Single-node; Model A24: Dual-node, Active/Active HA Pair"
+      }
+    ],
+    "summary": "N3000 是入门系列名，下面有 N3150、N3220、N3240，容量和高度并不相同。",
+    "basis": "Hardware Guide SG24-7840 第 2 章标题是 Entry-level systems，写 N series 3000 systems address the entry-level segment。概述写 primary and auxiliary storage for midsize enterprises，以及 SAS 或 SATA、expandable I/O、onboard remote management。1.3.2 写入口级 Gateway feature is not available、MetroCluster feature is not available。同章列出 N3150、N3220、N3240 的单双控型号。表 2-1 里 N3150 是 2U/12 盘/240 TB，N3220 是 2U/24 盘/509 TB，N3240 是 4U/24 盘/576 TB，数字按型号分开，没有记成 N3000 的统一规格。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.redbooks.ibm.com/redbooks/pdfs/sg247840.pdf",
+      "https://www.ibm.com/support/pages/ibm-system-storage-n-series-machine-types-and-models-mtm-cross-reference"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "standard_id": "STO-01186",
+    "series": "System Storage",
+    "model": "N5300 Gateway",
+    "disposition": "系列级参数",
+    "official_model": "N5300 Gateway (2869-G10 / 2869-G20)",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://www.redbooks.ibm.com/abstracts/sg247483.html",
+    "pdf_url": "https://www.redbooks.ibm.com/redbooks/pdfs/sg247483.pdf",
+    "fields": [
+      {
+        "section": "型号",
+        "name": "N5300 gateway models",
+        "value": "2869-G10; 2869-G20 Clustered model"
+      },
+      {
+        "section": "容量",
+        "name": "Maximum Raw Capacity in TB, G10 models",
+        "value": "126"
+      },
+      {
+        "section": "容量",
+        "name": "Maximum Raw Capacity in TB, G20 models",
+        "value": "126"
+      },
+      {
+        "section": "容量",
+        "name": "Maximum number of LUNs, 2869-G10",
+        "value": "252"
+      },
+      {
+        "section": "端口",
+        "name": "Onboard I/O ports per node",
+        "value": "4X GbE; 4 X FC; 1X LVD SCSI"
+      },
+      {
+        "section": "插槽",
+        "name": "PCI expansion slots per node",
+        "value": "3x PCI-E"
+      },
+      {
+        "section": "内存",
+        "name": "NVRAM in MB per node",
+        "value": "512"
+      },
+      {
+        "section": "内存",
+        "name": "Memory in GB per node",
+        "value": "4"
+      },
+      {
+        "section": "尺寸",
+        "name": "Required rack space",
+        "value": "3U per node"
+      },
+      {
+        "section": "处理器",
+        "name": "Processors (A10)",
+        "value": "Two 1.8 GHz AMD"
+      },
+      {
+        "section": "处理器",
+        "name": "Processors (A20)",
+        "value": "Four 1.8 GHz AMD"
+      },
+      {
+        "section": "容量",
+        "name": "Max LUN size in GB",
+        "value": "500"
+      }
+    ],
+    "summary": "N5300 Gateway 对应两台订货型号 2869-G10 和 2869-G20，单台最大原始容量都是 126 TB。",
+    "basis": "Redbook SG24-7483 在 N5300 下写出 2869-G10 和 2869-G20 Clustered model。表 1-2 的 N5300 列写 G10 与 G20 的 Maximum Raw Capacity 都是 126 TB，Max LUN size 500 GB。表 1-13 写 N5300 2869-G10 的最大 LUN 数为 252，G20 写 single node 值适用。表 1-3 的 N5300 列写每节点 4X GbE、4 X FC、1X LVD SCSI、3x PCI-E、NVRAM 512 MB、内存 4 GB、3U per node。正文写 G10/G20 在硬件上与 A10/A20 相同，因此采用该列里标成 Processors (A10)/(A20) 的两行。未抄 N5200、N5500、N5600 列。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.redbooks.ibm.com/redbooks/pdfs/sg247483.pdf",
+      "https://www.ibm.com/support/pages/ibm-system-storage-n-series-machine-types-and-models-mtm-cross-reference"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "standard_id": "STO-01189",
+    "series": "System Storage",
+    "model": "N5600 Gateway",
+    "disposition": "系列级参数",
+    "official_model": "N5600 Gateway (2868-G10 / 2868-G20)",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://www.redbooks.ibm.com/abstracts/sg247483.html",
+    "pdf_url": "https://www.redbooks.ibm.com/redbooks/pdfs/sg247483.pdf",
+    "fields": [
+      {
+        "section": "型号",
+        "name": "N5600 gateway models",
+        "value": "2868-G10; 2868-G20 Clustered model"
+      },
+      {
+        "section": "容量",
+        "name": "Maximum Raw Capacity in TB, G10 models",
+        "value": "252"
+      },
+      {
+        "section": "容量",
+        "name": "Maximum Raw Capacity in TB, G20 models",
+        "value": "252"
+      },
+      {
+        "section": "容量",
+        "name": "Maximum number of LUNs, 2868-G10",
+        "value": "504"
+      },
+      {
+        "section": "端口",
+        "name": "Onboard I/O ports per node",
+        "value": "4 X GbE; 4 X FC (4Gbps)"
+      },
+      {
+        "section": "插槽",
+        "name": "PCI expansion slots per node",
+        "value": "3X PCI-E"
+      },
+      {
+        "section": "内存",
+        "name": "NVRAM in MB per node",
+        "value": "512"
+      },
+      {
+        "section": "内存",
+        "name": "Memory in GB per node",
+        "value": "8"
+      },
+      {
+        "section": "尺寸",
+        "name": "Required rack space",
+        "value": "3U per node"
+      },
+      {
+        "section": "处理器",
+        "name": "Processors (A10)",
+        "value": "Two AMD 1.8GHz dual-core"
+      },
+      {
+        "section": "处理器",
+        "name": "Processors (A20)",
+        "value": "Four AMD 1.8GHz dual-core"
+      },
+      {
+        "section": "容量",
+        "name": "Max LUN size in GB",
+        "value": "500"
+      }
+    ],
+    "summary": "N5600 Gateway 对应 2868-G10 和 2868-G20，G10/G20 最大原始容量都是 252 TB。",
+    "basis": "SG24-7483 在 N5600 下写出 2868-G10 和 2868-G20 Clustered model。表 1-2 的 N5600 列写 G10、G20 Maximum Raw Capacity 都是 252 TB，Max LUN size 500 GB。表 1-13 写 N5600 2868-G10 最大 LUN 数 504。表 1-3 的 N5600 列写每节点 4 X GbE、4 X FC (4Gbps)、3X PCI-E、NVRAM 512 MB、内存 8 GB、3U per node。G 与 A 硬件相同的说明同样适用于这一列的处理器行。表 1-2 的 N5600 LUN 格写成 “420 for A10 and 504 for A20”，与表 1-13 的 G10 504 不一致，该格未采用。未抄 N5300 列的 126 TB 和 4 GB 内存。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.redbooks.ibm.com/redbooks/pdfs/sg247483.pdf",
+      "https://www.ibm.com/support/pages/ibm-system-storage-n-series-machine-types-and-models-mtm-cross-reference"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "standard_id": "STO-01213",
+    "series": "TotalStorage",
+    "model": "2145-92F",
+    "disposition": "完全匹配",
+    "official_model": "2145-92F",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://www.ibm.com/docs/en/sanvolumecontroller/8.5.0?topic=system-applicable-machine-types-models",
+    "pdf_url": "https://www.ibm.com/docs/en/STPVGU_8.2.1/com.ibm.storage.svc.console.821.doc/svc_bkmap_instguide_sv1.pdf",
+    "fields": [
+      {
+        "section": "型号",
+        "name": "Description",
+        "value": "SAN Volume Controller high-density SAS expansion enclosure with one-year warranty for up to 92 SAS drives"
+      },
+      {
+        "section": "尺寸",
+        "name": "Height in rack units",
+        "value": "5U"
+      },
+      {
+        "section": "硬盘",
+        "name": "SAS drives",
+        "value": "The enclosure can support up to 92 SAS drives"
+      },
+      {
+        "section": "硬盘",
+        "name": "Drive slot numbering",
+        "value": "The drive slots are numbered 1-14 from left to right and A-G from the back to the front of the enclosure."
+      }
+    ],
+    "summary": "2145-92F 是 SAN Volume Controller 的 5U 高密度 SAS 扩展柜，最多 92 个 SAS 盘，一年保修。",
+    "basis": "IBM Documentation 8.5.0 机器类型表的 2145-92F 行写 high-density SAS expansion enclosure with one-year warranty for up to 92 SAS drives，高度 5U。安装指南 Model 2145-SV1 Hardware Installation Guide 第 4 章写 The enclosure can support up to 92 SAS drives，装盘说明写槽位从左到右 1-14、从后到前 A-G，章节标题是 2145-92F。未把 2147-92F 的三年保修，或 12F/24F 的 12 个 3.5 英寸、24 个 2.5 英寸抄到这一行。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.ibm.com/docs/en/sanvolumecontroller/8.5.0?topic=system-applicable-machine-types-models",
+      "https://www.ibm.com/docs/en/STPVGU_8.2.1/com.ibm.storage.svc.console.821.doc/svc_bkmap_instguide_sv1.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "standard_id": "STO-01218",
+    "series": "TotalStorage",
+    "model": "2147-12F",
+    "disposition": "完全匹配",
+    "official_model": "2147-12F",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://www.ibm.com/docs/en/sanvolumecontroller/8.5.0?topic=system-applicable-machine-types-models",
+    "pdf_url": "https://www.ibm.com/docs/en/STPVGU_8.2.1/com.ibm.storage.svc.console.821.doc/svc_bkmap_instguide_sv1.pdf",
+    "fields": [
+      {
+        "section": "型号",
+        "name": "Description",
+        "value": "SAN Volume Controller SAS expansion enclosure with three-year warranty and Enterprise Class Support for up to 12 3.5-inch SAS drives"
+      },
+      {
+        "section": "尺寸",
+        "name": "Height in rack units",
+        "value": "2U"
+      },
+      {
+        "section": "硬盘",
+        "name": "Drive capacity",
+        "value": "up to 12 3.5-inch SAS drives"
+      }
+    ],
+    "summary": "2147-12F 是 SAN Volume Controller 的 2U SAS 扩展柜，最多 12 个 3.5 英寸 SAS 盘，三年保修。",
+    "basis": "IBM Documentation 8.5.0 与安装指南 Table 4 的 2147-12F 行原文是 SAN Volume Controller SAS expansion enclosure with three-year warranty and Enterprise Class Support for up to 12 3.5-inch SAS drives，高度 2U。未使用 2145-12F 的一年保修行，也未使用 2147-24F 的 24 个 2.5 英寸盘。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.ibm.com/docs/en/sanvolumecontroller/8.5.0?topic=system-applicable-machine-types-models",
+      "https://www.ibm.com/docs/en/STPVGU_8.2.1/com.ibm.storage.svc.console.821.doc/svc_bkmap_instguide_sv1.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "standard_id": "STO-01219",
+    "series": "TotalStorage",
+    "model": "2147-24F",
+    "disposition": "完全匹配",
+    "official_model": "2147-24F",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://www.ibm.com/docs/en/sanvolumecontroller/8.5.0?topic=system-applicable-machine-types-models",
+    "pdf_url": "https://www.ibm.com/docs/en/STPVGU_8.2.1/com.ibm.storage.svc.console.821.doc/svc_bkmap_instguide_sv1.pdf",
+    "fields": [
+      {
+        "section": "型号",
+        "name": "Description",
+        "value": "SAN Volume Controller SAS expansion enclosure with three-year warranty and Enterprise Class Support for up to 24 2.5-inch SAS drives"
+      },
+      {
+        "section": "尺寸",
+        "name": "Height in rack units",
+        "value": "2U"
+      },
+      {
+        "section": "硬盘",
+        "name": "Drive capacity",
+        "value": "up to 24 2.5-inch SAS drives"
+      }
+    ],
+    "summary": "2147-24F 是 SAN Volume Controller 的 2U SAS 扩展柜，最多 24 个 2.5 英寸 SAS 盘，三年保修。",
+    "basis": "同一张机器类型表的 2147-24F 行写 three-year warranty and Enterprise Class Support for up to 24 2.5-inch SAS drives，高度 2U。未抄 2147-12F 的 12 个 3.5 英寸盘，也未抄 2145-24F 的一年保修。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.ibm.com/docs/en/sanvolumecontroller/8.5.0?topic=system-applicable-machine-types-models",
+      "https://www.ibm.com/docs/en/STPVGU_8.2.1/com.ibm.storage.svc.console.821.doc/svc_bkmap_instguide_sv1.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "standard_id": "STO-01220",
+    "series": "TotalStorage",
+    "model": "2147-92F",
+    "disposition": "完全匹配",
+    "official_model": "2147-92F",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://www.ibm.com/docs/en/sanvolumecontroller/8.5.0?topic=system-applicable-machine-types-models",
+    "pdf_url": "https://www.ibm.com/docs/en/STPVGU_8.2.1/com.ibm.storage.svc.console.821.doc/svc_bkmap_instguide_sv1.pdf",
+    "fields": [
+      {
+        "section": "型号",
+        "name": "Description",
+        "value": "SAN Volume Controller high-density SAS expansion enclosure with three-year warranty and Enterprise Class Support for up to 92 SAS drives"
+      },
+      {
+        "section": "尺寸",
+        "name": "Height in rack units",
+        "value": "5U"
+      },
+      {
+        "section": "硬盘",
+        "name": "Drive capacity",
+        "value": "up to 92 SAS drives"
+      },
+      {
+        "section": "说明",
+        "name": "Relation to 2145-92F",
+        "value": "All of the information about the 2145-92F expansion enclosure is also applicable to the 2147-92F expansion enclosure."
+      }
+    ],
+    "summary": "2147-92F 是 SAN Volume Controller 的 5U 高密度 SAS 扩展柜，最多 92 个 SAS 盘，三年保修。",
+    "basis": "机器类型表的 2147-92F 行写 three-year warranty and Enterprise Class Support for up to 92 SAS drives，高度 5U。安装指南注明 All of the information about the 2145-92F expansion enclosure is also applicable to the 2147-92F。保修年限只用 2147-92F 这一行的三年，没有改成 2145-92F 的一年。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.ibm.com/docs/en/sanvolumecontroller/8.5.0?topic=system-applicable-machine-types-models",
+      "https://www.ibm.com/docs/en/STPVGU_8.2.1/com.ibm.storage.svc.console.821.doc/svc_bkmap_instguide_sv1.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "standard_id": "STO-01221",
+    "series": "TotalStorage",
+    "model": "2147-SV1",
+    "disposition": "完全匹配",
+    "official_model": "2147-SV1",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://www.ibm.com/docs/en/sanvolumecontroller/8.5.0?topic=system-applicable-machine-types-models",
+    "pdf_url": "https://www.ibm.com/docs/en/STPVGU_8.2.1/com.ibm.storage.svc.console.821.doc/svc_bkmap_instguide_sv1.pdf",
+    "fields": [
+      {
+        "section": "型号",
+        "name": "Description",
+        "value": "SAN Volume Controller node with three-year warranty and Enterprise Class Support"
+      },
+      {
+        "section": "尺寸",
+        "name": "Height in rack units",
+        "value": "2U"
+      },
+      {
+        "section": "说明",
+        "name": "Relation to 2145-SV1",
+        "value": "The 2147-SV1 is physically identical to the 2145-SV1, but includes three-year Enterprise Class Support and warranty."
+      },
+      {
+        "section": "端口",
+        "name": "Host adapters",
+        "value": "At least one Fibre Channel adapter or one 10 Gbps Ethernet adapter"
+      },
+      {
+        "section": "内存",
+        "name": "Memory",
+        "value": "64 - 256 GB memory"
+      },
+      {
+        "section": "处理器",
+        "name": "Processors",
+        "value": "Two 8-core processors"
+      },
+      {
+        "section": "电源",
+        "name": "Power supplies",
+        "value": "Dual redundant power supplies"
+      },
+      {
+        "section": "扩展",
+        "name": "Expansion enclosures",
+        "value": "Up to 20 expansion enclosures to house optional SAS drives"
+      },
+      {
+        "section": "端口",
+        "name": "iSCSI host attachment",
+        "value": "10 Gbps Ethernet electrical and optional 10 or 25 Gbps Ethernet optical"
+      }
+    ],
+    "summary": "2147-SV1 是 SAN Volume Controller 节点，2U，与 2145-SV1 硬件相同，带三年企业级支持。",
+    "basis": "机器类型表的 2147-SV1 行写 node with three-year warranty and Enterprise Class Support，高度 2U。安装指南写 The 2147-SV1 is physically identical to the 2145-SV1，并写 references to 2145-SV1 also apply to the 2147-SV1 model。因此采用标题 “SAN Volume Controller 2145-SV1 node features” 下的至少一块 FC 或 10 Gbps Ethernet 适配器、64-256 GB 内存、两颗 8 核处理器、双冗余电源、最多 20 个扩展柜、iSCSI 10 Gbps 电口及可选 10 或 25 Gbps 光口。未把扩展柜 12F/24F/92F 的盘位数当成节点规格。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.ibm.com/docs/en/sanvolumecontroller/8.5.0?topic=system-applicable-machine-types-models",
+      "https://www.ibm.com/docs/en/STPVGU_8.2.1/com.ibm.storage.svc.console.821.doc/svc_bkmap_instguide_sv1.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "standard_id": "STO-01222",
+    "series": "TotalStorage",
+    "model": "3534-F08",
+    "disposition": "完全匹配",
+    "official_model": "IBM TotalStorage SAN Switch 3534 Model F08",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://public.dhe.ibm.com/storage/san/3534f08/3534-F08_ug.pdf",
+    "pdf_url": "https://public.dhe.ibm.com/storage/san/3534f08/3534-F08_ug.pdf",
+    "fields": [
+      {
+        "section": "型号",
+        "name": "Product",
+        "value": "IBM TotalStorage SAN Switch 3534 Model F08"
+      },
+      {
+        "section": "端口",
+        "name": "Ports",
+        "value": "8-port, dual speed, auto-sensing fibre-channel switch, with one E_port"
+      },
+      {
+        "section": "端口",
+        "name": "Link speed",
+        "value": "Nonblocking ports that provide full-duplex, throughput bandwidth at either 1.0625 Gbps or 2.125 Gbps"
+      },
+      {
+        "section": "性能",
+        "name": "Routing capacity",
+        "value": "A minimum aggregate routing capacity of 10 million frames per second is provided for Class 2, Class 3 and Class F frames in an 8-port switch."
+      },
+      {
+        "section": "性能",
+        "name": "Latency",
+        "value": "less than 2 microseconds when the destination port is free"
+      },
+      {
+        "section": "尺寸",
+        "name": "Enclosure",
+        "value": "1U, 48.26 cm (19 in.), EIA compliant"
+      },
+      {
+        "section": "尺寸",
+        "name": "Height",
+        "value": "4.2 cm (1.69 in.)"
+      },
+      {
+        "section": "尺寸",
+        "name": "Width",
+        "value": "42.8 cm (16.9 in.)"
+      },
+      {
+        "section": "尺寸",
+        "name": "Depth",
+        "value": "26.4 cm (10.4 in.)"
+      },
+      {
+        "section": "重量",
+        "name": "Weight",
+        "value": "3.9 kg (8.5 lbs)"
+      },
+      {
+        "section": "电源",
+        "name": "Input voltage",
+        "value": "90 – 264 V ac"
+      },
+      {
+        "section": "电源",
+        "name": "Power consumption",
+        "value": "50 W maximum"
+      }
+    ],
+    "summary": "3534-F08 是 IBM TotalStorage SAN Switch 3534 Model F08，8 口双速光纤通道交换机。",
+    "basis": "User’s Guide GC26-7454 标题是 IBM TotalStorage SAN Switch: 3534 Model F08。概述写 8-port, dual speed, auto-sensing fibre-channel switch, with one E_port，端口 1.0625 Gbps 或 2.125 Gbps 全双工。Table 2 标题是 specifications for the 3534 Model F08，路由能力 8 口交换机每秒至少 1000 万帧，时延小于 2 微秒，1U，高 4.2 cm、宽 42.8 cm、深 26.4 cm，重量 3.9 kg，输入 90–264 V ac，功耗 50 W maximum。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://public.dhe.ibm.com/storage/san/3534f08/3534-F08_ug.pdf",
+      "https://public.dhe.ibm.com/storage/san/3534f08/3534-F08_Installation.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  }
+]
