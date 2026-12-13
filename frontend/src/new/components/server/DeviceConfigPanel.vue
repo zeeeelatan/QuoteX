@@ -3,7 +3,6 @@ import { computed, ref, watch } from 'vue'
 import { ElMessage, ElMessageBox } from 'element-plus'
 import api from '../../../api'
 import AdjustmentDialog from './AdjustmentDialog.vue'
-import QuoteTrial from './QuoteTrial.vue'
 import {
   adjustSummary, fmtDelta, fmtMoney, fmtQty,
   type AdjustmentDraft, type AdjustmentItem, type ConfigLine, type PartOption,
@@ -162,9 +161,6 @@ const lineState = (l: ConfigLine) => (l.change ? `chg-${l.change}` : '')
           </div>
         </div>
       </div>
-
-      <h5>报价试算（实际配置）</h5>
-      <QuoteTrial :device-id="deviceId" :lines="lines" :parts="parts" />
     </template>
 
     <AdjustmentDialog
@@ -219,5 +215,4 @@ tr.chg-移除 .part-name { text-decoration: line-through; }
   font-size: 0.7rem; padding: 1px 7px; border-radius: 999px;
   background: rgba(47, 111, 237, 0.2); color: #9cbcff; white-space: nowrap;
 }
-h5 { margin: 0.5rem 0 0; font-size: 0.78rem; color: #9cbcff; font-weight: 600; letter-spacing: 0.06em; }
 </style>

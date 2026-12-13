@@ -283,10 +283,11 @@ Detailed specification: [.agents/rules/device-pricing-architecture.md](.agents/r
 1. **Navigation Grouping**:
    - All device libraries live under the **「设备数据库」** root (`frontend/src/new/views/DeviceDatabaseHub.vue`), reusing `DeviceFilterRail.vue`, `device-detail-drawer.css`, and `SpecDetailDrawer.vue`.
    - All backend pricing tables live under the **「定价模型」** root in `frontend/src/new/views/AdminDashboard.vue`.
-2. **Standardized Device Detail Drawer (6 Mandatory Sections)**:
-   - **价格构成**: Current standard template price and component breakdown.
-   - **型号配置**: Half-populated (半配) & full-populated (满配) price composition + per-model persistent customization (`<Category>ConfigPanel.vue`).
-   - **报价试算（实际配置）**: Non-persistent exact simulation for actual customer configs (`<Category>QuoteTrial.vue`).
+2. **Standardized Device Detail Drawer (order confirmed 2026-12-13, same for every library)**: 官方产品定义 → 价格构成 → 标准配置模板 → 型号配置器 → 基本信息 / 规格上限 / 生命周期 / 来源. Shared components live in `frontend/src/new/components/device-library/` (`DetailPriceSummary.vue`, `DetailTemplateSection.vue`, `DetailConfiguratorSection.vue`, `templateDetail.ts`).
+   - **价格构成（精简）**: Final reference price, full price, price source, brand coefficient, original price and deviation only; model adjustments that change the price (e.g. server Dell base swap) are listed here too.
+   - **标准配置模板**: Template id/name, template standard & full prices, component breakdown (half / full) + per-model persistent adjustments (`<Category>ConfigPanel.vue`).
+   - **型号配置器**: Option-group configurator (storage `StorageConfigPanel.vue`); libraries without configurator tables still render this section with an empty state.
+   - 报价试算 is no longer shown in the drawer; `<Category>QuoteTrial.vue` and the simulate APIs are kept for a future standalone tool.
    - **规格上限**: Price-determining hardware limits extracted from verified specs to cross-check 「型号配置」 accuracy at a glance.
    - **生命周期** (Release/EOS/EOSL) & **来源** (Official URL/grade/evidence/spec library link).
    - **Non-empty Section Rule**: Even if fields are currently empty (pending collection), all mandatory sections must still render with `—` placeholders to expose gaps and verify data completeness.

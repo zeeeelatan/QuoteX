@@ -75,7 +75,7 @@
       </div>
     </section>
 
-    <!-- 详情抽屉（严格遵守 6 大必备板块规范：价格构成 / 型号配置 / 报价试算 / 规格上限 / 生命周期 / 来源） -->
+    <!-- 详情抽屉：官方产品定义 → 价格构成 → 标准配置模板 → 型号配置器 → 规格上限 / 生命周期 / 来源 -->
     <div v-if="detail" class="detail-mask" @click.self="closeDetail">
       <aside class="detail-drawer">
         <header class="drawer-head">
@@ -110,73 +110,38 @@
             <p class="definition">{{ detail.official_definition || '—' }}</p>
           </section>
 
-          <!-- 1. 价格构成 -->
-          <section class="drawer-section">
-            <h4>价格构成</h4>
-            <div class="price-summary">
-              <div class="price-main">
-                <label>标准配置参考价（百元取整）</label>
-                <strong v-if="detail.standard_price != null">¥{{ fmtPlain(detail.standard_price) }}</strong>
-                <strong v-else class="muted">需人工定价</strong>
-                <span class="basis-tag">标准配置</span>
-                <span class="conf-note">{{ detail.standard_config || '按标准配置模板推算' }}</span>
-              </div>
-              <div class="price-side">
-                <div><label>标配精确值</label><span>{{ fmtMoney(detail.standard_exact) }}</span></div>
-                <div><label>满配参考价</label><span>{{ fmtMoney(detail.full_price) }}</span></div>
-                <div><label>核心底座 (×{{ detail.brand_coef }})</label><span>{{ fmtMoney(detail.base_price) }}</span></div>
-                <div><label>通用部件 (×1.0)</label><span>{{ fmtMoney(detail.generic_price) }}</span></div>
-                <div><label>原整机价</label><span>{{ fmtMoney(detail.original_price) }}</span></div>
-                <div>
-                  <label>标配/原价</label>
-                  <span :class="{ 'deviation-hit': ['偏高', '偏低'].includes(detail.price_deviation) }">
-                    {{ detail.price_ratio != null ? (detail.price_ratio * 100).toFixed(1) + '%' : '—' }}
-                  </span>
-                </div>
-              </div>
-            </div>
-            <div v-if="detail.bom_lines?.length" class="breakdown">
-              <div v-for="ln in detail.bom_lines" :key="ln.pn" class="bd-row">
-                <span class="bd-label">{{ ln.part_class }}</span>
-                <span class="bd-note">{{ ln.description }}（{{ ln.qty }} × {{ fmtPlain(ln.unit_price) }}{{ ln.apply_brand_coef && ln.brand_coef !== 1 ? ` × ${ln.brand_coef}` : '' }}）</span>
-                <span class="bd-val">{{ fmtMoney(ln.subtotal) }}</span>
-              </div>
-              <div class="bd-row total">
-                <span class="bd-label">部件合计</span>
-                <span class="bd-note">模板 {{ detail.template_id }} · 底座×{{ detail.brand_coef }}，通用×1.0</span>
-                <span class="bd-val">{{ fmtMoney(detail.standard_exact) }}</span>
-              </div>
-            </div>
-          </section>
+          <!-- 价格构成（精简）→ 标准配置模板 → 型号配置器，与存储设备库一致 -->
+          <DetailPriceSummary
+            label="标准配置参考价（百元取整）"
+            :price="detail.standard_price"
+            basis="标准配置"
+            :note="templateSourceNote(detail)"
+            :items="templatePriceItems(detail)"
+          />
 
-          <!-- 2. 型号配置（半配/满配对照 + 个性配置） -->
-          <section class="drawer-section">
-            <h4>型号配置</h4>
-            <OtherConfigPanel
-              :device-id="detail.id"
-              :api-base="API_URL"
-              :template-id="detail.template_id"
-              :brand-coef="detail.brand_coef"
-              :lines="detail.bom_lines || []"
-              :adjustments="detail.adjustments || []"
-              :parts="allParts"
-              @changed="refreshDetail"
-            />
-          </section>
+          <DetailTemplateSection
+            :template-id="detail.template_id"
+            :template-name="detail.template_name"
+            tag="当前取价"
+            :prices="templatePrices(detail)"
+            :config="detail.standard_config"
+          >
+            <p v-if="templateSplitNote(detail)" class="muted small tpl-split">{{ templateSplitNote(detail) }}</p>
+              <OtherConfigPanel
+                :device-id="detail.id"
+                :api-base="API_URL"
+                :template-id="detail.template_id"
+                :brand-coef="detail.brand_coef"
+                :lines="detail.bom_lines || []"
+                :adjustments="detail.adjustments || []"
+                :parts="allParts"
+                @changed="refreshDetail"
+              />
+          </DetailTemplateSection>
 
-          <!-- 3. 报价试算（实际配置） -->
-          <section class="drawer-section">
-            <h4>报价试算（实际配置）</h4>
-            <OtherQuoteTrial
-              :device-id="detail.id"
-              :api-base="API_URL"
-              :base-price="detail.standard_price"
-              :lines="detail.bom_lines || []"
-              :parts="allParts"
-            />
-          </section>
+          <DetailConfiguratorSection empty :reason="NO_CONFIGURATOR_REASON" />
 
-          <!-- 4. 规格上限（决定价格的关键硬件边界，交叉核验型号配置） -->
+          <!-- 规格上限（决定价格的关键硬件边界，交叉核验型号配置） -->
           <section class="drawer-section">
             <h4>规格上限</h4>
             <div class="kv-grid four">
@@ -194,7 +159,7 @@
             </div>
           </section>
 
-          <!-- 5. 生命周期（允许暂空以 — 占位） -->
+          <!-- 生命周期（允许暂空以 — 占位） -->
           <section class="drawer-section">
             <h4>生命周期</h4>
             <div class="kv-grid">
@@ -205,7 +170,7 @@
             </div>
           </section>
 
-          <!-- 6. 来源 -->
+          <!-- 来源 -->
           <section class="drawer-section">
             <h4>来源</h4>
             <div class="kv-grid">
@@ -238,7 +203,12 @@ import axios from 'axios'
 import DeviceFilterRail from '../components/device-library/DeviceFilterRail.vue'
 import SpecDetailDrawer from '../components/server/SpecDetailDrawer.vue'
 import OtherConfigPanel from '../components/other/OtherConfigPanel.vue'
-import OtherQuoteTrial from '../components/other/OtherQuoteTrial.vue'
+import DetailPriceSummary from '../components/device-library/DetailPriceSummary.vue'
+import DetailTemplateSection from '../components/device-library/DetailTemplateSection.vue'
+import DetailConfiguratorSection from '../components/device-library/DetailConfiguratorSection.vue'
+import {
+  NO_CONFIGURATOR_REASON, templatePriceItems, templatePrices, templateSourceNote, templateSplitNote,
+} from '../components/device-library/templateDetail'
 import '../styles/device-detail-drawer.css'
 
 const API_URL = import.meta.env.VITE_API_BASE_URL || 'http://localhost:5002'
@@ -303,10 +273,6 @@ function display(v: any) {
 }
 function isUrl(v: any) {
   return typeof v === 'string' && /^https?:\/\//i.test(v)
-}
-function fmtPlain(v: number | null | undefined) {
-  if (v == null || Number.isNaN(v)) return '—'
-  return Math.round(v).toLocaleString()
 }
 function fmtMoney(v: number | null | undefined) {
   if (v == null || Number.isNaN(v)) return '—'

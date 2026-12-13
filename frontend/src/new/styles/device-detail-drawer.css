@@ -172,6 +172,7 @@
 .bd-row.total { border-bottom: none; font-weight: 700; }
 .bd-row.total .bd-val { color: #fff; }
 
+.tpl-split { margin-bottom: 0.6rem; line-height: 1.55; }
 .warn-line { margin: 0.5rem 0 0; color: #f0c27a; font-size: 0.78rem; }
 .muted { color: var(--muted); }
 .small { font-size: 0.76rem; margin: 0; }

@@ -284,37 +284,43 @@
             </div>
           </section>
 
-          <section class="drawer-section">
-            <h4>价格构成</h4>
-            <div class="price-summary">
-              <div class="price-main">
-                <label>整机参考价（百元取整）</label>
-                <strong v-if="detail.reference_price != null">
-                  ¥{{ fmtMoney(detail.reference_price) }}<span class="conf-badge large">{{ detail.confidence }} 级</span>
-                </strong>
-                <strong v-else class="muted">{{ detail.price_status }}</strong>
-                <span class="basis-tag">{{ detail.price_basis }}</span>
-                <span v-if="detail.confidence_note" class="conf-note">{{ detail.confidence_note }}</span>
-              </div>
-              <div class="price-side">
-                <div><label>修正后整机价（精确）</label><span>{{ moneyOrDash(detail.corrected_price) }}</span></div>
-                <div><label>部件合计</label><span>{{ moneyOrDash(detail.anchor_price) }}</span></div>
-                <div><label>品牌系数（CPU+底座）</label><span>{{ detail.brand_coefficient ?? '—' }}</span></div>
-                <div><label>满配参考价</label><span>{{ moneyOrDash(detail.full_price) }}</span></div>
-                <div><label>原整机价</label><span>{{ moneyOrDash(detail.original_price) }}</span></div>
-                <div>
-                  <label>修正/原价</label>
-                  <span :class="{ 'deviation-hit': ['偏高', '偏低'].includes(detail.price_deviation) }">
-                    {{ detail.corrected_ratio != null ? (detail.corrected_ratio * 100).toFixed(1) + '%' : '—' }}
-                    <template v-if="['偏高', '偏低'].includes(detail.price_deviation)">（{{ detail.price_deviation }}，请复核）</template>
-                  </span>
-                </div>
+          <DetailPriceSummary
+            :price="detail.reference_price"
+            :empty-text="detail.price_status"
+            :confidence="detail.reference_price != null ? detail.confidence : null"
+            :basis="detail.price_basis"
+            :note="detail.confidence_note"
+            :items="priceItems"
+          >
+            <div v-if="modelAdjustments.length" class="adjust-brief">
+              <div class="adjust-brief-head">型号调整（已计入整机价，明细见下方标准配置模板）</div>
+              <div v-for="a in modelAdjustments" :key="a.id ?? adjustSummary(a)" class="bd-row">
+                <span class="bd-label">{{ a.action }}</span>
+                <span class="bd-note" :title="a.reason || ''">{{ adjustSummary(a) }}<template v-if="isBaseSwap(a)">（Dell 独有底座，按部件价、品牌系数 {{ detail.base_brand_coefficient ?? '—' }}）</template><template v-else-if="a.reason"> · {{ a.reason }}</template></span>
+                <span class="bd-val">{{ isBaseSwap(a) ? '计入底座' : fmtDelta(a.delta) }}</span>
               </div>
             </div>
             <p v-if="detail.pricing_scope === '不适用本模型'" class="muted small">
               {{ detail.machine_class }} 将单独建立专属定价模型（待建），目前报价时需人工定价；原整机价仅作参考。
             </p>
-            <div v-else-if="detail.template_id" class="breakdown">
+            <p v-else-if="!detail.template_id" class="muted small">未套用标准配置模板，报价时需人工定价；原整机价仅作参考。</p>
+            <p v-for="w in detail.warnings" :key="w" class="warn-line">{{ w }}</p>
+          </DetailPriceSummary>
+
+          <DetailTemplateSection
+            :template-id="detail.pricing_scope !== '不适用本模型' ? detail.template_id : null"
+            :template-name="detail.template?.form ? `${detail.template.form} · ${detail.tier || '—'} · ${detail.generation || '—'}` : null"
+            tag="当前取价"
+            :prices="[
+              { label: '部件合计', value: detail.anchor_price },
+              { label: '修正后整机价', value: detail.corrected_price },
+              { label: '满配参考价', value: detail.full_price },
+              { label: '型号调整（非底座）', value: detail.adjust_price },
+            ]"
+            :config="detail.template?.standard_config"
+            :empty-text="detail.pricing_scope === '不适用本模型' ? `${detail.machine_class || '该类'}不适用标准配置模板，待建专属定价模型。` : '未套用标准配置模板。'"
+          >
+            <div class="breakdown">
               <div class="bd-row">
                 <span class="bd-label">CPU / 模块</span>
                 <span class="bd-note">{{ detail.cpu_pn || '—' }}<template v-if="detail.cpu_qty"> × {{ detail.cpu_qty }}</template><template v-if="detail.cpu_unit_price != null"> @ {{ fmtMoney(detail.cpu_unit_price) }}</template></span>
@@ -325,18 +331,18 @@
               <div class="bd-row"><span class="bd-label">RAID</span><span class="bd-note"></span><span class="bd-val">{{ moneyOrDash(detail.raid_price) }}</span></div>
               <div class="bd-row"><span class="bd-label">GPU</span><span class="bd-note"></span><span class="bd-val">{{ moneyOrDash(detail.gpu_price) }}</span></div>
               <div v-if="detail.other_price" class="bd-row"><span class="bd-label">机柜 / 扩展组件</span><span class="bd-note">节点、供电散热、互联等 BOM 合计（明细见下方型号配置）</span><span class="bd-val">{{ moneyOrDash(detail.other_price) }}</span></div>
-              <div class="bd-row"><span class="bd-label">底座</span><span class="bd-note">{{ detail.template?.base_formula || '' }}</span><span class="bd-val">{{ moneyOrDash(detail.base_price) }}</span></div>
-              <div v-if="detail.adjust_price" class="bd-row"><span class="bd-label">型号调整</span><span class="bd-note">非 CPU 调整，不乘品牌系数；明细见下方型号配置</span><span class="bd-val">{{ moneyOrDash(detail.adjust_price) }}</span></div>
-              <div class="bd-row total"><span class="bd-label">部件合计</span><span class="bd-note">模板 {{ detail.template_id }} · {{ detail.tier }} · {{ detail.generation }}<template v-if="detail.generation_basis">（{{ detail.generation_basis }}）</template></span><span class="bd-val">{{ moneyOrDash(detail.anchor_price) }}</span></div>
+              <div class="bd-row"><span class="bd-label">底座</span><span class="bd-note" :title="baseNote">{{ baseNote }}</span><span class="bd-val">{{ moneyOrDash(detail.base_price) }}</span></div>
+              <div v-if="detail.adjust_price" class="bd-row"><span class="bd-label">型号调整</span><span class="bd-note">非 CPU、非底座调整，不乘品牌系数；明细见下表</span><span class="bd-val">{{ moneyOrDash(detail.adjust_price) }}</span></div>
+              <div class="bd-row total"><span class="bd-label">部件合计</span><span class="bd-note">模板 {{ detail.template_id }} · {{ detail.config_type_id || '—' }}<template v-if="detail.generation_basis">（{{ detail.generation_basis }}）</template> · 未乘品牌系数</span><span class="bd-val">{{ moneyOrDash(detail.anchor_price) }}</span></div>
             </div>
-            <p v-else class="muted small">未套用标准配置模板，报价时需人工定价；原整机价仅作参考。</p>
-            <p v-for="w in detail.warnings" :key="w" class="warn-line">{{ w }}</p>
-          </section>
+            <DeviceConfigPanel v-if="detail.standard_id" :device-id="detail.id" @changed="refreshDetail" />
+          </DetailTemplateSection>
 
-          <section v-if="detail.template_id && detail.pricing_scope !== '不适用本模型' && detail.standard_id" class="drawer-section">
-            <h4>型号配置</h4>
-            <DeviceConfigPanel :device-id="detail.id" @changed="refreshDetail" />
-          </section>
+          <DetailConfiguratorSection
+            empty
+            title="主机暂无型号配置器。"
+            reason="主机还没有建选项组和可选件表，整机价按上方标准配置模板计价；型号调整（含 Dell 独有底座替换）已在标准配置模板的部件构成里逐行标出，并计入价格构成。"
+          />
 
           <section v-if="detail.chassis_compat" class="drawer-section">
             <h4>机箱兼容 · {{ detail.chassis_compat.family }}</h4>
@@ -448,6 +454,11 @@ import DeviceFilterRail from '../components/device-library/DeviceFilterRail.vue'
 import DeviceConfigPanel from '../components/server/DeviceConfigPanel.vue'
 import FrameTrial from '../components/server/FrameTrial.vue'
 import SpecDetailDrawer from '../components/server/SpecDetailDrawer.vue'
+import { BASE_LINE, adjustSummary, fmtDelta, type AdjustmentItem } from '../components/server/serverConfig'
+import DetailPriceSummary from '../components/device-library/DetailPriceSummary.vue'
+import type { PriceSideItem } from '../components/device-library/templateDetail'
+import DetailTemplateSection from '../components/device-library/DetailTemplateSection.vue'
+import DetailConfiguratorSection from '../components/device-library/DetailConfiguratorSection.vue'
 
 defineEmits<{ (e: 'open-spec', specId: number): void }>()
 const activeSpecId = ref<number | null>(null)
@@ -501,6 +512,39 @@ const detail = ref<DeviceRow | null>(null)
 const detailLoading = ref(false)
 const activeImageIndex = ref(0)
 const activeImage = computed(() => detail.value?.images?.[activeImageIndex.value] ?? null)
+
+const modelAdjustments = computed<AdjustmentItem[]>(() =>
+  (detail.value?.adjustments || []).filter((a: AdjustmentItem) => a.layer === '型号'))
+
+function isBaseSwap(a: AdjustmentItem) {
+  return a.action === '替换' && (a.pn === BASE_LINE || a.part_class === BASE_LINE)
+}
+
+const priceItems = computed<PriceSideItem[]>(() => {
+  const d = detail.value || {}
+  const hit = ['偏高', '偏低'].includes(d.price_deviation)
+  const ratio = d.corrected_ratio != null ? `${(d.corrected_ratio * 100).toFixed(1)}%` : null
+  const k = d.brand_coefficient
+  const baseK = d.base_brand_coefficient
+  const coef = k == null ? null : (baseK != null && baseK !== k ? `CPU ${k} · 底座 ${baseK}` : String(k))
+  return [
+    { label: '修正后整机价（精确）', value: d.corrected_price },
+    { label: '满配参考价', value: d.full_price },
+    { label: '品牌系数（CPU+底座）', value: coef },
+    { label: '原整机价', value: d.original_price },
+    { label: '修正/原价', value: ratio && hit ? `${ratio}（${d.price_deviation}，请复核）` : ratio, hit, wide: true },
+  ]
+})
+
+const baseNote = computed(() => {
+  const d = detail.value
+  if (!d) return ''
+  const swap = modelAdjustments.value.find(isBaseSwap)
+  const formula = d.template?.base_formula || ''
+  if (!swap) return formula
+  const tplBase = d.template?.base_computed
+  return `型号调整：模板底座${tplBase != null ? ` ${fmtMoney(tplBase)}` : ''}（${formula || '模板公式'}）替换为 ${swap.new_pn}，按部件价计，品牌系数 ${d.base_brand_coefficient ?? '—'}`
+})
 
 const totalPages = computed(() => Math.max(1, Math.ceil(total.value / pageSize)))
 const activeFilterCount = computed(() => Object.values(filters).filter(v => v?.length).length)
@@ -1207,6 +1251,8 @@ onMounted(async () => {
 .definition { margin: 0; line-height: 1.7; font-size: 0.88rem; }
 
 .compat-lead { margin: 0 0 0.6rem; font-size: 0.82rem; line-height: 1.6; }
+.adjust-brief { border-top: 1px solid var(--line); margin-top: 0.2rem; }
+.adjust-brief-head { padding: 0.55rem 0 0.15rem; font-size: 0.74rem; color: #f0c27a; }
 .compat-list { display: flex; flex-wrap: wrap; gap: 8px; }
 .compat-list :deep(.el-button + .el-button) { margin-left: 0; }
 .compat-price { margin-left: 0.5rem; opacity: 0.7; font-variant-numeric: tabular-nums; }

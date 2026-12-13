@@ -115,7 +115,7 @@
       </footer>
     </section>
 
-    <!-- 详情抽屉（严格遵守 6 大必备板块规范：价格构成 / 型号配置 / 报价试算 / 规格上限 / 生命周期 / 来源） -->
+    <!-- 详情抽屉：官方产品定义 → 价格构成 → 标准配置模板 → 型号配置器 → 规格上限 / 生命周期 / 来源 -->
     <div v-if="detail" class="detail-mask" @click.self="closeDetail">
       <aside class="detail-drawer">
         <header class="drawer-head">
@@ -165,81 +165,41 @@
             <p class="definition">{{ detail.spec_summary || '—' }}</p>
           </section>
 
-          <!-- 1. 价格构成 -->
-          <section class="drawer-section">
-            <h4>价格构成</h4>
-            <div class="price-summary">
-              <div class="price-main">
-                <label>
-                  {{ detail.software_nature === '开源软件·支持基准' ? '商业支持订阅等效基准（百元取整）' : '标准配置参考价（百元取整）' }}
-                </label>
-                <strong v-if="detail.standard_price != null">¥{{ fmt(detail.standard_price) }}</strong>
-                <strong v-else class="muted">{{ detail.non_pricing_label || '不独立计软件原值' }}</strong>
-                <span class="basis-tag">{{ detail.software_nature || '标准口径' }}</span>
-                <span class="conf-note">{{ detail.std_scope_desc || detail.classify_basis || '—' }}</span>
-              </div>
-              <div class="price-side">
-                <div><label>标配精确值</label><span>{{ money(detail.standard_exact) }}</span></div>
-                <div><label>企业规模参考价</label><span>{{ money(detail.full_price) }}</span></div>
-                <div><label>平台底座 (×{{ detail.brand_coef ?? '—' }})</label><span>{{ money(detail.base_price) }}</span></div>
-                <div><label>授权/支持包 (×1.0)</label><span>{{ money(detail.generic_price) }}</span></div>
-                <div><label>原表登记价</label><span>{{ money(detail.original_price) }}</span></div>
-                <div>
-                  <label>标配/原价</label>
-                  <span :class="{ 'deviation-hit': detail.price_ratio != null && (detail.price_ratio >= 2 || detail.price_ratio <= 0.5) }">
-                    {{ detail.price_ratio != null ? (detail.price_ratio * 100).toFixed(1) + '%' : '—' }}
-                  </span>
-                </div>
-              </div>
-            </div>
-            <div v-if="detail.bom_lines?.length" class="breakdown">
-              <div v-for="l in detail.bom_lines" :key="l.pn" class="bd-row">
-                <span class="bd-label">{{ l.part_class || l.pn }}</span>
-                <span class="bd-note">
-                  {{ l.description }}（{{ l.qty }} × {{ fmt(l.unit_price) }}{{ l.apply_brand_coef && l.brand_coef !== 1 ? ` × ${l.brand_coef}` : '' }}）
-                </span>
-                <span class="bd-val">{{ money(l.subtotal) }}</span>
-              </div>
-              <div class="bd-row total">
-                <span class="bd-label">标准起配合计</span>
-                <span class="bd-note">
-                  模板 {{ detail.template_id }}
-                  <template v-if="detail.est_annual_maint != null"> · 模拟8%维保年费约 ¥{{ fmt(detail.est_annual_maint) }}</template>
-                </span>
-                <span class="bd-val">{{ money(detail.standard_exact) }}</span>
-              </div>
-            </div>
-          </section>
+          <!-- 价格构成（精简）→ 标准配置模板 → 型号配置器，与存储设备库一致 -->
+          <DetailPriceSummary
+            :label="detail.software_nature === '开源软件·支持基准' ? '商业支持订阅等效基准（百元取整）' : '标准配置参考价（百元取整）'"
+            :price="detail.standard_price"
+            :empty-text="detail.non_pricing_label || '不独立计软件原值'"
+            :basis="detail.software_nature || '标准口径'"
+            :note="templateSourceNote(detail)"
+            :items="templatePriceItems(detail, SW_LABELS)"
+          />
 
-          <!-- 2. 型号配置 -->
-          <section class="drawer-section">
-            <h4>型号配置</h4>
-            <SoftwareConfigPanel
-              :device-id="detail.id"
-              :api-base="API_URL"
-              :template-id="detail.template_id"
-              :in-standalone-pricing="detail.in_standalone_pricing"
-              :lines="detail.bom_lines || []"
-              :adjustments="detail.adjustments || []"
-              :parts="allParts"
-              @changed="refreshDetail"
-            />
-          </section>
+          <DetailTemplateSection
+            :template-id="detail.template_id"
+            :template-name="detail.template_name"
+            tag="当前取价"
+            :prices="templatePrices(detail, SW_LABELS)"
+            :config="detail.std_scope_desc"
+            empty-text="随硬件附带系统或跨类物理一体机，不独立计软件价，没有授权配置模板。"
+          >
+            <p v-if="templateSplitNote(detail, SW_LABELS)" class="muted small tpl-split">{{ templateSplitNote(detail, SW_LABELS) }}</p>
+            <p v-if="detail.est_annual_maint != null" class="muted small tpl-split">模拟 8% 维保年费约 ¥{{ fmt(detail.est_annual_maint) }}</p>
+              <SoftwareConfigPanel
+                :device-id="detail.id"
+                :api-base="API_URL"
+                :template-id="detail.template_id"
+                :in-standalone-pricing="detail.in_standalone_pricing"
+                :lines="detail.bom_lines || []"
+                :adjustments="detail.adjustments || []"
+                :parts="allParts"
+                @changed="refreshDetail"
+              />
+          </DetailTemplateSection>
 
-          <!-- 3. 报价试算（实际配置） -->
-          <section class="drawer-section">
-            <h4>报价试算（实际配置）</h4>
-            <SoftwareQuoteTrial
-              :device-id="detail.id"
-              :api-base="API_URL"
-              :in-standalone-pricing="detail.in_standalone_pricing"
-              :default-part-pn="scalablePartPn"
-              :parts="allParts"
-              :model-standard-price="detail.standard_price"
-            />
-          </section>
+          <DetailConfiguratorSection empty :reason="NO_CONFIGURATOR_REASON" />
 
-          <!-- 4. 规格上限 -->
+          <!-- 规格上限 -->
           <section class="drawer-section">
             <h4>规格上限</h4>
             <div class="kv-grid four">
@@ -256,7 +216,7 @@
             </div>
           </section>
 
-          <!-- 5. 生命周期 -->
+          <!-- 生命周期 -->
           <section class="drawer-section">
             <h4>生命周期</h4>
             <div class="kv-grid four">
@@ -270,7 +230,7 @@
             </div>
           </section>
 
-          <!-- 6. 来源 -->
+          <!-- 来源 -->
           <section class="drawer-section">
             <h4>来源</h4>
             <div class="kv-grid">
@@ -300,7 +260,12 @@ import axios from 'axios'
 import DeviceFilterRail, { type FacetOption } from '../components/device-library/DeviceFilterRail.vue'
 import SpecDetailDrawer from '../components/server/SpecDetailDrawer.vue'
 import SoftwareConfigPanel from '../components/software/SoftwareConfigPanel.vue'
-import SoftwareQuoteTrial from '../components/software/SoftwareQuoteTrial.vue'
+import DetailPriceSummary from '../components/device-library/DetailPriceSummary.vue'
+import DetailTemplateSection from '../components/device-library/DetailTemplateSection.vue'
+import DetailConfiguratorSection from '../components/device-library/DetailConfiguratorSection.vue'
+import {
+  NO_CONFIGURATOR_REASON, templatePriceItems, type TemplateLabels, templatePrices, templateSourceNote, templateSplitNote,
+} from '../components/device-library/templateDetail'
 import '../styles/device-detail-drawer.css'
 
 const API_URL = (import.meta.env.VITE_API_BASE_URL || 'http://localhost:5002').replace(/\/$/, '')
@@ -344,11 +309,7 @@ const specDrawerId = ref<number | null>(null)
 
 const totalPages = computed(() => Math.max(1, Math.ceil(total.value / pageSize.value)))
 const activeFilterCount = computed(() => Object.values(filters).reduce((sum, arr) => sum + (arr?.length || 0), 0))
-const scalablePartPn = computed(() => {
-  const lines = detail.value?.bom_lines || []
-  const sc = lines.find((l: any) => l.is_scalable) || lines[0]
-  return sc?.pn || ''
-})
+const SW_LABELS: TemplateLabels = { full: '企业规模参考价', original: '原表登记价', base: '平台底座', generic: '授权/支持包' }
 
 const fmt = (n: number | null | undefined) => n == null || Number.isNaN(n) ? '—' : Math.round(n).toLocaleString('zh-CN')
 const money = (n: number | null | undefined) => n == null || Number.isNaN(n) ? '—' : `¥${Math.round(n).toLocaleString('zh-CN')}`
