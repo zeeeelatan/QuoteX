@@ -1,0 +1,1228 @@
+[
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "standard_id": "STO-00455",
+    "series": "Connectrix",
+    "model": "DS-500B",
+    "disposition": "仍未找到",
+    "confidence": "低",
+    "summary": "戴尔 switchType 表里是 DS-5000B，没有 DS-500B。",
+    "basis": "浏览器打开戴尔文章 000082340。switchtype 58.y 写 DS-5000B / Brocade 5000 (Pulsar2) / 32 port / 1, 2, 4 Gbit.sec。全文没有 DS-500B。500 和 5000 不是连字符或大小写差别，不改名，也不把 32 口写入。文章写 Not all product versions are identified in this article，这张表不能当成完整官方清单，所以不记删除候选。现行 Connectrix 目录页也没有 DS-500B。",
+    "searched_urls": [
+      "https://www.dell.com/support/kbdoc/en-us/000082340/emc112746-brocade-switch-types-versus-asic-versus-fos-family-code",
+      "https://www.dell.com/en-us/shop/storage-servers-and-networking-for-business/sf/connectrix-san",
+      "https://www.manualslib.com/products/Emc-Connectrix-Ds-5000b-10804609.html"
+    ],
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "standard_id": "STO-00457",
+    "series": "Connectrix",
+    "model": "DS-5300B",
+    "disposition": "待核",
+    "official_model": "DS-5300B",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://www.dell.com/support/kbdoc/en-us/000082340/emc112746-brocade-switch-types-versus-asic-versus-fos-family-code",
+    "confidence": "中",
+    "fields": [
+      {
+        "section": "对照",
+        "name": "Switchtype 64.y",
+        "value": "DS-5300B / Brocade 5300 (Thor) / 80 port / 1, 2, 4, 8 Gbit.sec"
+      },
+      {
+        "section": "端口",
+        "name": "端口",
+        "value": "80 port"
+      },
+      {
+        "section": "性能",
+        "name": "速率",
+        "value": "1, 2, 4, 8 Gbit.sec"
+      },
+      {
+        "section": "软件",
+        "name": "FOS family",
+        "value": "6.1 / -"
+      },
+      {
+        "section": "芯片",
+        "name": "ASIC",
+        "value": "(9x) Goldeneye2"
+      }
+    ],
+    "summary": "戴尔支持文章把 DS-5300B 记成 80 口，速率 1、2、4、8 Gbit/s。",
+    "basis": "浏览器打开 Connectrix Brocade B-Series switchType 文章，最后修改 29 Jul 2025。表头是 Switchtype、DELL Technologies / Brocade assignment / port / speed、FOS family、ASIC。64.y 这一行原文是 DS-5300B / Brocade 5300 (Thor) / 80 port / 1, 2, 4, 8 Gbit.sec，旁边两格是 6.1 / - 和 (9x) Goldeneye2。66.y 的 DS-5100B 是 40 port，没有写入。文章说明不是全部型号，但这行自己写了 DS-5300B。 复核时页面或 PDF 正文里没有该型号",
+    "searched_urls": [
+      "https://www.dell.com/support/kbdoc/en-us/000082340/emc112746-brocade-switch-types-versus-asic-versus-fos-family-code",
+      "https://www.dell.com/en-us/shop/storage-servers-and-networking-for-business/sf/connectrix-san",
+      "https://www.dell.com/support/product-details/en-nz/product/connectrix/resources/manuals"
+    ],
+    "pdf_url": "",
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 5,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "页面需要浏览器渲染，正文里没有看到型号"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "standard_id": "STO-00458",
+    "series": "Connectrix",
+    "model": "DS-6005B",
+    "disposition": "仍未找到",
+    "confidence": "低",
+    "summary": "switchType 表和现行 Connectrix 目录都没有 DS-6005B。",
+    "basis": "浏览器打开的 000082340 有 DS-300B、DS-5000B、DS-5100B、DS-5300B，没有 DS-6005B。现行产品页的交换机是 DS-6610B、DS-6630B、DS-7710B、DS-7720B、DS-7730B、DS-8820B。DS-6505B 的数字不同，不改名，也不把 12 口或 24 口上限写入。文章写明表内不是全部版本，不能据此记删除候选。",
+    "searched_urls": [
+      "https://www.dell.com/support/kbdoc/en-us/000082340/emc112746-brocade-switch-types-versus-asic-versus-fos-family-code",
+      "https://www.dell.com/en-us/shop/storage-servers-and-networking-for-business/sf/connectrix-san",
+      "https://www.delltechnologies.com/asset/en-ca/products/networking/technical-support/l914-cnx-family-ds.pdf"
+    ],
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "standard_id": "STO-00466",
+    "series": "Connectrix",
+    "model": "DS-80B2",
+    "disposition": "仍未找到",
+    "confidence": "低",
+    "summary": "表里是 8 口的 DS-8B2，没有 DS-80B2。",
+    "basis": "000082340 的 16.y 是 DS-8B2 / 3200 series (Mojo Lite) / 8 port / 1, 2 Gbit.sec，3.y 是 DS-8B，27.y 是 DS-8B3。没有 DS-80B2。80 和 8 不是空格或连字符差别，不把 DS-8B2 的 8 口写入。表不完整，不记删除候选。",
+    "searched_urls": [
+      "https://www.dell.com/support/kbdoc/en-us/000082340/emc112746-brocade-switch-types-versus-asic-versus-fos-family-code",
+      "https://www.dell.com/en-us/shop/storage-servers-and-networking-for-business/sf/connectrix-san"
+    ],
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "standard_id": "STO-00467",
+    "series": "Connectrix",
+    "model": "DS-8B2",
+    "disposition": "待核",
+    "official_model": "DS-8B2",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://www.dell.com/support/kbdoc/en-us/000082340/emc112746-brocade-switch-types-versus-asic-versus-fos-family-code",
+    "confidence": "中",
+    "fields": [
+      {
+        "section": "对照",
+        "name": "Switchtype 16.y",
+        "value": "DS-8B2 / 3200 series (Mojo Lite) / 8 port / 1, 2 Gbit.sec"
+      },
+      {
+        "section": "端口",
+        "name": "端口",
+        "value": "8 port"
+      },
+      {
+        "section": "性能",
+        "name": "速率",
+        "value": "1, 2 Gbit.sec"
+      },
+      {
+        "section": "软件",
+        "name": "FOS family",
+        "value": "4.x"
+      },
+      {
+        "section": "芯片",
+        "name": "ASIC",
+        "value": "BLOOM"
+      }
+    ],
+    "summary": "戴尔支持文章把 DS-8B2 记成 8 口、1 和 2 Gbit/s。",
+    "basis": "浏览器打开 000082340。16.y 这一行是 DS-8B2 / 3200 series (Mojo Lite) / 8 port / 1, 2 Gbit.sec，FOS 列是 4.x，ASIC 是 BLOOM。3.y 的 DS-8B 是 1 Gbit.sec，27.y 的 DS-8B3 没有写成这台的端口数。 复核时页面或 PDF 正文里没有该型号",
+    "searched_urls": [
+      "https://www.dell.com/support/kbdoc/en-us/000082340/emc112746-brocade-switch-types-versus-asic-versus-fos-family-code",
+      "https://www.dell.com/support/kbdoc/en-us/000071532/connectrix-how-to-find-a-dell-emc-connectrix-switch-serial-number"
+    ],
+    "pdf_url": "",
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 5,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "页面需要浏览器渲染，正文里没有看到型号"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "standard_id": "STO-00468",
+    "series": "Connectrix",
+    "model": "ED-10000M",
+    "disposition": "待核",
+    "official_model": "ED-10000M",
+    "source_kind": "三方",
+    "source_name": "EMC SAN Product Description Guide",
+    "page_url": "https://community.hpe.com/hpeb/attachments/hpeb/itrc-248/20712/1/279309.pdf",
+    "pdf_url": "https://community.hpe.com/hpeb/attachments/hpeb/itrc-248/20712/1/279309.pdf",
+    "confidence": "低",
+    "fields": [
+      {
+        "section": "端口",
+        "name": "端口规模",
+        "value": "The 4 Gb/s-ready ED-10000M enterprise director supports up to 256 ports delivering the highest port density in a single director."
+      },
+      {
+        "section": "链路",
+        "name": "10 Gb",
+        "value": "New features include dynamic partitioning and 10 Gb ports that can be used for inter-switch links (ISLs)."
+      },
+      {
+        "section": "线卡",
+        "name": "最少线卡",
+        "value": "The ED-10000M supports a minimum of two line modules (LIMs)."
+      },
+      {
+        "section": "线卡",
+        "name": "32 口线卡",
+        "value": "32 ports at 1 Gb/2 Gb per second shortwave or longwave"
+      },
+      {
+        "section": "线卡",
+        "name": "24+2 线卡",
+        "value": "24 ports at 1 Gb/2 Gb per second shortwave or longwave plus 2 ports at 10 Gbps shortwave"
+      },
+      {
+        "section": "线卡",
+        "name": "16+4 线卡",
+        "value": "16 ports at 1 Gb/2 Gb per second shortwave or longwave plus 4 ports at 10 Gbps shortwave"
+      },
+      {
+        "section": "性能",
+        "name": "汇总表速率",
+        "value": "2 Gb/s and 10Gb/s"
+      },
+      {
+        "section": "性能",
+        "name": "端口带宽",
+        "value": "High bandwidth — Each port provides full-duplex serial data transfer at a rate of 2.125 Gb/s."
+      },
+      {
+        "section": "时延",
+        "name": "时延",
+        "value": "Low latency — The latency is less than two microseconds between transmission of a frame at a source port to receipt of the frame at the corresponding destination port (with no port contention)."
+      },
+      {
+        "section": "软件",
+        "name": "标配软件",
+        "value": "The ED-10000M standard software includes the essential firmware, Element Manager, SANtegrity Binding, Dynamic Partitioning and Remote Fabrics."
+      },
+      {
+        "section": "协议",
+        "name": "协议",
+        "value": "FCP, FICON"
+      },
+      {
+        "section": "可靠性",
+        "name": "控制处理器",
+        "value": "Redundant Control Processors (CTPs), power, and cooling units."
+      }
+    ],
+    "summary": "EMC 产品说明把 ED-10000M 写成最多 256 口，线卡为 32 口、24+2 或 16+4，速率 2 Gb/s 和 10 Gb/s。",
+    "basis": "curl 下载并用 pdftotext -layout 阅读 EMC SAN Product Description Guide。ED-10000M 专段写 up to 256 ports，以及三种 LIM。汇总表 ED-10000M 行是 256 口、Ports/Blade 为 32-, 26-, and 20-、Max. Port Speed 为 2 Gb/s and 10Gb/s、协议 FCP, FICON。2.125 Gb/s 和小于 2 微秒时延在标题为 ED-10000M and ED-140M 的共同条目里，没有把 ED-140M 行的 140 口和 4 口线卡写入。戴尔 Brocade switchType 表没有 McData 的 ED-10000M。这份 PDF 挂在 HPE 社区附件，不是 dell.com，置信度低。 三方来源缺少来源名称、完整地址，或地址是论坛百科",
+    "searched_urls": [
+      "https://community.hpe.com/hpeb/attachments/hpeb/itrc-248/20712/1/279309.pdf",
+      "https://www.dell.com/support/kbdoc/en-us/000082340/emc112746-brocade-switch-types-versus-asic-versus-fos-family-code",
+      "https://www.webwire.com/ViewPressRel.asp?aId=10706"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "只有论坛百科或地址不完整"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "standard_id": "STO-00469",
+    "series": "Connectrix",
+    "model": "ED-48000B",
+    "disposition": "待核",
+    "official_model": "ED-48000B",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://www.dell.com/support/kbdoc/en-us/000082340/emc112746-brocade-switch-types-versus-asic-versus-fos-family-code",
+    "confidence": "中",
+    "fields": [
+      {
+        "section": "对照",
+        "name": "Switchtype 42.y",
+        "value": "ED-48000B / 48000 series (Saturn) / 256 port / 1, 2, 4 Gbit.sec"
+      },
+      {
+        "section": "端口",
+        "name": "端口",
+        "value": "256 port"
+      },
+      {
+        "section": "性能",
+        "name": "速率",
+        "value": "1, 2, 4 Gbit.sec"
+      },
+      {
+        "section": "软件",
+        "name": "FOS family",
+        "value": "5.x"
+      },
+      {
+        "section": "芯片",
+        "name": "ASIC",
+        "value": "CONDOR"
+      }
+    ],
+    "summary": "戴尔支持文章把 ED-48000B 记成 256 口、1/2/4 Gbit/s。",
+    "basis": "浏览器打开 000082340。42.y 这一行是 ED-48000B / 48000 series (Saturn) / 256 port / 1, 2, 4 Gbit.sec，FOS 列 5.x，ASIC 为 CONDOR。另用 pdftotext 读过 EMC SAN Product Description Guide，其中也写 256-port 和 1、2、4 Gb/s；那份 PDF 不在 dell.com，本条字段只取戴尔文章这一行。 复核时页面或 PDF 正文里没有该型号",
+    "searched_urls": [
+      "https://www.dell.com/support/kbdoc/en-us/000082340/emc112746-brocade-switch-types-versus-asic-versus-fos-family-code",
+      "https://community.hpe.com/hpeb/attachments/hpeb/itrc-248/20712/1/279309.pdf"
+    ],
+    "pdf_url": "",
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 5,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "页面需要浏览器渲染，正文里没有看到型号"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "standard_id": "STO-00470",
+    "series": "Connectrix",
+    "model": "ED-8510-4B",
+    "disposition": "待核",
+    "confidence": "低",
+    "summary": "戴尔文章写的是 ED-DCX8510-4B，库内型号少了 DCX。",
+    "basis": "浏览器打开 000082340。121.y 是 ED-DCX8510-4B / Brocade DCX 8510-4 / 192 @ 16Gbs or 256 @ 8Gbs / 16 Gbit.sec。没有 ED-8510-4B。中间的 DCX 不是大小写、空格、连字符或订货前后缀，不改名。120.y 的 ED-DCX8510-8B 是 384 @ 16Gbs or 512 @ 8Gbs，两行都没有写入。",
+    "searched_urls": [
+      "https://www.dell.com/support/kbdoc/en-us/000082340/emc112746-brocade-switch-types-versus-asic-versus-fos-family-code",
+      "https://www.dell.com/en-us/shop/storage-servers-and-networking-for-business/sf/connectrix-san"
+    ],
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "页面需要浏览器渲染，正文里没有看到型号"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "standard_id": "STO-00471",
+    "series": "Connectrix",
+    "model": "ED-8510-8B",
+    "disposition": "待核",
+    "confidence": "低",
+    "summary": "戴尔文章写的是 ED-DCX8510-8B，库内型号少了 DCX。",
+    "basis": "000082340 的 120.y 是 ED-DCX8510-8B / Brocade DCX 8510-8 / 384 @ 16Gbs or 512 @ 8Gbs / 16 Gbit.sec。没有 ED-8510-8B。DCX 不能按连字符删掉后改名。121.y 的 4 槽机箱端口数没有写入。",
+    "searched_urls": [
+      "https://www.dell.com/support/kbdoc/en-us/000082340/emc112746-brocade-switch-types-versus-asic-versus-fos-family-code",
+      "https://www.dell.com/en-us/shop/storage-servers-and-networking-for-business/sf/connectrix-san"
+    ],
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "standard_id": "STO-00472",
+    "series": "Connectrix",
+    "model": "ED-DCX-4S-B",
+    "disposition": "完全匹配",
+    "official_model": "ED-DCX-4S-B",
+    "source_kind": "三方",
+    "source_name": "Andover Consulting Group（EMC 手册转载）",
+    "page_url": "https://andovercg.com/datasheets/brocade-emc-ED-DCX-4S-B-backbone-switch.pdf",
+    "pdf_url": "https://andovercg.com/datasheets/brocade-emc-ED-DCX-4S-B-backbone-switch.pdf",
+    "confidence": "低",
+    "fields": [
+      {
+        "section": "端口",
+        "name": "机箱端口",
+        "value": "Up to 192 port horizontal chassis with four usable port blades (in addition to two core switching and two core processing blades)."
+      },
+      {
+        "section": "端口",
+        "name": "Fibre Channel Ports",
+        "value": "Up to 192 ports, universal (E_Port, F_Port, FL_Port, EX_Port, and M_Port)"
+      },
+      {
+        "section": "性能",
+        "name": "Performance",
+        "value": "1.063 Gbps line speed, full duplex\n2.125 Gbps line speed, full duplex\n4.25 Gbps line speed, full duplex\n8.50 Gbps line speed, full duplex\n10.51875 Gbps line speed, full duplex (with PB-48K-10G-6 blade)"
+      },
+      {
+        "section": "性能",
+        "name": "Aggregate I/O bandwidth",
+        "value": "3 Tbps per chassis"
+      },
+      {
+        "section": "架构",
+        "name": "System architecture",
+        "value": "Nonblocking shared memory"
+      },
+      {
+        "section": "外形",
+        "name": "Height",
+        "value": "61.24 cm (24.11 in./8U)"
+      },
+      {
+        "section": "外形",
+        "name": "Width",
+        "value": "43.74 cm (17.22 in.)"
+      },
+      {
+        "section": "外形",
+        "name": "Depth",
+        "value": "61.29 cm (24.09 in.)"
+      },
+      {
+        "section": "外形",
+        "name": "192-port configuration with four PB-DCX-48P port blades",
+        "value": "68 kg (150 lb.)"
+      },
+      {
+        "section": "电源",
+        "name": "电源",
+        "value": "Two 100 to 240 VAC power supplies."
+      },
+      {
+        "section": "环境",
+        "name": "Ambient temperature",
+        "value": "10° to 40° C outside switch (50° to 104° F)"
+      },
+      {
+        "section": "散热",
+        "name": "Heat dissipation",
+        "value": "841 Watts or 2869 BTU/hr (Four PB-DCX-48P blades, two CP8 blades, and two CR4S-8 blades)"
+      }
+    ],
+    "summary": "EMC 硬件手册把 ED-DCX-4S-B 写成最多 192 口、8U，聚合带宽 3 Tbps。",
+    "basis": "curl 下载并用 pdftotext -layout 阅读 EMC Connectrix B Series ED-DCX-4S-B Version 6.2 Hardware Reference Manual，P/N 300-008-678 REV A01，2009 年 4 月。特性段和 Table 16 都写 Up to 192 ports。Table 17 的高度、宽度、深度和 192-port configuration with four PB-DCX-48P port blades 的 68 kg 都在 ED-DCX-4S-B 名下。散热 841 Watts 取的是运行列。带 Port Side Exhaust Kit 的 9U 是下一行，没有并进高度。戴尔 000082340 的 77.y 写 ED-DCX-4S-B / Brocade DCX-4S (Pluto) / - / 2, 4, 8 Gbit.sec，端口格是破折号，所以端口数没有从那一格抄。PDF 在经销商站点，不在 dell.com。",
+    "searched_urls": [
+      "https://andovercg.com/datasheets/brocade-emc-ED-DCX-4S-B-backbone-switch.pdf",
+      "https://www.dell.com/support/kbdoc/en-us/000082340/emc112746-brocade-switch-types-versus-asic-versus-fos-family-code"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "ED-DCX-4S-B",
+    "alias_written": "",
+    "pdf_filename": "存储-戴尔_易安信/brocade-emc-ED-DCX-4S-B-backbone-switch.pdf",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 3658,
+    "miss_reason": ""
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "standard_id": "STO-00478",
+    "series": "Connectrix",
+    "model": "ED-DCX-B",
+    "disposition": "待核",
+    "official_model": "ED-DCX-B",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://www.dell.com/support/kbdoc/en-us/000082340/emc112746-brocade-switch-types-versus-asic-versus-fos-family-code",
+    "confidence": "中",
+    "fields": [
+      {
+        "section": "对照",
+        "name": "Switchtype 62.y",
+        "value": "ED-DCX-B / - (Neptune) /"
+      },
+      {
+        "section": "软件",
+        "name": "FOS family",
+        "value": "6.0 / -"
+      },
+      {
+        "section": "芯片",
+        "name": "ASIC",
+        "value": "CONDOR2"
+      }
+    ],
+    "summary": "戴尔文章有 ED-DCX-B 这一行，端口和速率两格是空的。",
+    "basis": "浏览器打开 000082340。62.y 的型号格原文是 ED-DCX-B / - (Neptune) /，后面没有端口数和速率，FOS 列是 6.0 / -，ASIC 是 CONDOR2。77.y 的 ED-DCX-4S-B 写了 2, 4, 8 Gbit.sec，没有抄到这台。ED-DCX-4S-B 手册里的 192 口是另一台机箱，没有写入。 复核时页面或 PDF 正文里没有该型号",
+    "searched_urls": [
+      "https://www.dell.com/support/kbdoc/en-us/000082340/emc112746-brocade-switch-types-versus-asic-versus-fos-family-code",
+      "https://andovercg.com/datasheets/brocade-emc-ED-DCX-4S-B-backbone-switch.pdf"
+    ],
+    "pdf_url": "",
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 3,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "页面需要浏览器渲染，正文里没有看到型号"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "standard_id": "STO-00477",
+    "series": "Connectrix",
+    "model": "ED-DCX8510B",
+    "disposition": "待核",
+    "confidence": "低",
+    "summary": "表里只有 ED-DCX8510-4B 和 ED-DCX8510-8B，没有不带槽位的 ED-DCX8510B。",
+    "basis": "000082340 的 121.y 是 ED-DCX8510-4B，192 @ 16Gbs or 256 @ 8Gbs；120.y 是 ED-DCX8510-8B，384 @ 16Gbs or 512 @ 8Gbs。库内型号没有 -4 或 -8。槽位数不同，不改成其中一台，两行的端口数都没有写入。",
+    "searched_urls": [
+      "https://www.dell.com/support/kbdoc/en-us/000082340/emc112746-brocade-switch-types-versus-asic-versus-fos-family-code",
+      "https://www.dell.com/en-us/shop/storage-servers-and-networking-for-business/sf/connectrix-san"
+    ],
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "standard_id": "STO-00479",
+    "series": "Disk Library",
+    "model": "DL1500",
+    "disposition": "待核",
+    "confidence": "低",
+    "summary": "看到的数据表标题是 DL 3D 1500，多了 3D。",
+    "basis": "检索到的 EMC 数据表标题是 EMC Disk Library 3D 1500 and 3D 3000，正文用 DL 3D 1500。Oracle 设备矩阵写 EMC Disk Library 1500, 3000。库内字符串是 DL1500。3D 不是空格或连字符，不改名。EDL 帮助转载列出的配置是 DL210、DL4100、DL4200、DL4400、DL6100、DL6300，没有 DL1500。4 TB 到 36 TB 没有写入。",
+    "searched_urls": [
+      "https://www.yumpu.com/en/document/view/50419900/emc-disk-library-3d-1500-and-3d-3000-emc-centera",
+      "https://www.oracle.com/technetwork/database/availability/documentation/device-matrixosb19-1-20240515-11883487.pdf",
+      "https://abcdocz.com/doc/965114/edl-printed-help"
+    ],
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "standard_id": "STO-00480",
+    "series": "Disk Library",
+    "model": "DL210",
+    "disposition": "待核",
+    "official_model": "DL210",
+    "source_kind": "三方",
+    "source_name": "abcdocz（EMC Disk Library 帮助转载）",
+    "page_url": "https://abcdocz.com/doc/965114/edl-printed-help",
+    "confidence": "低",
+    "fields": [
+      {
+        "section": "架构",
+        "name": "基本组成",
+        "value": "The EMC DL210 Disk Library rack series (or field install kit) includes the following base hardware components: One Intel-based EMC Disk Library server"
+      },
+      {
+        "section": "接口",
+        "name": "灵活端口",
+        "value": "One flexible-use port that you can interchange for either host connections, expansion storage connection, or a physical library configuration"
+      },
+      {
+        "section": "接口",
+        "name": "目标口",
+        "value": "One auto-negotiating target port 1, 3, and 5 for connection to the Fibre Channel (FC) storage area network (FC SAN) , or Direct Connection (FC-AL) with the backup systems."
+      },
+      {
+        "section": "接口",
+        "name": "磁带口",
+        "value": "One auto-negotiating FC 4 Gb/s or initiator port 5 for physical tape libraries or physical tape drives. EMC supports a maximum of four physical tape libraries or physical tape drives per Disk Library server."
+      },
+      {
+        "section": "后端",
+        "name": "到盘柜",
+        "value": "Six available direct connections to the enclosed EMC AX-series storage system."
+      },
+      {
+        "section": "网络",
+        "name": "以太网",
+        "value": "One auto-negotiating 10/100/1000 Mbps Ethernet NIC to increase performance with LAN-based communications."
+      },
+      {
+        "section": "容量",
+        "name": "扩展盘柜",
+        "value": "Depending on the DL210 system ordered and configured, up to six AX-series Storage Enclosures can be added to the base appliance hardware."
+      },
+      {
+        "section": "配置",
+        "name": "起步盘柜",
+        "value": "All DL210 configurations come with a minimum of one AX150SC storage system."
+      }
+    ],
+    "summary": "EMC Disk Library 帮助把 DL210 写成一台引擎，起步一台 AX150SC，最多再加到六台 AX 盘柜。",
+    "basis": "页面转载的是 EMC Disk Library 帮助。DL210 专段写一台 Intel 引擎、目标口 1/3/5、发起端口 5、一块 10/100/1000 网卡，以及最多六台 AX 盘柜。配置章写 All DL210 configurations come with a minimum of one AX150SC storage system。后面的 DL4x00 段写八个灵活口和 CX3，DL6100 的 4 到 6 个存储机柜，都没有写入。 复核时页面或 PDF 正文里没有该型号",
+    "searched_urls": [
+      "https://abcdocz.com/doc/965114/edl-printed-help",
+      "https://www.datastorageconnection.com/doc/emc-extends-clariion-disk-library-leadership-0001"
+    ],
+    "pdf_url": "",
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 8,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "standard_id": "STO-00481",
+    "series": "Disk Library",
+    "model": "DL4000",
+    "disposition": "待核",
+    "official_model": "DL4000",
+    "source_kind": "三方",
+    "source_name": "abcdocz（EMC Disk Library 帮助转载）",
+    "page_url": "https://abcdocz.com/doc/965114/edl-printed-help",
+    "confidence": "低",
+    "fields": [
+      {
+        "section": "存储",
+        "name": "对应阵列文档",
+        "value": "For DL4000 models: CX3 Model 80 System - Hardware and Operational Overview"
+      },
+      {
+        "section": "可靠性",
+        "name": "引擎切换",
+        "value": "The active-active with active engine failover feature is optional on DL720, DL740, DL4200, DL4000 and standard on DL6100, and DL6300 configurations."
+      }
+    ],
+    "summary": "帮助里 DL4000 是一组型号，关机说明指向 CX3-80，没有单独一列机箱规格。",
+    "basis": "同一份 EMC Disk Library 帮助把具体配置写成 DL210、DL4100、DL4200、DL4400、DL6100、DL6300，没有一台叫 DL4000 的整机列。关机步骤用 For DL4000 models 指向 CX3 Model 80 的硬件概述。故障切换句把 DL4000 和 DL720、DL740、DL4200 放在 optional 一边。DL4x00 段的八个灵活口和 DAE3P，以及 DL4106 安装指南里的 32 个 DAE3P，都没有写入。 复核时页面或 PDF 正文里没有该型号",
+    "searched_urls": [
+      "https://abcdocz.com/doc/965114/edl-printed-help",
+      "https://usersmanualguide.com/emc/storage/disk-library-dl4106/user-manual/1p8ds"
+    ],
+    "pdf_url": "",
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 2,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "standard_id": "STO-00483",
+    "series": "Disk Library",
+    "model": "DL4106",
+    "disposition": "完全匹配",
+    "official_model": "DL4106",
+    "source_kind": "三方",
+    "source_name": "UserManualGuide（EMC 安装手册转载）",
+    "page_url": "https://usersmanualguide.com/emc/storage/disk-library-dl4106/user-manual/1p8ds",
+    "confidence": "低",
+    "fields": [
+      {
+        "section": "订货",
+        "name": "手册号",
+        "value": "P/N 300-005-921 REV A03"
+      },
+      {
+        "section": "架构",
+        "name": "存储处理器",
+        "value": "One CX3-80 storage processor enclosure (SPE) with: Two storage processors (SPs) each with two I/O modules"
+      },
+      {
+        "section": "架构",
+        "name": "SPE 附件",
+        "value": "Two management modules\nTwo power supplies\nFour blower modules\nTwo standby power supplies (SPSs)"
+      },
+      {
+        "section": "磁盘",
+        "name": "启动盘柜",
+        "value": "One 4-gigabit disk-array enclosure (DAE3P) with six Fibre Channel (FC) boot disk drives and one FC hot spare disk drive"
+      },
+      {
+        "section": "磁盘",
+        "name": "SATA 盘柜",
+        "value": "One disk-array enclosure (DAE3P) with fifteen 4-gigabit SATA (Serial Advanced Technology Attachment) disk drives"
+      },
+      {
+        "section": "容量",
+        "name": "盘柜上限",
+        "value": "DL4106 can have a maximum of 32 DAE3Ps including the first DAE3P with boot drives"
+      },
+      {
+        "section": "架构",
+        "name": "引擎",
+        "value": "One Disk Library server (DL engine)"
+      },
+      {
+        "section": "外形",
+        "name": "机柜",
+        "value": "rackmounted and cabled in the EMC-supplied 40U-60 cabinet(s)"
+      },
+      {
+        "section": "接口",
+        "name": "主机光缆",
+        "value": "A maximum of eight Fibre Channel optical cables for DL4106 host/switch connections (customer-provided)"
+      }
+    ],
+    "summary": "2008 年 5 月的 DL4106 安装指南写一台 CX3-80、一块 15 盘 SATA DAE3P，盘柜最多 32 个。",
+    "basis": "curl 打开 UserManualGuide 上的 EMC Disk Library DL4106 Setup and Cabling Guide，封面 P/N 300-005-921 REV A03，版权 2007–2008，Published May, 2008。零件清单写 CX3-80、两块 SP、启动盘柜六块 FC 加一块热备，以及十五块 4-gigabit SATA。32 个 DAE3P 和八根主机光缆都写明 DL4106。同一页提到 DL4206、DL4406 另有安装文档，没有把它们的盘柜数写进来。HTML 把若干单词拆开，这里按原词连回。",
+    "searched_urls": [
+      "https://usersmanualguide.com/emc/storage/disk-library-dl4106/user-manual/1p8ds",
+      "https://www.manualslib.com/manual/1845518/Emc-Disk-Library-Dl4106.html"
+    ],
+    "pdf_url": "",
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "DL4106",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 9,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 3674,
+    "miss_reason": ""
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "standard_id": "STO-00485",
+    "series": "Disk Library",
+    "model": "DL4206",
+    "disposition": "仍未找到",
+    "confidence": "低",
+    "summary": "DL4106 安装指南只把 DL4206 列成另一本安装文档，没有它自己的零件表。",
+    "basis": "300-005-921 写 for the latest EMC Disk Library DL4100, DL4106, DL4200, DL4206, DL4400, and DL4406 setup and cabling。零件清单的 CX3-80、15 块 SATA 和最多 32 个 DAE3P 都标的是 DL4106。EDL 帮助的配置名单是 DL4200 (2 x 1)，不是 DL4206。没有把 DL4106 或 DL4200 的数字写入。",
+    "searched_urls": [
+      "https://usersmanualguide.com/emc/storage/disk-library-dl4106/user-manual/1p8ds",
+      "https://abcdocz.com/doc/965114/edl-printed-help"
+    ],
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "standard_id": "STO-00487",
+    "series": "Disk Library",
+    "model": "DL4406",
+    "disposition": "仍未找到",
+    "confidence": "低",
+    "summary": "只在 DL4106 手册的文档名单里看到 DL4406，没有这台自己的规格列。",
+    "basis": "300-005-921 的文档指引同时列出 DL4406 和 DL4106、DL4206。零件和 32 个 DAE3P 的句子主语是 DL4106。EDL 帮助写的是 DL4400 (2 x 2)，不是 DL4406。没有改名，也没有抄 DL4400 的盘柜。",
+    "searched_urls": [
+      "https://usersmanualguide.com/emc/storage/disk-library-dl4106/user-manual/1p8ds",
+      "https://abcdocz.com/doc/965114/edl-printed-help"
+    ],
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "standard_id": "STO-00489",
+    "series": "Disk Library",
+    "model": "DL6100",
+    "disposition": "待核",
+    "official_model": "DL6100",
+    "source_kind": "三方",
+    "source_name": "abcdocz（EMC Disk Library 帮助转载）",
+    "page_url": "https://abcdocz.com/doc/965114/edl-printed-help",
+    "confidence": "低",
+    "fields": [
+      {
+        "section": "配置",
+        "name": "代号",
+        "value": "DL6100 (2 x 1)"
+      },
+      {
+        "section": "配置",
+        "name": "存储机柜",
+        "value": "The DL6100 model can be configured from 4 to 6 Storage Cabinets."
+      },
+      {
+        "section": "服务器",
+        "name": "引擎",
+        "value": "model DL6100 only comes with server A and B."
+      },
+      {
+        "section": "接口",
+        "name": "磁带口",
+        "value": "two auto-negotiating FC 4-Gb/s or 4-Gb/s initiator ports 4 and 8 (in the DL6100)"
+      },
+      {
+        "section": "接口",
+        "name": "存储口",
+        "value": "six auto-negotiating FC 4-Gb/s or 4-Gb/s initiator ports 0, 2, 5, 6, 9, and 10 (in the DL6100)"
+      },
+      {
+        "section": "可靠性",
+        "name": "故障切换",
+        "value": "The active-active with active engine failover feature is optional on DL720, DL740, DL4200, DL4000 and standard on DL6100, and DL6300 configurations."
+      },
+      {
+        "section": "存储",
+        "name": "后端",
+        "value": "In the case of the DL6100 and DL6300 models the Symmetrix based storage system in these appliances will also call home to EMC separately"
+      }
+    ],
+    "summary": "帮助把 DL6100 写成 2 x 1、只有服务器 A 和 B，存储机柜 4 到 6 台。",
+    "basis": "EMC Disk Library 帮助的配置句把 DL6100 标成 (2 x 1)，并写 The DL6100 model can be configured from 4 to 6 Storage Cabinets。注记写 model DL6100 only comes with server A and B。磁带口和存储口的括号分别写 in the DL6100。同一段里 DL6300 的四块发起端口和 6 到 10 个机柜没有写入。默认 IP 句把 A 到 D 同时安在 DL6100 和 DL6300 上，下一句又说 DL6100 只有 A 和 B，所以 C、D 的地址没有写入。 复核时页面或 PDF 正文里没有该型号",
+    "searched_urls": [
+      "https://abcdocz.com/doc/965114/edl-printed-help"
+    ],
+    "pdf_url": "",
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 7,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "standard_id": "STO-00490",
+    "series": "Disk Library",
+    "model": "DL6300",
+    "disposition": "待核",
+    "official_model": "DL6300",
+    "source_kind": "三方",
+    "source_name": "abcdocz（EMC Disk Library 帮助转载）",
+    "page_url": "https://abcdocz.com/doc/965114/edl-printed-help",
+    "confidence": "低",
+    "fields": [
+      {
+        "section": "配置",
+        "name": "代号",
+        "value": "DL6300 (4 x 1)"
+      },
+      {
+        "section": "配置",
+        "name": "存储机柜",
+        "value": "The DL6300 model can be configured from 6 to 10 Storage Cabinets."
+      },
+      {
+        "section": "服务器",
+        "name": "引擎",
+        "value": "In a DL6300, the four servers are divided into two groups where Server A and B are a pair, and the Server C and D are a pair."
+      },
+      {
+        "section": "接口",
+        "name": "磁带口",
+        "value": "Four auto-negotiating FC 4-Gb/s or 4-Gb/s initiator ports 4, 5, 8 and 9 (in the DL6300)"
+      },
+      {
+        "section": "接口",
+        "name": "存储口",
+        "value": "Four auto-negotiating FC 4-Gb/s or 4-Gb/s initiator ports 0, 2, 6, and 10 (in the DL6300)"
+      },
+      {
+        "section": "存储",
+        "name": "后端",
+        "value": "In the case of the DL6100 and DL6300 models the Symmetrix based storage system in these appliances will also call home to EMC separately"
+      }
+    ],
+    "summary": "帮助把 DL6300 写成 4 x 1、四台服务器、存储机柜 6 到 10 台。",
+    "basis": "配置句里 DL6300 的括号是 (4 x 1)。机柜句只写 DL6300 为 6 to 10。四台服务器的分组句主语是 In a DL6300。端口句用括号标明 in the DL6300。DL6100 的两口磁带、六口存储和 4 到 6 个机柜没有写入。 复核时页面或 PDF 正文里没有该型号",
+    "searched_urls": [
+      "https://abcdocz.com/doc/965114/edl-printed-help"
+    ],
+    "pdf_url": "",
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 6,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "standard_id": "STO-00491",
+    "series": "Disk Library",
+    "model": "DL710",
+    "disposition": "仍未找到",
+    "confidence": "低",
+    "summary": "帮助只把 DL710 列成可随控制台升级的旧配置，没有硬件规格。",
+    "basis": "EMC Disk Library 帮助写 The older configurations, DL310, DL710, DL720, and DL740, are supported with the upgrade to the EMC Disk Library Console。没有 DL710 的端口、盘柜或容量句。DL210 的 AX150SC 和 DL4x00 的 CX3 没有写入。2012 年硬件日期表有 DL710 的停产日期，那不是规格表。",
+    "searched_urls": [
+      "https://abcdocz.com/doc/965114/edl-printed-help",
+      "https://www.teamkci.com/wp-content/uploads/Release_and_EOSL_Dates_-_All_Hardware_Products_05.05.2012.pdf"
+    ],
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "standard_id": "STO-00496",
+    "series": "ECS（Elastic Cloud Storage）",
+    "model": "ECS-U400E",
+    "disposition": "完全匹配",
+    "official_model": "ECS-U400E",
+    "source_kind": "三方",
+    "source_name": "GoToMojo（Dell EMC 规格书转载）",
+    "page_url": "https://gotomojo.com/wp-content/uploads/2018/06/Dell_EMC_Elastic_Cloud_Storage_Specifications.pdf",
+    "pdf_url": "https://gotomojo.com/wp-content/uploads/2018/06/Dell_EMC_Elastic_Cloud_Storage_Specifications.pdf",
+    "confidence": "低",
+    "fields": [
+      {
+        "section": "配置",
+        "name": "节点",
+        "value": "5 Nodes = 5 servers + 5 disk enclosures"
+      },
+      {
+        "section": "架构",
+        "name": "服务器机箱",
+        "value": "One fully populated and one partially populated enclosures for ECS-U400E and ECS-U480E"
+      },
+      {
+        "section": "磁盘",
+        "name": "DISK TYPE",
+        "value": "8TB 7200 or 12TB 7200"
+      },
+      {
+        "section": "容量",
+        "name": "MIN RAW CAPACITY",
+        "value": "400 TB with 8TB drives"
+      },
+      {
+        "section": "容量",
+        "name": "MAX RAW CAPACITY",
+        "value": "3600 TB with 12 TB drives"
+      },
+      {
+        "section": "外形",
+        "name": "Height",
+        "value": "Height: 75 in/ 190.8 cm"
+      },
+      {
+        "section": "外形",
+        "name": "Weight",
+        "value": "Weight: 1050 lbs with 10 disk enclosures"
+      },
+      {
+        "section": "电源",
+        "name": "MAX POWER",
+        "value": "4.2kVA"
+      },
+      {
+        "section": "散热",
+        "name": "MAX HEATLOAD",
+        "value": "14,175 BTU/hr"
+      },
+      {
+        "section": "比率",
+        "name": "MIN NODE:DISK RATIO",
+        "value": "1:10"
+      },
+      {
+        "section": "电源",
+        "name": "Input Voltage",
+        "value": "Input Voltage (VAC): 200 - 240"
+      },
+      {
+        "section": "环境",
+        "name": "Operating Temperature",
+        "value": "Operating Temperature (°F/°C): 41 - 90/ 5 - 32"
+      }
+    ],
+    "summary": "2018 年规格书的 ECS-U400E 列是 5 节点，原始容量 400 TB 到 3600 TB。",
+    "basis": "curl 下载并用 pdftotext -layout 阅读 Dell EMC ECS Appliances 规格书，页脚 Reference Number: H13117.15，© 2018 Dell Inc.。详细规格三列是 ECS-U400E、ECS-U480、ECS-U400T。节点、磁盘、400 TB、3600 TB、1050 lbs、4.2kVA 和 14,175 BTU/hr 取 ECS-U400E 列。ECS-U480 的 480 TB、4.9kVA 和 ECS-U400T 的 640 TB、6.3kVA 没有写入。1:10、200–240 V 和温度在三列下面没有再拆开。PDF 在 GoToMojo，不在 dell.com。",
+    "searched_urls": [
+      "https://gotomojo.com/wp-content/uploads/2018/06/Dell_EMC_Elastic_Cloud_Storage_Specifications.pdf",
+      "https://www.dell.com/support/manuals/en-us/ecs-appliance-/ecs_pub_release_notes_3.6.2.3/ecs-hardware?guid=guid-14512ed1-6ac1-45e5-abc8-2b3e55993dcd&lang=en-us"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "ECS-U400E",
+    "alias_written": "",
+    "pdf_filename": "存储-戴尔_易安信/Dell_EMC_Elastic_Cloud_Storage_Specifications.pdf",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 3683,
+    "miss_reason": ""
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "standard_id": "STO-00501",
+    "series": "EqualLogic",
+    "model": "PS150E",
+    "disposition": "仍未找到",
+    "confidence": "低",
+    "summary": "戴尔产品名单里有 EqualLogic PS150E，公开手册目录里没有这台的规格页。",
+    "basis": "固件兼容文章 000206432 的 Affected Products 列出 EqualLogic PS150E，同页没有端口、磁盘或尺寸。dl.dell.com 的 equallogic 手册目录有 PS50E、PS3065X、PS3070X 的 PDF，没有文件名含 ps150e 的手册。PS50E 的安装指南没有打开来代替这台。",
+    "searched_urls": [
+      "https://www.dell.com/support/kbdoc/en-us/000206432/ps-series-firmware-compatibility-with-equallogic-products",
+      "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_equallogic/",
+      "https://www.dell.com/support/product-details/en-ie/product/equallogic-ps150e/resources/manuals"
+    ],
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "standard_id": "STO-00503",
+    "series": "EqualLogic",
+    "model": "PS3065X",
+    "disposition": "待核",
+    "confidence": "低",
+    "summary": "挂在 PS3065X 文件名下的手册正文是 PS3000 Series，没有 PS3065X。",
+    "basis": "curl 下载并用 pdftotext -layout 阅读 equallogic-ps3065x_owners-manual_en-us.pdf 和同目录的 Setup Guide。封面和页眉是 PS3000 Series Hardware Maintenance、PS Series 3000 QuickStart，Part Number 110-0041-R3 与 110-0040-R2。全文检索没有 PS3065X。3U、最多 16 块盘、三口千兆这些句子的主语是 PS3000 Series，没有写入。000206432 只在产品名单里出现 EqualLogic PS3065X。",
+    "searched_urls": [
+      "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_equallogic/equallogic-ps3065x_owners-manual_en-us.pdf",
+      "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_equallogic/equallogic-ps3065x_setup-guide_en-us.pdf",
+      "https://www.dell.com/support/kbdoc/en-us/000206432/ps-series-firmware-compatibility-with-equallogic-products"
+    ],
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "standard_id": "STO-00504",
+    "series": "EqualLogic",
+    "model": "PS3070X",
+    "disposition": "待核",
+    "confidence": "低",
+    "summary": "挂在 PS3070X 文件名下的手册正文同样是 PS3000 Series，没有 PS3070X。",
+    "basis": "curl 下载并用 pdftotext -layout 阅读 equallogic-ps3070x_setup-guide_en-us.pdf 和 equallogic-ps3070x_owners-manual2_en-us.pdf。两份正文与 PS3065X 文件名下的手册相同，标题是 PS Series 3000 QuickStart 和 PS3000 Series Hardware Maintenance。全文没有 PS3070X。高度 5.25 英寸和 16 块盘没有写入。PS3070XV 是目录里的另一个文件，没有打开来代替。",
+    "searched_urls": [
+      "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_equallogic/equallogic-ps3070x_setup-guide_en-us.pdf",
+      "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_equallogic/equallogic-ps3070x_owners-manual2_en-us.pdf",
+      "https://www.dell.com/support/kbdoc/en-us/000206432/ps-series-firmware-compatibility-with-equallogic-products"
+    ],
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  }
+]
