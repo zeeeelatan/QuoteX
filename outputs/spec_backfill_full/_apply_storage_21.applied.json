@@ -1,0 +1,1697 @@
+[
+  {
+    "standard_id": "STO-01909",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "model": "VLS9200",
+    "disposition": "完全匹配",
+    "official_model": "VLS9200",
+    "source_kind": "官网",
+    "source_name": "HPE QuickSpecs",
+    "page_url": "https://www.hpe.com/psnow/doc/c04282617",
+    "pdf_url": "https://assets.ext.hpe.com/is/content/hpedam/c04282617enw",
+    "fields": [
+      {
+        "section": "概述",
+        "name": "规模",
+        "value": "The HP 9200 Virtual Library System can start as a 10 TB, one-node system and easily scale into a multi-array/multi-node solution with performance and capacity of 4.4 TB/hr/node and up to 2560 TB of useable storage with hardware compression."
+      },
+      {
+        "section": "虚拟带库",
+        "name": "Number of Virtual Libraries",
+        "value": "Up to 16 per node"
+      },
+      {
+        "section": "虚拟磁带机",
+        "name": "Number of Virtual Tape Drives",
+        "value": "Up to 192 per node (total of drives plus libraries on a node must be <=192)"
+      },
+      {
+        "section": "数据保护",
+        "name": "RAID Level",
+        "value": "RAID 6"
+      },
+      {
+        "section": "槽位",
+        "name": "每库槽位",
+        "value": "The VLS9200 supports up to 50,000 slots per library"
+      },
+      {
+        "section": "盒带",
+        "name": "每 LUN",
+        "value": "The VLS9200 supports up to 8,000 cartridges per 10 TB LUN (up to 64,000 limit)"
+      },
+      {
+        "section": "仿真",
+        "name": "磁带库与磁带机",
+        "value": "Emulations include the HP ESL E-series and MSL tape libraries as well as 1/8 G2 tape autoloaders and tape drives that include the HP Ultrium 230 Tape Drives (LTO-1), HP Ultrium 460 Tape Drives (LTO-2), HP Ultrium 960 Tape Drives (LTO-3), HP Ultrium 1840 Tape Drives (LTO-4), and DLT 7000, DLT 8000, and SDLT 320 tape products."
+      },
+      {
+        "section": "容量",
+        "name": "1TB 盘 8 节点 16 阵列",
+        "value": "1280 TB"
+      },
+      {
+        "section": "容量",
+        "name": "2TB 盘 8 节点 16 阵列",
+        "value": "2560 TB"
+      },
+      {
+        "section": "环境",
+        "name": "Operating temperature",
+        "value": "50°F to 95°F (10°C to 35°C)"
+      },
+      {
+        "section": "环境",
+        "name": "Operating Humidity",
+        "value": "40 to 80% Relative Humidity"
+      },
+      {
+        "section": "保修",
+        "name": "硬件",
+        "value": "1-year, next-day, on-site, limited warranty for the HP VLS9x00 hardware"
+      }
+    ],
+    "summary": "HPE QuickSpecs DA-12812《HP 9200 Virtual Library System》规格表按 VLS9200 给出虚拟带库、RAID 6 和 1TB/2TB 盘的多节点容量。",
+    "basis": "pdftotext 读到 assets.ext.hpe.com 上的 c04282617enw，文内标题是 QuickSpecs HP 9200 Virtual Library System，DA-12812 Worldwide Version 35，2013-02-20。容量表标题写明 VLS9200 Multi-node maximum capacity；1TB 盘 8 节点 16 阵列单元格是 1280 TB，2TB 盘同位置是 2560 TB。仿真句写在该 QuickSpecs 的 9x00 集成说明里。BW402A 与 BW848A 的端口差异没有收成单一接口。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.hpe.com/psnow/doc/c04282617",
+      "https://assets.ext.hpe.com/is/content/hpedam/c04282617enw",
+      "https://www.spectra.com/wp-content/uploads/storageworks_9000-vls.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "VLS9200",
+    "alias_written": "",
+    "pdf_filename": "存储-惠普_慧与/c04282617enw.pdf",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 4449,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-01897",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "model": "Virtual Array 7100",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "用户指南的型号行是 VA 7100，库内写法是 Virtual Array 7100，缩写不在可改名范围内。",
+    "basis": "官网用户指南 https://h10032.www1.hp.com/ctg/Manual/c00088801.pdf 表 1 型号行写 VA 7100，表题是 Virtual Array Product Configurations。正文没有 Virtual Array 7100 这个字符串。VA 与 Virtual Array 不属于大小写、空格、连字符或订货码前后缀，不改名，也不把 VA 7100 行的容量和 IOPS 写入。另试的 hp_va7100_ds.pdf 实际落到 virtual array 7400 数据表，不能当作 7100。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://h10032.www1.hp.com/ctg/Manual/c00088801.pdf",
+      "http://www.alimartech.com/pdfs/hp_va7100_ds.pdf",
+      "https://www.istoragenetworks.com/servermanuals/VA_quickspecs.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-01898",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "model": "Virtual Array 7110",
+    "disposition": "完全匹配",
+    "official_model": "Virtual Array 7110",
+    "source_kind": "官网",
+    "source_name": "HPE QuickSpecs",
+    "page_url": "https://www.hpe.com/psnow/doc/c04283975",
+    "pdf_url": "https://assets.ext.hpe.com/is/content/hpedam/c04283975enw",
+    "fields": [
+      {
+        "section": "容量",
+        "name": "概述",
+        "value": "The HP StorageWorks Virtual Array 7110 (va7110) supports over 6.5 TB with up to 45 disks."
+      },
+      {
+        "section": "接口",
+        "name": "主机口",
+        "value": "The va7110 has one host port per array controller"
+      },
+      {
+        "section": "接口",
+        "name": "Drive Interface",
+        "value": "Dual ported 2 Gb FC-AL"
+      },
+      {
+        "section": "通道",
+        "name": "Channels",
+        "value": "Two 2 Gb FC-AL"
+      },
+      {
+        "section": "缓存",
+        "name": "Cache per controller",
+        "value": "1024 MB min, 2048 MB max"
+      },
+      {
+        "section": "RAID",
+        "name": "RAID Support",
+        "value": "RAID0+1, AutoRAID"
+      },
+      {
+        "section": "盘位",
+        "name": "Maximum Drives per enclosure",
+        "value": "15"
+      },
+      {
+        "section": "扩展",
+        "name": "Maximum drives with optional expansion enclosures",
+        "value": "45"
+      },
+      {
+        "section": "容量",
+        "name": "Maximum Capacity per enclosure",
+        "value": "2.2 TB (with 146 GB disks)"
+      },
+      {
+        "section": "容量",
+        "name": "Maximum Capacity with optional expansion enclosures",
+        "value": "6.6 TB (with 146 GB disks)"
+      },
+      {
+        "section": "外形",
+        "name": "Controller Enclosure Height",
+        "value": "5 in (12.7 cm)"
+      },
+      {
+        "section": "电源",
+        "name": "Power Consumption",
+        "value": "670 W"
+      }
+    ],
+    "summary": "QuickSpecs DA-11558 的 Family Information 左列标题就是 Virtual Array 7110，主机通道两路，扩展后最多 45 盘、6.6 TB。",
+    "basis": "pdftotext 读到的是 HP QuickSpecs DA-11558 Worldwide Version 6，2004年7月15日，标题 HP StorageWorks Virtual Array 7110 and 7410。概述写 The HP StorageWorks Virtual Array 7110 (va7110) supports over 6.5 TB with up to 45 disks，并写 one host port per array controller。Family Information 左列标题是 Virtual Array 7110，右列是 Virtual Array 7410。容量、通道和扩展盘数只取左列。外形和 670 W 取自标题为 VA7110 and VA7410 Controller Enclosure 的共用段。7410 的四主机口、105 盘和 15.3 TB 没有写入。hpe.com/psnow/doc/c04283975 这次没有返回 PDF。 同一份规格已用 HPE 资产 c04283975enw（QuickSpecs Virtual Array 7110 and 7410，DA-11558）pdftotext 核对，字段落在该型号自己的列或点名该型号的句子里。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.istoragenetworks.com/servermanuals/VA_quickspecs.pdf",
+      "https://www.hpe.com/psnow/doc/c04283975",
+      "https://h10032.www1.hp.com/ctg/Manual/c00088801.pdf",
+      "https://assets.ext.hpe.com/is/content/hpedam/c04283975enw"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "Virtual Array 7110",
+    "alias_written": "",
+    "pdf_filename": "存储-惠普_慧与/c04283975enw.pdf",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 4451,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-01899",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "model": "Virtual Array 7400",
+    "disposition": "完全匹配",
+    "official_model": "Virtual Array 7400",
+    "source_kind": "三方",
+    "source_name": "AlimarTech",
+    "page_url": "http://www.alimartech.com/pdfs/hp_va7400_ds.pdf",
+    "pdf_url": "http://www.alimartech.com/pdfs/hp_va7400_ds.pdf",
+    "fields": [
+      {
+        "section": "容量",
+        "name": "native capacity",
+        "value": "7.7 TB"
+      },
+      {
+        "section": "接口",
+        "name": "external I/O ports",
+        "value": "Two 200 MB/s Fibre Channel ports"
+      },
+      {
+        "section": "性能",
+        "name": "sustained performance",
+        "value": "170 MB/s read"
+      },
+      {
+        "section": "缓存",
+        "name": "memory cache",
+        "value": "Up to 1 GB mirrored cache"
+      },
+      {
+        "section": "缓存",
+        "name": "cache (internal)",
+        "value": "1 GB cache per controller"
+      },
+      {
+        "section": "电源",
+        "name": "power consumption",
+        "value": "738 VA (8.2A RMS 90V AC)"
+      },
+      {
+        "section": "电源",
+        "name": "power supply",
+        "value": "100–240V AC auto-ranging, 50–60 Hz"
+      },
+      {
+        "section": "外形",
+        "name": "dimensions (h x w x d)",
+        "value": "5 x 19 x 27 in (480 x 691 x 120 mm)"
+      },
+      {
+        "section": "外形",
+        "name": "weight",
+        "value": "120 lb (46.1 kg)"
+      },
+      {
+        "section": "环境",
+        "name": "temperature range",
+        "value": "Operating: 5°C to 35°C"
+      },
+      {
+        "section": "环境",
+        "name": "humidity range",
+        "value": "Operating: 10 to 80% @ 28°C (wet bulb)"
+      },
+      {
+        "section": "软件",
+        "name": "software included",
+        "value": "HP Surestore Command View SDM"
+      }
+    ],
+    "summary": "HP 数据表 5980-8052EN 的 product name 写 Virtual Array 7400，原生容量 7.7 TB，两个 200 MB/s 光纤口。",
+    "basis": "pdftotext 读到标题 virtual array 7400，正文 The HP Surestore Virtual Array 7400。订货表 product name 一列写 Virtual Array 7400，与库内型号在忽略大小写后相同。文件号 5980-8052EN，2001年11月，版权 Hewlett-Packard Company。规格只取该数据表自己的 technical specifications。官网用户指南 c00088801 的型号行是 VA 7400，数字更细，但本条字段没有改用那一列，避免两份文件混写。尺寸行的英寸和毫米按原文一起抄下。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://www.alimartech.com/pdfs/hp_va7400_ds.pdf",
+      "https://h10032.www1.hp.com/ctg/Manual/c00088801.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "Virtual Array 7400",
+    "alias_written": "",
+    "pdf_filename": "存储-惠普_慧与/hp_va7400_ds.pdf",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 4452,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-01900",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "model": "Virtual Array 7410",
+    "disposition": "完全匹配",
+    "official_model": "Virtual Array 7410",
+    "source_kind": "官网",
+    "source_name": "HPE QuickSpecs",
+    "page_url": "https://www.hpe.com/psnow/doc/c04283975",
+    "pdf_url": "https://assets.ext.hpe.com/is/content/hpedam/c04283975enw",
+    "fields": [
+      {
+        "section": "容量",
+        "name": "概述",
+        "value": "The HP StorageWorks Virtual Array 7410 (va7410) supports over 15 TB with up to 105 disks."
+      },
+      {
+        "section": "接口",
+        "name": "主机口",
+        "value": "The va7410 has four host ports"
+      },
+      {
+        "section": "性能",
+        "name": "缓存与顺序吞吐",
+        "value": "capable of up to 34,000 cached I/Os per second and up to 330 MBps sequential throughput"
+      },
+      {
+        "section": "接口",
+        "name": "Drive Interface",
+        "value": "Dual ported 2 Gb FC-AL"
+      },
+      {
+        "section": "通道",
+        "name": "Channels",
+        "value": "Four 2 Gb FC-AL"
+      },
+      {
+        "section": "缓存",
+        "name": "Cache per controller",
+        "value": "1024 MB min, 2048 MB max"
+      },
+      {
+        "section": "RAID",
+        "name": "RAID Support",
+        "value": "RAID0+1, AutoRAID"
+      },
+      {
+        "section": "盘位",
+        "name": "Maximum Drives per enclosure",
+        "value": "15"
+      },
+      {
+        "section": "扩展",
+        "name": "Maximum drives with optional expansion enclosures",
+        "value": "105"
+      },
+      {
+        "section": "容量",
+        "name": "Maximum Capacity per enclosure",
+        "value": "2.2 TB (with 146 GB disks)"
+      },
+      {
+        "section": "容量",
+        "name": "Maximum Capacity with optional expansion enclosures",
+        "value": "15.3 TB (with 146 GB disks)"
+      },
+      {
+        "section": "电源",
+        "name": "Power Consumption",
+        "value": "670 W"
+      }
+    ],
+    "summary": "同一份 DA-11558 的右列标题是 Virtual Array 7410，四条主机通道，扩展后最多 105 盘、15.3 TB。",
+    "basis": "QuickSpecs DA-11558 概述写 The HP StorageWorks Virtual Array 7410 (va7410) supports over 15 TB with up to 105 disks，并写 four host ports，以及 up to 34,000 cached I/Os per second and up to 330 MBps sequential throughput。Family Information 右列标题是 Virtual Array 7410。通道、扩展盘数和扩展容量只取这一列。7110 的两通道、45 盘和 6.6 TB 没有写入。控制器机箱高度和 670 W 来自同时点名 VA7110 and VA7410 的共用段。 同一份规格已用 HPE 资产 c04283975enw（QuickSpecs Virtual Array 7110 and 7410，DA-11558）pdftotext 核对，字段落在该型号自己的列或点名该型号的句子里。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.istoragenetworks.com/servermanuals/VA_quickspecs.pdf",
+      "https://www.hpe.com/psnow/doc/c04283975",
+      "https://h10032.www1.hp.com/ctg/Manual/c00088801.pdf",
+      "https://assets.ext.hpe.com/is/content/hpedam/c04283975enw"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "Virtual Array 7410",
+    "alias_written": "",
+    "pdf_filename": "存储-惠普_慧与/c04283975enw.pdf",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 4453,
+    "miss_reason": ""
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "alias": "",
+    "delete_proof": "",
+    "series": "StorageWorks",
+    "standard_id": "STO-01910",
+    "model": "X1400",
+    "disposition": "完全匹配",
+    "official_model": "X1400",
+    "source_kind": "官网",
+    "source_name": "HPE QuickSpecs",
+    "page_url": "https://www.hpe.com/psnow/doc/c04140386",
+    "pdf_url": "https://assets.ext.hpe.com/is/content/hpedam/c04140386enw",
+    "fields": [
+      {
+        "section": "概述",
+        "name": "形态",
+        "value": "HP X1400 Network Storage Systems are 1U rack-mount shared storage solutions that deliver multi-protocol file sharing, print serving, and application storage in a compact and affordable package."
+      },
+      {
+        "section": "处理器",
+        "name": "Processor / Cache",
+        "value": "Intel® Xeon® Processor E5504 (2.00 GHz, 4MB L3 Cache, 80W, DDR3-800)"
+      },
+      {
+        "section": "内存",
+        "name": "Standard",
+        "value": "2GB (1 x 2GB)"
+      },
+      {
+        "section": "内存",
+        "name": "DIMM Sockets",
+        "value": "9"
+      },
+      {
+        "section": "网络",
+        "name": "NIC Ports",
+        "value": "2 (1 shared with iLO2)"
+      },
+      {
+        "section": "网络",
+        "name": "Controller",
+        "value": "HP NC326i Integrated Dual Port Gigabit Server Adapter"
+      },
+      {
+        "section": "存储",
+        "name": "Internal",
+        "value": "Four 3.5\" (Large Form Factor) hot-plug bays"
+      },
+      {
+        "section": "存储",
+        "name": "Controller",
+        "value": "HP Smart Array P212/256MB Controller with battery-backed write cache (BBWC)"
+      },
+      {
+        "section": "存储",
+        "name": "RAID",
+        "value": "0/1/1+0/5/5+0 6/6+0"
+      },
+      {
+        "section": "容量",
+        "name": "Internal SATA",
+        "value": "8 TB"
+      },
+      {
+        "section": "电源",
+        "name": "Power Supply",
+        "value": "500 Watts, Non Hot Plug, Non Redundant"
+      },
+      {
+        "section": "外形",
+        "name": "Form Factor",
+        "value": "Rack Mount (1U), (1.75 in/4.45 cm)"
+      }
+    ],
+    "summary": "QuickSpecs DA-13341 的 X1400 列是 1U、四盘位 LFF，标配一颗 E5504 和 2GB 内存，Smart Array P212，内部 SATA 最大 8 TB。",
+    "basis": "pdftotext 读取 HPE 资产 c04140386enw，QuickSpecs HP X1000 Network Storage Systems，DA-13341 Worldwide Version 16，2011-06-09。Standard Features 对照表有独立的 X1400 列。容量、电源、盘位只取这一列。X1500 的 5U/16TB、X1600 的 24TB、X1800 的 16 个 SFF 盘位没有写入。X1400 Models 下的预配置 2TB/4TB/8TB 是不同订货 SKU，未把其中一款的盘数写成全系列标配。G2 发布说明里的 X1400 G2 是另一代，未采用。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.hpe.com/psnow/doc/c04140386",
+      "https://assets.ext.hpe.com/is/content/hpedam/c04140386enw",
+      "https://downloads.hpe.com/pub/softlib2/software1/pubsw-linux/p48440596/v79541/5697-2172.htm"
+    ],
+    "written": true,
+    "new_model": "X1400",
+    "alias_written": "",
+    "pdf_filename": "存储-惠普_慧与/c04140386enw.pdf",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 4454,
+    "miss_reason": ""
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "alias": "",
+    "delete_proof": "",
+    "series": "StorageWorks",
+    "standard_id": "STO-01911",
+    "model": "X1600",
+    "disposition": "完全匹配",
+    "official_model": "X1600",
+    "source_kind": "官网",
+    "source_name": "HPE QuickSpecs",
+    "page_url": "https://www.hpe.com/psnow/doc/c04140386",
+    "pdf_url": "https://assets.ext.hpe.com/is/content/hpedam/c04140386enw",
+    "fields": [
+      {
+        "section": "概述",
+        "name": "定位",
+        "value": "HP X1600 Network Storage Systems deliver high capacity and high performance and drive down your cost per GB. Quad-Core processing, up to 24TB internal storage capacity, and ready external expandability enhance this ultra-dense 2U shared storage solution for small, medium, and workgroup environments."
+      },
+      {
+        "section": "处理器",
+        "name": "Processor / Cache",
+        "value": "Intel® Xeon® Processor E5520 (2.26 GHz, 8MB L3 Cache, 80W, DDR3-1066, HT, Turbo 1/1/2/2)"
+      },
+      {
+        "section": "内存",
+        "name": "Standard",
+        "value": "6GB (3 x 2GB)"
+      },
+      {
+        "section": "内存",
+        "name": "DIMM Sockets",
+        "value": "12"
+      },
+      {
+        "section": "网络",
+        "name": "NIC Ports",
+        "value": "2"
+      },
+      {
+        "section": "网络",
+        "name": "Controller",
+        "value": "HP NC362i Integrated Dual Port Gigabit Server Adapter"
+      },
+      {
+        "section": "存储",
+        "name": "Internal",
+        "value": "Twelve 3.5\" (Large Form Factor) hot-plug bays in front and, two (Small Form Factor) hot-plugs bays in rear or 25 2.5\"(Small Form Factor) hot-plug bays in front (no rear drives)"
+      },
+      {
+        "section": "存储",
+        "name": "Controller",
+        "value": "HP Smart Array P212/512MB Controller with BBWC (LFF skus); HP Smart Array P812/1GB Controller with FBWC (SFF skus)"
+      },
+      {
+        "section": "容量",
+        "name": "Internal SATA",
+        "value": "24TB(LFF)/12.5TB(SFF)"
+      },
+      {
+        "section": "容量",
+        "name": "Internal SAS",
+        "value": "24 TB(LFF)/7.5TB(SFF)"
+      },
+      {
+        "section": "电源",
+        "name": "Power Supply",
+        "value": "750 Watts, Hot Plug Redundant"
+      },
+      {
+        "section": "外形",
+        "name": "Form Factor",
+        "value": "Rack Mount (2U), (3.5 in/8.89 cm)"
+      }
+    ],
+    "summary": "同一份 DA-13341 的 X1600 列是 2U，前面 12 个 LFF 加后面 2 个 SFF，或前面 25 个 SFF；内部 SATA 最大写的是 24TB(LFF)/12.5TB(SFF)。",
+    "basis": "对照表 X1600 列同时写了 LFF 与 SFF 两种机箱，容量格子原文就是 24TB(LFF)/12.5TB(SFF) 和 24 TB(LFF)/7.5TB(SFF)，整格抄入。控制器也按该列同时保留 P212（LFF skus）和 P812（SFF skus）。没有改用 X1400 的 8 TB 或 X1800 的 16 个 2.5 英寸盘位。概述里的 up to 24TB 在 X1600 自己的段落，与 LFF 上限一致，容量字段仍以对照表两套机箱的写法为准。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.hpe.com/psnow/doc/c04140386",
+      "https://assets.ext.hpe.com/is/content/hpedam/c04140386enw",
+      "https://downloads.hpe.com/pub/softlib2/software1/pubsw-linux/p48440596/v79541/5697-2172.htm"
+    ],
+    "written": true,
+    "new_model": "X1600",
+    "alias_written": "",
+    "pdf_filename": "存储-惠普_慧与/c04140386enw.pdf",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 4455,
+    "miss_reason": ""
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "alias": "",
+    "delete_proof": "",
+    "series": "StorageWorks",
+    "standard_id": "STO-01912",
+    "model": "X1800",
+    "disposition": "完全匹配",
+    "official_model": "X1800",
+    "source_kind": "官网",
+    "source_name": "HPE QuickSpecs",
+    "page_url": "https://www.hpe.com/psnow/doc/c04140386",
+    "pdf_url": "https://assets.ext.hpe.com/is/content/hpedam/c04140386enw",
+    "fields": [
+      {
+        "section": "概述",
+        "name": "定位",
+        "value": "HP X1800 Network Storage Systems deliver Enterprise-class performance, expandability, and flexibility. Up to two quad-core processors, five open PCIe slots for additional options, and built-in external SAS connections for additional disk enclosures make it the shared storage solution of choice for SMB, workgroup, and small Enterprise environments."
+      },
+      {
+        "section": "处理器",
+        "name": "Processor / Cache",
+        "value": "Intel® Xeon® Processor E5530 (2.40 GHz, 8MB L3 Cache, 80W, DDR3-1066, HT, Turbo 1/1/2/2)"
+      },
+      {
+        "section": "内存",
+        "name": "Standard",
+        "value": "6GB (3 x 2GB)"
+      },
+      {
+        "section": "内存",
+        "name": "DIMM Sockets",
+        "value": "18"
+      },
+      {
+        "section": "网络",
+        "name": "NIC Ports",
+        "value": "4"
+      },
+      {
+        "section": "网络",
+        "name": "Controller",
+        "value": "2 x HP NC382i Integrated Dual Port Multifunction Gigabit Server Adapters with TCP/IP Offload Engine"
+      },
+      {
+        "section": "存储",
+        "name": "Internal",
+        "value": "Sixteen 2.5\" (Small Form Factor) hot-plug bays"
+      },
+      {
+        "section": "存储",
+        "name": "Controller",
+        "value": "HP Smart Array P812/1GBMB Controller with FBWC"
+      },
+      {
+        "section": "存储",
+        "name": "RAID",
+        "value": "0/1/1+0/5/5+0 6/6+0"
+      },
+      {
+        "section": "容量",
+        "name": "Internal SATA",
+        "value": "8TB"
+      },
+      {
+        "section": "容量",
+        "name": "Internal SAS",
+        "value": "9.6 TB"
+      },
+      {
+        "section": "外形",
+        "name": "Form Factor",
+        "value": "Rack Mount (2U), (3.5 in/8.89 cm)"
+      }
+    ],
+    "summary": "DA-13341 的 X1800 列是 2U、16 个 2.5 英寸盘位，标配 E5530 和 6GB，四口千兆，内部 SAS 最大 9.6 TB。",
+    "basis": "只取 Standard Features 对照表的 X1800 列。控制器原文写的是 HP Smart Array P812/1GBMB，1GBMB 按原文保留。内部 SATA 8TB 和 SAS 9.6 TB 都在 X1800 列。X1600 的 12 LFF/25 SFF 和 X1400 的 4 个 3.5 英寸盘位没有写入。BK778A、BK779A 是预装盘的订货行，未把 8 块 300GB 写成标配。风扇列 Fully redundant hot plug (N+1) 和电源 750 Watts, Hot Plug Redundant 同在 X1800 列，本条已用满 12 个字段，电源留在依据中。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.hpe.com/psnow/doc/c04140386",
+      "https://assets.ext.hpe.com/is/content/hpedam/c04140386enw",
+      "https://downloads.hpe.com/pub/softlib2/software1/pubsw-linux/p48440596/v79541/5697-2172.htm"
+    ],
+    "written": true,
+    "new_model": "X1800",
+    "alias_written": "",
+    "pdf_filename": "存储-惠普_慧与/c04140386enw.pdf",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 4456,
+    "miss_reason": ""
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "alias": "",
+    "delete_proof": "",
+    "series": "StorageWorks",
+    "standard_id": "STO-01914",
+    "model": "X9000",
+    "disposition": "系列级参数",
+    "official_model": "HP X9000 Network Storage Systems",
+    "source_kind": "三方",
+    "source_name": "Storage Networks 档案（HP QuickSpecs 转载）",
+    "page_url": "https://archive.storagenetworks.com/documents/hp_quickspecs/hp_x9000_quickspecs.pdf",
+    "pdf_url": "https://archive.storagenetworks.com/documents/hp_quickspecs/hp_x9000_quickspecs.pdf",
+    "fields": [
+      {
+        "section": "概述",
+        "name": "定位",
+        "value": "The HP X9000 Network Storage Systems scale-out beyond traditional NAS in both capacity and performance."
+      },
+      {
+        "section": "容量",
+        "name": "全局命名空间",
+        "value": "Conveniently manage up to 16 PB of data in a single global namespace and up to 1000+ nodes to evolve with your business needs."
+      },
+      {
+        "section": "协议",
+        "name": "Expanded protocol support",
+        "value": "Expanded protocol support includes NFS, CIFS, HTTP/S, WebDAV (coming soon), FTP/S and NDMP"
+      },
+      {
+        "section": "架构",
+        "name": "块大小",
+        "value": "The small addressable block size (4k) enables high performance for ALL workloads - Small file Random, Large file Sequential, mixed random and sequential workloads, and metadata intensive workloads"
+      },
+      {
+        "section": "数据服务",
+        "name": "包含的服务",
+        "value": "They include: policy based tiering, Continuous Remote Replication, snapshots, automatic storage balancing, and data evacuation"
+      },
+      {
+        "section": "管理",
+        "name": "管理框架",
+        "value": "Frameworks supported include HP SIM, Storage Essentials and Insight Remote Support to better serve customer support needs"
+      }
+    ],
+    "summary": "QuickSpecs 把 X9000 当作家族名，订货型号是 X9320 和 X9300。家族概述写单一命名空间最大 16 PB、1000 个以上节点。",
+    "basis": "pdftotext 读取的 PDF 页脚是 DA-13467 Worldwide Version 8，2011-08-12，标题 HP X9000 Network Storage Systems。Models 列出的是 HP X9320 各 Performance/Capacity Block 和 HP X9300 网关、管理服务器，没有名为 X9000 的单列。Features and Benefits 在 X9320 Standard Features 之前，按系列通用参数收录。X9320 的 E5620、48GB 和 X9300 的 2U 没有写入。文件来自 archive.storagenetworks.com 对 HP QuickSpecs 的转载，不是 hpe.com 直链，记三方。h18000 的 13467_div.pdf 正在 Wayback 上查找。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://archive.storagenetworks.com/documents/hp_quickspecs/hp_x9000_quickspecs.pdf",
+      "https://www.hpe.com/psnow/doc/c04140386"
+    ],
+    "written": true,
+    "new_model": "X9000",
+    "alias_written": "",
+    "pdf_filename": "存储-惠普_慧与/hp_x9000_quickspecs.pdf",
+    "field_count": 6,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 4458,
+    "miss_reason": ""
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "alias": "",
+    "delete_proof": "",
+    "series": "StorageWorks",
+    "standard_id": "STO-01915",
+    "model": "X9300",
+    "disposition": "系列级参数",
+    "official_model": "HP X9300 Network Storage Gateway",
+    "source_kind": "三方",
+    "source_name": "Storage Networks 档案（HP QuickSpecs 转载）",
+    "page_url": "https://archive.storagenetworks.com/documents/hp_quickspecs/hp_x9000_quickspecs.pdf",
+    "pdf_url": "https://archive.storagenetworks.com/documents/hp_quickspecs/hp_x9000_quickspecs.pdf",
+    "fields": [
+      {
+        "section": "概述",
+        "name": "定位",
+        "value": "The HP X9300 Network Storage Gateways are flexible, scale-out solutions that bring feature rich gateway file services to HP 3PAR, P4000, P2000, EVA, or 3rd party arrays or SANs."
+      },
+      {
+        "section": "系统",
+        "name": "OS and File System",
+        "value": "RedHat Enterprise Linux 5.5 64-bit; X9000 File Serving Software 5.6 with licensing for all features including: Snapshots, file based (coming soon); Data Retension/WORM (coming soon); Policy Based Tiering; Continuous Remote Replication; Data Rebalancing"
+      },
+      {
+        "section": "协议",
+        "name": "Protocol Support",
+        "value": "NFS, CIFS, HTTP, HTTPS, FTP, FTPS and NDMP"
+      },
+      {
+        "section": "平台",
+        "name": "Gateway Platform",
+        "value": "HP ProLiant DL380 G7"
+      },
+      {
+        "section": "外形",
+        "name": "Form Factor",
+        "value": "2U"
+      },
+      {
+        "section": "光驱",
+        "name": "Optical Drive",
+        "value": "DVD-RW standard for QuickRestore disaster recovery"
+      },
+      {
+        "section": "管理",
+        "name": "Remote Access",
+        "value": "HP ProLiant Integrated Lights-Out 3 with Advanced Pack license"
+      },
+      {
+        "section": "内存",
+        "name": "标配与上限",
+        "value": "All models come with 48GB standard and are expandable up to 72GB with the following option kit."
+      },
+      {
+        "section": "网络",
+        "name": "集群口",
+        "value": "All Gateway models include 4-1 GbE ports per node for connectivity to the X9000 cluster network."
+      },
+      {
+        "section": "配置",
+        "name": "成对部署",
+        "value": "X9300 Network Storage Gateways should be implemented in pairs with storage shared between the gateways."
+      },
+      {
+        "section": "存储",
+        "name": "存储接口数量",
+        "value": "The X9300 Gateway supports up to two storage interfaces. A minimum of one and maximum of two Host Bus Adapter (FC or SAS) or Network Adapter (ISCSI) MUST be selected when configuring the system."
+      }
+    ],
+    "summary": "同一份 QuickSpecs 的 HP X9300 Series Common Specifications 写 2U、DL380 G7、标配 48GB，1GbE 与 10GbE/IB 两款网关共用。",
+    "basis": "小节标题是 HP X9300 Series Network Storage Gateways / Common Specifications。订货分成 AW539C（1GbE，4 个面向客户的 1GbE 口）和 AW540C（10GbE/IB，2 个 10GbE 或 IB 口）。库内型号是 X9300，没有对应到其中一款，所以只收 Common Specifications 和写明 All Gateway models / X9300 Gateway 的句子。AW539C 的 4 个客户侧 1GbE 和 AW540C 的 2 个 10GbE 没有写成唯一接口。管理服务器 AW547C 是另一行，未并入。来源与 X9000 同一份转载 PDF。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://archive.storagenetworks.com/documents/hp_quickspecs/hp_x9000_quickspecs.pdf",
+      "https://www.hpe.com/psnow/doc/c04140386"
+    ],
+    "written": true,
+    "new_model": "X9300",
+    "alias_written": "",
+    "pdf_filename": "存储-惠普_慧与/hp_x9000_quickspecs.pdf",
+    "field_count": 11,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 4459,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-01922",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks Disk System",
+    "model": "D2100",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官方写法是 Disk System 2100 或 DS2100，库内 D2100 少了一个 s，另有一台 Compaq Enclosure 2100 不能混用。",
+    "basis": "HP 9000 订货指南写 Surestore Disk System 2100，零件号 A5675A。HPE 员工在社区里把同一产品称为 DS2100。psnow c04282401 的标题是 StorageWorks by Compaq Enclosure Model 2100，那是另一台机器。D2100 与 ds2100 的差别不是大小写、空格或连字符，不改名，也不把 Disk System 2100 的盘位写进来。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://community.hpe.com/hpeb/attachments/hpeb/hpsc-46/3612/1/Ordering%20Guide-0806.pdf",
+      "https://www.hpe.com/psnow/doc/c04282401",
+      "https://community.hpe.com/t5/hpe-eva-storage/connect-hp-disk-system-2100-to-msa-100/td-p/4907025"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-01923",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks Disk System",
+    "model": "D2120",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官方型号是 Disk System 2120 或 ds 2120，库内 D2120 少了 s。",
+    "basis": "psnow c04164499 标题是 HP Disk System 2120。QuickSpecs DA-12025 的正文写 HP StorageWorks Disk System 2120 (ds 2120)。D2120 与 ds 2120 不是大小写或空格差别，不改名，不写 1U 四盘位规格。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.hpe.com/psnow/doc/c04164499",
+      "https://support.hpe.com/hpesc/public/docDisplay?docId=c00278948&docLocale=en_US"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-01924",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks Disk System",
+    "model": "D2300",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "数据表标题是 hp disk system 2300（ds2300），库内 D2300 少了 s。",
+    "basis": "pdftotext 读到的 HP 数据表写 The HP Surestore Disk System 2300 (ds2300)，订货名是 Disk System 2300，文件 5980-9390EN，2002年3月。没有出现 D2300。少字母 s 不按写法偏差改名，14 盘和 160 MB/s 没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://www.alimartech.com/pdfs/hp_2300_ds.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-01925",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks Disk System",
+    "model": "D2405",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "用户指南标题是 disk system 2405，库内 D2405 少了 s。",
+    "basis": "pdftotext 读到 Hewlett-Packard StorageWorks Disk System 2405 用户指南，零件号 A6250-96020，2002年9月第三版。正文称 the disk system，没有 D2405 这个型号字符串。VA QuickSpecs 里扩展柜写的是 DS2405。D2405 与 ds2405 不是允许的改名差别，15 槽和 200 MB/s 没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.istoragenetworks.com/servermanuals/ds2405_manual.pdf",
+      "https://www.istoragenetworks.com/servermanuals/VA_quickspecs.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-01928",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "Store",
+    "model": "S960",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有找到名为 Store S960 或 HP S960 的存储整机规格页。",
+    "basis": "在公开检索中查 Store S960、HP S960 storage、HPE S960，没有打开到写有该型号的官网产品页、QuickSpecs 或经销商规格 PDF。StoreEver、StoreOnce、StoreFabric 的已知型号表里也没有 S960。",
+    "confidence": "低",
+    "searched_urls": [],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-01941",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StoreEver",
+    "model": "LTO-6 Ultrium 6250 (EH970A)",
+    "disposition": "待核",
+    "official_model": "HPE StoreEver LTO-6 Ultrium 6250 External Tape Drive",
+    "source_kind": "三方",
+    "source_name": "4R Group",
+    "page_url": "https://4rgroup.com/sanpham/product-doc/HPE-LTO-Ultrium-Tape-Drives.pdf",
+    "pdf_url": "https://4rgroup.com/sanpham/product-doc/HPE-LTO-Ultrium-Tape-Drives.pdf",
+    "fields": [
+      {
+        "section": "型号",
+        "name": "订货行",
+        "value": "HPE StoreEver LTO-6 Ultrium 6250 External Tape Drive EH970A"
+      },
+      {
+        "section": "容量",
+        "name": "Native",
+        "value": "2.5 TB"
+      },
+      {
+        "section": "容量",
+        "name": "Compressed",
+        "value": "6.25 TB"
+      },
+      {
+        "section": "缓存",
+        "name": "Buffer Size",
+        "value": "512 MB"
+      },
+      {
+        "section": "性能",
+        "name": "Sustained transfer rate, native",
+        "value": "160 MB/s"
+      },
+      {
+        "section": "性能",
+        "name": "Sustained transfer rate, compressed",
+        "value": "400 MB/s"
+      },
+      {
+        "section": "性能",
+        "name": "Data rate matching range",
+        "value": "54-160 MB/s (native)"
+      },
+      {
+        "section": "性能",
+        "name": "Data access time (from BOT)",
+        "value": "50 seconds typical for LTO 6 media"
+      },
+      {
+        "section": "性能",
+        "name": "Average load time",
+        "value": "24s"
+      },
+      {
+        "section": "性能",
+        "name": "Average unload time",
+        "value": "19s"
+      }
+    ],
+    "summary": "QuickSpecs DA-13572 的 LTO-6 Ultrium 6250 列给出原生 2.5 TB、压缩 6.25 TB、160 MB/s；订货行 EH970A 是外置磁带机。",
+    "basis": "pdftotext 读到 4R Group 转载的 HPE StoreEver LTO Ultrium Tape Drives QuickSpecs，DA-13572 Worldwide Version 30，2018-04-02。规格表按 LTO-6 Ultrium 6250 单独成列，没有采用旁边 LTO-5 3000、LTO-7 15000 或 LTO-8 30750 的数字。库内括号中的 EH970A 对应该外置订货行，内置行是 EH969A，未写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://4rgroup.com/sanpham/product-doc/HPE-LTO-Ultrium-Tape-Drives.pdf",
+      "https://www.hpe.com/psnow/doc/c04123270"
+    ],
+    "alias": "LTO-6 Ultrium 6250 (EH970A)",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 10,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "alias": "",
+    "delete_proof": "",
+    "series": "StoreFabric",
+    "standard_id": "STO-01946",
+    "model": "8/80 SAN Switch",
+    "disposition": "完全匹配",
+    "official_model": "8/80 SAN Switch",
+    "source_kind": "官网",
+    "source_name": "HPE QuickSpecs",
+    "page_url": "https://www.hpe.com/psnow/doc/c04123373",
+    "pdf_url": "https://assets.ext.hpe.com/is/content/hpedam/c04123373enw",
+    "fields": [
+      {
+        "section": "架构",
+        "name": "端口与带宽",
+        "value": "To support mission-critical environments, the 8/80 SAN Switch features a non-blocking architecture with as many as 80 ports concurrently active at 8 Gbit/sec full duplex with no over-subscription-providing an aggregate bandwidth of 1280 Gbit/sec."
+      },
+      {
+        "section": "外形",
+        "name": "端口与高度",
+        "value": "The 8/80 SAN Switch is an 8Gb Fibre Channel Switch and delivers up to 80 ports in a 2u footprint."
+      },
+      {
+        "section": "订货",
+        "name": "两种型号",
+        "value": "HP 8/80 SAN Switch Power Pack+ with 48 active ports and value added software; HP 8/80 SAN Switch with 48 active ports (Base)"
+      },
+      {
+        "section": "性能",
+        "name": "ISL Trunking",
+        "value": "Inter-Switch Link (ISL) trunking can supply up to 64 Gbit/sec of balanced data throughput to reduce congestion and increase bandwidth."
+      },
+      {
+        "section": "可靠性",
+        "name": "风扇与电源",
+        "value": "The 8/80 SAN Switch provides a reliable SAN foundation by employing enterprise-class availability features such as hot-swappable, redundant, and integrated fan and power supply assemblies."
+      },
+      {
+        "section": "接口",
+        "name": "Fibre Channel Port Bandwidth",
+        "value": "8Gbit/sec"
+      },
+      {
+        "section": "性能",
+        "name": "Aggregate device bandwidth",
+        "value": "768 - 1280 Gbit/sec end-to-end"
+      },
+      {
+        "section": "端口",
+        "name": "FC Ports",
+        "value": "48 Enabled; 80 Max"
+      },
+      {
+        "section": "外形",
+        "name": "Form factor",
+        "value": "2U"
+      },
+      {
+        "section": "可靠性",
+        "name": "Hot plug, redundant power supplies",
+        "value": "Yes"
+      },
+      {
+        "section": "光模块",
+        "name": "SFP",
+        "value": "B-series"
+      },
+      {
+        "section": "功能",
+        "name": "Zoning Software",
+        "value": "Yes (Included)"
+      }
+    ],
+    "summary": "QuickSpecs DA-12995 写 8/80 SAN Switch 是 2U、8 Gbit/s、最多 80 口，基础款 48 口激活，满配聚合带宽 1280 Gbit/s。",
+    "basis": "pdftotext 读取 HPE 资产 c04123373enw，页脚 C04123373 — DA-12995 Worldwide Version 22，2014-06-10。概述段标题产品就是 8/80 SAN Switch。Family Information 第三列标题是 8/80 SAN Switch and 8/80 SAN Switch Power Pack+。端口、带宽、2U、热插拔冗余电源取这一列。旁边 8/8 的 24 Max、8/24 的 1U、SN6000B 的 16Gbit/sec 没有写入。Power Pack+ 与 Base 的差别在软件包，端口激活数概述里都写 48 active ports。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.hpe.com/psnow/doc/c04123373",
+      "https://assets.ext.hpe.com/is/content/hpedam/c04123373enw"
+    ],
+    "written": true,
+    "new_model": "8/80 SAN Switch",
+    "alias_written": "",
+    "pdf_filename": "存储-惠普_慧与/c04123373enw.pdf",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 4475,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-01948",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StoreFabric",
+    "model": "QW938B",
+    "disposition": "待核",
+    "official_model": "HPE SN3000B 16Gb 24-port/24-port Active Fibre Channel Switch",
+    "source_kind": "三方",
+    "source_name": "Andover Consulting Group",
+    "page_url": "https://www.andovercg.com/datasheets/hpe-SN3000B-Fibre-Channel-Switch.pdf",
+    "pdf_url": "https://www.andovercg.com/datasheets/hpe-SN3000B-Fibre-Channel-Switch.pdf",
+    "fields": [
+      {
+        "section": "型号",
+        "name": "订货说明",
+        "value": "16Gb 24/24 FC Switch with 24 active ports"
+      },
+      {
+        "section": "端口",
+        "name": "Fibre Channel ports",
+        "value": "Switch mode (default): 12- and 24-port configurations (12-port increment through Ports on Demand [PoD] license)"
+      },
+      {
+        "section": "性能",
+        "name": "Performance",
+        "value": "Auto-sensing of 4, 8, and 16 Gbps port speeds."
+      },
+      {
+        "section": "性能",
+        "name": "Aggregate bandwidth",
+        "value": "384 Gbit/sec"
+      },
+      {
+        "section": "性能",
+        "name": "Fabric latency",
+        "value": "Latency for locally switched ports is 700 ns"
+      },
+      {
+        "section": "外形",
+        "name": "Enclosure",
+        "value": "Port Side exhaust airflow; power from back; 1U"
+      },
+      {
+        "section": "外形",
+        "name": "Size",
+        "value": "Width: 438 mm (17.23 in.); Height: 43 mm (1.7 in.); Depth: 443 mm (17.45 in.)"
+      },
+      {
+        "section": "重量",
+        "name": "System Weight",
+        "value": "7.82 kg (17.25 lb) with one power supply, without transceivers"
+      },
+      {
+        "section": "电源",
+        "name": "Power Supply",
+        "value": "Single power supply with integrated system cooling fan; Optional hot-swappable dual redundant power supply"
+      },
+      {
+        "section": "电源",
+        "name": "AC input",
+        "value": "85 V to 264 V ~5 A to 2.5 A"
+      },
+      {
+        "section": "电源",
+        "name": "Power Consumption",
+        "value": "80 watts with all 24 ports populated with 16 Gbps SWL optics"
+      },
+      {
+        "section": "环境",
+        "name": "Temperature",
+        "value": "Operating: 0° to 40° C (32° to 104° F)"
+      }
+    ],
+    "summary": "QW938B 是 SN3000B 16Gb 24 口全激活交换机，1U，聚合带宽 384 Gbit/s。",
+    "basis": "转载的 HPE QuickSpecs《HPE SN3000B Fibre Channel Switch》订货行写 HPE SN3000B 16Gb 24-port/24-port Active Fibre Channel Switch，零件号 QW938B，说明是 16Gb 24/24 FC Switch with 24 active ports。12 口激活的是 QW937B，没有把它的 12 口写成这台机器的端口数。技术规格里的 1U、384 Gbit/sec、4/8/16 Gbps 和 24 口满配 80 W 是 SN3000B 机箱规格，与 24 口激活的订货行一致。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.andovercg.com/datasheets/hpe-SN3000B-Fibre-Channel-Switch.pdf",
+      "https://www.comx.co.za/download/hp/192616_PDF1.pdf"
+    ],
+    "alias": "QW938B",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-01954",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StoreFabric",
+    "model": "SN6010C",
+    "disposition": "待核",
+    "official_model": "HPE SN6010C 16Gb Fibre Channel Switch",
+    "source_kind": "三方",
+    "source_name": "1WorldSync",
+    "page_url": "https://cdn.cs.1worldsync.com/96/02/9602f957-3dc7-41ac-8685-051c27df2a56.pdf",
+    "pdf_url": "https://cdn.cs.1worldsync.com/96/02/9602f957-3dc7-41ac-8685-051c27df2a56.pdf",
+    "fields": [
+      {
+        "section": "外形",
+        "name": "机箱",
+        "value": "compact one-rack-unit (1RU) form factor"
+      },
+      {
+        "section": "端口",
+        "name": "扩展",
+        "value": "expand from 12 to 48 ports in 12-port increments"
+      },
+      {
+        "section": "性能",
+        "name": "聚合带宽",
+        "value": "Up to 768 Gbps of aggregate bandwidth in a 1 rack unit (RU)"
+      },
+      {
+        "section": "性能",
+        "name": "Port speed",
+        "value": "16 and 8 Gbps autosensing with 16 Gbps of dedicated bandwidth per port"
+      },
+      {
+        "section": "端口",
+        "name": "Ports per chassis",
+        "value": "Up to 48 16-Gbps ports"
+      },
+      {
+        "section": "配置",
+        "name": "基础配置",
+        "value": "Base configuration with 12 ports; additional configuration for 48 ports available."
+      },
+      {
+        "section": "软件",
+        "name": "Minimum software requirements",
+        "value": "MDS 9000 NX-OS Software Release 6.2(9)"
+      },
+      {
+        "section": "外形",
+        "name": "Physical dimensions (H x W x D)",
+        "value": "1.72 x 17.16 x 16.34 in. (4.37 x 43.59 x 41.50 cm)"
+      },
+      {
+        "section": "重量",
+        "name": "Weight of fully configured chassis",
+        "value": "19.84 lb (9 kg)"
+      },
+      {
+        "section": "电源",
+        "name": "Power supplies",
+        "value": "Power supplies (300W AC) (maximum of 2 per switch)"
+      },
+      {
+        "section": "电源",
+        "name": "AC Input",
+        "value": "100 to 240 VAC nominal (+/-10% for full range)"
+      },
+      {
+        "section": "环境",
+        "name": "Ambient operating temperature",
+        "value": "32 to 104°F (0 to 40°C)"
+      }
+    ],
+    "summary": "SN6010C 是 1RU 的 16Gb 光纤交换机，基础 12 口，可扩到 48 口，满配机箱重 19.84 lb。",
+    "basis": "转载的 HPE QuickSpecs 标题是 HPE StoreFabric SN6010C 48-port 16Gb FC Switch (MDS9148S)。概述写 HPE SN6010C 16Gb Fibre Channel Switch，并写从 12 口扩到 48 口。12 口与 48 口是同一交换机的端口激活档，订货号 K2Q16A 和 K2Q17A，不是另一台机器。对照表里 SN8500C、SN6500C 的端口数没有写入。尺寸、重量和电源取自该 QuickSpecs 自己的 Technical Specifications。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://cdn.cs.1worldsync.com/96/02/9602f957-3dc7-41ac-8685-051c27df2a56.pdf",
+      "https://buy.hpe.com/us/en/storage/storage-networking/c-series-switches/c-series-fabric-switches/hpe-sn6010c-48-port-16gb-fibre-channel-switch/p/k2q17a"
+    ],
+    "alias": "SN6010C",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "alias": "",
+    "delete_proof": "",
+    "series": "StoreFabric",
+    "standard_id": "STO-01965",
+    "model": "SN8500C",
+    "disposition": "系列级参数",
+    "official_model": "HPE C-series SN8500C Director Switch",
+    "source_kind": "官网",
+    "source_name": "HPE QuickSpecs",
+    "page_url": "https://www.hpe.com/psnow/doc/c04214063",
+    "pdf_url": "https://assets.ext.hpe.com/is/content/hpedam/c04214063enw",
+    "fields": [
+      {
+        "section": "端口",
+        "name": "4 槽与 8 槽",
+        "value": "The HPE SN8500C 8-slot and 4-slot chassis of 384 and 192 ports, respectively."
+      },
+      {
+        "section": "端口",
+        "name": "Family Information",
+        "value": "HPE C-series SN8500C/SN8700C 4-slot/8-slot 16/32/64Gb FC Director. Maximum ports: 4-slot: 192 16/32/64 Gbps Fibre Channel ports, 192 FCoE ports; 8-slot: 384 16/32/64 Gbps Fibre Channel ports, 384 FCoE ports. Number of slots per chassis: Four/Eight"
+      },
+      {
+        "section": "协议",
+        "name": "Classes of service",
+        "value": "Class 2, Class 3, Class F"
+      },
+      {
+        "section": "端口",
+        "name": "Port types",
+        "value": "Fibre Channel :E, F, FL, B, Enhanced SD, ST, TE; FCoE: VE, VF"
+      },
+      {
+        "section": "系统",
+        "name": "O/S Support",
+        "value": "MDS NX-OS Release 6.2(1)- Min. Revision; NX-OS 6.2(7) for FCoE Module"
+      },
+      {
+        "section": "环境",
+        "name": "Operating temp",
+        "value": "32° to 104° F (-40° to 70° C), ambient operating"
+      },
+      {
+        "section": "环境",
+        "name": "Operating Humidity",
+        "value": "10 to 90%, ambient (non-condensing) operating"
+      },
+      {
+        "section": "电源",
+        "name": "Line Voltage",
+        "value": "3000W AC: 100 to 240 VAC ±10%"
+      },
+      {
+        "section": "电源",
+        "name": "Line Frequency",
+        "value": "3000W AC: 50 to 60 Hz (nominal) (±3% for full range)"
+      }
+    ],
+    "summary": "SN8500C QuickSpecs 同时覆盖 4 槽 192 口和 8 槽 384 口，没有单独一列只叫 SN8500C。共用的是 Class 2/3/F 和 3000W 电源电压。",
+    "basis": "pdftotext 读取 HPE 资产 c04214063enw，标题 HPE C-series SN8500C Director Switch。概述把 8-slot 与 4-slot 的机箱端口写成 384 and 192 ports, respectively。Family Information 同一行也并列 4-slot 与 8-slot，并且和 SN8700C 写在一起。后面 Technical Specifications 的 Devices/Ports 只写 384 FC ports，那是 8 槽数字，没有抄成 SN8500C 的唯一端口数。尺寸表把 8-Slot 24.35 in 和 4-Slot 15.6 in 分开，未并成一个高度。工作温度括号里的 -40° to 70° C 按原文保留。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.hpe.com/psnow/doc/c04214063",
+      "https://assets.ext.hpe.com/is/content/hpedam/c04214063enw"
+    ],
+    "written": true,
+    "new_model": "SN8500C",
+    "alias_written": "",
+    "pdf_filename": "存储-惠普_慧与/c04214063enw.pdf",
+    "field_count": 9,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 4486,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-02010",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "Tape Array",
+    "model": "TA5300",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网型号是 Tape Array 5300，没有见到 TA5300 这个写法。",
+    "basis": "HPE QuickSpecs c04140902 全文是 HP Tape Array 5300 / Tape Array 5300，订货号 C7508B。没有 TA5300。TA 与 Tape Array 不是大小写、空格、连字符或订货码前后缀，不改名，也不把 5300 的规格写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.hpe.com/psnow/doc/c04140902",
+      "https://assets.ext.hpe.com/is/content/hpedam/c04140902enw"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-02011",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "Tape Array",
+    "model": "Tape Array 5300",
+    "disposition": "完全匹配",
+    "official_model": "Tape Array 5300",
+    "source_kind": "官网",
+    "source_name": "HPE QuickSpecs",
+    "page_url": "https://www.hpe.com/psnow/doc/c04140902",
+    "pdf_url": "https://assets.ext.hpe.com/is/content/hpedam/c04140902enw",
+    "fields": [
+      {
+        "section": "概述",
+        "name": "机箱",
+        "value": "The HP Tape Array 5300 is a 3U rack enclosure that will hold two full-height array modules, four half-height modules, or one full-height and two half-height modules."
+      },
+      {
+        "section": "连接",
+        "name": "SCSI 总线",
+        "value": "The Tape Array 5300 can be configured with four independent SCSI buses connected to four different servers"
+      },
+      {
+        "section": "驱动器",
+        "name": "支持类型",
+        "value": "The Tape Array 5300 supports DAT and Ultrium tape drives, plus a DVD+RW."
+      },
+      {
+        "section": "型号",
+        "name": "订货行",
+        "value": "HP Tape Array 5300 C7508B"
+      },
+      {
+        "section": "外形",
+        "name": "Form Factor",
+        "value": "3U - fits industry-standard 19'' racks (between 28'' and 30'' in depth)"
+      },
+      {
+        "section": "外形",
+        "name": "Physical (HxWxD)",
+        "value": "5.1 x 17.52 x 27.36 in (13 x 44.5 x 69.5 cm)"
+      },
+      {
+        "section": "重量",
+        "name": "Out of box",
+        "value": "31.4 lb (14.25 kg)"
+      },
+      {
+        "section": "接口",
+        "name": "SCSI Interface",
+        "value": "LVD SCSI for each individual drive"
+      },
+      {
+        "section": "接口",
+        "name": "SCSI Connector",
+        "value": "Tape Array: 68-pin HD LVD/SE"
+      },
+      {
+        "section": "接口",
+        "name": "Ports",
+        "value": "Eight SCSI ports"
+      },
+      {
+        "section": "电源",
+        "name": "Power Requirements",
+        "value": "100-127 VAC (+/-10%) or 200-240 VAC (+/-10%) 50/60 HZ (standard plug)"
+      },
+      {
+        "section": "容量",
+        "name": "Native",
+        "value": "1.6 TB with two Ultrium 1840 drives"
+      }
+    ],
+    "summary": "官网 QuickSpecs DA-11878 标题为 HP Tape Array 5300，3U 机箱，最多两块全高或四块半高模块，机箱侧 SCSI 为 68 针 HD。",
+    "basis": "pdftotext 读到 HPE 资产 c04140902enw，正文型号写作 Tape Array 5300 与 HP Tape Array 5300，订货行 C7508B。容量行写明是两台 Ultrium 1840，没有把其他磁带模块的容量并进来。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.hpe.com/psnow/doc/c04140902",
+      "https://assets.ext.hpe.com/is/content/hpedam/c04140902enw"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "Tape Array 5300",
+    "alias_written": "",
+    "pdf_filename": "存储-惠普_慧与/c04140902enw.pdf",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 4531,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-00412",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "CLARiiON",
+    "model": "SPS-DRV",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有找到名为 CLARiiON SPS-DRV 的整机或部件规格页。",
+    "basis": "检索 CLARiiON SPS-DRV、SPSDRV 和 EMC SPS-DRV，没有对上 CX 系列里的这个型号。HPE 备件号里出现过 SPS-DRV 开头的硬盘备件，那是另一厂商的备件前缀，不能当成 CLARiiON 型号。没有足以证明拼接错误的官方清单，不记删除候选。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.dell.com/",
+      "https://www.baseitltd.com/assets/uploaded/files/documents/emccx200data.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-00417",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "CLARiiON CX",
+    "model": "CX200",
+    "disposition": "完全匹配",
+    "official_model": "CX200",
+    "source_kind": "三方",
+    "source_name": "Base IT",
+    "page_url": "https://www.baseitltd.com/assets/uploaded/files/documents/emccx200data.pdf",
+    "pdf_url": "https://www.baseitltd.com/assets/uploaded/files/documents/emccx200data.pdf",
+    "fields": [
+      {
+        "section": "容量",
+        "name": "驱动器规模",
+        "value": "just three 2Gb Fibre Channel drives that dynamically scale to 30"
+      },
+      {
+        "section": "外形",
+        "name": "机柜",
+        "value": "configured with 3 to 30 drives in just 7U of rack space (12.25 inches)"
+      },
+      {
+        "section": "性能",
+        "name": "缓存性能",
+        "value": "cached performance of 200 MB per second and 40,000 I/Os per second"
+      },
+      {
+        "section": "接口",
+        "name": "架构",
+        "value": "Full 2Gb Fibre Channel architecture"
+      },
+      {
+        "section": "控制器",
+        "name": "起步配置",
+        "value": "single storage processor CX200 and upgrade to a dual storage processor configuration as you grow"
+      },
+      {
+        "section": "可用性",
+        "name": "冗余表述",
+        "value": "fully redundant components and dual active storage processors"
+      },
+      {
+        "section": "连接",
+        "name": "直连",
+        "value": "Direct attachment to a single host or cluster is provided through standard FC-AL connections."
+      },
+      {
+        "section": "磁盘",
+        "name": "类型",
+        "value": "Supports 2Gb Fibre Channel and ATA disk drives"
+      },
+      {
+        "section": "升级",
+        "name": "原地升级",
+        "value": "the CX200 offers a “data-in-place” upgrade to the more powerful CX400 or CX600 models"
+      }
+    ],
+    "summary": "EMC 数据表 C988.5 的型号是 CLARiiON CX200，3 到 30 块盘，占 7U，缓存性能 200 MB/s 与 40,000 IOPS。",
+    "basis": "pdftotext 读到 Base IT 托管的 EMC 数据表，封面 EMC CLARiiON CX200，文件号 C988.5，2003年5月。正文多次把型号写成 CX200。同页有单存储处理器起步、可升级到双存储处理器，也有 fully redundant components and dual active storage processors 一句，两句都按原文保留。CX400、CX600 只出现在升级去向，没有写入它们的规格。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.baseitltd.com/assets/uploaded/files/documents/emccx200data.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "CX200",
+    "alias_written": "",
+    "pdf_filename": "存储-戴尔_易安信/emccx200data.pdf",
+    "field_count": 9,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 3609,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-00434",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "CLARiiON CX",
+    "model": "CX480",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "公开型号清单里有 CX4-480，没有 CX480。代际不同，不改名，也不抄 CX4-480 的规格。",
+    "basis": "CX200 数据表和后续 CLARiiON 资料里的阵列型号是 CX200、CX400、CX600，以及后来的 CX3 与 CX4-120、CX4-240、CX4-480、CX4-960。没有看到型号 CX480。CX4-480 的代际数字不同，不能当成同一写法。第三方停产站列出的也是 CX4-480，不是厂商官方完整型号清单，不记删除候选。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.baseitltd.com/assets/uploaded/files/documents/emccx200data.pdf",
+      "https://www.netraid.com/eol-eosl/clariion",
+      "https://servonixit.com/eosl/emc/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  }
+]
