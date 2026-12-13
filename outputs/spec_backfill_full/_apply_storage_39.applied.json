@@ -1,0 +1,1035 @@
+[
+  {
+    "standard_id": "STO-03223",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "海康威视/HIKVISION",
+    "series": "DS",
+    "model": "DS-A72036R-ICVS",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有找到 DS-A72036R-ICVS 的官网规格表，也没有仍可打开的产品库参数页。",
+    "basis": "海康中国站和全球站检索 DS-A72036R-ICVS 没有产品页。合作伙伴资料中心的彩页标题是 DS-A72036R_V3，没有 ICVS 后缀，未把 24 盘位的 DS-A72024R 数据表抄过来。马可波罗商品页返回 404。招标报价 PDF 写的是 DS-A72036R-ICVS/6TB 的投标配置，不是规格表，未采用。",
+    "confidence": "",
+    "searched_urls": [
+      "https://www.hikvision.com/cn/search/?q=DS-A72036R-ICVS",
+      "https://www.hikvision.com/en/search/?q=DS-A72036R-ICVS",
+      "https://partners.hikvision.com/material-product/detail/640406768533815296",
+      "https://www.hikvision.com/content/dam/hikvision/products/S000000001/S000000002/S000000019/S000000030/OFR000050/M000000005/Data_Sheet/Datasheet-of-DS-A72-Series.pdf",
+      "http://wap.makepolo.com/product-detail/101112141095.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-01322",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "海康威视/HIKVISION",
+    "series": "DS",
+    "model": "DS-A7824D-ODL",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网能打开的相近型号是 DS-AJ7824D 和 DS-AD82012D-ODL，不是 DS-A7824D-ODL。",
+    "basis": "海康欧洲站产品页型号是 DS-AJ7824D，多一个 J。2023 年产品速查表另有 DS-AD82012D-ODL 和 DS-AJ6884D-ODL，型号数字和字母都不同。没有把扩展柜 DS-AJ7824D 的 24 盘、MiniSAS 和适用机型 DS-A82024D 写入。",
+    "confidence": "",
+    "searched_urls": [
+      "https://www.hikvision.com/europe/products/IP-Products/Storage/Hybrid-SAN/ds-aj7824d/",
+      "https://www.hikvision.com/content/dam/hikvision/en/support/regional-materials/nepal/DS-A82024DD_Datasheet_20250827.pdf",
+      "https://documentdach.hikvision.com/product-quick-guide-hy1-2023-cctv-project-products/68313973/127"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-03134",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "海康威视/HIKVISION",
+    "series": "DS",
+    "model": "DS-A82048D",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "检测目录点名 DS-A82048D型网络存储服务器，公开页面没有这台的规格表。",
+    "basis": "安防知识网 DS-A82 订货型号只列 DS-A82012D、DS-A82024D、DS-A82060D，参数表没有 48 盘位列，未把 60 盘列抄入。公安部 GB/T 28181 目录有“DS-A82048D型网络存储服务器”，只有名称和检测日期。经销商页 DS-A82048D/V3/8T 是空模板。招标文件里的是 DS-A82048D-ICVS，后缀不同，未改名。检测目录说明型号出现过，不记删除候选。",
+    "confidence": "",
+    "searched_urls": [
+      "https://www.hikvision.com/cn/search/?q=DS-A82048D",
+      "https://product.asmag.com.cn/86705.html",
+      "https://news.21csp.com.cn/c243/201801/11366107.html",
+      "https://www.jiankongqicai.com/chanpin/5542.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-03135",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "海康威视/HIKVISION",
+    "series": "DS",
+    "model": "DS-A82060D",
+    "disposition": "完全匹配",
+    "official_model": "DS-A82060D",
+    "source_kind": "三方",
+    "source_name": "安防知识网",
+    "page_url": "https://product.asmag.com.cn/86705.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "性能",
+        "name": "录像模式：视频（2Mbps）+图片",
+        "value": "768路"
+      },
+      {
+        "section": "性能",
+        "name": "流媒体转发",
+        "value": "768路"
+      },
+      {
+        "section": "控制器",
+        "name": "控制器",
+        "value": "双控制器（64位多核处理器）"
+      },
+      {
+        "section": "控制器",
+        "name": "高速缓存",
+        "value": "16GB（可扩展至32G）/控制器"
+      },
+      {
+        "section": "存储",
+        "name": "磁盘数量",
+        "value": "60"
+      },
+      {
+        "section": "存储",
+        "name": "磁盘接口",
+        "value": "SATA、SAS/1TB、2TB、3TB、4TB（SSD可选）"
+      },
+      {
+        "section": "存储",
+        "name": "RAID级别",
+        "value": "RAID0、1、3、5、6、10、50、60、JBOD、Hot-Spare、VRAID"
+      },
+      {
+        "section": "外部接口",
+        "name": "数据接口",
+        "value": "8个千兆以太网口（可扩展8*GE或4*10GE）"
+      },
+      {
+        "section": "其他",
+        "name": "功耗（含盘）",
+        "value": "工作功耗：≤950W；额定功耗：≤2100W"
+      },
+      {
+        "section": "其他",
+        "name": "机箱",
+        "value": "19英寸4U标准机箱（要求1.2m深的标准机柜）"
+      },
+      {
+        "section": "其他",
+        "name": "尺寸",
+        "value": "447mm（宽）×177mm（高）×870mm（深）"
+      },
+      {
+        "section": "其他",
+        "name": "重量（不含硬盘）",
+        "value": "≤50Kg"
+      }
+    ],
+    "summary": "安防知识网参数表有 DS-A82060D 列，60 盘、4U，录像模式 768 路。",
+    "basis": "海康中国站检索 DS-A82060D 没有产品页。安防知识网该页订货型号为 DS-A82012D、DS-A82024D、DS-A82060D。磁盘数量分列 12、24、60。功耗、机箱、尺寸、重量分列，60 盘列是工作功耗≤950W、额定功耗≤2100W，19英寸4U且要求1.2m深机柜，447mm（宽）×177mm（高）×870mm（深），重量≤50Kg。录像模式和流媒体转发在 12/24 列是 512 路，60 列是 768 路。控制器、高速缓存、磁盘接口、RAID、数据接口在表中跨三列共用，按 60 列适用写入。同站另有 DS-A82060D/RT 专页，没有这张分列参数表，未并入。12 盘和 24 盘列的尺寸与功耗未写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.hikvision.com/cn/search/?q=DS-A82060D",
+      "https://www.hikvision.com/en/search/?q=DS-A82060D",
+      "https://product.asmag.com.cn/86705.html",
+      "https://product.asmag.com.cn/86689.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "DS-A82060D",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 6567,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-01325",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "海康威视/HIKVISION",
+    "series": "DS",
+    "model": "DS-AT1000S",
+    "disposition": "完全匹配",
+    "official_model": "DS-AT1000S",
+    "source_kind": "三方",
+    "source_name": "监控器材网",
+    "page_url": "https://www.jiankongqicai.com/chanpin/10275.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "硬件规格",
+        "name": "处理器",
+        "value": "1颗64位多核处理器"
+      },
+      {
+        "section": "硬件规格",
+        "name": "高速缓存",
+        "value": "4G"
+      },
+      {
+        "section": "硬件规格",
+        "name": "内存扩展",
+        "value": "128G"
+      },
+      {
+        "section": "存储",
+        "name": "最大硬盘数",
+        "value": "24"
+      },
+      {
+        "section": "存储",
+        "name": "RAID级别",
+        "value": "Vraid2.0"
+      },
+      {
+        "section": "磁盘管理",
+        "name": "磁盘接口类型",
+        "value": "SATA"
+      },
+      {
+        "section": "性能",
+        "name": "录像性能(2Mbps)",
+        "value": "610路2Mbps"
+      },
+      {
+        "section": "外部接口",
+        "name": "数据接口",
+        "value": "2个千兆以太网口"
+      },
+      {
+        "section": "外部接口",
+        "name": "管理接口",
+        "value": "1个千兆以太网口"
+      },
+      {
+        "section": "一般规范",
+        "name": "机箱",
+        "value": "4U标准机箱"
+      },
+      {
+        "section": "一般规范",
+        "name": "尺寸（宽X高X深）",
+        "value": "486mm（宽）x174mm（高）x725mm（深）"
+      },
+      {
+        "section": "一般规范",
+        "name": "额定功耗",
+        "value": "≤550W"
+      }
+    ],
+    "summary": "合作伙伴商品页标题为 DS-AT1000S 单控超容量，24 盘、缓存 4G、2Mbps 录像 610 路。",
+    "basis": "海康官网宣传册的型号列是 DS-AT1000S/192、DS-AT1000S/240、DS-AT1000S/320、DS-AT1000S/480，盘位和缓存各列不同，没有不带容量后缀的 DS-AT1000S 列，未抄。合作伙伴平台产品页写停产，规格需登录。监控器材网商品页标题为 DS-AT1000S单控超容量。硬件规格写 1 颗 64 位多核处理器、高速缓存 4G、内存扩展 128G。存储写最大硬盘数 24、RAID 级别 Vraid2.0、磁盘接口 SATA。录像性能 610路2Mbps。数据接口 2 个千兆以太网口，管理接口 1 个千兆以太网口。一般规范写 4U 标准机箱、486mm（宽）x174mm（高）x725mm（深）、额定功耗≤550W、满盘工作功耗≤395W。同页“其他”另写尺寸 448mm(宽)X174mm(高)X725mm（含挂耳）和重量≤30kg，与一般规范尺寸不一致，未并入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.hikvision.com/en/search/?q=DS-AT1000S",
+      "https://partners.hikvision.com/product/detail/3b9b07f2",
+      "https://www.hikvision.com/content/dam/hikvision/en/brochures-download/product-leaflet/Leaflet---Hybrid-SAN-Super-Capacity-Storage.pdf",
+      "https://www.hikvision.com/content/dam/hikvision/eu/support/brochures/product-brochure/Enterprise%20Network%20Storage%20Hybrid%20SAN%20Products.pdf",
+      "https://www.jiankongqicai.com/chanpin/10275.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "DS-AT1000S",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 6568,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-03169",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "海康威视/HIKVISION",
+    "series": "DS-A",
+    "model": "DS-A71024R",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "海康加拿大站该型号页现在是 404，泰国站地址跳到 Hybrid SAN 分类，分类里没有这台。",
+    "basis": "浏览器打开 https://www.hikvision.com/ca-en/products/IP-Products/Storage/Hybrid-SAN/ds-a71024r/ 为 404。泰国站同一路径跳到 Hybrid SAN 列表，在售型号是 HK7230AH、HK7220AH、DS-A82024D(C)、DS-A83024S。全球站检索没有匹配。检索索引里曾有停产页文字，活页面打不开，未把索引里的盘位和缓存写入。",
+    "confidence": "",
+    "searched_urls": [
+      "https://www.hikvision.com/ca-en/products/IP-Products/Storage/Hybrid-SAN/ds-a71024r/",
+      "https://www.hikvision.com/th/products/IP-Products/Storage/Hybrid-SAN/ds-a71024r/",
+      "https://www.hikvision.com/en/search/?q=DS-A71024R",
+      "https://supportusa.hikvision.com/support/solutions/articles/17000123703-how-to-setup-and-configure-hybridsan-storage-ds-a71024r-440"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-03175",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "海康威视/HIKVISION",
+    "series": "DS-A",
+    "model": "DS-A72024R-CVS",
+    "disposition": "待核",
+    "official_model": "DS-A72024R-CVS",
+    "source_kind": "三方",
+    "source_name": "DAV音视工程网",
+    "page_url": "https://m.dav01.com/corp/hikvision/product/2019/01/p263780.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "性能",
+        "name": "视频（2Mbps）",
+        "value": "448路+32路"
+      },
+      {
+        "section": "性能",
+        "name": "图片（接入+下载）",
+        "value": "600路+100路"
+      },
+      {
+        "section": "控制器",
+        "name": "处理器",
+        "value": "2个64位六核处理器"
+      },
+      {
+        "section": "控制器",
+        "name": "高速缓存",
+        "value": "16GB（可扩展至256G）"
+      },
+      {
+        "section": "控制器",
+        "name": "SSD",
+        "value": "150GB"
+      },
+      {
+        "section": "存储",
+        "name": "磁盘数量",
+        "value": "24"
+      },
+      {
+        "section": "存储",
+        "name": "磁盘接口及容量",
+        "value": "SATA/1T,2T,3T,4T,6T（SSD可选）"
+      },
+      {
+        "section": "存储",
+        "name": "RAID级别",
+        "value": "RAID0、1、3、5、6、10、50、JBOD、Hot-Spare"
+      },
+      {
+        "section": "外部接口",
+        "name": "数据接口",
+        "value": "4个千兆以太网口，可增配8个千兆口或4个万兆口"
+      },
+      {
+        "section": "其他",
+        "name": "电源",
+        "value": "冗余电源（1+1）"
+      },
+      {
+        "section": "其他",
+        "name": "机箱",
+        "value": "19英寸4U标准机箱"
+      },
+      {
+        "section": "其他",
+        "name": "尺寸",
+        "value": "445mm（宽） x 175mm（高） x 746mm（深）"
+      }
+    ],
+    "summary": "DAV 页订货型号含 DS-A72024R-CVS，唯一参数块写 24 盘，但同页还并列 36/48/72 盘订货型号。",
+    "basis": "海康官网 DS-A72 系列数据表的型号列是 DS-A72024R，没有 CVS 后缀，缓存和尺寸与本页不同，未抄。DAV音视工程网页面标题是云存储节点DS-A72-CVS系列。订货型号原文为 DS-A72024R-CVS、DS-A72036R-CVS、DS-A72048R-CVS、DS-A72072R-CVS。后面只有一块参数，磁盘数量写 24，视频（2Mbps）448路+32路，图片（接入+下载）600路+100路，处理器 2 个 64 位六核，高速缓存 16GB（可扩展至256G），SSD 150GB，磁盘接口 SATA/1T,2T,3T,4T,6T（SSD可选），RAID0、1、3、5、6、10、50、JBOD、Hot-Spare，数据接口 4 个千兆以太网口、可增配 8 个千兆口或 4 个万兆口，冗余电源（1+1），19 英寸 4U，尺寸 445mm（宽） x 175mm（高） x 746mm（深）。参数块没有按四个订货型号分列，所以记待核。另一经销商页未能打开，未并入不同尺寸。厂家报价未写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.hikvision.com/en/search/?q=DS-A72024R-CVS",
+      "https://www.hikvision.com/content/dam/hikvision/products/S000000001/S000000002/S000000019/S000000030/OFR000050/M000000005/Data_Sheet/Datasheet-of-DS-A72-Series.pdf",
+      "https://m.dav01.com/corp/hikvision/product/2019/01/p263780.html",
+      "https://www.pccocn.com/product/showproduct.php?id=786"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-01326",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "海康威视/HIKVISION",
+    "series": "iVMS",
+    "model": "IVMS-5120",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "找到的是 iVMS-5120-V2.0-HikCStor 操作手册，里面没有 IVMS-5120 的设备规格表。",
+    "basis": "手册封面写 Hangzhou Hikvision Digital Technology Co., Ltd.，适用范围是 iVMS-5120-V2.0-HikCStor。硬件环境一节是 CVMN、CVSN 的最低配置，句子带 Configuration≥，是安装条件，不是型号规格，未写入。库内型号与手册差在大小写和 V2.0-HikCStor 后缀，没有把管理节点的处理器和内存当成这台设备的规格。",
+    "confidence": "",
+    "searched_urls": [
+      "https://teren.ua/system/storage/download/iVMS-5120-V2.0-HikCStor-Operation-Manual.pdf",
+      "https://www.hikvision.com/en/search/?q=iVMS-5120",
+      "https://www.asmag.com.cn/tech/201512/74731.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-01327",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "海康威视/HIKVISION",
+    "series": "iVMS",
+    "model": "IVMS-5120-CVN",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "采购转载里把 iVMS-5120-CVN 写成云存储运维软件名称，没有规格表。",
+    "basis": "iVMS-5120-V2.0 操作手册没有 CVN 这个后缀。论坛转载的采购清单把“标准云云存储运维系统 海康威视iVMS-5120-CVN”和一段功能描述放在一起，正文被网站替换词打乱，不能当规格。未把 iVMS-5120 手册里的管理节点配置写入 CVN。",
+    "confidence": "",
+    "searched_urls": [
+      "https://teren.ua/system/storage/download/iVMS-5120-V2.0-HikCStor-Operation-Manual.pdf",
+      "https://www.hikvision.com/en/search/?q=iVMS-5120-CVN",
+      "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web1838/site/attach/0/ace0bdcbdcd149c2aa0c72e732d11b63.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-02803",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "深信服/SANGFOR",
+    "series": "aStor-EDS",
+    "model": "aStor-EDS1250-W",
+    "disposition": "完全匹配",
+    "official_model": "aStor-EDS1250-W",
+    "source_kind": "三方",
+    "source_name": "华南腾飞科技",
+    "page_url": "https://www.hntfkj.cn/product1show-263-462-1.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "硬件配置",
+        "name": "CPU型号",
+        "value": "Intel® Xeon® 4310 2.1G"
+      },
+      {
+        "section": "硬件配置",
+        "name": "CPU个数",
+        "value": "2"
+      },
+      {
+        "section": "硬件配置",
+        "name": "内存",
+        "value": "32GB*2"
+      },
+      {
+        "section": "硬件配置",
+        "name": "内存型号及频率",
+        "value": "DDR4 3200"
+      },
+      {
+        "section": "硬件配置",
+        "name": "最大支持内存容量",
+        "value": "2048GB"
+      },
+      {
+        "section": "硬件配置",
+        "name": "系统盘",
+        "value": "240GB*2"
+      },
+      {
+        "section": "硬件配置",
+        "name": "系统盘接口类型",
+        "value": "SATA SSD"
+      },
+      {
+        "section": "硬件配置",
+        "name": "标配盘位数",
+        "value": "12"
+      },
+      {
+        "section": "硬件配置",
+        "name": "数据盘规格",
+        "value": "3.5寸/2.5寸"
+      },
+      {
+        "section": "硬件配置",
+        "name": "后置NVME盘位数",
+        "value": "2"
+      },
+      {
+        "section": "技术规范",
+        "name": "规格",
+        "value": "2U"
+      },
+      {
+        "section": "技术规范",
+        "name": "尺寸-长宽高mm",
+        "value": "790*447*86.1mm或815*447*87mm或780*435*87mm"
+      }
+    ],
+    "summary": "华南腾飞科技页面标题为深信服EDS存储 aStor-EDS1250-W，2U、12 盘位、双路至强 4310。",
+    "basis": "深信服官网彩页《深信服科技 EDS企业级分布式存储》型号列是 EDS1205、EDS1210、EDS1250、EDS3600，没有 aStor-EDS1250-W。EDS1250 列只写 2U12、12*3.5 寸硬盘、4*1G+4*10G 以太网口，没有 CPU 和内存，未把该列改名套到 -W。华南腾飞科技自称深信服铂金级代理，页面产品型号为 aStor-EDS1250-W。硬件配置写 CPU Intel Xeon 4310 2.1G、CPU 个数 2、内存 32GB*2、DDR4 3200、最大支持内存容量 2048GB、系统盘 240GB*2 SATA SSD、标配盘位数 12、数据盘 3.5寸/2.5寸、后置 NVME 盘位数 2。技术规范写 2U，尺寸 790*447*86.1mm或815*447*87mm或780*435*87mm。该页没有网口一行，未从彩页 EDS1250 列补 4*1G+4*10G。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://download.sangfor.com.cn/9bbd176dcc004d67ba53e71279ea4823.pdf",
+      "https://download.sangfor.com.cn/Uploads/File/eds/%E6%B7%B1%E4%BF%A1%E6%9C%8D_aStor-EDS%E4%BC%81%E4%B8%9A%E5%88%86%E5%B8%83%E5%BC%8F%E5%AD%98%E5%82%A8_%E5%BD%A9%E9%A1%B5.pdf",
+      "https://www.sangfor.com.cn/",
+      "https://www.hntfkj.cn/product1show-263-462-1.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "aStor-EDS1250-W",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 6680,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-02805",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "深信服/SANGFOR",
+    "series": "aStor-EDS",
+    "model": "aStor-EDS3650-W",
+    "disposition": "待核",
+    "official_model": "aStor-EDS3650-W",
+    "source_kind": "三方",
+    "source_name": "汇聚时代",
+    "page_url": "http://www.huijutimes.cn/item/163.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "硬件",
+        "name": "规格",
+        "value": "4U"
+      },
+      {
+        "section": "硬件",
+        "name": "处理器",
+        "value": "2*Intel Xeon Silver 4310 2.1G"
+      },
+      {
+        "section": "硬件",
+        "name": "内存",
+        "value": "128GB"
+      },
+      {
+        "section": "硬件",
+        "name": "系统盘",
+        "value": "2* 240 GB SSD RAID1"
+      },
+      {
+        "section": "硬件",
+        "name": "数据盘位",
+        "value": "36个3.5英寸盘位"
+      },
+      {
+        "section": "硬件",
+        "name": "网口",
+        "value": "2个千兆电口"
+      },
+      {
+        "section": "硬件",
+        "name": "网口",
+        "value": "2个万兆光口"
+      },
+      {
+        "section": "硬件",
+        "name": "电源",
+        "value": "2*2000W或1600W冗余电源"
+      },
+      {
+        "section": "容量规格",
+        "name": "存储接口类型",
+        "value": "iSCSI、NFS、CIFS、HDFS、S3、CSI"
+      },
+      {
+        "section": "容量规格",
+        "name": "最小部署节点数",
+        "value": "3"
+      },
+      {
+        "section": "容量规格",
+        "name": "最大节点数量",
+        "value": "5000"
+      },
+      {
+        "section": "软件功能",
+        "name": "数据保护方式",
+        "value": "纠删码、多副本"
+      }
+    ],
+    "summary": "汇聚时代规格表列 aStor-EDS3650-W，4U、36 个 3.5 英寸盘位、双路至强银牌 4310、128GB。",
+    "basis": "官网彩页型号列是 EDS3600，不是 EDS3650。EDS3600 写 4U36、36*3.5 寸硬盘、2*1G+4*10G 以太网口，网口数量和 3650 不同，未改名，也未抄那一列。汇聚时代页面标题为深信服EDS3650-W，规格节标题为 aStor-EDS3650-W产品规格。表头文字排成 aStor-EDS36 5 0-W，中间多了空格，按页面标题记 aStor-EDS3650-W。硬件写 4U、处理器 2*Intel Xeon Silver 4310 2.1G、内存 128GB、系统盘 2* 240 GB SSD RAID1、数据盘位 36个3.5英寸盘位、网口两行分别是 2个千兆电口和 2个万兆光口、电源 2*2000W或1600W冗余电源。存储接口 iSCSI、NFS、CIFS、HDFS、S3、CSI，最小部署节点数 3，最大节点数量 5000，数据保护方式纠删码、多副本。另一经销商页写 4 个万兆光口，与本页两行网口不一致，未并入。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "低",
+    "searched_urls": [
+      "https://download.sangfor.com.cn/9bbd176dcc004d67ba53e71279ea4823.pdf",
+      "https://download.sangfor.com.cn/Uploads/File/eds/%E6%B7%B1%E4%BF%A1%E6%9C%8D_aStor-EDS%E4%BC%81%E4%B8%9A%E5%88%86%E5%B8%83%E5%BC%8F%E5%AD%98%E5%82%A8_%E5%BD%A9%E9%A1%B5.pdf",
+      "http://www.huijutimes.cn/item/163.html",
+      "http://gzdianke.com/Goods/detail/id/110381.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-02034",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "火星高科/MARSTOR",
+    "series": "火星舱",
+    "model": "MSA-DSA-A16",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有找到 MSA-DSA-A16 的规格表。官网火星舱页面没有这个订货型号。",
+    "basis": "marstor.com 产品页介绍火星舱数据备份一体机，没有 MSA-DSA-A16 订货表。航远科技转载的规格表列的是 MSA-EBA-A6 和 MSA-EBA-A8，未把 A8 的 8 块盘和 15TB 写入 A16。",
+    "confidence": "",
+    "searched_urls": [
+      "http://www.marstor.com/",
+      "http://www.marstor.com/col8/index",
+      "http://www.marstor.com/col10/index",
+      "https://detail.zol.com.cn/raid/index1243151.shtml"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-02035",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "火星高科/MARSTOR",
+    "series": "火星舱",
+    "model": "MSA-DSA-A8",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有找到 MSA-DSA-A8 的规格表。中关村在线能打开的是 MSA-EBA-A6，前缀和盘位都不同。",
+    "basis": "官网没有 MSA-DSA-A8。中关村在线参数页标题是火星舱MSA-EBA-A6，单机磁盘数量 6 个。航远科技表的 MSA-EBA-A8 是另一条产品线，磁盘写 8 块 3TB。DSA 与 EBA 前缀不同，未改名。",
+    "confidence": "",
+    "searched_urls": [
+      "http://www.marstor.com/",
+      "http://www.marstor.com/col8/index",
+      "http://www.marstor.com/col10/index",
+      "https://detail.zol.com.cn/raid/index1243151.shtml"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-02036",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "火星高科/MARSTOR",
+    "series": "火星舱",
+    "model": "MSA-DSA-C16",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有找到 MSA-DSA-C16。经销商页上的是 MSA-SSA-C16，SSA 与 DSA 不是连字符差别。",
+    "basis": "智慧城市网商品型号是 MSA-SSA-C16，不是 MSA-DSA-C16。官网当前型号是 MSA-EBA 信创版和火星舱软件功能说明，没有 DSA-C16 列。未抄 SSA-C16 的 16 块 8T 和单控 32GB。",
+    "confidence": "",
+    "searched_urls": [
+      "http://www.marstor.com/",
+      "http://www.marstor.com/col8/index",
+      "http://www.marstor.com/col10/index",
+      "https://detail.zol.com.cn/raid/index1243151.shtml"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-02037",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "火星高科/MARSTOR",
+    "series": "火星舱",
+    "model": "MSA-DSA-E16",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有找到 MSA-DSA-E16 的官网或产品库规格页。",
+    "basis": "检索 marstor.com、中关村在线和经销商列表，没有 MSA-DSA-E16 字符串。MSA-EBA-A16-XC 是信创备份一体机，字母和后缀都不同，未写入。",
+    "confidence": "",
+    "searched_urls": [
+      "http://www.marstor.com/",
+      "http://www.marstor.com/col8/index",
+      "http://www.marstor.com/col10/index",
+      "https://detail.zol.com.cn/raid/index1243151.shtml"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-02038",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "火星高科/MARSTOR",
+    "series": "火星舱",
+    "model": "MSA-DSA-EH220",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有找到 MSA-DSA-EH220 的官网或产品库规格页。",
+    "basis": "官网和中关村在线都没有 MSA-DSA-EH220。没有可核对到这一型号的规格列。",
+    "confidence": "",
+    "searched_urls": [
+      "http://www.marstor.com/",
+      "http://www.marstor.com/col8/index",
+      "http://www.marstor.com/col10/index",
+      "https://detail.zol.com.cn/raid/index1243151.shtml"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-02039",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "火星高科/MARSTOR",
+    "series": "火星舱",
+    "model": "MSA-VTL-C16",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有找到 MSA-VTL-C16。评测文章里的虚拟带库型号是 MSA-SSA3200B。",
+    "basis": "官网把 VTL 写成火星舱功能，没有 MSA-VTL-C16 型号表。存储在线 2012 年评测写的虚拟带库型号是 MSA-SSA3200B。未把该评测的槽位数写入 C16。",
+    "confidence": "",
+    "searched_urls": [
+      "http://www.marstor.com/",
+      "http://www.marstor.com/col8/index",
+      "http://www.marstor.com/col10/index",
+      "https://detail.zol.com.cn/raid/index1243151.shtml"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-00225",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "爱数/EISOO",
+    "series": "AnyStorage",
+    "model": "AS5000E-12",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网现行规格列是 AS5210、AS5310，没有 AS5000E-12。",
+    "basis": "爱数官网 AnyStorage 页的型号列是 AS5210、AS5310。下线公告索引有“AnyStorage 7 AS5000E&AS5000F 存储产品预停止扩容通知”，打开的公告列表没有 -12 或 -25 的规格表。方集信息页面有 AS5000E、AS5000F、AF5000 三列，单元格写成“多控，* 16 控”，星号把“最大”打掉了，缓存区间又与现行 AS5210、AS5310 相同，而且没有 -12、-25 列，未采用。没有把 12 或 25 从型号后缀推成盘位数。",
+    "confidence": "",
+    "searched_urls": [
+      "https://www.aishu.cn/cn/anystorage",
+      "https://www.aishu.cn/cn/offline",
+      "https://www.aishu.cn/cn/offline-detail/15",
+      "http://www.gzfangji.com/n-121/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-00226",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "爱数/EISOO",
+    "series": "AnyStorage",
+    "model": "AS5000E-25",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网现行规格列是 AS5210、AS5310，没有 AS5000E-25。",
+    "basis": "爱数官网 AnyStorage 页的型号列是 AS5210、AS5310。下线公告索引有“AnyStorage 7 AS5000E&AS5000F 存储产品预停止扩容通知”，打开的公告列表没有 -12 或 -25 的规格表。方集信息页面有 AS5000E、AS5000F、AF5000 三列，单元格写成“多控，* 16 控”，星号把“最大”打掉了，缓存区间又与现行 AS5210、AS5310 相同，而且没有 -12、-25 列，未采用。没有把 12 或 25 从型号后缀推成盘位数。",
+    "confidence": "",
+    "searched_urls": [
+      "https://www.aishu.cn/cn/anystorage",
+      "https://www.aishu.cn/cn/offline",
+      "https://www.aishu.cn/cn/offline-detail/15",
+      "http://www.gzfangji.com/n-121/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-00227",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "爱数/EISOO",
+    "series": "AnyStorage",
+    "model": "AS5000F-12",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网现行规格列是 AS5210、AS5310，没有 AS5000F-12。",
+    "basis": "爱数官网 AnyStorage 页的型号列是 AS5210、AS5310。下线公告索引有“AnyStorage 7 AS5000E&AS5000F 存储产品预停止扩容通知”，打开的公告列表没有 -12 或 -25 的规格表。方集信息页面有 AS5000E、AS5000F、AF5000 三列，单元格写成“多控，* 16 控”，星号把“最大”打掉了，缓存区间又与现行 AS5210、AS5310 相同，而且没有 -12、-25 列，未采用。没有把 12 或 25 从型号后缀推成盘位数。",
+    "confidence": "",
+    "searched_urls": [
+      "https://www.aishu.cn/cn/anystorage",
+      "https://www.aishu.cn/cn/offline",
+      "https://www.aishu.cn/cn/offline-detail/15",
+      "http://www.gzfangji.com/n-121/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-00228",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "爱数/EISOO",
+    "series": "AnyStorage",
+    "model": "AS5000F-25",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网现行规格列是 AS5210、AS5310，没有 AS5000F-25。",
+    "basis": "爱数官网 AnyStorage 页的型号列是 AS5210、AS5310。下线公告索引有“AnyStorage 7 AS5000E&AS5000F 存储产品预停止扩容通知”，打开的公告列表没有 -12 或 -25 的规格表。方集信息页面有 AS5000E、AS5000F、AF5000 三列，单元格写成“多控，* 16 控”，星号把“最大”打掉了，缓存区间又与现行 AS5210、AS5310 相同，而且没有 -12、-25 列，未采用。没有把 12 或 25 从型号后缀推成盘位数。",
+    "confidence": "",
+    "searched_urls": [
+      "https://www.aishu.cn/cn/anystorage",
+      "https://www.aishu.cn/cn/offline",
+      "https://www.aishu.cn/cn/offline-detail/15",
+      "http://www.gzfangji.com/n-121/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-00229",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "爱数/EISOO",
+    "series": "AnyStorage",
+    "model": "S2600-12",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网停售公告点名 S2600-12主模块，公告里没有控制器、缓存或盘位。",
+    "basis": "爱数公告《AnyStorage S2600 6产品停止销售（EOS）》写明停止销售的设备：S2600-12主模块、S2600-25主模块。表内只有 EOS、EOM、EOSS、EOSL 日期和替代产品 AnyStorage 7 AS5000E，没有规格数字。现行 AnyStorage 规格列是 AS5210、AS5310。经销商页标题是 AnyStorage5.0 S2600，并混有 S2600F-24，不是 S2600-12 列，未抄。停产公告本身按仍未找到记录。",
+    "confidence": "",
+    "searched_urls": [
+      "https://www.aishu.cn/cn/offline-detail/15",
+      "https://www.aishu.cn/cn/anystorage",
+      "https://www.aishu.cn/cn/offline",
+      "http://fazhdz.com/goods.php?id=571"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  }
+]
