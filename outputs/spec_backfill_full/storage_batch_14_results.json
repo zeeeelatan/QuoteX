@@ -1,0 +1,1328 @@
+[
+  {
+    "standard_id": "STO-02906",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "天华星航/Tianhua Xinghang",
+    "series": "VTL",
+    "model": "VTL6790",
+    "alias": "",
+    "delete_proof": "",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "天华星航",
+    "page_url": "https://www.thedatasys.com.cn/disclosure/12/9",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "天华星航官网产品页没有写出 VTL6790。",
+    "basis": "官网 THE VTL 产品页只点名 THE VTL6300、THE VTL6700、THE VTL8500，并写「等多个系列」，这份名单不完整，不能当作该型号不存在的证明。全文检索和中关村在线磁带库专区都没有 VTL6790 这个字符串。天极网的 THE VTL 参数页没有型号列，未采用。税务局中标明细写的是 THE VTL6700，数字不同，未改名。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.thedatasys.com.cn/disclosure/12/9",
+      "https://thedatasys.com/disclosure/12/9",
+      "https://stor.zol.com.cn/373/manu_52673.shtml",
+      "https://product.yesky.com/product/1049/1049452/param.shtml"
+    ]
+  },
+  {
+    "standard_id": "STO-02904",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "天地伟业/Tiandy",
+    "series": "TC",
+    "model": "TC-RS1024LE",
+    "alias": "",
+    "delete_proof": "",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "天地伟业",
+    "page_url": "https://en.tiandy.com/pro-2023797/",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "天地伟业现行产品目录没有 TC-RS1024LE，相近订货号的高度和缓存对不上。",
+    "basis": "tiandy.com 现行 NVR 目录是 TC-R3xxx，页面上没有 TC-RS1024LE。机电之家有两页都把规格型号写成 TC-RS1024LE，一页叫网络存储服务器、一页叫网络存储扩展柜，参数正文相同（4U、缓存 4GB）。DAV 上的厂商展台写的是 TC-RS1024LE-L7R/V7.0（3U、缓存 8GB）和 TC-RS1024LE-L7R/V7.0(J) 扩展箱。后缀型号的高度、缓存和机电之家不一致，不能当成同一种订货写法，未改名，也未写入任一页的数字。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://en.tiandy.com/pro-2023797/",
+      "https://www.jdzj.com/p15/2017-3-24/1488108.html",
+      "https://www.jdzj.com/p15/2017-3-24/1488112.html",
+      "https://tiandy.corp.dav01.com/product/2019/07/p277072.html",
+      "https://tiandy.corp.dav01.com/product/2019/07/p277071.html"
+    ]
+  },
+  {
+    "standard_id": "STO-02931",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "威联通/QNAP",
+    "series": "TS",
+    "model": "TS-1673AV-RP-64G",
+    "alias": "",
+    "delete_proof": "",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "QNAP",
+    "page_url": "https://www.qnap.com/en/product/ts-1673u-rp/specs/hardware",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "威联通没有 TS-1673AV 这个机箱代号，相近的是 U 和 AU 两款。",
+    "basis": "官网硬件页列出的是 TS-1673U-RP-8G/16G/64G，以及另一代 TS-1673AU-RP-16G。库内型号中间是 AV。U、AU、AV 不是大小写、空格或连字符差异，64G 内存后缀也不能决定它属于哪一代。两页的处理器和网口不同，未改名，也未把任一页的规格写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.qnap.com/en/product/ts-1673u-rp/specs/hardware",
+      "https://www.qnap.com/en/product/ts-1673au-rp/specs/hardware",
+      "https://www.qnap.com/en/product/ts-1673av-rp"
+    ]
+  },
+  {
+    "standard_id": "STO-02937",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "威联通/QNAP",
+    "series": "TS",
+    "model": "TS-854A",
+    "alias": "",
+    "delete_proof": "",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "QNAP",
+    "page_url": "https://www.qnap.com/en/product/ts-853a/specs/hardware",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "威联通官网和检索都没有 TS-854A。",
+    "basis": "精确检索 TS-854A 加 QNAP 或威联通，命中的是 TS-853A 硬件页，以及与存储无关的拖车钩编号 TS854A。TS-853A 的订购料号是 TS-853A-4G 和 TS-853A-8G。853 与 854 差在型号数字，不是大小写或连字符，未改名，也未抄 TS-853A 的盘位和网口。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.qnap.com/en/product/ts-853a/specs/hardware",
+      "https://www.qnap.com.cn/zh-cn/product/ts-853a/specs/hardware",
+      "https://www.qnap.com/en/product/ts-854a",
+      "https://files1.qnap.com/news/pressresource/datasheet/TS-853A_Turbo-NAS-DataSheet.pdf"
+    ]
+  },
+  {
+    "standard_id": "STO-01375",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "宏杉/MacroSAN",
+    "series": "DSU",
+    "model": "DSU1616",
+    "alias": "",
+    "delete_proof": "",
+    "disposition": "完全匹配",
+    "official_model": "DSU1616",
+    "source_kind": "官网",
+    "source_name": "宏杉科技",
+    "page_url": "https://www.macrosan.com/upload/documents/a3/a3f1afbc-f32e-47e2-bdb1-80ccc8d80079/52020027_MacroSAN%20MS3000G2%E7%B3%BB%E5%88%97%E5%AD%98%E5%82%A8%E8%AE%BE%E5%A4%87%20%E5%AE%89%E8%A3%85%E6%89%8B%E5%86%8C(CH,%20V1.31).pdf",
+    "pdf_url": "https://www.macrosan.com/upload/documents/a3/a3f1afbc-f32e-47e2-bdb1-80ccc8d80079/52020027_MacroSAN%20MS3000G2%E7%B3%BB%E5%88%97%E5%AD%98%E5%82%A8%E8%AE%BE%E5%A4%87%20%E5%AE%89%E8%A3%85%E6%89%8B%E5%86%8C(CH,%20V1.31).pdf",
+    "fields": [
+      {
+        "section": "外观",
+        "name": "高度",
+        "value": "DSU1616 的高度为 3U"
+      },
+      {
+        "section": "规格",
+        "name": "磁盘模块插槽数目",
+        "value": "16 个"
+      },
+      {
+        "section": "磁盘",
+        "name": "磁盘模块",
+        "value": "3.5 英寸磁盘模块（SPU/DSU1616）：支持 3.5 英寸磁盘，该模块同时可兼容 2.5 英寸磁盘。"
+      },
+      {
+        "section": "规格",
+        "name": "EP 数目",
+        "value": "2个"
+      },
+      {
+        "section": "接口",
+        "name": "SAS 接口/EP",
+        "value": "2 个 24Gbps Mini SAS 接口"
+      },
+      {
+        "section": "规格",
+        "name": "尺寸（高 x 宽 x 长）",
+        "value": "130.5mm(3U)x446mmx666mm"
+      },
+      {
+        "section": "规格",
+        "name": "电源模块数目",
+        "value": "2个"
+      },
+      {
+        "section": "规格",
+        "name": "风扇模块数目",
+        "value": "2个"
+      },
+      {
+        "section": "电源",
+        "name": "电源模块规格",
+        "value": "AC 输入：200V-240V，50/60Hz；DC 输入：240V；功率：450W"
+      },
+      {
+        "section": "规格",
+        "name": "裸重量",
+        "value": "≤31kg"
+      },
+      {
+        "section": "环境",
+        "name": "工作环境温度",
+        "value": "0℃-40℃"
+      },
+      {
+        "section": "规格",
+        "name": "满配平均功耗",
+        "value": "310W"
+      }
+    ],
+    "summary": "安装手册表 3-2 单列 DSU1616：3U、16 个盘位、每 EP 两个 24Gbps Mini SAS 接口。",
+    "basis": "《52020027_MacroSAN MS3000G2系列存储设备 安装手册(CH, V1.31)》表3-2 的列名是 DSU1625、DSU2625、DSU1616、DSU2624。DSU1616 这一列写 EP 数目 2个、电源模块数目 2个、风扇模块数目 2个、SAS 接口/EP 为 2 个 24Gbps Mini SAS 接口、磁盘模块插槽数目 16 个、尺寸 130.5mm(3U)x446mmx666mm、裸重量 ≤31kg、电源模块规格含功率 450W、满配平均功耗 310W、工作环境温度 0℃-40℃。3.2.3 写 3.5 英寸磁盘模块（SPU/DSU1616）支持 3.5 英寸磁盘，同时可兼容 2.5 英寸磁盘。3.3.2 写 DSU1616 的高度为 3U。同表其他型号的 25 盘、48Gbps 和 800W 未抄。生命周期公告只把 DSU1616 写成 DSU1516 的替代型号，没有再给一列规格。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.macrosan.com/upload/documents/a3/a3f1afbc-f32e-47e2-bdb1-80ccc8d80079/52020027_MacroSAN%20MS3000G2%E7%B3%BB%E5%88%97%E5%AD%98%E5%82%A8%E8%AE%BE%E5%A4%87%20%E5%AE%89%E8%A3%85%E6%89%8B%E5%86%8C(CH,%20V1.31).pdf",
+      "https://www.macrosan.com/cn/Technical/ServiceSupport/default.html"
+    ]
+  },
+  {
+    "standard_id": "STO-01376",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "宏杉/MacroSAN",
+    "series": "DSU",
+    "model": "DSU1625",
+    "alias": "",
+    "delete_proof": "",
+    "disposition": "完全匹配",
+    "official_model": "DSU1625",
+    "source_kind": "官网",
+    "source_name": "宏杉科技",
+    "page_url": "https://www.macrosan.com/upload/documents/a3/a3f1afbc-f32e-47e2-bdb1-80ccc8d80079/52020027_MacroSAN%20MS3000G2%E7%B3%BB%E5%88%97%E5%AD%98%E5%82%A8%E8%AE%BE%E5%A4%87%20%E5%AE%89%E8%A3%85%E6%89%8B%E5%86%8C(CH,%20V1.31).pdf",
+    "pdf_url": "https://www.macrosan.com/upload/documents/a3/a3f1afbc-f32e-47e2-bdb1-80ccc8d80079/52020027_MacroSAN%20MS3000G2%E7%B3%BB%E5%88%97%E5%AD%98%E5%82%A8%E8%AE%BE%E5%A4%87%20%E5%AE%89%E8%A3%85%E6%89%8B%E5%86%8C(CH,%20V1.31).pdf",
+    "fields": [
+      {
+        "section": "外观",
+        "name": "高度",
+        "value": "DSU1625 的高度为 2U"
+      },
+      {
+        "section": "规格",
+        "name": "磁盘模块插槽数目",
+        "value": "25 个"
+      },
+      {
+        "section": "磁盘",
+        "name": "磁盘模块",
+        "value": "2.5 英寸磁盘模块（DSU1625）：支持 2.5 英寸磁盘。"
+      },
+      {
+        "section": "规格",
+        "name": "EP 数目",
+        "value": "2个"
+      },
+      {
+        "section": "接口",
+        "name": "SAS 接口/EP",
+        "value": "2 个 24Gbps Mini SAS HD 接口"
+      },
+      {
+        "section": "规格",
+        "name": "尺寸（高 x 宽 x 长）",
+        "value": "87mm(2U)x446mmx660mm"
+      },
+      {
+        "section": "电源",
+        "name": "电源模块规格",
+        "value": "AC 输入：200V-240V，50/60Hz；DC 输入：240V；功率：450W"
+      },
+      {
+        "section": "规格",
+        "name": "裸重量",
+        "value": "≤25kg"
+      },
+      {
+        "section": "环境",
+        "name": "工作环境温度",
+        "value": "0℃-40℃"
+      },
+      {
+        "section": "规格",
+        "name": "满配平均功耗",
+        "value": "270W"
+      },
+      {
+        "section": "订货",
+        "name": "停售产品描述",
+        "value": "DSU1625磁盘柜(支持25个2.5寸磁盘驱动器)"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止销售日期",
+        "value": "2019-12-31"
+      }
+    ],
+    "summary": "安装手册把 DSU1625 列成 2U、25 个 2.5 英寸盘位；停售公告的描述与这一列一致。",
+    "basis": "同一本 MS3000G2 安装手册表3-2 的 DSU1625 列写 SAS 接口/EP 为 2 个 24Gbps Mini SAS HD 接口、磁盘模块插槽数目 25 个、尺寸 87mm(2U)x446mmx660mm、裸重量 ≤25kg、满配平均功耗 270W。3.2.3 写 2.5 英寸磁盘模块（DSU1625）支持 2.5 英寸磁盘。3.3.2 写高度为 2U。产品生命周期公告（DSU1625）表2 的停售产品描述是「DSU1625磁盘柜(支持25个2.5寸磁盘驱动器)」，停止销售日期 2019-12-31，替代型号 DSU2625。DSU2625 列的 48Gbps 和尺寸未抄。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.macrosan.com/upload/documents/a3/a3f1afbc-f32e-47e2-bdb1-80ccc8d80079/52020027_MacroSAN%20MS3000G2%E7%B3%BB%E5%88%97%E5%AD%98%E5%82%A8%E8%AE%BE%E5%A4%87%20%E5%AE%89%E8%A3%85%E6%89%8B%E5%86%8C(CH,%20V1.31).pdf",
+      "https://www.macrosan.com/cn/Technical/ServiceSupport/default.html",
+      "https://www.macrosan.com/cn/Technical/Announcement/Life/672.html"
+    ]
+  },
+  {
+    "standard_id": "STO-01377",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "宏杉/MacroSAN",
+    "series": "DSU",
+    "model": "DSU2624",
+    "alias": "",
+    "delete_proof": "",
+    "disposition": "完全匹配",
+    "official_model": "DSU2624",
+    "source_kind": "官网",
+    "source_name": "宏杉科技",
+    "page_url": "https://www.macrosan.com/upload/documents/a3/a3f1afbc-f32e-47e2-bdb1-80ccc8d80079/52020027_MacroSAN%20MS3000G2%E7%B3%BB%E5%88%97%E5%AD%98%E5%82%A8%E8%AE%BE%E5%A4%87%20%E5%AE%89%E8%A3%85%E6%89%8B%E5%86%8C(CH,%20V1.31).pdf",
+    "pdf_url": "https://www.macrosan.com/upload/documents/a3/a3f1afbc-f32e-47e2-bdb1-80ccc8d80079/52020027_MacroSAN%20MS3000G2%E7%B3%BB%E5%88%97%E5%AD%98%E5%82%A8%E8%AE%BE%E5%A4%87%20%E5%AE%89%E8%A3%85%E6%89%8B%E5%86%8C(CH,%20V1.31).pdf",
+    "fields": [
+      {
+        "section": "外观",
+        "name": "高度",
+        "value": "DSU2624 的高度为 4U"
+      },
+      {
+        "section": "规格",
+        "name": "磁盘模块插槽数目",
+        "value": "24 个"
+      },
+      {
+        "section": "磁盘",
+        "name": "磁盘模块",
+        "value": "3.5 英寸磁盘模块（DSU2624）：支持 3.5 英寸磁盘，该模块同时可兼容 2.5 英寸磁盘。"
+      },
+      {
+        "section": "规格",
+        "name": "EP 数目",
+        "value": "2个"
+      },
+      {
+        "section": "接口",
+        "name": "SAS 接口/EP",
+        "value": "2 个 48Gbps Mini SAS HD 接口"
+      },
+      {
+        "section": "规格",
+        "name": "尺寸（高 x 宽 x 长）",
+        "value": "175mm(4U)x446mmx480mm"
+      },
+      {
+        "section": "规格",
+        "name": "电源模块数目",
+        "value": "2个"
+      },
+      {
+        "section": "规格",
+        "name": "风扇模块数目",
+        "value": "2个"
+      },
+      {
+        "section": "电源",
+        "name": "电源模块规格",
+        "value": "AC 输入：200V-240V，50/60Hz；DC 输入：240V；功率：800W"
+      },
+      {
+        "section": "规格",
+        "name": "裸重量",
+        "value": "≤28kg"
+      },
+      {
+        "section": "环境",
+        "name": "工作环境温度",
+        "value": "0℃-40℃"
+      },
+      {
+        "section": "规格",
+        "name": "满配平均功耗",
+        "value": "555W"
+      }
+    ],
+    "summary": "安装手册表 3-2 单列 DSU2624：4U、24 个盘位、每 EP 两个 48Gbps Mini SAS HD 接口。",
+    "basis": "表3-2 的 DSU2624 列写 EP、电源、风扇各 2个，SAS 接口/EP 为 2 个 48Gbps Mini SAS HD 接口，磁盘模块插槽数目 24 个，尺寸 175mm(4U)x446mmx480mm，裸重量 ≤28kg，电源模块功率 800W，满配平均功耗 555W，工作环境温度 0℃-40℃。3.2.3 写该磁盘模块支持 3.5 英寸磁盘，同时可兼容 2.5 英寸磁盘。3.3.2 写 DSU2624 的高度为 4U，前视图说明前端 24 个插槽可安装 3.5 英寸磁盘模块（DSU2624），兼容 3.5 英寸磁盘和 2.5 英寸磁盘。DSU1616 的 24Gbps 和 16 盘未抄。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.macrosan.com/upload/documents/a3/a3f1afbc-f32e-47e2-bdb1-80ccc8d80079/52020027_MacroSAN%20MS3000G2%E7%B3%BB%E5%88%97%E5%AD%98%E5%82%A8%E8%AE%BE%E5%A4%87%20%E5%AE%89%E8%A3%85%E6%89%8B%E5%86%8C(CH,%20V1.31).pdf",
+      "https://www.macrosan.com/cn/Technical/ServiceSupport/default.html"
+    ]
+  },
+  {
+    "standard_id": "STO-01378",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "宏杉/MacroSAN",
+    "series": "DSU",
+    "model": "DSU2625",
+    "alias": "",
+    "delete_proof": "",
+    "disposition": "完全匹配",
+    "official_model": "DSU2625",
+    "source_kind": "官网",
+    "source_name": "宏杉科技",
+    "page_url": "https://www.macrosan.com/upload/documents/a3/a3f1afbc-f32e-47e2-bdb1-80ccc8d80079/52020027_MacroSAN%20MS3000G2%E7%B3%BB%E5%88%97%E5%AD%98%E5%82%A8%E8%AE%BE%E5%A4%87%20%E5%AE%89%E8%A3%85%E6%89%8B%E5%86%8C(CH,%20V1.31).pdf",
+    "pdf_url": "https://www.macrosan.com/upload/documents/a3/a3f1afbc-f32e-47e2-bdb1-80ccc8d80079/52020027_MacroSAN%20MS3000G2%E7%B3%BB%E5%88%97%E5%AD%98%E5%82%A8%E8%AE%BE%E5%A4%87%20%E5%AE%89%E8%A3%85%E6%89%8B%E5%86%8C(CH,%20V1.31).pdf",
+    "fields": [
+      {
+        "section": "外观",
+        "name": "高度",
+        "value": "DSU2625 的高度为 2U"
+      },
+      {
+        "section": "规格",
+        "name": "磁盘模块插槽数目",
+        "value": "25 个"
+      },
+      {
+        "section": "磁盘",
+        "name": "磁盘模块",
+        "value": "2.5 英寸磁盘模块（DSU2625）：支持 2.5 英寸磁盘。"
+      },
+      {
+        "section": "规格",
+        "name": "EP 数目",
+        "value": "2个"
+      },
+      {
+        "section": "接口",
+        "name": "SAS 接口/EP",
+        "value": "2 个 48Gbps Mini SAS HD 接口"
+      },
+      {
+        "section": "规格",
+        "name": "尺寸（高 x 宽 x 长）",
+        "value": "87mm(2U)x444mmx593mm"
+      },
+      {
+        "section": "规格",
+        "name": "电源模块数目",
+        "value": "2个"
+      },
+      {
+        "section": "规格",
+        "name": "风扇模块数目",
+        "value": "2个"
+      },
+      {
+        "section": "电源",
+        "name": "电源模块规格",
+        "value": "AC 输入：200V-240V，50/60Hz；DC 输入：240V；功率：450W"
+      },
+      {
+        "section": "规格",
+        "name": "裸重量",
+        "value": "≤16kg"
+      },
+      {
+        "section": "环境",
+        "name": "工作环境温度",
+        "value": "0℃-40℃"
+      },
+      {
+        "section": "规格",
+        "name": "满配平均功耗",
+        "value": "330W"
+      }
+    ],
+    "summary": "安装手册表 3-2 单列 DSU2625：2U、25 个 2.5 英寸盘位、每 EP 两个 48Gbps Mini SAS HD 接口。",
+    "basis": "表3-2 的 DSU2625 列写 SAS 接口/EP 为 2 个 48Gbps Mini SAS HD 接口、磁盘模块插槽数目 25 个、尺寸 87mm(2U)x444mmx593mm、裸重量 ≤16kg、电源模块功率 450W、满配平均功耗 330W、工作环境温度 0℃-40℃。3.2.3 写 2.5 英寸磁盘模块（DSU2625）支持 2.5 英寸磁盘。3.3.2 写高度为 2U。DSU1625 停售公告把 DSU2625 写成替代型号，该公告没有 DSU2625 自己的规格列，尺寸和接口以安装手册这一列为准。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.macrosan.com/upload/documents/a3/a3f1afbc-f32e-47e2-bdb1-80ccc8d80079/52020027_MacroSAN%20MS3000G2%E7%B3%BB%E5%88%97%E5%AD%98%E5%82%A8%E8%AE%BE%E5%A4%87%20%E5%AE%89%E8%A3%85%E6%89%8B%E5%86%8C(CH,%20V1.31).pdf",
+      "https://www.macrosan.com/cn/Technical/ServiceSupport/default.html",
+      "https://www.macrosan.com/cn/Technical/Announcement/Life/672.html"
+    ]
+  },
+  {
+    "standard_id": "STO-01379",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "宏杉/MacroSAN",
+    "series": "ES",
+    "model": "ES3200",
+    "alias": "",
+    "delete_proof": "",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "宏杉科技",
+    "page_url": "https://www.macrosan.com/cn/Product/ProductType/MS/default.html",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "宏杉官网产品页、安装手册和停售公告里没有 ES3200。",
+    "basis": "宏杉 MS 产品索引、MS3000G2 安装手册和图形界面用户手册都没有 ES3200。生命周期公告编号 500 至 674、675 至 760 的正文也没有这个型号。检索到的 ES3200 属于华为 ES3000 v2 PCIe 硬盘介绍，不是宏杉存储，未写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.macrosan.com/cn/Product/ProductType/MS/default.html",
+      "https://www.macrosan.com/upload/documents/a3/a3f1afbc-f32e-47e2-bdb1-80ccc8d80079/52020027_MacroSAN%20MS3000G2%E7%B3%BB%E5%88%97%E5%AD%98%E5%82%A8%E8%AE%BE%E5%A4%87%20%E5%AE%89%E8%A3%85%E6%89%8B%E5%86%8C(CH,%20V1.31).pdf",
+      "https://www.macrosan.com/upload/documents/79/79dd5871-be8e-4d87-9d44-9c4ba866c795/52030001_MacroSAN%20MS%E7%B3%BB%E5%88%97%E5%AD%98%E5%82%A8%E8%AE%BE%E5%A4%87%20%E5%9F%BA%E7%A1%80%E9%85%8D%E7%BD%AE%20%E5%9B%BE%E5%BD%A2%E7%95%8C%E9%9D%A2%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C(CH,%20V2.09).pdf",
+      "https://storage.yesky.com/ssd/468/56002968.shtml"
+    ]
+  },
+  {
+    "standard_id": "STO-03154",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "宏杉/MacroSAN",
+    "series": "FS",
+    "model": "FS300",
+    "alias": "",
+    "delete_proof": "",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "宏杉科技",
+    "page_url": "https://www.macrosan.com/cn/Product/ProductType/MS/default.html",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "宏杉官网产品页、安装手册和停售公告里没有 FS300。",
+    "basis": "宏杉 MS 产品索引、MS3000G2 安装手册、图形界面用户手册和已打开的生命周期公告都没有 FS300。现行产品页上的相近名称是 MS3000G2，代际和前缀都不同，未改名，也未抄 MS3000G2 的规格。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.macrosan.com/cn/Product/ProductType/MS/default.html",
+      "https://www.macrosan.com/upload/documents/a3/a3f1afbc-f32e-47e2-bdb1-80ccc8d80079/52020027_MacroSAN%20MS3000G2%E7%B3%BB%E5%88%97%E5%AD%98%E5%82%A8%E8%AE%BE%E5%A4%87%20%E5%AE%89%E8%A3%85%E6%89%8B%E5%86%8C(CH,%20V1.31).pdf",
+      "https://www.macrosan.com/upload/documents/79/79dd5871-be8e-4d87-9d44-9c4ba866c795/52030001_MacroSAN%20MS%E7%B3%BB%E5%88%97%E5%AD%98%E5%82%A8%E8%AE%BE%E5%A4%87%20%E5%9F%BA%E7%A1%80%E9%85%8D%E7%BD%AE%20%E5%9B%BE%E5%BD%A2%E7%95%8C%E9%9D%A2%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C(CH,%20V2.09).pdf",
+      "https://www.macrosan.com/cn/Technical/ServiceSupport/default.html"
+    ]
+  },
+  {
+    "standard_id": "STO-01380",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "宏杉/MacroSAN",
+    "series": "MS",
+    "model": "MS1000",
+    "alias": "",
+    "delete_proof": "",
+    "disposition": "完全匹配",
+    "official_model": "MS1000",
+    "source_kind": "官网",
+    "source_name": "宏杉科技",
+    "page_url": "https://www.macrosan.com/cn/Technical/Announcement/Life/666.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "订货",
+        "name": "停售产品描述",
+        "value": "MS1000存储控制器单元（含4GB缓存、4个iSCSI主机接口、机框、电源，含三年基本维保服务）"
+      },
+      {
+        "section": "缓存",
+        "name": "缓存",
+        "value": "含4GB缓存"
+      },
+      {
+        "section": "接口",
+        "name": "主机接口",
+        "value": "4个iSCSI主机接口"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止销售日期",
+        "value": "2017-12-31"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止服务日期",
+        "value": "2022-12-31"
+      },
+      {
+        "section": "订货",
+        "name": "替代产品型号",
+        "value": "无"
+      }
+    ],
+    "summary": "停售公告把 MS1000 写成带 4GB 缓存和 4 个 iSCSI 主机接口的控制器单元。",
+    "basis": "产品生命周期公告（MS1000 MS1000S）表2 中 01020007 的描述是「MS1000存储控制器单元（含4GB缓存、4个iSCSI主机接口、机框、电源，含三年基本维保服务）」，替代产品型号为无。停止销售日期 2017-12-31，停止服务日期 2022-12-31。同一表里 MS1000S 多出的「含首次安装」未写入这一条。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.macrosan.com/cn/Technical/Announcement/Life/666.html",
+      "https://www.macrosan.com/cn/Technical/ServiceSupport/default.html",
+      "https://www.macrosan.com/cn/Product/ProductType/MS/default.html"
+    ]
+  },
+  {
+    "standard_id": "STO-01381",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "宏杉/MacroSAN",
+    "series": "MS",
+    "model": "MS1000S",
+    "alias": "",
+    "delete_proof": "",
+    "disposition": "完全匹配",
+    "official_model": "MS1000S",
+    "source_kind": "官网",
+    "source_name": "宏杉科技",
+    "page_url": "https://www.macrosan.com/cn/Technical/Announcement/Life/666.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "订货",
+        "name": "停售产品描述",
+        "value": "MS1000S存储控制器单元（含4GB缓存、4个iSCSI主机接口、机框、电源，含首次安装、三年基本维保服务）"
+      },
+      {
+        "section": "缓存",
+        "name": "缓存",
+        "value": "含4GB缓存"
+      },
+      {
+        "section": "接口",
+        "name": "主机接口",
+        "value": "4个iSCSI主机接口"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止销售日期",
+        "value": "2017-12-31"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止服务日期",
+        "value": "2022-12-31"
+      },
+      {
+        "section": "订货",
+        "name": "替代产品型号",
+        "value": "无"
+      }
+    ],
+    "summary": "停售公告把 MS1000S 写成带 4GB 缓存、4 个 iSCSI 主机接口并含首次安装的控制器单元。",
+    "basis": "同一公告表2 中 01020034 的描述是「MS1000S存储控制器单元（含4GB缓存、4个iSCSI主机接口、机框、电源，含首次安装、三年基本维保服务）」，替代产品型号为无。停止销售日期和停止服务日期与公告表1相同，分别是 2017-12-31 和 2022-12-31。MS1000 那一行没有「含首次安装」，未并到这一条。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.macrosan.com/cn/Technical/Announcement/Life/666.html",
+      "https://www.macrosan.com/cn/Technical/ServiceSupport/default.html",
+      "https://www.macrosan.com/cn/Product/ProductType/MS/default.html"
+    ]
+  },
+  {
+    "standard_id": "STO-01382",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "宏杉/MacroSAN",
+    "series": "MS",
+    "model": "MS2000",
+    "alias": "",
+    "delete_proof": "",
+    "disposition": "系列级参数",
+    "official_model": "MS2000 系列",
+    "source_kind": "官网",
+    "source_name": "宏杉科技",
+    "page_url": "https://www.macrosan.com/upload/documents/79/79dd5871-be8e-4d87-9d44-9c4ba866c795/52030001_MacroSAN%20MS%E7%B3%BB%E5%88%97%E5%AD%98%E5%82%A8%E8%AE%BE%E5%A4%87%20%E5%9F%BA%E7%A1%80%E9%85%8D%E7%BD%AE%20%E5%9B%BE%E5%BD%A2%E7%95%8C%E9%9D%A2%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C(CH,%20V2.09).pdf",
+    "pdf_url": "https://www.macrosan.com/upload/documents/79/79dd5871-be8e-4d87-9d44-9c4ba866c795/52030001_MacroSAN%20MS%E7%B3%BB%E5%88%97%E5%AD%98%E5%82%A8%E8%AE%BE%E5%A4%87%20%E5%9F%BA%E7%A1%80%E9%85%8D%E7%BD%AE%20%E5%9B%BE%E5%BD%A2%E7%95%8C%E9%9D%A2%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C(CH,%20V2.09).pdf",
+    "fields": [
+      {
+        "section": "规格",
+        "name": "Initiator 最大数目",
+        "value": "1024"
+      },
+      {
+        "section": "规格",
+        "name": "Target 端口最大数目",
+        "value": "64"
+      },
+      {
+        "section": "规格",
+        "name": "I_T 最大数目",
+        "value": "1024"
+      },
+      {
+        "section": "规格",
+        "name": "Target 端口关联 LUN 最大数目",
+        "value": "1024"
+      }
+    ],
+    "summary": "图形界面用户手册只有「MS2000 系列」一列，写的是最佳硬件配置下的 I_T_L 上限。",
+    "basis": "《52030001_MacroSAN MS系列存储设备 基础配置 图形界面用户手册(CH, V2.09)》表7-8 的列名是 MS2000 系列、MS3000 系列、MS5000 系列、MS7000 系列、MS9000 系列，没有 MS2000 单独的控制器列。页内说明这些数字是各系列在最佳硬件配置下的 I_T_L 规格。MS2000 系列这一列是 Initiator 最大数目 1024、Target 端口最大数目 64、I_T 最大数目 1024、Target 端口关联 LUN 最大数目 1024。相邻系列的数字未抄。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.macrosan.com/upload/documents/79/79dd5871-be8e-4d87-9d44-9c4ba866c795/52030001_MacroSAN%20MS%E7%B3%BB%E5%88%97%E5%AD%98%E5%82%A8%E8%AE%BE%E5%A4%87%20%E5%9F%BA%E7%A1%80%E9%85%8D%E7%BD%AE%20%E5%9B%BE%E5%BD%A2%E7%95%8C%E9%9D%A2%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C(CH,%20V2.09).pdf",
+      "https://www.macrosan.com/cn/Technical/ServiceSupport/default.html",
+      "https://www.macrosan.com/cn/Product/ProductType/MS/default.html"
+    ]
+  },
+  {
+    "standard_id": "STO-01384",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "宏杉/MacroSAN",
+    "series": "MS",
+    "model": "MS2500e",
+    "alias": "",
+    "delete_proof": "",
+    "disposition": "完全匹配",
+    "official_model": "MS2500e",
+    "source_kind": "官网",
+    "source_name": "宏杉科技",
+    "page_url": "https://www.macrosan.com/cn/Technical/Announcement/Life/649.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "订货",
+        "name": "停售产品描述",
+        "value": "组合产品-MacroSAN MS2500-MS2500e-10GE-双控"
+      },
+      {
+        "section": "接口",
+        "name": "主机接口",
+        "value": "10GE"
+      },
+      {
+        "section": "控制器",
+        "name": "控制器",
+        "value": "双控"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止销售日期",
+        "value": "2016-12-31"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止服务日期",
+        "value": "2021-12-31"
+      },
+      {
+        "section": "订货",
+        "name": "替代产品型号",
+        "value": "MS2500G2"
+      }
+    ],
+    "summary": "停售公告的订货描述把 MS2500e 写成 10GE 双控组合产品。",
+    "basis": "产品生命周期公告（MS2500i MS2500e MS2500f）表2 中 01020018 的描述是「组合产品-MacroSAN MS2500-MS2500e-10GE-双控」，替代产品型号 MS2500G2。停止销售日期 2016-12-31，停止服务日期 2021-12-31。同一表的 MS2500f 是 FC，MS2500i 是 GE，未写入这一条。现行产品页上的 MS2500G2 是另一代，未改名。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.macrosan.com/cn/Technical/Announcement/Life/649.html",
+      "https://www.macrosan.com/cn/Technical/ServiceSupport/default.html",
+      "https://www.macrosan.com/cn/Product/ProductType/MS/default.html"
+    ]
+  },
+  {
+    "standard_id": "STO-01385",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "宏杉/MacroSAN",
+    "series": "MS",
+    "model": "MS2500f",
+    "alias": "",
+    "delete_proof": "",
+    "disposition": "完全匹配",
+    "official_model": "MS2500f",
+    "source_kind": "官网",
+    "source_name": "宏杉科技",
+    "page_url": "https://www.macrosan.com/cn/Technical/Announcement/Life/649.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "订货",
+        "name": "停售产品描述",
+        "value": "组合产品-MacroSAN MS2500-MS2500f-FC-双控"
+      },
+      {
+        "section": "接口",
+        "name": "主机接口",
+        "value": "FC"
+      },
+      {
+        "section": "控制器",
+        "name": "控制器",
+        "value": "双控"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止销售日期",
+        "value": "2016-12-31"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止服务日期",
+        "value": "2021-12-31"
+      },
+      {
+        "section": "订货",
+        "name": "替代产品型号",
+        "value": "MS2500G2"
+      }
+    ],
+    "summary": "停售公告的订货描述把 MS2500f 写成 FC 双控组合产品。",
+    "basis": "同一公告表2 中 01020019 的描述是「组合产品-MacroSAN MS2500-MS2500f-FC-双控」，替代产品型号 MS2500G2。停止销售日期 2016-12-31，停止服务日期 2021-12-31。MS2500e 的 10GE 和 MS2500i 的 GE 未写入。公告没有再给出端口数量或缓存容量。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.macrosan.com/cn/Technical/Announcement/Life/649.html",
+      "https://www.macrosan.com/cn/Technical/ServiceSupport/default.html",
+      "https://www.macrosan.com/cn/Product/ProductType/MS/default.html"
+    ]
+  },
+  {
+    "standard_id": "STO-01397",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "宏杉/MacroSAN",
+    "series": "MS",
+    "model": "MS2500i",
+    "alias": "",
+    "delete_proof": "",
+    "disposition": "完全匹配",
+    "official_model": "MS2500i",
+    "source_kind": "官网",
+    "source_name": "宏杉科技",
+    "page_url": "https://www.macrosan.com/cn/Technical/Announcement/Life/649.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "订货",
+        "name": "停售产品描述",
+        "value": "组合产品-MacroSAN MS2500-MS2500i-GE-双控"
+      },
+      {
+        "section": "接口",
+        "name": "主机接口",
+        "value": "GE"
+      },
+      {
+        "section": "控制器",
+        "name": "控制器",
+        "value": "双控"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止销售日期",
+        "value": "2016-12-31"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止服务日期",
+        "value": "2021-12-31"
+      },
+      {
+        "section": "订货",
+        "name": "替代产品型号",
+        "value": "MS2500G2"
+      }
+    ],
+    "summary": "停售公告的订货描述把 MS2500i 写成 GE 双控组合产品。",
+    "basis": "同一公告表2 中 01020020 的描述是「组合产品-MacroSAN MS2500-MS2500i-GE-双控」，替代产品型号 MS2500G2。停止销售日期 2016-12-31，停止服务日期 2021-12-31。MS2500e 的 10GE 和 MS2500f 的 FC 未写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.macrosan.com/cn/Technical/Announcement/Life/649.html",
+      "https://www.macrosan.com/cn/Technical/ServiceSupport/default.html",
+      "https://www.macrosan.com/cn/Product/ProductType/MS/default.html"
+    ]
+  },
+  {
+    "standard_id": "STO-01398",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "宏杉/MacroSAN",
+    "series": "MS",
+    "model": "MS2510f",
+    "alias": "",
+    "delete_proof": "",
+    "disposition": "完全匹配",
+    "official_model": "MS2510f",
+    "source_kind": "官网",
+    "source_name": "宏杉科技",
+    "page_url": "https://www.macrosan.com/cn/Technical/Announcement/Life/669.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "订货",
+        "name": "停售产品描述",
+        "value": "MS2510f存储控制器单元（单控制器，单电源，单电池，含4GB缓存，含1个GE接口、4个8Gb FC接口，含3年基本维保）"
+      },
+      {
+        "section": "订货",
+        "name": "停售产品描述",
+        "value": "MS2510f存储控制器单元（双控制器，含8GB缓存，含2个GE接口、8个8Gb FC接口，含3年基本维保）"
+      },
+      {
+        "section": "缓存",
+        "name": "单控制器缓存",
+        "value": "含4GB缓存"
+      },
+      {
+        "section": "缓存",
+        "name": "双控制器缓存",
+        "value": "含8GB缓存"
+      },
+      {
+        "section": "接口",
+        "name": "单控制器主机接口",
+        "value": "含1个GE接口、4个8Gb FC接口"
+      },
+      {
+        "section": "接口",
+        "name": "双控制器主机接口",
+        "value": "含2个GE接口、8个8Gb FC接口"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止销售日期",
+        "value": "2018-12-31"
+      },
+      {
+        "section": "订货",
+        "name": "替代产品型号",
+        "value": "单控制器行替代产品型号为无；双控制器行替代产品型号为 MS2500G2"
+      }
+    ],
+    "summary": "停售公告把 MS2510f 分成单控 4GB 和双控 8GB 两行，接口都是 GE 加 8Gb FC。",
+    "basis": "产品生命周期公告（MS2510i MS2510f MS2520i MS2520f）表2 有两行 MS2510f：01020030 为单控制器、单电源、单电池、4GB 缓存、1 个 GE 和 4 个 8Gb FC，替代产品型号无；01020029 为双控制器、8GB 缓存、2 个 GE 和 8 个 8Gb FC，替代产品型号 MS2500G2。停止销售日期 2018-12-31。MS2520f 的 16GB 和 MS2510i 的纯 GE 口未写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.macrosan.com/cn/Technical/Announcement/Life/669.html",
+      "https://www.macrosan.com/cn/Technical/ServiceSupport/default.html",
+      "https://www.macrosan.com/cn/Product/ProductType/MS/default.html"
+    ]
+  },
+  {
+    "standard_id": "STO-01399",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "宏杉/MacroSAN",
+    "series": "MS",
+    "model": "MS2510i",
+    "alias": "",
+    "delete_proof": "",
+    "disposition": "完全匹配",
+    "official_model": "MS2510i",
+    "source_kind": "官网",
+    "source_name": "宏杉科技",
+    "page_url": "https://www.macrosan.com/cn/Technical/Announcement/Life/669.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "订货",
+        "name": "停售产品描述",
+        "value": "MS2510i存储控制器单元（单控制器，单电源，单电池，含4GB缓存，含5个GE接口，含3年基本维保）"
+      },
+      {
+        "section": "订货",
+        "name": "停售产品描述",
+        "value": "MS2510i存储控制器单元（双控制器，含8GB缓存，含10个GE接口，含3年基本维保）"
+      },
+      {
+        "section": "缓存",
+        "name": "单控制器缓存",
+        "value": "含4GB缓存"
+      },
+      {
+        "section": "缓存",
+        "name": "双控制器缓存",
+        "value": "含8GB缓存"
+      },
+      {
+        "section": "接口",
+        "name": "单控制器主机接口",
+        "value": "含5个GE接口"
+      },
+      {
+        "section": "接口",
+        "name": "双控制器主机接口",
+        "value": "含10个GE接口"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止销售日期",
+        "value": "2018-12-31"
+      },
+      {
+        "section": "订货",
+        "name": "替代产品型号",
+        "value": "单控制器行替代产品型号为无；双控制器行替代产品型号为 MS2500G2"
+      }
+    ],
+    "summary": "停售公告把 MS2510i 分成单控 5 个 GE 和双控 10 个 GE 两行。",
+    "basis": "同一公告表2：01020032 为单控制器、单电源、单电池、4GB 缓存、5 个 GE 接口，替代产品型号无；01020033 为双控制器、8GB 缓存、10 个 GE 接口，替代产品型号 MS2500G2。停止销售日期 2018-12-31。MS2510f 的 8Gb FC 口未写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.macrosan.com/cn/Technical/Announcement/Life/669.html",
+      "https://www.macrosan.com/cn/Technical/ServiceSupport/default.html",
+      "https://www.macrosan.com/cn/Product/ProductType/MS/default.html"
+    ]
+  },
+  {
+    "standard_id": "STO-01400",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "宏杉/MacroSAN",
+    "series": "MS",
+    "model": "MS2520f",
+    "alias": "",
+    "delete_proof": "",
+    "disposition": "完全匹配",
+    "official_model": "MS2520f",
+    "source_kind": "官网",
+    "source_name": "宏杉科技",
+    "page_url": "https://www.macrosan.com/cn/Technical/Announcement/Life/669.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "订货",
+        "name": "停售产品描述",
+        "value": "MS2520f存储控制器单元（双控制器，含16GB缓存，含2个GE接口、8个8Gb FC接口，含3年基本维保）"
+      },
+      {
+        "section": "控制器",
+        "name": "控制器",
+        "value": "双控制器"
+      },
+      {
+        "section": "缓存",
+        "name": "缓存",
+        "value": "含16GB缓存"
+      },
+      {
+        "section": "接口",
+        "name": "主机接口",
+        "value": "含2个GE接口、8个8Gb FC接口"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止销售日期",
+        "value": "2018-12-31"
+      },
+      {
+        "section": "订货",
+        "name": "替代产品型号",
+        "value": "MS2500G2"
+      }
+    ],
+    "summary": "停售公告只有一行 MS2520f：双控、16GB 缓存、2 个 GE 和 8 个 8Gb FC。",
+    "basis": "同一公告表2 中 01020031 的描述是「MS2520f存储控制器单元（双控制器，含16GB缓存，含2个GE接口、8个8Gb FC接口，含3年基本维保）」，替代产品型号 MS2500G2。停止销售日期 2018-12-31。MS2510f 双控行的 8GB 未写入。公告里另有 MS2520i，库内这一条不是 i 接口型号。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.macrosan.com/cn/Technical/Announcement/Life/669.html",
+      "https://www.macrosan.com/cn/Technical/ServiceSupport/default.html",
+      "https://www.macrosan.com/cn/Product/ProductType/MS/default.html"
+    ]
+  },
+  {
+    "standard_id": "STO-01401",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "宏杉/MacroSAN",
+    "series": "MS",
+    "model": "MS3000",
+    "alias": "",
+    "delete_proof": "",
+    "disposition": "系列级参数",
+    "official_model": "MS3000 系列",
+    "source_kind": "官网",
+    "source_name": "宏杉科技",
+    "page_url": "https://www.macrosan.com/upload/documents/79/79dd5871-be8e-4d87-9d44-9c4ba866c795/52030001_MacroSAN%20MS%E7%B3%BB%E5%88%97%E5%AD%98%E5%82%A8%E8%AE%BE%E5%A4%87%20%E5%9F%BA%E7%A1%80%E9%85%8D%E7%BD%AE%20%E5%9B%BE%E5%BD%A2%E7%95%8C%E9%9D%A2%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C(CH,%20V2.09).pdf",
+    "pdf_url": "https://www.macrosan.com/upload/documents/79/79dd5871-be8e-4d87-9d44-9c4ba866c795/52030001_MacroSAN%20MS%E7%B3%BB%E5%88%97%E5%AD%98%E5%82%A8%E8%AE%BE%E5%A4%87%20%E5%9F%BA%E7%A1%80%E9%85%8D%E7%BD%AE%20%E5%9B%BE%E5%BD%A2%E7%95%8C%E9%9D%A2%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C(CH,%20V2.09).pdf",
+    "fields": [
+      {
+        "section": "规格",
+        "name": "Initiator 最大数目",
+        "value": "2048"
+      },
+      {
+        "section": "规格",
+        "name": "Target 端口最大数目",
+        "value": "128"
+      },
+      {
+        "section": "规格",
+        "name": "I_T 最大数目",
+        "value": "2048"
+      },
+      {
+        "section": "规格",
+        "name": "Target 端口关联 LUN 最大数目",
+        "value": "1024"
+      }
+    ],
+    "summary": "图形界面用户手册只有「MS3000 系列」一列，写的是最佳硬件配置下的 I_T_L 上限。",
+    "basis": "《52030001_MacroSAN MS系列存储设备 基础配置 图形界面用户手册(CH, V2.09)》表7-8 的列名是 MS2000 系列、MS3000 系列、MS5000 系列、MS7000 系列、MS9000 系列，没有 MS3000 单独的控制器列。页内说明这些数字是各系列在最佳硬件配置下的 I_T_L 规格。MS3000 系列这一列是 Initiator 最大数目 2048、Target 端口最大数目 128、I_T 最大数目 2048、Target 端口关联 LUN 最大数目 1024。相邻系列的数字未抄。 停售公告里带缓存数字的控制器型号是 MS3100 和 MS3300，订货名里的 MS3000 只出现在「组合产品-MacroSAN MS3000-MS3100S-单控」。那些缓存没有写在 MS3000 系列这一列，未抄。MS3000G2 是下一代产品页，未改名。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.macrosan.com/upload/documents/79/79dd5871-be8e-4d87-9d44-9c4ba866c795/52030001_MacroSAN%20MS%E7%B3%BB%E5%88%97%E5%AD%98%E5%82%A8%E8%AE%BE%E5%A4%87%20%E5%9F%BA%E7%A1%80%E9%85%8D%E7%BD%AE%20%E5%9B%BE%E5%BD%A2%E7%95%8C%E9%9D%A2%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C(CH,%20V2.09).pdf",
+      "https://www.macrosan.com/cn/Technical/ServiceSupport/default.html",
+      "https://www.macrosan.com/cn/Product/ProductType/MS/default.html",
+      "https://www.macrosan.com/cn/Technical/Announcement/Life/671.html"
+    ]
+  },
+  {
+    "standard_id": "STO-01406",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "宏杉/MacroSAN",
+    "series": "MS",
+    "model": "MS3100",
+    "alias": "",
+    "delete_proof": "",
+    "disposition": "完全匹配",
+    "official_model": "MS3100",
+    "source_kind": "官网",
+    "source_name": "宏杉科技",
+    "page_url": "https://www.macrosan.com/cn/Technical/Announcement/Life/671.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "订货",
+        "name": "停售产品描述",
+        "value": "MS3100存储控制器单元（双控制器，含8GB缓存，含3年基本维保）"
+      },
+      {
+        "section": "控制器",
+        "name": "控制器",
+        "value": "双控制器"
+      },
+      {
+        "section": "缓存",
+        "name": "缓存",
+        "value": "含8GB缓存"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止销售日期",
+        "value": "2019-9-30"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止服务日期",
+        "value": "2024-9-30"
+      },
+      {
+        "section": "订货",
+        "name": "替代产品型号",
+        "value": "MS3000G2"
+      }
+    ],
+    "summary": "停售公告把 MS3100 写成双控制器、8GB 缓存的控制器单元。",
+    "basis": "产品生命周期公告（MS3100 MS3100S MS3300）表2 中 01020012 的描述是「MS3100存储控制器单元（双控制器，含8GB缓存，含3年基本维保）」，替代产品型号 MS3000G2。停止销售日期 2019-9-30，停止服务日期 2024-9-30。MS3300 的 16GB 和 64GB 行、MS3100S 的单控组合产品未写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.macrosan.com/cn/Technical/Announcement/Life/671.html",
+      "https://www.macrosan.com/cn/Technical/ServiceSupport/default.html",
+      "https://www.macrosan.com/cn/Product/ProductType/MS/default.html"
+    ]
+  },
+  {
+    "standard_id": "STO-01407",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "宏杉/MacroSAN",
+    "series": "MS",
+    "model": "MS3100S",
+    "alias": "",
+    "delete_proof": "",
+    "disposition": "完全匹配",
+    "official_model": "MS3100S",
+    "source_kind": "官网",
+    "source_name": "宏杉科技",
+    "page_url": "https://www.macrosan.com/cn/Technical/Announcement/Life/671.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "订货",
+        "name": "停售产品描述",
+        "value": "组合产品-MacroSAN MS3000-MS3100S-单控"
+      },
+      {
+        "section": "控制器",
+        "name": "控制器",
+        "value": "单控"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止销售日期",
+        "value": "2019-9-30"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止服务日期",
+        "value": "2024-9-30"
+      },
+      {
+        "section": "订货",
+        "name": "替代产品型号",
+        "value": "无"
+      }
+    ],
+    "summary": "停售公告里 MS3100S 只出现在单控组合产品这一行。",
+    "basis": "同一公告表2 中 01020011 的描述是「组合产品-MacroSAN MS3000-MS3100S-单控」，替代产品型号无。停止销售日期 2019-9-30，停止服务日期 2024-9-30。MS3100 双控 8GB 那一行不是这一型号，未写入。公告没有再写盘位或主机接口数量。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.macrosan.com/cn/Technical/Announcement/Life/671.html",
+      "https://www.macrosan.com/cn/Technical/ServiceSupport/default.html",
+      "https://www.macrosan.com/cn/Product/ProductType/MS/default.html"
+    ]
+  },
+  {
+    "standard_id": "STO-01408",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "宏杉/MacroSAN",
+    "series": "MS",
+    "model": "MS3300",
+    "alias": "",
+    "delete_proof": "",
+    "disposition": "完全匹配",
+    "official_model": "MS3300",
+    "source_kind": "官网",
+    "source_name": "宏杉科技",
+    "page_url": "https://www.macrosan.com/cn/Technical/Announcement/Life/671.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "订货",
+        "name": "停售产品描述",
+        "value": "MS3300存储控制器单元（双控制器，含16GB缓存，含3年基本维保）"
+      },
+      {
+        "section": "订货",
+        "name": "停售产品描述",
+        "value": "MS3300存储控制器单元（双控制器，含64GB缓存，含3年基本维保）"
+      },
+      {
+        "section": "控制器",
+        "name": "控制器",
+        "value": "双控制器"
+      },
+      {
+        "section": "缓存",
+        "name": "缓存",
+        "value": "含16GB缓存"
+      },
+      {
+        "section": "缓存",
+        "name": "缓存",
+        "value": "含64GB缓存"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止销售日期",
+        "value": "2019-9-30"
+      },
+      {
+        "section": "订货",
+        "name": "替代产品型号",
+        "value": "MS3000G2"
+      }
+    ],
+    "summary": "停售公告有两行 MS3300，都是双控，缓存分别是 16GB 和 64GB。",
+    "basis": "同一公告表2：01020013 为双控制器、16GB 缓存；01020025 为双控制器、64GB 缓存。两行替代产品型号都是 MS3000G2。停止销售日期 2019-9-30。两行都是 MS3300，所以两档缓存都保留。MS3100 的 8GB 未写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.macrosan.com/cn/Technical/Announcement/Life/671.html",
+      "https://www.macrosan.com/cn/Technical/ServiceSupport/default.html",
+      "https://www.macrosan.com/cn/Product/ProductType/MS/default.html"
+    ]
+  },
+  {
+    "standard_id": "STO-01409",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "宏杉/MacroSAN",
+    "series": "MS",
+    "model": "MS5000",
+    "alias": "",
+    "delete_proof": "",
+    "disposition": "系列级参数",
+    "official_model": "MS5000 系列",
+    "source_kind": "官网",
+    "source_name": "宏杉科技",
+    "page_url": "https://www.macrosan.com/upload/documents/79/79dd5871-be8e-4d87-9d44-9c4ba866c795/52030001_MacroSAN%20MS%E7%B3%BB%E5%88%97%E5%AD%98%E5%82%A8%E8%AE%BE%E5%A4%87%20%E5%9F%BA%E7%A1%80%E9%85%8D%E7%BD%AE%20%E5%9B%BE%E5%BD%A2%E7%95%8C%E9%9D%A2%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C(CH,%20V2.09).pdf",
+    "pdf_url": "https://www.macrosan.com/upload/documents/79/79dd5871-be8e-4d87-9d44-9c4ba866c795/52030001_MacroSAN%20MS%E7%B3%BB%E5%88%97%E5%AD%98%E5%82%A8%E8%AE%BE%E5%A4%87%20%E5%9F%BA%E7%A1%80%E9%85%8D%E7%BD%AE%20%E5%9B%BE%E5%BD%A2%E7%95%8C%E9%9D%A2%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C(CH,%20V2.09).pdf",
+    "fields": [
+      {
+        "section": "规格",
+        "name": "Initiator 最大数目",
+        "value": "4096"
+      },
+      {
+        "section": "规格",
+        "name": "Target 端口最大数目",
+        "value": "256"
+      },
+      {
+        "section": "规格",
+        "name": "I_T 最大数目",
+        "value": "4096"
+      },
+      {
+        "section": "规格",
+        "name": "Target 端口关联 LUN 最大数目",
+        "value": "4096"
+      }
+    ],
+    "summary": "图形界面用户手册只有「MS5000 系列」一列，写的是最佳硬件配置下的 I_T_L 上限。",
+    "basis": "《52030001_MacroSAN MS系列存储设备 基础配置 图形界面用户手册(CH, V2.09)》表7-8 的列名是 MS2000 系列、MS3000 系列、MS5000 系列、MS7000 系列、MS9000 系列，没有 MS5000 单独的控制器列。页内说明这些数字是各系列在最佳硬件配置下的 I_T_L 规格。MS5000 系列这一列是 Initiator 最大数目 4096、Target 端口最大数目 256、I_T 最大数目 4096、Target 端口关联 LUN 最大数目 4096。相邻系列的数字未抄。 停售订货名是「组合产品-MacroSAN MS5000-MS5020-双控」「组合产品-MacroSAN MS5000-MS5040-双控」「组合产品-MacroSAN MS5000-MS5080-双控」，控制器型号分别是 MS5020、MS5040、MS5080。这些订货行没有给 MS5000 单独的缓存或端口数，未把某一款控制器的描述当成 MS5000 整机规格。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.macrosan.com/upload/documents/79/79dd5871-be8e-4d87-9d44-9c4ba866c795/52030001_MacroSAN%20MS%E7%B3%BB%E5%88%97%E5%AD%98%E5%82%A8%E8%AE%BE%E5%A4%87%20%E5%9F%BA%E7%A1%80%E9%85%8D%E7%BD%AE%20%E5%9B%BE%E5%BD%A2%E7%95%8C%E9%9D%A2%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C(CH,%20V2.09).pdf",
+      "https://www.macrosan.com/cn/Technical/ServiceSupport/default.html",
+      "https://www.macrosan.com/cn/Product/ProductType/MS/default.html",
+      "https://www.macrosan.com/cn/Technical/Announcement/Life/667.html",
+      "https://www.macrosan.com/cn/Technical/Announcement/Life/650.html"
+    ]
+  },
+  {
+    "standard_id": "STO-01410",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "宏杉/MacroSAN",
+    "series": "MS",
+    "model": "MS5020",
+    "alias": "",
+    "delete_proof": "",
+    "disposition": "完全匹配",
+    "official_model": "MS5020",
+    "source_kind": "官网",
+    "source_name": "宏杉科技",
+    "page_url": "https://www.macrosan.com/cn/Technical/Announcement/Life/667.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "订货",
+        "name": "停售产品描述",
+        "value": "组合产品-MacroSAN MS5000-MS5020-双控"
+      },
+      {
+        "section": "控制器",
+        "name": "控制器",
+        "value": "双控"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止销售日期",
+        "value": "2017-4-30"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止服务日期",
+        "value": "2022-4-30"
+      },
+      {
+        "section": "订货",
+        "name": "替代产品型号",
+        "value": "MS5520"
+      }
+    ],
+    "summary": "停售公告把 MS5020 写成 MS5000 家族里的双控组合产品。",
+    "basis": "产品生命周期公告（MS5020）表2 只有一行，编码 01020001，描述是「组合产品-MacroSAN MS5000-MS5020-双控」，替代产品型号 MS5520。停止销售日期 2017-4-30，停止服务日期 2022-4-30。同一家族的 MS5040、MS5080 在另一份公告里，未写入。公告没有缓存或主机端口数量。图形界面手册的 MS5000 系列 I_T_L 上限是系列列，不是 MS5020 这一行，未并入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.macrosan.com/cn/Technical/Announcement/Life/667.html",
+      "https://www.macrosan.com/cn/Technical/ServiceSupport/default.html",
+      "https://www.macrosan.com/cn/Product/ProductType/MS/default.html"
+    ]
+  }
+]
