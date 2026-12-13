@@ -1,0 +1,1221 @@
+[
+  {
+    "standard_id": "STO-02289",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS530N",
+    "disposition": "待核",
+    "official_model": "AS530N",
+    "source_kind": "三方",
+    "source_name": "manuzoid",
+    "page_url": "https://manuzoid.jp/manuals/P5nAv-Inspur%20AS530N%20%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "系统规格",
+        "name": "外型规格",
+        "value": "标准 19\"工业机架（4U）"
+      },
+      {
+        "section": "系统规格",
+        "name": "硬盘槽位",
+        "value": "单机 24 个热插拔槽位"
+      },
+      {
+        "section": "系统规格",
+        "name": "硬盘类型",
+        "value": "支持 SATA，SAS 硬盘"
+      },
+      {
+        "section": "系统规格",
+        "name": "RAID功能",
+        "value": "RAID0，1，5，6，10，50，60"
+      },
+      {
+        "section": "系统规格",
+        "name": "处理器",
+        "value": "1颗 Intel Xeon processor E3-1200v3 系列 CPU"
+      },
+      {
+        "section": "系统规格",
+        "name": "系统内存",
+        "value": "DDR3 1600/1333 ECC UDIMM；插槽数量 4；单条 2GB/4GB/8GB；最高支持 32GB"
+      },
+      {
+        "section": "系统规格",
+        "name": "支持传输协议",
+        "value": "TCP/IP，IPX，NetBEUI，iSCSI"
+      },
+      {
+        "section": "系统规格",
+        "name": "后侧面板I/O接口",
+        "value": "2个 RJ45 千兆网络接口；2个 USB3.0；2个 USB2.0；1个 VGA；1个串行接口；1个 PS/2"
+      },
+      {
+        "section": "系统规格",
+        "name": "电源",
+        "value": "875W 1+1 冗余电源"
+      },
+      {
+        "section": "系统规格",
+        "name": "供电要求",
+        "value": "100～240V，50～60Hz"
+      },
+      {
+        "section": "系统规格",
+        "name": "工作温度",
+        "value": "10～35°C"
+      },
+      {
+        "section": "系统规格",
+        "name": "物理规格",
+        "value": "483 x 679 x 173.5 mm (宽 x 深 x 高)"
+      }
+    ],
+    "summary": "4U 24盘位网络存储，单路 Xeon E3-1200v3，DDR3 最高32GB，SATA/SAS，RAID 0/1/5/6/10/50/60，双千兆，875W 1+1 电源。",
+    "basis": "转载页标题为《网络存储系统 AS530N 用户手册》V1.2（2016年7月），规格抄自第2.2节系统规格表。网络文件系统一行转写为「CIFS/SMB、FS、FTP」，断字不可靠，未写入。浪潮官网手册查询页按型号未返回该文档。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "低",
+    "searched_urls": [
+      "https://manuzoid.jp/manuals/P5nAv-Inspur%20AS530N%20%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB",
+      "https://www.inspur.com/eportal/ui?pageId=2317460&type=0",
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf",
+      "https://www.ieisystem.com/product/product-center/storage/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-02290",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS5500",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "",
+    "basis": "查到用户手册型号 AS5500(24)，以及经销商把「AS5500」写成一套 2U24、双控的当前配置报价。没有以 AS5500 单独成行的规格表。AS5500G2 代际不同，未借用其参数。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://www.goodstart.com.cn/goods.php?id=606",
+      "https://manuzoid.jp/manuals/l5rGy-Inspur%20AS5500(24)%20%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB",
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf",
+      "https://www.ieisystem.com/product/storage/10482.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-02291",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS5500(24)",
+    "disposition": "待核",
+    "official_model": "AS5500(24)",
+    "source_kind": "三方",
+    "source_name": "manuzoid",
+    "page_url": "https://manuzoid.jp/manuals/l5rGy-Inspur%20AS5500(24)%20%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品概述",
+        "name": "硬盘",
+        "value": "支持 3Gbps、6Gbps SAS 或 Nearline SAS 和 SATA 硬盘"
+      },
+      {
+        "section": "产品概述",
+        "name": "扩展",
+        "value": "硬盘的容量可以通过附加扩展柜（JBOD）进行扩展"
+      },
+      {
+        "section": "安装",
+        "name": "硬盘槽位",
+        "value": "按硬盘槽位 1-24 的顺序安装"
+      },
+      {
+        "section": "阵列控制器和接口",
+        "name": "缓存备份",
+        "value": "缓存备份模块（CBM）由一个 BBU 和闪存备份模块（FBM）组成，替换传统备用电源（BBU）"
+      },
+      {
+        "section": "扩展柜控制器和接口",
+        "name": "SAS扩展接口",
+        "value": "系统支持 12Gbps 的 SAS 扩展接口，接口使用 Mini SAS"
+      },
+      {
+        "section": "扩展柜控制器和接口",
+        "name": "背板硬盘",
+        "value": "背板支持 SAS 或 SATA；企业级 SAS，Near-line SAS，SATA-II 或 SATA-III"
+      },
+      {
+        "section": "供电",
+        "name": "电源",
+        "value": "两个可热插拔的电源模块，散热模块内置在供电电源（PSU）"
+      },
+      {
+        "section": "后面板",
+        "name": "控制器",
+        "value": "支持单控制器（控制器 2 位置放挡板）或双控制器；双控时控制器 A 为主、控制器 B 为冗余，故障时第二控制器接管"
+      },
+      {
+        "section": "目录",
+        "name": "主机连接",
+        "value": "手册列有 FC/iSCSI 主机连接，以及 10Gb iSCSI 主机端口（光纤与 RJ45）"
+      }
+    ],
+    "summary": "AS5500(24) 支持 SAS/Nearline SAS/SATA，1-24 槽位，12Gbps Mini SAS 扩展，CBM（BBU+FBM）缓存保护，单控或双控，双热插拔电源。",
+    "basis": "转载页标题为《存储系统 AS5500(24) 用户手册》V1.0（2016年3月）。概述写「机箱采用 2.5 硬盘」，前面板又写托架承载 3.5 英寸硬盘，两处冲突，盘位尺寸未写入。官网未检索到该手册 PDF。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "低",
+    "searched_urls": [
+      "https://manuzoid.jp/manuals/l5rGy-Inspur%20AS5500(24)%20%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB",
+      "https://manualzz.com/doc/74138612/inspur-as5300-24--%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB",
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 9,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-02305",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS5600-M2",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "",
+    "basis": "官网 2018 全产品手册和浪潮信息产品中心有 AS5600、AS5600G2、AS5600G5，维护清单同样只列这几款，没有 AS5600-M2。未把 AS5600 或 AS8000-M2 的参数抄入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf",
+      "https://www.ieisystem.com/product/storage/9705.html",
+      "https://www.ieisystem.com/product/product-center/storage/",
+      "https://www.antute.com.cn/en/index.php?id=178"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-02309",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS600",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "",
+    "basis": "检索只出现 AS600G3。G3 与不带代际的 AS600 不是同一写法，未借用 AS600G3 参数。官网手册和中关村在线均无单独的 AS600 规格页。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://detail.zol.com.cn/raid/index357735.shtml",
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf",
+      "https://www.antute.com.cn/en/index.php?id=178"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-02310",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS600G3",
+    "disposition": "待核",
+    "official_model": "AS600G3",
+    "source_kind": "三方",
+    "source_name": "中关村在线",
+    "page_url": "https://detail.zol.com.cn/raid/index357735.shtml",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "详细参数",
+        "name": "高速缓存",
+        "value": "每个控制器2GB缓存，可升级至4GB"
+      },
+      {
+        "section": "详细参数",
+        "name": "接口",
+        "value": "可选8个8Gb FC主机接口"
+      },
+      {
+        "section": "详细参数",
+        "name": "RAID支持",
+        "value": "0，1，3，5，6，10"
+      },
+      {
+        "section": "详细参数",
+        "name": "单机磁盘数量",
+        "value": "192个"
+      },
+      {
+        "section": "详细参数",
+        "name": "内置硬盘接口",
+        "value": "SSD、SAS、NL-SAS"
+      },
+      {
+        "section": "详细参数",
+        "name": "扩展接口",
+        "value": "6Gb SAS扩展接口"
+      },
+      {
+        "section": "详细参数",
+        "name": "长度",
+        "value": "552.5mm"
+      },
+      {
+        "section": "详细参数",
+        "name": "宽度",
+        "value": "482.6mm"
+      },
+      {
+        "section": "详细参数",
+        "name": "高度",
+        "value": "86.4mm"
+      },
+      {
+        "section": "详细参数",
+        "name": "工作温度",
+        "value": "10-40℃"
+      }
+    ],
+    "summary": "AS600G3 双控参数页：每控缓存 2GB 可至 4GB，最多 192 块 SSD/SAS/NL-SAS，可选 8 个 8Gb FC，6Gb SAS 扩展，机箱约 2U。",
+    "basis": "中关村在线产品页标题为浪潮 AS600G3(双控)，参数表按该页抄录。(双控) 是配置称呼，型号仍为 AS600G3。官网现行产品中心已无该停产型号页面。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "低",
+    "searched_urls": [
+      "https://detail.zol.com.cn/raid/index357735.shtml",
+      "https://product.yesky.com/product/841/841524/",
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 10,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-02311",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS6600G5",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "",
+    "basis": "浪潮信息存储产品中心 G5 混闪列出 AS5300G5、AS5500G5、AS5600G5、AS5800G5、AS6800G5，没有 AS6600G5。全网未检索到该型号规格页，未用相邻型号参数填补。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.ieisystem.com/product/product-center/storage/",
+      "https://www.ieisystem.com/product/storage/9705.html",
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-02315",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS800",
+    "disposition": "待核",
+    "official_model": "AS800",
+    "source_kind": "三方",
+    "source_name": "中关村在线",
+    "page_url": "https://detail.zol.com.cn/raid/index163490.shtml",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "详细参数",
+        "name": "单机磁盘数量",
+        "value": "16个"
+      },
+      {
+        "section": "详细参数",
+        "name": "高速缓存",
+        "value": "512-2048MB"
+      },
+      {
+        "section": "详细参数",
+        "name": "平均传输率",
+        "value": "400MB/s"
+      },
+      {
+        "section": "详细参数",
+        "name": "接口",
+        "value": "4Gb FC*4"
+      },
+      {
+        "section": "详细参数",
+        "name": "内置硬盘接口",
+        "value": "4Gb FC"
+      },
+      {
+        "section": "详细参数",
+        "name": "RAID支持",
+        "value": "0, 1, 3, 5, 10，30, 50, 6, 60，NRAID"
+      },
+      {
+        "section": "详细参数",
+        "name": "处理器",
+        "value": "64位RISC架构处理器+专用XOR ASIC引擎"
+      },
+      {
+        "section": "详细参数",
+        "name": "系统支持",
+        "value": "Windows2000/2003, Redhat /SuSE /Fedora Linux, Sun Solaris, SCO Openserver/Unixware, Apple MAC 等"
+      },
+      {
+        "section": "详细参数",
+        "name": "产品电源",
+        "value": "530W冗余双电源"
+      },
+      {
+        "section": "外观",
+        "name": "尺寸",
+        "value": "504.3mm × 482.6mm × 131mm（长×宽×高）"
+      },
+      {
+        "section": "环境",
+        "name": "工作温度",
+        "value": "5-35℃"
+      },
+      {
+        "section": "环境",
+        "name": "工作湿度",
+        "value": "10-95%"
+      }
+    ],
+    "summary": "AS800 单控参数页：16 盘，缓存 512-2048MB，4 个 4Gb FC，RISC+XOR ASIC，530W 冗余电源，高度 131mm。",
+    "basis": "中关村在线参数页标题为浪潮 AS800(单控)。同站商城另有 AS800(双控) 报价，本条只抄单控参数表，未把双控或 AS800G2 的数字并入。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "低",
+    "searched_urls": [
+      "https://detail.zol.com.cn/raid/index163490.shtml",
+      "https://s.zol.com.cn/shop_193477/s374_m20.html",
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-02316",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS8000",
+    "disposition": "待核",
+    "official_model": "AS8000",
+    "source_kind": "三方",
+    "source_name": "中关村在线",
+    "page_url": "https://detail.zol.com.cn/raid/index325828.shtml",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "详细参数",
+        "name": "单机磁盘数量",
+        "value": "最大3840个"
+      },
+      {
+        "section": "详细参数",
+        "name": "处理器",
+        "value": "每个DSE模块标配2处理器，系统可支持128个"
+      },
+      {
+        "section": "详细参数",
+        "name": "DSE模块",
+        "value": "标配2个，支持32个"
+      },
+      {
+        "section": "详细参数",
+        "name": "接口",
+        "value": "每个DSE模块标配6个8Gb FC接口，2个千兆IP接口，单DSE模块可扩展至32个接口"
+      },
+      {
+        "section": "详细参数",
+        "name": "RAID支持",
+        "value": "支持RAID0、1、3、5、6、10"
+      },
+      {
+        "section": "详细参数",
+        "name": "内置硬盘接口",
+        "value": "支持SSD、FC及SATA磁盘混插"
+      },
+      {
+        "section": "详细参数",
+        "name": "系统支持",
+        "value": "支持Windows、Linux，AIX，HP UX，Solaris等操作系统平台"
+      }
+    ],
+    "summary": "AS8000：DSE 标配 2 个、最多 32 个，每模块 2 颗处理器，最大 3840 盘，SSD/FC/SATA 混插，每模块标配 6 个 8Gb FC 和 2 个千兆 IP。",
+    "basis": "中关村在线产品页型号为浪潮 AS8000，与库内型号一致。未使用 AS8000-M1/M2/M3 的参数。官网现行产品中心无此旧型号页面。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "低",
+    "searched_urls": [
+      "https://detail.zol.com.cn/raid/index325828.shtml",
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 7,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-02317",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS8000-M",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "",
+    "basis": "维护清单分列 AS8000-M1、AS8000-M2、AS8000-M3，没有 AS8000-M。型号停在 M 后，代际数字缺失，不能改到其中一款，也不作删除。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.antute.com.cn/en/index.php?id=178",
+      "https://detail.zol.com.cn/raid/index400613.shtml",
+      "http://qingyida.com.cn/ProDetail.aspx?ProId=19"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-02318",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS8000-M1",
+    "disposition": "待核",
+    "official_model": "AS8000-M1",
+    "source_kind": "三方",
+    "source_name": "中关村在线",
+    "page_url": "https://detail.zol.com.cn/raid/index400613.shtml",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "详细参数",
+        "name": "高速缓存",
+        "value": "每个控制器8GB缓存"
+      },
+      {
+        "section": "详细参数",
+        "name": "接口",
+        "value": "8个8Gb FC主机接口和4个千兆主机接口"
+      },
+      {
+        "section": "详细参数",
+        "name": "RAID支持",
+        "value": "0，1，5，6，10"
+      },
+      {
+        "section": "详细参数",
+        "name": "内置硬盘接口",
+        "value": "SSD、SAS、NL-SAS"
+      },
+      {
+        "section": "详细参数",
+        "name": "控制器",
+        "value": "标配双控制器（Active-Active）支持8个控制器"
+      },
+      {
+        "section": "外观",
+        "name": "长度",
+        "value": "630mm"
+      },
+      {
+        "section": "外观",
+        "name": "宽度",
+        "value": "483mm"
+      },
+      {
+        "section": "外观",
+        "name": "高度",
+        "value": "87.9mm"
+      },
+      {
+        "section": "环境",
+        "name": "工作温度",
+        "value": "5-35℃"
+      }
+    ],
+    "summary": "AS8000-M1：双控 Active-Active，可到 8 控，每控 8GB 缓存，8 个 8Gb FC 加 4 个千兆，SSD/SAS/NL-SAS，机箱高 87.9mm。",
+    "basis": "中关村在线产品页型号为浪潮 AS8000-M1。未并入 M2 的 64GB 缓存或盘数。官网现行页面无该型号。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "低",
+    "searched_urls": [
+      "https://detail.zol.com.cn/raid/index400613.shtml",
+      "http://qingyida.com.cn/ProDetail.aspx?ProId=19",
+      "https://www.antute.com.cn/en/index.php?id=178"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 9,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-02319",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS8000-M2",
+    "disposition": "完全匹配",
+    "official_model": "AS8000-M2",
+    "source_kind": "三方",
+    "source_name": "北京青易达",
+    "page_url": "http://qingyida.com.cn/ProDetail.aspx?ProId=19",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "技术参数",
+        "name": "名称",
+        "value": "AS8000-M2(2U24)"
+      },
+      {
+        "section": "技术参数",
+        "name": "控制器",
+        "value": "标配双控制器（Active-Active），支持扩展8个控制器"
+      },
+      {
+        "section": "技术参数",
+        "name": "高速缓存",
+        "value": "双控制器标配64GB缓存，可扩展至128GB；集群模式系统总缓存512GB"
+      },
+      {
+        "section": "技术参数",
+        "name": "硬盘类型",
+        "value": "SSD、SAS、NL-SAS"
+      },
+      {
+        "section": "技术参数",
+        "name": "硬盘数量",
+        "value": "≥1000块"
+      },
+      {
+        "section": "技术参数",
+        "name": "主机接口",
+        "value": "标配8个8Gb FC主机接口和6个千兆主机接口；可选8个10Gb主机接口；可选8个8Gb FC主机接口"
+      },
+      {
+        "section": "技术参数",
+        "name": "扩展接口",
+        "value": "8个48Gb SAS 3.0 宽端口"
+      },
+      {
+        "section": "技术参数",
+        "name": "扩展柜",
+        "value": "2U12盘位或2U24盘位"
+      },
+      {
+        "section": "技术参数",
+        "name": "RAID级别",
+        "value": "0、1、10、5、6、50、60"
+      },
+      {
+        "section": "技术参数",
+        "name": "机箱",
+        "value": "630mm×483mm×87.9mm (长宽高)"
+      },
+      {
+        "section": "技术参数",
+        "name": "工作温度",
+        "value": "5～35 摄氏度"
+      }
+    ],
+    "summary": "AS8000-M2(2U24)：双控可扩至 8 控，双控 64GB 缓存可至 128GB，集群缓存 512GB，不少于 1000 盘，8×8Gb FC 加 6 个千兆。",
+    "basis": "经销商产品页标明产品型号 AS8000-M2，参数表名称行写作 AS8000-M2(2U24)。(2U24) 是该页机型后缀，库内型号与产品型号一致，未改名。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://qingyida.com.cn/ProDetail.aspx?ProId=19",
+      "http://hailingsi.com/product-62397.html",
+      "http://zhijiaweijing.com/as8000.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "AS8000-M2",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 11,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 5090,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-02320",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS8000-M3",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "",
+    "basis": "维护清单和 2014 年存储手册目录都有 AS8000-M3，媒体稿称其为虚拟化网关，但没有可引用的规格表。未采用稿件中的容量和距离描述，也未借用 M1/M2 参数。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.antute.com.cn/en/index.php?id=178",
+      "https://www.guifanku.com/865377.html",
+      "https://storage.it168.com/a2016/0229/2495/000002495559.shtml",
+      "http://www.databanker.cn/project/76986.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-02321",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS800G2",
+    "disposition": "完全匹配",
+    "official_model": "AS800G2",
+    "source_kind": "三方",
+    "source_name": "myprice",
+    "page_url": "http://techxinwen.myprice.com.cn/products/params_423358.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "基本参数",
+        "name": "最大存储容量",
+        "value": "最大272TB"
+      },
+      {
+        "section": "基本参数",
+        "name": "外接主机通道",
+        "value": "4Gb FC"
+      },
+      {
+        "section": "基本参数",
+        "name": "RAID支持",
+        "value": "支持 RAID 0, 1 (0+1), 3, 5, 6, 10, 30, 50, 60, and NRAID"
+      },
+      {
+        "section": "基本参数",
+        "name": "内置硬盘接口",
+        "value": "FC/SATAII(3Gbps)"
+      },
+      {
+        "section": "基本参数",
+        "name": "外型结构",
+        "value": "1U机架式"
+      },
+      {
+        "section": "基本参数",
+        "name": "高速缓存",
+        "value": "单控标配2GB，双控4GB，最大支持8GB"
+      },
+      {
+        "section": "基本参数",
+        "name": "系统支持",
+        "value": "Windows，Linux，Solaris，SuSE Linux，Vmware等"
+      },
+      {
+        "section": "电力规格",
+        "name": "产品电源",
+        "value": "1＋1冗余电源，最大输出250W"
+      },
+      {
+        "section": "外观特征",
+        "name": "外观尺寸",
+        "value": "442×43.5×540mm"
+      },
+      {
+        "section": "环境要求",
+        "name": "工作温度",
+        "value": "0-40℃"
+      },
+      {
+        "section": "环境要求",
+        "name": "工作湿度",
+        "value": "5%-95%"
+      }
+    ],
+    "summary": "AS800G2：1U，4Gb FC，缓存单控 2GB、双控 4GB、最大 8GB，FC/SATA II，最大 272TB，1+1 250W 电源。",
+    "basis": "产品库参数页标题为浪潮 AS800G2，表内数字与 AS800 单控页（16 盘、缓存 512-2048MB、高度 131mm）不同，未混用。官网无该型号页面。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://techxinwen.myprice.com.cn/products/params_423358.html",
+      "https://detail.zol.com.cn/raid/index163490.shtml",
+      "https://s.zol.com.cn/shop_193477/s374_m20.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "AS800G2",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 11,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 5092,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-02324",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "J12HG55M",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "",
+    "basis": "欧亚合格声明将 J12HG55M 列为浪潮「存储平台扩展柜」型号之一，与 J12HG2、J12HG55H 等并列。声明没有盘位、接口和尺寸。官网与产品库没有该型号规格页，未从型号前缀推断盘位数。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://reestrinform.ru/reestr-declaratcii-sootvetstviia/reg_number-%D0%95%D0%90%D0%AD%D0%A1_N_RU_%D0%94-CN.%D0%A0%D0%9001.%D0%92.55223--21.html",
+      "https://glavcert.ru/ntf/record/4e18902e-10a3-4825-93c0-88f03d3e05b7",
+      "https://www.ieisystem.com/product/product-center/storage/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-02322",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "SS56DE12",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "",
+    "basis": "配件批发标题把 SS56DE12 和 AS5600、3.5 寸硬盘写在一起，页面同时堆叠多种硬盘与扩展柜货号，没有该型号单独的规格表。未把 AS5600 主机参数抄入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.app17.com/tech/infodetail/244873.html",
+      "https://m.gys.cn/fuwuqipeijian/4940210304.html",
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-02323",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "SS56DE24",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "",
+    "basis": "配件批发标题把 SS56DE24 写成 AS5600 的 2U、2.5 寸硬盘扩展柜，但同一页混有 SS560DE24 主柜和其他硬盘货号，没有可分开核对的规格表。未写入盘位数。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.app17.com/tech/infodetail/244873.html",
+      "https://m.gys.cn/fuwuqipeijian/4940210304.html",
+      "https://www.jdzj.com/fuwuqipeijiana/1-9329854.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-03478",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS13000",
+    "model": "AS13000G7",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "",
+    "basis": "官网规格表的产品系列是 AS13000G7-M（IDFS）和 AS13000G7-H（IDFS），型号写到 MS12/MS24/MS36/MS60、MN24 以及 HS12/HS36/HS60、HN24。M 系列 CPU 为 Intel 第四、五代，H 系列为 C86。没有以 AS13000G7 单独成行的规格表，未合并两列。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.inspur.com/lcjtww/2526546/index.html",
+      "https://www.inspur.com/lcjtww/2526546/2526538/2526539/2025080609582237436/index.html",
+      "https://www.inspur.com/lcjtww/2526546/2526538/2526539/2025080610011376181/index.html",
+      "https://www.inspur.com/lcjtww/2526546/2526538/2526539/2025080610000037810/index.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-03128",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS8000-M2",
+    "model": "SS8K12-M2",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "",
+    "basis": "未检索到 SS8K12-M2 的规格页或手册。AS8000-M2 主机参数属于另一型号，未抄入。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://qingyida.com.cn/ProDetail.aspx?ProId=19",
+      "https://www.ieisystem.com/product/product-center/storage/",
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-02327",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "FS",
+    "model": "FS5800/5802",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "",
+    "basis": "2014 年浪潮存储产品手册目录有「浪潮FS5800/5802系列交换机」，斜杠是当时的系列写法，不是把两个无关型号拼在一起。该节规格表未取得。2018 年官网全产品手册光纤交换机只列 FS5900、FS6500/6600、FS6800、FS9510/9520。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.guifanku.com/865377.html",
+      "https://www.renrendoc.com/paper/115001311.html",
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-02330",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "FS",
+    "model": "FS6505",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "",
+    "basis": "官网 2018 全产品手册和 FS5900/6500/6600 配置手册的型号是 FS6500、FS6600，没有 FS6505。数字不同，不能改成 FS6500，也未借用 FS6500 端口表。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf",
+      "https://manuzoid.jp/manuals/GanE8-Inspur%20FS5900%20%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB",
+      "https://www.ieisystem.com/product/product-center/storage/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-02334",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "FS",
+    "model": "FS7800",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "",
+    "basis": "2016 年行业新闻提到即将推出多站点交换机 FS7800。2018 年官网全产品手册光纤交换机清单没有 FS7800，也没有产品库规格页。新闻稿数字未写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.chinastor.cn/netdevice/switch/042623M02016.html",
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf",
+      "https://www.ieisystem.com/product/product-center/storage/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-02326",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "PN56",
+    "model": "PN56M1S4.2B",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "",
+    "basis": "按完整订货码检索，官网、产品库和手册均无 PN56M1S4.2B。未按字符串猜测容量或部件类型。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.inspur.com/eportal/ui?pageId=2317460&type=0",
+      "https://www.ieisystem.com/product/product-center/storage/",
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-03240",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "S26 G",
+    "model": "S26G12",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "",
+    "basis": "未检索到浪潮型号 S26G12。系列名 S26 G 粘在型号前的检索式也没有规格页。未把它当成 Generation 12 去匹配其他存储。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.ieisystem.com/product/product-center/storage/",
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf",
+      "https://www.inspur.com/lcjtww/2526546/index.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-03241",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "S26 G",
+    "model": "S26G60",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "",
+    "basis": "未检索到浪潮型号 S26G60。官网存储与硬盘产品清单中没有这一行。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.ieisystem.com/product/product-center/storage/",
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf",
+      "https://www.inspur.com/lcjtww/2526546/index.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  }
+]
