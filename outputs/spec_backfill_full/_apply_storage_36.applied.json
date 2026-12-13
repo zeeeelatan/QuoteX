@@ -1,0 +1,1580 @@
+[
+  {
+    "standard_id": "STO-02256",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS500E",
+    "disposition": "待核",
+    "official_model": "AS500E",
+    "source_kind": "三方",
+    "source_name": "中关村在线",
+    "page_url": "https://detail.zol.com.cn/360/359943/param.shtml",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "主要性能",
+        "name": "最大存储容量",
+        "value": "32TB"
+      },
+      {
+        "section": "主要性能",
+        "name": "高速缓存",
+        "value": "支持8GB内存"
+      },
+      {
+        "section": "主要性能",
+        "name": "接口",
+        "value": "本次配置4个8Gb FC，4个1GbiSCSI主机端口"
+      },
+      {
+        "section": "主要性能",
+        "name": "RAID支持",
+        "value": "支持RAID0、1、5、6、10、50、60等标准"
+      },
+      {
+        "section": "主要性能",
+        "name": "单机磁盘数量",
+        "value": "16个"
+      },
+      {
+        "section": "主要性能",
+        "name": "内置硬盘接口",
+        "value": "支持SATA/SAS"
+      },
+      {
+        "section": "主要性能",
+        "name": "风扇",
+        "value": "冗余风扇"
+      },
+      {
+        "section": "主要性能",
+        "name": "其它参数",
+        "value": "支持磁盘热备和热插拔；单存储系统最大存储容量32TB；整机最大支持64块磁盘。控制器：配置双控冗余控制器（每控制器支持双CPU）管理：支持图形化管理软件，在一个管理界面中可以管理多台存储设备，支持硬件监控和故障预警，支持邮件报警功能。"
+      },
+      {
+        "section": "一般性能",
+        "name": "产品电源",
+        "value": "冗余电源"
+      }
+    ],
+    "summary": "中关村在线参数页标题为浪潮AS500E，单机16盘、最大32TB，接口写本次配置4个8Gb FC和4个1Gb iSCSI。",
+    "basis": "2018年浪潮全产品手册没有AS500E规格表。中关村在线参数页标题为浪潮AS500E参数。主要性能写最大存储容量32TB、高速缓存支持8GB内存、接口本次配置4个8Gb FC和4个1Gb iSCSI主机端口、RAID0/1/5/6/10/50/60、单机16个、内置硬盘接口支持SATA/SAS、冗余风扇。其它参数写磁盘热备和热插拔、整机最大64块磁盘、双控冗余控制器且每控制器支持双CPU。产品电源为冗余电源。处理器一栏为暂无数据，页内参考报价和售后服务句未写入。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "低",
+    "searched_urls": [
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf",
+      "https://www.inspur.com/eportal/ui?pageId=444643",
+      "https://detail.zol.com.cn/raid/index359943.shtml",
+      "https://detail.zol.com.cn/360/359943/param.shtml"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 9,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-02257",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS500G",
+    "disposition": "待核",
+    "official_model": "AS500G",
+    "source_kind": "三方",
+    "source_name": "中关村在线",
+    "page_url": "https://detail.zol.com.cn/255/254180/param.shtml",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "主要性能",
+        "name": "高速缓存",
+        "value": "标配4GB，系统最大48GB"
+      },
+      {
+        "section": "主要性能",
+        "name": "系统支持",
+        "value": "windows sever2003/2008，RHEL4.5/5.2"
+      },
+      {
+        "section": "主要性能",
+        "name": "接口",
+        "value": "1Gb iSCSI接口"
+      },
+      {
+        "section": "主要性能",
+        "name": "RAID支持",
+        "value": "RAID 0、1、10、5、6、50、60"
+      },
+      {
+        "section": "主要性能",
+        "name": "单机磁盘数量",
+        "value": "16个"
+      },
+      {
+        "section": "主要性能",
+        "name": "内置硬盘接口",
+        "value": "SAS"
+      },
+      {
+        "section": "主要性能",
+        "name": "在线扩充",
+        "value": "支持"
+      },
+      {
+        "section": "主要性能",
+        "name": "风扇",
+        "value": "双风扇"
+      },
+      {
+        "section": "主要性能",
+        "name": "其它参数",
+        "value": "控制器个数：2个；主机接口数目：2个/控制器，系统可扩展至8个；管理方式：web，CLI；主机接口支持聚合"
+      },
+      {
+        "section": "一般性能",
+        "name": "产品电源",
+        "value": "双热插拔电源"
+      }
+    ],
+    "summary": "中关村在线参数页标题为浪潮AS500G，双控，单机16盘，缓存标配4GB、系统最大48GB，接口为1Gb iSCSI。",
+    "basis": "官网产品选择页只把AS500G当作示例名称，没有规格表。中关村在线参数页标题为浪潮AS500G参数。高速缓存标配4GB、系统最大48GB。系统支持原文为windows sever2003/2008，RHEL4.5/5.2。接口1Gb iSCSI。RAID 0、1、10、5、6、50、60。单机磁盘数量16个，内置硬盘接口SAS，在线扩充支持，双风扇。其它参数写控制器个数2个，主机接口数目2个/控制器、系统可扩展至8个，管理方式web、CLI。产品电源为双热插拔电源。最大存储容量和处理器为暂无数据，参考报价未写入。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "低",
+    "searched_urls": [
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf",
+      "https://www.inspur.com/eportal/ui?pageId=444643",
+      "https://detail.zol.com.cn/raid/index254180.shtml",
+      "https://detail.zol.com.cn/255/254180/param.shtml"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 10,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-02258",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS500G3",
+    "disposition": "待核",
+    "official_model": "AS500G3(单控)",
+    "source_kind": "三方",
+    "source_name": "中关村在线",
+    "page_url": "https://detail.zol.com.cn/255/254041/param.shtml",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "主要性能",
+        "name": "高速缓存",
+        "value": "2GB，可支持4GB"
+      },
+      {
+        "section": "主要性能",
+        "name": "接口",
+        "value": "8Gb FC"
+      },
+      {
+        "section": "主要性能",
+        "name": "RAID支持",
+        "value": "支持RAID 0、1、1＋0、3、5、6、10、30、50、60"
+      },
+      {
+        "section": "主要性能",
+        "name": "单机磁盘数量",
+        "value": "16个"
+      },
+      {
+        "section": "主要性能",
+        "name": "内置硬盘接口",
+        "value": "FC/SAS/SATAII(3Gbps)"
+      },
+      {
+        "section": "主要性能",
+        "name": "处理器",
+        "value": "1个RISC架构存储专用处理器"
+      },
+      {
+        "section": "主要性能",
+        "name": "风扇",
+        "value": "冗余、热插拔、智能调速风扇"
+      },
+      {
+        "section": "主要性能",
+        "name": "其它参数",
+        "value": "最大IOPS：最大IOPS值468000，SPC-1 IOPS测试值32500；主机通道数量：2；最大磁盘带宽：48Gbps；系统扩展性：系统最大可支持128块硬盘；最大LUN数量：1024；管理方式：LCD、基于Web、CLI等三种管理模式；支持应用：Raid级别在线迁移、LUN在线扩容"
+      },
+      {
+        "section": "一般性能",
+        "name": "产品电源",
+        "value": "1＋1冗余电源，最大输出530W"
+      },
+      {
+        "section": "一般性能",
+        "name": "长度",
+        "value": "497mm"
+      },
+      {
+        "section": "一般性能",
+        "name": "宽度",
+        "value": "445mm"
+      },
+      {
+        "section": "一般性能",
+        "name": "高度",
+        "value": "130mm"
+      }
+    ],
+    "summary": "中关村在线只有浪潮AS500G3(单控)，没有不带单控后缀的AS500G3参数页。",
+    "basis": "浪潮磁盘阵列列表里的条目标题是浪潮AS500G3(单控)，参数页标题同样带（单控）。单控后缀不是大小写或连字符差异，库内型号没有这个后缀，因此待核。该页写高速缓存2GB可支持4GB、接口8Gb FC、单机16个、处理器1个RISC架构存储专用处理器、系统最大可支持128块硬盘。平均传输率1600MB/s和系统支持Windows、Linux系统也在同页，未再单列。参考报价未写入。没有把这页参数改记成不带单控的型号。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf",
+      "https://detail.zol.com.cn/raid/inspur/",
+      "https://detail.zol.com.cn/raid/inspur/2.html",
+      "https://detail.zol.com.cn/raid/inspur/3.html",
+      "https://detail.zol.com.cn/raid/index254041.shtml",
+      "https://detail.zol.com.cn/255/254041/param.shtml"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-02259",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS500GJ",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网手册和中关村在线浪潮磁盘阵列列表都没有AS500GJ。",
+    "basis": "检索AS500GJ。2018年浪潮全产品手册和中关村在线浪潮磁盘阵列三页没有这个型号。AS520G用户手册点名的扩展柜是AS520GJ，连接方式没有写入AS500GJ。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf",
+      "https://www.inspur.com/eportal/ui?pageId=444643",
+      "https://detail.zol.com.cn/raid/inspur/",
+      "https://detail.zol.com.cn/raid/inspur/2.html",
+      "https://detail.zol.com.cn/raid/inspur/3.html",
+      "https://manualzz.com/doc/6144895/inspur-as520g-%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-02260",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS500H",
+    "disposition": "待核",
+    "official_model": "AS500H",
+    "source_kind": "三方",
+    "source_name": "中关村在线",
+    "page_url": "https://detail.zol.com.cn/401/400619/param.shtml",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "缓存",
+        "name": "高速缓存",
+        "value": "每个控制器2GB缓存，可升级至4GB"
+      },
+      {
+        "section": "接口",
+        "name": "接口",
+        "value": "标配4个6Gb SAS+8个8Gb FC主机接口 可选4个6Gb SAS主机接口 可选8个6Gb SAS主机接口 可选4个6Gb SAS+8个千兆主机接口 可选4个6Gb SAS+4个万兆主机接口"
+      },
+      {
+        "section": "RAID",
+        "name": "RAID支持",
+        "value": "0，1，3，5，6，10"
+      },
+      {
+        "section": "磁盘",
+        "name": "内置硬盘接口",
+        "value": "SSD、SAS、NL-SAS"
+      },
+      {
+        "section": "控制器",
+        "name": "控制器",
+        "value": "双控制器（Active-Active）"
+      },
+      {
+        "section": "主机",
+        "name": "主机规格",
+        "value": "2U12盘位/2U24盘位"
+      },
+      {
+        "section": "磁盘",
+        "name": "硬盘数量",
+        "value": "支持192块硬盘"
+      },
+      {
+        "section": "扩展",
+        "name": "扩展接口",
+        "value": "2个24Gb SAS宽端口"
+      },
+      {
+        "section": "扩展",
+        "name": "扩展柜",
+        "value": "2U12、2U24、4U60"
+      },
+      {
+        "section": "功能",
+        "name": "高级功能",
+        "value": "动态磁盘池技术；自动精简配置；SSD缓存加速；远程卷镜像；卷复制；快照"
+      },
+      {
+        "section": "外形",
+        "name": "外形",
+        "value": "长度552.5mm；宽度482.6mm；高度86.4mm"
+      },
+      {
+        "section": "环境",
+        "name": "工作温度",
+        "value": "10-40℃"
+      }
+    ],
+    "summary": "中关村在线产品名是浪潮AS500H，双控Active-Active，每控缓存2GB可升至4GB，主机柜为2U12或2U24。",
+    "basis": "中关村在线浪潮磁盘阵列列表的标题是浪潮AS500H。高速缓存为每个控制器2GB、可升级至4GB。接口标配4个6Gb SAS加8个8Gb FC，并列出4个/8个6Gb SAS以及加千兆、加万兆的可选组合。RAID为0，1，3，5，6，10。硬盘类型SSD、SAS、NL-SAS。其它参数写双控制器（Active-Active）、主机规格2U12盘位/2U24盘位、支持192块硬盘、2个24Gb SAS宽端口、扩展柜2U12、2U24、4U60。同页还有一段NAS功能，文字与AS510H、AS520E-M1列表项相同，未写入。综述页工作温度为10-40℃。参考报价未写入。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "低",
+    "searched_urls": [
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf",
+      "https://detail.zol.com.cn/raid/index400619.shtml",
+      "https://detail.zol.com.cn/401/400619/param.shtml",
+      "https://detail.zol.com.cn/raid/inspur/",
+      "https://detail.zol.com.cn/raid/inspur/2.html",
+      "https://detail.zol.com.cn/raid/inspur/3.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-02261",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS500J",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网手册和中关村在线浪潮磁盘阵列列表都没有AS500J。",
+    "basis": "检索AS500J。2018年浪潮全产品手册和中关村在线浪潮磁盘阵列三页没有AS500J。列表里的AS500G、AS500H、AS500N2都不是这个型号，规格未写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf",
+      "https://www.inspur.com/eportal/ui?pageId=444643",
+      "https://detail.zol.com.cn/raid/inspur/",
+      "https://detail.zol.com.cn/raid/inspur/2.html",
+      "https://detail.zol.com.cn/raid/inspur/3.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-02262",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS500J-C",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网手册和中关村在线浪潮磁盘阵列列表都没有AS500J-C。",
+    "basis": "检索AS500J-C和AS500JC。2018年浪潮全产品手册和中关村在线浪潮磁盘阵列三页没有这个型号。没有把AS500J或其他AS500型号的规格写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf",
+      "https://www.inspur.com/eportal/ui?pageId=444643",
+      "https://detail.zol.com.cn/raid/inspur/",
+      "https://detail.zol.com.cn/raid/inspur/2.html",
+      "https://detail.zol.com.cn/raid/inspur/3.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-02263",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS500M",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "维保站型号清单出现过AS500M，没有规格表。",
+    "basis": "检索AS500M。算力平台硬件维保页的浪潮AS系列名单里有AS500M，只有型号名。2018年浪潮全产品手册和中关村在线浪潮磁盘阵列三页没有AS500M的参数。名单不能代替规格，未写入字段。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf",
+      "https://www.inspur.com/eportal/ui?pageId=444643",
+      "https://detail.zol.com.cn/raid/inspur/",
+      "https://detail.zol.com.cn/raid/inspur/2.html",
+      "https://detail.zol.com.cn/raid/inspur/3.html",
+      "http://www.sdwsjg.com/index.php?id=178"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-02264",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS500N",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "列表里有AS500N2和AS500N6，没有不带后缀的AS500N。",
+    "basis": "检索AS500N。中关村在线有浪潮AS500N2、用户手册有AS500N6，都比库内型号多了后缀，代际或修订数字不同，规格未写入。2018年全产品手册也没有单独的AS500N。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf",
+      "https://www.inspur.com/eportal/ui?pageId=444643",
+      "https://detail.zol.com.cn/raid/inspur/",
+      "https://detail.zol.com.cn/raid/inspur/2.html",
+      "https://detail.zol.com.cn/raid/inspur/3.html",
+      "https://detail.zol.com.cn/raid/index254045.shtml",
+      "https://manuzoid.jp/manuals/R7nJq-Inspur%20AS500N6%20%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-02265",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS500N(VTL1000-1)",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "中关村在线有单独的浪潮VTL1000，没有AS500N(VTL1000-1)。",
+    "basis": "检索AS500N(VTL1000-1)。中关村在线产品是浪潮VTL1000，容量1TB-11.25TB，接口为2-4Gb/s光纤和1Gb/s iSCSI，不是AS500N。括号里的VTL1000-1没有在同一产品页上作为AS500N的订货后缀出现。VTL1000的规格未写入。找不到这个完整型号，不按拼接错误删除。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf",
+      "https://www.inspur.com/eportal/ui?pageId=444643",
+      "https://detail.zol.com.cn/raid/inspur/",
+      "https://detail.zol.com.cn/raid/inspur/2.html",
+      "https://detail.zol.com.cn/raid/inspur/3.html",
+      "https://detail.zol.com.cn/raid/index254032.shtml"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-02266",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS500N2",
+    "disposition": "待核",
+    "official_model": "AS500N2",
+    "source_kind": "三方",
+    "source_name": "中关村在线",
+    "page_url": "https://detail.zol.com.cn/raid/index254045.shtml",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "容量",
+        "name": "最大存储容量",
+        "value": "16TB"
+      },
+      {
+        "section": "缓存",
+        "name": "高速缓存",
+        "value": "标配4GB，可扩展至16GB"
+      },
+      {
+        "section": "系统",
+        "name": "系统支持",
+        "value": "NAS客户端支持：Windows、Linux、Solaris、IBM AIX；iSCSI客户端支持：Windows、Linux、IBM AIX"
+      },
+      {
+        "section": "RAID",
+        "name": "RAID支持",
+        "value": "支持RAID0、1、5、6、10、50、60"
+      },
+      {
+        "section": "磁盘",
+        "name": "单机磁盘数量",
+        "value": "16个"
+      },
+      {
+        "section": "处理器",
+        "name": "处理器",
+        "value": "64位专用存储操作系统"
+      },
+      {
+        "section": "接口",
+        "name": "数据接口",
+        "value": "2个千兆以太网接口，最大可支持10个"
+      },
+      {
+        "section": "磁盘",
+        "name": "磁盘类型",
+        "value": "SATA II/ SAS磁盘"
+      },
+      {
+        "section": "扩展",
+        "name": "扩展性",
+        "value": "可以扩展3个JBOD(3U16盘位)"
+      },
+      {
+        "section": "性能",
+        "name": "IOPS",
+        "value": "138000"
+      },
+      {
+        "section": "性能",
+        "name": "带宽",
+        "value": "1000MB/s"
+      },
+      {
+        "section": "电源",
+        "name": "产品电源",
+        "value": "AC 100V-240V，50Hz/60Hz"
+      }
+    ],
+    "summary": "中关村在线产品名是浪潮AS500N2，单机16盘、最大16TB，缓存4GB可扩至16GB，可扩3个3U16 JBOD。",
+    "basis": "中关村在线列表标题为浪潮AS500N2。最大存储容量16TB，高速缓存标配4GB可扩展至16GB，单机磁盘数量16个，处理器栏写64位专用存储操作系统。其它参数写数据接口2个千兆以太网接口、最大可支持10个，磁盘类型SATA II/ SAS磁盘，可以扩展3个JBOD(3U16盘位)，IOPS 138000，带宽1000MB/s。综述参数表的产品电源为AC 100V-240V，50Hz/60Hz，长度655mm、宽度440mm、高度132mm；外形三行未再单列。参考报价未写入。规范库手册里粘连出现的AS500N2M2表没有并入本条。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "低",
+    "searched_urls": [
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf",
+      "https://detail.zol.com.cn/raid/index254045.shtml",
+      "https://detail.zol.com.cn/255/254045/param.shtml",
+      "https://www.guifanku.com/865377.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-02267",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS500N2-M2",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "规范库手册在AS500N2章节里出现过名称AS500N2M2，列界线粘在一起，不能确认是独立型号。",
+    "basis": "检索AS500N2-M2。中关村在线只有浪潮AS500N2。规范库《浪潮存储产品手册V5》目录是浪潮存储AS500N2产品简介，正文后紧接着出现“名称 AS500N2M2”。该段与AS500N2介绍粘在同一段，看不出M2是表格里的独立型号还是识别粘连。AS500N2的16盘、4GB至16GB缓存没有写入本条。没有可分开核对的规格来源。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf",
+      "https://detail.zol.com.cn/raid/index254045.shtml",
+      "https://www.guifanku.com/865377.html",
+      "https://www.renrendoc.com/p-33090572.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-02268",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS500N6",
+    "disposition": "待核",
+    "official_model": "AS500N6",
+    "source_kind": "三方",
+    "source_name": "Manuzoid",
+    "page_url": "https://manuzoid.jp/manuals/R7nJq-Inspur%20AS500N6%20%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "规格",
+        "name": "型号",
+        "value": "AS500N6"
+      },
+      {
+        "section": "规格",
+        "name": "外型规格",
+        "value": "标准 19\"工业机架（4U）"
+      },
+      {
+        "section": "规格",
+        "name": "操作系统",
+        "value": "浪潮海量存储系统软件"
+      },
+      {
+        "section": "规格",
+        "name": "支持传输协议",
+        "value": "TCP/IP，IPX，NetBEUI，iSCSI"
+      },
+      {
+        "section": "规格",
+        "name": "支持网络文件系统",
+        "value": "CIFS/SMB、FS、FTP"
+      },
+      {
+        "section": "规格",
+        "name": "硬盘槽位",
+        "value": "单机 24 个热插拔槽位"
+      },
+      {
+        "section": "规格",
+        "name": "硬盘类型",
+        "value": "支持 SATA，SAS 硬盘"
+      },
+      {
+        "section": "规格",
+        "name": "RAID 功能",
+        "value": "RAID0，1，5，6，10，50，60"
+      },
+      {
+        "section": "规格",
+        "name": "处理器",
+        "value": "1 颗或两颗 Intel® Xeo n® processor E 5-2400"
+      },
+      {
+        "section": "规格",
+        "name": "I/O 接口",
+        "value": "2 个 RJ45 千兆网络接口"
+      },
+      {
+        "section": "规格",
+        "name": "电源",
+        "value": "900W 1+1 冗余电源"
+      },
+      {
+        "section": "规格",
+        "name": "物理规格",
+        "value": "660mmx437mmx17 8mm (深 x 宽 x 高）"
+      }
+    ],
+    "summary": "AS500N6用户手册第2.2节系统规格表的型号行就是AS500N6，4U、单机24个热插拔槽位。",
+    "basis": "Manuzoid转载的《AS500N6 用户手册》V1.0、浪潮集团有限公司、2013年3月。第2.2节系统规格的型号为AS500N6。外型为标准19英寸工业机架（4U），硬盘槽位为单机24个热插拔槽位，硬盘类型支持SATA、SAS，RAID0、1、5、6、10、50、60。处理器和物理规格按转载原文录入，处理器行在 Xeon、E5-2400 处被拆开，物理规格在 178mm 处有空格，没有改写。I/O接口表内还有USB、VGA、串口、PS/2和IPMI，未再单列。电源900W 1+1冗余。供电要求100～240V、50～60Hz，工作温度10～35°C，未再单列。同页后文写外壳高度4U、24个硬盘槽位。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "低",
+    "searched_urls": [
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf",
+      "https://manuzoid.jp/manuals/R7nJq-Inspur%20AS500N6%20%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB",
+      "https://www.renrendoc.com/paper/115001311.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-02269",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS500N6J",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "用户手册和产品列表都没有AS500N6J。",
+    "basis": "检索AS500N6J。AS500N6用户手册的型号行是AS500N6，没有J后缀。中关村在线浪潮磁盘阵列三页和2018年全产品手册也没有AS500N6J。没有把AS500N6的4U 24槽规格写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf",
+      "https://www.inspur.com/eportal/ui?pageId=444643",
+      "https://detail.zol.com.cn/raid/inspur/",
+      "https://detail.zol.com.cn/raid/inspur/2.html",
+      "https://detail.zol.com.cn/raid/inspur/3.html",
+      "https://manuzoid.jp/manuals/R7nJq-Inspur%20AS500N6%20%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-02270",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS510H",
+    "disposition": "待核",
+    "official_model": "AS510H",
+    "source_kind": "三方",
+    "source_name": "中关村在线",
+    "page_url": "https://detail.zol.com.cn/401/400618/param.shtml",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "缓存",
+        "name": "高速缓存",
+        "value": "每个控制器2GB缓存，可升级至8GB"
+      },
+      {
+        "section": "接口",
+        "name": "接口",
+        "value": "可选4个12Gb SAS主机接口 可选8个12Gb SAS主机接口 可选12个12Gb SAS主机接口 可选4个12Gb SAS+4个16Gb FC主机接口 可选4个12Gb SAS+8个16Gb FC主机接口 可选4个12Gb SAS+4个10Gb iSCSI主机接口"
+      },
+      {
+        "section": "RAID",
+        "name": "RAID支持",
+        "value": "0，1，3，5，6，10"
+      },
+      {
+        "section": "磁盘",
+        "name": "内置硬盘接口",
+        "value": "SSD、SAS、NL-SAS"
+      },
+      {
+        "section": "控制器",
+        "name": "控制器",
+        "value": "双控制器（Active-Active）"
+      },
+      {
+        "section": "主机",
+        "name": "主机规格",
+        "value": "2U12盘位/2U24盘位"
+      },
+      {
+        "section": "磁盘",
+        "name": "硬盘数量",
+        "value": "支持384块硬盘"
+      },
+      {
+        "section": "扩展",
+        "name": "扩展接口",
+        "value": "4个24Gb SAS宽端口"
+      },
+      {
+        "section": "扩展",
+        "name": "扩展柜",
+        "value": "2U12、2U24、4U60"
+      },
+      {
+        "section": "功能",
+        "name": "高级功能",
+        "value": "动态磁盘池技术；自动精简配置；SSD缓存加速；远程卷镜像；卷复制；快照"
+      },
+      {
+        "section": "外形",
+        "name": "外形",
+        "value": "长度552.5mm；宽度482.6mm；高度86.4mm"
+      },
+      {
+        "section": "环境",
+        "name": "工作温度",
+        "value": "10-40℃"
+      }
+    ],
+    "summary": "中关村在线产品名是浪潮AS510H，双控，每控缓存2GB可升至8GB，最多384块硬盘。",
+    "basis": "中关村在线列表标题为浪潮AS510H。高速缓存为每个控制器2GB、可升级至8GB。接口列出4/8/12个12Gb SAS，以及12Gb SAS搭配16Gb FC或10Gb iSCSI的可选组合。RAID为0，1，3，5，6，10。其它参数写双控制器（Active-Active）、主机规格2U12盘位/2U24盘位、支持384块硬盘、4个24Gb SAS宽端口、扩展柜2U12、2U24、4U60。综述页工作温度10-40℃，外形552.5mm×482.6mm×86.4mm。同页NAS功能段与AS500H列表文字相同，未写入。参考报价未写入。经销商页上另一套AS510H数字未并入。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "低",
+    "searched_urls": [
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf",
+      "https://detail.zol.com.cn/raid/index400618.shtml",
+      "https://detail.zol.com.cn/401/400618/param.shtml",
+      "http://zhijiaweijing.com/as510h.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-02271",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS510N",
+    "disposition": "待核",
+    "official_model": "AS510N",
+    "source_kind": "三方",
+    "source_name": "中关村在线",
+    "page_url": "https://detail.zol.com.cn/401/400620/param.shtml",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "缓存",
+        "name": "高速缓存",
+        "value": "标配8GB，可升级至32GB"
+      },
+      {
+        "section": "接口",
+        "name": "接口",
+        "value": "可选2个千兆iSCSI/NAS主机接口 最大支持6个千兆 iSCSI/NAS主机接口"
+      },
+      {
+        "section": "RAID",
+        "name": "RAID支持",
+        "value": "0，1，5，6"
+      },
+      {
+        "section": "磁盘",
+        "name": "内置硬盘接口",
+        "value": "SSD、SAS、NL-SAS"
+      },
+      {
+        "section": "控制器",
+        "name": "控制器",
+        "value": "单控制器"
+      },
+      {
+        "section": "磁盘",
+        "name": "硬盘数量",
+        "value": "支持96块硬盘"
+      },
+      {
+        "section": "扩展",
+        "name": "扩展接口",
+        "value": "24Gb SAS宽端口"
+      },
+      {
+        "section": "扩展",
+        "name": "扩展柜",
+        "value": "2U12、4U60"
+      },
+      {
+        "section": "功能",
+        "name": "支持应用",
+        "value": "LUN在线扩容；主机接口聚合；快照"
+      },
+      {
+        "section": "外形",
+        "name": "长度",
+        "value": "690mm"
+      },
+      {
+        "section": "外形",
+        "name": "宽度",
+        "value": "430mm"
+      },
+      {
+        "section": "外形",
+        "name": "高度",
+        "value": "88mm"
+      }
+    ],
+    "summary": "中关村在线产品名是浪潮AS510N，单控制器，缓存8GB可升至32GB，最多96块硬盘。",
+    "basis": "中关村在线列表标题为浪潮AS510N。高速缓存标配8GB、可升级至32GB。接口为可选2个千兆iSCSI/NAS主机接口，最大支持6个千兆iSCSI/NAS主机接口。RAID为0，1，5，6。硬盘类型SSD、SAS、NL-SAS。其它参数写单控制器、支持96块硬盘、24Gb SAS宽端口、扩展柜2U12和4U60，支持应用为LUN在线扩容、主机接口聚合、快照。外形长690mm、宽430mm、高88mm。综述页工作温度10-35℃，未再单列。参考报价未写入。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "低",
+    "searched_urls": [
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf",
+      "https://detail.zol.com.cn/raid/index400620.shtml",
+      "https://detail.zol.com.cn/401/400620/param.shtml"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-02272",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS520E",
+    "disposition": "待核",
+    "official_model": "AS520E",
+    "source_kind": "三方",
+    "source_name": "中关村在线",
+    "page_url": "https://detail.zol.com.cn/401/400616/param.shtml",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "缓存",
+        "name": "高速缓存",
+        "value": "系统标配8GB缓存，可扩展至16GB"
+      },
+      {
+        "section": "接口",
+        "name": "接口",
+        "value": "标配4个千兆主机接口 可选8/12个千兆主机接口 可选4个8Gb FC主机接口 可选4个万兆主机接口"
+      },
+      {
+        "section": "RAID",
+        "name": "RAID支持",
+        "value": "0，1，5，6，10，50，60"
+      },
+      {
+        "section": "磁盘",
+        "name": "内置硬盘接口",
+        "value": "SAS、NL SAS"
+      },
+      {
+        "section": "控制器",
+        "name": "控制器",
+        "value": "双控制器（Active-Active）"
+      },
+      {
+        "section": "磁盘",
+        "name": "硬盘数量",
+        "value": "支持216块3.5寸大容量硬盘"
+      },
+      {
+        "section": "扩展",
+        "name": "扩展接口",
+        "value": "2个SAS宽端口"
+      },
+      {
+        "section": "扩展",
+        "name": "扩展柜",
+        "value": "2U12"
+      },
+      {
+        "section": "功能",
+        "name": "支持应用",
+        "value": "支持CIFS、NFS、FTP等NAS存储功能；LUN在线扩容；主机接口聚合；多路径冗余"
+      },
+      {
+        "section": "外形",
+        "name": "长度",
+        "value": "466.4mm"
+      },
+      {
+        "section": "外形",
+        "name": "宽度",
+        "value": "445mm"
+      },
+      {
+        "section": "外形",
+        "name": "高度",
+        "value": "88mm"
+      }
+    ],
+    "summary": "中关村在线产品名是浪潮AS520E，双控，缓存8GB可扩至16GB，扩展柜2U12，最多216块3.5寸盘。",
+    "basis": "中关村在线列表标题为浪潮AS520E。高速缓存系统标配8GB、可扩展至16GB。接口标配4个千兆主机接口，可选8/12个千兆、4个8Gb FC或4个万兆。RAID为0，1，5，6，10，50，60。硬盘类型SAS、NL SAS。其它参数写双控制器（Active-Active）、支持216块3.5寸大容量硬盘、2个SAS宽端口、扩展柜2U12。外形长466.4mm、宽445mm、高88mm。综述页工作温度10-35℃，未再单列。参考报价未写入。人人文库幻灯片里的AS520E数字未并入。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "低",
+    "searched_urls": [
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf",
+      "https://detail.zol.com.cn/raid/index400616.shtml",
+      "https://detail.zol.com.cn/401/400616/param.shtml",
+      "https://www.renrendoc.com/p-23057802.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-02274",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS520E-M1",
+    "disposition": "待核",
+    "official_model": "AS520E-M1",
+    "source_kind": "三方",
+    "source_name": "中关村在线",
+    "page_url": "https://detail.zol.com.cn/raid/index1116311.shtml",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "缓存",
+        "name": "高速缓存",
+        "value": "双控标配4GB，最大支持32GB 双控：4GB/8GB/16GB/32GB四种内存配置可选"
+      },
+      {
+        "section": "接口",
+        "name": "接口",
+        "value": "板载8个1Gb iSCSI主机接口，可扩展任选其一（4个16Gb FC、8个8Gb FC、4个10Gb iSCSI (RJ45/SFP+)、8个1Gb iSCSI、4个6Gb SAS、4个12Gb SAS）"
+      },
+      {
+        "section": "RAID",
+        "name": "RAID支持",
+        "value": "0，1，3，5，6，10，30，50，60"
+      },
+      {
+        "section": "磁盘",
+        "name": "内置硬盘接口",
+        "value": "SSD、SAS、NL-SAS"
+      },
+      {
+        "section": "控制器",
+        "name": "控制器",
+        "value": "双控制器（Active-Active）"
+      },
+      {
+        "section": "扩展",
+        "name": "扩展接口",
+        "value": "2个24Gb SAS宽端口"
+      },
+      {
+        "section": "环境",
+        "name": "工作温度",
+        "value": "10-40℃"
+      }
+    ],
+    "summary": "中关村在线把AS520E-M1分成2U12和2U24两条，缓存和主机接口相同，最大盘数不同。",
+    "basis": "列表同时有浪潮AS520E-M1 2U12盘位和浪潮AS520E-M1 2U24盘位。两条的高速缓存、板载8个1Gb iSCSI及可选主机接口、RAID、硬盘类型、双控制器（Active-Active）、2个24Gb SAS宽端口、工作温度10-40℃文字相同，这些写入。2U12页写主机规格2U12盘位、最大支持432块盘、扩展柜2U12；2U24页写主机规格2U24盘位、最大支持444块盘、扩展柜2U24。库内型号没有盘位后缀，两页盘数不同，盘位和最大盘数未写入。两页还有相同的NAS功能段，未写入。参考报价未写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://detail.zol.com.cn/raid/index1116311.shtml",
+      "https://detail.zol.com.cn/raid/index1116314.shtml",
+      "https://detail.zol.com.cn/raid/inspur/",
+      "https://detail.zol.com.cn/raid/inspur/2.html",
+      "https://detail.zol.com.cn/raid/inspur/3.html",
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 7,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-02273",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS520EJ",
+    "disposition": "待核",
+    "official_model": "AS520EJ",
+    "source_kind": "三方",
+    "source_name": "人人文库",
+    "page_url": "https://www.renrendoc.com/p-23057802.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "角色",
+        "name": "产品",
+        "value": "配套的磁盘扩展柜AS520EJ"
+      },
+      {
+        "section": "配套",
+        "name": "主机",
+        "value": "AS520E"
+      },
+      {
+        "section": "扩展",
+        "name": "数量",
+        "value": "最大支持17个"
+      }
+    ],
+    "summary": "人人文库转载的浪潮存储介绍把AS520EJ写成AS520E配套的磁盘扩展柜，最多17个。",
+    "basis": "2018年全产品手册和中关村在线三页没有AS520EJ参数表。人人文库《浪潮存储业务介绍》幻灯片写：AS520E是一款基于intel briarwood平台开发的低端全自研2U12盘位存储系统。配套的磁盘扩展柜AS520EJ，最大支持17个。这句点名AS520EJ是扩展柜，最大支持17个。同页AS520E自身的缓存、主机接口和216块盘没有写入本条。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "低",
+    "searched_urls": [
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf",
+      "https://detail.zol.com.cn/raid/inspur/",
+      "https://detail.zol.com.cn/raid/inspur/2.html",
+      "https://detail.zol.com.cn/raid/inspur/3.html",
+      "https://www.renrendoc.com/p-23057802.html",
+      "https://detail.zol.com.cn/raid/index400616.shtml"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 3,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-02275",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS520G",
+    "disposition": "待核",
+    "official_model": "AS520G",
+    "source_kind": "三方",
+    "source_name": "中关村在线",
+    "page_url": "https://detail.zol.com.cn/401/400614/param.shtml",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "缓存",
+        "name": "高速缓存",
+        "value": "每控制器8GB缓存，可升级至48GB"
+      },
+      {
+        "section": "接口",
+        "name": "接口",
+        "value": "4个/8个千兆和4个8Gb FC 8个8Gb FC和8个千兆 12个8Gb FC和4个千兆 8个8Gb FC和12个千兆 2/4个万兆 16个FC"
+      },
+      {
+        "section": "RAID",
+        "name": "RAID支持",
+        "value": "0，1，5，6，10，50，60"
+      },
+      {
+        "section": "磁盘",
+        "name": "内置硬盘接口",
+        "value": "SAS、NL SAS"
+      },
+      {
+        "section": "控制器",
+        "name": "控制器",
+        "value": "冗余多控制器"
+      },
+      {
+        "section": "磁盘",
+        "name": "硬盘数量",
+        "value": "支持550块硬盘"
+      },
+      {
+        "section": "扩展",
+        "name": "扩展接口",
+        "value": "6个SAS宽端口"
+      },
+      {
+        "section": "扩展",
+        "name": "扩展柜",
+        "value": "3U16"
+      },
+      {
+        "section": "功能",
+        "name": "高级功能",
+        "value": "支持CIFS、NFS、FTP等NAS存储功能；LUN在线扩容；主机接口聚合；多路径冗余；卷复制；镜像；快照"
+      },
+      {
+        "section": "外形",
+        "name": "长度",
+        "value": "648mm"
+      },
+      {
+        "section": "外形",
+        "name": "宽度",
+        "value": "437mm"
+      },
+      {
+        "section": "外形",
+        "name": "高度",
+        "value": "132mm"
+      }
+    ],
+    "summary": "中关村在线产品名是浪潮AS520G，每控缓存8GB可升至48GB，扩展柜3U16，机箱高132mm。",
+    "basis": "中关村在线列表标题为浪潮AS520G。高速缓存为每控制器8GB、可升级至48GB。接口列出千兆与8Gb FC的几种组合，以及2/4个万兆和16个FC。RAID为0，1，5，6，10，50，60。硬盘类型SAS、NL SAS。其它参数写冗余多控制器、支持550块硬盘、6个SAS宽端口、扩展柜3U16。外形648mm×437mm×132mm。Manualzz转载的2014年8月AS520G用户手册机箱尺寸同为648mm x 437mm x 132mm，并写单机16块硬盘；手册没有550块这个数字，未并入。参考报价未写入。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "低",
+    "searched_urls": [
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf",
+      "https://detail.zol.com.cn/raid/index400614.shtml",
+      "https://detail.zol.com.cn/401/400614/param.shtml",
+      "https://manualzz.com/doc/6144895/inspur-as520g-%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-02276",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS520GJ",
+    "disposition": "待核",
+    "official_model": "AS520GJ",
+    "source_kind": "三方",
+    "source_name": "Manualzz",
+    "page_url": "https://manualzz.com/doc/6144895/inspur-as520g-%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "角色",
+        "name": "产品",
+        "value": "浪潮 AS520G 存储系统的指定存储扩展柜（JBOD）是 AS520GJ"
+      },
+      {
+        "section": "附件",
+        "name": "线缆",
+        "value": "AS520GJ 随机配置了与存储系统 AS520G 连接所需要的线缆"
+      },
+      {
+        "section": "连接",
+        "name": "线缆类型",
+        "value": "Mini SAS X4 to Mini SAS X4"
+      },
+      {
+        "section": "连接",
+        "name": "四个及以下",
+        "value": "JBOD 数量≤4 时，使用控制器上标配的磁盘扩展柜接口（SFF-8088 SAS 接口），每控制器标配 1 个 SFF-8088 SAS 接口"
+      },
+      {
+        "section": "连接",
+        "name": "五个及以上",
+        "value": "JBOD 数量≥5 时，每控制器会提供 3 个磁盘扩展柜接口（SFF-8088 SAS 接口），其中一个接口为标配，另外两个为扩配接口"
+      }
+    ],
+    "summary": "AS520G用户手册第4章写明指定扩展柜是AS520GJ，用Mini SAS X4连接。",
+    "basis": "Manualzz转载的《浪潮 AS520G 用户手册》，浪潮集团有限公司，2014年8月。第4章写：浪潮 AS520G 存储系统的指定存储扩展柜（JBOD）是 AS520GJ。AS520GJ随机配置连接线缆，连接使用Mini SAS X4 to Mini SAS X4。四个及以下JBOD用每控制器标配的1个SFF-8088；五个及以上每控制器提供3个SFF-8088，1个标配、2个扩配。AS520G控制器的缓存、主机接口和550块盘没有写入本条。中关村在线三页没有单独的AS520GJ参数页。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "低",
+    "searched_urls": [
+      "https://manualzz.com/doc/6144895/inspur-as520g-%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C",
+      "https://detail.zol.com.cn/raid/inspur/",
+      "https://detail.zol.com.cn/raid/inspur/2.html",
+      "https://detail.zol.com.cn/raid/inspur/3.html",
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 5,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-02277",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS520N",
+    "disposition": "待核",
+    "official_model": "AS520N",
+    "source_kind": "三方",
+    "source_name": "中关村在线",
+    "page_url": "https://detail.zol.com.cn/1149/1148497/param.shtml",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "容量",
+        "name": "最大存储容量",
+        "value": "304TB"
+      },
+      {
+        "section": "缓存",
+        "name": "高速缓存",
+        "value": "最低配置8GB，最大可达到32GB"
+      },
+      {
+        "section": "接口",
+        "name": "接口",
+        "value": "标配2个千兆网口，并支持扩展，最大可提供6个千兆网口"
+      },
+      {
+        "section": "RAID",
+        "name": "RAID支持",
+        "value": "RAID 0，1，5，6等"
+      },
+      {
+        "section": "控制器",
+        "name": "控制器",
+        "value": "单控制器"
+      },
+      {
+        "section": "主机",
+        "name": "主机规格",
+        "value": "3U16盘位"
+      },
+      {
+        "section": "磁盘",
+        "name": "磁盘",
+        "value": "同一阵列同时支持SAS盘和SATA磁盘，且支持不同容量磁盘混插"
+      },
+      {
+        "section": "扩展",
+        "name": "扩展柜",
+        "value": "支持扩展4U60盘位的高密度扩展柜"
+      },
+      {
+        "section": "环境",
+        "name": "工作温度",
+        "value": "10-40℃"
+      }
+    ],
+    "summary": "中关村在线参数页标题为浪潮AS520N，单控、3U16盘位，缓存8GB至32GB，最大存储容量304TB。",
+    "basis": "中关村在线参数页和列表标题都是浪潮AS520N。最大存储容量304TB。高速缓存最低配置8GB，最大可达到32GB。接口标配2个千兆网口，最大可提供6个千兆网口。RAID 0，1，5，6等。其它参数写单控制器、主机规格3U16盘位，支持扩展4U60盘位的高密度扩展柜，同一阵列同时支持SAS盘和SATA磁盘。工作温度10-40℃。同段还有“容量配置：4T，企业级SATA，硬盘3块”的配置举例，未当作型号规格写入。参考报价未写入。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "低",
+    "searched_urls": [
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf",
+      "https://detail.zol.com.cn/raid/index1148497.shtml",
+      "https://detail.zol.com.cn/1149/1148497/param.shtml"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 9,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-02278",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS520N-M1",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "维保站型号清单出现过AS520N-M1，没有规格表。",
+    "basis": "检索AS520N-M1。算力平台硬件维保页的浪潮AS系列名单里有AS520N-M1，只有型号名。中关村在线有浪潮AS520N，没有AS520N-M1参数页。AS520N的3U16和304TB没有写入。2018年全产品手册也没有这个型号。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf",
+      "https://www.inspur.com/eportal/ui?pageId=444643",
+      "https://detail.zol.com.cn/raid/inspur/",
+      "https://detail.zol.com.cn/raid/inspur/2.html",
+      "https://detail.zol.com.cn/raid/inspur/3.html",
+      "http://www.sdwsjg.com/index.php?id=178",
+      "https://detail.zol.com.cn/1149/1148497/param.shtml"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-02279",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS5300",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "能查到的是AS5300G2、AS5300G5和AS5300(24)，没有不带后缀的AS5300。",
+    "basis": "检索AS5300。2018年浪潮全产品手册的参数表型号列是AS5300G2和AS5500G2，不是AS5300。中关村在线列表是浪潮AS5300G2、浪潮AS5300G5。维保名单有AS5300(24)和AS5300G2，没有单独的AS5300。G2与无代际后缀不是同一写法，G2/G5的控制器数、缓存和盘数未写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf",
+      "https://www.inspur.com/eportal/ui?pageId=444643",
+      "https://detail.zol.com.cn/raid/inspur/",
+      "https://detail.zol.com.cn/raid/inspur/2.html",
+      "https://detail.zol.com.cn/raid/inspur/3.html",
+      "https://detail.zol.com.cn/raid/index1225821.shtml",
+      "https://detail.zol.com.cn/raid/index1340446.shtml",
+      "http://www.sdwsjg.com/index.php?id=178"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-02280",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS5300(24)",
+    "disposition": "待核",
+    "official_model": "AS5300(24)",
+    "source_kind": "三方",
+    "source_name": "Manualzz",
+    "page_url": "https://manualzz.com/doc/74138612/inspur-as5300-24--%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "概述",
+        "name": "型号",
+        "value": "浪潮存储系统 AS5300(24)"
+      },
+      {
+        "section": "磁盘",
+        "name": "硬盘",
+        "value": "支持 3Gbps ， 6Gbps SAS 或 Near Lline SAS 和 SATA 硬盘"
+      },
+      {
+        "section": "扩展",
+        "name": "扩展",
+        "value": "硬盘的容量可以通过附加扩展柜（ JBOD ）进行扩展"
+      }
+    ],
+    "summary": "Manualzz转载的用户手册在产品概述里点名浪潮存储系统AS5300(24)，并写支持SAS与SATA硬盘。",
+    "basis": "Manualzz转载的手册封面为浪潮存储系统，正文产品概述写：本手册介绍的浪潮存储系统 AS5300(24) 支持 3Gbps ， 6Gbps SAS 或 Near Lline SAS 和 SATA 硬盘。下一句写硬盘容量可以通过附加扩展柜（JBOD）进行扩展。紧接着的“机箱采用 2.5”在转载里断开，没有补成英寸。后文主机板界面同时列出12、16、24、60等通道，是多行混在一处，没有抄。维保名单里也有AS5300(24)这个名字，但没有规格表。参考报价未涉及。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "低",
+    "searched_urls": [
+      "https://manualzz.com/doc/74138612/inspur-as5300-24--%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB",
+      "http://www.sdwsjg.com/index.php?id=178",
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf",
+      "https://detail.zol.com.cn/raid/inspur/",
+      "https://detail.zol.com.cn/raid/inspur/2.html",
+      "https://detail.zol.com.cn/raid/inspur/3.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 3,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  }
+]
