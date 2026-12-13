@@ -1,0 +1,1658 @@
+[
+  {
+    "standard_id": "STO-01411",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "宏杉/MacroSAN",
+    "series": "MS",
+    "model": "MS5040",
+    "disposition": "完全匹配",
+    "official_model": "MS5040",
+    "source_kind": "三方",
+    "source_name": "北京鑫裕富华科技有限公司",
+    "page_url": "http://www.xyseewin.com/ProductShow.asp?ID=325",
+    "fields": [
+      {
+        "section": "处理器",
+        "name": "主处理器",
+        "value": "Intel多核处理器"
+      },
+      {
+        "section": "控制器",
+        "name": "最大控制器数",
+        "value": "8"
+      },
+      {
+        "section": "缓存",
+        "name": "最大缓存（每双控）",
+        "value": "48-144GB"
+      },
+      {
+        "section": "接口",
+        "name": "IO模块类型",
+        "value": "1/10/40Gb 以太网模块 8/16Gb FC模块 10Gb FCoE模块 24/48Gb SAS模块等"
+      },
+      {
+        "section": "硬盘",
+        "name": "磁盘类型",
+        "value": "SSD、SAS、NL-SAS、SATA"
+      },
+      {
+        "section": "硬盘",
+        "name": "最大磁盘数目（每双控）",
+        "value": "1016"
+      },
+      {
+        "section": "容量",
+        "name": "Storage pool数目（每双控）",
+        "value": "60"
+      },
+      {
+        "section": "容量",
+        "name": "每Pool支持的LUN数目（每双控）",
+        "value": "1024"
+      },
+      {
+        "section": "RAID",
+        "name": "RAID级别及热备特性",
+        "value": "RAID/CRAID(CRAID2.0) 0、1、10、5、6等，支持专用热备、全局热备、空闲磁盘热备"
+      },
+      {
+        "section": "电源",
+        "name": "电源输入",
+        "value": "输入：100V～127V/200V～240V AC；60Hz/50Hz"
+      },
+      {
+        "section": "环境",
+        "name": "温度",
+        "value": "工作温度：0°C-40°C；推荐10°C-35°C 非工作温度：-20°C-60°C"
+      }
+    ],
+    "summary": "代理页规格表把 MS5040 单列，每双控缓存 48-144GB，最大 8 控。",
+    "basis": "鑫裕富华“MS5000系列”表头为 MS5020、MS5040、MS5080。MS5040 这一格是主处理器 Intel多核处理器、最大控制器数 8、最大缓存（每双控）48-144GB。同表 MS5020 为 24-72GB，MS5080 为 96-288GB，未写入。IO模块、磁盘类型、最大磁盘数目 1016、Storage pool 60、每 Pool LUN 1024、RAID/CRAID(CRAID2.0) 和电源是 colspan=3 的共用格。官网停售公告《产品生命周期公告（MS5040 MS5080）》编码 01020002 的描述是“组合产品-MacroSAN MS5000-MS5040-双控”，停止销售日期 2016-3-31，替代产品型号 MS5520，该公告没有缓存数字。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://www.xyseewin.com/ProductShow.asp?ID=325",
+      "https://www.macrosan.com/cn/Technical/Announcement/Life/650.html",
+      "https://www.macrosan.com/cn/Product/ProductType/MS/default.html"
+    ],
+    "pdf_url": "",
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "MS5040",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 11,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 5964,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-01412",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "宏杉/MacroSAN",
+    "series": "MS",
+    "model": "MS5080",
+    "disposition": "完全匹配",
+    "official_model": "MS5080",
+    "source_kind": "三方",
+    "source_name": "北京鑫裕富华科技有限公司",
+    "page_url": "http://www.xyseewin.com/ProductShow.asp?ID=325",
+    "fields": [
+      {
+        "section": "处理器",
+        "name": "主处理器",
+        "value": "Intel多核处理器"
+      },
+      {
+        "section": "控制器",
+        "name": "最大控制器数",
+        "value": "8"
+      },
+      {
+        "section": "缓存",
+        "name": "最大缓存（每双控）",
+        "value": "96-288GB"
+      },
+      {
+        "section": "接口",
+        "name": "IO模块类型",
+        "value": "1/10/40Gb 以太网模块 8/16Gb FC模块 10Gb FCoE模块 24/48Gb SAS模块等"
+      },
+      {
+        "section": "硬盘",
+        "name": "磁盘类型",
+        "value": "SSD、SAS、NL-SAS、SATA"
+      },
+      {
+        "section": "硬盘",
+        "name": "最大磁盘数目（每双控）",
+        "value": "1016"
+      },
+      {
+        "section": "容量",
+        "name": "Storage pool数目（每双控）",
+        "value": "60"
+      },
+      {
+        "section": "容量",
+        "name": "每Pool支持的LUN数目（每双控）",
+        "value": "1024"
+      },
+      {
+        "section": "RAID",
+        "name": "RAID级别及热备特性",
+        "value": "RAID/CRAID(CRAID2.0) 0、1、10、5、6等，支持专用热备、全局热备、空闲磁盘热备"
+      },
+      {
+        "section": "电源",
+        "name": "电源输入",
+        "value": "输入：100V～127V/200V～240V AC；60Hz/50Hz"
+      },
+      {
+        "section": "环境",
+        "name": "温度",
+        "value": "工作温度：0°C-40°C；推荐10°C-35°C 非工作温度：-20°C-60°C"
+      }
+    ],
+    "summary": "同一张 MS5000 表里，MS5080 的每双控缓存是 96-288GB，最大 8 控。",
+    "basis": "鑫裕富华 MS5000 表 MS5080 列：主处理器 Intel多核处理器，最大控制器数 8，最大缓存（每双控）96-288GB。MS5040 列的 48-144GB 和 MS5020 列的 24-72GB 未写入。磁盘数目 1016、IO 模块和 RAID 是三列合并的共用格。官网公告编码 01020003 写“组合产品-MacroSAN MS5000-MS5080-双控”，停止销售日期 2016-3-31，替代产品型号 MS5580，公告没有缓存上限。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://www.xyseewin.com/ProductShow.asp?ID=325",
+      "https://www.macrosan.com/cn/Technical/Announcement/Life/650.html",
+      "https://www.macrosan.com/cn/Product/ProductType/MS/default.html"
+    ],
+    "pdf_url": "",
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "MS5080",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 11,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 5965,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-01413",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "宏杉/MacroSAN",
+    "series": "MS",
+    "model": "MS5500-AF",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "宏杉科技",
+    "page_url": "https://www.macrosan.com/cn/Technical/Announcement/Life/1350.html",
+    "summary": "官网停售清单没有名为 MS5500-AF 的订货行，列出的是 MS5520-AF 和 MS5580-AF。",
+    "basis": "《产品生命周期公告（MS5520 MS5520V MS5520-AF MS5580 MS5580-AF）》表2有 MS5520-AF、MS5580-AF，没有 MS5500-AF。另一份公告《产品生命周期公告（MS5500E MS5500E-AF）》单列 MS5500E-AF。杭州信宜德页面把 MS5500-AF 写成可分为 MS5520-AF、MS5580-AF 和 MS5500E-AF，并给出 24 控和 SSD 容量，该页来源标为未知，未把这些系列句子写入字段。现行官网全闪页是 MS5520G2-AF、MS5580G2-AF，代际不同，未抄。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.macrosan.com/cn/Technical/Announcement/Life/1350.html",
+      "https://www.macrosan.com/cn/Technical/Announcement/Life/668.html",
+      "http://infoxyd.com/proview.asp?ID=203",
+      "https://www.macrosan.com/cn/Product/ProductType/SAN/FullFlash/MS5500G2/MS5500G2-AF/default.html"
+    ],
+    "pdf_url": "",
+    "fields": [],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-01414",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "宏杉/MacroSAN",
+    "series": "MS",
+    "model": "MS5500E",
+    "disposition": "完全匹配",
+    "official_model": "MS5500E",
+    "source_kind": "三方",
+    "source_name": "北京鑫裕富华科技有限公司",
+    "page_url": "http://www.xyseewin.com/ProductShow.asp?ID=324",
+    "fields": [
+      {
+        "section": "处理器",
+        "name": "处理器",
+        "value": "Intel多核处理器"
+      },
+      {
+        "section": "控制器",
+        "name": "最大控制器数",
+        "value": "24"
+      },
+      {
+        "section": "缓存",
+        "name": "最大缓存（每双控）",
+        "value": "768GB（可扩展到1536GB）"
+      },
+      {
+        "section": "缓存",
+        "name": "二级缓存（每双控）",
+        "value": "12.8TB（随控制器扩展）"
+      },
+      {
+        "section": "硬盘",
+        "name": "硬盘类型",
+        "value": "SSD、SAS、NL-SAS、SATA"
+      },
+      {
+        "section": "硬盘",
+        "name": "最大硬盘数（每双控）",
+        "value": "1600"
+      },
+      {
+        "section": "硬盘",
+        "name": "最大全闪存配置硬盘数（每双控）",
+        "value": "1200"
+      },
+      {
+        "section": "性能",
+        "name": "最大IOPS",
+        "value": "29万 (SPC-1测试结果)"
+      },
+      {
+        "section": "RAID",
+        "name": "RAID级别及热备特性",
+        "value": "RAID/CRAID(CRAID3.0) 0、1、10、5、6等，支持专用热备、全局热备、空闲硬盘热备"
+      },
+      {
+        "section": "电源",
+        "name": "电源输入",
+        "value": "输入：100V～127V/200V～240V AC；60Hz/50Hz"
+      },
+      {
+        "section": "环境",
+        "name": "温度",
+        "value": "工作温度：0°C -40°C；推荐10°C -35°C 非工作温度：-20°C -60°C"
+      }
+    ],
+    "summary": "MS5500 规格表里 MS5500E 单独一列：每双控缓存可扩到 1536GB，每双控 1600 块盘。",
+    "basis": "鑫裕富华“MS5500系列规格”表头为 MS5520、MS5580、MS5500E。缓存行 colspan=2 的 768GB 落在前两列，MS5500E 这一格是“768GB（可扩展到1536GB）”。最大硬盘数前两列合并为 1516，MS5500E 为 1600；全闪存配置前两列合并为 1000，MS5500E 为 1200。控制器数 24、二级缓存 12.8TB、处理器、IOPS 29万和电源是三列合并格。官网《产品生命周期公告（MS5500E MS5500E-AF）》编码 01020060 写“MS5500E存储控制器单元（双控制器，不含缓存，含3年基本维保）”，停止销售日期 2018-6-30。公告里的“不含缓存”是该订货行不带缓存，与彩页最大缓存不是同一句话，最大缓存数字取自代理页这一列。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://www.xyseewin.com/ProductShow.asp?ID=324",
+      "https://www.macrosan.com/cn/Technical/Announcement/Life/668.html",
+      "https://www.afzhan.com/chanpin/13125366.html"
+    ],
+    "pdf_url": "",
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "MS5500E",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 11,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 5967,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-01419",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "宏杉/MacroSAN",
+    "series": "MS",
+    "model": "MS5520",
+    "disposition": "完全匹配",
+    "official_model": "MS5520",
+    "source_kind": "官网",
+    "source_name": "宏杉科技",
+    "page_url": "https://www.macrosan.com/cn/Technical/Announcement/Life/1350.html",
+    "fields": [
+      {
+        "section": "订货",
+        "name": "停售产品编码",
+        "value": "01020037"
+      },
+      {
+        "section": "产品",
+        "name": "停售产品描述",
+        "value": "MS5520存储控制器单元（双控制器，含32GB缓存，含3年基本维保）"
+      },
+      {
+        "section": "控制器",
+        "name": "控制器",
+        "value": "双控制器"
+      },
+      {
+        "section": "缓存",
+        "name": "含缓存",
+        "value": "32GB"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止销售日期",
+        "value": "2021-3-31"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止软件版本维护日期",
+        "value": "2026-3-31"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止服务日期",
+        "value": "2026-3-31"
+      },
+      {
+        "section": "产品",
+        "name": "替代产品型号",
+        "value": "MS5520G2"
+      }
+    ],
+    "summary": "官网停售行写明 MS5520 是双控制器存储控制器单元，该订货含 32GB 缓存。",
+    "basis": "公告表2原文：01020037，MS5520存储控制器单元（双控制器，含32GB缓存，含3年基本维保），替代产品型号 MS5520G2。停止销售日期 2021-3-31，停止软件版本维护和停止服务日期都是 2026-3-31。同表 MS5580 行是含128GB缓存，MS5520-AF 行是全闪存，都未写入。鑫裕富华表把 MS5520 与 MS5580 的最大缓存合并成一格 768GB，未当作 MS5520 单独上限写入。现行 MS5520G2 彩页是后一代，未抄。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.macrosan.com/cn/Technical/Announcement/Life/1350.html",
+      "http://www.xyseewin.com/ProductShow.asp?ID=324",
+      "https://www.macrosan.com/cn/Product/ProductType/SAN/Hybrid/MS5500G2/MS5500G2/default.html"
+    ],
+    "pdf_url": "",
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "MS5520",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 8,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 5972,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-01420",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "宏杉/MacroSAN",
+    "series": "MS",
+    "model": "MS5520-AF",
+    "disposition": "完全匹配",
+    "official_model": "MS5520-AF",
+    "source_kind": "官网",
+    "source_name": "宏杉科技",
+    "page_url": "https://www.macrosan.com/cn/Technical/Announcement/Life/1350.html",
+    "fields": [
+      {
+        "section": "订货",
+        "name": "停售产品编码",
+        "value": "01020104"
+      },
+      {
+        "section": "产品",
+        "name": "停售产品描述",
+        "value": "MS5520-AF全闪存存储控制器单元（双控制器，含32GB缓存，含3年基本维保）"
+      },
+      {
+        "section": "控制器",
+        "name": "控制器",
+        "value": "双控制器"
+      },
+      {
+        "section": "缓存",
+        "name": "含缓存",
+        "value": "32GB"
+      },
+      {
+        "section": "介质",
+        "name": "产品形态",
+        "value": "全闪存存储控制器单元"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止销售日期",
+        "value": "2021-3-31"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止服务日期",
+        "value": "2026-3-31"
+      },
+      {
+        "section": "产品",
+        "name": "替代产品型号",
+        "value": "MS5520G2-AF"
+      }
+    ],
+    "summary": "官网把 MS5520-AF 写成全闪存存储控制器单元，双控，该订货含 32GB 缓存。",
+    "basis": "同一公告表2：01020104，MS5520-AF全闪存存储控制器单元（双控制器，含32GB缓存，含3年基本维保），替代 MS5520G2-AF。停止销售日期 2021-3-31，停止服务日期 2026-3-31。混合阵列 MS5520 行和 MS5580-AF 的 128GB 行未写入。MS5520G2-AF 彩页是后一代，主机接口数 54 未抄。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.macrosan.com/cn/Technical/Announcement/Life/1350.html",
+      "https://www.macrosan.com/upload/documents/e9/e9ffcf49-44e3-4e79-8fe3-3e2787245a4f/all-flash-storage_MS5500G2-AF.pdf",
+      "http://infoxyd.com/proview.asp?ID=203"
+    ],
+    "pdf_url": "",
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "MS5520-AF",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 8,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 5973,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-01421",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "宏杉/MacroSAN",
+    "series": "MS",
+    "model": "MS5580AF",
+    "disposition": "写法偏差改名",
+    "official_model": "MS5580-AF",
+    "source_kind": "官网",
+    "source_name": "宏杉科技",
+    "page_url": "https://www.macrosan.com/cn/Technical/Announcement/Life/1350.html",
+    "fields": [
+      {
+        "section": "订货",
+        "name": "停售产品编码",
+        "value": "01020103"
+      },
+      {
+        "section": "产品",
+        "name": "停售产品描述",
+        "value": "MS5580-AF全闪存存储控制器单元（双控制器，含128GB缓存，含3年基本维保）"
+      },
+      {
+        "section": "控制器",
+        "name": "控制器",
+        "value": "双控制器"
+      },
+      {
+        "section": "缓存",
+        "name": "含缓存",
+        "value": "128GB"
+      },
+      {
+        "section": "介质",
+        "name": "产品形态",
+        "value": "全闪存存储控制器单元"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止销售日期",
+        "value": "2021-3-31"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止服务日期",
+        "value": "2026-3-31"
+      },
+      {
+        "section": "产品",
+        "name": "替代产品型号",
+        "value": "MS5580G2-AF"
+      }
+    ],
+    "summary": "库内 MS5580AF 对应公告里的 MS5580-AF，差一个连字符，双控含 128GB 缓存。",
+    "basis": "公告表2：01020103，MS5580-AF全闪存存储控制器单元（双控制器，含128GB缓存，含3年基本维保），替代 MS5580G2-AF。停止销售日期 2021-3-31，停止服务日期 2026-3-31。混合阵列行“MS5580存储控制器单元（双控制器，含128GB缓存，含3年基本维保）”是另一条订货，未写入。MS5520-AF 的 32GB 未写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.macrosan.com/cn/Technical/Announcement/Life/1350.html",
+      "https://www.macrosan.com/cn/Product/ProductType/SAN/FullFlash/MS5500G2/MS5500G2-AF/default.html"
+    ],
+    "pdf_url": "",
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "MS5580-AF",
+    "alias_written": "MS5580AF",
+    "pdf_filename": "",
+    "field_count": 8,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 5974,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-01428",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "宏杉/MacroSAN",
+    "series": "MS",
+    "model": "MS7000-AFT",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "宏杉科技",
+    "page_url": "https://www.macrosan.com/cn/Technical/Announcement/Life/652.html",
+    "summary": "官网停售的是 MS7010-AFT 和 MS7040-AFT，没有名为 MS7000-AFT 的订货行。",
+    "basis": "《产品生命周期公告（MS7010 MS7010-AF MS7010-AFT MS7010-V4）》有 MS7010-AFT，《产品生命周期公告（MS7040 MS7040-AF MS7040-AFT MS7040-V4）》有 MS7040-AFT。MS7000G2-AFT 彩页写“是 MS7000-AFT 的升级产品”，规格表产品型号只有 MS7040G2-AFT。MS7000-AFT 在这里是系列叫法，3TB 缓存和 72 个主机接口属于 MS7040G2-AFT，未写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.macrosan.com/cn/Technical/Announcement/Life/652.html",
+      "https://www.macrosan.com/cn/Technical/Announcement/Life/674.html",
+      "https://www.macrosan.com/upload/documents/09/09199ed4-9a5e-41f9-9c4b-77c729b7d52d/%E5%AE%8F%E6%9D%89MS7000G2-AFT%E4%BA%A7%E5%93%81%E5%BD%A9%E9%A1%B5.pdf"
+    ],
+    "pdf_url": "",
+    "fields": [],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-01432",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "宏杉/MacroSAN",
+    "series": "MS",
+    "model": "MS7000-V4",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "宏杉科技",
+    "page_url": "https://www.macrosan.com/cn/Technical/Announcement/Life/652.html",
+    "summary": "官网停售行是 MS7010-V4、MS7020-V4、MS7040-V4，没有 MS7000-V4 这一订货名。",
+    "basis": "公告 652 的 01020082 是 MS7010-V4存储引擎，公告 673 的 01020080 是 MS7020-V4存储引擎，公告 674 的 01020081 是 MS7040-V4存储引擎。安装手册《52050041_MacroSAN MS7000G2-V4系列存储设备 安装手册》写的是 MS7000G2-V4 系列，规格表项目是 MS7040G2-V4。G2 与库内型号的代际不同，5U 主控柜和 1600W 电源未写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.macrosan.com/cn/Technical/Announcement/Life/652.html",
+      "https://www.macrosan.com/cn/Technical/Announcement/Life/673.html",
+      "https://www.macrosan.com/cn/Technical/Announcement/Life/674.html",
+      "https://www.macrosan.com/upload/documents/4e/4e6ef5b0-af40-492b-b603-aa37391d239d/52050041_MacroSAN%20MS7000G2-V4%E7%B3%BB%E5%88%97%E5%AD%98%E5%82%A8%E8%AE%BE%E5%A4%87%20%E5%AE%89%E8%A3%85%E6%89%8B%E5%86%8C(CH,%20V1.04).pdf"
+    ],
+    "pdf_url": "",
+    "fields": [],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-01433",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "宏杉/MacroSAN",
+    "series": "MS",
+    "model": "MS7010",
+    "disposition": "完全匹配",
+    "official_model": "MS7010",
+    "source_kind": "三方",
+    "source_name": "北京鑫裕富华科技有限公司",
+    "page_url": "http://www.xyseewin.com/ProductShow.asp?ID=323",
+    "fields": [
+      {
+        "section": "控制器",
+        "name": "最大控制器数量",
+        "value": "48控"
+      },
+      {
+        "section": "缓存",
+        "name": "最大缓存",
+        "value": "36TB"
+      },
+      {
+        "section": "缓存",
+        "name": "最大二级缓存",
+        "value": "300TB"
+      },
+      {
+        "section": "硬盘",
+        "name": "最大硬盘数",
+        "value": "24,000"
+      },
+      {
+        "section": "硬盘",
+        "name": "最大全闪存配置硬盘数",
+        "value": "10,000"
+      },
+      {
+        "section": "硬盘",
+        "name": "硬盘类型",
+        "value": "SSD、SAS、NL-SAS、SATA等"
+      },
+      {
+        "section": "接口",
+        "name": "IO模块类型",
+        "value": "1/10/40Gb/s iSCSI模块、8/16Gb/s FC模块、10Gb/s FCoE模块、24/48Gb/s SAS模块等"
+      },
+      {
+        "section": "RAID",
+        "name": "RAID级别及热备特性",
+        "value": "RAID/CRAID（CRAID3.0）0、1、10、5、6等 支持专用热备、全局热备、空闲硬盘热备"
+      },
+      {
+        "section": "性能",
+        "name": "最大IOPS",
+        "value": "400万（SPC-1测试模型）"
+      },
+      {
+        "section": "容量",
+        "name": "最大LUN数（每双控）",
+        "value": "65536"
+      },
+      {
+        "section": "电源",
+        "name": "电源输入",
+        "value": "输入：100V～120V/200V～240VAC；60Hz/50Hz"
+      },
+      {
+        "section": "环境",
+        "name": "温度",
+        "value": "工作温度：0°C-40°C，推荐10°C-35°C 非工作温度：-20°C-60°C"
+      }
+    ],
+    "summary": "MS7000 表中 MS7010 自己的硬盘上限是 24,000 块，全闪配置 10,000 块。",
+    "basis": "鑫裕富华 MacroSAN MS7000 表头为 MS7010、MS7020、MS7040。最大硬盘数三格分别是 24,000、36,000、48,000，最大全闪存配置硬盘数分别是 10,000、15,000、20,000，本条只取 MS7010 格。最大控制器数量 48控、最大缓存 36TB、最大二级缓存 300TB、IOPS 400万是 colspan=3。官网公告编码 01020059 写“MS7010存储控制器单元（双控制器，不含缓存，含3年基本维保）”，停止销售日期 2019-12-31，替代 MS5580G2。公告的“不含缓存”指该订货行不带缓存，36TB 是代理表的合并最大缓存格。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://www.xyseewin.com/ProductShow.asp?ID=323",
+      "https://www.macrosan.com/cn/Technical/Announcement/Life/652.html",
+      "https://www.macrosan.com/cn/Product/ProductType/MS/default.html"
+    ],
+    "pdf_url": "",
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "MS7010",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 5986,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-01435",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "宏杉/MacroSAN",
+    "series": "MS",
+    "model": "MS7010AFT",
+    "disposition": "写法偏差改名",
+    "official_model": "MS7010-AFT",
+    "source_kind": "官网",
+    "source_name": "宏杉科技",
+    "page_url": "https://www.macrosan.com/cn/Technical/Announcement/Life/652.html",
+    "fields": [
+      {
+        "section": "订货",
+        "name": "停售产品编码",
+        "value": "01020089"
+      },
+      {
+        "section": "产品",
+        "name": "停售产品描述",
+        "value": "MS7010-AFT全闪存存储控制器单（双控制器，不含缓存，含3年基本维保）"
+      },
+      {
+        "section": "控制器",
+        "name": "控制器",
+        "value": "双控制器"
+      },
+      {
+        "section": "缓存",
+        "name": "缓存配置",
+        "value": "不含缓存"
+      },
+      {
+        "section": "介质",
+        "name": "产品形态",
+        "value": "全闪存"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止销售日期",
+        "value": "2019-12-31"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止服务日期",
+        "value": "2024-12-31"
+      },
+      {
+        "section": "产品",
+        "name": "替代产品型号",
+        "value": "MS5580G2-AFT"
+      }
+    ],
+    "summary": "库内 MS7010AFT 对应公告里的 MS7010-AFT，差一个连字符，订货为双控且不含缓存。",
+    "basis": "公告表2原文保留“存储控制器单”：01020089，MS7010-AFT全闪存存储控制器单（双控制器，不含缓存，含3年基本维保），替代 MS5580G2-AFT。停止销售日期 2019-12-31，停止服务日期 2024-12-31。同表 MS7010、MS7010-AF、MS7010-V4 未写入。MS7040G2-AFT 彩页的 3TB 和 150 块 SSD 是后一代型号，未抄。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.macrosan.com/cn/Technical/Announcement/Life/652.html",
+      "https://www.macrosan.com/cn/Product/ProductType/SAN/FullFlash/MS7000G2/MS7000G2-AFT/default.html"
+    ],
+    "pdf_url": "",
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "MS7010-AFT",
+    "alias_written": "MS7010AFT",
+    "pdf_filename": "",
+    "field_count": 8,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 5988,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-01436",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "宏杉/MacroSAN",
+    "series": "MS",
+    "model": "MS7010V4",
+    "disposition": "写法偏差改名",
+    "official_model": "MS7010-V4",
+    "source_kind": "官网",
+    "source_name": "宏杉科技",
+    "page_url": "https://www.macrosan.com/cn/Technical/Announcement/Life/652.html",
+    "fields": [
+      {
+        "section": "订货",
+        "name": "停售产品编码",
+        "value": "01020082"
+      },
+      {
+        "section": "产品",
+        "name": "停售产品描述",
+        "value": "MS7010-V4存储引擎（双控制器，不含缓存，含3年基本维保）"
+      },
+      {
+        "section": "产品",
+        "name": "产品形态",
+        "value": "存储引擎"
+      },
+      {
+        "section": "控制器",
+        "name": "控制器",
+        "value": "双控制器"
+      },
+      {
+        "section": "缓存",
+        "name": "缓存配置",
+        "value": "不含缓存"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止销售日期",
+        "value": "2019-12-31"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止服务日期",
+        "value": "2024-12-31"
+      },
+      {
+        "section": "产品",
+        "name": "替代产品型号",
+        "value": "MS5580G2-V4"
+      }
+    ],
+    "summary": "库内 MS7010V4 对应公告里的 MS7010-V4 存储引擎，双控且该订货不含缓存。",
+    "basis": "公告表2：01020082，MS7010-V4存储引擎（双控制器，不含缓存，含3年基本维保），替代 MS5580G2-V4。停止销售日期 2019-12-31，停止服务日期 2024-12-31。MS7020-V4、MS7040-V4 以及安装手册里的 MS7040G2-V4 未写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.macrosan.com/cn/Technical/Announcement/Life/652.html",
+      "https://www.macrosan.com/cn/Technical/Announcement/Life/673.html",
+      "https://www.macrosan.com/upload/documents/4e/4e6ef5b0-af40-492b-b603-aa37391d239d/52050041_MacroSAN%20MS7000G2-V4%E7%B3%BB%E5%88%97%E5%AD%98%E5%82%A8%E8%AE%BE%E5%A4%87%20%E5%AE%89%E8%A3%85%E6%89%8B%E5%86%8C(CH,%20V1.04).pdf"
+    ],
+    "pdf_url": "",
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "MS7010-V4",
+    "alias_written": "MS7010V4",
+    "pdf_filename": "",
+    "field_count": 8,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 5989,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-01437",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "宏杉/MacroSAN",
+    "series": "MS",
+    "model": "MS7020",
+    "disposition": "完全匹配",
+    "official_model": "MS7020",
+    "source_kind": "三方",
+    "source_name": "北京鑫裕富华科技有限公司",
+    "page_url": "http://www.xyseewin.com/ProductShow.asp?ID=323",
+    "fields": [
+      {
+        "section": "控制器",
+        "name": "最大控制器数量",
+        "value": "48控"
+      },
+      {
+        "section": "缓存",
+        "name": "最大缓存",
+        "value": "36TB"
+      },
+      {
+        "section": "缓存",
+        "name": "最大二级缓存",
+        "value": "300TB"
+      },
+      {
+        "section": "硬盘",
+        "name": "最大硬盘数",
+        "value": "36,000"
+      },
+      {
+        "section": "硬盘",
+        "name": "最大全闪存配置硬盘数",
+        "value": "15,000"
+      },
+      {
+        "section": "硬盘",
+        "name": "硬盘类型",
+        "value": "SSD、SAS、NL-SAS、SATA等"
+      },
+      {
+        "section": "接口",
+        "name": "最大主机接口数",
+        "value": "1728"
+      },
+      {
+        "section": "RAID",
+        "name": "RAID级别及热备特性",
+        "value": "RAID/CRAID（CRAID3.0）0、1、10、5、6等 支持专用热备、全局热备、空闲硬盘热备"
+      },
+      {
+        "section": "性能",
+        "name": "最大IOPS",
+        "value": "400万（SPC-1测试模型）"
+      },
+      {
+        "section": "容量",
+        "name": "最大LUN数（每双控）",
+        "value": "65536"
+      },
+      {
+        "section": "电源",
+        "name": "电源输入",
+        "value": "输入：100V～120V/200V～240VAC；60Hz/50Hz"
+      },
+      {
+        "section": "环境",
+        "name": "温度",
+        "value": "工作温度：0°C-40°C，推荐10°C-35°C 非工作温度：-20°C-60°C"
+      }
+    ],
+    "summary": "MS7000 表中 MS7020 自己的硬盘上限是 36,000 块，全闪配置 15,000 块。",
+    "basis": "同一张表，最大硬盘数 MS7020 格为 36,000，最大全闪存配置硬盘数 MS7020 格为 15,000。MS7010 的 24,000/10,000 和 MS7040 的 48,000/20,000 未写入。最大主机接口数 1728、最大缓存 36TB、48控和 400万 IOPS 是三列合并格。官网公告编码 01020041 写“MS7020存储控制器单元（双控制器，不含缓存，含3年基本维保）”，停止销售日期 2019-12-31，替代 MS7020G2。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://www.xyseewin.com/ProductShow.asp?ID=323",
+      "https://www.macrosan.com/cn/Technical/Announcement/Life/673.html",
+      "https://www.macrosan.com/upload/documents/6a/6a6a368f-3b64-459c-9225-35b2acfc2df4/hybrid-flash-storage_MS7000G2.pdf"
+    ],
+    "pdf_url": "",
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "MS7020",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 5990,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-01442",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "宏杉/MacroSAN",
+    "series": "MS",
+    "model": "MS7020V",
+    "disposition": "完全匹配",
+    "official_model": "MS7020V",
+    "source_kind": "官网",
+    "source_name": "宏杉科技",
+    "page_url": "https://www.macrosan.com/cn/Technical/Announcement/Life/673.html",
+    "fields": [
+      {
+        "section": "订货",
+        "name": "停售产品编码",
+        "value": "01020066"
+      },
+      {
+        "section": "产品",
+        "name": "停售产品描述",
+        "value": "MS7020V存储虚拟化引擎（双控制器，不含缓存，含3年基本维保）"
+      },
+      {
+        "section": "产品",
+        "name": "产品形态",
+        "value": "存储虚拟化引擎"
+      },
+      {
+        "section": "控制器",
+        "name": "控制器",
+        "value": "双控制器"
+      },
+      {
+        "section": "缓存",
+        "name": "缓存配置",
+        "value": "不含缓存"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止销售日期",
+        "value": "2019-12-31"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止服务日期",
+        "value": "2024-12-31"
+      },
+      {
+        "section": "产品",
+        "name": "替代产品型号",
+        "value": "无"
+      }
+    ],
+    "summary": "官网停售行的型号就是 MS7020V，形态是存储虚拟化引擎，双控且该订货不含缓存。",
+    "basis": "《产品生命周期公告（MS7020 MS7020-AF MS7020-V4 MS7020V）》表2：01020066，MS7020V存储虚拟化引擎（双控制器，不含缓存，含3年基本维保），替代产品型号为无。停止销售日期 2019-12-31，停止服务日期 2024-12-31。同表 MS7020、MS7020-AF、MS7020-V4 未写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.macrosan.com/cn/Technical/Announcement/Life/673.html",
+      "https://www.antute.com.cn/index.php?id=177"
+    ],
+    "pdf_url": "",
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "MS7020V",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 8,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 5995,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-01448",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "宏杉/MacroSAN",
+    "series": "MS",
+    "model": "MS7370G2-Mach",
+    "disposition": "待核",
+    "official_model": "MS7370G2-Mach",
+    "source_kind": "官网",
+    "source_name": "宏杉科技",
+    "page_url": "https://www.macrosan.com/cn/Product/ProductType/SAN/FullFlash/Mach/MS7000G2-Mach/default.html",
+    "pdf_url": "https://www.macrosan.com/upload/documents/da/da00f6b3-f31e-44e8-96b2-80f37fd9ea25/52050045_MacroSAN MS7000G2-Mach系列存储设备 安装手册(CH, V1.02).pdf",
+    "fields": [
+      {
+        "section": "控制器",
+        "name": "控制器扩展",
+        "value": "支持2-48个控制器横向扩展"
+      },
+      {
+        "section": "缓存",
+        "name": "缓存（每双控）",
+        "value": "3TB"
+      },
+      {
+        "section": "控制器",
+        "name": "SP数目",
+        "value": "2个"
+      },
+      {
+        "section": "硬盘",
+        "name": "磁盘模块插槽数目",
+        "value": "50个"
+      },
+      {
+        "section": "硬盘",
+        "name": "磁盘模块类型",
+        "value": "2.5英寸 NVMe SSD"
+      },
+      {
+        "section": "接口",
+        "name": "板载前端接口数目/SP",
+        "value": "1 个 GE 接口（管理网口）；2 个 10GE 接口"
+      },
+      {
+        "section": "接口",
+        "name": "前端IO插卡插槽数目/SP",
+        "value": "2 个，可选配 IO 插卡"
+      },
+      {
+        "section": "结构",
+        "name": "尺寸（高 x 宽 x 长）",
+        "value": "219.5mm(5U)x446mmx768mm"
+      },
+      {
+        "section": "电源",
+        "name": "满配平均功耗",
+        "value": "1800W"
+      },
+      {
+        "section": "电源",
+        "name": "满配峰值功耗",
+        "value": "1800W"
+      },
+      {
+        "section": "电源",
+        "name": "电源模块规格",
+        "value": "AC 输入：200V-240V，50/60Hz；DC 输入：240V；功率：2000W"
+      },
+      {
+        "section": "接口",
+        "name": "前端端口类型",
+        "value": "8/16/32Gb/s FC、1/10/25/40/100Gb/s iSCSI、16/32Gb NVMe over FC、25/100Gb NVMe over RoCE"
+      }
+    ],
+    "summary": "安装手册表3-1 的 MS7370G2-Mach 列是 50 个 NVMe 槽、满配功耗 1800W；折页把该型号和 MS7770G2-Mach 的缓存写成 3TB。",
+    "basis": "《52050045_MacroSAN MS7000G2-Mach系列存储设备 安装手册(CH, V1.02)》表3-1 分列 MS7370G2-Mach 与 MS7770G2-Mach。MS7370G2-Mach 列：SP数目 2个，磁盘模块插槽数目 50个，磁盘模块类型 2.5英寸 NVMe SSD，板载前端接口 1 个 GE 管理网口和 2 个 10GE，前端 IO 插卡插槽 2 个，尺寸 219.5mm(5U)x446mmx768mm，电源模块 AC 200V-240V、DC 240V、功率 2000W，满配平均功耗 1800W，满配峰值功耗 1800W。MS7770G2-Mach 列的满配功耗是 2000W，未写入。2021版 Mach 折页规格表三列是 MS7770G2-Mach、MS7370G2-Mach、MS5500G2-Mach；“支持2-48个控制器横向扩展”和“3TB”盖住前两列，1.5TB 与 25 块盘在 MS5500G2-Mach 列，未写入。前端端口类型一行横跨三列。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.macrosan.com/upload/documents/da/da00f6b3-f31e-44e8-96b2-80f37fd9ea25/52050045_MacroSAN MS7000G2-Mach系列存储设备 安装手册(CH, V1.02).pdf",
+      "https://www.macrosan.com/upload/documents/82/8235cc03-39d3-4b56-964e-10a05e524be0/宏杉Mach产品彩页.pdf",
+      "https://www.macrosan.com/cn/Product/ProductType/SAN/FullFlash/Mach/MS7000G2-Mach/default.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "pdf_error": "Command '['curl', '-fsSL', '-A', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36', '-L', '--retry', '2', '--max-time', '90', '-o', '/Users/yangkun/orca/workspaces/AI报价系统/bowhead/data/device_specs/pdfs/存储-宏杉/52050045_MacroSAN_MS70",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-01449",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "宏杉/MacroSAN",
+    "series": "MS",
+    "model": "MS7770G2-Mach",
+    "disposition": "待核",
+    "official_model": "MS7770G2-Mach",
+    "source_kind": "官网",
+    "source_name": "宏杉科技",
+    "page_url": "https://www.macrosan.com/cn/Product/ProductType/SAN/FullFlash/Mach/MS7000G2-Mach/default.html",
+    "pdf_url": "https://www.macrosan.com/upload/documents/da/da00f6b3-f31e-44e8-96b2-80f37fd9ea25/52050045_MacroSAN MS7000G2-Mach系列存储设备 安装手册(CH, V1.02).pdf",
+    "fields": [
+      {
+        "section": "控制器",
+        "name": "控制器扩展",
+        "value": "支持2-48个控制器横向扩展"
+      },
+      {
+        "section": "缓存",
+        "name": "缓存（每双控）",
+        "value": "3TB"
+      },
+      {
+        "section": "控制器",
+        "name": "SP数目",
+        "value": "2个"
+      },
+      {
+        "section": "硬盘",
+        "name": "磁盘模块插槽数目",
+        "value": "50个"
+      },
+      {
+        "section": "硬盘",
+        "name": "磁盘模块类型",
+        "value": "2.5英寸 NVMe SSD"
+      },
+      {
+        "section": "接口",
+        "name": "板载前端接口数目/SP",
+        "value": "1 个 GE 接口（管理网口）；2 个 10GE 接口"
+      },
+      {
+        "section": "接口",
+        "name": "前端IO插卡插槽数目/SP",
+        "value": "2 个，可选配 IO 插卡"
+      },
+      {
+        "section": "结构",
+        "name": "尺寸（高 x 宽 x 长）",
+        "value": "219.5mm(5U)x446mmx768mm"
+      },
+      {
+        "section": "电源",
+        "name": "满配平均功耗",
+        "value": "2000W"
+      },
+      {
+        "section": "电源",
+        "name": "满配峰值功耗",
+        "value": "2000W"
+      },
+      {
+        "section": "电源",
+        "name": "电源模块规格",
+        "value": "AC 输入：200V-240V，50/60Hz；DC 输入：240V；功率：2000W"
+      },
+      {
+        "section": "接口",
+        "name": "前端端口类型",
+        "value": "8/16/32Gb/s FC、1/10/25/40/100Gb/s iSCSI、16/32Gb NVMe over FC、25/100Gb NVMe over RoCE"
+      }
+    ],
+    "summary": "安装手册表3-1 的 MS7770G2-Mach 列满配功耗是 2000W，槽位数仍是 50 个 NVMe。",
+    "basis": "同一本安装手册表3-1，MS7770G2-Mach 列的满配平均功耗和满配峰值功耗都是 2000W，SP 2个，磁盘模块插槽 50个，2.5英寸 NVMe SSD，尺寸 219.5mm(5U)x446mmx768mm，板载 1 个 GE 和 2 个 10GE，IO 插槽 2 个，电源 2000W。MS7370G2-Mach 列的 1800W 未写入。折页里 3TB 和“支持2-48个控制器横向扩展”与 MS7370G2-Mach 同格，MS5500G2-Mach 的 1.5TB、25 块盘和 2-32 控未写入。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.macrosan.com/upload/documents/da/da00f6b3-f31e-44e8-96b2-80f37fd9ea25/52050045_MacroSAN MS7000G2-Mach系列存储设备 安装手册(CH, V1.02).pdf",
+      "https://www.macrosan.com/upload/documents/82/8235cc03-39d3-4b56-964e-10a05e524be0/宏杉Mach产品彩页.pdf",
+      "https://www.macrosan.com/cn/Product/ProductType/SAN/FullFlash/Mach/MS7000G2-Mach/default.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "pdf_error": "Command '['curl', '-fsSL', '-A', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36', '-L', '--retry', '2', '--max-time', '90', '-o', '/Users/yangkun/orca/workspaces/AI报价系统/bowhead/data/device_specs/pdfs/存储-宏杉/52050045_MacroSAN_MS70",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-01451",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "宏杉/MacroSAN",
+    "series": "MS",
+    "model": "MSBK3012",
+    "disposition": "完全匹配",
+    "official_model": "MSBK3012",
+    "source_kind": "官网",
+    "source_name": "宏杉科技",
+    "page_url": "https://www.macrosan.com/cn/Technical/Announcement/Life/1728.html",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "停售产品",
+        "value": "MSBK3012"
+      },
+      {
+        "section": "产品",
+        "name": "替代产品",
+        "value": "MSBK3012G2"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止销售日期",
+        "value": "2022-9-20"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止软件版本维护日期",
+        "value": "2027-9-20"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止服务合同续签日期",
+        "value": "2026-9-20"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止服务日期",
+        "value": "2027-9-20"
+      }
+    ],
+    "summary": "官网单独停售 MSBK3012，替代型号写成 MSBK3012G2，公告没有盘位和缓存。",
+    "basis": "《产品生命周期公告（MSBK3012）》表2停售产品 MSBK3012，替代产品 MSBK3012G2。停止销售日期 2022-9-20，停止软件版本维护日期 2027-9-20，停止服务合同续签日期 2026-9-20，停止服务日期 2027-9-20。备份彩页的规格表型号是 MSBK3012G2（2U、12盘位、缓存≥32GB）和 MSBK3012-HG，代际或后缀不同，未写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.macrosan.com/cn/Technical/Announcement/Life/1728.html",
+      "https://www.macrosan.com/upload/documents/a3/a372a3e1-1f3c-4af9-8bc0-17d7824bec66/%E5%A4%87%E4%BB%BD%E4%BA%A7%E5%93%81%E5%BD%A9%E9%A1%B5.pdf"
+    ],
+    "pdf_url": "",
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "MSBK3012",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 6,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 6004,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-01454",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "宏杉/MacroSAN",
+    "series": "NS",
+    "model": "NS2300",
+    "disposition": "完全匹配",
+    "official_model": "NS2300",
+    "source_kind": "官网",
+    "source_name": "宏杉科技",
+    "page_url": "https://www.macrosan.com/cn/Technical/Announcement/Life/1710.html",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "停售产品",
+        "value": "NS2300"
+      },
+      {
+        "section": "产品",
+        "name": "替代产品",
+        "value": "NS2320/NS2340"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止销售日期",
+        "value": "2022-11-10"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止软件版本维护日期",
+        "value": "2027-11-10"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止服务合同续签日期",
+        "value": "2026-11-10"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止服务日期",
+        "value": "2027-11-10"
+      }
+    ],
+    "summary": "官网停售公告的产品名就是 NS2300，替代为 NS2320/NS2340，没有容量表。",
+    "basis": "《产品生命周期公告（NS2300）》表2停售产品 NS2300，替代产品 NS2320/NS2340。停止销售日期 2022-11-10，停止软件版本维护和停止服务日期 2027-11-10，停止服务合同续签日期 2026-11-10。另一份公告的停售描述是 NS2300-R620/G40，未并入本型号。现行 NS 产品页列出的是 NS7400、NS3400、NS2000、NS1000，没有 NS2300 规格表。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.macrosan.com/cn/Technical/Announcement/Life/1710.html",
+      "https://www.macrosan.com/cn/Technical/Announcement/Life/1716.html",
+      "https://www.macrosan.com/cn/Product/ProductType/NAS/default.html"
+    ],
+    "pdf_url": "",
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "NS2300",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 6,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 6007,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-01374",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "宏碁/Acer",
+    "series": "Storage",
+    "model": "S140",
+    "disposition": "待核",
+    "official_model": "Altos S140",
+    "source_kind": "三方",
+    "source_name": "Digi",
+    "page_url": "https://digi.co.id/acer-altos-s140.html",
+    "fields": [
+      {
+        "section": "硬盘",
+        "name": "Hard disk / solid state drives",
+        "value": "Up to 12 x 3.5” or 2.5” SAS/SATA enterprise-level drives, or up to 24 x 2.5” SAS/SATA enterprise-level drives"
+      },
+      {
+        "section": "接口",
+        "name": "External SAS ports",
+        "value": "Up to 6 x 6 Gb/s SAS ports"
+      },
+      {
+        "section": "RAID",
+        "name": "Supported RAID controllers",
+        "value": "LSI MegaRAID 9260-16i8e; LSI MegaRAID 9280-16i8e; LSI MegaRAID 9286/CV-8e; LSI MegaRAID 9286-8e; LSI Synchro CS 9286-8e"
+      },
+      {
+        "section": "电源",
+        "name": "Power supply",
+        "value": "Up to 2 x 460 W 80 PLUS platinum-level efficiency, easy-swap power supply units (hot-swappable)"
+      },
+      {
+        "section": "结构",
+        "name": "Form factor",
+        "value": "2U rack optimized"
+      },
+      {
+        "section": "结构",
+        "name": "Dimensions",
+        "value": "88 (H) x 438 (W) x 708 mm (D) (3.5 x 17.2 x 27.9 inches)"
+      },
+      {
+        "section": "结构",
+        "name": "Weight",
+        "value": "31.5 kg (69.5 lbs.) maximum (all component slots and sockets fully populated)"
+      }
+    ],
+    "summary": "印尼经销页面有一段 Altos S140 规格，同页另一张表又写成 8GB 内存和 1TB 硬盘。",
+    "basis": "digi.co.id 商品名是 Acer Altos S140，规格段写 Up to 12 x 3.5” or 2.5” SAS/SATA，或 up to 24 x 2.5”，External SAS ports Up to 6 x 6 Gb/s，RAID 控制器列出 LSI MegaRAID 9260-16i8e、9280-16i8e、9286/CV-8e、9286-8e 和 LSI Synchro CS 9286-8e，电源 Up to 2 x 460 W，2U，尺寸 88 x 438 x 708 mm，重量 31.5 kg maximum。同页 Info Lainnya 表写 Intel Xeon、RAM 8GB、Storage 1TB、OS DOS，与上面一段冲突，未写入。acer.com 与 2024 年 Altos 画册没有 S140。库内型号是 S140，页面产品名是 Altos S140。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://digi.co.id/acer-altos-s140.html",
+      "https://www.acerid.com/content/uploads/2024/09/Altos%20Brochure%20Q3%202024.pdf",
+      "https://store.acer.com/en-my/altos-servers"
+    ],
+    "pdf_url": "",
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 7,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00233",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "宝德/PowerLeader",
+    "series": "GS",
+    "model": "GS-5016S",
+    "disposition": "待核",
+    "official_model": "GS-5016S",
+    "source_kind": "三方",
+    "source_name": "中关村在线",
+    "page_url": "https://server.zol.com.cn/137/1372405.html",
+    "fields": [
+      {
+        "section": "接口",
+        "name": "主机通道",
+        "value": "最新的3GbSAS主机通道"
+      },
+      {
+        "section": "硬盘",
+        "name": "磁盘",
+        "value": "支持16个大容量SAS/SATAII硬盘"
+      },
+      {
+        "section": "容量",
+        "name": "单柜容量",
+        "value": "用1TBSATA硬盘单柜容量达16TB"
+      },
+      {
+        "section": "RAID",
+        "name": "RAID级别",
+        "value": "0,1,1E,5,6,10,50,60"
+      },
+      {
+        "section": "缓存",
+        "name": "高速缓存",
+        "value": "控制器的高速缓存带有ECC功能，可扩充至4GB"
+      },
+      {
+        "section": "控制器",
+        "name": "控制器",
+        "value": "支持双控制器"
+      },
+      {
+        "section": "电源",
+        "name": "电源与冷却",
+        "value": "双路大功率电源和冗余涡轮冷却系统"
+      },
+      {
+        "section": "维护",
+        "name": "热插拔",
+        "value": "所有部件支持热插拔"
+      },
+      {
+        "section": "硬盘",
+        "name": "介质",
+        "value": "兼容SATA硬盘"
+      }
+    ],
+    "summary": "中关村在线方案文把 GS-5016S 写成 16 盘 SAS/SATA II、3Gb SAS，缓存可扩到 4GB。",
+    "basis": "《宝德PS8000集群计算方案应用解析》存储系统优势一节点名宝德GS-5016S：3GbSAS主机通道，兼容SATA硬盘，支持16个大容量SAS/SATAII硬盘，用1TBSATA硬盘单柜容量达16TB，RAID 0,1,1E,5,6,10,50,60，高速缓存带有ECC功能、可扩充至4GB，支持双控制器、双路大功率电源和冗余涡轮冷却系统，所有部件支持热插拔。天极产品库同一型号写标配512MB、最大支持2GB、平均传输速率300，与 4GB 不一致，天极数字和报价未写入。宝德官网当前存储页没有 GS-5016S。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "低",
+    "searched_urls": [
+      "https://server.zol.com.cn/137/1372405.html",
+      "https://product.yesky.com/discarray/powerleader/",
+      "https://www.powerleader.com.cn/product_102/263066.html"
+    ],
+    "pdf_url": "",
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 9,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-00237",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "宝德/PowerLeader",
+    "series": "GS",
+    "model": "GS-6300X",
+    "disposition": "待核",
+    "official_model": "GS6300X",
+    "source_kind": "官网",
+    "source_name": "江苏北联宝德计算机系统有限公司",
+    "page_url": "http://www.beilianpowerleader.com/pdetail/203.html",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "产品形态",
+        "value": "NAS/SAN融合存储"
+      },
+      {
+        "section": "控制器",
+        "name": "控制器与主机接口",
+        "value": "双控制器，最大支持16个8/16 FC 或 16个10G iSCSI主机接口 以及默认4个10G SFP万兆和4个千兆"
+      },
+      {
+        "section": "缓存",
+        "name": "缓存",
+        "value": "缓存最大可支持到256G DDR4 缓存"
+      },
+      {
+        "section": "硬盘",
+        "name": "扩展",
+        "value": "通过连接扩展柜可装载多达750块硬盘"
+      },
+      {
+        "section": "控制器",
+        "name": "集群",
+        "value": "支持最多8控制器并行扩展"
+      },
+      {
+        "section": "电源",
+        "name": "缓存保护",
+        "value": "超级电容技术，当外部电源断电时，将缓存数据写入到闪存中，确保数据安全"
+      },
+      {
+        "section": "性能",
+        "name": "NAS带宽",
+        "value": "在NAS大文件模式下满足客户3.5GB读 或 2GB写 带宽要求"
+      },
+      {
+        "section": "性能",
+        "name": "SAN性能",
+        "value": "在SAN大文件模式下，支持11GB读，4GB写，Cache IOPS支持100万IOPS"
+      }
+    ],
+    "summary": "北联宝德产品页的型号是 GS6300X，与库内 GS-6300X 差一个连字符，写明双控、256GB DDR4 和 750 块盘。",
+    "basis": "页面标题为北联宝德GS6300X，正文写 NAS/SAN 融合，双控制器及 16 个 8/16 FC 或 16 个 10G iSCSI，默认 4 个 10G SFP 和 4 个千兆，缓存最大 256G DDR4，扩展柜最多 750 块硬盘，最多 8 控制器，超级电容掉电保护，NAS 大文件 3.5GB 读或 2GB 写，SAN 大文件 11GB 读、4GB 写、Cache IOPS 100万。东方华展的 GS6300X v2 表（GS6316X v2 / GS6324X v2、DDR4 16GB）是另一版本，未写入。宝德官网未检索到 GS-6300X 产品页。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "中",
+    "searched_urls": [
+      "http://www.beilianpowerleader.com/pdetail/203.html",
+      "https://dfhz.net/list_148/662.html",
+      "https://www.powerleader.com.cn/"
+    ],
+    "pdf_url": "",
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 8,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-00241",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "宝德/PowerLeader",
+    "series": "GS",
+    "model": "GS-9102JD",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "宝德计算",
+    "page_url": "https://www.powerleader.com.cn/product_102/263066.html",
+    "summary": "宝德官网存储页和检索到的经销清单里没有 GS-9102JD。",
+    "basis": "宝德计算产品页《宝德监控存储GS9116-9124 v2》写的是 GS9116 v2 和 GS9124 v2。检索 GS-9102JD、GS9102JD 没有规格页。江苏宝德商铺出现的是 GS9184JD，不是 GS-9102JD。未把 GS9116 的 16 盘位写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.powerleader.com.cn/product_102/263066.html",
+      "https://www.hbzhan.com/st714793/list_2100454.html",
+      "https://server.zol.com.cn/manu_681.shtml"
+    ],
+    "pdf_url": "",
+    "fields": [],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-00242",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "宝德/PowerLeader",
+    "series": "GS",
+    "model": "GS-9160JD",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "宝德计算",
+    "page_url": "https://www.powerleader.com.cn/product_102/263066.html",
+    "summary": "检索没有名为 GS-9160JD 的宝德存储规格。",
+    "basis": "宝德官网该存储页型号是 GS9116 v2、GS9124 v2。GS-9160JD、GS9160JD 在宝德官网、中关村在线和经销商清单中没有单独规格。GS9184JD 是另一型号，未抄。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.powerleader.com.cn/product_102/263066.html",
+      "https://www.hbzhan.com/st714793/list_2100454.html",
+      "https://product.yesky.com/discarray/powerleader/"
+    ],
+    "pdf_url": "",
+    "fields": [],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-00238",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "宝德/PowerLeader",
+    "series": "GS",
+    "model": "GS6316",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "三方",
+    "source_name": "东方华展",
+    "page_url": "https://dfhz.net/list_148/664.html",
+    "summary": "检索到的规格页型号是 GS6316D，不是 GS6316。",
+    "basis": "东方华展和江苏宝德页面标题都是宝德 GS6316D，表内写 3U、单柜 16 盘、缓存最大 256GB。库内型号没有 D 后缀。GS-5016S 与 GS-5016SD 在天极产品库里是两条记录，因此没有把 GS6316D 改成 GS6316，也没有写入 256GB 或 640 块盘。宝德官网当前页没有 GS6316。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://dfhz.net/list_148/664.html",
+      "https://www.afzhan.com/st228880/product_13086411.html",
+      "https://www.powerleader.com.cn/product_102/263066.html"
+    ],
+    "pdf_url": "",
+    "fields": [],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00243",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "宝德/PowerLeader",
+    "series": "NAS",
+    "model": "NAS-200H",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "宝德计算",
+    "page_url": "https://www.powerleader.com.cn/",
+    "summary": "宝德官网和产品库检索没有 NAS-200H 的规格页。",
+    "basis": "检索 NAS-200H、NAS200H 与宝德、PowerLeader，官网、中关村在线和天极磁盘阵列列表没有这一型号。GStore 保修说明只写到系列，没有 NAS-200H。未把其他 NAS 机型的盘位数写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.powerleader.com.cn/",
+      "https://powerleader.com.cn/service_49.html?id=41",
+      "https://product.yesky.com/discarray/powerleader/"
+    ],
+    "pdf_url": "",
+    "fields": [],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  }
+]
