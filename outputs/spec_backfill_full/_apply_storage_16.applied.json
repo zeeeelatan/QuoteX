@@ -1,0 +1,1364 @@
+[
+  {
+    "standard_id": "STO-00244",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "宝德/PowerLeader",
+    "series": "PL-Stor",
+    "model": "PL-Stor 22000",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "宝德计算",
+    "page_url": "https://www.powerleader.com.cn/",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "宝德官网现行 PLStor 目录里没有 PL-Stor 22000。",
+    "basis": "powerleader.com.cn 现行存储型号是 PLStor S8100/S8200/S8300/S8500/S8600/S8800/S9800、G5000、D 系列、A9800、C2000K 等，检索 PL-Stor 22000、PLStor 22000、PLStor22000 都没有产品页。经销商页同样只有这些型号。新华三 UniStor CF22000 是另一家厂商的系列，未把 CF22030 等子型号的缓存和盘数抄过来。现行目录没有声明穷尽历史型号，不记删除候选。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.powerleader.com.cn/",
+      "https://dfhz.net/list_130/",
+      "https://www.h3c.com/cn/Products_And_Solution/Storage/H3C/Products/All-flash_Storage_Array/Products_Series/H3C_UniStor_CF22000/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-03211",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "宝德/PowerLeader",
+    "series": "PR",
+    "model": "PR-2212S",
+    "disposition": "写法偏差改名",
+    "official_model": "PR2212S",
+    "source_kind": "三方",
+    "source_name": "环保在线（江苏宝德商铺）",
+    "page_url": "https://www.hbzhan.com/st714793/product_26243044.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "处理器",
+        "name": "芯片组",
+        "value": "INTEL的C232芯片组"
+      },
+      {
+        "section": "处理器",
+        "name": "处理器",
+        "value": "Sky Lake架构E3-1200v5/V6系列处理器"
+      },
+      {
+        "section": "容量",
+        "name": "存储空间",
+        "value": "单机高达120TB的存储空间"
+      },
+      {
+        "section": "存储",
+        "name": "硬盘",
+        "value": "支持热插拔硬盘"
+      },
+      {
+        "section": "网络",
+        "name": "网口",
+        "value": "双千兆网口"
+      },
+      {
+        "section": "电源",
+        "name": "电源",
+        "value": "冗余热备电源"
+      }
+    ],
+    "summary": "页面型号写作 PR2212S，是 C232、Skylake E3 的监控存储服务器，单机容量写到 120TB。",
+    "basis": "宝德官网有 PR3216C、PR4224C，没有 PR2212S。环保在线江苏宝德商铺产品页标题是「宝德S系列E3存储服务器PR2212S」，正文写「系统采用INTEL的C232芯片组，支持Sky Lake架构E3-1200v5/V6系列处理器，单机高达120TB的存储空间」以及「支持热插拔硬盘，双千兆网口及冗余热备电源」。智慧城市网同一段文字核对过。只差连字符，官网站没有这页，按三方、低置信度。未把 PR3216C 的 16 盘位表抄过来。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.hbzhan.com/st714793/product_26243044.html",
+      "https://www.afzhan.com/chanpin/13289799.html",
+      "https://www.powerleader.com.cn/product_95/1752.html"
+    ],
+    "alias": "PR-2212S",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "PR2212S",
+    "alias_written": "PR-2212S",
+    "pdf_filename": "",
+    "field_count": 6,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 6535,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-03212",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "宝德/PowerLeader",
+    "series": "PR",
+    "model": "PR-3216S",
+    "disposition": "写法偏差改名",
+    "official_model": "PR3216S",
+    "source_kind": "三方",
+    "source_name": "环保在线（江苏宝德商铺）",
+    "page_url": "https://www.hbzhan.com/st714793/product_26243038.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "处理器",
+        "name": "芯片组",
+        "value": "INTEL的C232芯片组"
+      },
+      {
+        "section": "处理器",
+        "name": "处理器",
+        "value": "Sky Lake架构E3-1200v5/V6系列处理器"
+      },
+      {
+        "section": "容量",
+        "name": "存储空间",
+        "value": "单机高达160TB的存储空间"
+      },
+      {
+        "section": "存储",
+        "name": "硬盘",
+        "value": "支持热插拔硬盘"
+      },
+      {
+        "section": "网络",
+        "name": "网口",
+        "value": "双千兆网口"
+      },
+      {
+        "section": "电源",
+        "name": "电源",
+        "value": "冗余热备电源"
+      }
+    ],
+    "summary": "页面型号写作 PR3216S，芯片组同样是 C232，这页自己的容量是 160TB。",
+    "basis": "powerleader.com.cn 的 PR3216C 是 C242、E-2100/E-2200、16 个 3.5 寸盘，后缀是 C 不是 S，未抄。环保在线产品页标题「宝德S系列E3存储服务器PR3216S」，正文容量是「单机高达160TB的存储空间」，其余为 C232、Sky Lake E3-1200v5/V6、热插拔硬盘、双千兆网口、冗余热备电源。与 PR2212S 的 120TB、PR4224S 的 240TB 不是同一句。只差连字符。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.hbzhan.com/st714793/product_26243038.html",
+      "https://www.powerleader.com.cn/product_95/1752.html",
+      "https://www.hbzhan.com/st714793/erlist_2100339.html"
+    ],
+    "alias": "PR-3216S",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "PR3216S",
+    "alias_written": "PR-3216S",
+    "pdf_filename": "",
+    "field_count": 6,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 6536,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-03213",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "宝德/PowerLeader",
+    "series": "PR",
+    "model": "PR-4036P",
+    "disposition": "写法偏差改名",
+    "official_model": "PR4036P",
+    "source_kind": "三方",
+    "source_name": "强川科技",
+    "page_url": "https://m.qiangchuan.com/item/2712.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "结构",
+        "name": "产品形态",
+        "value": "4U机架式"
+      },
+      {
+        "section": "主板",
+        "name": "芯片组",
+        "value": "Intel C621"
+      },
+      {
+        "section": "内存",
+        "name": "内存插槽/最大内存",
+        "value": "16 DIMM插槽, 支持2133/2400/2666MHz DDR4的RDIMM内存 ，最大支持2TB"
+      },
+      {
+        "section": "存储",
+        "name": "硬盘说明",
+        "value": "支持36个3.5” SATA/SAS/SSD硬盘：前置24个3.5寸热插拔；后置12个3.5寸，可选支持4个NVMe SSD；可选后置2个2.5寸热插拔；可选内置2个2.5寸NVMe SSD"
+      },
+      {
+        "section": "网络",
+        "name": "网卡控制器",
+        "value": "集成2个千兆网口；可选配外接千兆及万兆网卡"
+      },
+      {
+        "section": "扩展",
+        "name": "PCIe扩展",
+        "value": "最大支持7个PCI-E扩展槽，支持半高标准卡"
+      },
+      {
+        "section": "管理",
+        "name": "服务器管理",
+        "value": "支持IPMI2.0，对外提供1个1000 Mbps RJ45管理网口，集成iKVM，支持远程管理"
+      },
+      {
+        "section": "结构",
+        "name": "外观尺寸",
+        "value": "高178mm*宽437mm*深700mm，支持19”机柜"
+      }
+    ],
+    "summary": "强川产品页把型号写成 PR4036P，4U、C621，最大 36 个 3.5 寸盘、最大内存 2TB。",
+    "basis": "宝德官网检索没有 PR4036P，相近的是 PR4024P、PR4024W2。强川科技页面产品型号 PR4036P，正文写「采用Intel C621高性能芯片组……最多支持内存容量2TB，前端支持24块热插拔3.5寸，尾部支持12块热插拔3.5寸」，规格表硬盘说明为 36 个 3.5 寸。该页同时挂了一套铜牌 3106、64GB、8TB 和参考价，这些是报价配置，未写入。成都宝德总代理页的上限描述一致，未另抄。只差连字符。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://m.qiangchuan.com/item/2712.html",
+      "http://www.server2008.cn/pinfo1573.html",
+      "https://www.powerleader.com.cn/storage-server/264021.html"
+    ],
+    "alias": "PR-4036P",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "PR4036P",
+    "alias_written": "PR-4036P",
+    "pdf_filename": "",
+    "field_count": 8,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 44930,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-03215",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "宝德/PowerLeader",
+    "series": "PR",
+    "model": "PR-4224S",
+    "disposition": "写法偏差改名",
+    "official_model": "PR4224S",
+    "source_kind": "三方",
+    "source_name": "环保在线（江苏宝德商铺）",
+    "page_url": "https://www.hbzhan.com/st714793/product_26243028.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "处理器",
+        "name": "芯片组",
+        "value": "INTEL的C232芯片组"
+      },
+      {
+        "section": "处理器",
+        "name": "处理器",
+        "value": "Sky Lake架构E3-1200v5/V6系列处理器"
+      },
+      {
+        "section": "容量",
+        "name": "存储空间",
+        "value": "单机高达240TB的存储空间"
+      },
+      {
+        "section": "存储",
+        "name": "硬盘",
+        "value": "支持热插拔硬盘"
+      },
+      {
+        "section": "网络",
+        "name": "网口",
+        "value": "双千兆网口"
+      },
+      {
+        "section": "电源",
+        "name": "电源",
+        "value": "冗余热备电源"
+      }
+    ],
+    "summary": "页面型号写作 PR4224S，这页自己的容量是 240TB，芯片组是 C232。",
+    "basis": "宝德官网 PR4224C 是 C242、Coffee Lake E-2100/E-2200、24 盘、384TB，后缀是 C，未抄。环保在线产品页标题「宝德S系列E3存储服务器PR4224S」，正文是「单机高达240TB的存储空间」，芯片组 INTEL C232，处理器 Sky Lake E3-1200v5/V6，热插拔硬盘、双千兆网口、冗余热备电源。只差连字符。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.hbzhan.com/st714793/product_26243028.html",
+      "https://www.powerleader.com.cn/product_95/263231.html",
+      "https://www.hbzhan.com/st714793/erlist_2100339.html"
+    ],
+    "alias": "PR-4224S",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "PR4224S",
+    "alias_written": "PR-4224S",
+    "pdf_filename": "",
+    "field_count": 6,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 6539,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-02792",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "容错/RongCuo",
+    "series": "FTS",
+    "model": "8848-EXP",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "容错信息",
+    "page_url": "https://web.archive.org/web/20180823074639/http://rongcuo.com/224.html",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "容错这页的型号是 NC248 和 FTS224，没有 8848-EXP。",
+    "basis": "2018-08-23 存档的 rongcuo.com/224.html 参数表型号是 NC248（2U、12 盘）和 FTS224（2U、6 盘、最大容量 24T），另写可定制 FTS 8000。没有 8848-EXP。检索也没有这一扩展柜型号自己的槽位或接口。FTS 8848 的堆叠、扩展柜描述不是 8848-EXP 的规格，未抄。现站打开为 410。不是一份穷尽型号的官方清单，不记删除候选。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://web.archive.org/web/20180823074639/http://rongcuo.com/224.html",
+      "http://www.rongcuo.com/224.html",
+      "https://www.doit.com.cn/p/126888.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-02793",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "容错/RongCuo",
+    "series": "FTS",
+    "model": "FTS VTL Everest 8848",
+    "disposition": "待核",
+    "official_model": "FTS 8848",
+    "source_kind": "官网",
+    "source_name": "容错信息",
+    "page_url": "http://www.rongcuo.com/224.html",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "检索到的容错页把型号写成 FTS 8848，库内字符串多了 VTL 和 Everest，距离不够改名。",
+    "basis": "检索抓到的 rongcuo.com/224.html 有型号行「FTS 8848」，发布稿另称 Everest 8848。库内是「FTS VTL Everest 8848」，系列名 FTS 又粘在型号前，还多了 VTL、Everest，不是大小写、空格或连字符差异，不改名。本次打开该站为 410；2018-08-23 存档的同一地址列出的是 NC248 和 FTS224，不是 8848。两份页面内容对不上，规格数字不写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://www.rongcuo.com/224.html",
+      "https://web.archive.org/web/20180823074639/http://rongcuo.com/224.html",
+      "https://www.doit.com.cn/p/126888.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-02794",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "容错/RongCuo",
+    "series": "FTS",
+    "model": "FTS VTL1200",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "容错信息",
+    "page_url": "https://web.archive.org/web/20180823074639/http://rongcuo.com/224.html",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "容错页面没有 FTS VTL1200。Sun 和 NetApp 有别的 VTL 1200，不是这一条。",
+    "basis": "容错存档页型号是 NC248、FTS224、FTS 8000，没有 FTS VTL1200。Sun StorageTek VTL Plus 2.0 用户指南写的是 VTL 1200/1202/2600/3600，NetApp 新闻写的是 NearStore VTL1200。厂商不同，未抄它们的压缩卡或容量。现站 410。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://web.archive.org/web/20180823074639/http://rongcuo.com/224.html",
+      "https://docs.oracle.com/cd/E19957-01/96267HH/96267HH.pdf",
+      "https://www.ibm.com/support/pages/sun-storagetek-vtl-plus-and-vtl-prime-library-configuration-information-ibm-tivoli-storage-manager-server"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-02795",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "容错/RongCuo",
+    "series": "FTS",
+    "model": "FTS VTL2400",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "容错信息",
+    "page_url": "https://web.archive.org/web/20180823074639/http://rongcuo.com/224.html",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "容错页面和 Sun VTL Plus 型号表里都没有 VTL2400。",
+    "basis": "容错存档页没有 FTS VTL2400。Sun StorageTek VTL Plus 2.0 列出的是 VTL 1200、1202、2600、3600，没有 2400。没有把 2600 或 3600 的压缩卡数量抄过来。现站 410。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://web.archive.org/web/20180823074639/http://rongcuo.com/224.html",
+      "https://docs.oracle.com/cd/E19957-01/96267HH/96267HH.pdf",
+      "https://www.ibm.com/support/pages/sun-storagetek-vtl-plus-and-vtl-prime-library-configuration-information-ibm-tivoli-storage-manager-server"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-02796",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "容错/RongCuo",
+    "series": "FTS",
+    "model": "FTS VTL2400-R",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "容错信息",
+    "page_url": "https://web.archive.org/web/20180823074639/http://rongcuo.com/224.html",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有找到 FTS VTL2400-R 的规格页。",
+    "basis": "容错存档页、Sun VTL Plus 型号表和 NetApp NearStore VTL 新闻都没有 VTL2400-R。尾缀 -R 不能从 VTL2400 推出来，因为 VTL2400 本身也没有对上的规格表。现站 410。不记删除候选。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://web.archive.org/web/20180823074639/http://rongcuo.com/224.html",
+      "https://docs.oracle.com/cd/E19957-01/96267HH/96267HH.pdf",
+      "http://www.rongcuo.com/224.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-02797",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "容错/RongCuo",
+    "series": "FTS",
+    "model": "FTS VTL3600",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "容错信息",
+    "page_url": "https://web.archive.org/web/20180823074639/http://rongcuo.com/224.html",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "容错页面没有 FTS VTL3600。Sun 的 VTL 3600 是另一家产品。",
+    "basis": "容错存档页型号是 NC248、FTS224、FTS 8000。Sun StorageTek VTL Plus 2.0 有 VTL 3600，写每节点两张压缩卡，厂商不是容错，未抄。现站 410。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://web.archive.org/web/20180823074639/http://rongcuo.com/224.html",
+      "https://docs.oracle.com/cd/E19957-01/96267HH/96267HH.pdf",
+      "https://www.ibm.com/support/pages/sun-storagetek-vtl-plus-and-vtl-prime-library-configuration-information-ibm-tivoli-storage-manager-server"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-00925",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "富士通/Fujitsu",
+    "series": "ETERNUS",
+    "model": "E2000 M100",
+    "disposition": "待核",
+    "official_model": "ETERNUS2000 model 100",
+    "source_kind": "官网",
+    "source_name": "富士通",
+    "page_url": "https://info.archives.global.fujitsu/jp/news/2007/05/9.html",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "富士通发布的是 ETERNUS2000 モデル100，和库内 E2000 M100 差在产品族写法，不改名。",
+    "basis": "富士通 2007-05-09 新闻写「ETERNUS2000 モデル100」和「ETERNUS2000 モデル200」。用户指南附录标题是 ETERNUS2000 model 100。库内型号是 E2000 M100，不是只差空格、连字符或订货码前后缀，ETERNUS 也不在可剥的家族前缀里，不改名，规格不写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://info.archives.global.fujitsu/jp/news/2007/05/9.html",
+      "https://www.manualslib.com/products/Fujitsu-Eternus2000-Model-100-3778015.html",
+      "https://cdn2.guidessimo.com/view/290/290671-eternus2000_user_guide.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00926",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "富士通/Fujitsu",
+    "series": "ETERNUS",
+    "model": "E2000 M200",
+    "disposition": "待核",
+    "official_model": "ETERNUS2000 model 200",
+    "source_kind": "官网",
+    "source_name": "富士通",
+    "page_url": "https://info.archives.global.fujitsu/jp/news/2007/05/9.html",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "对应发布名是 ETERNUS2000 モデル200，和 E2000 M200 的写法距离不够改名。",
+    "basis": "同一则富士通新闻把型号写成「ETERNUS2000 モデル200」。用户指南附录是 ETERNUS2000 model 200。库内 E2000 M200 多出来的不是空格、连字符或订货后缀，不改名，model 200 的盘数和缓存不写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://info.archives.global.fujitsu/jp/news/2007/05/9.html",
+      "https://www.manualslib.com/products/Fujitsu-Eternus2000-Model-100-3778015.html",
+      "https://cdn2.guidessimo.com/view/290/290671-eternus2000_user_guide.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00929",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "富士通/Fujitsu",
+    "series": "ETERNUS AF",
+    "model": "AF250",
+    "disposition": "待核",
+    "official_model": "AF250",
+    "source_kind": "官网",
+    "source_name": "富士通",
+    "page_url": "https://web.archive.org/web/20170922200336/http://www.fujitsu.com/global/products/computing/storage/all-flash-arrays/eternus-af250/",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "类型",
+        "name": "Type",
+        "value": "All-Flash Array"
+      },
+      {
+        "section": "性能",
+        "name": "Latency",
+        "value": "Write 60 μs, Read 170 μs (Minimum)"
+      },
+      {
+        "section": "性能",
+        "name": "Sequential access performance",
+        "value": "760,000 IOPS (100 % Read, 4 KB Blocks)"
+      },
+      {
+        "section": "性能",
+        "name": "Random access performance",
+        "value": "430,000 IOPS (100 % Read, 4 KB Blocks)"
+      },
+      {
+        "section": "接口",
+        "name": "Host Interfaces",
+        "value": "Fibre Channel (16 Gbit/s); iSCSI (10 Gbit/s, 10 GBASE-T); iSCSI (10 Gbit/s, 10 GBASE-SR)"
+      },
+      {
+        "section": "容量",
+        "name": "Maximum Disk Drives",
+        "value": "48"
+      },
+      {
+        "section": "容量",
+        "name": "Maximum Storage Capacity",
+        "value": "737 TB"
+      },
+      {
+        "section": "接口",
+        "name": "No. of host interfaces",
+        "value": "4/8 ports [FC(16Gbit/s), iSCSI(10Gbit/s)]"
+      },
+      {
+        "section": "接口",
+        "name": "Max. no. of hosts",
+        "value": "1,024"
+      },
+      {
+        "section": "RAID",
+        "name": "Supported RAID levels",
+        "value": "0, 1, 1+0, 5, 5+0, 6"
+      },
+      {
+        "section": "接口",
+        "name": "Drive interface",
+        "value": "Serial Attached SCSI (12 Gbit/s)"
+      },
+      {
+        "section": "数据保护",
+        "name": "Remote Copy functionality",
+        "value": "Synchronous and asynchronous"
+      }
+    ],
+    "summary": "2017-09-22 的官网产品页标题就是 ETERNUS AF250，最大 48 盘、737 TB，主机接口是 16 Gbit/s FC 和 10 Gbit/s iSCSI。",
+    "basis": "存档页标题 FUJITSU Storage ETERNUS AF250，技术表是这一款自己的，没有 S2 列。时延单元格用 Symbol 字体的 m 表示 μ，按 μs 抄。同页特性段另写 Sequential access performance: Max. 12 GB/s (128 KB Blocks)、Latency: Less than 1 ms (4 KB Blocks)。未采用 AF250 S2 数据表里的 32 Gbit/s FC 和 1475 TB。现站该路径已不再返回这张表。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "中",
+    "searched_urls": [
+      "https://web.archive.org/web/20170922200336/http://www.fujitsu.com/global/products/computing/storage/all-flash-arrays/eternus-af250/",
+      "http://www.fujitsu.com/global/products/computing/storage/all-flash-arrays/eternus-af250/",
+      "https://www.fujitsu.com/hk/products/computing/storage/all-flash-arrays/eternus-af250-s2/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00932",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "富士通/Fujitsu",
+    "series": "ETERNUS AF",
+    "model": "AF650 S2",
+    "disposition": "待核",
+    "official_model": "AF650 S2",
+    "source_kind": "官网",
+    "source_name": "富士通",
+    "page_url": "https://web.archive.org/web/20190921193557/https://www.fujitsu.com/global/products/computing/storage/all-flash-arrays/eternus-af650-s2/",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "类型",
+        "name": "Type",
+        "value": "All-Flash Array"
+      },
+      {
+        "section": "性能",
+        "name": "Latency",
+        "value": "Write 60 μs, Read 160 μs (Minimum)"
+      },
+      {
+        "section": "性能",
+        "name": "Sequential access performance",
+        "value": "2,560,000 IOPS (100 % Read, 4 KB Blocks)"
+      },
+      {
+        "section": "性能",
+        "name": "Random access performance",
+        "value": "810,000 IOPS (100 % Read, 4 KB Blocks)"
+      },
+      {
+        "section": "性能",
+        "name": "Sequential access performance",
+        "value": "Max. 23 GB/s (128 KB Blocks)"
+      },
+      {
+        "section": "接口",
+        "name": "Host Interfaces",
+        "value": "Fibre Channel (16 Gbit/s, 32Gbit/s); iSCSI (10 Gbit/s)"
+      },
+      {
+        "section": "容量",
+        "name": "Maximum Disk Drives",
+        "value": "192"
+      },
+      {
+        "section": "容量",
+        "name": "Maximum Storage Capacity",
+        "value": "5,898 TB"
+      },
+      {
+        "section": "接口",
+        "name": "No. of host interfaces",
+        "value": "32ports [FC(16Gbit/s)], 16ports [FC(32Gbit/s), iSCSI(10Gbit/s)]"
+      },
+      {
+        "section": "接口",
+        "name": "Max. no. of hosts",
+        "value": "4,096"
+      },
+      {
+        "section": "RAID",
+        "name": "Supported RAID levels",
+        "value": "0, 1, 1+0, 5, 5+0, 6"
+      },
+      {
+        "section": "接口",
+        "name": "Drive interface",
+        "value": "Serial Attached SCSI (12 Gbit/s)"
+      }
+    ],
+    "summary": "官网存档页标题是 ETERNUS AF650 S2，最大 192 盘、5,898 TB，主机口含 16/32 Gbit/s FC。",
+    "basis": "2019-09-21 存档的 fujitsu.com 产品页技术表只有 ETERNUS AF650 S2 一列。时延同样是 Symbol 字体的 μs。特性段随机性能写作 810.000 IOPS，技术表是 810,000 IOPS，字段用技术表。23 GB/s 来自同页特性段。未抄 AF650 S3 数据表的 1,056 盘和 32,440 TB。页内写销售已于 2020 年 9 月停止、后继是 AF650 S3，规格仍以这页为准。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "中",
+    "searched_urls": [
+      "https://web.archive.org/web/20190921193557/https://www.fujitsu.com/global/products/computing/storage/all-flash-arrays/eternus-af650-s2/",
+      "https://www.fujitsu.com/global/products/computing/storage/all-flash-arrays/eternus-af650-s2/",
+      "https://sp.ts.fujitsu.com/dmsp/Publications/public/ds-eternus-af650-s3-ww-en.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00936",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "富士通/Fujitsu",
+    "series": "ETERNUS CD",
+    "model": "CD10000",
+    "disposition": "完全匹配",
+    "official_model": "CD10000",
+    "source_kind": "三方",
+    "source_name": "Mass Open Cloud（富士通用户指南转载）",
+    "page_url": "https://docs.massopen.cloud/en/archive-20220323/_static/pdf/cd10000-ug-en_v1.0SP2.pdf",
+    "pdf_url": "https://docs.massopen.cloud/en/archive-20220323/_static/pdf/cd10000-ug-en_v1.0SP2.pdf",
+    "fields": [
+      {
+        "section": "扩展",
+        "name": "Scale out",
+        "value": "scale out storage for up to 224 storage nodes"
+      },
+      {
+        "section": "扩展",
+        "name": "Minimum configuration",
+        "value": "The minimum configuration consists of four storage nodes in one cluster."
+      },
+      {
+        "section": "节点",
+        "name": "Basic storage node",
+        "value": "A Primergy RX300 S8 server with 14 disks as data store (each disk of 900 GB). The total data storage capacity of one basic storage node is 12 TB."
+      },
+      {
+        "section": "节点",
+        "name": "Performance node",
+        "value": "The ETERNUS JX40 system is equipped with 24 disks each with a capacity of 900 GB. The total storage capacity of one performance node is 33 TB."
+      },
+      {
+        "section": "节点",
+        "name": "Capacity node",
+        "value": "The ETERNUS JX60 is equipped with 60 disks each with a capacity of 4 TB. The total storage capacity of one capacity node is 252 TB."
+      },
+      {
+        "section": "节点",
+        "name": "Storage node types",
+        "value": "Basic storage node; Performance node; Capacity node"
+      }
+    ],
+    "summary": "用户指南封面是 ETERNUS CD10000 V1.0 SP2，写最多 224 个存储节点，最少 4 个节点起配。",
+    "basis": "pdftotext 读的是 2015 年 4 月 User Guide V1.0 SP2。第 2 章首句是 The FUJITSU Storage ETERNUS CD10000 is a hyperscale storage system, which provides scale out storage for up to 224 storage nodes。节点三种和 12 TB / 33 TB / 252 TB 都在这一本里。官网 s1 产品页现访问返回通用平台页或 429，未把检索摘要里的 56 PB 写进来。CD10000 S2 页写的是最多 500 节点，未抄。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://docs.massopen.cloud/en/archive-20220323/_static/pdf/cd10000-ug-en_v1.0SP2.pdf",
+      "https://www.fujitsu.com/global/products/computing/storage/eternus-cd/s1/",
+      "https://www.fujitsu.com/my/products/computing/storage/eternus-cd/s2/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "CD10000",
+    "alias_written": "",
+    "pdf_filename": "存储-富士通/cd10000-ug-en_v1.0SP2.pdf",
+    "field_count": 6,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 6272,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-00945",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "富士通/Fujitsu",
+    "series": "ETERNUS DX",
+    "model": "DX400",
+    "disposition": "待核",
+    "official_model": "ETERNUS DX400 series",
+    "source_kind": "三方",
+    "source_name": "PTSDCS（富士通数据表转载）",
+    "page_url": "https://media.ptsdcs.com/wpp/Fujitsu/Fujitsu%20DX400%20Datasheet.pdf",
+    "pdf_url": "https://media.ptsdcs.com/wpp/Fujitsu/Fujitsu%20DX400%20Datasheet.pdf",
+    "fields": [
+      {
+        "section": "接口",
+        "name": "Host-interface",
+        "value": "Fibre Channel (Max 8 Gbit/s) and/or iSCSI (1 Gbit/s)"
+      },
+      {
+        "section": "控制器",
+        "name": "Number of Controller Modules (CM)",
+        "value": "2"
+      },
+      {
+        "section": "RAID",
+        "name": "RAID levels",
+        "value": "0, 1, 1+0, 5, 6"
+      },
+      {
+        "section": "接口",
+        "name": "Drive interface",
+        "value": "Fibre Channel (4Gbit/s)"
+      },
+      {
+        "section": "硬盘",
+        "name": "FC disk drives (15,000rpm)",
+        "value": "600GB / 450GB / 300GB"
+      },
+      {
+        "section": "硬盘",
+        "name": "SATA disk drives (7,200rpm)",
+        "value": "2TB / 1TB / 500GB"
+      },
+      {
+        "section": "硬盘",
+        "name": "Enterprise SSD",
+        "value": "400GB / 200GB"
+      }
+    ],
+    "summary": "数据表标题是 ETERNUS DX400 series，下面只有 DX410 和 DX440 两列；这里只保留两列相同的行。",
+    "basis": "2010-09-01 WW-EN 数据表写 This datasheet will give you an overview of ETERNUS DX400 series，技术表表头是 ETERNUS DX410 和 ETERNUS DX440，没有 DX400 自己的列。主机接口、双控制器、RAID、4 Gbit/s 盘接口和盘种类两列相同，予以保留。缓存 4-8GB 对 8-32GB、盘数 8-210 对 8-420、物理容量 414.4 TB 对 834.4 TB 分列，未抄。curl 该 PDF 返回空响应，正文来自该 URL 的文档提取。DX400 S2 的 6 Gbit/s SAS 表未混入。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "低",
+    "searched_urls": [
+      "https://media.ptsdcs.com/wpp/Fujitsu/Fujitsu%20DX400%20Datasheet.pdf",
+      "https://www.spectra.com/wp-content/uploads/ds-eternus-dx400s2-ww-en.pdf",
+      "https://computer-room-design.ptsdcs.com/computer-room-design-partners/fujitsu-products/fujitsu-storage-solutions/fujitsu-eternus-dx400/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 7,
+    "batch": "规格补采_存储_20261213",
+    "pdf_error": "Command '['curl', '-fsSL', '-A', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36', '-L', '--retry', '2', '--max-time', '90', '-o', '/Users/yangkun/orca/workspaces/AI报价系统/bowhead/data/device_specs/pdfs/存储-富士通/Fujitsu_DX400_Datashe",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-00947",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "富士通/Fujitsu",
+    "series": "ETERNUS DX",
+    "model": "DX400 S3",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "富士通",
+    "page_url": "https://www.fujitsu.com/global/products/computing/storage/disk/eternus-dx/feature/strsys-c11.html",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "富士通 S3 名单里没有 DX400 S3，中端 S3 是 DX500 S3 和 DX600 S3。",
+    "basis": "功能支持页列出的是 ETERNUS DX400 S2 series，以及 DX500 S5/S4/S3、DX600 S5/S4/S3，没有 DX400 S3。DX400 S2 数据表的列是 DX410 S2 和 DX440 S2。电源同步装置指南前言列出的 S3 混合阵列是 DX60/DX100/DX200 S3、DX500/DX600 S3 和 DX8100/DX8700/DX8900 S3。这些都不是声明已穷尽全部历史型号的订货清单，不记删除候选，也不把 DX410 S2 或 DX500 S3 的数字抄过来。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.fujitsu.com/global/products/computing/storage/disk/eternus-dx/feature/strsys-c11.html",
+      "https://www.spectra.com/wp-content/uploads/ds-eternus-dx400s2-ww-en.pdf",
+      "https://sp.ts.fujitsu.com/dmsp/Publications/public/P3AM-8012-EN.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-00948",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "富士通/Fujitsu",
+    "series": "ETERNUS DX",
+    "model": "DX410",
+    "disposition": "待核",
+    "official_model": "DX410",
+    "source_kind": "三方",
+    "source_name": "PTSDCS（富士通数据表转载）",
+    "page_url": "https://media.ptsdcs.com/wpp/Fujitsu/Fujitsu%20DX400%20Datasheet.pdf",
+    "pdf_url": "https://media.ptsdcs.com/wpp/Fujitsu/Fujitsu%20DX400%20Datasheet.pdf",
+    "fields": [
+      {
+        "section": "接口",
+        "name": "Host-interface",
+        "value": "Fibre Channel (Max 8 Gbit/s) and/or iSCSI (1 Gbit/s)"
+      },
+      {
+        "section": "控制器",
+        "name": "Number of Controller Modules (CM)",
+        "value": "2"
+      },
+      {
+        "section": "接口",
+        "name": "Number of FC host-interfaces",
+        "value": "2 - 8"
+      },
+      {
+        "section": "接口",
+        "name": "Number of iSCSI host-interfaces",
+        "value": "2 or 4"
+      },
+      {
+        "section": "缓存",
+        "name": "Cache memory capacity",
+        "value": "4 - 8GB"
+      },
+      {
+        "section": "RAID",
+        "name": "RAID levels",
+        "value": "0, 1, 1+0, 5, 6"
+      },
+      {
+        "section": "容量",
+        "name": "Number of drives",
+        "value": "8 - 210"
+      },
+      {
+        "section": "容量",
+        "name": "max. number of Enterprise SSD",
+        "value": "8 (plus hot spares)"
+      },
+      {
+        "section": "容量",
+        "name": "Max. Physical storage capacity",
+        "value": "414.4 TB"
+      },
+      {
+        "section": "容量",
+        "name": "Max. Logical capacity with RAID5",
+        "value": "292 TB"
+      },
+      {
+        "section": "接口",
+        "name": "Drive interface",
+        "value": "Fibre Channel (4Gbit/s)"
+      }
+    ],
+    "summary": "DX400 series 数据表里 DX410 这一列是双控、FC 口 2 到 8 个、盘数 8 到 210、物理容量最大 414.4 TB。",
+    "basis": "2010-09-01 数据表技术表分 ETERNUS DX410 与 ETERNUS DX440 两列。FC 口 2-8、iSCSI 口 2 or 4、缓存 4-8GB、盘数 8-210、SSD 上限 8、物理容量 414.4 TB、RAID5 逻辑容量 292 TB 在 DX410 列。DX440 的 4-16 口、8-32GB、8-420 盘和 834.4 TB 未抄。curl 该 PDF 时空响应，正文来自该 URL 的文档提取。未使用 DX410 S2 列的 480 盘和 720 TB。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "低",
+    "searched_urls": [
+      "https://media.ptsdcs.com/wpp/Fujitsu/Fujitsu%20DX400%20Datasheet.pdf",
+      "https://www.spectra.com/wp-content/uploads/ds-eternus-dx400s2-ww-en.pdf",
+      "https://www.yumpu.com/de/document/view/4359176/eternus-dx-s2-unilab"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 11,
+    "batch": "规格补采_存储_20261213",
+    "pdf_error": "Command '['curl', '-fsSL', '-A', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36', '-L', '--retry', '2', '--max-time', '90', '-o', '/Users/yangkun/orca/workspaces/AI报价系统/bowhead/data/device_specs/pdfs/存储-富士通/Fujitsu_DX400_Datashe",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-00950",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "富士通/Fujitsu",
+    "series": "ETERNUS DX",
+    "model": "DX500",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "富士通",
+    "page_url": "https://www.fujitsu.com/global/products/computing/storage/disk/eternus-dx/feature/strsys-c11.html",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "DX500 有 S3、S4、S5，没有不带世代的单独型号。",
+    "basis": "功能支持页写的是 ETERNUS DX500 S5/S4/S3，和 DX600 并列，没有单独的 DX500。三款世代的盘数和缓存不同，不能确定库内 DX500 是哪一款，不改名，也不把 DX500 S3 的 528 盘、2112 TB 写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.fujitsu.com/global/products/computing/storage/disk/eternus-dx/feature/strsys-c11.html",
+      "http://anima-its.com/wp-content/uploads/almacenamiento/01SAN/ds-eternus-dx500-s3-ww-en.pdf",
+      "https://sp.ts.fujitsu.com/dmsp/Publications/public/P3AM-8012-EN.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "系列里有多款，不能确定是哪一款"
+  },
+  {
+    "standard_id": "STO-00951",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "富士通/Fujitsu",
+    "series": "ETERNUS DX",
+    "model": "DX500 S2",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "富士通",
+    "page_url": "https://www.fujitsu.com/global/products/computing/storage/disk/eternus-dx/feature/strsys-c11.html",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "公开的世代表从 DX500 S3 写起，没有 DX500 S2。",
+    "basis": "功能支持页的 DX500 是 S5/S4/S3。电源同步装置指南前言列出 DX500 S3 和 DX500 S5，同页的 S2 是 DX60 S2、DX80 S2、DX90 S2，没有 DX500 S2。S2 中端数据表的型号是 DX410 S2 和 DX440 S2。没有把这两列或 DX500 S3 的数字写入。支持页不是穷尽历史型号的订货清单，不记删除候选。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.fujitsu.com/global/products/computing/storage/disk/eternus-dx/feature/strsys-c11.html",
+      "https://www.spectra.com/wp-content/uploads/ds-eternus-dx400s2-ww-en.pdf",
+      "https://sp.ts.fujitsu.com/dmsp/Publications/public/P3AM-8012-EN.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-00952",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "富士通/Fujitsu",
+    "series": "ETERNUS DX",
+    "model": "DX500 S3",
+    "disposition": "完全匹配",
+    "official_model": "DX500 S3",
+    "source_kind": "三方",
+    "source_name": "Anima ITS（富士通数据表转载）",
+    "page_url": "http://anima-its.com/wp-content/uploads/almacenamiento/01SAN/ds-eternus-dx500-s3-ww-en.pdf",
+    "pdf_url": "http://anima-its.com/wp-content/uploads/almacenamiento/01SAN/ds-eternus-dx500-s3-ww-en.pdf",
+    "fields": [
+      {
+        "section": "控制器",
+        "name": "No. of controllers",
+        "value": "2"
+      },
+      {
+        "section": "接口",
+        "name": "No. of host interfaces",
+        "value": "4/8 ports [iSCSI, FCoE, Ethernet(10Gbit/s], 4-16 ports [FC], 8/16 ports [Ethernet(1Gbit/s)]"
+      },
+      {
+        "section": "缓存",
+        "name": "Max. cache capacity",
+        "value": "64 GB (block) / 64 GB + 32 GB (block + file)"
+      },
+      {
+        "section": "缓存",
+        "name": "Extreme Cache",
+        "value": "5600 GB"
+      },
+      {
+        "section": "容量",
+        "name": "Max. no. of drives",
+        "value": "528"
+      },
+      {
+        "section": "容量",
+        "name": "Max. no. of drive enclosures",
+        "value": "22"
+      },
+      {
+        "section": "RAID",
+        "name": "Supported RAID levels",
+        "value": "0, 1, 1+0, 5, 5+0, 6"
+      },
+      {
+        "section": "接口",
+        "name": "Host interfaces",
+        "value": "Fibre Channel (16 Gbit/s, 8 Gbit/s, 4 Gbit/s); FCoE (10 Gbit/s); iSCSI (10 Gbit/s, 1 Gbit/s); Ethernet (10 Gbit/s, 1 GBbit/s)"
+      },
+      {
+        "section": "容量",
+        "name": "Max. storage capacity - physical",
+        "value": "2112 TB"
+      },
+      {
+        "section": "接口",
+        "name": "Drive interface",
+        "value": "Serial Attached SCSI (12 Gbit/s)"
+      },
+      {
+        "section": "容量",
+        "name": "Max. no. of LUNs",
+        "value": "16384"
+      },
+      {
+        "section": "文件",
+        "name": "Supported NAS protocols",
+        "value": "CIFS (SMB 2.0), NFSv2, NFSv3, NFSv4"
+      }
+    ],
+    "summary": "数据表标题是 Fujitsu ETERNUS DX500 S3，双控，最大 528 盘、物理容量 2112 TB。",
+    "basis": "pdftotext 的技术表只有 ETERNUS DX500 S3 一列，页脚 2013-11-19 WW-EN，联系页是 www.fujitsu.com/eternus。原文 Ethernet (10 Gbit/s, 1 GBbit/s) 和主机口括号不对称按正文保留。支持站上同名 PDF 路径返回 401，这份是转载。未把同页 Field model upgrade to ETERNUS DX600 S3 的 DX600 规格写进来。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://anima-its.com/wp-content/uploads/almacenamiento/01SAN/ds-eternus-dx500-s3-ww-en.pdf",
+      "https://sp.ts.fujitsu.com/dmsp/Publications/public/ds-eternus-dx500-s3-ww-en.pdf",
+      "https://www.fujitsu.com/global/products/computing/storage/disk/eternus-dx/feature/strsys-c11.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "DX500 S3",
+    "alias_written": "",
+    "pdf_filename": "存储-富士通/ds-eternus-dx500-s3-ww-en.pdf",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 6286,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-00954",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "富士通/Fujitsu",
+    "series": "ETERNUS DX",
+    "model": "DX60 S2",
+    "disposition": "待核",
+    "official_model": "DX60 S2",
+    "source_kind": "三方",
+    "source_name": "Spectra（富士通数据表转载）",
+    "page_url": "https://www.spectra.com/wp-content/uploads/ds-eternus-dx60s2-ww-en.pdf",
+    "pdf_url": "https://www.spectra.com/wp-content/uploads/ds-eternus-dx60s2-ww-en.pdf",
+    "fields": [
+      {
+        "section": "RAID",
+        "name": "RAID Levels",
+        "value": "0, 1, 1+0, 5, 5+0, 6"
+      },
+      {
+        "section": "接口",
+        "name": "Host Interfaces",
+        "value": "Fibre Channel (4/2/1 Gbit/s); iSCSI (1 Gbit/s / 100Mbit/s); SAS (3 Gbit/s)"
+      },
+      {
+        "section": "控制器",
+        "name": "Number of controllers",
+        "value": "1 (Single Controller) / 2 (Dual Controller)"
+      },
+      {
+        "section": "缓存",
+        "name": "Cache memory capacity",
+        "value": "1 GB (Single Controller) / 2 GB (Dual Controller)"
+      },
+      {
+        "section": "容量",
+        "name": "Number of drives",
+        "value": "Max. 24 (2.5”CE)；Max. 24 (3.5”CE +3.5”DE)"
+      },
+      {
+        "section": "容量",
+        "name": "Physical capacity",
+        "value": "2.5” Base Model Max. 21.6 TB; 3.5” Base Model Max. 72.0 TB"
+      },
+      {
+        "section": "接口",
+        "name": "Drive interface",
+        "value": "Serial Attached SCSI (3 Gbit/s)"
+      },
+      {
+        "section": "容量",
+        "name": "Number of LUN",
+        "value": "Max. 512"
+      },
+      {
+        "section": "容量",
+        "name": "LUN capacity",
+        "value": "Max. 32 TB"
+      },
+      {
+        "section": "数据保护",
+        "name": "Remote Copy feature",
+        "value": "No"
+      },
+      {
+        "section": "结构",
+        "name": "Dimensions (W x D x H)",
+        "value": "Standard 483 x 650 x 88mm (2U)"
+      },
+      {
+        "section": "环境",
+        "name": "Temperature",
+        "value": "10 – 40°C (Operating)"
+      }
+    ],
+    "summary": "数据表标题是 Fujitsu ETERNUS DX60 S2，单控或双控，最多 24 盘，3.5 寸底座物理容量最大 72.0 TB。",
+    "basis": "pdftotext 读 Spectra 上的 ds-eternus-dx60s2-ww-en.pdf，页脚 2012-01-17 WW-EN，版权 Fujitsu Limited。2.5 寸与 3.5 寸是这一型号的两种底座，不是另一款机器。支持站同名路径返回 401。未把 DX80 S2 的 120 盘和 480 TB 写入。缓存和控制器的 1/2 对应表内单控、双控两列。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.spectra.com/wp-content/uploads/ds-eternus-dx60s2-ww-en.pdf",
+      "https://sp.ts.fujitsu.com/dmsp/Publications/public/ds-eternus-dx60-s2-ww-en.pdf",
+      "https://www.fujitsu.com/global/products/computing/storage/disk/eternus-dx/feature/strsys-c11.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "pdf_error": "Command '['curl', '-fsSL', '-A', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36', '-L', '--retry', '2', '--max-time', '90', '-o', '/Users/yangkun/orca/workspaces/AI报价系统/bowhead/data/device_specs/pdfs/存储-富士通/ds-eternus-dx60s2-ww-",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-00958",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "富士通/Fujitsu",
+    "series": "ETERNUS DX",
+    "model": "DX80",
+    "disposition": "完全匹配",
+    "official_model": "DX80",
+    "source_kind": "三方",
+    "source_name": "pdf-s（富士通彩页转载）",
+    "page_url": "https://cdn.pdf-s.com/wp-content/uploads/2025/11/632/fujitsu-eternus-dx-eternus-dx80-rack-2u-0-9-tb-standard.pdf",
+    "pdf_url": "https://cdn.pdf-s.com/wp-content/uploads/2025/11/632/fujitsu-eternus-dx-eternus-dx80-rack-2u-0-9-tb-standard.pdf",
+    "fields": [
+      {
+        "section": "接口",
+        "name": "Host interfaces",
+        "value": "4 or 8 Gbit/s Fibre Channel or 1 Gbit/s iSCSI or 3 Gbit/s SAS"
+      },
+      {
+        "section": "控制器",
+        "name": "Storage Controllers",
+        "value": "Single / Dual"
+      },
+      {
+        "section": "缓存",
+        "name": "Cache Memory",
+        "value": "Single 2 GB; Dual 4 GB"
+      },
+      {
+        "section": "接口",
+        "name": "Numb. of host interfaces",
+        "value": "Single 2; Dual 4"
+      },
+      {
+        "section": "接口",
+        "name": "Number of connectable hosts",
+        "value": "Single: 64 x FC or 64 x iSCSI or 2 x SAS; Dual: 128 x FC or 128 x iSCSI or 4 x SAS"
+      },
+      {
+        "section": "容量",
+        "name": "Drive count",
+        "value": "Single: 2 – 120 (max. 5 SSD); Dual: 2 –120 (max. 9 SSD)"
+      },
+      {
+        "section": "容量",
+        "name": "Maximum Storage Capacity",
+        "value": "54 TB w/SAS drives；120 TB w/Nearline SAS drives"
+      },
+      {
+        "section": "容量",
+        "name": "LUNs",
+        "value": "Max. 1024"
+      },
+      {
+        "section": "数据保护",
+        "name": "Snapshots",
+        "value": "Max. 1024"
+      },
+      {
+        "section": "RAID",
+        "name": "RAID levels",
+        "value": "0, 1, 1+0, 5, 5+0 and 6"
+      }
+    ],
+    "summary": "2009 年彩页把 ETERNUS DX60 和 ETERNUS DX80 分成两列，DX80 列是 4 或 8 Gbit/s FC，最多 120 盘。",
+    "basis": "pdftotext 后对照表右列标题是 ETERNUS DX80。左列 DX60 的 4 Gbit/s、1 GB/2 GB 缓存、2–24 盘、Max. 512 LUN 未抄。正文写 ETERNUS DX80 is the first entry level system which offers 8 Gbit/s Fibre Channel connectivity。版权 © 2009 Fujitsu Technology Solutions GmbH。这是第一代 DX80，不是 DX80 S2。DX80 S2 数据表的 16 Gbit/s FC 和最大 480 TB 未写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://cdn.pdf-s.com/wp-content/uploads/2025/11/632/fujitsu-eternus-dx-eternus-dx80-rack-2u-0-9-tb-standard.pdf",
+      "https://www.baseitltd.com/assets/uploaded/files/documents/fujitsueternus-dx80s2-datasheet.pdf",
+      "https://support.ts.fujitsu.com/prim_supportcd/SVSSoftware/Software/Hints_and_readmes/English/Storage_Solutions/ETERNUS_DX_en/eternusb.htm"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "DX80",
+    "alias_written": "",
+    "pdf_filename": "存储-富士通/fujitsu-eternus-dx-eternus-dx80-rack-2u-0-9-tb-standard.pdf",
+    "field_count": 10,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 6290,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-00960",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "富士通/Fujitsu",
+    "series": "ETERNUS DX",
+    "model": "DX80 S3",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "富士通",
+    "page_url": "https://www.fujitsu.com/global/products/computing/storage/disk/eternus-dx/feature/strsys-c11.html",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "富士通把 DX80 写到 S2，S3 入门型号是 DX60 S3、DX100 S3、DX200 S3，没有 DX80 S3。",
+    "basis": "功能支持页列出 ETERNUS DX80/DX80 S2，以及 DX60 S5/S4/S3，没有 DX80 S3。电源同步装置指南前言的 S2 是 DX60 S2/DX80 S2/DX90 S2，S3 入门是 DX60 S3/DX100 S3/DX200 S3。没有 DX80 S3 数据表。未把 DX80 S2 的 120 盘或 DX100 S3 的规格写入。支持页不是穷尽历史型号的清单，不记删除候选。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.fujitsu.com/global/products/computing/storage/disk/eternus-dx/feature/strsys-c11.html",
+      "https://www.fujitsu.com/au/products/computing/storage/disk/eternus-dx/feature/strsys-d18.html",
+      "https://sp.ts.fujitsu.com/dmsp/Publications/public/P3AM-8012-EN.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  }
+]
