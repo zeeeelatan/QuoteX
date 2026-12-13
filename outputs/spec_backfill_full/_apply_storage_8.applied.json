@@ -1,0 +1,1387 @@
+[
+  {
+    "standard_id": "STO-01587",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor VTL3605",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "华为支持",
+    "page_url": "https://support.huawei.ru/enterprise/en/scale-out-storage/oceanstor-vtl3605-pid-14583",
+    "fields": [],
+    "summary": "华为支持页能打开 OceanStor VTL3605 产品名，但没有规格表。",
+    "basis": "support.huawei.ru 产品页标题为 OceanStor VTL3605，正文只有 “Sorry, no software is released for this product.”。enterprise.huawei.com 存储目录列出的是 VTL3500、VTL6000、VTL6900，没有 VTL3605 规格。第三方手册站没有可核对的规格表，未采用。未把 VTL3500 或 VTL6000 的数字抄过来。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://support.huawei.ru/enterprise/en/scale-out-storage/oceanstor-vtl3605-pid-14583",
+      "http://enterprise.huawei.com/ru/products/itapp/storage/index.htm",
+      "https://enterprise.huawei.com/ru/products/itapp/storage/san-product/hw-198283.htm"
+    ],
+    "delete_proof": "",
+    "alias": "",
+    "pdf_url": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-01588",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor VTL6000",
+    "disposition": "待核",
+    "official_model": "OceanStor VTL6000",
+    "source_kind": "官网",
+    "source_name": "华为企业业务",
+    "page_url": "http://enterprise.huawei.com/ru/products/itapp/storage/san-product/hw-198289.htm",
+    "fields": [
+      {
+        "section": "硬件",
+        "name": "Type of hard disk",
+        "value": "1TB SATA disk (7,200 rpm)"
+      },
+      {
+        "section": "硬件",
+        "name": "Max. number of hard disks",
+        "value": "192"
+      },
+      {
+        "section": "端口",
+        "name": "Max. number of host ports",
+        "value": "Two 4Gbps FC ports + two 1 Gbps iSCSI ports, or four 4Gbps FC ports + four 1Gbps iSCSI ports"
+      },
+      {
+        "section": "容量",
+        "name": "Number of virtual libraries",
+        "value": "256"
+      },
+      {
+        "section": "容量",
+        "name": "Number of virtual tape drives",
+        "value": "2,048"
+      },
+      {
+        "section": "容量",
+        "name": "Number of virtual tapes",
+        "value": "131,070"
+      },
+      {
+        "section": "软件",
+        "name": "RAID level",
+        "value": "0, 1, 5, 6"
+      },
+      {
+        "section": "性能",
+        "name": "Backup performance",
+        "value": "1,400Mbps"
+      },
+      {
+        "section": "软件",
+        "name": "Data compression ratio",
+        "value": "2:1"
+      },
+      {
+        "section": "软件",
+        "name": "Disk spin-down",
+        "value": "Supported"
+      },
+      {
+        "section": "软件",
+        "name": "Deduplication",
+        "value": "Optional"
+      },
+      {
+        "section": "软件",
+        "name": "NDMP",
+        "value": "Supported"
+      }
+    ],
+    "summary": "华为企业网站规格表的型号就是 OceanStor VTL6000。",
+    "basis": "enterprise.huawei.com 产品页标题为 OceanStor VTL6000，规格表单列给出硬盘 1TB SATA (7,200 rpm)、最大硬盘数 192、主机端口、虚拟带库 256、虚拟磁带机 2,048、虚拟磁带 131,070、RAID 0/1/5/6、备份性能 1,400Mbps。另有一份 2012 年华为版权数据表放在经销商站点，数字为 1TB/2TB、9TB/hr、8Gb FC，与该官网表不一致，字段未采用那份表。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "中",
+    "searched_urls": [
+      "http://enterprise.huawei.com/ru/products/itapp/storage/san-product/hw-198289.htm",
+      "https://www.karma-group.ru/upload/iblock/a3b/VTL6000.60bae612207b287058994db4e2651d3d62.pdf",
+      "http://enterprise.huawei.com/ru/products/itapp/storage/index.htm"
+    ],
+    "delete_proof": "",
+    "alias": "",
+    "pdf_url": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-01590",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "S5500T disk enclosure",
+    "disposition": "待核",
+    "official_model": "OceanStor S5500T",
+    "source_kind": "官网",
+    "source_name": "华为企业业务",
+    "page_url": "http://enterprise.huawei.com/nla/products/itapp/storage/san-product/hw-357234.htm",
+    "fields": [
+      {
+        "section": "硬盘框",
+        "name": "2 U disk enclosure",
+        "value": "≤ 307 W"
+      },
+      {
+        "section": "硬盘框",
+        "name": "4 U disk enclosure",
+        "value": "≤ 527 W"
+      },
+      {
+        "section": "硬盘框",
+        "name": "2 U SAS disk enclosure",
+        "value": "≤ 14.9 kg"
+      },
+      {
+        "section": "硬盘框",
+        "name": "4 U SAS disk enclosure",
+        "value": "≤ 25.2 kg"
+      },
+      {
+        "section": "尺寸",
+        "name": "2 U disk enclosure",
+        "value": "86.1 m x 446 mm x 412 mm"
+      },
+      {
+        "section": "尺寸",
+        "name": "4 U disk enclosure",
+        "value": "175 m x 446 mm x 412 mm"
+      }
+    ],
+    "summary": "官网没有单独型号 “S5500T disk enclosure”，硬盘框尺寸写在 OceanStor S5500T 所在的系列表里。",
+    "basis": "产品页型号行是 S2600T、S5500T、S5600T、S5800T、S6800T。S5500T 格写 2 U disk enclosure ≤ 307 W、4 U disk enclosure ≤ 527 W，重量格写 2 U SAS disk enclosure ≤ 14.9 kg、4 U SAS disk enclosure ≤ 25.2 kg。2U/4U 硬盘框尺寸格 colspan 覆盖 S5500T 到 S6800T，原文是 “86.1 m x 446 mm x 412 mm” 和 “175 m x 446 mm x 412 mm”。未抄 S2600T 那一格的 4U 尺寸，也未把控制框尺寸当作硬盘框。库内名称不是独立订货型号，按系列级参数记录。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "中",
+    "searched_urls": [
+      "http://enterprise.huawei.com/nla/products/itapp/storage/san-product/hw-357234.htm",
+      "http://enterprise.huawei.com/ucmf/groups/entpublic/documents/enterprise_webasset/hw_131848.pdf"
+    ],
+    "delete_proof": "",
+    "alias": "",
+    "pdf_url": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 6,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-03206",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor Dorado",
+    "model": "Dorado 18800K V6",
+    "disposition": "待核",
+    "official_model": "OceanStor Dorado 18800K V6",
+    "source_kind": "官网",
+    "source_name": "华为支持",
+    "page_url": "https://support.huawei.com/enterprise/zh/doc/EDOC1100214999/426cffd9",
+    "fields": [
+      {
+        "section": "型号",
+        "name": "产品型号",
+        "value": "OceanStor Dorado 18800K V6"
+      },
+      {
+        "section": "软件",
+        "name": "支持版本",
+        "value": "6.0.1、6.1.0、6.1.2、6.1.3、6.1.5、6.1.6、6.1.7、6.1.8"
+      }
+    ],
+    "summary": "华为产品描述把该机写成 OceanStor Dorado 18800K V6，并列出 6.0.1 到 6.1.8 的支持版本。",
+    "basis": "浏览器打开《OceanStor Dorado 18800K V6 6.x 产品描述》前言，产品型号格为 OceanStor Dorado 18800K V6，支持版本为 6.0.1、6.1.0、6.1.2、6.1.3、6.1.5、6.1.6、6.1.7、6.1.8。同文档“产品规格”页只写“具体的规格描述请参见规格查询”，规格查询站要求登录，硬件数字未抄。e.huawei.com 的 18500/18800 V6 规格表只有 18500 V6 和 18800 V6 两列，没有 18800K，未使用那两列。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://support.huawei.com/enterprise/zh/doc/EDOC1100214999/426cffd9",
+      "https://support.huawei.com/enterprise/zh/doc/EDOC1100214999/a2a3ab82",
+      "https://e.huawei.com/cn/products/storage/all-flash-storage/dorado-8000-18000-v6",
+      "https://info.support.huawei.com/storage/spec/#/home"
+    ],
+    "delete_proof": "",
+    "alias": "",
+    "pdf_url": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 2,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "页面需要浏览器渲染，正文里没有看到型号"
+  },
+  {
+    "standard_id": "STO-03184",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor Dorado",
+    "model": "Dorado 2100 G2",
+    "disposition": "待核",
+    "official_model": "OceanStor Dorado2100 G2",
+    "source_kind": "官网",
+    "source_name": "华为企业业务",
+    "page_url": "http://enterprise.huawei.com/nla/products/itapp/storage/san-product/hw-357232.htm",
+    "fields": [
+      {
+        "section": "硬件",
+        "name": "Number of controllers",
+        "value": "2"
+      },
+      {
+        "section": "硬件",
+        "name": "Controller working mode",
+        "value": "Active-Active"
+      },
+      {
+        "section": "端口",
+        "name": "Front-end host port",
+        "value": "8 Gbit/s Fiber Channel/10 Gbit/s iSCSI (ToE)/40 Gbit/s InfiniBand QDR"
+      },
+      {
+        "section": "端口",
+        "name": "Number of onboard I/O ports",
+        "value": "8 x 8 Gbit/s Fibre Channel"
+      },
+      {
+        "section": "端口",
+        "name": "Supported maximum number of I/O modules",
+        "value": "2"
+      },
+      {
+        "section": "扩展",
+        "name": "Supported maximum number of expansion disk enclosures",
+        "value": "3"
+      },
+      {
+        "section": "性能",
+        "name": "Bandwidth",
+        "value": "10 GB/s"
+      },
+      {
+        "section": "性能",
+        "name": "IOPS",
+        "value": "600,000"
+      },
+      {
+        "section": "性能",
+        "name": "Access latency",
+        "value": "500 μs"
+      },
+      {
+        "section": "软件",
+        "name": "Raid Level",
+        "value": "0,5,10"
+      },
+      {
+        "section": "软件",
+        "name": "Supported maximum number of hosts",
+        "value": "512"
+      },
+      {
+        "section": "软件",
+        "name": "Supported maximum number of LUNs",
+        "value": "2,048"
+      }
+    ],
+    "summary": "官网型号写成 OceanStor Dorado2100 G2，库内型号在 Dorado 和 2100 之间多了一个空格。",
+    "basis": "写法偏差：空格。enterprise.huawei.com 产品页标题为 OceanStor Dorado2100 G2，规格表 Model 为 Dorado2100 G2。控制器 2、Active-Active、板载 8 x 8 Gbit/s Fibre Channel、最大扩展硬盘框 3、带宽 10 GB/s、IOPS 600,000、时延 500 μs、RAID 0,5,10、主机 512、LUN 2,048 都来自该表。未使用现行 OceanStor Dorado 2100（无 G2）彩页，那是另一代产品。",
+    "confidence": "高",
+    "searched_urls": [
+      "http://enterprise.huawei.com/nla/products/itapp/storage/san-product/hw-357232.htm",
+      "https://support.huawei.com/enterprise/zh/flash-storage/oceanstor-dorado2100-g2-pid-8384685",
+      "https://e.huawei.com/en/products/storage/all-flash-storage/oceanstor-dorado-2100"
+    ],
+    "alias": "Dorado2100 G2",
+    "delete_proof": "",
+    "pdf_url": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-03190",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor Dorado",
+    "model": "Dorado 5100",
+    "disposition": "待核",
+    "official_model": "OceanStor Dorado5100",
+    "source_kind": "官网",
+    "source_name": "华为企业业务",
+    "page_url": "https://enterprise.huawei.com/ru/products/itapp/storage/san-product/hw-345411.htm",
+    "fields": [
+      {
+        "section": "硬件",
+        "name": "Количество контроллеров",
+        "value": "2"
+      },
+      {
+        "section": "硬件",
+        "name": "Рабочий режим контроллеров",
+        "value": "Активный-активный"
+      },
+      {
+        "section": "端口",
+        "name": "Тип внешних портов",
+        "value": "8 Гбит/c FC/10 GE (iSCSI)"
+      },
+      {
+        "section": "端口",
+        "name": "Тип внутренних портов",
+        "value": "широкие порты 6Гбит/c SAS 2.0"
+      },
+      {
+        "section": "端口",
+        "name": "Максимальное кол-во модулей расширения ввода/вывода",
+        "value": "12"
+      },
+      {
+        "section": "扩展",
+        "name": "Максимальное количество полок дисков",
+        "value": "4"
+      },
+      {
+        "section": "性能",
+        "name": "Максимальная полоса пропускания",
+        "value": "12 Гбит/с"
+      },
+      {
+        "section": "性能",
+        "name": "Максимальное значение IOPS",
+        "value": "1000000"
+      },
+      {
+        "section": "性能",
+        "name": "Задержка доступа",
+        "value": "500 мс"
+      },
+      {
+        "section": "性能",
+        "name": "SPC-1 IOPS™",
+        "value": "600,052.49"
+      },
+      {
+        "section": "软件",
+        "name": "Уровни RAID",
+        "value": "0, 1, 5, 10"
+      },
+      {
+        "section": "尺寸",
+        "name": "Размеры (Ш х В х Г)",
+        "value": "Полка контроллера: 175 мм x 446 мм x 502 мм; Полка дисков: 86,1 мм x 446 мм x 412 мм"
+      }
+    ],
+    "summary": "官网型号写成 OceanStor Dorado5100，库内型号在 Dorado 和 5100 之间多了一个空格。",
+    "basis": "写法偏差：空格。enterprise.huawei.com 俄语产品页标题为 OceanStor Dorado5100，规格表型号为 Dorado5100。上列数字按该表原文抄录，包括带宽 “12 Гбит/с” 和访问延迟 “500 мс”。支持页有 OceanStor Dorado5100 产品文档目录，未从中另抄一套数字。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://enterprise.huawei.com/ru/products/itapp/storage/san-product/hw-345411.htm",
+      "https://support.huawei.com/enterprise/zh/flash-storage/oceanstor-dorado5100-pid-7963948",
+      "https://www.spcresults.org/sites/default/files/results/A00119/a00119_Huawei_Dorado5100_SPC-1_executive-summary.pdf"
+    ],
+    "alias": "Dorado5100",
+    "delete_proof": "",
+    "pdf_url": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-03193",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor Dorado",
+    "model": "Dorado 5500 V700R001C00",
+    "disposition": "待核",
+    "official_model": "OceanStor Dorado 5500 V6",
+    "source_kind": "官网",
+    "source_name": "华为企业业务",
+    "page_url": "https://e.huawei.com/cn/documents/products/storage/7a2d319bccf244c4ae8f27f00ee95812",
+    "pdf_url": "https://e.huawei.com/marketingcloud/pep/asset/20000001/Material/62a68008ef564981a27ad9e12fba9932/M3T1A590N1145040287995556084/_CN_OceanStor%20%20Dorado%205300%205500%205600%20V6%E5%85%A8%E9%97%AA%E5%AD%98%E5%AD%98%E5%82%A8%E7%B3%BB%E7%BB%9FV700R001C00%E5%BD%A9%E9%A1%B5_2024H2_.pdf",
+    "fields": [
+      {
+        "section": "硬件",
+        "name": "最大缓存（双控，随控制器扩展）",
+        "value": "384 GB-4 TB"
+      },
+      {
+        "section": "协议",
+        "name": "支持的存储协议",
+        "value": "FC, iSCSI, FC-NVMe, NVMe over RoCE , NFS, CIFS, NDMP, S3*, NFS over RDMA"
+      },
+      {
+        "section": "端口",
+        "name": "前端通道端口类型",
+        "value": "8/16/32/64Gbit/s FC/FC-NVMe, 10/25/40/100 GbE, 25/100 Gb NVMe over RoCE/NFS over RDMA"
+      },
+      {
+        "section": "端口",
+        "name": "后端通道端口类型",
+        "value": "100G RDMA/SAS 3.0"
+      },
+      {
+        "section": "端口",
+        "name": "最大可热插拔I/O模块数/控制框",
+        "value": "12"
+      },
+      {
+        "section": "端口",
+        "name": "最大前端主机接口数/控制框",
+        "value": "48"
+      },
+      {
+        "section": "硬件",
+        "name": "支持SCM",
+        "value": "800 GB/1.6TB SCM"
+      },
+      {
+        "section": "软件",
+        "name": "RAID支持",
+        "value": "RAID 10*, RAID 5, RAID 6, RAID-TP （容忍3盘同时失效）以及跨框RAID*"
+      },
+      {
+        "section": "尺寸",
+        "name": "SAS控制框",
+        "value": "86.1mm × 447mm × 820mm"
+      },
+      {
+        "section": "尺寸",
+        "name": "NVMe控制框",
+        "value": "86.1mm × 447mm × 920mm"
+      },
+      {
+        "section": "重量",
+        "name": "SAS控制框",
+        "value": "≤ 45kg"
+      },
+      {
+        "section": "重量",
+        "name": "NVMe控制框",
+        "value": "≤ 50kg"
+      }
+    ],
+    "summary": "华为 V700R001C00 彩页的规格表把这一列写成 OceanStor Dorado 5500 V6。库内把软件版本号放在型号后面。",
+    "basis": "彩页文件名是 OceanStor Dorado 5300/5500/5600 V6 全闪存存储系统 V700R001C00 彩页（2024H2），正文规格表型号为 OceanStor Dorado 5500 V6。缓存 384 GB-4 TB 只在 5500 V6 列。I/O 模块 12、前端接口 48、SAS 控制框 820mm、NVMe 控制框 920mm、重量 ≤45kg / ≤50kg 是 5500 V6 与 5600 V6 的合并格，5300 V6 另为 6 个 I/O 模块、40 个前端接口、520mm/620mm、≤30kg/≤32kg，未抄 5300 列。协议、端口类型、SCM、RAID 为三列合并格。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://e.huawei.com/cn/documents/products/storage/7a2d319bccf244c4ae8f27f00ee95812",
+      "https://e.huawei.com/marketingcloud/pep/asset/20000001/Material/62a68008ef564981a27ad9e12fba9932/M3T1A590N1145040287995556084/_CN_OceanStor%20%20Dorado%205300%205500%205600%20V6%E5%85%A8%E9%97%AA%E5%AD%98%E5%AD%98%E5%82%A8%E7%B3%BB%E7%BB%9FV700R001C00%E5%BD%A9%E9%A1%B5_2024H2_.pdf"
+    ],
+    "alias": "V700R001C00",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-03195",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor Dorado",
+    "model": "Dorado 5800 V6",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "华为支持",
+    "page_url": "https://support.huawei.com/enterprise/zh/flash-storage/oceanstor-dorado-series-pid-262794301",
+    "fields": [],
+    "summary": "华为 Dorado V6 文档列出的型号里没有 Dorado 5800 V6。",
+    "basis": "支持文档的 V6 型号是 Dorado 3000/5000/5300/5500/5600/5600K/6000/6800/8000/18000/18500/18800/18800K。e.huawei.com 18500/18800 V6 产品页规格表也只有 18500 V6 和 18800 V6。没有 Dorado 5800 V6 的规格列。未改记成 OceanStor 5800 V5 或 Dorado 5600 V6。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://support.huawei.com/enterprise/zh/flash-storage/oceanstor-dorado-series-pid-262794301",
+      "https://support.huawei.com/enterprise/zh/doc/EDOC1100215029",
+      "https://e.huawei.com/cn/products/storage/all-flash-storage/dorado-8000-18000-v6",
+      "https://support.huawei.com/enterprise/zh/doc/EDOC1100341275"
+    ],
+    "delete_proof": "",
+    "alias": "",
+    "pdf_url": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-01608",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor SNS",
+    "model": "SNS2120",
+    "disposition": "待核",
+    "official_model": "OceanStor SNS2120",
+    "source_kind": "三方",
+    "source_name": "存储在线",
+    "page_url": "https://www.dostor.com/subject/huawei1105/product_sns2120.html",
+    "fields": [
+      {
+        "section": "端口",
+        "name": "端口数",
+        "value": "FC端口：8-20个8Gbps（支持4端口小粒度激活）；堆叠端口：4个10Gbps（可升级到20Gbps)"
+      },
+      {
+        "section": "端口",
+        "name": "端口类型",
+        "value": "通用、自适应，支持Fabric/P2P/LOOP等类型"
+      },
+      {
+        "section": "端口",
+        "name": "端口速率",
+        "value": "通用、自适应，支持8/4/2Gbps、10/20Gbps全双工"
+      },
+      {
+        "section": "性能",
+        "name": "交换时延",
+        "value": "<0.2μsec @ 8 Gbps，Cut-through路由"
+      },
+      {
+        "section": "性能",
+        "name": "背板带宽",
+        "value": "端到端无阻塞的结构，544Gbps全带宽"
+      },
+      {
+        "section": "性能",
+        "name": "点到点带宽",
+        "value": "FC端口：1700 MB/s全双工；堆叠端口：5100 MB/s全双工"
+      },
+      {
+        "section": "帧",
+        "name": "最大帧大小",
+        "value": "2148 字节（2112 字节载荷）"
+      },
+      {
+        "section": "电源",
+        "name": "电源",
+        "value": "AC 100V（1A）～240V（0.5A），50～60Hz"
+      },
+      {
+        "section": "电源",
+        "name": "功耗",
+        "value": "<120W"
+      },
+      {
+        "section": "尺寸",
+        "name": "尺寸",
+        "value": "1U, 43.2mm (H)*432mm(W)*500mm(D)"
+      },
+      {
+        "section": "重量",
+        "name": "重量",
+        "value": "8.16 kg（双电源）"
+      }
+    ],
+    "summary": "存储在线华为存储专区的规格表型号是 SNS2120。华为支持公告能对上这个产品名，但没有把规格表再登出来。",
+    "basis": "dostor.com 页面标题为 OceanStor SNS2120，规格表“型号”为 SNS2120，端口、时延、544Gbps、尺寸和重量按该表抄录。support.huawei.com 生命周期公告标题为 OceanStor SNS2120&SNS5120 End of Life Announcement 和 End of Service and Support Announcement，没有规格数字。现行企业网站交换机页是 SNS2124/2224/2248，未把 2124 的规格抄过来。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.dostor.com/subject/huawei1105/product_sns2120.html",
+      "https://support.huawei.com/enterprise/en/bulletins-product/life-cycle-notices/oceanstor-sns-switch-pid-1709168940476",
+      "http://enterprise.huawei.com/nla/products/itapp/storage/san-product/hw-357229.htm"
+    ],
+    "delete_proof": "",
+    "alias": "",
+    "pdf_url": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 11,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-01609",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor SNS",
+    "model": "SNS2120-M80",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "华为支持",
+    "page_url": "https://support.huawei.com/enterprise/en/bulletins-product/life-cycle-notices/oceanstor-sns-switch-pid-1709168940476",
+    "fields": [],
+    "summary": "没有找到型号 SNS2120-M80 的规格表。",
+    "basis": "华为 SNS 生命周期公告写的是 OceanStor SNS2120 和 SNS5120，没有 SNS2120-M80。存储在线规格表型号也是 SNS2120，没有 -M80 订货行。未把 SNS2120 的端口数记到这个型号上。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://support.huawei.com/enterprise/en/bulletins-product/life-cycle-notices/oceanstor-sns-switch-pid-1709168940476",
+      "https://www.dostor.com/subject/huawei1105/product_sns2120.html",
+      "http://enterprise.huawei.com/nla/products/itapp/storage/san-product/hw-357229.htm"
+    ],
+    "delete_proof": "",
+    "alias": "",
+    "pdf_url": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-01617",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor SNS",
+    "model": "SNS5120",
+    "disposition": "待核",
+    "official_model": "OceanStor SNS5120",
+    "source_kind": "三方",
+    "source_name": "存储在线",
+    "page_url": "https://www.dostor.com/subject/huawei1105/product_sns5120.html",
+    "fields": [
+      {
+        "section": "端口",
+        "name": "端口数",
+        "value": "FC端口：16-256个8Gbps (支持16端口粒度升级)"
+      },
+      {
+        "section": "端口",
+        "name": "端口模块/机箱",
+        "value": "单台支持16 到 128个光纤通道 8/4/2 Gbps 端口，最大 8 个热插拔插片"
+      },
+      {
+        "section": "端口",
+        "name": "端口类型",
+        "value": "通用、自适应，支持Fabric/P2P/LOOP等类型"
+      },
+      {
+        "section": "性能",
+        "name": "速率/时延",
+        "value": "1.0625/2.125/4.250/8.50 Gbps / <0.2μsec @ 8 Gbps"
+      },
+      {
+        "section": "性能",
+        "name": "总体带宽",
+        "value": "1×SNS5120 – 816Gbps（全双工），2×SNS5120 HyperStack – 1632 Gbps（全双工），无阻塞HyperStack架构"
+      },
+      {
+        "section": "帧",
+        "name": "最大帧大小",
+        "value": "2148 字节（2112 字节载荷）"
+      },
+      {
+        "section": "电源",
+        "name": "电源",
+        "value": "AC 100V（10A）～240V（4.2A），47～63Hz"
+      },
+      {
+        "section": "电源",
+        "name": "功耗",
+        "value": "<1008W"
+      },
+      {
+        "section": "尺寸",
+        "name": "尺寸",
+        "value": "4U, 179mm(H) *431mm(W) * 673mm(D)"
+      },
+      {
+        "section": "重量",
+        "name": "重量",
+        "value": "<40.82 kg"
+      }
+    ],
+    "summary": "存储在线华为存储专区的规格表型号是 SNS5120。",
+    "basis": "dostor.com 页面标题为 OceanStor SNS5120，规格表“型号”为 SNS5120。端口、816Gbps、功耗、4U 尺寸按该表抄录。华为生命周期公告标题含 OceanStor SNS5120，没有另附规格表。未使用 SNS2120 的 1U 规格。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.dostor.com/subject/huawei1105/product_sns5120.html",
+      "https://support.huawei.com/enterprise/en/bulletins-product/life-cycle-notices/oceanstor-sns-switch-pid-1709168940476"
+    ],
+    "delete_proof": "",
+    "alias": "",
+    "pdf_url": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 10,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-01622",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "VCN",
+    "model": "VCN3010",
+    "disposition": "完全匹配",
+    "official_model": "VCN3010",
+    "source_kind": "官网",
+    "source_name": "华为支持",
+    "page_url": "https://support.huawei.com/enterprise/zh/scale-out-storage/vcn3010-pid-21565781",
+    "fields": [
+      {
+        "section": "定位",
+        "name": "产品说明",
+        "value": "VCN是基于行业视频监控业务需求，结合专业存储产品而定制开发的一体化智能视频监控产品。"
+      },
+      {
+        "section": "性能",
+        "name": "接入与转发",
+        "value": "VCN3010能提供256路或者512Mbps媒体分发转发/媒体存储/摄像机接入能力。"
+      }
+    ],
+    "summary": "华为支持产品页的型号就是 VCN3010，并写了 256 路或 512Mbps 的接入转发能力。",
+    "basis": "浏览器打开 support.huawei.com 的 VCN3010 产品页，正文为上述两句。文档区只有 VCN3010&VCN3020 安装多媒体，没有单独的硬件规格表。经销商页把 VCN3010 和 VCN3020 排在同一张表，未采用。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://support.huawei.com/enterprise/zh/scale-out-storage/vcn3010-pid-21565781",
+      "https://support.huawei.com/enterprise/en/bulletins-product/cloud-intelligent-video-surveillance-pid-1652084867985"
+    ],
+    "delete_proof": "",
+    "alias": "",
+    "pdf_url": "",
+    "written": true,
+    "new_model": "VCN3010",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 2,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 3572,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-01455",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华录/Hualu",
+    "series": "DA",
+    "model": "DA-BH7010",
+    "disposition": "系列级参数",
+    "official_model": "DA-BH7010系列",
+    "source_kind": "官网",
+    "source_name": "华录光存储研究院（大连）",
+    "page_url": "http://hualustor.com/index.php",
+    "pdf_url": "http://www.hualustor.com/uploadfile/%E8%93%9D%E5%85%89%E5%AD%98%E5%82%A8DA-BH7010%E7%B3%BB%E5%88%97.pdf",
+    "fields": [
+      {
+        "section": "容量",
+        "name": "支持光盘匣数量",
+        "value": "最小配置 152；最大配置（单机柜）532"
+      },
+      {
+        "section": "容量",
+        "name": "最大容量",
+        "value": "最小配置 0.5PB；最大配置（单机柜）1.9PB"
+      },
+      {
+        "section": "光驱",
+        "name": "光驱数量",
+        "value": "最小配置 6；最大配置（单机柜）18"
+      },
+      {
+        "section": "性能",
+        "name": "数据传输速度",
+        "value": "最小配置 Max.360MB/s；最大配置（单机柜）Max.1080MB/s"
+      },
+      {
+        "section": "接口",
+        "name": "主机接口",
+        "value": "SAS"
+      },
+      {
+        "section": "尺寸",
+        "name": "设备高度",
+        "value": "最小配置 17U；最大配置（单机柜）47U"
+      },
+      {
+        "section": "电源",
+        "name": "电源",
+        "value": "DC +24V,+12V"
+      }
+    ],
+    "summary": "华录官网 PDF 的规格标题是 DA-BH7010 系列，基本单元型号是 DA-BH7010A1U。",
+    "basis": "hualustor.com 上传的《蓝光存储 DA-BH7010系列》PDF，规格节标题为 DA-BH7010 系列。产品型号行分别是基本单元 DA-BH7010A1U、冷扩展单元 DA-BE8011、温扩展单元 DA-BE7010A1U。最小/最大配置表是系列表，不是某一扩展单元单独的列。光盘匣型号 DA-BM3610UR 未写入本条。",
+    "confidence": "高",
+    "searched_urls": [
+      "http://www.hualustor.com/uploadfile/%E8%93%9D%E5%85%89%E5%AD%98%E5%82%A8DA-BH7010%E7%B3%BB%E5%88%97.pdf",
+      "http://hualustor.com/index.php",
+      "http://www.hualustor.com/3g/index.php?i=1&p=pro_list2"
+    ],
+    "alias": "DA-BH7010A1U",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "DA-BH7010",
+    "alias_written": "",
+    "pdf_filename": "存储-华录/蓝光存储DA-BH7010系列.pdf",
+    "field_count": 7,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 6757,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-01456",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华录/Hualu",
+    "series": "DA",
+    "model": "DA-BH8010",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "华录光存储研究院（大连）",
+    "page_url": "http://hualustor.com/index.php",
+    "fields": [],
+    "summary": "华录光存储官网现在列出的光盘库是 DA-BH6010 和 DA-BH7010，没有 DA-BH8010 的规格表。",
+    "basis": "hualustor.com 首页产品是 DA-BH7010。同站 DA-BH7010 系列 PDF 和产品列表页没有 DA-BH8010。新闻稿和经销商页面提到 DA-BH8010 或 DA-8010，但不是厂商规格表，未采用。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://hualustor.com/index.php",
+      "http://www.hualustor.com/uploadfile/%E8%93%9D%E5%85%89%E5%AD%98%E5%82%A8DA-BH7010%E7%B3%BB%E5%88%97.pdf",
+      "http://www.hualustor.com/3g/index.php?i=1&p=pro_list2"
+    ],
+    "delete_proof": "",
+    "alias": "",
+    "pdf_url": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-00251",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "博科/Brocade",
+    "series": "Brocade 300",
+    "model": "BR-310",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "Broadcom",
+    "page_url": "https://docs.broadcom.com/doc/12381116",
+    "pdf_url": "https://docs.broadcom.com/doc/12381116",
+    "fields": [],
+    "summary": "Broadcom 停产通知里的完整订货号是 BR-310-B-0008，产品名是 Brocade 310。库内只有 BR-310。",
+    "basis": "《Brocade 310 Entry Level Switch》EOL 通知列出的整机订货号是 BR-310-B-0008，说明为 “310,8P,W/O E-PORT,8GB SWL SFPS,BR”。没有单独的 BR-310 规格行。4Gb 与 8Gb 光模块对应不同后缀，裸型号不能确定是哪一档。库内系列写成 Brocade 300，官网产品名是 Brocade 310。未把 8 端口规格直接记到 BR-310。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://docs.broadcom.com/doc/12381116",
+      "https://docs.broadcom.com/doc/Brocade-300-EOL-OT",
+      "http://www.chinagkong.com/products/1_3374700.html"
+    ],
+    "delete_proof": "",
+    "alias": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "系列里有多款，不能确定是哪一款"
+  },
+  {
+    "standard_id": "STO-00252",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "博科/Brocade",
+    "series": "Brocade 300",
+    "model": "BR-310-0008",
+    "disposition": "待核",
+    "official_model": "BR-310-B-0008",
+    "source_kind": "官网",
+    "source_name": "Broadcom",
+    "page_url": "https://docs.broadcom.com/doc/12381116",
+    "pdf_url": "https://docs.broadcom.com/doc/12381116",
+    "fields": [
+      {
+        "section": "订货",
+        "name": "Brocade Part Number",
+        "value": "BR-310-B-0008"
+      },
+      {
+        "section": "订货",
+        "name": "Description",
+        "value": "310,8P,W/O E-PORT,8GB SWL SFPS,BR"
+      },
+      {
+        "section": "产品",
+        "name": "Product",
+        "value": "Brocade 310 SAN Switch"
+      }
+    ],
+    "summary": "Broadcom 停产通知的对应订货号是 BR-310-B-0008，说明为 8 端口、不带 E-Port、8Gb 短波光模块。",
+    "basis": "写法偏差：订货码中的 B。EOL 通知产品名是 Brocade 310，整机行只有 BR-310-B-0008，描述原文 “310,8P,W/O E-PORT,8GB SWL SFPS,BR”。Brocade 300 的停产清单没有 BR-310。工控行业信息网把 BR-310-0008 写成 8 端口激活、含 8 个 8Gb/s 短波 SFP、不支持级联，与 EOL 的 W/O E-PORT 一致，字段仍以 Broadcom 原文为准。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://docs.broadcom.com/doc/12381116",
+      "https://docs.broadcom.com/doc/Brocade-300-EOL-OT",
+      "http://www.chinagkong.com/products/1_3374700.html"
+    ],
+    "alias": "Brocade 310",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 3,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00253",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "博科/Brocade",
+    "series": "Brocade 300",
+    "model": "BR-310-B-0008",
+    "disposition": "待核",
+    "official_model": "BR-310-B-0008",
+    "source_kind": "官网",
+    "source_name": "Broadcom",
+    "page_url": "https://docs.broadcom.com/doc/12381116",
+    "pdf_url": "https://docs.broadcom.com/doc/12381116",
+    "fields": [
+      {
+        "section": "订货",
+        "name": "Brocade Part Number",
+        "value": "BR-310-B-0008"
+      },
+      {
+        "section": "订货",
+        "name": "Description",
+        "value": "310,8P,W/O E-PORT,8GB SWL SFPS,BR"
+      },
+      {
+        "section": "产品",
+        "name": "Product",
+        "value": "Brocade 310 Entry Level Switch"
+      },
+      {
+        "section": "生命周期",
+        "name": "EOL Notification Date",
+        "value": "October 26, 2017"
+      },
+      {
+        "section": "生命周期",
+        "name": "End-of-Support (EOS) Date",
+        "value": "April 26, 2023"
+      }
+    ],
+    "summary": "Broadcom 停产通知原样列出订货号 BR-310-B-0008，属于 Brocade 310。",
+    "basis": "《Brocade 310 Entry Level Switch and Associated Field Replaceable Units Product End-of-Life Notice》Version 1.1 的订货表：BR-310-B-0008，Description “310,8P,W/O E-PORT,8GB SWL SFPS,BR”。EOL 通知日 October 26, 2017，EOS April 26, 2023。库内系列写成 Brocade 300，官网产品名是 Brocade 310。未把 Brocade 300 的 16 口或 24 口行抄过来。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "高",
+    "searched_urls": [
+      "https://docs.broadcom.com/doc/12381116",
+      "https://docs.broadcom.com/doc/Brocade-300-EOL-OT"
+    ],
+    "alias": "Brocade 310",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 5,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00254",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "博科/Brocade",
+    "series": "Brocade 300",
+    "model": "BR-320",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "Broadcom",
+    "page_url": "https://docs.broadcom.com/doc/Brocade-300-EOL-OT",
+    "pdf_url": "https://docs.broadcom.com/doc/Brocade-300-EOL-OT",
+    "fields": [],
+    "summary": "Broadcom 停产通知里的完整订货号是 BR-320-B-0008，没有单独的 BR-320 规格行。",
+    "basis": "Brocade 300 EOL 通知整机行是 BR-320-B-0008（8P, FULL FABRIC, 8GB SWL SFPS）、BR-340-B-0008（16P）、BR-360-B-0008（24P）。裸型号 BR-320 不能区分端口数和 4Gb/8Gb 光模块。未把 8 端口行直接记到 BR-320。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://docs.broadcom.com/doc/Brocade-300-EOL-OT",
+      "https://www.andovercg.com/datasheets/brocade-300-san-switch-datasheet.pdf",
+      "http://www.chinagkong.com/products/1_3374700.html"
+    ],
+    "delete_proof": "",
+    "alias": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00255",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "博科/Brocade",
+    "series": "Brocade 300",
+    "model": "BR-320-0008",
+    "disposition": "待核",
+    "official_model": "BR-320-B-0008",
+    "source_kind": "官网",
+    "source_name": "Broadcom",
+    "page_url": "https://docs.broadcom.com/doc/Brocade-300-EOL-OT",
+    "pdf_url": "https://www.andovercg.com/datasheets/brocade-300-san-switch-datasheet.pdf",
+    "fields": [
+      {
+        "section": "订货",
+        "name": "Brocade Part Number",
+        "value": "BR-320-B-0008"
+      },
+      {
+        "section": "订货",
+        "name": "Description",
+        "value": "320,8P,FULL FABRIC,8GB SWL SFPS,BR"
+      },
+      {
+        "section": "产品",
+        "name": "Product",
+        "value": "Brocade 300 Entry Level Switch"
+      },
+      {
+        "section": "性能",
+        "name": "Maximum fabric latency",
+        "value": "700 ns with no contention, cut-through routing at 8 Gbps"
+      },
+      {
+        "section": "尺寸",
+        "name": "Enclosure",
+        "value": "Non-port to port side airflow; 1U, 19-inch EIA-compliant, power from port side"
+      },
+      {
+        "section": "尺寸",
+        "name": "Size",
+        "value": "Width: 42.88 cm (16.88 in.); Height: 4.29 cm (1.69 in.); Depth: 30.66 cm (12.07 in.)"
+      }
+    ],
+    "summary": "Broadcom 停产通知的对应订货号是 BR-320-B-0008。机箱尺寸来自 Brocade 300 数据表，对整机通用。",
+    "basis": "写法偏差：订货码中的 B。Brocade 300 EOL 通知整机行 Description 为 “320,8P,FULL FABRIC,8GB SWL SFPS,BR”。数据表 Brocade 300 Specifications 的 Enclosure 与 Size 是该交换机的机械规格，不是 8/16/24 口分列。端口激活数以 EOL 描述为准，未把数据表里 “8-, 16-, and 24-port configurations” 写成这一订货号的已激活端口数。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://docs.broadcom.com/doc/Brocade-300-EOL-OT",
+      "https://www.andovercg.com/datasheets/brocade-300-san-switch-datasheet.pdf",
+      "http://www.chinagkong.com/products/1_3374700.html"
+    ],
+    "alias": "Brocade 300",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 6,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00256",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "博科/Brocade",
+    "series": "Brocade 300",
+    "model": "BR-340-0004",
+    "disposition": "待核",
+    "official_model": "Brocade 300",
+    "source_kind": "三方",
+    "source_name": "工控行业信息网",
+    "page_url": "http://www.chinagkong.com/products/1_3374700.html",
+    "fields": [
+      {
+        "section": "订货",
+        "name": "型号",
+        "value": "BR-340-0004"
+      },
+      {
+        "section": "端口",
+        "name": "配置",
+        "value": "8Gb，24端口交换机，16端口激活，含16个4Gb/s短波SFP，含Web tools、Zoning、EGM软件授权，全光纤支持级联，可按需扩展到24个通讯端口，单电源（固定），机架套件，原厂保修1年"
+      }
+    ],
+    "summary": "工控行业信息网把 BR-340-0004 列在 Brocade 300 系列里：16 个端口激活，带 16 个 4Gb/s 短波 SFP。",
+    "basis": "Broadcom Brocade 300 EOL 通知只列出 BR-340-B-0008（16P, 8GB SWL），没有 BR-340-0004。chinagkong.com 的 Brocade 300 系列表有独立一行 BR-340-0004，原文如上。该站不是博科官网，置信度低。未把 BR-340-0008 的 8Gb 光模块数量抄到这一行。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://www.chinagkong.com/products/1_3374700.html",
+      "https://docs.broadcom.com/doc/Brocade-300-EOL-OT",
+      "http://www.cpooo.com/products/3132088.html"
+    ],
+    "alias": "BR-340-0004",
+    "delete_proof": "",
+    "pdf_url": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 2,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00257",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "博科/Brocade",
+    "series": "Brocade 300",
+    "model": "BR-340-0008",
+    "disposition": "待核",
+    "official_model": "BR-340-B-0008",
+    "source_kind": "官网",
+    "source_name": "Broadcom",
+    "page_url": "https://docs.broadcom.com/doc/Brocade-300-EOL-OT",
+    "pdf_url": "https://www.andovercg.com/datasheets/brocade-300-san-switch-datasheet.pdf",
+    "fields": [
+      {
+        "section": "订货",
+        "name": "Brocade Part Number",
+        "value": "BR-340-B-0008"
+      },
+      {
+        "section": "订货",
+        "name": "Description",
+        "value": "340,16P,FULL FABRIC,8GB SWL SFPS,BR"
+      },
+      {
+        "section": "产品",
+        "name": "Product",
+        "value": "Brocade 300 Entry Level Switch"
+      },
+      {
+        "section": "性能",
+        "name": "Maximum fabric latency",
+        "value": "700 ns with no contention, cut-through routing at 8 Gbps"
+      },
+      {
+        "section": "尺寸",
+        "name": "Enclosure",
+        "value": "Non-port to port side airflow; 1U, 19-inch EIA-compliant, power from port side"
+      },
+      {
+        "section": "尺寸",
+        "name": "Size",
+        "value": "Width: 42.88 cm (16.88 in.); Height: 4.29 cm (1.69 in.); Depth: 30.66 cm (12.07 in.)"
+      }
+    ],
+    "summary": "Broadcom 停产通知的对应订货号是 BR-340-B-0008。机箱尺寸来自 Brocade 300 数据表，对整机通用。",
+    "basis": "写法偏差：订货码中的 B。Brocade 300 EOL 通知整机行 Description 为 “340,16P,FULL FABRIC,8GB SWL SFPS,BR”。数据表 Brocade 300 Specifications 的 Enclosure 与 Size 是该交换机的机械规格，不是 8/16/24 口分列。端口激活数以 EOL 描述为准，未把数据表里 “8-, 16-, and 24-port configurations” 写成这一订货号的已激活端口数。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://docs.broadcom.com/doc/Brocade-300-EOL-OT",
+      "https://www.andovercg.com/datasheets/brocade-300-san-switch-datasheet.pdf",
+      "http://www.chinagkong.com/products/1_3374700.html"
+    ],
+    "alias": "Brocade 300",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 6,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00258",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "博科/Brocade",
+    "series": "Brocade 300",
+    "model": "BR-360",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "Broadcom",
+    "page_url": "https://docs.broadcom.com/doc/Brocade-300-EOL-OT",
+    "pdf_url": "https://docs.broadcom.com/doc/Brocade-300-EOL-OT",
+    "fields": [],
+    "summary": "Broadcom 停产通知里的完整订货号是 BR-360-B-0008 和 BR-360-B-1008，没有单独的 BR-360 规格行。",
+    "basis": "EOL 表的 24 口整机是 BR-360-B-0008 “360,24P,FULL FABRIC,8GB SWL SFPS,BR” 和 BR-360-B-1008。裸型号 BR-360 不能区分 4Gb/8Gb 光模块和 EB 后缀。未把 24 端口行直接记到 BR-360。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://docs.broadcom.com/doc/Brocade-300-EOL-OT",
+      "https://www.andovercg.com/datasheets/brocade-300-san-switch-datasheet.pdf"
+    ],
+    "delete_proof": "",
+    "alias": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00259",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "博科/Brocade",
+    "series": "Brocade 300",
+    "model": "BR-360-0008",
+    "disposition": "待核",
+    "official_model": "BR-360-B-0008",
+    "source_kind": "官网",
+    "source_name": "Broadcom",
+    "page_url": "https://docs.broadcom.com/doc/Brocade-300-EOL-OT",
+    "pdf_url": "https://www.andovercg.com/datasheets/brocade-300-san-switch-datasheet.pdf",
+    "fields": [
+      {
+        "section": "订货",
+        "name": "Brocade Part Number",
+        "value": "BR-360-B-0008"
+      },
+      {
+        "section": "订货",
+        "name": "Description",
+        "value": "360,24P,FULL FABRIC,8GB SWL SFPS,BR"
+      },
+      {
+        "section": "产品",
+        "name": "Product",
+        "value": "Brocade 300 Entry Level Switch"
+      },
+      {
+        "section": "性能",
+        "name": "Maximum fabric latency",
+        "value": "700 ns with no contention, cut-through routing at 8 Gbps"
+      },
+      {
+        "section": "尺寸",
+        "name": "Enclosure",
+        "value": "Non-port to port side airflow; 1U, 19-inch EIA-compliant, power from port side"
+      },
+      {
+        "section": "尺寸",
+        "name": "Size",
+        "value": "Width: 42.88 cm (16.88 in.); Height: 4.29 cm (1.69 in.); Depth: 30.66 cm (12.07 in.)"
+      }
+    ],
+    "summary": "Broadcom 停产通知的对应订货号是 BR-360-B-0008。机箱尺寸来自 Brocade 300 数据表，对整机通用。",
+    "basis": "写法偏差：订货码中的 B。Brocade 300 EOL 通知整机行 Description 为 “360,24P,FULL FABRIC,8GB SWL SFPS,BR”。数据表 Brocade 300 Specifications 的 Enclosure 与 Size 是该交换机的机械规格，不是 8/16/24 口分列。端口激活数以 EOL 描述为准，未把数据表里 “8-, 16-, and 24-port configurations” 写成这一订货号的已激活端口数。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://docs.broadcom.com/doc/Brocade-300-EOL-OT",
+      "https://www.andovercg.com/datasheets/brocade-300-san-switch-datasheet.pdf",
+      "http://www.chinagkong.com/products/1_3374700.html"
+    ],
+    "alias": "Brocade 300",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 6,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00260",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "博科/Brocade",
+    "series": "Brocade 400",
+    "model": "B400",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "Broadcom",
+    "page_url": "https://www.broadcom.com/products/fibre-channel-networking/switches",
+    "fields": [],
+    "summary": "Broadcom 现行交换机清单和已核对的 Brocade 资料里没有型号 B400。",
+    "basis": "broadcom.com 光纤交换机产品表是 G610、G620、G630、G710、G720、G730、G820。Brocade 4100 数据表的型号是 Brocade 4100，不是 B400。Brocade 300/310 停产通知的订货号也没有 B400。未改记成 4100。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.broadcom.com/products/fibre-channel-networking/switches",
+      "https://sup.xenya.si/sup/info/brocade/4000/4100_DS_07.pdf",
+      "https://docs.broadcom.com/doc/Brocade-300-EOL-OT"
+    ],
+    "delete_proof": "",
+    "alias": "",
+    "pdf_url": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-00263",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "博科/Brocade",
+    "series": "Brocade 5100",
+    "model": "BR-5120-0004",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "Broadcom",
+    "page_url": "https://i.dell.com/sites/csdocuments/Shared-Content_data-Sheets_Documents/en/switch-brocade-5100-datasheet.pdf",
+    "pdf_url": "https://i.dell.com/sites/csdocuments/Shared-Content_data-Sheets_Documents/en/switch-brocade-5100-datasheet.pdf",
+    "fields": [],
+    "summary": "Brocade 5100 数据表没有订货号 BR-5120-0004。二手渠道出现这个编号，但端口和光模块速率对不上。",
+    "basis": "Dell 转载的 Brocade 5100 数据表写的是 24/32/40 端口的 Brocade 5100，正文没有 BR-5120-0004。EuroCAPA 列出的是另一订货号 BR-5120-0008-A。GTG Hardware 和 CTS Point 把 BR-5120-0004 写成 40 口机箱、24 口激活、8Gb，与 300 系列里 0004 表示 4Gb 光模块的写法不一致。没有采用这些互相冲突的数字。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://i.dell.com/sites/csdocuments/Shared-Content_data-Sheets_Documents/en/switch-brocade-5100-datasheet.pdf",
+      "https://www.eurocapa.com/br-5120-0008-a.html",
+      "https://gtghardware.com/products/brocade-communications-systems-br-5120-0004-fibre-channel-switch",
+      "https://ctspoint.com/br-5120-0004-brocade"
+    ],
+    "delete_proof": "",
+    "alias": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  }
+]
