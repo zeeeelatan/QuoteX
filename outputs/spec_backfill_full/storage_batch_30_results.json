@@ -1,0 +1,1135 @@
+[
+  {
+    "standard_id": "STO-02974",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "新华三/H3C",
+    "series": "Neocean",
+    "model": "IX3240E",
+    "disposition": "完全匹配",
+    "official_model": "Neocean IX3240E",
+    "source_kind": "官网",
+    "source_name": "新华三",
+    "page_url": "https://www.h3c.com/cn/d_201112/735454_30005_0.htm",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "产品描述",
+        "value": "装配组件-Neocean IX3240E-NI1Z1SC2244E-存储控制单元-国内版"
+      },
+      {
+        "section": "软件",
+        "name": "基础软件",
+        "value": "基础软件(支持256台主机连接,支持ISCSI协议,含GUI管理软件)"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止销售日期",
+        "value": "2011-12-31"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止软件维护日期",
+        "value": "2013-12-31"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止服务日期",
+        "value": "2016-12-31"
+      }
+    ],
+    "summary": "新华三停售公告表2单独列出 Neocean IX3240E，产品描述为存储控制单元，基础软件写明支持256台主机连接和ISCSI。",
+    "basis": "浏览器打开《H3C Neocean IX3620E/IX3240E产品停止销售公告》，发布时间2011-12-15。表2编码0235A41L的停售产品描述是「装配组件-Neocean IX3240E-NI1Z1SC2244E-存储控制单元-国内版」，替代产品编码为无。编码3130A0HD的描述是「License授权函-Neocean IX3240E-LIS-IX3240E-BASE-基础软件(支持256台主机连接,支持ISCSI协议,含GUI管理软件)-国内版」。表1的停止销售、停止软件维护、停止服务日期分别是2011-12-31、2013-12-31、2016-12-31，公告正文写这些日期适用于IX3620E/IX3240E及相应License。同表IX3620E行和IX3000系列License行没有写入。2011-09-13公告里IX3000E/S产品合并写成每控制器四个×4 SAS端口、最大磁盘480个，不是IX3240E单独一列，未写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.h3c.com/cn/d_201112/735454_30005_0.htm",
+      "https://www.h3c.com/cn/d_201109/724407_30005_0.htm",
+      "https://www.h3c.com/cn/d_201703/977279_30005_0.htm",
+      "https://www.h3c.com/cn/Service/Policy_Trends/Product_Periods/Termination_Notice/Storage_Series/Stop_Sell_Products/"
+    ],
+    "alias": "NI1Z1SC2244E",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02976",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "新华三/H3C",
+    "series": "Neocean",
+    "model": "IX3620E",
+    "disposition": "完全匹配",
+    "official_model": "Neocean IX3620E",
+    "source_kind": "官网",
+    "source_name": "新华三",
+    "page_url": "https://www.h3c.com/cn/d_201112/735454_30005_0.htm",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "产品描述",
+        "value": "装配组件-Neocean IX3620E-NI1Z1SC22X2E-存储控制单元-国内版"
+      },
+      {
+        "section": "软件",
+        "name": "基础软件",
+        "value": "基础软件(支持256台主机连接,支持ISCSI协议,含GUI管理软件)"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止销售日期",
+        "value": "2011-12-31"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止软件维护日期",
+        "value": "2013-12-31"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止服务日期",
+        "value": "2016-12-31"
+      }
+    ],
+    "summary": "同一份停售公告把 Neocean IX3620E 单列成存储控制单元，基础软件同样写明256台主机和ISCSI。",
+    "basis": "浏览器打开的2011-12-15公告表2，编码0235A41M的描述是「装配组件-Neocean IX3620E-NI1Z1SC22X2E-存储控制单元-国内版」，替代产品编码为无。编码3130A0H2的描述是「License授权函-Neocean IX3620E-LIS-IX3620E-BASE-基础软件(支持256台主机连接,支持ISCSI协议,含GUI管理软件)-国内版」。停止销售日期2011-12-31、停止软件维护日期2013-12-31、停止服务日期2016-12-31写在表1，正文适用于IX3620E/IX3240E。IX3240E那一行和IX3620不带E的License行没有写入。IX3000E/S合并列的480块磁盘没有写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.h3c.com/cn/d_201112/735454_30005_0.htm",
+      "https://www.h3c.com/cn/d_201109/724407_30005_0.htm",
+      "https://www.h3c.com/cn/d_201703/977279_30005_0.htm"
+    ],
+    "alias": "NI1Z1SC22X2E",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02977",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "新华三/H3C",
+    "series": "Neocean",
+    "model": "IX3620S",
+    "disposition": "完全匹配",
+    "official_model": "Neocean IX3620S",
+    "source_kind": "官网",
+    "source_name": "新华三",
+    "page_url": "https://www.h3c.com/cn/d_201407/833498_30005_0.htm",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "产品描述",
+        "value": "装配组件-Neocean IX3620S-NI1Z1SC22X2S-存储控制单元-国内版"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止销售日期",
+        "value": "2014-06-30"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止软件维护日期",
+        "value": "2016-06-30"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止服务日期",
+        "value": "2019-06-30"
+      }
+    ],
+    "summary": "新华三2014年停售公告把 Neocean IX3620S 写成存储控制单元，替代产品编码为——。",
+    "basis": "浏览器打开《H3C Neocean IX3080S&IX3620S、IX3000产品停止销售公告》，发布时间2014-07-10。正文写停止销售日期是2014/06/30。表2编码0235A41N的停售产品描述是「装配组件-Neocean IX3620S-NI1Z1SC22X2S-存储控制单元-国内版」，替代产品编码为——。表1停止软件维护日期2016-06-30，停止服务日期2019-06-30。同表IX3000磁盘柜「最多可配置16块SAS或者SATA磁盘」和IX3080S行没有写入。2011年公告里IX3000E/S合并的480块磁盘也没有写入这一条。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.h3c.com/cn/d_201407/833498_30005_0.htm",
+      "https://www.h3c.com/cn/d_201109/724407_30005_0.htm",
+      "https://www.h3c.com/cn/Service/Policy_Trends/Product_Periods/Termination_Notice/Storage_Series/Stop_Sell_Products/"
+    ],
+    "alias": "NI1Z1SC22X2S",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02978",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "新华三/H3C",
+    "series": "UNISINSIGHT",
+    "model": "X3016P-G3",
+    "disposition": "完全匹配",
+    "official_model": "X3016P-G3",
+    "source_kind": "官网",
+    "source_name": "新华三",
+    "page_url": "https://www.h3c.com/cn/d_201901/1142395_30003_0.htm",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "处理器",
+        "name": "CPU",
+        "value": "2颗英特尔至强可扩展处理器"
+      },
+      {
+        "section": "内存",
+        "name": "内存",
+        "value": "标配128GB，可扩展至768GB"
+      },
+      {
+        "section": "性能",
+        "name": "视频",
+        "value": "视频输入：1024路2Mbps；转发回放：2048Mbps"
+      },
+      {
+        "section": "磁盘",
+        "name": "系统盘",
+        "value": "2块，RAID 1"
+      },
+      {
+        "section": "磁盘",
+        "name": "数据盘数量",
+        "value": "14*LFF+2*SFF"
+      },
+      {
+        "section": "磁盘",
+        "name": "数据盘类型",
+        "value": "SATA、SAS、SSD"
+      },
+      {
+        "section": "磁盘",
+        "name": "硬盘容量",
+        "value": "4TB、6TB、8TB、10TB、12TB、14TB"
+      },
+      {
+        "section": "网络",
+        "name": "数据接口",
+        "value": "2-port 10GE"
+      },
+      {
+        "section": "集群",
+        "name": "节点扩容",
+        "value": "支持横向扩展288个节点"
+      },
+      {
+        "section": "电源",
+        "name": "类型",
+        "value": "1*AC + 1*AC"
+      },
+      {
+        "section": "电源",
+        "name": "输出功率",
+        "value": "550W"
+      },
+      {
+        "section": "外形",
+        "name": "尺寸",
+        "value": "87.5mm×445.4mm×769mm"
+      }
+    ],
+    "summary": "新华三安防云存储规格表把 X3016P-G3 单列，内存标配128GB，数据盘14个大盘位加2个小盘位，输出功率550W。",
+    "basis": "浏览器打开产品规格页，面包屑为安防存储 / 云存储 / UNISINSIGHT X3000系列 云存储。表头两列是 X3016P-G3 与 X3036P-G3。X3016P-G3 这一列：内存「标配128GB，可扩展至768GB」，数据盘数量「14*LFF+2*SFF」，输出功率「550W」，尺寸「87.5mm×445.4mm×769mm」。同页还有重量「35Kg(满配)」和额定功率「400W」，本条已满12项，写在依据里。CPU、视频性能、系统盘、数据盘类型、硬盘容量、数据接口、节点扩容和电源类型是两列合并的共用格。X3036P-G3 的256GB、38*LFF、1200W和174.8mm尺寸没有写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.h3c.com/cn/d_201901/1142395_30003_0.htm",
+      "https://www.h3c.com/cn/Products___Technology/Products/Big_Security/Security_Storage/Cloud_Storage/X3000/"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02979",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "新华三/H3C",
+    "series": "UNISINSIGHT",
+    "model": "X3036P-G3",
+    "disposition": "完全匹配",
+    "official_model": "X3036P-G3",
+    "source_kind": "官网",
+    "source_name": "新华三",
+    "page_url": "https://www.h3c.com/cn/d_201901/1142395_30003_0.htm",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "处理器",
+        "name": "CPU",
+        "value": "2颗英特尔至强可扩展处理器"
+      },
+      {
+        "section": "内存",
+        "name": "内存",
+        "value": "标配256GB，可扩展至768GB"
+      },
+      {
+        "section": "性能",
+        "name": "视频",
+        "value": "视频输入：1024路2Mbps；转发回放：2048Mbps"
+      },
+      {
+        "section": "磁盘",
+        "name": "系统盘",
+        "value": "2块，RAID 1"
+      },
+      {
+        "section": "磁盘",
+        "name": "数据盘数量",
+        "value": "38*LFF"
+      },
+      {
+        "section": "磁盘",
+        "name": "数据盘类型",
+        "value": "SATA、SAS、SSD"
+      },
+      {
+        "section": "磁盘",
+        "name": "硬盘容量",
+        "value": "4TB、6TB、8TB、10TB、12TB、14TB"
+      },
+      {
+        "section": "网络",
+        "name": "数据接口",
+        "value": "2-port 10GE"
+      },
+      {
+        "section": "集群",
+        "name": "节点扩容",
+        "value": "支持横向扩展288个节点"
+      },
+      {
+        "section": "电源",
+        "name": "类型",
+        "value": "1*AC + 1*AC"
+      },
+      {
+        "section": "电源",
+        "name": "输出功率",
+        "value": "1200W"
+      },
+      {
+        "section": "外形",
+        "name": "尺寸",
+        "value": "174.8mm×447mm×794mm"
+      }
+    ],
+    "summary": "同一张规格表的 X3036P-G3 列是标配256GB内存、38个大盘位、输出功率1200W、高度约4U的尺寸。",
+    "basis": "同一浏览器页面的表头第二列是 X3036P-G3。该列内存「标配256GB，可扩展至768GB」，数据盘数量「38*LFF」，输出功率「1200W」，尺寸「174.8mm×447mm×794mm」。重量「65Kg(满配)」和额定功率「600W」同页可见，未再占字段。CPU、性能、系统盘、盘类型、硬盘容量、数据接口、节点扩容和电源类型是与 X3016P-G3 合并的共用格。X3016P-G3 的128GB、14*LFF+2*SFF和550W没有写入。中关村在线页面上的36*LFF和50Kg与官网这一列不一致，未采用。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.h3c.com/cn/d_201901/1142395_30003_0.htm",
+      "https://www.h3c.com/cn/Products___Technology/Products/Big_Security/Security_Storage/Cloud_Storage/X3000/",
+      "https://detail.zol.com.cn/nas_networkstorage/index1340192.shtml"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-03017",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "新华三/H3C",
+    "series": "UniStor",
+    "model": "CF8400",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "新华三 CF 产品页的型号是 CF8820、CF8840、CF8844、CF8845，没有 CF8400。",
+    "basis": "浏览器与检索看到的 UniStor CF8800 规格表列名是 H3C CF8820、CF8840、CF8844、CF8845，混合与全闪各一列。没有 CF8400 列。CF8840 与 CF8400 的数字不同，不改名，也没有把 CF8840 的控制器数和缓存写入。现行混合闪存目录列出的是 CF22000、CF5000、CF8800、CF8850H，没有 CF8400。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.h3c.com/cn/Products_And_Solution/Storage/H3C/Products/Hybrid_Storage_Array/Products_Series/H3C_UniStor_CF8800/",
+      "http://www.h3c.com/cn/d_201801/1057339_30003_0.htm",
+      "https://www.h3c.com/cn/Products_And_Solution/Storage/H3C/Products/Hybrid_Storage_Array/"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-03029",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "新华三/H3C",
+    "series": "UniStor",
+    "model": "CP5550",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "新华三 CP 备份设备规格表列出的是 CP5565、CP5525、CP5520、CP3364、CP3362，没有 CP5550。",
+    "basis": "浏览器检索到的 CP 专用磁盘备份设备页和 2019-05 产品规格页，表头是 CP5565、CP5525、CP5520、CP3364、CP3362。CP Gen2 页列出的是 CP3366、CP5526、CP5566。没有 CP5550 列。CP5525、CP5565 的容量和备份速度没有写入。配件站上的 “CP5550 60TB Drawer” 标题没有落到可核对的整机规格表，未采用。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.h3c.com/cn/Products_And_Solution/Storage/H3C/Products/Data_Backup/Products_Series/Data_Backup/H3C_UniStore_CP/",
+      "https://www.h3c.com/cn/d_201905/1178727_473262_0.htm",
+      "https://www.h3c.com/cn/Products_And_Solution/Storage/H3C/Products/Data_Backup/Products_Series/Data_Backup/H3C_CP_Gen2/"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-03149",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "新华三/H3C",
+    "series": "UniStor",
+    "model": "CT2000",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网磁带库规格表的列名是 CT2000 G2，没有不带 G2 的 CT2000 列。",
+    "basis": "浏览器打开 H3C UniStor CT系列磁带库页并点开产品规格，彩页 PDF 用 curl 与 pdftotext 核对。表头两列是「CT2000 G2磁带库」和「CT3000磁带库」。G2 与不带代际后缀不是空格或连字符差异，24个插槽、2U、1个300w电源和 1.08 PB 都写在 G2 列，没有写入 CT2000。页面轮播图有「CT2000磁带库」字样，规格表没有对应的不带 G2 列。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.h3c.com/cn/Products_And_Solution/Storage/H3C/Products/Data_Backup/Products_Series/Data_Backup/H3C_UniStor_CT/",
+      "https://download.h3c.com/app/cn/download.do?id=16906218"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-03031",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "新华三/H3C",
+    "series": "UniStor",
+    "model": "CT224",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "新华三公开的 CT 磁带库规格表是 CT2000 G2、CT3000 和 CT6000，没有 CT224 的规格列。",
+    "basis": "CT 系列页和 CT6000 页的规格表没有 CT224。OpenText Data Protector 兼容矩阵只把 H3C CT224 列成受支持设备名，没有插槽或驱动器数量。知了社区帖子要求联系办事处取资料，论坛内容未采用。没有把 CT2000 G2 的 24 槽写到 CT224。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.h3c.com/cn/Products_And_Solution/Storage/H3C/Products/Data_Backup/Products_Series/Data_Backup/H3C_UniStor_CT/",
+      "https://www.h3c.com/cn/Products_And_Solution/Storage/H3C/Products/Data_Backup/Products_Series/Data_Backup/CT6000/",
+      "https://docs.microfocus.com/DP/SupportMatrix/24.4/Device_SupportMatrix_DP24.4.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-03150",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "新华三/H3C",
+    "series": "UniStor",
+    "model": "CT3000",
+    "disposition": "完全匹配",
+    "official_model": "CT3000",
+    "source_kind": "官网",
+    "source_name": "新华三",
+    "page_url": "https://www.h3c.com/cn/Products_And_Solution/Storage/H3C/Products/Data_Backup/Products_Series/Data_Backup/H3C_UniStor_CT/",
+    "pdf_url": "https://download.h3c.com/app/cn/download.do?id=16906218",
+    "fields": [
+      {
+        "section": "驱动器",
+        "name": "最大数量",
+        "value": "3-48个LTO-9 Ultrium 45000；3-48个LTO-8 Ultrium 30750；3-48个LTO-7 Ultrium 15000"
+      },
+      {
+        "section": "磁带",
+        "name": "插槽数量",
+        "value": "40个~640个"
+      },
+      {
+        "section": "磁带",
+        "name": "模块",
+        "value": "40个插槽（基础模块）；40插槽（扩展模块）；可添加最多15个扩展模块，达到总共16个模块和640个插槽"
+      },
+      {
+        "section": "接口",
+        "name": "光纤通道",
+        "value": "8 Gb 光纤通道(LTO-9/LTO-8/LTO-7)，端口数量2个"
+      },
+      {
+        "section": "接口",
+        "name": "SAS",
+        "value": "SAS(LTO-9/LTO-8/LTO-7)，端口数量2个"
+      },
+      {
+        "section": "容量",
+        "name": "LTO-9",
+        "value": "28.8 PB（LTO-9，2.5:1压缩）"
+      },
+      {
+        "section": "容量",
+        "name": "LTO-8",
+        "value": "19.2 PB（LTO-8，2.5:1压缩）"
+      },
+      {
+        "section": "容量",
+        "name": "LTO-7",
+        "value": "9.6 PB（LTO-7，2.5:1压缩）"
+      },
+      {
+        "section": "电源",
+        "name": "电源",
+        "value": "每个含驱动器的模块1个300w电源，可增配第二个300w电源 （第二个为冗余）"
+      },
+      {
+        "section": "散热",
+        "name": "风扇",
+        "value": "冗余风扇"
+      },
+      {
+        "section": "外形",
+        "name": "外形",
+        "value": "3U基础模块；3U扩展模块（整个磁带库中最多15个）"
+      }
+    ],
+    "summary": "新华三 CT 系列规格表的 CT3000 列是 3 到 48 个 LTO 驱动器、40 到 640 个插槽，LTO-9 压缩容量 28.8 PB。",
+    "basis": "浏览器打开产品规格页，表头右列是「CT3000磁带库」。pdftotext 自 download.h3c.com id=16906218 的彩页，技术规格右列与页面一致。驱动器三行、插槽、15个扩展模块、FC 与 SAS 各 2 个端口、三档压缩容量、电源和 3U 外形都在 CT3000 列。彩页另有一句「H3C UniStor CT3000 磁带库支持多达 15 个扩展模块，外形规格上限为 48U，可提供高达 28.8 PB 的总压缩存储容量」。CT2000 G2 列的 24 个插槽、2U 和 1.08 PB 没有写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.h3c.com/cn/Products_And_Solution/Storage/H3C/Products/Data_Backup/Products_Series/Data_Backup/H3C_UniStor_CT/",
+      "https://download.h3c.com/app/cn/download.do?id=16906218"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-03032",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "新华三/H3C",
+    "series": "UniStor",
+    "model": "CT6000",
+    "disposition": "完全匹配",
+    "official_model": "CT6000",
+    "source_kind": "官网",
+    "source_name": "新华三",
+    "page_url": "https://www.h3c.com/cn/Products_And_Solution/Storage/H3C/Products/Data_Backup/Products_Series/Data_Backup/CT6000/",
+    "pdf_url": "https://download.h3c.com/app/cn/download.do?id=14134455",
+    "fields": [
+      {
+        "section": "驱动器",
+        "name": "最大数量",
+        "value": "42个半高或21个全高 LTO-9驱动器；42个半高或21个全高 LTO-8驱动器"
+      },
+      {
+        "section": "磁带",
+        "name": "插槽数量",
+        "value": "80个~560个"
+      },
+      {
+        "section": "磁带",
+        "name": "模块",
+        "value": "80个插槽（基础模块）；80插槽（扩展模块）；可添加最多7个扩展模块，达到总共8个模块和560个插槽"
+      },
+      {
+        "section": "接口",
+        "name": "光纤通道",
+        "value": "8 Gb 光纤通道(LTO-9/LTO-8/LTO-7)"
+      },
+      {
+        "section": "接口",
+        "name": "SAS",
+        "value": "6 Gb/秒SAS(LTO-9/LTO-8/LTO-7)"
+      },
+      {
+        "section": "容量",
+        "name": "LTO-9",
+        "value": "25.2 PB（LTO-9，2.5:1压缩）"
+      },
+      {
+        "section": "容量",
+        "name": "LTO-8",
+        "value": "16.8 PB（LTO-8，2.5:1压缩）"
+      },
+      {
+        "section": "外形",
+        "name": "外形",
+        "value": "6U基础模块；6U扩展模块（整个磁带库中最多7个）"
+      }
+    ],
+    "summary": "新华三 CT6000 磁带库规格表写最多 42 个半高或 21 个全高 LTO-9 驱动器，插槽 80 到 560 个，LTO-9 压缩容量 25.2 PB。",
+    "basis": "浏览器打开 H3C UniStor CT6000系列磁带库页并点开产品规格，表头是「CT6000磁带库」。pdftotext 自彩页 download.h3c.com id=14134455，技术规格标题同样是 CT6000磁带库，驱动器、80到560插槽、最多7个扩展模块、8 Gb 光纤通道、6 Gb/秒 SAS、25.2 PB 与 16.8 PB、6U 基础模块与页面一致。特点段写「提供最大25.2 PB压缩容量」。彩页左侧有一句把 7 个扩展模块和 25.2PB 写在「CT3000」名下，与规格表标题不一致，该句没有写入。U-Center 配置举例里的数据库、虚拟化表述不是这张磁带库规格表，未采用。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.h3c.com/cn/Products_And_Solution/Storage/H3C/Products/Data_Backup/Products_Series/Data_Backup/CT6000/",
+      "https://download.h3c.com/app/cn/download.do?id=14134455",
+      "https://www.h3c.com/cn/Products_And_Solution/Storage/H3C/Products/Data_Backup/"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-03033",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "新华三/H3C",
+    "series": "UniStor",
+    "model": "CT7680",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "新华三公开的 CT2000、CT3000、CT6000 规格表里没有 CT7680。",
+    "basis": "CT 系列页和 CT6000 页没有 CT7680 列。IBM Spectrum Protect 支持说明写过 H3C CT7680 的槽位地址，并注明 Library ID 为 HP MSL6480，那不是新华三规格表，也不是经销商产品库，数字没有写入。没有把 MSL6480 或 CT6000 的 560 槽写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.h3c.com/cn/Products_And_Solution/Storage/H3C/Products/Data_Backup/Products_Series/Data_Backup/H3C_UniStor_CT/",
+      "https://www.h3c.com/cn/Products_And_Solution/Storage/H3C/Products/Data_Backup/Products_Series/Data_Backup/CT6000/",
+      "https://www.ibm.com/support/pages/h3c-ct7680-library-configuration-information-ibm-spectrum-protect-server-formerly-tsm"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-03034",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "新华三/H3C",
+    "series": "UniStor",
+    "model": "CX5029G",
+    "disposition": "系列级参数",
+    "official_model": "CX5029G",
+    "source_kind": "官网",
+    "source_name": "新华三",
+    "page_url": "https://roadshow.h3c.com/zl/pdf/UniStor.pdf",
+    "pdf_url": "https://roadshow.h3c.com/zl/pdf/UniStor.pdf",
+    "fields": [
+      {
+        "section": "节点",
+        "name": "节点型号",
+        "value": "CX5029G/CX5036G"
+      },
+      {
+        "section": "软件",
+        "name": "软件平台",
+        "value": "IBM Spectrum Scale（原GPFS）"
+      },
+      {
+        "section": "协议",
+        "name": "支持存储协议",
+        "value": "支持NFS、CIFS、POSIX、SWIFT、S3、HDFS协议，支持容器CSI接口"
+      },
+      {
+        "section": "文件系统",
+        "name": "文件系统类型",
+        "value": "配置专用或商业化并行文件系统，可选择GPFS、PanFS、OneFS、ONTAP、WUSHAN等，不接受开源文件系统，非在Lustre、Ceph、Gluster等开源软件基础上更改"
+      },
+      {
+        "section": "特点",
+        "name": "产品特点",
+        "value": "极致性能、功能丰富、成熟稳定"
+      }
+    ],
+    "summary": "新华三 UniStor 手册把 CX5029G 与 CX5036G 写在同一格节点型号里，软件平台是 IBM Spectrum Scale，没有单独的 CX5029G 硬件列。",
+    "basis": "pdftotext -layout 自 roadshow.h3c.com/zl/pdf/UniStor.pdf。CX5000G 产品规格左表的节点型号一格是「CX5029G/CX5036G」，软件平台是「IBM Spectrum Scale（原GPFS）」，协议行和支持文件系统行没有再拆成两列。产品特点一格是「极致性能、功能丰富、成熟稳定」。文件系统句子按文本抽取原样保留「非在Lustre」。没有盘位数或机箱高度列，CX5036G 没有被拆成单独数字。右侧 CF6600 G2 的性能句没有写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://roadshow.h3c.com/zl/pdf/UniStor.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-03038",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "新华三/H3C",
+    "series": "UniStor",
+    "model": "X10326",
+    "disposition": "完全匹配",
+    "official_model": "H3C UniStor X10326",
+    "source_kind": "官网",
+    "source_name": "新华三",
+    "page_url": "http://roadshow.h3c.com/18/pdf/H3C%20UniStor%20X10000.pdf",
+    "pdf_url": "http://roadshow.h3c.com/18/pdf/H3C%20UniStor%20X10000.pdf",
+    "fields": [
+      {
+        "section": "外形",
+        "name": "机箱高度",
+        "value": "2U"
+      },
+      {
+        "section": "处理器",
+        "name": "CPU/节点",
+        "value": "2*Intel Xeon E5 系列"
+      },
+      {
+        "section": "内存",
+        "name": "缓存/节点",
+        "value": "128GB及以上，最大可扩充为256GB"
+      },
+      {
+        "section": "磁盘",
+        "name": "数据盘数量",
+        "value": "26*LFF"
+      },
+      {
+        "section": "磁盘",
+        "name": "数据盘类型",
+        "value": "SAS HDD"
+      },
+      {
+        "section": "磁盘",
+        "name": "硬盘节点",
+        "value": "26*4TB HDD"
+      },
+      {
+        "section": "网络",
+        "name": "前端网络",
+        "value": "2-port 10GE"
+      },
+      {
+        "section": "网络",
+        "name": "内部互联网络",
+        "value": "2*(2-port 10GE)"
+      },
+      {
+        "section": "电源",
+        "name": "类型",
+        "value": "1*AC + 1*AC"
+      },
+      {
+        "section": "电源",
+        "name": "输出功率",
+        "value": "1400W"
+      },
+      {
+        "section": "外形",
+        "name": "尺寸",
+        "value": "87.5x 448x 812.8mm"
+      },
+      {
+        "section": "外形",
+        "name": "节点重量",
+        "value": "35Kg"
+      }
+    ],
+    "summary": "2017年新华三 X10000 彩页把 H3C UniStor X10326 单列成 2U、26 个大盘位、SAS 硬盘、缓存 128GB 起。",
+    "basis": "curl 下载 roadshow.h3c.com 的《H3C UniStor X10000系列》彩页，PDF 信息写 ©版权所有 2017 H3C，创建日期 2018-04-09。pdftotext -bbox-layout 后按横坐标对齐：表头第四个型号是 X10326。该列机箱高度 2U，CPU 为 2*Intel Xeon E5 系列，缓存「128GB及以上，最大可扩充为256GB」，数据盘 26*LFF、类型 SAS HDD、硬盘节点 26*4TB HDD，前端 2-port 10GE，内部互联 2*(2-port 10GE)，电源 1*AC + 1*AC、输出功率 1400W、输入 100V～240VAC；50/60Hz，尺寸 87.5x 448x 812.8mm，重量 35Kg。同列还有典型功耗 550W、工作温度 10℃～35℃、贮存 -30℃～60℃、工作湿度 8%～90%(无冷凝)。后来的硬件指南列名是 H3C UniStor X10326 G3，代际不同，4U 和 26LFF 的 G3 行没有写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "http://roadshow.h3c.com/18/pdf/H3C%20UniStor%20X10000.pdf",
+      "https://www.h3c.com/cn/d_202402/2048593_30005_0.htm",
+      "https://www.h3c.com/cn/Products_And_Solution/Storage/H3C/Products/Mass_Storage_Device/Products_Series/X1000/H3C_UniStor_X10000/"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-03039",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "新华三/H3C",
+    "series": "UniStor",
+    "model": "X10360",
+    "disposition": "完全匹配",
+    "official_model": "H3C UniStor X10360",
+    "source_kind": "官网",
+    "source_name": "新华三",
+    "page_url": "http://roadshow.h3c.com/18/pdf/H3C%20UniStor%20X10000.pdf",
+    "pdf_url": "http://roadshow.h3c.com/18/pdf/H3C%20UniStor%20X10000.pdf",
+    "fields": [
+      {
+        "section": "外形",
+        "name": "机箱高度",
+        "value": "4U"
+      },
+      {
+        "section": "处理器",
+        "name": "CPU/节点",
+        "value": "2*Intel Xeon E5 系列"
+      },
+      {
+        "section": "内存",
+        "name": "缓存/节点",
+        "value": "320GB及以上，最大可扩充为512GB"
+      },
+      {
+        "section": "磁盘",
+        "name": "数据盘数量",
+        "value": "60*LFF"
+      },
+      {
+        "section": "磁盘",
+        "name": "数据盘类型",
+        "value": "SATA HDD"
+      },
+      {
+        "section": "磁盘",
+        "name": "硬盘节点",
+        "value": "60*4TB/6TB/8TB HDD"
+      },
+      {
+        "section": "网络",
+        "name": "前端网络",
+        "value": "2-port 10GE"
+      },
+      {
+        "section": "网络",
+        "name": "内部互联网络",
+        "value": "2*(2-port 10GE)"
+      },
+      {
+        "section": "电源",
+        "name": "类型",
+        "value": "1*AC + 1*AC"
+      },
+      {
+        "section": "电源",
+        "name": "输出功率",
+        "value": "1400W"
+      },
+      {
+        "section": "外形",
+        "name": "尺寸",
+        "value": "174.89x 443.39x 889mm"
+      },
+      {
+        "section": "外形",
+        "name": "节点重量",
+        "value": "91Kg"
+      }
+    ],
+    "summary": "同一本 2017 彩页的 X10360 列是 4U、60 个大盘位、SATA 硬盘，缓存从 320GB 起，最大可扩充为 512GB。",
+    "basis": "同一份彩页按横坐标对齐，表头第五个型号是 X10360。该列机箱高度 4U，CPU 为 2*Intel Xeon E5 系列，缓存「320GB及以上，最大可扩充为512GB」，数据盘 60*LFF、类型 SATA HDD、硬盘节点 60*4TB/6TB/8TB HDD，前端 2-port 10GE，内部互联 2*(2-port 10GE)，电源 1*AC + 1*AC、1400W、100V～240VAC；50/60Hz，尺寸 174.89x 443.39x 889mm，重量 91Kg。同列典型功耗 900W，工作温度 10℃～35℃，贮存 -30℃～60℃，工作湿度 10%～90%(无冷凝)。现行产品页节点名单里的 X10360S 以及 G3 表的 60 盘、1100W 是带 S 的型号，没有写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "http://roadshow.h3c.com/18/pdf/H3C%20UniStor%20X10000.pdf",
+      "https://www.h3c.com/cn/Products_And_Solution/Storage/H3C/Products/Mass_Storage_Device/Products_Series/X1000/H3C_UniStor_X10000/",
+      "http://www.h3c.com/cn/d_201801/1057354_30003_0.htm"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02679",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "日立/HDS",
+    "series": "AMS",
+    "model": "AMS 2200",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "日立 AMS 2000 家族文档列出的是 AMS 2100、AMS 2300 和 AMS 2500，没有 AMS 2200。",
+    "basis": "Hitachi Vantara 的 AMS 2000 Family 概述写 Systems include AMS 2100、AMS 2300、AMS 2500。硬件指南目录同样是这三款。AMS 2200 与 2100、2300 的数字不同，不改名。上一代 AMS200、AMS500、AMS1000 也不是 2200。没有把 AMS 2300 的缓存或盘数写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.hitachivantara.com/uk/go/didyouknow/assets/exchange/hitachi-ams-2000-family-overview.pdf",
+      "https://download.hitachivantara.com/download/epcra/df8007en27.pdf",
+      "https://kb.hitachivantara.com/portal/app/portlets/results/view2.jsp?k2dockey=242403040002249"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02682",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "日立/HDS",
+    "series": "AMS",
+    "model": "AMS 300",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "日立中端生命周期表列出 AMS 200、AMS 500 和 AMS 1000，没有 AMS 300 的规格列。",
+    "basis": "Hitachi Vantara 产品生命周期矩阵的中端归档产品写 Hitachi Adaptable Modular Storage 200 and 500 (AMS 200, AMS 500) 以及 AMS 1000，没有 AMS 300。日立官网 BladeSymphony 页的 AMS 表头是 AMS200、AMS500、AMS1000。新闻稿提到过 AMS300 这个叫法，没有规格表。AMS200 与 AMS500 的盘数没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://kb.hitachivantara.com/portal/app/portlets/results/view2.jsp?k2dockey=242403040002249",
+      "https://www.hitachi.co.jp/products/bladesymphony/product/ams_spec.html",
+      "https://www.theregister.com/off-prem/2008/09/05/hds-revving-ams/642983"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02683",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "日立/HDS",
+    "series": "AMS",
+    "model": "AMS 500",
+    "disposition": "写法偏差改名",
+    "official_model": "Hitachi AMS500",
+    "source_kind": "官网",
+    "source_name": "日立",
+    "page_url": "https://www.hitachi.co.jp/products/bladesymphony/product/ams_spec.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "订货",
+        "name": "形名",
+        "value": "HT-4015-RKM；HT-4015-RKM2"
+      },
+      {
+        "section": "接口",
+        "name": "主机接口",
+        "value": "4Gbps/2Gbps/1Gbps ファイバチャネル（最大400MB/s）"
+      },
+      {
+        "section": "接口",
+        "name": "端口数",
+        "value": "2ポート/コントローラ"
+      },
+      {
+        "section": "磁盘",
+        "name": "光纤通道",
+        "value": "最大225"
+      },
+      {
+        "section": "磁盘",
+        "name": "SATA",
+        "value": "最大210"
+      },
+      {
+        "section": "缓存",
+        "name": "标准",
+        "value": "1GB/コントローラ；2GB/コントローラ"
+      },
+      {
+        "section": "缓存",
+        "name": "最大",
+        "value": "4GB/コントローラ"
+      },
+      {
+        "section": "RAID",
+        "name": "RAID级别",
+        "value": "RAID 0/1/1+0/5/6"
+      },
+      {
+        "section": "冗余",
+        "name": "控制器",
+        "value": "あり（標準）"
+      },
+      {
+        "section": "外形",
+        "name": "控制器筐体",
+        "value": "483×650×174mm/4U"
+      },
+      {
+        "section": "外形",
+        "name": "最大质量",
+        "value": "約58kg"
+      },
+      {
+        "section": "电源",
+        "name": "控制器筐体",
+        "value": "840W"
+      }
+    ],
+    "summary": "日立规格表的列名是 Hitachi AMS500，这一列最多 225 块光纤通道盘、210 块 SATA 盘，控制器缓存最大 4GB。",
+    "basis": "打开 hitachi.co.jp 的《BladeSymphony専用内蔵ディスクアレイ装置 Hitachi AMSシリーズ》。表头三列是 Hitachi AMS200、Hitachi AMS500、Hitachi AMS1000。AMS500 列的形名是 HT-4015-RKM 与 HT-4015-RKM2，主机接口为 4Gbps/2Gbps/1Gbps 光纤通道，端口 2ポート/コントローラ，光纤通道最大225，SATA 最大210，缓存标准 1GB/コントローラ与 2GB/コントローラ，最大 4GB/コントローラ，控制器筐体最大质量約58kg，起动时与定常时功耗都是 840W。RAID 0/1/1+0/5/6、冗余控制器「あり（標準）」和控制器筐体尺寸 483×650×174mm/4U 是三列合并格。脚注另写「Hitachi AMS 500/200」。库内型号多一个空格，记写法偏差。页眉写明这是 BladeSymphony 专用内置盘阵目录。2006 年 HDS 数据表 DISK-550-03 的 86.9TB 与 2048 LUN 来自第三方转载，没有并进本条字段。AMS200 的最大105块盘和 AMS1000 的最大450块盘没有写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.hitachi.co.jp/products/bladesymphony/product/ams_spec.html",
+      "https://www.baseitltd.com/assets/uploaded/files/documents/hitachihdsams500datasheet.pdf",
+      "https://kb.hitachivantara.com/portal/app/portlets/results/view2.jsp?k2dockey=242403040002249"
+    ],
+    "alias": "HT-4015-RKM",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02685",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "日立/HDS",
+    "series": "DF",
+    "model": "DF-F850-DBL",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有检索到可抄录的日立规格页把 DF-F850-DBL 写成单独一列。",
+    "basis": "检索 DF-F850-DBL。二手配件页把这个字符串当成 HUS 扩展框货号，页面没有打开到可逐字核对的规格表，12 盘位和电源功率没有写入。日立 HUS 硬件指南索引里的驱动框写法是 DBL/DBLD，不是本型号这一列，尺寸没有抄。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.pcmleasing.com/product/df-f-850-dbl/",
+      "https://www.piosparts.de/Hitachi-Drive-Box-DF-F850-DBL-12x-LFF-3-5-2x-I-O-Card-DBMS6-3285196-A-2x-PSW-2U-ohne-Caddys/P23336",
+      "https://www.manualslib.com/products/Hitachi-Cbss-Cbsl-6923684.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02686",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "日立/HDS",
+    "series": "DF850",
+    "model": "DF600-RKA",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有日立规格列把 DF600-RKA 的盘数或接口单独写出来。",
+    "basis": "检索 DF600-RKA。二手设备页标题写成 9500V Storage Exp. Unit (RKA)，下面的表是 Thunder 9585V、9570V、9530V、9520V，不是 DF600-RKA 自己的一列，那些容量没有写入。生命周期表里的 DF700、DF800、DF850 是别的平台代号。库内系列写成 DF850，与型号里的 DF600 不一致，系列名粘在前面不作为删除。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.spectra.com/hitachi/used-systems/107/DF600-RKA.htm",
+      "https://kb.hitachivantara.com/portal/app/portlets/results/view2.jsp?k2dockey=242403040002249"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02687",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "日立/HDS",
+    "series": "DF850",
+    "model": "DF700-RKAJ",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "手册目录出现过 DF700-RKAJ 这个标题，没有拿到可抄的规格正文。",
+    "basis": "检索 DF700-RKAJ。手册聚合站列出一本 Service Manual 目录，正文没有下载到，端口和缓存没有写入。Hitachi Vantara 生命周期表把 DF700 标成 AMS 1000 的平台代号，那不是 DF700-RKAJ 这一订货串，AMS 1000 的盘数没有写入。系列字段 DF850 与型号中的 DF700 不是同一串。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.manualslib.com/products/Acer-Hitachi-Df700-Rkaj-15206116.html",
+      "https://kb.hitachivantara.com/portal/app/portlets/results/view2.jsp?k2dockey=242403040002249"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02688",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "日立/HDS",
+    "series": "DF850",
+    "model": "DF700-RKAJAT",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有检索到型号字符串 DF700-RKAJAT 的规格页。",
+    "basis": "检索 DF700-RKAJAT。没有落到日立产品页或带这一列的 PDF。DF700-RKAJ 多出来的 AT 不能当成已核对的订货后缀删掉，也没有把 DF700-RKAJ 或 AMS 1000 的参数写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.manualslib.com/products/Acer-Hitachi-Df700-Rkaj-15206116.html",
+      "https://kb.hitachivantara.com/portal/app/portlets/results/view2.jsp?k2dockey=242403040002249"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02689",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "日立/HDS",
+    "series": "DF850",
+    "model": "DF850-CBSL",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "硬件指南目录里的控制器框写法是 DF850-CBSLR，比库内型号多一个 R。",
+    "basis": "手册索引列出 Hitachi Unified Storage Hardware Service Guide（MK-91DF8302）目录项 CBSL Controller Box (DF850-CBSLR)，以及 CBXSL Controller Box (DF850-CBSLR)。指南 PDF 正文没有下载到，前面板、端口和尺寸没有抄。末尾的 R 没有按已核对的订货后缀改名。DBL 驱动框的盘位也没有写入这一条。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.manualslib.com/products/Hitachi-Cbss-Cbsl-6923684.html",
+      "https://www.easymanua.ls/hitachi/cbss-cbsl/manual"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02694",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "日立/HDS",
+    "series": "HDI",
+    "model": "HDI",
+    "disposition": "系列级参数",
+    "official_model": "Hitachi Data Ingestor (HDI)",
+    "source_kind": "三方",
+    "source_name": "Teneo",
+    "page_url": "https://www.teneo.net/wp-content/uploads/2015/09/HDS_Data_Ingestor_Datasheet.pdf",
+    "pdf_url": "https://www.teneo.net/wp-content/uploads/2015/09/HDS_Data_Ingestor_Datasheet.pdf",
+    "fields": [
+      {
+        "section": "概述",
+        "name": "产品",
+        "value": "Hitachi Data Ingestor (HDI) is an elastic-scale, backup-free cloud file server with advanced storage and data management capabilities."
+      },
+      {
+        "section": "协议",
+        "name": "访问",
+        "value": "Provides local and remote access to HCP for clients over Server Message Block (SMB) and Network File System (NFS) protocols."
+      },
+      {
+        "section": "规模",
+        "name": "文件数",
+        "value": "Scales to 400 million files per HDI system."
+      },
+      {
+        "section": "部署",
+        "name": "形态",
+        "value": "Hitachi Data Ingestor is offered in multiple deployment options: a high-availability, dual-node cluster with internal or external storage, a single node with internal storage, a software-only configuration running on VMware"
+      }
+    ],
+    "summary": "资料站转载的日立数据表把 HDI 写成弹性云文件服务器，并列出多种部署形态，没有单独一个硬件型号列。",
+    "basis": "curl 与 pdftotext 自 Teneo 转载的 Hitachi Data Ingestor 数据表。开篇写 Hitachi Data Ingestor (HDI) is an elastic-scale, backup-free cloud file server with advanced storage and data management capabilities。特性条写 Provides local and remote access to HCP for clients over Server Message Block (SMB) and Network File System (NFS) protocols，以及 Scales to 400 million files per HDI system。Deployment Options 写多种部署。技术规格分 Cluster integrated、Cluster (Diskless)、Single node (DAS)、Virtual Machine Appliance 和 HDI Remote Server，CPU 与容量各不相同，没有并成一条。集成集群行的 CR 210H、16GB、HUS 110 (8TB usable)、5U 没有当作唯一配置写入。日立官网没有检索到这份 PDF 的原链，来源记三方。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.teneo.net/wp-content/uploads/2015/09/HDS_Data_Ingestor_Datasheet.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02713",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "日立/HDS",
+    "series": "NAS",
+    "model": "NAS",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "型号只写了 NAS，和系列名相同，日立资料里的产品名是 Hitachi NAS Platform 等具体型号。",
+    "basis": "检索 Hitachi NAS 与 HNAS。公开资料的产品名是 Hitachi NAS Platform、HNAS 4000 等，不是单独一个型号 NAS。系列字段已经是 NAS，型号再写 NAS 属于系列名本身，不按删除处理，也不把 HNAS 某一款的节点数写入。",
+    "confidence": "低",
+    "searched_urls": [],
+    "alias": "",
+    "delete_proof": ""
+  }
+]
