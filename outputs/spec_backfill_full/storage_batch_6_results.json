@@ -1,0 +1,1026 @@
+[
+  {
+    "standard_id": "STO-01497",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor 2800 V5",
+    "disposition": "完全匹配",
+    "official_model": "OceanStor 2800 V5",
+    "source_kind": "三方",
+    "source_name": "Vector",
+    "page_url": "https://katalog.vector.net/wp-content/uploads/import/Huawei%20OceanStor%202800%20V5%20Dedicated%20for%20Video%20Storage%20Data%20Sheet.pdf",
+    "pdf_url": "https://katalog.vector.net/wp-content/uploads/import/Huawei%20OceanStor%202800%20V5%20Dedicated%20for%20Video%20Storage%20Data%20Sheet.pdf",
+    "fields": [
+      {
+        "section": "技术规格",
+        "name": "Number of controllers",
+        "value": "2 (2 U architecture that integrates disks and controllers)"
+      },
+      {
+        "section": "技术规格",
+        "name": "Processor",
+        "value": "Multi-core processor"
+      },
+      {
+        "section": "技术规格",
+        "name": "High-speed cache capacity per controller",
+        "value": "32 GB；64 GB"
+      },
+      {
+        "section": "技术规格",
+        "name": "Max. number of disks",
+        "value": "750"
+      },
+      {
+        "section": "技术规格",
+        "name": "RAID level",
+        "value": "0, 1, 3, 5, 6, 10, 50"
+      },
+      {
+        "section": "技术规格",
+        "name": "Back-end onboard I/O ports per controller",
+        "value": "2 x 4 x 12 Gbit/s SAS"
+      },
+      {
+        "section": "技术规格",
+        "name": "Max. number of back-end I/O ports per controller",
+        "value": "6 x 4 x 12 Gbit/s SAS"
+      },
+      {
+        "section": "技术规格",
+        "name": "Number of hot-swappable I/O modules per controller",
+        "value": "2"
+      },
+      {
+        "section": "技术规格",
+        "name": "Supported disk types",
+        "value": "4TB 7200 rpm 3.5-inch NL-SAS disks，6TB/8TB/10TB 7200 rpm 3.5-inch SATA disks，600G 10K rpm 3.5-inch SAS disks, 1.92TB/3.84TB 3.5-inch SSD disks"
+      },
+      {
+        "section": "技术规格",
+        "name": "Max. number of LUNs in a storage pool",
+        "value": "4096"
+      },
+      {
+        "section": "技术规格",
+        "name": "Max. capacity of a LUN",
+        "value": "256 TB"
+      },
+      {
+        "section": "技术规格",
+        "name": "Operating temperature",
+        "value": "The ambient temperature is from 5°C to 40°C at an altitude ranging from -60m to +1800m. The ambient temperature decreases by 1°C every time the altitude increases by 220 m at an altitude ranging from 1800 m to 3000 m."
+      }
+    ],
+    "summary": "OceanStor 2800 V5 视频云融合存储。官网支持页有产品文档目录，规格查询需登录；规格抄自华为 2018 年彩页转载，型号格为 OceanStor 2800 V5。缓存 32 GB 与 64 GB 是同一型号下的两档。",
+    "basis": "support.huawei.com 产品页确认 OceanStor 2800 V5。浏览器打开 e.huawei.com 现行产品地址会跳到存储总览，规格查询要求登录。katalog.vector.net 上的 PDF 文首为 Data Sheet OceanStor 2800 V5 Storage System，文末 Copyright © Huawei Technologies Co., Ltd. 2018，型号格只有 OceanStor 2800 V5。按该列抄录，不采用 2600 V5 页面的数字。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://support.huawei.com/enterprise/zh/centralized-storage/oceanstor-2800-v5-pid-22462045/",
+      "https://e.huawei.com/cn/products/storage/computational-storage/oceanstor-2810",
+      "https://info.support.huawei.com/storage/spec/#/home",
+      "https://katalog.vector.net/wp-content/uploads/import/Huawei%20OceanStor%202800%20V5%20Dedicated%20for%20Video%20Storage%20Data%20Sheet.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01498",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor 2810 V5",
+    "disposition": "完全匹配",
+    "official_model": "OceanStor 2810 V5",
+    "source_kind": "官网",
+    "source_name": "华为企业业务",
+    "page_url": "https://e.huawei.com/cn/products/storage/computational-storage/oceanstor-2810",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "技术规格",
+        "name": "控制器数量",
+        "value": "双控（2U盘控一体）"
+      },
+      {
+        "section": "技术规格",
+        "name": "高速Cache容量（每控制器）",
+        "value": "96GB"
+      },
+      {
+        "section": "技术规格",
+        "name": "支持最大磁盘数",
+        "value": "750"
+      },
+      {
+        "section": "技术规格",
+        "name": "RAID 级别",
+        "value": "RAID0,1,3,5,6,10,50"
+      },
+      {
+        "section": "技术规格",
+        "name": "每控制器最大虚拟机数量",
+        "value": "4（双控最大8）"
+      },
+      {
+        "section": "技术规格",
+        "name": "每VM内存",
+        "value": "128MB<=内存<=VM预留剩余内存（最大约64GB）"
+      },
+      {
+        "section": "技术规格",
+        "name": "每VM vCPU数量",
+        "value": "2 ≤ vCPU核数 ≤ 20"
+      },
+      {
+        "section": "技术规格",
+        "name": "每VM系统盘容量",
+        "value": "≥ 1 GB"
+      },
+      {
+        "section": "技术规格",
+        "name": "每VM数据盘数量",
+        "value": "<=16个"
+      },
+      {
+        "section": "技术规格",
+        "name": "每VM虚拟网口数量",
+        "value": "1个 ≤ 网口 ≤ 最大物理网口数量(12个)"
+      }
+    ],
+    "summary": "OceanStor 2810 V5 计算型存储。页面标题与库内型号一致，规格表型号格写作 OceanStor 2810，该页只有这一列。",
+    "basis": "2026-12-13 浏览器打开现行地址跳到 https://e.huawei.com/cn/products/storage 。规格表取自同一官网地址 2024-04-17 存档，标题为 OceanStor 2810 V5 计算型存储，表头型号为 OceanStor 2810。只抄这一列。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://e.huawei.com/cn/products/storage/computational-storage/oceanstor-2810",
+      "https://web.archive.org/web/20240417220015/https://e.huawei.com/cn/products/storage/computational-storage/oceanstor-2810",
+      "https://support.huawei.com/enterprise/en/doc/EDOC1100139672"
+    ],
+    "alias": "OceanStor 2810",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01502",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor 5300 V2",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有找到 OceanStor 5300 V2 的官网或可用三方规格表。支持站点产品清单有 5300 V3、5300 V5、5310 V5，没有 5300 V2。",
+    "basis": "查了 support.huawei.com 企业存储产品清单、5300 V3/V5 支持页和 e.huawei.com 5000 V5 系列规格表。代际数字不同，不把 V3 或 V5 的规格写到 V2。未看到官方清单以完整枚举方式声明不存在，故不记删除候选。",
+    "confidence": "",
+    "searched_urls": [
+      "https://support.huawei.com/enterprise/zh/download/all-products.html",
+      "https://support.huawei.com/enterprise/en/flash-storage/oceanstor-5300-v3-pid-21122033",
+      "https://support.huawei.com/enterprise/en/flash-storage/oceanstor-5300-v5-pid-22462029",
+      "https://e.huawei.com/en/products/storage/hybrid-flash-storage/5300-5500-5600-5800-v5"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01509",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor 5500 V5 Elite",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网支持页有 OceanStor 5500 V5 Elite 产品，硬件规格章节标题包含该型号，但正文未能读出独立规格列。公开系列表只有 OceanStor 5500 V5，没有 Elite 列。",
+    "basis": "support.huawei.cn 产品页 pid-22896708 标题为 OceanStor 5500 V5 Elite。info.support.huawei.com 产品描述章节标题写明适用于 5300 V5/5500 V5 Elite/5500 V5 等，页面正文是加密内容，浏览器和检索都看不到型号列。e.huawei.com 5000 V5 系列表的型号列为 OceanStor 5300/5500/5600/5800 V5，没有 Elite。不把 5500 V5 的数字抄给 Elite。",
+    "confidence": "",
+    "searched_urls": [
+      "https://support.huawei.cn/enterprise/zh/flash-storage/oceanstor-5500-v5-elite-pid-22896708",
+      "https://info.support.huawei.com/storage/docs/zh-cn/oceanstor-v500r007/product-description-50006000/prod_desc_107.html",
+      "https://e.huawei.com/en/products/storage/hybrid-flash-storage/5300-5500-5600-5800-v5",
+      "https://web.archive.org/web/20230603180231/https://e.huawei.com/en/products/storage/hybrid-flash-storage/5300-5500-5600-5800-v5"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01521",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor 5810 V5",
+    "disposition": "完全匹配",
+    "official_model": "OceanStor 5810 V5",
+    "source_kind": "官网",
+    "source_name": "华为企业业务",
+    "page_url": "https://e.huawei.com/cn/products/storage/hybrid-flash-storage/oceanstor-5x10-v5",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "技术规格",
+        "name": "存储处理器",
+        "value": "华为多核多处理器"
+      },
+      {
+        "section": "技术规格",
+        "name": "最大系统缓存",
+        "value": "12TB"
+      },
+      {
+        "section": "技术规格",
+        "name": "支持的存储协议",
+        "value": "FC、iSCSI、NFS、CIFS、HTTP、FTP"
+      },
+      {
+        "section": "技术规格",
+        "name": "前端通道端口类型",
+        "value": "8/16/32Gbps FC、1/10/25/40/100Gbps Ethernet"
+      },
+      {
+        "section": "技术规格",
+        "name": "硬盘类型",
+        "value": "NVMe SSD、SAS SSD、SAS、NL-SAS"
+      },
+      {
+        "section": "技术规格",
+        "name": "RAID支持",
+        "value": "0、1、5、6、10、50等"
+      },
+      {
+        "section": "技术规格",
+        "name": "数据保护软件",
+        "value": "快照（HyperSnap） 克隆（HyperClone） 拷贝（HyperCopy） 卷镜像（HyperMirror） 阵列双活（HyperMetro） 远程复制（HyperReplication） WORM（HyperLock） 一体化备份（HyperVault）"
+      },
+      {
+        "section": "技术规格",
+        "name": "关键业务保障",
+        "value": "智能服务质量控制（SmartQoS）智能缓存分区（SmartPartition）SSD智能缓存（SmartCache）"
+      },
+      {
+        "section": "技术规格",
+        "name": "资源效率提升",
+        "value": "智能LUN迁移（SmartMigration） 智能异构虚拟化（SmartVirtualization） 智能多租户（SmartMulti-tenant） 配额管理（SmartQuota） 智能重删（SmartDedupe） 智能压缩（SmartCompression） 智能精简配置（SmartThin） 智能数据分级（SmartTier） 智能数据迅移（SmartMotion） 智能数据销毁（SmartErase）"
+      },
+      {
+        "section": "技术规格",
+        "name": "存储管理软件",
+        "value": "主机多路径（UltraPath） 容灾管理（BCManager） 单设备管理软件（DeviceManager） 集中运维管理软件（eSight） 远程维护管理软件（eService）"
+      }
+    ],
+    "summary": "OceanStor 5x10 V5 系列页有 5810 V5 独立列。最大系统缓存为 12TB。前端端口和硬盘类型按该列的合并单元格取值，不取 5110 V5 那一格。",
+    "basis": "浏览器打开现行地址跳到混合闪存存储总览。规格取自同一官网地址 2021-09-27 存档。表头六列为 5110/5210/5310/5510/5610/5810 V5。5810 V5 的最大系统缓存单元格为 12TB。前端通道端口类型第二格 colspan=5，覆盖 5210 至 5810。硬盘类型第二格 colspan=4，覆盖 5310 至 5810。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://e.huawei.com/cn/products/storage/hybrid-flash-storage/oceanstor-5x10-v5",
+      "https://web.archive.org/web/20210927093929/https://e.huawei.com/cn/products/storage/hybrid-flash-storage/oceanstor-5X10-v5",
+      "https://support.huawei.com/enterprise/zh/doc/EDOC1100098120/426cffd9"
+    ],
+    "alias": "5810 V5",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01525",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor 6810 V5",
+    "disposition": "完全匹配",
+    "official_model": "OceanStor 6810 V5",
+    "source_kind": "官网",
+    "source_name": "华为企业业务",
+    "page_url": "https://e.huawei.com/cn/products/storage/hybrid-flash-storage/oceanstor-6810-v5",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "技术规格",
+        "name": "存储处理器",
+        "value": "多核多处理器"
+      },
+      {
+        "section": "技术规格",
+        "name": "系统缓存",
+        "value": "512GB~16TB"
+      },
+      {
+        "section": "技术规格",
+        "name": "最大控制器数",
+        "value": "16"
+      },
+      {
+        "section": "技术规格",
+        "name": "支持的存储协议",
+        "value": "FC、iSCSI、NFS、CIFS、HTTP、FTP"
+      },
+      {
+        "section": "技术规格",
+        "name": "前端通道端口类型",
+        "value": "8/16/32Gbps FC、1/10/25/40/100Gbps Ethernet"
+      },
+      {
+        "section": "技术规格",
+        "name": "后端通道端口类型",
+        "value": "NVMe over Fabric/SAS 3.0"
+      },
+      {
+        "section": "技术规格",
+        "name": "最大可热插拔I/O模块数（每控制器）",
+        "value": "7"
+      },
+      {
+        "section": "技术规格",
+        "name": "最大前端主机接口数（每控制器）",
+        "value": "24"
+      },
+      {
+        "section": "技术规格",
+        "name": "硬盘类型",
+        "value": "NVMe SSD、SAS SSD、SAS、NL SAS"
+      },
+      {
+        "section": "技术规格",
+        "name": "RAID 支持",
+        "value": "0,1,5,6,10,50等"
+      }
+    ],
+    "summary": "OceanStor 6810 V5 高端智能混合闪存。页面标题与库内型号一致，规格表只有 6810 V5 一列。",
+    "basis": "浏览器打开现行地址不再展示该产品规格表。规格取自同一官网地址 2021-07-31 存档，标题为 OceanStor 6810 V5高端智能混合闪存存储系统，型号格为 6810 V5。页面源码里“双控制器最大盘位数 3200”处于注释中，未抄。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://e.huawei.com/cn/products/storage/hybrid-flash-storage/oceanstor-6810-v5",
+      "https://web.archive.org/web/20210731085636/https://e.huawei.com/cn/products/storage/hybrid-flash-storage/oceanstor-6810-v5",
+      "https://support.huawei.com/enterprise/zh/doc/EDOC1100098120/426cffd9"
+    ],
+    "alias": "6810 V5",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01526",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor 6900 V3",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网支持页有 OceanStor 6900 V3，文档目录含硬件说明，但没有读到该型号单独的规格表。",
+    "basis": "support.huawei.com 日文和中文产品页 pid-21041239 列出 Hardware Description、Installation Guide 等文档名，页面本身没有规格数字。规格查询要求登录。培训幻灯和白皮书把 6800 V3 与 6900 V3 写在一起，且来源不是官网或允许的产品库，未抄。",
+    "confidence": "",
+    "searched_urls": [
+      "https://support.huawei.com/enterprise/jp/flash-storage/oceanstor-6900-v3-pid-21041239",
+      "https://support.huawei.cn/enterprise/zh/flash-storage/oceanstor-6900-v3-pid-21041239",
+      "https://info.support.huawei.com/storage/spec/#/home"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-03148",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor D200",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有找到名为 OceanStor D200 的整机规格页。相近名称是 OceanStor Dorado 200，以及旧文档里的 D200 硬盘框，不能确认是同一产品。",
+    "basis": "support.huawei.com 产品清单有 OceanStor Dorado 200，没有 OceanStor D200。N8300 产品描述把 D200 写成可外接的 disk enclosure，不是 OceanStor D200 整机。D 与 Dorado 不是大小写、空格或订货码前后缀差别，不改名，不写 Dorado 200 的规格。",
+    "confidence": "",
+    "searched_urls": [
+      "https://support.huawei.com/enterprise/zh/download/all-products.html",
+      "https://support.huawei.com/enterprise/zh/flash-storage/oceanstor-dorado-200-pid-266769092",
+      "https://e.huawei.com/cn/products/storage/all-flash-storage/dorado-2000"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01541",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor HVS88T",
+    "disposition": "完全匹配",
+    "official_model": "OceanStor HVS88T",
+    "source_kind": "三方",
+    "source_name": "存储在线",
+    "page_url": "https://www.dostor.com/subject/huawei20130313/product_sset.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "硬件特性",
+        "name": "系统架构",
+        "value": "Smart Matrix Architecture"
+      },
+      {
+        "section": "硬件特性",
+        "name": "最大控制器数",
+        "value": "16"
+      },
+      {
+        "section": "硬件特性",
+        "name": "最大处理器数",
+        "value": "16*2*6 Core Intel Xeon"
+      },
+      {
+        "section": "硬件特性",
+        "name": "最大缓存",
+        "value": "3,072GB"
+      },
+      {
+        "section": "硬件特性",
+        "name": "最大前端主机接口数",
+        "value": "192(FC/iSCSi/FCoE)"
+      },
+      {
+        "section": "硬件特性",
+        "name": "最大硬盘数",
+        "value": "3,216"
+      },
+      {
+        "section": "硬件特性",
+        "name": "支持的硬盘类型",
+        "value": "2.5” : SSD，SAS，NL-SAS / 3.5” : SSD，SAS，NL-SAS"
+      },
+      {
+        "section": "软件特性",
+        "name": "最大主机数量",
+        "value": "65,536"
+      },
+      {
+        "section": "软件特性",
+        "name": "最大LUN数量",
+        "value": "65,536"
+      },
+      {
+        "section": "软件特性",
+        "name": "数据保护软件",
+        "value": "快照(HyperSnap) / 克隆(HyperClone) / 拷贝(HyperCopy) / 远程复制(HyperReplication)"
+      },
+      {
+        "section": "物理特性",
+        "name": "工作环境温度",
+        "value": "海拔低于1,800m 时，5°C～40°C；海拔为1,800m ～ 3,000m 时，5°C～ 30°C"
+      },
+      {
+        "section": "物理特性",
+        "name": "工作环境湿度",
+        "value": "5％～90％R.H."
+      }
+    ],
+    "summary": "OceanStor HVS88T 有官网支持页，但支持页没有可读规格表。存储在线转载表有 HVS85T 与 HVS88T 两列，只抄 HVS88T 列；两列合并的单元格按该型号同样适用的原文抄。",
+    "basis": "support.huawei.com 产品页 pid-8912374 确认 OceanStor HVS88T，文档是多媒体和扩容指南，没有规格数字。dostor.com 该页表头为 OceanStor HVS85T、OceanStor HVS88T。最大控制器数、处理器、缓存、主机接口、硬盘数取 HVS88T 单元格：16、16*2*6 Core Intel Xeon、3,072GB、192(FC/iSCSi/FCoE)、3,216。不抄 HVS85T 的 8 控、768GB、1,584 盘。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://support.huawei.com/enterprise/jp/flash-storage/oceanstor-hvs88t-pid-8912374",
+      "https://www.dostor.com/subject/huawei20130313/product_sset.html",
+      "http://detail.zol.com.cn/raid/index356309.shtml"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01542",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor N8000",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网有 OceanStor N8000 的停服公告。名为 N8000 的规格转载表只列出 N8300 和 N8500 两列，没有 N8000 自己的列。",
+    "basis": "ENEWS1000002806 写明 OceanStor N8000 V100R001 和 V100R002 于 2014-03-31 停服，公告没有规格。enterprise.huawei.com 的 N8000 页面和存储在线转载表的型号列是 N8300、N8500。不把这两列抄到 N8000。",
+    "confidence": "",
+    "searched_urls": [
+      "https://support.huawei.com/enterprise/en/bulletins-product/ENEWS1000002806",
+      "http://enterprise.huawei.com/ru/products/itapp/storage/san-product/hw-198263.htm",
+      "https://www.dostor.com/subject/huawei20130313/product_neooo.html",
+      "https://enterprise.huawei.com/ucmf/groups/entpublic/documents/enterprise_webasset/hw_145999.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01543",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor N8300",
+    "disposition": "完全匹配",
+    "official_model": "OceanStor N8300",
+    "source_kind": "三方",
+    "source_name": "存储在线",
+    "page_url": "https://www.dostor.com/subject/huawei20130313/product_neooo.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "技术规格",
+        "name": "系统架构",
+        "value": "多节点全Active集群架构"
+      },
+      {
+        "section": "技术规格",
+        "name": "节点数",
+        "value": "2～6个"
+      },
+      {
+        "section": "技术规格",
+        "name": "缓存/每节点",
+        "value": "标准版: 标配16GB,可扩展至24GB 企业版: 标配16GB,可扩展至32GB,48GB"
+      },
+      {
+        "section": "技术规格",
+        "name": "GbE端口/每节点",
+        "value": "标配 4 x GbE,可扩展至 12 x GbE"
+      },
+      {
+        "section": "技术规格",
+        "name": "10 GbE端口/每节点",
+        "value": "2 x 10 GbE"
+      },
+      {
+        "section": "技术规格",
+        "name": "物理存储容量",
+        "value": "可动态扩展,最大7PB"
+      },
+      {
+        "section": "技术规格",
+        "name": "RAID级别",
+        "value": "RAID 0,1,3,5,6,10,50"
+      },
+      {
+        "section": "技术规格",
+        "name": "文件系统大小",
+        "value": "可动态扩展,最大256TB"
+      },
+      {
+        "section": "技术规格",
+        "name": "电源",
+        "value": "AC:100V～127V/200V～240V"
+      },
+      {
+        "section": "技术规格",
+        "name": "功耗",
+        "value": "引擎 ≤ 870W(单节点)"
+      },
+      {
+        "section": "技术规格",
+        "name": "尺寸",
+        "value": "引擎 2U,86.4mm(H) * 482.4mm(W) * 720.6mm(D)(单节点)"
+      },
+      {
+        "section": "技术规格",
+        "name": "重量",
+        "value": "引擎 集群NAS引擎≤26Kg/节点"
+      }
+    ],
+    "summary": "OceanStor N8300 集群 NAS。官网有停服说明，规格取存储在线转载表的 N8300 列。同页 N8500 列与华为官网 N8500 彩页一致，因此采用这一列，不抄 N8500 的节点数和缓存。",
+    "basis": "support.huawei.com 有 OceanStor N8300 V100R002 停服说明。dostor 页面型号列为 N8300、N8500。N8300 的节点数为 2～6个，缓存为标准版标配 16GB 可扩展至 24GB、企业版标配 16GB 可扩展至 32GB/48GB，容量最大 7PB。同页 N8500 列的 2～24 节点、分级缓存和 15PB 与 enterprise.huawei.com 的 N8500 彩页 PDF 相符，故该表的 N8300 列按转载采用。俄文企业站另一张表的 N8500 列与这份彩页不一致，未采用。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://support.huawei.com/enterprise/en/bulletins-product/oceanstor-9000-pid-1592036961294",
+      "https://www.dostor.com/subject/huawei20130313/product_neooo.html",
+      "https://enterprise.huawei.com/ucmf/groups/entpublic/documents/enterprise_webasset/hw_145999.pdf",
+      "http://enterprise.huawei.com/ru/products/itapp/storage/san-product/hw-198263.htm"
+    ],
+    "alias": "N8300",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01544",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor N8500",
+    "disposition": "完全匹配",
+    "official_model": "OceanStor N8500",
+    "source_kind": "官网",
+    "source_name": "华为技术有限公司",
+    "page_url": "https://enterprise.huawei.com/ucmf/groups/entpublic/documents/enterprise_webasset/hw_145999.pdf",
+    "pdf_url": "https://enterprise.huawei.com/ucmf/groups/entpublic/documents/enterprise_webasset/hw_145999.pdf",
+    "fields": [
+      {
+        "section": "技术规格",
+        "name": "系统架构",
+        "value": "多节点全Active集群架构"
+      },
+      {
+        "section": "技术规格",
+        "name": "节点数",
+        "value": "2 ～ 24"
+      },
+      {
+        "section": "技术规格",
+        "name": "缓存/每节点",
+        "value": "基础版：16GB；标准版：24GB 企业版：48GB；增强版：96GB，可扩展至192GB"
+      },
+      {
+        "section": "技术规格",
+        "name": "GE端口/每节点",
+        "value": "标配4 x GE，可扩展至16 x GE"
+      },
+      {
+        "section": "技术规格",
+        "name": "10GE端口/每节点",
+        "value": "最大支持6 x 10GE"
+      },
+      {
+        "section": "技术规格",
+        "name": "支持的硬盘类型",
+        "value": "SSD、FC、SAS、SATA、NL-SAS"
+      },
+      {
+        "section": "技术规格",
+        "name": "物理存储容量",
+        "value": "可动态扩展，最大15PB"
+      },
+      {
+        "section": "技术规格",
+        "name": "RAID支持",
+        "value": "0、1、3、5、6、10、50"
+      },
+      {
+        "section": "技术规格",
+        "name": "文件系统大小",
+        "value": "可动态扩展，最大256TB"
+      },
+      {
+        "section": "技术规格",
+        "name": "存储协议",
+        "value": "FC、FCoE、iSCSI、NFS、CIFS、FTP、HTTP"
+      },
+      {
+        "section": "技术规格",
+        "name": "电源",
+        "value": "AC：100V ～ 127V/200V ～ 240V，DC：–48V ～ –60V"
+      },
+      {
+        "section": "技术规格",
+        "name": "工作环境温度",
+        "value": "5ºC ～ 40ºC"
+      }
+    ],
+    "summary": "OceanStor N8500 集群 NAS 彩页。PDF 仍由 enterprise.huawei.com 提供，型号格为 N8500，封面写 OceanStor N8500。",
+    "basis": "curl 下载该 PDF，文件头为 %PDF-，pdftotext -layout 解析。文末版权为华为技术有限公司 2013。技术规格表只有 N8500 一列。不采用俄文企业站上另一套 4～16 节点、256GB 缓存的 N8500 数字。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://enterprise.huawei.com/ucmf/groups/entpublic/documents/enterprise_webasset/hw_145999.pdf",
+      "http://enterprise.huawei.com/ru/products/itapp/storage/san-product/hw-198263.htm"
+    ],
+    "alias": "N8500",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01545",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor Onebox",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网支持页有 OceanStor Onebox，现存文档是漏洞整改和 CloudStor CSE 说明，没有该型号的规格表。",
+    "basis": "support.huawei.com 产品页 pid-8576106 的文档标题为 glibc、POODLE 整改指南和 OceanStor CSE 验收/版本说明。企业产品清单也有 OceanStor Onebox。没有读到控制器、缓存、盘位或协议规格。",
+    "confidence": "",
+    "searched_urls": [
+      "https://support.huawei.com/enterprise/en/scale-out-storage/oceanstor-onebox-pid-8576106",
+      "https://support.huawei.com/enterprise/productsupport?idAbsPath=7919749&pid=7919749"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01546",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor S1200",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有找到 OceanStor S1200 的官网规格页或允许采用的产品库规格表。",
+    "basis": "support.huawei.com 存储产品清单和文档目录没有 OceanStor S1200。检索到的手册站不是授权经销商或中关村在线这类产品库，未采用。S12100/S12300 是另一组型号，不把它们的规格抄过来。",
+    "confidence": "",
+    "searched_urls": [
+      "https://support.huawei.com/enterprise/zh/download/all-products.html",
+      "https://support.huawei.com/enterprise/productsupport?idAbsPath=7919749&pid=7919749",
+      "https://support.huawei.com/enterprise/zh/doc/EDOC1000181447/17d342e9"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01547",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor S12100",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "华为特性指南点名 Huawei S12100，只写了被托管时的 FC 端口参数，没有硬件规格表。",
+    "basis": "OceanStor V500R007 SmartVirtualization 特性指南有“Huawei S12100/S12300”一节，内容是 Connection Topology 和 Transfer Rate 8G/4G/2Gbps Auto，不是该型号的规格表。经销商目录页有 S12100 列，但站点不是可确认的授权渠道或中关村在线这类产品库，未抄。",
+    "confidence": "",
+    "searched_urls": [
+      "https://support.huawei.com/enterprise/zh/doc/EDOC1000181447/17d342e9",
+      "http://www.gksfera.ru/catalog/sistemyi-xraneniya-dannyix/huawey/sistemyi-xraneniya-dannyix/oceanstortm-s12000",
+      "https://support.huawei.com/enterprise/zh/download/all-products.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01548",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor S12300",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "华为特性指南把 Huawei S12300 与 S12100 写在同一节，只有托管组网参数，没有 S12300 自己的规格列。",
+    "basis": "同一份 SmartVirtualization 特性指南没有把 S12100 和 S12300 分成两列规格。经销商目录虽有 S12300 列，站点不在允许的三方范围内，未抄。",
+    "confidence": "",
+    "searched_urls": [
+      "https://support.huawei.com/enterprise/zh/doc/EDOC1000181447/17d342e9",
+      "http://www.gksfera.ru/catalog/sistemyi-xraneniya-dannyix/huawey/sistemyi-xraneniya-dannyix/oceanstortm-s12000"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01549",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor S1700",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有找到 OceanStor S1700 存储型号。支持站点里的 S1700 是交换机系列。",
+    "basis": "企业产品下载清单在 OceanStor 下没有 S1700，交换机清单有 FutureMatrix S1700 和 S1700&S2700。没有 OceanStor S1700 规格页。系列名已在型号字符串里，按规则不因此记删除候选。也不把交换机规格写入存储型号。",
+    "confidence": "",
+    "searched_urls": [
+      "https://support.huawei.com/enterprise/zh/download/all-products.html",
+      "https://support.huawei.com/enterprise/productsupport?idAbsPath=7919749&pid=7919749"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01550",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor S200T",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有找到 OceanStor S200T。官网 T 系列规格表和停产公告里的相近型号是 OceanStor S2200T。",
+    "basis": "enterprise.huawei.com T 系列页型号列为 S2600T、S5500T、S5600T、S5800T、S6800T。停产公告列出 S2200T，没有 S200T。S200T 与 S2200T 不是空格或连字符差别，不改名，不抄 S2200T。",
+    "confidence": "",
+    "searched_urls": [
+      "http://enterprise.huawei.com/nla/products/itapp/storage/san-product/hw-357234.htm",
+      "https://support.huawei.com/enterprise/en/bulletins-product/ENEWS2000007006",
+      "https://support.huawei.com/enterprise/en/flash-storage/oceanstor-s2200t-pid-8469320"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01551",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor S2100",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网停服公告确认 OceanStor S2100 曾存在，公告和 UltraPath 支持列表都没有规格表。",
+    "basis": "ENEWS1000008775 写明 OceanStor S2100 与 S2300 于 2016-12-31 停服。UltraPath 支持阵列列表有 HUAWEI S2100。两边都没有控制器、缓存或盘位。停产记仍未找到，不删除。",
+    "confidence": "",
+    "searched_urls": [
+      "https://support.huawei.com/enterprise/en/bulletins-product/ENEWS1000008775",
+      "https://support.huawei.com/enterprise/en/doc/EDOC1100179763/6fa4895c/showing-array-models-supported-by-the-ultrapath"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01552",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor S2120",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有找到 OceanStor S2120 的官网型号页或规格表。",
+    "basis": "查了企业存储产品清单、T 系列规格页、停产公告和 UltraPath 支持阵列列表。列表里有 S2100、S2200T、S2300，没有 S2120。",
+    "confidence": "",
+    "searched_urls": [
+      "https://support.huawei.com/enterprise/zh/download/all-products.html",
+      "https://support.huawei.com/enterprise/en/bulletins-product/ENEWS1000008775",
+      "https://support.huawei.com/enterprise/en/doc/EDOC1100179763/6fa4895c/showing-array-models-supported-by-the-ultrapath",
+      "http://enterprise.huawei.com/nla/products/itapp/storage/san-product/hw-357234.htm"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01554",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor S2300",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网支持页和停服公告都有 OceanStor S2300，支持页没有文档，公告没有规格。",
+    "basis": "support.huawei.com 产品页 pid-14615 标题为 OceanStor S2300，文档区为 No Data。ENEWS1000008775 写明与 S2100 一同于 2016-12-31 停服。UltraPath 列表有 HUAWEI S2300。没有可读规格表。",
+    "confidence": "",
+    "searched_urls": [
+      "https://support.huawei.com/enterprise/en/flash-storage/oceanstor-s2300-pid-14615",
+      "https://support.huawei.com/enterprise/en/bulletins-product/ENEWS1000008775",
+      "https://support.huawei.com/enterprise/en/doc/EDOC1100179763/6fa4895c/showing-array-models-supported-by-the-ultrapath"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01555",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor S2300E",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "UltraPath 支持列表有 HUAWEI S2300E，没有找到该型号的规格表。",
+    "basis": "OceanStor UltraPath for Solaris 用户指南的 show supportarraylist 示例包含 HUAWEI S2300E，与 S2300 分列。企业产品清单和停服公告没有 S2300E 的规格。不把 S2300 的停服说明当成 S2300E 的规格。",
+    "confidence": "",
+    "searched_urls": [
+      "https://support.huawei.com/enterprise/en/doc/EDOC1100179763/6fa4895c/showing-array-models-supported-by-the-ultrapath",
+      "https://support.huawei.com/enterprise/en/flash-storage/oceanstor-s2300-pid-14615",
+      "https://support.huawei.com/enterprise/zh/download/all-products.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01558",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor S2600T V2",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网规格表的型号列是 S2600T，不是 S2600T V2。知识库标题使用过 S2600T V2，但不能确认与规格表是同一款。",
+    "basis": "enterprise.huawei.com T 系列页（curl 仍返回原页，浏览器打开会跳到新站 404）型号列为 S2600T，缓存 8 GB，最大硬盘数 276。停产公告产品名是 OceanStor S2600T，没有 V2。知识库标题写有 “S2600T V2 Storage System”，同页文档版本是 V100R002 和 V200R001。V2 与无版本后缀不能当作写法偏差，未改名，也未把 S2600T 的数字写入。",
+    "confidence": "",
+    "searched_urls": [
+      "http://enterprise.huawei.com/nla/products/itapp/storage/san-product/hw-357234.htm",
+      "https://support.huawei.com/enterprise/en/bulletins-product/ENEWS2000007006",
+      "https://support.huawei.com/enterprise/en/knowledge/oceanstor-s2600t-vid-7345891",
+      "https://support.huawei.ru/enterprise/en/flash-storage/oceanstor-s2600t-pid-7345891"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01559",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor S2900",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "停产公告列出 OceanStor S2900 的 EOM/EOS 日期，没有规格表。T 系列规格页没有 S2900 列。",
+    "basis": "ENEWS2000007006 将 OceanStor S2900 与 S2200T、S2600T 一起列为停产产品，EOS 为 2021-12-31，替换建议为 OceanStor 2600 V3。公告没有控制器、缓存或盘位。T 系列规格表没有 S2900 列。不抄 S2600T。",
+    "confidence": "",
+    "searched_urls": [
+      "https://support.huawei.com/enterprise/en/bulletins-product/ENEWS2000007006",
+      "https://support.huawei.com/enterprise/en/bulletins-product/ENEWS1000005476",
+      "http://enterprise.huawei.com/nla/products/itapp/storage/san-product/hw-357234.htm"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01560",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor S3000",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "华为特性指南把 Huawei S3000 列为可被托管的存储，只有这一处点名，没有规格表。",
+    "basis": "OceanStor V500R007 SmartVirtualization 特性指南目录有 Huawei S3000，与 S12100/S12300、VIS6000 并列。没有读到 S3000 的控制器、缓存、接口或盘位。企业产品清单没有 OceanStor S3000。",
+    "confidence": "",
+    "searched_urls": [
+      "https://support.huawei.com/enterprise/zh/doc/EDOC1000181447/17d342e9",
+      "https://support.huawei.com/enterprise/zh/download/all-products.html",
+      "https://support.huawei.com/enterprise/productsupport?idAbsPath=7919749&pid=7919749"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  }
+]
