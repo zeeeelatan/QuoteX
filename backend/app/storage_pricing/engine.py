@@ -571,8 +571,12 @@ class StoragePricingContext:
                         prev_rule = item.get("sizing_rule")
                         item["sizing_rule"] = f"{prev_rule} · 全NVMe介质" if prev_rule else "全NVMe介质"
 
-            # 型号级硬件上限驱动 5（P1）：磁带库最大驱动器数 tape_max_drives 与旧代 LTO 切换
+            # 型号级硬件上限驱动 5（P1）：磁带库驱动器数与旧代 LTO 切换
+            # 模块化识别：tape_module_max_drives 有值 = 按模块堆叠扩展（如 TS4300）。
+            # 模块化标配按基础模块（半高驱动器 ≤3），满配按至多 2 个模块封顶，避免把满堆叠当模板满配。
+            # 非模块化保持原规则：满配=tape_max_drives，标配=ceil(满配/2)。
             tape_drv = getattr(device, "tape_max_drives", None)
+            tape_mod_drv = getattr(device, "tape_module_max_drives", None)
             lto_gen = getattr(device, "lto_gen", None)
             if device.template_id in ("T-LIB-S", "T-LIB-M", "T-LIB-L"):
                 for item in working:
@@ -580,7 +584,21 @@ class StoragePricingContext:
                         if lto_gen in ("LTO-2", "LTO-3", "LTO-4") and "STO-TAPE-OLD" in self.parts:
                             item["pn"] = "STO-TAPE-OLD"
                             item["sizing_rule"] = f"{lto_gen}旧代驱动器"
-                        if tape_drv is not None and 1 <= tape_drv <= 64:
+                        if tape_mod_drv is not None and tape_mod_drv >= 1:
+                            d_mod = max(1, int(round(tape_mod_drv)))
+                            d_std = max(1, min(3, d_mod))
+                            stack_cap = (
+                                int(round(tape_drv))
+                                if tape_drv is not None and tape_drv >= 1
+                                else d_mod * 2
+                            )
+                            d_full = max(d_std, min(stack_cap, d_mod * 2))
+                            item["qty"] = float(d_std)
+                            item["full_qty"] = float(d_full)
+                            prev_rule = item.get("sizing_rule")
+                            mod_rule = f"模块化单模块{d_mod}驱 · 标配{d_std}/满配{d_full}(≤2模块)"
+                            item["sizing_rule"] = f"{prev_rule} · {mod_rule}" if prev_rule else mod_rule
+                        elif tape_drv is not None and 1 <= tape_drv <= 64:
                             d_full = int(round(tape_drv))
                             d_std = max(1, int(math.ceil(d_full / 2)))
                             item["qty"] = float(d_std)
@@ -747,6 +765,8 @@ class StoragePricingContext:
             "port_speed_gb": getattr(device, "port_speed_gb", None),
             "tape_max_drives": getattr(device, "tape_max_drives", None),
             "tape_max_slots": getattr(device, "tape_max_slots", None),
+            "tape_module_max_drives": getattr(device, "tape_module_max_drives", None),
+            "tape_module_max_slots": getattr(device, "tape_module_max_slots", None),
             "lto_gen": getattr(device, "lto_gen", None),
             "is_archived": False,
             "archive_reason": None,

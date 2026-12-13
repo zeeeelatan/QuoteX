@@ -52,3 +52,10 @@
    - 前端专属配置/试算组件：`frontend/src/new/components/<category>/`（`<Category>ConfigPanel.vue`、`<Category>QuoteTrial.vue`、`<Category>AdjustmentDialog.vue`、`<category>Config.ts`）
    - 后台定价模型页：`frontend/src/new/components/admin/<Category>PricingSheet.vue`（注册进 `AdminDashboard.vue` 的「定价模型」分组）
    - 后端定价引擎与路由：`backend/app/<category>_pricing/`、`backend/app/models/<category>_pricing.py`、`backend/app/routers/<category>_pricing.py` 及对应 Alembic 迁移与单元测试。
+
+4. **存储模块化磁带库标配规则（2026-12-13）**：
+   - 问题：`tape_max_drives` / `tape_max_slots` 记的是满堆叠上限（如 TS4300 十六模块 48 驱 / 640 槽）。旧引擎对 T-LIB-* 按「满配=tape_max_drives、标配=ceil(满配/2)」计价，会把模块化带库算成二十多驱的模板价。
+   - 识别方式：不写死型号名。`storage_device.tape_module_max_drives`（及配套 `tape_module_max_slots`）有值即视为**模块化**（按模块堆叠扩展）；空则仍按非模块化原规则。
+   - 模块化计价：标配驱动器 = `min(3, tape_module_max_drives)`（半高上限 3）；满配 = `min(tape_max_drives, tape_module_max_drives×2)`（模板满配至多按 2 个模块封顶）。`tape_max_*` 仍保留堆叠硬件上限，供规格上限展示，不直接当模板满配。
+   - 非模块化：保持原规则（满配=`tape_max_drives`，标配=ceil(满配/2)，且仅在 1–64 驱范围内覆写）。
+   - 字段回填与写库需负责人确认；本轮仅引擎/迁移/预览，不改四条 TS4300 库内数值。

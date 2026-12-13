@@ -382,11 +382,22 @@ def test_p0_p1_price_collision_fixes_and_dynamic_factors(ctx):
     assert a150_cache["qty"] == 2.0 and a150_cache["full_qty"] == 2.0
     assert any(x["pn"] == "STO-SSD-NVME384" for x in r_a250["bom_lines"])
 
-    # 磁带库驱动器数与旧代 LTO 切换
+    # 磁带库驱动器数与旧代 LTO 切换（非模块化：满配半配）
     d_lib = StorageDevice(id=904, standard_id="STO-T-LIB", manufacturer="惠普&慧与/HP&HPE", model="MSL4048", template_id="T-LIB-S", tape_max_drives=4.0, lto_gen="LTO-4")
     r_lib = ctx.compute_device(d_lib)
     drv_line = next(x for x in r_lib["bom_lines"] if x["pn"] == "STO-TAPE-OLD")
     assert drv_line["qty"] == 2.0 and drv_line["full_qty"] == 4.0
+
+    # 模块化磁带库：单模块上限驱动标配（≤3 半高），满配按 ≤2 模块封顶，不用满堆叠 48 驱
+    d_mod = StorageDevice(
+        id=905, standard_id="STO-T-TS4300", manufacturer="国际商业机器/IBM", model="TS4300",
+        template_id="T-LIB-M", tape_max_drives=48.0, tape_max_slots=640.0,
+        tape_module_max_drives=3.0, tape_module_max_slots=40.0, lto_gen="LTO-9",
+    )
+    r_mod = ctx.compute_device(d_mod)
+    mod_drv = next(x for x in r_mod["bom_lines"] if x["pn"] == "STO-LTO-DRV")
+    assert mod_drv["qty"] == 3.0 and mod_drv["full_qty"] == 6.0
+    assert "模块化" in (mod_drv.get("sizing_rule") or "")
 
 
 def test_device_own_bom_overrides_template_and_supports_trial(ctx):

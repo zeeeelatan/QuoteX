@@ -151,6 +151,8 @@ class DeviceUpdate(BaseModel):
     port_speed_gb: Optional[float] = None
     tape_max_drives: Optional[float] = None
     tape_max_slots: Optional[float] = None
+    tape_module_max_drives: Optional[float] = None
+    tape_module_max_slots: Optional[float] = None
     lto_gen: Optional[str] = None
     controller_count: Optional[float] = None
     max_controllers: Optional[float] = None

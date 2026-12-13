@@ -248,9 +248,15 @@
               <div><label>介质协议</label><span>{{ display(detail.media_type) }}</span></div>
               <div><label>端口数上限</label><span>{{ display(detail.port_count) }}</span></div>
               <div><label>端口速率(Gbps)</label><span>{{ detail.port_speed_gb != null ? `${detail.port_speed_gb}G` : '—' }}</span></div>
-              <div v-if="detail.tape_max_drives != null || detail.tape_max_slots != null || detail.lto_gen">
+              <div v-if="detail.tape_max_drives != null || detail.tape_max_slots != null || detail.lto_gen || detail.tape_module_max_drives != null || detail.tape_module_max_slots != null">
                 <label>带库驱动器/槽位/LTO</label>
-                <span>{{ [detail.tape_max_drives != null ? `${detail.tape_max_drives}驱` : null, detail.tape_max_slots != null ? `${detail.tape_max_slots}槽` : null, detail.lto_gen].filter(Boolean).join(' / ') || '—' }}</span>
+                <span>{{ [
+                  detail.tape_max_drives != null ? `堆叠${detail.tape_max_drives}驱` : null,
+                  detail.tape_max_slots != null ? `${detail.tape_max_slots}槽` : null,
+                  detail.tape_module_max_drives != null ? `单模块${detail.tape_module_max_drives}驱` : null,
+                  detail.tape_module_max_slots != null ? `单模块${detail.tape_module_max_slots}槽` : null,
+                  detail.lto_gen,
+                ].filter(Boolean).join(' / ') || '—' }}</span>
               </div>
             </div>
             <p v-if="detail.controller_basis" class="ctl-basis">官方控制器规格：{{ detail.controller_basis }}</p>

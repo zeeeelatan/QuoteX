@@ -157,6 +157,9 @@ class StorageDevice(Base):
     port_speed_gb = Column(Float)
     tape_max_drives = Column(Float)
     tape_max_slots = Column(Float)
+    # 单模块上限：有值即视为模块化磁带库（按模块堆叠扩展）。模板标配按基础模块计，不用满堆叠 tape_max_*。
+    tape_module_max_drives = Column(Float)
+    tape_module_max_slots = Column(Float)
     lto_gen = Column(String(16))
     # 控制器显式计价（方案A）：标配控制器数覆盖（空=沿用模板标配）、官方最大控制器数、官方原文依据
     controller_count = Column(Float)
