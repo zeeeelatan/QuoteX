@@ -1,0 +1,1513 @@
+[
+  {
+    "standard_id": "STO-02791",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "日立/HDS",
+    "series": "WMS",
+    "model": "WMS100",
+    "disposition": "待核",
+    "official_model": "Hitachi WMS100",
+    "source_kind": "官网",
+    "source_name": "日立",
+    "page_url": "https://www.hitachi.co.jp/products/bladesymphony/product/wms_spec.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "基本信息",
+        "name": "形名",
+        "value": "HT-4015-RKXS"
+      },
+      {
+        "section": "主机接口",
+        "name": "ホストインタフェース",
+        "value": "4Gbps (オプション) /2Gbps/1Gbps Fibre Channel (最大400MB/s)"
+      },
+      {
+        "section": "主机接口",
+        "name": "ポート数",
+        "value": "1ポート/コントローラ、2ポート/コントローラ (オプション)"
+      },
+      {
+        "section": "磁盘",
+        "name": "SATA",
+        "value": "250GB/400GB/500GB (7,200min-1)"
+      },
+      {
+        "section": "磁盘",
+        "name": "搭載可能ディスクドライブ台数",
+        "value": "SATA 最大105"
+      },
+      {
+        "section": "缓存",
+        "name": "キャッシュ容量",
+        "value": "標準 512MB/コントローラ；最大 1GB/コントローラ"
+      },
+      {
+        "section": "RAID",
+        "name": "RAIDレベル",
+        "value": "RAID1/1+0/5/6"
+      },
+      {
+        "section": "冗余",
+        "name": "冗長性",
+        "value": "スペアディスク あり (オプション)；冗長コントローラ あり (標準)；冗長電源/冗長ファン あり (標準)"
+      },
+      {
+        "section": "外形",
+        "name": "基本・コントローラ筐体",
+        "value": "483×650×174mm/4U"
+      },
+      {
+        "section": "外形",
+        "name": "増設筐体",
+        "value": "483×656×129mm/3U"
+      },
+      {
+        "section": "电源",
+        "name": "消費電力",
+        "value": "基本・コントローラ筐体 起動時 600W、定常時 600W；増設筐体 (FC/SATA) 起動時 −/480W、定常時 −/480W"
+      },
+      {
+        "section": "电源",
+        "name": "入力電圧 (周波数)",
+        "value": "AC 100〜120VあるいはAC 200〜240V 単相 (50/60Hz)"
+      }
+    ],
+    "summary": "日立官网 BladeSymphony 专用内置磁盘阵列 WMS 系列规格表，型号列即为 Hitachi WMS100，形名 HT-4015-RKXS，给出 FC 主机接口、最多 105 块 SATA 盘、双控制器与 4U 控制柜尺寸。",
+    "basis": "页面标题为 BladeSymphony専用内蔵ディスクアレイ装置 Hitachi WMSシリーズ，表头モデル为 Hitachi WMS100。形名 HT-4015-RKXS。主机接口 4Gbps（选项）/2Gbps/1Gbps Fibre Channel（最大 400MB/s），端口 1 或 2 个/控制器。光纤盘位为「―」，SATA 为 250GB/400GB/500GB（7200min-1），最多 105 台。缓存标准 512MB/控制器、最大 1GB/控制器。RAID1/1+0/5/6。冗余控制器与冗余电源/风扇为标准，热备盘为选项。基本柜 483×650×174mm/4U、最大约 56kg、600W；增设柜 483×656×129mm/3U、约 40kg、SATA 480W。输入 AC 100〜120V 或 200〜240V 单相 50/60Hz。脚注写 HDD、增设柜和增设缓存使用一般用 Hitachi 模块 HT-F4063。2005 年英文彩页的容量与缓存口径不同，未并入本条。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.hitachi.co.jp/products/bladesymphony/product/wms_spec.html",
+      "https://www.spectra.com/wp-content/uploads/wms100_ds.pdf",
+      "https://www.spectra.com/hitachi/used-systems/128/used-hitachi-wms100.htm"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-02121",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "昆腾/Quantum",
+    "series": "DLT",
+    "model": "PX502",
+    "disposition": "待核",
+    "official_model": "PX502",
+    "source_kind": "官网",
+    "source_name": "Quantum",
+    "page_url": "https://qsupport.quantum.com/freedownloads/px500/PX500_Series_Users_Guide_81-81290-05_B01.pdf",
+    "pdf_url": "https://qsupport.quantum.com/freedownloads/px500/PX500_Series_Users_Guide_81-81290-05_B01.pdf",
+    "fields": [
+      {
+        "section": "概述",
+        "name": "型号",
+        "value": "The PX502 library supports up to two tape drives and up to 32 SDLT cartridges or 38 LTO cartridges. Cartridges are stored in two removable cartridge magazines and two fixed slots."
+      },
+      {
+        "section": "容量",
+        "name": "SDLT",
+        "value": "0-2 tape drives; 2 magazines (15 slots per magazine); 2 fixed slots; 32 cartridges"
+      },
+      {
+        "section": "容量",
+        "name": "LTO",
+        "value": "0-2 tape drives; 2 magazines (18 slots per magazine); 2 fixed slots; 38 cartridges"
+      },
+      {
+        "section": "驱动器",
+        "name": "Type of Tape Drives",
+        "value": "DLT-S4 (SCSI and nFC) SDLT 600(SCSI and nFC), HP LTO Gen 2, or HP LTO Gen 3 (SCSI and nFC)"
+      },
+      {
+        "section": "容量",
+        "name": "Number of Magazines",
+        "value": "Up to 2"
+      },
+      {
+        "section": "容量",
+        "name": "Magazine Capacity",
+        "value": "Each magazine holds up to 15 SDLT tape cartridges or up to 18 LTO tape cartridges"
+      },
+      {
+        "section": "性能",
+        "name": "Average Swap Time",
+        "value": "Less than 14 seconds"
+      },
+      {
+        "section": "外形",
+        "name": "Unit Dimensions",
+        "value": "Width 19 in. (482 mm); Depth 31 in. (762 mm.); Height 6.75 in. (171 mm)"
+      },
+      {
+        "section": "外形",
+        "name": "Weight",
+        "value": "87 lbs. (39 kg) with 2 drives, 2 magazines, and 0 cartridges installed"
+      },
+      {
+        "section": "电源",
+        "name": "Electrical Input Tolerances",
+        "value": "Voltage 90-264 VAC, 47-63 Hz"
+      },
+      {
+        "section": "电源",
+        "name": "Power",
+        "value": "300W (average)"
+      },
+      {
+        "section": "环境",
+        "name": "Temperature (Operating)",
+        "value": "+50°F to 95°F (+10°C to +35°C)"
+      }
+    ],
+    "summary": "Quantum PX500 系列用户指南把 PX502 列为独立型号，最多 2 个磁带机、32 个 SDLT 或 38 个 LTO 槽，机箱高 6.75 英寸，平均功耗 300W。",
+    "basis": "pdftotext 自 PX500 Series User’s Guide，81-81290-05 B01，April 2007。第 1 章写 The PX502 library supports up to two tape drives and up to 32 SDLT cartridges or 38 LTO cartridges，弹匣 2 个，固定槽 2 个；SDLT 弹匣每匣 15 槽，LTO 每匣 18 槽。机架安装表写 1 PX502 library module (4U)。Appendix A Table 40 的 PX502 列：宽 19 in. (482 mm)、深 31 in. (762 mm.)、高 6.75 in. (171 mm)、重 87 lbs. (39 kg)（2 驱动、2 弹匣、0 盒）。Table 41 PX502 列驱动最多 2、磁带最多 32 SDLT 或 38 LTO，驱动类型为 DLT-S4、SDLT 600、HP LTO Gen 2 或 HP LTO Gen 3。Table 42 PX502 平均交换时间 Less than 14 seconds。Table 46 PX502 功耗 300W (average)，电压行 90-264 VAC, 47-63 Hz 为三型号共用。Table 47 工作温度 +10°C to +35°C 同样未按型号分列。PX506、PX510 列未写入。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "高",
+    "searched_urls": [
+      "https://qsupport.quantum.com/freedownloads/px500/PX500_Series_Users_Guide_81-81290-05_B01.pdf",
+      "https://qsupport.quantum.com/freedownloads/px500/PX500_Series_Tape_Drive_Installation_Instructions_81-81301-04_A01.pdf",
+      "https://investors.quantum.com/financial-information/sec-filings/content/0000709283-06-000020/d10k.htm"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "pdf_error": "Command '['curl', '-fsSL', '-A', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36', '-L', '--retry', '2', '--max-time', '90', '-o', '/Users/yangkun/orca/workspaces/AI报价系统/bowhead/data/device_specs/pdfs/存储-昆腾/PX500_Series_Users_Gui",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-02122",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "昆腾/Quantum",
+    "series": "DLT",
+    "model": "PX720",
+    "disposition": "完全匹配",
+    "official_model": "PX720",
+    "source_kind": "官网",
+    "source_name": "Quantum",
+    "page_url": "https://cdn.quantum.com/serviceandsupport/softwareanddocumentationdownloads/px720/index.aspx",
+    "pdf_url": "http://qsupport.quantum.com/freedownloads/px720/PX720_Users_Guide_6444601-08_A01.pdf",
+    "fields": [
+      {
+        "section": "概述",
+        "name": "驱动与槽位",
+        "value": "The PX720 supports Super DLTtape and LTO Ultrium technology with single frame combinations of up to 20 drives/642 slots with SDLT or 726 slots with LTO."
+      },
+      {
+        "section": "驱动器",
+        "name": "Tape drive choices",
+        "value": "Quantum SDLT320, SDLT600 (LVD); Quantum SDLT600 (native Fibre Channel); Quantum DLT-S4 (LVD); Quantum DLT-S4 (native Fibre Channel only); HP LTO-2, LTO-3 (Linear Tape Open) (LVD); HP LTO-2, LTO-3, LTO-4 (native Fibre Channel)"
+      },
+      {
+        "section": "性能",
+        "name": "Throughput",
+        "value": "16 MB/sec (SDLT-320); 36 MB/sec (SDLT-600); 60 MB/sec (DLT-S4); 30 MB/sec (LTO-2); 80 MB/sec (LTO-3); 120 MB/sec (LTO-4)"
+      },
+      {
+        "section": "容量",
+        "name": "Tape Drives, Max. No.",
+        "value": "Up to 20 tape drives"
+      },
+      {
+        "section": "容量",
+        "name": "Cartridges, Max. No.",
+        "value": "0-648 SDLT tapes/732 LTO-2 tapes"
+      },
+      {
+        "section": "接口",
+        "name": "Host to Library Interfaces",
+        "value": "Software: SCSI-2 medium changer command set"
+      },
+      {
+        "section": "外形",
+        "name": "Dimensions and Weight",
+        "value": "Width 30 in. (76 cm); Depth 50 in. (127 cm); Height 75 in. (191 cm); Weight Library: 910 lbs. (413 kg)"
+      },
+      {
+        "section": "性能",
+        "name": "Average Swap Time",
+        "value": "18 to 20 seconds, consisting of two Move Medium commands"
+      },
+      {
+        "section": "电源",
+        "name": "Electrical inputs",
+        "value": "Voltage 200 VAC to 240 VAC; Rated Frequency 50/60Hz; Rated Current 9A; Power consumption VA max 1600W"
+      },
+      {
+        "section": "电源",
+        "name": "Electrical connection to power",
+        "value": "IEC 320 C19 male connector inside back door"
+      },
+      {
+        "section": "环境",
+        "name": "Temperature (operating)",
+        "value": "Dry Bulb 15oC to 32oC (59oF to 90oF); Wet bulb 25oC (77oF) maximum"
+      },
+      {
+        "section": "环境",
+        "name": "Relative humidity",
+        "value": "Operating 20% to 80%, non-condensing; Shipping and storage 5% to 95%, non-condensing"
+      }
+    ],
+    "summary": "Quantum PX720 用户指南把该型号写成单柜最多 20 个磁带机，SDLT 或 LTO 槽位分列，机柜高 75 英寸，电源 200–240 VAC、最大 1600W。",
+    "basis": "pdftotext 自 PX720 User’s Guide，文档号 6444601-08 A01，July 2007。概述写 up to 20 drives/642 slots with SDLT or 726 slots with LTO。Table 40 另写 Cartridges, Max. No. 为 0-648 SDLT tapes/732 LTO-2 tapes，Tape Drives, Max. No. 为 Up to 20 tape drives。尺寸 Width 30 in. (76 cm)、Depth 50 in. (127 cm)、Height 75 in. (191 cm)、Library 910 lbs. (413 kg)。Table 42 Average Swap Time 为 18 to 20 seconds。Table 44 电压 200 VAC to 240 VAC，Rated Current 9A，Power consumption VA max 1600W。工作干球温度在 pdftotext 中为 15oC to 32oC (59oF to 90oF)。支持页规格写 Operating Temperature 59°F to 90°F (15°C to 32°C)、Power Dissipation 1,600W (standard 2N power)，与手册同一口径。",
+    "confidence": "高",
+    "searched_urls": [
+      "http://qsupport.quantum.com/freedownloads/px720/PX720_Users_Guide_6444601-08_A01.pdf",
+      "https://cdn.quantum.com/serviceandsupport/softwareanddocumentationdownloads/px720/index.aspx",
+      "https://qsupport.quantum.com/freedownloads/px720/PX720_DLTSage_Tape_Security_Quick_Start_Guide_81-81588-02_A01.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "PX720",
+    "alias_written": "",
+    "pdf_filename": "存储-昆腾/PX720_Users_Guide_6444601-08_A01.pdf",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 6088,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-02124",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "昆腾/Quantum",
+    "series": "DX",
+    "model": "DX3500",
+    "disposition": "待核",
+    "summary": "Quantum 磁盘备份型号写的是 DXi3500，没有不带 i 的 DX3500。",
+    "basis": "检索 DX3500 与 Quantum DX3500，没有产品页或规格 PDF。qsupport 上的快速指南和用户指南标题是 Quantum DXi3500 and DXi5500，文档号 81-81700-03、81-81701-03。多出的 i 不属于大小写、空格、连字符或全半角，不改名。DXi3500 的 2U、虚拟带库分区和盘位没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://qsupport.quantum.com/freedownloads/dxi3500/Quick%20Start%20Guide_81-81700-03_A01.pdf",
+      "https://qsupport.quantum.com/freedownloads/dx3000/DX3000_DX5000_Users_Guide_81-81493-03_B01.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "pdf_url": "",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "fields": [],
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-02125",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "昆腾/Quantum",
+    "series": "DX",
+    "model": "DX5000",
+    "disposition": "完全匹配",
+    "official_model": "DX5000",
+    "source_kind": "官网",
+    "source_name": "Quantum",
+    "page_url": "https://qsupport.quantum.com/freedownloads/dx3000/DX3000_DX5000_Users_Guide_81-81493-03_B01.pdf",
+    "pdf_url": "https://qsupport.quantum.com/freedownloads/dx3000/DX3000_DX5000_Users_Guide_81-81493-03_B01.pdf",
+    "fields": [
+      {
+        "section": "概述",
+        "name": "系统类型",
+        "value": "The DX3000 and DX5000 systems are both backup devices based upon high speed disk drives instead of tape drives."
+      },
+      {
+        "section": "容量",
+        "name": "DX5000 (500 GB drives)",
+        "value": "Up to 64 virtual tape drives; 400 cartridges per LUN (1600 max); Usable Capacity 4.5 TB to 10.0 TB"
+      },
+      {
+        "section": "磁盘",
+        "name": "Drive sleds",
+        "value": "Drive sleds (twelve or twenty four drive sleds per storage array)"
+      },
+      {
+        "section": "冗余",
+        "name": "电源与风扇",
+        "value": "Four redundant power supplies; Redundant fan modules located at the back of the unit; Global spare (DX5000 Only) and hot-swappable hard drives"
+      },
+      {
+        "section": "RAID",
+        "name": "文件系统",
+        "value": "RAID 5 file system"
+      },
+      {
+        "section": "接口",
+        "name": "主机接口",
+        "value": "Two iSCSI interfaces; 10/100/1000 BaseT Ethernet interface for auxiliary management functionality (web based management)"
+      },
+      {
+        "section": "仿真",
+        "name": "Tape Drives Emulated",
+        "value": "Quantum DLT7000; HP LTO 2"
+      },
+      {
+        "section": "仿真",
+        "name": "Libraries Emulated",
+        "value": "ATL P1000; Quantum P7000"
+      },
+      {
+        "section": "外形",
+        "name": "机箱",
+        "value": "DX5000 - 5U per chassis; Chassis width 19 in (48.3 cm); Chassis height 8.75 in (22.2 cm), 5U; Chassis depth 25.4 in (64.5 cm); Chassis weight 122 lbs (55.34 kg)"
+      },
+      {
+        "section": "安装",
+        "name": "机柜深度",
+        "value": "Installs in a standard rack with a minimum depth of 30 in (76.2 cm)"
+      },
+      {
+        "section": "电源",
+        "name": "Electrical inputs",
+        "value": "110 VAC to 240 VAC (DX5000); Rated Frequency 50 to 60 Hz; Rated Current 5A @230 VAC x 4 (DX5000); Consumption 700 Watts (DX5000)"
+      },
+      {
+        "section": "环境",
+        "name": "Temperature",
+        "value": "Operating 50° F to 95° F (10° C to 35° C)"
+      }
+    ],
+    "summary": "Quantum DX3000/DX5000 用户指南把 DX5000 单列成 5U 磁盘备份设备，500 GB 盘时可用容量 4.5 TB 到 10.0 TB，最多 64 个虚拟磁带机，功耗 700 W。",
+    "basis": "pdftotext 自 DX3000 and DX5000 User’s Guide，81-81493-03 B01，June 2006。Table 1 的 DX5000 (500 GB drives) 行：最多 64 个虚拟磁带机，每 LUN 400 盒（最多 1600），可用容量 4.5 TB to 10.0 TB。机箱为 5U。组件写 twelve or twenty four drive sleds、Four redundant power supplies。Table 21 DX5000 列：宽 19 in (48.3 cm)、高 8.75 in (22.2 cm) 5U、深 25.4 in (64.5 cm)、重 122 lbs (55.34 kg)。Table 24 电源行标明 110 VAC to 240 VAC (DX5000)、5A @230 VAC x 4 (DX5000)、700 Watts (DX5000)。DX3000 列未写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://qsupport.quantum.com/freedownloads/dx3000/DX3000_DX5000_Users_Guide_81-81493-03_B01.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "DX5000",
+    "alias_written": "",
+    "pdf_filename": "存储-昆腾/DX3000_DX5000_Users_Guide_81-81493-03_B01.pdf",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 6091,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-02128",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "昆腾/Quantum",
+    "series": "Dxi",
+    "model": "DXi4800",
+    "disposition": "完全匹配",
+    "official_model": "DXi4800",
+    "source_kind": "官网",
+    "source_name": "Quantum",
+    "page_url": "https://qsupport.quantum.com/kb/flare/Content/dxi/DXi4800/Series/User_Guide/Overview.htm",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "概述",
+        "name": "定位",
+        "value": "The DXi4800 is Quantum’s entry-level and midrange disk backup solution that integrates data deduplication and replication technology to connect backup and DR (disaster recovery) protection across distributed corporate environments."
+      },
+      {
+        "section": "容量",
+        "name": "Capacity-on-Demand",
+        "value": "With Capacity-on-Demand scalability from 8 TB up to 315 TB, the DXi4800 is designed for departmental and medium business customers."
+      },
+      {
+        "section": "容量",
+        "name": "Usable Capacity",
+        "value": "From 8 TB to 315 TB"
+      },
+      {
+        "section": "重删",
+        "name": "磁盘保留",
+        "value": "The DXi4800 disk-based backup appliance uses Quantum’s patented data deduplication technology to increase disk capacities by 10 to 50 times"
+      },
+      {
+        "section": "外形",
+        "name": "Node",
+        "value": "Height 2U, 3.42 in., 8.68 cm; Width (side to side) 17.1 in., 43.4 cm; Weight (stand alone) 72.9 lbs, 33.1 kg; Rack Space Required 2U"
+      },
+      {
+        "section": "接口",
+        "name": "VTL",
+        "value": "VTL backup target: 64 partitions maximum"
+      },
+      {
+        "section": "接口",
+        "name": "NAS",
+        "value": "NAS backup target: 128 shares maximum (NFS or CIFS)"
+      },
+      {
+        "section": "接口",
+        "name": "OST",
+        "value": "OST backup target: 100 storage servers maximum"
+      },
+      {
+        "section": "接口",
+        "name": "Fibre Channel",
+        "value": "Up to 8 Fibre Channel connections for path-to-tape (PTT) or VTL data transfer."
+      },
+      {
+        "section": "网络",
+        "name": "Ethernet",
+        "value": "(2 x 1 GbE ports) - 1 GbE Ethernet connections for remote management and service. (1 to 8 x 25 GbE ports) - (SFP28 optical or DAC copper) for NAS, Application Specific, OST, and replication connectivity."
+      },
+      {
+        "section": "电源",
+        "name": "Node Voltage",
+        "value": "100–240 VAC"
+      },
+      {
+        "section": "电源",
+        "name": "Node Maximum Operating",
+        "value": "4.7A @ 100V; 2.0A @ 240V; 457W"
+      }
+    ],
+    "summary": "Quantum 支持站把 DXi4800 写成入门和中端磁盘备份设备，可用容量 8 TB 到 315 TB，节点 2U，节点最大运行功率 457W。",
+    "basis": "用户指南概述页写 Capacity-on-Demand scalability from 8 TB up to 315 TB。物理特性表 Node 列：高 2U / 3.42 in. / 8.68 cm，宽 17.1 in. / 43.4 cm，重 72.9 lbs / 33.1 kg。可用容量 From 8 TB to 315 TB。接口写 VTL 64 partitions maximum、NAS 128 shares maximum、OST 100 storage servers maximum、最多 8 个 Fibre Channel。节点电压 100–240 VAC，频率 50–60Hz，Maximum Operating 为 4.7A @ 100V、2.0A @ 240V、457W。扩展柜宽度单元格印成 18.8 in 与 8.2 cm，未写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://qsupport.quantum.com/kb/flare/Content/dxi/DXi4800/Series/User_Guide/Overview.htm",
+      "https://qsupport.quantum.com/kb/flare/Content/dxi/DXi4800/Series/User_Guide/DXi_Physical_Charact.htm",
+      "https://qsupport.quantum.com/kb/flare/Content/dxi/DXi4800/4800_Site_Planning/4800_Site%20Planning.htm"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "DXi4800",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 6098,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-02136",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "昆腾/Quantum",
+    "series": "Dxi",
+    "model": "DXi9000",
+    "disposition": "完全匹配",
+    "official_model": "DXi9000",
+    "source_kind": "官网",
+    "source_name": "Quantum",
+    "page_url": "https://qsupport.quantum.com/kb/flare/Content/dxi/DXi9000/9000_Series_Site_Planning/9000_Series_Site%20Planning.htm",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "概述",
+        "name": "产品",
+        "value": "The DXi9000 Series disk backup and replication appliance uses Quantum’s data deduplication technology to expand the amount of backup data users can retain on fast-recovery RAID systems by 10 to 50 times."
+      },
+      {
+        "section": "容量",
+        "name": "DXi9000 Standard Density (SD) Usable Capacity",
+        "value": "From 51 TB to 1020 TB"
+      },
+      {
+        "section": "容量",
+        "name": "SD Capacity Increments",
+        "value": "The Array Module (RBOD) and each Expansion Module (EBOD) provides 102 TB of usable capacity, licensable in 51 TB increments."
+      },
+      {
+        "section": "容量",
+        "name": "DXi9000 High Density (HD) Usable Capacity",
+        "value": "From 204 TB to 1020 TB"
+      },
+      {
+        "section": "许可",
+        "name": "预装容量",
+        "value": "License key for 51 TB storage capacity is pre-installed on all DXi9000 SD system configurations, up to a total of 1020 TB in 51 TB increments."
+      },
+      {
+        "section": "外形",
+        "name": "DXi Node",
+        "value": "Height 2U, 3.42 in., 8.68 cm; Width (side to side) 17.1 in., 43.4 cm; Depth (front to back) 26.7 in., 67.8 cm; Weight (stand alone) 62.0 lb, 28.1 kg; Rack Space Required 2U"
+      },
+      {
+        "section": "外形",
+        "name": "Standard Density Array Module (RBOD)",
+        "value": "Height 2U, 3.41 in., 8.68 cm; Width 17.6 in, 44.7 cm; Weight 63.9 lb, 29.0 kg"
+      },
+      {
+        "section": "外形",
+        "name": "High Density Array and Expansion Modules",
+        "value": "Height 4U, 6.87 in., 17.45 cm; Width 17.6 in., 44.7 cm; Weight Up to 249.1 lb, Up to 113.0 kg"
+      },
+      {
+        "section": "电源",
+        "name": "Node Voltage",
+        "value": "100–240 VAC"
+      },
+      {
+        "section": "电源",
+        "name": "Array Module voltage",
+        "value": "100–240 VAC (Standard Density); 200 - 240 VAC (High Density)"
+      },
+      {
+        "section": "电源",
+        "name": "Node Maximum Operating",
+        "value": "6.5A (7.7A for DXi9100) @ 100V; 2.8A (3.6A for DXi9100) @ 240V; 635 (860 for DXi9100) Watts"
+      },
+      {
+        "section": "电源",
+        "name": "Array Module Maximum Operating",
+        "value": "3.9A @100V (Standard Density); 1.7A @240V (Standard Density); 362W (Standard Density); 6.1A @200V (High Density); 5.1A @240V (High Density); 1170W (High Density)"
+      }
+    ],
+    "summary": "Quantum DXi9000 现场规划页把标准密度可用容量写成 51 TB 到 1020 TB，高密度写成 204 TB 到 1020 TB，节点为 2U。",
+    "basis": "现场规划页标题为 DXi9000 Series Site Planning。标准密度表 Usable Capacity 为 From 51 TB to 1020 TB，增量句为每个 RBOD 与每个 EBOD provides 102 TB of usable capacity, licensable in 51 TB increments。高密度表 Usable Capacity 为 From 204 TB to 1020 TB。节点尺寸 2U、3.42 in.、17.1 in.、26.7 in.、62.0 lb。节点电压 100–240 VAC。节点 Maximum Operating 单元格原文含 DXi9100 括注：635 (860 for DXi9100) Watts。DXi9100 自己的 2 PB 上限没有写入 DXi9000 容量。高密度增量句原文为 The Array Module RBOD) and Expansion Module (EBOD) provides 1020 TB of usable capacity，按页面原文保留。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://qsupport.quantum.com/kb/flare/Content/dxi/DXi9000/9000_Series_Site_Planning/9000_Series_Site%20Planning.htm",
+      "https://qsupport.quantum.com/kb/flare/Content/dxi/DXi9000/Series/User_Guide/Overview.htm",
+      "https://qsupport.quantum.com/kb/flare/Content/dxi/DXi9000/9000_Series_Capacity/9000_Capacity.htm"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "DXi9000",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 6106,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-02142",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "昆腾/Quantum",
+    "series": "LT04",
+    "model": "LT04",
+    "disposition": "待核",
+    "summary": "Quantum 手册里的产品名是 LTO-4 Half-Height Tape Drive，没有型号 LT04。",
+    "basis": "检索 LT04 Quantum。qsupport 用户指南标题是 Quantum LTO-4 Half-Height Tape Drive，P/N 20020140-001，November 2007，型号举例为 TC-L42-AN。配件站把驱动组件写成 LT04，少一个字母 O，不属于大小写、空格或连字符。没有把 LTO-4 半高驱动的 800 GB 或 120 MB/s 写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://qsupport.quantum.com/freedownloads/lto4hh/20020140-001.pdf",
+      "https://qsupport.quantum.com/freedownloads/lto4hh/20020136-001.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "pdf_url": "",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "fields": [],
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-02179",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "昆腾/Quantum",
+    "series": "SCALAR",
+    "model": "Scalar i5000",
+    "disposition": "仍未找到",
+    "summary": "Quantum 磁带库名单里有 Scalar i500 和 Scalar i6000，没有 Scalar i5000。",
+    "basis": "检索 Scalar i5000。当前磁带产品页列出的是 SuperLoader 3、Scalar i3、Scalar i6、Scalar i6000、Scalar i7 RAPTOR。DXi 路径到带库支持表列出 Scalar i500、Scalar i2000 and i6000、Scalar 24、Scalar 50 (PX502)、Scalar i40 and i80、PX500、PX720，没有 i5000。多一个 0 不能按写法偏差改成 i500 或 i6000。i500 的槽位没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.quantum.com/en/products/tape-storage",
+      "https://qsupport.quantum.com/kb/flare/Content/dxi/dxi-series/PTT/DXi_PTT_Configuration.htm",
+      "https://downloads.quantum.com/scalar/S500/6-01210-04_Scalari500_UG_EN.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "pdf_url": "",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "fields": [],
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-02183",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "昆腾/Quantum",
+    "series": "SCALAR",
+    "model": "Scalar24",
+    "disposition": "写法偏差改名",
+    "official_model": "Scalar 24",
+    "source_kind": "官网",
+    "source_name": "Quantum",
+    "page_url": "http://cdn.quantum.com/serviceandsupport/softwareanddocumentationdownloads/s24/index.aspx",
+    "pdf_url": "http://qsupport.quantum.com/freedownloads/scalar/S24/omS24InstallationAndOperationGuide.pdf",
+    "fields": [
+      {
+        "section": "容量",
+        "name": "Total Tape Slots",
+        "value": "LTO 24; SDLT 21"
+      },
+      {
+        "section": "容量",
+        "name": "Storage Slot Count",
+        "value": "LTO: Rear Tape Slots 9, Magazine Slots 7, Magazines per Library 2, Import/Export Slot 1; SDLT: Rear Tape Slots 8, Magazine Slots 6, Magazines per Library 2, Import/Export Slot 1"
+      },
+      {
+        "section": "容量",
+        "name": "Library Storage Capacity",
+        "value": "LTO-3 uncompressed library capacity 9.6 TB, compressed 19.2 TB; LTO-2 4.8 TB / 9.6 TB; SDLT-600 6.3 TB / 12.6 TB; SDLT-320 3.36 TB / 6.72 TB"
+      },
+      {
+        "section": "操作",
+        "name": "Cartridge Moves",
+        "value": "14 seconds average"
+      },
+      {
+        "section": "操作",
+        "name": "Inventory Time",
+        "value": "Less than 2 minutes without barcode scanner"
+      },
+      {
+        "section": "操作",
+        "name": "Import/Export",
+        "value": "1 slot"
+      },
+      {
+        "section": "外形",
+        "name": "Dimensions, Desktop",
+        "value": "17.9\"W x 25.8\"D x 7.7\"H (45.5cm x 65.4cm x 19.4cm)"
+      },
+      {
+        "section": "外形",
+        "name": "Dimensions, Rack Mount",
+        "value": "17.6\"W x 23.6\"D x 6.8\"H (44.7cm x 60.0cm x 17.2cm); Rack Height 7\" (17.8cm), or 4 rack units"
+      },
+      {
+        "section": "外形",
+        "name": "Weight",
+        "value": "w/1 Drive 56.6lbs (25.7 kg); w/2 Drives 66.7 lbs (30.3 kg)"
+      },
+      {
+        "section": "电源",
+        "name": "Electrical",
+        "value": "100-240 VAC; 50-60 Hz; 4.0-1.7A; Auto Voltage Select"
+      },
+      {
+        "section": "电源",
+        "name": "Power Consumption Typical",
+        "value": "Library with RMU (no drives or SNC): 27W, 92.1 BTU/hr"
+      },
+      {
+        "section": "环境",
+        "name": "Temperature",
+        "value": "50 to 100° F (10 to 38° C) operating"
+      }
+    ],
+    "summary": "Quantum 支持页和安装指南的型号是 Scalar 24，库内写成 Scalar24。LTO 总槽位 24，SDLT 总槽位 21，机架高度 4U。",
+    "basis": "支持页标题为 Scalar 24。安装与操作指南封面为 Scalar 24 Installation and Operation Guide，ADIC，2002–2005，由 qsupport.quantum.com 提供。槽位表 LTO 列 Total Tape Slots 24，SDLT 列 21。桌面尺寸 17.9\"W x 25.8\"D x 7.7\"H，机架 4 rack units。电气 100-240 VAC; 50-60 Hz; 4.0-1.7A。支持页 Cartridge Moves 为 14 seconds average，1 驱动重量 56.6lbs (25.7 kg)。库内型号只少一个空格。",
+    "confidence": "高",
+    "alias": "Scalar24",
+    "searched_urls": [
+      "http://cdn.quantum.com/serviceandsupport/softwareanddocumentationdownloads/s24/index.aspx",
+      "http://qsupport.quantum.com/freedownloads/scalar/S24/omS24InstallationAndOperationGuide.pdf"
+    ],
+    "delete_proof": "",
+    "written": true,
+    "new_model": "Scalar 24",
+    "alias_written": "Scalar24",
+    "pdf_filename": "存储-昆腾/omS24InstallationAndOperationGuide.pdf",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 6114,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-02151",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "昆腾/Quantum",
+    "series": "SCALAR",
+    "model": "i50",
+    "disposition": "待核",
+    "summary": "Quantum 资料里有 Scalar 50 和 Scalar i500，没有名为 i50 的磁带库。",
+    "basis": "DXi 路径到带库支持表写的是 Scalar 50 (PX502)，Scalar 50 用户指南标题也是 Scalar 50。另有 Scalar i500。型号 i50 多出一个 i，或相对 i500 少一个 0，都不属于大小写、空格或连字符。Scalar 50 与 i500 的槽位、驱动代数没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://qsupport.quantum.com/kb/flare/Content/dxi/dxi-series/PTT/DXi_PTT_Configuration.htm",
+      "https://qsupport.quantum.com/freedownloads/scalar/S50/manuals/81-81768-02_A01.pdf",
+      "https://downloads.quantum.com/scalar/S500/i6.1/6-01733-03_A_SitePlanningGuide.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "pdf_url": "",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "fields": [],
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-02152",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "昆腾/Quantum",
+    "series": "SCALAR",
+    "model": "i50 LTO5",
+    "disposition": "待核",
+    "summary": "没有名为 i50 LTO5 的 Quantum 磁带库型号。",
+    "basis": "检索 i50 LTO5。支持表出现的是 Scalar 50 (PX502) 和 Scalar i500，没有 i50。2008 年 Scalar 50 用户指南列出的驱动是 DLT-S4、LTO-3 和 LTO-4，不是把 LTO-5 写成 i50 的独立型号。i500 现场规划里的 LTO-5 容量行属于另一个型号，没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://qsupport.quantum.com/kb/flare/Content/dxi/dxi-series/PTT/DXi_PTT_Configuration.htm",
+      "https://qsupport.quantum.com/freedownloads/scalar/S50/manuals/81-81768-02_A01.pdf",
+      "https://downloads.quantum.com/scalar/S500/i6.1/6-01733-03_A_SitePlanningGuide.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "pdf_url": "",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "fields": [],
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-02153",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "昆腾/Quantum",
+    "series": "SCALAR",
+    "model": "i50 LTO6",
+    "disposition": "待核",
+    "summary": "没有名为 i50 LTO6 的 Quantum 磁带库型号。",
+    "basis": "检索 i50 LTO6。支持表出现的是 Scalar 50 (PX502) 和 Scalar i500，没有 i50。2008 年 Scalar 50 用户指南列出的驱动是 DLT-S4、LTO-3 和 LTO-4，不是把 LTO-6 写成 i50 的独立型号。i500 现场规划里的 LTO-6 容量行属于另一个型号，没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://qsupport.quantum.com/kb/flare/Content/dxi/dxi-series/PTT/DXi_PTT_Configuration.htm",
+      "https://qsupport.quantum.com/freedownloads/scalar/S50/manuals/81-81768-02_A01.pdf",
+      "https://downloads.quantum.com/scalar/S500/i6.1/6-01733-03_A_SitePlanningGuide.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "pdf_url": "",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "fields": [],
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-02154",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "昆腾/Quantum",
+    "series": "SCALAR",
+    "model": "i50 LTO7",
+    "disposition": "待核",
+    "summary": "没有名为 i50 LTO7 的 Quantum 磁带库型号。",
+    "basis": "检索 i50 LTO7。支持表出现的是 Scalar 50 (PX502) 和 Scalar i500，没有 i50。2008 年 Scalar 50 用户指南列出的驱动是 DLT-S4、LTO-3 和 LTO-4，不是把 LTO-7 写成 i50 的独立型号。i500 现场规划里的 LTO-7 容量行属于另一个型号，没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://qsupport.quantum.com/kb/flare/Content/dxi/dxi-series/PTT/DXi_PTT_Configuration.htm",
+      "https://qsupport.quantum.com/freedownloads/scalar/S50/manuals/81-81768-02_A01.pdf",
+      "https://downloads.quantum.com/scalar/S500/i6.1/6-01733-03_A_SitePlanningGuide.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "pdf_url": "",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "fields": [],
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-02155",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "昆腾/Quantum",
+    "series": "SCALAR",
+    "model": "i50 LTO8",
+    "disposition": "待核",
+    "summary": "没有名为 i50 LTO8 的 Quantum 磁带库型号。",
+    "basis": "检索 i50 LTO8。支持表出现的是 Scalar 50 (PX502) 和 Scalar i500，没有 i50。2008 年 Scalar 50 用户指南列出的驱动是 DLT-S4、LTO-3 和 LTO-4，不是把 LTO-8 写成 i50 的独立型号。i500 现场规划里的 LTO-8 容量行属于另一个型号，没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://qsupport.quantum.com/kb/flare/Content/dxi/dxi-series/PTT/DXi_PTT_Configuration.htm",
+      "https://qsupport.quantum.com/freedownloads/scalar/S50/manuals/81-81768-02_A01.pdf",
+      "https://downloads.quantum.com/scalar/S500/i6.1/6-01733-03_A_SitePlanningGuide.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "pdf_url": "",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "fields": [],
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-02162",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "昆腾/Quantum",
+    "series": "SCALAR",
+    "model": "i550",
+    "disposition": "仍未找到",
+    "summary": "Quantum 磁带库资料里没有 Scalar i550。",
+    "basis": "检索 i550、Scalar i550。用户指南和产品页出现的是 Scalar i500、i40、i80、i2000、i6000、i3、i6。i550 与 i500 差一个数字，不能按写法偏差改名。i500 的槽位和驱动数没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.quantum.com/en/products/tape-storage",
+      "https://downloads.quantum.com/scalar/S500/6-01210-04_Scalari500_UG_EN.pdf",
+      "https://qsupport.quantum.com/kb/flare/Content/dxi/dxi-series/PTT/DXi_PTT_Configuration.htm"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "pdf_url": "",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "fields": [],
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-02185",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "昆腾/Quantum",
+    "series": "StorNext",
+    "model": "G300",
+    "disposition": "待核",
+    "official_model": "StorNext G300",
+    "source_kind": "官网",
+    "source_name": "Quantum",
+    "page_url": "https://qsupport.quantum.com/kb/flare/Content/appliances/PDFs/G300/R520/G300R520SitePlanningGuide.pdf",
+    "pdf_url": "https://qsupport.quantum.com/kb/flare/Content/appliances/PDFs/G300/R520/G300R520SitePlanningGuide.pdf",
+    "fields": [
+      {
+        "section": "概述",
+        "name": "产品",
+        "value": "The StorNext G300 Gateway Appliance combines industry-proven Quantum hardware and StorNext software into one convenient, out-of-the-box solution."
+      },
+      {
+        "section": "磁盘",
+        "name": "系统盘",
+        "value": "two 3.5” 500GB 7.2K RPM SATA hard disk drives (HDD) in a 1+1 RAID 1 configuration"
+      },
+      {
+        "section": "处理器",
+        "name": "CPU",
+        "value": "Two 2.4 GHz 6-core CPUs"
+      },
+      {
+        "section": "内存",
+        "name": "内存",
+        "value": "24 GBs of memory (12GB/CPU)"
+      },
+      {
+        "section": "接口",
+        "name": "出厂插卡",
+        "value": "one 2-port 8 GB FC PCIe card in slot 4; two embedded 1 GbE Ethernet ports"
+      },
+      {
+        "section": "接口",
+        "name": "G301",
+        "value": "G301 ships with two 4-port 1 GbE Ethernet PCIe expansion cards in slots 1 and 2."
+      },
+      {
+        "section": "接口",
+        "name": "G302",
+        "value": "G302 ships with one 2-port 1 GbE Ethernet PCIe expansion card in slot 1, and one 2-port 10 GbE Ethernet PCIe expansion card in slot 2."
+      },
+      {
+        "section": "外形",
+        "name": "StorNext G300 Chassis",
+        "value": "Height 2U, 3.5 inches (8.89 cm); Width (side to side) 17.25 inches (43.8 cm); Depth (front to back) 24.5 in (62.2 cm); Weight (stand alone) 37 lbs (16.78 kg)"
+      },
+      {
+        "section": "电源",
+        "name": "电源模块",
+        "value": "Two (2) hot swappable redundant power supplies"
+      },
+      {
+        "section": "电源",
+        "name": "Input",
+        "value": "Input Voltage 100–240 VAC; Input Frequency 50–60Hz; Rated Current 10-5 amps; Maximum Operating Wattage 242 watts"
+      }
+    ],
+    "summary": "StorNext G300 现场规划指南把网关写成 2U 设备，两颗 2.4 GHz 六核 CPU、24 GB 内存，G301 与 G302 的网卡配置不同。",
+    "basis": "pdftotext 自 StorNext G300 R520 Gateway Appliance Site Planning Guide，6-67594-02 Rev C。硬件描述写两块 3.5 英寸 500GB 7.2K RPM SATA、1+1 RAID 1，Two 2.4 GHz 6-core CPUs，24 GBs of memory (12GB/CPU)。G301 与 G302 的以太网扩展卡按原文分列。Table 4 机箱高 2U、宽 17.25 inches、深 24.5 in、重 37 lbs。电源 Input Voltage 100–240 VAC，Maximum Operating Wattage 242 watts。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://qsupport.quantum.com/kb/flare/Content/appliances/PDFs/G300/R520/G300R520SitePlanningGuide.pdf",
+      "https://qsupport.quantum.com/kb/flare/Content/appliances/PDFs/G300/R520/G300R520HardwareGuide.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 10,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-02186",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "昆腾/Quantum",
+    "series": "StorNext",
+    "model": "M330",
+    "disposition": "待核",
+    "official_model": "StorNext M330",
+    "source_kind": "官网",
+    "source_name": "Quantum",
+    "page_url": "https://qsupport.quantum.com/kb/flare/Content/appliances/PDFs/M330/M330SitePlanningGuide.pdf",
+    "pdf_url": "https://qsupport.quantum.com/kb/flare/Content/appliances/PDFs/M330/M330SitePlanningGuide.pdf",
+    "fields": [
+      {
+        "section": "概述",
+        "name": "组成",
+        "value": "6U total height; Two metadata controllers (one for failover); One dedicated metadata array"
+      },
+      {
+        "section": "认证",
+        "name": "Regulatory model",
+        "value": "This product is certified under the regulatory model name E14S."
+      },
+      {
+        "section": "处理器",
+        "name": "CPU",
+        "value": "Quad core Intel Xeon"
+      },
+      {
+        "section": "内存",
+        "name": "Memory",
+        "value": "24GB DDR3 RAM"
+      },
+      {
+        "section": "接口",
+        "name": "每节点 I/O",
+        "value": "Two 8Gbps Fibre Channel ports; Three 1GbE ports with RJ45 connectors"
+      },
+      {
+        "section": "磁盘",
+        "name": "Metadata Array",
+        "value": "Array chassis 2U 24 2.5”-slot chassis; Array drives Seven SAS drives; RAID configuration Six-drive RAID 1 array, plus one hot spare"
+      },
+      {
+        "section": "缓存",
+        "name": "RAID cache",
+        "value": "4GB mirrored RAID battery backed cache"
+      },
+      {
+        "section": "软件",
+        "name": "包含许可",
+        "value": "Ten File System SAN client licenses; Two SAN client licenses for the metadata controllers; One High Availability License Option"
+      },
+      {
+        "section": "电源",
+        "name": "每台元数据控制器",
+        "value": "Input voltage 100 to 240VAC; Frequency 50 to 60Hz; Rated current 7 to 3.5A @ 100 to 240VAC; Maximum power consumption 700 Watts"
+      },
+      {
+        "section": "电源",
+        "name": "元数据阵列",
+        "value": "Input voltage 100 to 240VAC; Maximum power consumption 330 Watts"
+      },
+      {
+        "section": "外形",
+        "name": "Appliance",
+        "value": "Width (side to side) 17.7in (44.9cm); Depth (front to back) 26.8in (68.07cm); Height 10.5in (26.7cm); Weight (stand alone) 163.1lbs (73.9kg)"
+      },
+      {
+        "section": "环境",
+        "name": "Temperature",
+        "value": "Operating: 50° to 95°F (10° to 35°C)"
+      }
+    ],
+    "summary": "StorNext M330 现场规划指南把元数据控制器写成 6U，含两台控制器和一台专用元数据阵列，每节点四核至强与 24 GB 内存。",
+    "basis": "pdftotext 自 StorNext M330 Site Planning Guide，6-67361-01 Rev C。监管型号 E14S。硬件为 6U、两台元数据控制器、一台专用阵列。每节点 Quad core Intel Xeon、24GB DDR3 RAM、两个 8Gbps FC、三个 1GbE。阵列为 2U 24 个 2.5 英寸槽、七块 SAS、六盘 RAID 1 加一块热备。控制器最大功耗 700 Watts，阵列 330 Watts。整机宽 17.7in、深 26.8in、高 10.5in、重 163.1lbs。工作温度 50° to 95°F (10° to 35°C)。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://qsupport.quantum.com/kb/flare/Content/appliances/PDFs/M330/M330SitePlanningGuide.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-02187",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "昆腾/Quantum",
+    "series": "StorNext",
+    "model": "QD6000",
+    "disposition": "待核",
+    "official_model": "StorNext QD6000",
+    "source_kind": "官网",
+    "source_name": "Quantum",
+    "page_url": "https://qsupport.quantum.com/freedownloads/q-series/08.25.06/6-68489-01_RevA_QD-QS-Series_Site-Preparation-Guide.pdf",
+    "pdf_url": "https://qsupport.quantum.com/freedownloads/q-series/08.25.06/6-68489-01_RevA_QD-QS-Series_Site-Preparation-Guide.pdf",
+    "fields": [
+      {
+        "section": "命名",
+        "name": "对照",
+        "value": "E5460 (DE6600 4U drive enclosure with E5400 RAID controllers) = Quantum StorNext QD6000"
+      },
+      {
+        "section": "磁盘",
+        "name": "DE6600",
+        "value": "4U 60-drive enclosure; 60 3.5 inch disk drives"
+      },
+      {
+        "section": "控制器",
+        "name": "E5400",
+        "value": "RAID controller; Four 8Gb/s FC SFP+ host ports"
+      },
+      {
+        "section": "磁盘",
+        "name": "E5460 介质",
+        "value": "The E5460 controller-drive tray is a high-density SAS 2.0 (6-Gb/s) drive enclosure available in a rack-mount model, with either high-capacity 3.5-in. SAS drives, high-performance 2.5-in. 10K hard disk drive (HDD) SAS drives, or 2.5-in. solid state drive (SSD) SAS drives."
+      },
+      {
+        "section": "结构",
+        "name": "抽屉",
+        "value": "Drive drawer 1 through Drive drawer 5; rear view lists Controller canisters, Power canisters, Fan canisters"
+      },
+      {
+        "section": "外形",
+        "name": "机柜",
+        "value": "The E5460 controller-drive tray conforms to the 48.3-cm (19.0-in.) rack standard."
+      },
+      {
+        "section": "外形",
+        "name": "重量",
+        "value": "E5460 controller-drive tray Maximum 241.19 lb (109.40 kg); Empty 132 lb (59.80 kg); Shipping 278 lb (126.10 kg)"
+      },
+      {
+        "section": "电源",
+        "name": "输入",
+        "value": "Nominal voltage Low range 200 VAC, High range 240 VAC; Frequency 50 Hz / 60 Hz; Typical operating current 5.22 A / 4.35A; Maximum operating current 6.27 A / 5.23 A"
+      },
+      {
+        "section": "电源",
+        "name": "电源数量",
+        "value": "Each E5460 controller-drive tray is shipped with two AC power cords. The E5460 controller-drive tray always uses two power supplies."
+      },
+      {
+        "section": "环境",
+        "name": "工作温度",
+        "value": "Operating range (both cabinet and subsystem) 10°C to 35°C (50°F to 95°F)"
+      }
+    ],
+    "summary": "Quantum 现场准备指南的命名对照表把 E5460（DE6600 4U 盘柜加 E5400 控制器）标成 StorNext QD6000，并给出 60 盘柜、双电源和 200–240 VAC 输入。",
+    "basis": "pdftotext 自 StorNext QD/QS Series Site Preparation Guide，6-68489-01 Rev A，July 2016。Table 1 写 E5460 (DE6600 4U drive enclosure with E5400 RAID controllers) 对应 Quantum StorNext QD6000；DE6600 行为 4U 60-drive enclosure、60 3.5 inch disk drives；E5400 为 Four 8Gb/s FC SFP+ host ports。E5460 正文写 SAS 2.0 (6-Gb/s)，可选 3.5 英寸 SAS、2.5 英寸 10K SAS 或 2.5 英寸 SSD，前面五个 Drive drawer。Table 43 最大重量 241.19 lb (109.40 kg)。Table 50 标称电压 200 VAC / 240 VAC。正文写 always uses two power supplies。Table 46 工作温度 10°C to 35°C。运输说明写 60 drives that are shipped separately。E5512、E2760 等其他盘柜的数字没有写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://qsupport.quantum.com/freedownloads/q-series/08.25.06/6-68489-01_RevA_QD-QS-Series_Site-Preparation-Guide.pdf",
+      "https://www.quantum.com/en/service-support/downloads-and-firmware/q-series/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 10,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-02188",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "昆腾/Quantum",
+    "series": "StorNext",
+    "model": "QM1200",
+    "disposition": "待核",
+    "summary": "Quantum 控制器更换手册把 QM1200 写成与 QS1200、QS2400 并列的 Base System，现场准备指南没有 QM1200 的规格列。",
+    "basis": "控制器更换手册标题为 StorNext QM1200, QS1200 or QS2400 Base System Replacing a Controller，6-68012-01 Rev B，April 2015，只说明这三种 Base System 共用更换控制器步骤，没有单独的盘位数、容量或尺寸。2016 年 QD/QS Site Preparation Guide 的命名对照表列出 QD6000、QS1200、QS2400，没有 QM1200。2015 年 6-68265-01 封面型号是 QS1200/QS2400/QD6000/QD7000，全文检索没有 QM1200。QS1200 的 12 块 3.5 英寸盘和重量没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://qsupport.quantum.com/freedownloads/q-series/CRU/6-68012-01_RevB_CRU_QM-QS1200_QS2400_Base_Sys_Controller_Replace.pdf",
+      "https://qsupport.quantum.com/freedownloads/q-series/08.25.06/6-68489-01_RevA_QD-QS-Series_Site-Preparation-Guide.pdf",
+      "http://qsupport.quantum.com/freedownloads/q-series/6-68265-01_RevA_StorNext_Q-Series_SPG.pdf",
+      "https://www.quantum.com/en/service-support/downloads-and-firmware/q-series/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "pdf_url": "",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "fields": [],
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-02189",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "昆腾/Quantum",
+    "series": "StorNext",
+    "model": "QS1200",
+    "disposition": "待核",
+    "official_model": "StorNext QS1200",
+    "source_kind": "官网",
+    "source_name": "Quantum",
+    "page_url": "https://qsupport.quantum.com/freedownloads/q-series/08.25.06/6-68489-01_RevA_QD-QS-Series_Site-Preparation-Guide.pdf",
+    "pdf_url": "https://qsupport.quantum.com/freedownloads/q-series/08.25.06/6-68489-01_RevA_QD-QS-Series_Site-Preparation-Guide.pdf",
+    "fields": [
+      {
+        "section": "命名",
+        "name": "对照",
+        "value": "E5412 (DE1600 12-drive 2U drive enclosure (Code Name: Ebbets) with E5400 RAID controllers) = Quantum StorNext QS1200"
+      },
+      {
+        "section": "磁盘",
+        "name": "盘位",
+        "value": "The E5412 controller-drive tray supports twelve 3.5-in. SAS drives."
+      },
+      {
+        "section": "接口",
+        "name": "主机",
+        "value": "The rack-mounted E5412 and E5424 controller-drive trays and the EF540 flash array provide high-capacity disk storage for Fibre Channel, Infiniband, SAS, and iSCSI environments, depending on the choice of the host interface card."
+      },
+      {
+        "section": "总线",
+        "name": "盘柜",
+        "value": "The E5412 and E5424 controller-drive trays and the EF540 flash array are high-density SAS 2.0 (6-Gb/s) drive enclosures."
+      },
+      {
+        "section": "外形",
+        "name": "机柜",
+        "value": "The E5412 and E5424 controller-drive trays and EF540 flash array conform to the 48.3-cm (19.0-in.) rack standard."
+      },
+      {
+        "section": "外形",
+        "name": "重量",
+        "value": "E5412 controller-drive tray, with twelve 8.89-cm (3.5-in.) SAS HDD drives: Maximum 64.04 lb (29.50 kg); Empty 18.52 lb (8.4 kg); Shipping 70.0 lb (31.75 kg)"
+      },
+      {
+        "section": "电源",
+        "name": "12 盘电流",
+        "value": "Nominal voltage 100 VAC / 240 VAC; Frequency 50 to 60 Hz; Typical operating current for 12 drives 4.08 A / 1.70 A; Maximum operating current for 12 drives 5.58 A / 2.33 A"
+      },
+      {
+        "section": "电源",
+        "name": "熔丝",
+        "value": "Each power supply contains one 10-A slow-blow fuse."
+      },
+      {
+        "section": "环境",
+        "name": "工作温度",
+        "value": "Operating range (both cabinet and subsystem) 10°C to 40°C (50°F to 104°F)"
+      }
+    ],
+    "summary": "Quantum 现场准备指南把 E5412（DE1600 12 盘 2U 加 E5400 控制器）标成 StorNext QS1200，写明支持 12 块 3.5 英寸 SAS 盘。",
+    "basis": "pdftotext 自 6-68489-01 Rev A。命名表 E5412 行对应 Quantum StorNext QS1200，括号内为 DE1600 12-drive 2U drive enclosure with E5400 RAID controllers。正文单独写 The E5412 controller-drive tray supports twelve 3.5-in. SAS drives。Table 36 的 E5412 行最大重量 64.04 lb (29.50 kg)。电源表对 12 盘与 24 盘分行，本条只取 12 drives 行：典型电流 4.08 A（100 VAC）和 1.70 A（240 VAC）。温度表标题同时包含 E5412 与 E5424，工作范围为一行 10°C to 40°C。E5424 的 24 盘重量和 24 盘电流没有写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://qsupport.quantum.com/freedownloads/q-series/08.25.06/6-68489-01_RevA_QD-QS-Series_Site-Preparation-Guide.pdf",
+      "http://qsupport.quantum.com/freedownloads/q-series/6-68265-01_RevA_StorNext_Q-Series_SPG.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 9,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-02141",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "昆腾/Quantum",
+    "series": "faststor",
+    "model": "faststor 2",
+    "disposition": "完全匹配",
+    "official_model": "FastStor 2",
+    "source_kind": "官网",
+    "source_name": "Quantum",
+    "page_url": "https://qsupport.quantum.com/freedownloads/faststor/omFs2InstallationandOperationGuide.pdf",
+    "pdf_url": "https://qsupport.quantum.com/freedownloads/faststor/omFs2InstallationandOperationGuide.pdf",
+    "fields": [
+      {
+        "section": "概述",
+        "name": "结构",
+        "value": "The autoloader contains one drive and 8 fixed storage locations for tape media."
+      },
+      {
+        "section": "容量",
+        "name": "Number of slots",
+        "value": "8"
+      },
+      {
+        "section": "驱动器",
+        "name": "Drive type",
+        "value": "1 Quantum SDLT 600 drive"
+      },
+      {
+        "section": "容量",
+        "name": "Maximum storage capacity",
+        "value": "Native: 2400 GB (assuming 8 cartridges); Compressed: 4800 GB (assuming 8 cartridges and 2:1 compression)"
+      },
+      {
+        "section": "性能",
+        "name": "Maximum data transfer rate",
+        "value": "Native: 36 MBps; Compressed: 72 MBps"
+      },
+      {
+        "section": "接口",
+        "name": "Interface",
+        "value": "LVD Ultra SCSI, 68-pin HD connector"
+      },
+      {
+        "section": "可靠性",
+        "name": "MTBF",
+        "value": "250,000 hours"
+      },
+      {
+        "section": "外形",
+        "name": "Product Alone",
+        "value": "Height 8.8 cm (3.5 in.); Width 42.2 cm (16.6 in.); Depth 61.7 cm (24.3 in.); Weight 9.5 kg (21.0 lb)"
+      },
+      {
+        "section": "环境",
+        "name": "Operating temperature",
+        "value": "10º to 40ºC (50º to 104ºF)"
+      },
+      {
+        "section": "环境",
+        "name": "Operating humidity",
+        "value": "20% to 80% RH non-condensing"
+      }
+    ],
+    "summary": "Quantum 支持站上的 ADIC FastStor 2 用户指南写明自动装载机为 1 个驱动器和 8 个固定槽；该指南的容量表按 SDLT 600 配置给出。",
+    "basis": "pdftotext 自 FastStor 2 User’s Guide，ADIC，Copyright 2003-2005，文件由 qsupport.quantum.com/freedownloads/faststor 提供。正文写 one drive and 8 fixed storage locations。Table 21 标题为 SDLT-600 Autoloader Specifications：1 Quantum SDLT 600 drive，8 槽，原生 2400 GB、2:1 压缩 4800 GB，接口 LVD Ultra SCSI。Table 20 裸机高 8.8 cm、宽 42.2 cm、深 61.7 cm、重 9.5 kg。工作温度 10º to 40ºC。库内写法是 faststor 2，只差大小写。",
+    "confidence": "高",
+    "alias": "faststor 2",
+    "searched_urls": [
+      "https://qsupport.quantum.com/freedownloads/faststor/omFs2InstallationandOperationGuide.pdf"
+    ],
+    "delete_proof": "",
+    "written": true,
+    "new_model": "faststor 2",
+    "alias_written": "",
+    "pdf_filename": "存储-昆腾/omFs2InstallationandOperationGuide.pdf",
+    "field_count": 10,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 6157,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-03081",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "易华录/E-HuaLu",
+    "series": "OLS",
+    "model": "OLS-M030",
+    "disposition": "完全匹配",
+    "official_model": "OLS-M030",
+    "source_kind": "官网",
+    "source_name": "易华录",
+    "page_url": "http://e.ehualu.com/menu_2620.html",
+    "fields": [
+      {
+        "section": "概述",
+        "name": "型号",
+        "value": "OLS蓝光光盘库(型号:OLS-M030)，采用大容量的蓝光光盘作为存储介质"
+      },
+      {
+        "section": "结构",
+        "name": "装载",
+        "value": "光盘库设备内置自动机械手、驱动器和专业的蓝光光盘或光盘匣，通过机械装置自动装载光盘到光驱，以实现数据自动向光盘读写。"
+      },
+      {
+        "section": "介质",
+        "name": "光盘",
+        "value": "产品采用单张蓝光光盘500G技术"
+      },
+      {
+        "section": "容量",
+        "name": "光盘匣",
+        "value": "单个光盘匣裸容量达5.5TB"
+      },
+      {
+        "section": "容量",
+        "name": "机柜",
+        "value": "单个42U机柜存储裸容量可达2.94PB"
+      }
+    ],
+    "summary": "易华录业务站产品页写明蓝光光盘库型号为 OLS-M030，单张光盘 500G，单匣裸容量 5.5TB，单柜 42U 裸容量可达 2.94PB。",
+    "basis": "页面标题路径为易华录OLS蓝光光盘库，正文写 OLS蓝光光盘库(型号:OLS-M030)。规格段写单张蓝光光盘500G技术，单个光盘匣裸容量达5.5TB，单个42U机柜存储裸容量可达2.94PB，并写内置自动机械手、驱动器和光盘匣。同一站点其他光磁方案页写的是 300GB 光盘和另一套柜内容量，未并入本型号。HTTPS 握手失败，本条取自可打开的 http 页面。",
+    "confidence": "高",
+    "searched_urls": [
+      "http://e.ehualu.com/menu_2620.html",
+      "https://e.ehualu.com/menu_2620.html",
+      "http://e.ehualu.com/menu_275.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "pdf_url": "",
+    "written": true,
+    "new_model": "OLS-M030",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 5,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 6782,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-03082",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "易联易通/CDELINKS",
+    "series": "DE",
+    "model": "DE-S116",
+    "disposition": "待核",
+    "summary": "易联易通官网和宇视硬盘兼容表里都没有型号 DE-S116。",
+    "basis": "检索 DE-S116、易联易通和 CDELINKS。成都易联易通科技有限责任公司官网 cdelinks.com 介绍的是粮食信息化软件，英文名写 ELINKS，产品页没有 DE-S116。宇视 2020 年《通用 NVR 产品硬盘兼容性列表》V1.4 的 16 盘位行是 NVR-S200-R16@64、NVR-S200-R16@128 等，没有 DE-S116。集成商页面把 DE-S116 写成 16 盘位扩展柜，不是官网或可核对的规格 PDF，盘位数没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.cdelinks.com/news/42.html",
+      "https://cn.uniview.com/res/202005/28/20200528_1627828_%E5%AE%87%E8%A7%86%E9%80%9A%E7%94%A8NVR%E4%BA%A7%E5%93%81%E7%A1%AC%E7%9B%98%E5%85%BC%E5%AE%B9%E6%80%A7%E5%88%97%E8%A1%A8-V1.4_796252_194214_0.pdf",
+      "https://www.prookid.com/topic/589"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "pdf_url": "",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "fields": [],
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-03083",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "易联易通/CDELINKS",
+    "series": "NVR",
+    "model": "NVR-S200-R16",
+    "disposition": "删除候选",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "宇视",
+    "page_url": "https://cn.uniview.com/res/202005/28/20200528_1627828_%E5%AE%87%E8%A7%86%E9%80%9A%E7%94%A8NVR%E4%BA%A7%E5%93%81%E7%A1%AC%E7%9B%98%E5%85%BC%E5%AE%B9%E6%80%A7%E5%88%97%E8%A1%A8-V1.4_796252_194214_0.pdf",
+    "pdf_url": "https://cn.uniview.com/res/202005/28/20200528_1627828_%E5%AE%87%E8%A7%86%E9%80%9A%E7%94%A8NVR%E4%BA%A7%E5%93%81%E7%A1%AC%E7%9B%98%E5%85%BC%E5%AE%B9%E6%80%A7%E5%88%97%E8%A1%A8-V1.4_796252_194214_0.pdf",
+    "delete_proof": "命名不符",
+    "summary": "宇视硬盘兼容表把 NVR-S200-R16@64 和 NVR-S200-R16@128 列在 16 盘位工程商 NVR 里，不是易联易通的存储型号。",
+    "basis": "pdftotext 自宇视《通用NVR产品硬盘兼容性列表》V1.4，Excel 2010 生成，2020-05-28。工程商/行业 NVR 的 16盘位行写 NVR-S200-R16@64、NVR-S200-R16@128、NVR-B200-R16@32-B、NVR-B200-R16@64-B。易联易通官网 cdelinks.com 的公司简介是智慧粮库软件，没有这个型号。@64 与 @128 是订货后缀，盘位和接口没有写入本条。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://cn.uniview.com/res/202005/28/20200528_1627828_%E5%AE%87%E8%A7%86%E9%80%9A%E7%94%A8NVR%E4%BA%A7%E5%93%81%E7%A1%AC%E7%9B%98%E5%85%BC%E5%AE%B9%E6%80%A7%E5%88%97%E8%A1%A8-V1.4_796252_194214_0.pdf",
+      "https://cn.uniview.com/Service/Service_Training/Download/Software_and_Manual/NVR/NVR-S200-R16_Series/Document_Download/Installation/Quick_Start/NVR-S200-R16_QS/201611/798529_194214_0.htm",
+      "https://www.cdelinks.com/news/42.html"
+    ],
+    "alias": "",
+    "fields": [],
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "archived": "是",
+    "miss_reason": ""
+  }
+]
