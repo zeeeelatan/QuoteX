@@ -87,3 +87,6 @@ _backup_*
 /未命名/
 /*.xlsx
 /docs/数据纠偏记录/
+
+# graphify 生成的项目图谱，用 graphify update . 重新生成
+graphify-out/
