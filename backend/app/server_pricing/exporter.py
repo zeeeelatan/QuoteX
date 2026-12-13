@@ -466,7 +466,12 @@ def _sheet_devices(wb, db: Session, ctx: PricingContext):
         ws.column_dimensions[col].width = w
     ws.freeze_panes = "F2"
     manual = {col: fld for col, (_, fld) in MANUAL_DEVICE_COLUMNS.items()}
-    devices = db.query(ServerDevice).order_by(ServerDevice.seq_no, ServerDevice.id).all()
+    devices = (
+        db.query(ServerDevice)
+        .filter(ServerDevice.is_archived.is_(False))
+        .order_by(ServerDevice.seq_no, ServerDevice.id)
+        .all()
+    )
     cpu_cols = cpu_override_columns(ctx, ctx.adjustments)
     for r, d in enumerate(devices, start=2):
         cpu_pn, cpu_qty = cpu_cols.get(d.standard_id, (None, None))

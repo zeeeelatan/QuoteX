@@ -219,6 +219,9 @@ class ServerDevice(Base):
     # 机箱家族（D-063）：同一家族的机箱与刀片 / 节点互相兼容；限制说明为该型号自身的例外（如仅 c7000）
     chassis_family = Column(String(64), index=True)
     chassis_note = Column(Text)
+    # 软归档（与 other/storage/network 对齐）：迁出其他库等场景可逆标记
+    is_archived = Column(Boolean, nullable=False, default=False, index=True)
+    archive_reason = Column(Text)
     created_at = Column(DateTime, server_default=func.now())
     updated_at = Column(DateTime, server_default=func.now(), onupdate=func.now())
 

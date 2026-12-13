@@ -226,12 +226,14 @@
             <div class="hero-text">
               <div class="drawer-badges">
                 <span v-if="detail.machine_class" class="cat-badge">{{ detail.machine_class }}</span>
+                <span v-if="detail.is_archived" class="status-badge warn">已归档</span>
                 <span v-if="detail.lifecycle_status" class="status-badge" :class="lifeClass(detail.lifecycle_status)">
                   {{ detail.lifecycle_status }}
                 </span>
               </div>
               <h2>{{ detail.model }}</h2>
               <p>{{ detail.manufacturer }}<template v-if="detail.series"> · {{ detail.series }}</template></p>
+              <p v-if="detail.is_archived" class="map-note warn">{{ detail.archive_reason || '已归档，默认列表不展示' }}</p>
               <div class="actions">
                 <el-button
                   type="primary"
@@ -258,6 +260,11 @@
           <section class="drawer-section">
             <h4>官方产品定义</h4>
             <p class="definition">{{ detail.official_definition || '—' }}</p>
+          </section>
+
+          <section v-if="detail.is_archived" class="drawer-section">
+            <h4>归档说明</h4>
+            <p class="definition">{{ detail.archive_reason || '已归档' }}</p>
           </section>
 
           <section v-if="detail.images?.length" class="drawer-section">
@@ -339,9 +346,11 @@
           </DetailTemplateSection>
 
           <DetailConfiguratorSection
-            empty
-            title="主机暂无型号配置器。"
-            reason="主机还没有建选项组和可选件表，整机价按上方标准配置模板计价；型号调整（含 Dell 独有底座替换）已在标准配置模板的部件构成里逐行标出，并计入价格构成。"
+            :empty="true"
+            :title="detail.is_archived ? '该型号已归档，不建配置器。' : '主机暂无型号配置器。'"
+            :reason="detail.is_archived
+              ? (detail.archive_reason || '已归档')
+              : '主机还没有建选项组和可选件表，整机价按上方标准配置模板计价；型号调整（含 Dell 独有底座替换）已在标准配置模板的部件构成里逐行标出，并计入价格构成。'"
           />
 
           <section v-if="detail.chassis_compat" class="drawer-section">

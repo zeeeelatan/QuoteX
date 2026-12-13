@@ -198,7 +198,9 @@ def _ser_part(ctx, rows, db):
 
 
 def _ser_tpl(ctx, rows, db):
-    counts = Counter(t for (t,) in db.query(ServerDevice.template_id).all() if t)
+    counts = Counter(
+        t for (t,) in db.query(ServerDevice.template_id).filter(ServerDevice.is_archived.is_(False)).all() if t
+    )
     return [_tpl_out(ctx, r, counts) for r in rows]
 
 
@@ -332,13 +334,16 @@ def _impact(before: Dict[int, Optional[float]], after: Dict[int, Optional[float]
 
 
 def _mutate_with_impact(db: Session, res: Resource, apply: Callable[[], Any]) -> Dict[str, Any]:
-    devices = db.query(ServerDevice).all()
+    devices = db.query(ServerDevice).filter(ServerDevice.is_archived.is_(False)).all()
     before = price_snapshot(build_context(db), devices)
     obj = apply()
     if obj is not None:
         _check_formulas(db, res, obj)
     db.commit()
-    after = price_snapshot(build_context(db), db.query(ServerDevice).all())
+    after = price_snapshot(
+        build_context(db),
+        db.query(ServerDevice).filter(ServerDevice.is_archived.is_(False)).all(),
+    )
     return {"id": getattr(obj, "id", None), "impact": _impact(before, after)}
 
 
@@ -348,7 +353,8 @@ def _mutate_with_impact(db: Session, res: Resource, apply: Callable[[], Any]) ->
 def overview(db: Session = Depends(get_db)):
     counts = {name: db.query(res.model).count() for name, res in RESOURCES.items()}
     counts["params"] = db.query(ServerPricingParam).filter(ServerPricingParam.is_section.is_(False)).count()
-    counts["devices"] = db.query(ServerDevice).count()
+    counts["devices"] = db.query(ServerDevice).filter(ServerDevice.is_archived.is_(False)).count()
+    counts["devices_archived"] = db.query(ServerDevice).filter(ServerDevice.is_archived.is_(True)).count()
     ctx = build_context(db)
     return {"counts": counts, "names": ctx.known_names()}
 
@@ -394,9 +400,9 @@ DEVICE_FIELDS = [
     "eos_date", "eosl_date", "third_party", "third_party_note", "cpu_sockets", "memory_slots",
     "max_drives", "node_slots", "cpu_tdp", "source_url", "official_definition", "image_url", "cpu_pn_override",
     "cpu_qty_override", "spec_product_id", "spec_match_method", "generation_basis", "generation_coef",
-    "chassis_family", "chassis_note",
+    "chassis_family", "chassis_note", "is_archived", "archive_reason",
 ]
-# 指定 CPU 改由型号层调整维护（阶段 5），两列只保留读取
+# 指定 CPU 改由型号层调整维护（阶段 5），两列只保留读取；归档字段允许编辑以便回滚
 DEVICE_EDITABLE = [f for f in DEVICE_FIELDS
                    if f not in ("id", "spec_product_id", "spec_match_method", "cpu_pn_override", "cpu_qty_override")]
 DEVICE_NUMERIC = {"seq_no", "rack_units", "original_price", "cpu_sockets", "memory_slots", "max_drives",
@@ -416,9 +422,12 @@ def _device_row(ctx: PricingContext, d) -> Dict[str, Any]:
     return row
 
 
-def _all_device_rows(db: Session) -> List[Dict[str, Any]]:
+def _all_device_rows(db: Session, *, include_archived: bool = False) -> List[Dict[str, Any]]:
     ctx = build_context(db)
-    devices = db.query(ServerDevice).order_by(ServerDevice.seq_no, ServerDevice.id).all()
+    query = db.query(ServerDevice)
+    if not include_archived:
+        query = query.filter(ServerDevice.is_archived.is_(False))
+    devices = query.order_by(ServerDevice.seq_no, ServerDevice.id).all()
     return [_device_row(ctx, d) for d in devices]
 
 
@@ -451,6 +460,7 @@ def _matches(row, keyword: str, filters: Dict[str, List[str]], skip: Optional[st
 def list_devices(
     keyword: str = "",
     field_filters: Optional[str] = None,
+    include_archived: bool = Query(False),
     page: int = Query(1, ge=1),
     page_size: int = Query(30, ge=1, le=200),
     sort: str = "seq_no",
@@ -458,7 +468,8 @@ def list_devices(
     db: Session = Depends(get_db),
 ):
     filters = _parse_filters(field_filters)
-    rows = [r for r in _all_device_rows(db) if _matches(r, keyword.strip(), filters)]
+    rows = [r for r in _all_device_rows(db, include_archived=include_archived)
+            if _matches(r, keyword.strip(), filters)]
     if rows and sort in rows[0]:
         none_rows = [r for r in rows if r.get(sort) is None]
         some = [r for r in rows if r.get(sort) is not None]
@@ -471,9 +482,14 @@ def list_devices(
 
 
 @router.get("/devices/facets")
-def device_facets(keyword: str = "", field_filters: Optional[str] = None, db: Session = Depends(get_db)):
+def device_facets(
+    keyword: str = "",
+    field_filters: Optional[str] = None,
+    include_archived: bool = Query(False),
+    db: Session = Depends(get_db),
+):
     filters = _parse_filters(field_filters)
-    rows = _all_device_rows(db)
+    rows = _all_device_rows(db, include_archived=include_archived)
     out = {}
     for facet in DEVICE_FACETS:
         c: Counter = Counter()
@@ -485,10 +501,12 @@ def device_facets(keyword: str = "", field_filters: Optional[str] = None, db: Se
 
 
 @router.get("/devices/stats")
-def device_stats(db: Session = Depends(get_db)):
-    rows = _all_device_rows(db)
+def device_stats(include_archived: bool = Query(False), db: Session = Depends(get_db)):
+    rows = _all_device_rows(db, include_archived=include_archived)
+    archived = db.query(ServerDevice).filter(ServerDevice.is_archived.is_(True)).count()
     return {
         "total": len(rows),
+        "archived": archived,
         "manufacturers": len({r["manufacturer"] for r in rows}),
         "anchored": sum(1 for r in rows if r["anchor_price"] is not None),
         "spec_mapped": sum(1 for r in rows if r["spec_product_id"]),
@@ -506,8 +524,11 @@ def _chassis_compat(db: Session, ctx: PricingContext, d) -> Optional[Dict[str, A
     fam = db.query(ServerChassisFamily).filter_by(name=d.chassis_family).first()
     is_chassis = d.machine_class in CHASSIS_CLASSES
     peers, peer_devices = [], []
-    for p in (db.query(ServerDevice).filter(ServerDevice.chassis_family == d.chassis_family, ServerDevice.id != d.id)
-              .order_by(ServerDevice.model)):
+    for p in (db.query(ServerDevice).filter(
+            ServerDevice.chassis_family == d.chassis_family,
+            ServerDevice.id != d.id,
+            ServerDevice.is_archived.is_(False),
+    ).order_by(ServerDevice.model)):
         if (p.machine_class in CHASSIS_CLASSES) == is_chassis:
             continue
         member, chassis = (p.model, d.model) if is_chassis else (d.model, p.model)
@@ -590,6 +611,11 @@ def update_device(device_id: int, payload: Dict[str, Any] = Body(...), db: Sessi
             continue
         if isinstance(v, str):
             v = v.strip() or None
+        if k == "is_archived" and v is not None:
+            if isinstance(v, str):
+                v = v.strip().lower() in ("1", "true", "yes", "y", "是")
+            else:
+                v = bool(v)
         if k in DEVICE_NUMERIC and v is not None:
             try:
                 v = float(v)
@@ -624,7 +650,12 @@ def update_device(device_id: int, payload: Dict[str, Any] = Body(...), db: Sessi
 # ---------------- 配置类型与型号配置（阶段 5，D-040） ----------------
 
 def _devices(db: Session) -> List[ServerDevice]:
-    return db.query(ServerDevice).order_by(ServerDevice.seq_no, ServerDevice.id).all()
+    return (
+        db.query(ServerDevice)
+        .filter(ServerDevice.is_archived.is_(False))
+        .order_by(ServerDevice.seq_no, ServerDevice.id)
+        .all()
+    )
 
 
 @router.get("/config-types")

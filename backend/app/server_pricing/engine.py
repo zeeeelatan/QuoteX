@@ -404,6 +404,11 @@ class PricingContext:
         q = d.original_price
         tid = (d.template_id or "").strip()
         out.update(self._lifecycle(d))
+        out["is_archived"] = bool(getattr(d, "is_archived", False))
+        out["archive_reason"] = getattr(d, "archive_reason", None)
+        if out["is_archived"]:
+            out["pricing_scope"] = "不适用本模型"
+            return self._manual(out, "已归档")
         # 算不出模型价时不回退到原整机价（D-045）
         mclass = (d.machine_class or "").strip()
         is_dedicated = bool(tid) and tid.startswith(DEDICATED_MODEL_PREFIXES) and mclass != OUT_OF_SCOPE_CLASS
