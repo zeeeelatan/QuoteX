@@ -1,0 +1,1492 @@
+[
+  {
+    "standard_id": "STO-02421",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "联想/Lenovo",
+    "series": "ThinkServer Storage",
+    "model": "SureATA 312",
+    "disposition": "完全匹配",
+    "official_model": "SureATA 312",
+    "source_kind": "官网",
+    "source_name": "联想知识库",
+    "page_url": "https://iknow.lenovo.com.cn/detail/010390",
+    "pdf_url": "https://webdoc.lenovo.com.cn/lenovowsi/cskb/data/2004-07-30/10390/T8VJne8I03wJ7SvI.pdf",
+    "fields": [
+      {
+        "section": "系统连通性",
+        "name": "磁盘接口数目",
+        "value": "SureATA 312：12"
+      },
+      {
+        "section": "常规特性",
+        "name": "外形尺寸",
+        "value": "SureATA312：3U x 18.9W x 24.4D"
+      },
+      {
+        "section": "常规特性",
+        "name": "重量",
+        "value": "SureATA312：28.1Kg"
+      },
+      {
+        "section": "常规特性",
+        "name": "支持硬盘数量",
+        "value": "SureATA312：12 HDDs"
+      },
+      {
+        "section": "常规特性",
+        "name": "支持硬盘",
+        "value": "Seagate、IBM、Maxtor、Western Digital：3.5”×1” EIDE 7200RPM：40GB、60GB、80GB、120GB、160GB"
+      },
+      {
+        "section": "电气湿热规范",
+        "name": "电源输出",
+        "value": "SureATA312：25Amax@12V，20Amax@5V，350W"
+      },
+      {
+        "section": "RAID 控制器",
+        "name": "CPU",
+        "value": "400MHz RISC 处理器（256KB 二级缓存）"
+      },
+      {
+        "section": "RAID 控制器",
+        "name": "控制器缓存",
+        "value": "支持 128/256/512MB SODIMM SDRAM Cache Memory"
+      },
+      {
+        "section": "RAID 控制器",
+        "name": "RAID 级别",
+        "value": "0、1（0+1）、3、5"
+      },
+      {
+        "section": "系统连通性",
+        "name": "磁盘接口特性",
+        "value": "EIDE ATA-100/ATA-133"
+      },
+      {
+        "section": "常规特性",
+        "name": "风扇和电源",
+        "value": "双冗余、可热插拔"
+      },
+      {
+        "section": "警告和注意事项",
+        "name": "最大配置重量",
+        "value": "SureATA312 的最大配置重量为 40Kg"
+      }
+    ],
+    "summary": "联想商城商品名是 SureATA 312，官方手册把 12 盘位 SureATA312 与 8 盘位 SureATA308 分开列了尺寸、重量、盘数和电源。",
+    "basis": "联想知识库《联想SureATA系列磁盘阵列用户手册V1.0》PDF 表 2-1 把 12 盘位写成 SureATA312A（SCSI-IDE）和 SureATA312F（2Gb/s Fibre-IDE）。表 2-3 里标成 SureATA312 的是磁盘接口数目 12、外形 3U x 18.9W x 24.4D、重量 28.1Kg、12 HDDs、电源 25Amax@12V，20Amax@5V，350W。开篇警告写 SureATA312 最大配置重量 40Kg。CPU、缓存、RAID 级别、EIDE 接口和硬盘清单是该表里未按型号分列的行。SureATA308 的 8 盘、20.7Kg、250W 以及 A/F 两列不同的主机通道没有写入。联想商城商品 4916 标题为联想SureATA 312，正文提到 SureATA312A，技术规格表在页面里被截断。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://iknow.lenovo.com.cn/detail/010390",
+      "https://webdoc.lenovo.com.cn/lenovowsi/cskb/data/2004-07-30/10390/T8VJne8I03wJ7SvI.pdf",
+      "https://item.lenovo.com.cn/product/4916.html",
+      "https://www.lenovo.com.cn/wiki/article-010390.html"
+    ],
+    "alias": "SureATA312",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02422",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "联想/Lenovo",
+    "series": "ThinkServer Storage",
+    "model": "SureFibre 210",
+    "disposition": "完全匹配",
+    "official_model": "SureFibre 210",
+    "source_kind": "官网",
+    "source_name": "联想商城",
+    "page_url": "https://item.lenovo.com.cn/product/4906.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品特性",
+        "name": "系统设计",
+        "value": "内部采用全光纤、全冗余的系统设计思想"
+      },
+      {
+        "section": "产品特性",
+        "name": "主机通道",
+        "value": "支持冗余双主机通道的独立工作"
+      },
+      {
+        "section": "产品特性",
+        "name": "RAID子系统",
+        "value": "其内部RAID子系统互为冗余，支持透明的故障恢复"
+      },
+      {
+        "section": "产品特性",
+        "name": "结构",
+        "value": "SureFibre210采用标准的3U机架式结构"
+      }
+    ],
+    "summary": "联想商城商品名是 SureFibre 210，产品特性里写了全光纤冗余、双主机通道和 3U 机架。",
+    "basis": "联想商城商品 4906 标题为联想SureFibre 210。产品特性写明内部采用全光纤、全冗余的系统设计思想，支持冗余双主机通道的独立工作，其内部RAID子系统互为冗余，支持透明的故障恢复，并写 SureFibre210采用标准的3U机架式结构。同一段在“单个”后被页面截断，截断后的文字没有写入。技术规格表只剩样式，没有盘位或缓存数字。知识库检索没有单独的 SureFibre210 手册。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://item.lenovo.com.cn/product/4906.html",
+      "https://iknow.lenovo.com.cn/knowledgeapi/api/knowledge/searchknowledgeList?keyWord=SureFibre210"
+    ],
+    "alias": "SureFibre210",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02423",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "联想/Lenovo",
+    "series": "ThinkServer Storage",
+    "model": "SureFibre 220",
+    "disposition": "写法偏差改名",
+    "official_model": "SureFibre220",
+    "source_kind": "官网",
+    "source_name": "联想知识库",
+    "page_url": "https://iknow.lenovo.com.cn/detail/010717",
+    "pdf_url": "https://webdoc.lenovo.com.cn/lenovowsi/cskb/data/2004-08-06/10717/3qUglX1Sl9URBeQP.pdf",
+    "fields": [
+      {
+        "section": "开箱",
+        "name": "控制器与盘位",
+        "value": "SureFibre220R1 磁盘阵列一台，单个控制器或 SureFibre220R2 磁盘阵列一台，双控制器，均含 14 个硬盘槽位面板，冗余的电源和风扇"
+      },
+      {
+        "section": "产品介绍",
+        "name": "满配硬盘",
+        "value": "SureFibre220R控制模组满配14块硬盘"
+      },
+      {
+        "section": "产品介绍",
+        "name": "级联",
+        "value": "只连接前端服务器主机或交换机设备，不支持JBOD级联扩展"
+      },
+      {
+        "section": "连接",
+        "name": "主机接口",
+        "value": "联想 SureFibre220R2 磁盘阵列出厂含两个控制器，每个控制器左侧均有两个连接主机服务器的 Host 接口，所以系统最大可以直联四台服务器"
+      },
+      {
+        "section": "电源",
+        "name": "电源",
+        "value": "SureFibre220R磁盘阵列的电源为400W交流电，正常工作的电压范围为100－240VAC，频率范围为50－60Hz，正常工作电流为1.65A，最大负载流为3.9A"
+      },
+      {
+        "section": "警告",
+        "name": "重量",
+        "value": "存储子系统的最小配置重量为 37.4 千克，最大配置重量为 51.4 千克"
+      },
+      {
+        "section": "安全",
+        "name": "供电",
+        "value": "您使用的联想 SureFibre220 磁盘阵列采用交流 220V 电源为系统供电"
+      },
+      {
+        "section": "开箱",
+        "name": "SFP",
+        "value": "2 个 SFP（SureFibre220R1）或 4 个 SFP（SureFibre220R2），均插在控制器上"
+      }
+    ],
+    "summary": "官方用户手册的型号写成 SureFibre220，R1 为单控、R2 为双控，控制柜满配 14 块硬盘，不支持 JBOD 级联。",
+    "basis": "《联想SureFibre220磁盘阵列用户手册V1.0》开箱清单写 SureFibre220R1 为单个控制器、SureFibre220R2 为双控制器，均含 14 个硬盘槽位面板。第 3.1 节写 SureFibre220R 满配 14 块硬盘，只连接前端主机或交换机，不支持 JBOD 级联扩展。第 4 章写 R2 每个控制器左侧两个 Host 接口，系统最大可以直联四台服务器。电源要求写 400W、100－240VAC、50－60Hz、正常工作电流 1.65A、最大负载流 3.9A。开篇警告写最小配置重量 37.4 千克、最大配置重量 51.4 千克。手册正文用 SureFibre220，与库内 SureFibre 220 只差空格。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://iknow.lenovo.com.cn/detail/010717",
+      "https://webdoc.lenovo.com.cn/lenovowsi/cskb/data/2004-08-06/10717/3qUglX1Sl9URBeQP.pdf"
+    ],
+    "alias": "SureFibre 220",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02424",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "联想/Lenovo",
+    "series": "ThinkServer Storage",
+    "model": "SureFibre 400",
+    "disposition": "完全匹配",
+    "official_model": "SureFibre 400",
+    "source_kind": "官网",
+    "source_name": "联想商城",
+    "page_url": "https://item.lenovo.com.cn/product/4908.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品特性",
+        "name": "通道",
+        "value": "高性能全光纤通道2G产品"
+      },
+      {
+        "section": "产品特性",
+        "name": "处理器",
+        "value": "采用Intel Xscale 架构600MHz RISC处理器，完全硬件XOR校验"
+      },
+      {
+        "section": "产品特性",
+        "name": "缓存",
+        "value": "最大支持1GB缓存（双控制器）"
+      },
+      {
+        "section": "产品特性",
+        "name": "主机通道",
+        "value": "提供4个主机通道，每通道200MB/s带宽"
+      },
+      {
+        "section": "产品特性",
+        "name": "数据传输率",
+        "value": "数据传输率780MB/s"
+      }
+    ],
+    "summary": "联想商城商品名是 SureFibre 400，产品特性写了 2G 光纤、600MHz 处理器、双控 1GB 缓存和 4 个主机通道。",
+    "basis": "联想商城商品 4908 标题为联想SureFibre 400。产品特性写高性能全光纤通道2G产品，Intel Xscale 架构600MHz RISC处理器，完全硬件XOR校验，最大支持1GB缓存（双控制器），4个主机通道、每通道200MB/s带宽，数据传输率780MB/s。下一段 I/O 数字在“100，000 IO”后被页面截断，没有写入。技术规格表只剩样式。知识库有《联想SureFibre400存储系统快速实施手册V1.0》，正文是实施步骤，没有另列规格表。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://item.lenovo.com.cn/product/4908.html",
+      "https://iknow.lenovo.com.cn/detail/012166",
+      "https://webdoc.lenovo.com.cn/lenovowsi/cskb/data/2004-09-27/12166/6hhv246Lli3il9sv.pdf"
+    ],
+    "alias": "SureFibre400",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02425",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "联想/Lenovo",
+    "series": "ThinkServer Storage",
+    "model": "SureFibre 620",
+    "disposition": "写法偏差改名",
+    "official_model": "SureFibre620",
+    "source_kind": "官网",
+    "source_name": "联想知识库",
+    "page_url": "https://iknow.lenovo.com.cn/detail/011504",
+    "pdf_url": "https://webdoc.lenovo.com.cn/lenovowsi/cskb/data/2004-08-26/11504/nfjiUCqFuo5g9pD9.pdf",
+    "fields": [
+      {
+        "section": "产品介绍",
+        "name": "控制模组",
+        "value": "SureFibre620R控制模组满配14个硬盘"
+      },
+      {
+        "section": "产品介绍",
+        "name": "磁盘模组",
+        "value": "SureFibre620J 磁盘模组包括 14 个硬盘槽位面板和多个可热插拔的冗余模块"
+      },
+      {
+        "section": "级联",
+        "name": "扩展容量",
+        "value": "联想SureFibre620R2磁盘阵列可以级联7个SureFibre 620J2，以实现16TB的最大容量"
+      },
+      {
+        "section": "级联",
+        "name": "级联速率",
+        "value": "SureFibre620J2的连接速率开关已经设置为2Gb"
+      },
+      {
+        "section": "主机连接",
+        "name": "主机接口",
+        "value": "联想 SureFibre620R2 磁盘阵列出厂时含两个控制器，每个控制器左侧均有两个连接主机服务器的 Host 接口，所以系统最大可以直连四台服务器"
+      },
+      {
+        "section": "电源",
+        "name": "电源",
+        "value": "SureFibre620的电源为400W交流电，正常工作的电压范围为100－240VAC，频率范围为50－60Hz，正常工作电流为1.65A，最大负载流为3.9A"
+      },
+      {
+        "section": "警告",
+        "name": "重量",
+        "value": "磁盘阵列的最小配置重量为 37.4 千克，最大配置重量为 51.4 千克"
+      },
+      {
+        "section": "安全",
+        "name": "供电",
+        "value": "您使用的联想 SureFibre620 磁盘阵列采用交流 220V 电源为系统供电"
+      }
+    ],
+    "summary": "官方手册型号是 SureFibre620，控制柜和扩展柜都是 14 盘位，R2 可级联 7 台 J2，最大 16TB。",
+    "basis": "《联想SureFibre620磁盘阵列用户手册V1.0》把硬件分成 SureFibre620R 控制模组和 SureFibre620J 磁盘模组，两者都写 14 个硬盘位。级联一节写 SureFibre620R2 可以级联 7 个 SureFibre 620J2，最大容量 16TB，J2 级联速率为 2Gb。主机连接写 R2 两个控制器、每个控制器两个 Host 接口，最大直连四台服务器。电源为 400W、100－240VAC、50－60Hz、1.65A、最大负载流 3.9A。警告写最小 37.4 千克、最大 51.4 千克。SureFibre620G2 商城页的 2GB 缓存、8 柜 43TB 没有写入这一条。手册型号 SureFibre620 与库内 SureFibre 620 只差空格。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://iknow.lenovo.com.cn/detail/011504",
+      "https://webdoc.lenovo.com.cn/lenovowsi/cskb/data/2004-08-26/11504/nfjiUCqFuo5g9pD9.pdf",
+      "https://item.lenovo.com.cn/product/5430.html",
+      "https://item.lenovo.com.cn/product/5310.html"
+    ],
+    "alias": "SureFibre 620",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02426",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "联想/Lenovo",
+    "series": "ThinkServer Storage",
+    "model": "SureFibre 620G2",
+    "disposition": "写法偏差改名",
+    "official_model": "SureFibre620G2",
+    "source_kind": "官网",
+    "source_name": "联想商城",
+    "page_url": "https://item.lenovo.com.cn/product/5430.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品说明",
+        "name": "处理器",
+        "value": "采用Intel Xscale 架构600MHz RISC处理器，完全硬件XOR校验"
+      },
+      {
+        "section": "产品说明",
+        "name": "缓存",
+        "value": "最大支持2GB缓存"
+      },
+      {
+        "section": "产品说明",
+        "name": "主机端口",
+        "value": "提供4个主机端口（1Gb/2Gb自适应），高达768MB/s的数据传输率"
+      },
+      {
+        "section": "产品说明",
+        "name": "盘位",
+        "value": "JBOD最大支持14个磁盘架位，系统支持FC/SATA硬盘混插"
+      },
+      {
+        "section": "产品说明",
+        "name": "硬盘",
+        "value": "可配置146G/300GFC硬盘及400G SATA硬盘"
+      },
+      {
+        "section": "产品说明",
+        "name": "容量",
+        "value": "单阵列柜的FC存储能力4TB。系统支持最大8个阵列柜的级联，整个系统最大支持43TB"
+      },
+      {
+        "section": "产品说明",
+        "name": "分区",
+        "value": "SANshare分区功能可以把一套SF620G2划分成4～64个虚拟存储系统"
+      },
+      {
+        "section": "产品说明",
+        "name": "缓存电池",
+        "value": "Cache后备电池保证断电72小时内数据不丢失"
+      }
+    ],
+    "summary": "联想商城商品名是 SureFibre620G2，写了 2GB 缓存、4 个 1/2Gb 主机端口、14 盘位和最多 8 柜 43TB。",
+    "basis": "联想商城商品 5430 标题为联想SureFibre620G2光纤磁盘阵列柜。产品说明写 Intel Xscale 600MHz、最大 2GB 缓存、4 个 1Gb/2Gb 自适应主机端口、768MB/s、JBOD 14 个磁盘架位、FC/SATA 混插、146G/300G FC 与 400G SATA、单柜 FC 4TB、最多 8 个阵列柜级联、系统最大 43TB，以及 SF620G2 可划分 4～64 个虚拟存储系统。知识库《SureFibre620 G2 用户手册》PDF 的中文用了无法抽取的字体，规格没有从该 PDF 抄。上一代 SureFibre620 手册里的 16TB、7 台 J2 没有写入。商品名 SureFibre620G2 与库内 SureFibre 620G2 只差空格，代数都是 G2。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://item.lenovo.com.cn/product/5430.html",
+      "https://iknow.lenovo.com.cn/detail/018645",
+      "https://webdoc.lenovo.com.cn/lenovowsi/cskb/data/2006-04-13/18645/%E8%81%94%E6%83%B3SureFibre620%20G2%20%E7%A3%81%E7%9B%98%E9%98%B5%E5%88%97%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8CV1.0.pdf"
+    ],
+    "alias": "SureFibre 620G2",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02427",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "联想/Lenovo",
+    "series": "ThinkServer Storage",
+    "model": "SureFibre 640",
+    "disposition": "写法偏差改名",
+    "official_model": "SureFibre640",
+    "source_kind": "官网",
+    "source_name": "联想商城",
+    "page_url": "https://item.lenovo.com.cn/product/8493.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品配置",
+        "name": "体系架构",
+        "value": "全4GB交换式体系架构"
+      },
+      {
+        "section": "产品配置",
+        "name": "控制器",
+        "value": "采用双活动RAID控制器，每控制器1颗Intel Xscale 667MHzRISC存储专用处理器，含1GB缓存"
+      },
+      {
+        "section": "产品配置",
+        "name": "RAID",
+        "value": "支持RAID0、1、3、5和10"
+      },
+      {
+        "section": "产品配置",
+        "name": "主机接口",
+        "value": "4个4Gbps光纤通道主机接口"
+      },
+      {
+        "section": "产品配置",
+        "name": "磁盘接口",
+        "value": "4个4Gbps 光纤通道磁盘接口"
+      },
+      {
+        "section": "产品配置",
+        "name": "硬盘数量",
+        "value": "单个磁盘柜支持16块FC或SATA硬盘，系统最大支持112块磁盘，含导轨"
+      }
+    ],
+    "summary": "联想商城商品名是 SureFibre640，产品配置写了双控、每控 1GB 缓存、4 个 4Gbps 主机口和单柜 16 盘、系统最多 112 盘。",
+    "basis": "联想商城商品 8493 标题为联想SureFibre640。产品配置原文是：全4GB交换式体系架构；采用双活动RAID控制器，每控制器1颗Intel Xscale 667MHzRISC存储专用处理器，含1GB缓存，支持RAID0、1、3、5和10；4个4Gbps光纤通道主机接口；4个4Gbps 光纤通道磁盘接口；单个磁盘柜支持16块FC或SATA硬盘，系统最大支持112块磁盘，含导轨。同页系列介绍里“SureFibre940的控制器将电源前置”写的是 940，没有写入。知识库 026947 只说明 640 使用 2GB 硬盘时前面板 2GB/4GB 按钮要拨到 2GB，没有规格表。商品名 SureFibre640 与库内 SureFibre 640 只差空格。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://item.lenovo.com.cn/product/8493.html",
+      "https://iknow.lenovo.com.cn/detail/026947",
+      "https://iknow.lenovo.com.cn/detail/025226"
+    ],
+    "alias": "SureFibre 640",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02428",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "联想/Lenovo",
+    "series": "ThinkServer Storage",
+    "model": "SureFibre 820",
+    "disposition": "完全匹配",
+    "official_model": "SureFibre 820",
+    "source_kind": "官网",
+    "source_name": "联想商城",
+    "page_url": "https://item.lenovo.com.cn/product/4909.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "系统性能",
+        "name": "连通",
+        "value": "联想SureFibre 820光纤存储服务器以其2Gb的连通行提供了傲群的性能"
+      }
+    ],
+    "summary": "联想商城有 SureFibre 820，可见文字只写到 2Gb 连通，规格表其余内容被截断。",
+    "basis": "联想商城商品 4909 标题为联想SureFibre 820。系统性能只保留一句：联想SureFibre 820光纤存储服务器以其2Gb的连通行提供了傲群的性能，后面在“有”字后被截断。技术规格单元格没有参数。知识库检索没有 SureFibre820 用户手册。没有从同系列 640、920、940 的盘位或缓存补数。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://item.lenovo.com.cn/product/4909.html",
+      "https://iknow.lenovo.com.cn/knowledgeapi/api/knowledge/searchknowledgeList?keyWord=SureFibre820"
+    ],
+    "alias": "SureFibre820",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02429",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "联想/Lenovo",
+    "series": "ThinkServer Storage",
+    "model": "SureFibre 920",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "商城有 SureFibre 920 这个商品名，但规格表没有留下可用参数。",
+    "basis": "联想商城商品 5280 标题为联想SureFibre 920，技术规格单元格只剩表格样式，没有盘位、接口、缓存或控制器。知识库检索没有 SureFibre920 手册。SureFibre920G2 商品页里“SF920从Cache中测的处理性能高达160K IOPS，传输带宽为800MB/s”和后文 SF920G2 的 795MB/s、14 盘位、89TB 没有写入 SureFibre 920。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://item.lenovo.com.cn/product/5280.html",
+      "https://item.lenovo.com.cn/product/5431.html",
+      "https://iknow.lenovo.com.cn/knowledgeapi/api/knowledge/searchknowledgeList?keyWord=SureFibre920"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02430",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "联想/Lenovo",
+    "series": "ThinkServer Storage",
+    "model": "SureFibre 920G2",
+    "disposition": "写法偏差改名",
+    "official_model": "SureFibre920G2",
+    "source_kind": "官网",
+    "source_name": "联想商城",
+    "page_url": "https://item.lenovo.com.cn/product/5431.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "控制器",
+        "name": "控制器",
+        "value": "联想SureFibre920G2存储系统包含两个冗余控制器，每个控制器包含一个Intel P III850MHz的CPU和一块由LSI公司开发的ASIC芯片"
+      },
+      {
+        "section": "性能",
+        "name": "持续带宽",
+        "value": "联想SF920G2能够提供795MB/s读取速度和630MB/s的写速度"
+      },
+      {
+        "section": "容量",
+        "name": "盘位",
+        "value": "JBOD最大支持14个磁盘架位，系统支持FC/SATA硬盘混插"
+      },
+      {
+        "section": "容量",
+        "name": "硬盘",
+        "value": "可配置146G/300GFC硬盘及400G SATA硬盘，单柜的最大FC存储能力4TB"
+      },
+      {
+        "section": "容量",
+        "name": "级联",
+        "value": "系统支持最大外接16个阵列柜的级联，整个系统最大支持容量89TB"
+      }
+    ],
+    "summary": "联想商城商品名是 SureFibre920G2，写了双控、每控 Intel P III 850MHz 加 LSI ASIC，以及 795MB/s 读、630MB/s 写。",
+    "basis": "联想商城商品 5431 标题为联想SureFibre920G2光纤磁盘阵列柜。控制器一段点名 SureFibre920G2，写两个冗余控制器，每个控制器一个 Intel P III850MHz CPU 和一块 LSI ASIC。性能一段里“SF920从Cache中测的处理性能高达160K IOPS，传输带宽为800MB/s”写的是 SF920，没有写入；紧接着的“联想SF920G2能够提供795MB/s读取速度和630MB/s的写速度”按 SF920G2 写入。大容量一段写 14 个磁盘架位、FC/SATA 混插、146G/300G FC、400G SATA、单柜 FC 4TB、外接最多 16 个阵列柜、系统最大 89TB。商品名 SureFibre920G2 与库内 SureFibre 920G2 只差空格，代数都是 G2。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://item.lenovo.com.cn/product/5431.html"
+    ],
+    "alias": "SureFibre 920G2",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02431",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "联想/Lenovo",
+    "series": "ThinkServer Storage",
+    "model": "SureFibre 940",
+    "disposition": "写法偏差改名",
+    "official_model": "SureFibre940",
+    "source_kind": "官网",
+    "source_name": "联想商城",
+    "page_url": "https://item.lenovo.com.cn/product/5510.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "RAID技术特性",
+        "name": "RAID控制器",
+        "value": "Active-Active 双控制器"
+      },
+      {
+        "section": "RAID技术特性",
+        "name": "处理器",
+        "value": "Intel Xeon 2.4GHz, ASIC"
+      },
+      {
+        "section": "RAID技术特性",
+        "name": "控制器缓存/控制器",
+        "value": "1/2/3/4GB，支持电池后备(BBU, Battery Backup Unit)"
+      },
+      {
+        "section": "RAID技术特性",
+        "name": "支持RAID级别",
+        "value": "0、1、3、5和10"
+      },
+      {
+        "section": "RAID技术特性",
+        "name": "LUN数量",
+        "value": "2048"
+      },
+      {
+        "section": "主机接口",
+        "name": "主机接口数量",
+        "value": "8个4Gb/s FC 接口(理论带宽3200MB/s)"
+      },
+      {
+        "section": "磁盘接口",
+        "name": "磁盘通道接口",
+        "value": "8个4Gb/s FC 接口(理论带宽3200MB/s)"
+      },
+      {
+        "section": "常规特性",
+        "name": "外形尺寸",
+        "value": "4U高19英寸机架设备(175mm H×482mm W×632mm D)"
+      },
+      {
+        "section": "常规特性",
+        "name": "重量",
+        "value": "36.5 kg"
+      },
+      {
+        "section": "常规特性",
+        "name": "支持最大硬盘数量",
+        "value": "224"
+      },
+      {
+        "section": "操作供电规范",
+        "name": "温度",
+        "value": "10ºC - 40ºC"
+      },
+      {
+        "section": "操作供电规范",
+        "name": "功率",
+        "value": "控制器模块350瓦特; 驱动器模块428瓦特"
+      }
+    ],
+    "summary": "联想商城商品名是 SureFibre940，规格写了双活控制器、每控 1/2/3/4GB 缓存、8 个 4Gb/s 主机口和最多 224 块硬盘。",
+    "basis": "联想商城商品 5510 标题为联想SureFibre940。技术规格按 SureFibre940 列出 Active-Active 双控制器、Intel Xeon 2.4GHz 与 ASIC、每控制器缓存 1/2/3/4GB 并支持电池后备、RAID 0、1、3、5 和 10、LUN 数量 2048、8 个 4Gb/s FC 主机接口和 8 个 4Gb/s FC 磁盘接口、4U（175mm H×482mm W×632mm D）、重量 36.5 kg、最大硬盘数量 224、温度 10ºC - 40ºC、控制器模块 350 瓦特、驱动器模块 428 瓦特。同页 SureFibre 4Gb/s SBOD 写的是扩展柜 3U、单柜 16 盘，没有写入主机柜这一条。商品名 SureFibre940 与库内 SureFibre 940 只差空格。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://item.lenovo.com.cn/product/5510.html"
+    ],
+    "alias": "SureFibre 940",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02432",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "联想/Lenovo",
+    "series": "ThinkServer Storage",
+    "model": "SureNAS 100",
+    "disposition": "完全匹配",
+    "official_model": "SureNAS 100",
+    "source_kind": "官网",
+    "source_name": "联想知识库",
+    "page_url": "https://iknow.lenovo.com.cn/detail/011509",
+    "pdf_url": "https://webdoc.lenovo.com.cn/lenovowsi/cskb/data/2004-08-26/11509/cCe97l21SMX6erJs.pdf",
+    "fields": [
+      {
+        "section": "产品技术特性",
+        "name": "CPU",
+        "value": "支持 Intel Pentium4 最大 2.8GHz CPU"
+      },
+      {
+        "section": "产品技术特性",
+        "name": "CACHE",
+        "value": "512KB 二级缓存，CPU 片内集成"
+      },
+      {
+        "section": "产品技术特性",
+        "name": "内存",
+        "value": "支持最大 2GB ECC DDR266"
+      },
+      {
+        "section": "产品技术特性",
+        "name": "主板 IDE 控制器",
+        "value": "IDE ATA 100"
+      },
+      {
+        "section": "产品技术特性",
+        "name": "扩展容量",
+        "value": "最大 4x120G"
+      },
+      {
+        "section": "产品技术特性",
+        "name": "网络",
+        "value": "Intel 10/100/1000Mb NIC"
+      },
+      {
+        "section": "扩展性能",
+        "name": "扩展槽",
+        "value": "5 个 PCI 槽"
+      },
+      {
+        "section": "扩展性能",
+        "name": "内部设备接口",
+        "value": "2 个 IDE 接口"
+      },
+      {
+        "section": "其它特性",
+        "name": "系统尺寸",
+        "value": "470mm x 210mm x 505mm"
+      },
+      {
+        "section": "其它特性",
+        "name": "电源电压",
+        "value": "220V 50Hz"
+      },
+      {
+        "section": "其它特性",
+        "name": "电源功率",
+        "value": "300W（ATX12V 标准的电源）"
+      },
+      {
+        "section": "其它特性",
+        "name": "工作环境温度",
+        "value": "5°C~35°C"
+      }
+    ],
+    "summary": "官方手册的技术特性表按 SureNAS100 列出，最大 Pentium 4 2.8GHz、2GB 内存、4×120G，尺寸 470×210×505mm。",
+    "basis": "《联想SureNAS100存储服务器用户手册V1.0》第 1.3 节“联想 SureNAS100 存储服务器技术特性”列出 CPU、512KB 二级缓存、最大 2GB ECC DDR266、IDE ATA 100、最大 4x120G、Intel 10/100/1000Mb NIC、5 个 PCI 槽、2 个 IDE 接口、220V 50Hz、300W、5°C~35°C、系统尺寸 470mm x 210mm x 505mm。概述另写最大 4 块 120G IDE 硬盘、480G，与 4x120G 一致，没有另作一条。联想商城商品 4910 标题为联想SureNAS 100，与库内型号一致，规格表在页面里被截断。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://iknow.lenovo.com.cn/detail/011509",
+      "https://webdoc.lenovo.com.cn/lenovowsi/cskb/data/2004-08-26/11509/cCe97l21SMX6erJs.pdf",
+      "https://item.lenovo.com.cn/product/4910.html"
+    ],
+    "alias": "SureNAS100",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02435",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "联想/Lenovo",
+    "series": "ThinkServer Storage",
+    "model": "SureSAS 112",
+    "disposition": "写法偏差改名",
+    "official_model": "SureSAS112",
+    "source_kind": "官网",
+    "source_name": "联想商城",
+    "page_url": "https://item.lenovo.com.cn/product/5824.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "规格特性",
+        "name": "处理器",
+        "value": "每控制器1颗1.2GHz RISC存储专用处理器，整合XOR引擎"
+      },
+      {
+        "section": "规格特性",
+        "name": "支持RAID级别",
+        "value": "0、1、3、5、6、10、50、60"
+      },
+      {
+        "section": "规格特性",
+        "name": "LUN数量",
+        "value": "256"
+      },
+      {
+        "section": "规格特性",
+        "name": "最大硬盘数量",
+        "value": "96"
+      },
+      {
+        "section": "规格特性",
+        "name": "支持硬盘容量",
+        "value": "600GB (6Gb/s SAS,15krpm)，450GB (6Gb/s SAS,15krpm)，300GB (6Gb/s SAS,15krpm)；2TB (SATA, 7200rpm)，1TB (SATA, 7200rpm)"
+      },
+      {
+        "section": "常规特性",
+        "name": "外形尺寸",
+        "value": "2U高19英寸机架设备 (8.9cm H×44.7cm W×60.2cm D)"
+      },
+      {
+        "section": "常规特性",
+        "name": "重量",
+        "value": "30.8Kg"
+      },
+      {
+        "section": "常规特性",
+        "name": "风扇和电源",
+        "value": "双冗余、热插拔"
+      },
+      {
+        "section": "操作供电规范",
+        "name": "温度",
+        "value": "5ºC - 40ºC"
+      },
+      {
+        "section": "操作供电规范",
+        "name": "湿度",
+        "value": "10% - 90% (非凝结环境)"
+      },
+      {
+        "section": "操作供电规范",
+        "name": "电源",
+        "value": "100-240VAC 50/60Hz"
+      },
+      {
+        "section": "操作供电规范",
+        "name": "功率",
+        "value": "436W(最大持续功率)"
+      }
+    ],
+    "summary": "联想商城商品名是 SureSAS112，各配置列共用 1.2GHz 处理器、96 盘、2U 和 30.8Kg。",
+    "basis": "联想商城商品 5824 标题为联想SureSAS112。技术规格表分成 SureSAS112i 单控 iSCSI、双控 iSCSI、SureSAS112F 单控 FC、双控 FC，以及另一列双控 iSCSI。处理器、RAID 级别、LUN 数量 256、最大硬盘数量 96、硬盘容量、2U 尺寸、30.8Kg、电源和 436W 在各列相同，已写入。控制器缓存 1GB/2GB/2GB/4GB/4GB 和主机口（iSCSI 与 8Gb/s FC）按列不同，没有收成 SureSAS112 的单一数值。SureSAS112F 的 FC 口留在 STO-02436。商品名 SureSAS112 与库内 SureSAS 112 只差空格。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://item.lenovo.com.cn/product/5824.html"
+    ],
+    "alias": "SureSAS 112",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02436",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "联想/Lenovo",
+    "series": "ThinkServer Storage",
+    "model": "SureSAS 112F",
+    "disposition": "写法偏差改名",
+    "official_model": "SureSAS112F",
+    "source_kind": "官网",
+    "source_name": "联想商城",
+    "page_url": "https://item.lenovo.com.cn/product/5824.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "规格特性",
+        "name": "RAID控制器",
+        "value": "单控FC为单控制器；双控FC为冗余双活双控"
+      },
+      {
+        "section": "规格特性",
+        "name": "控制器缓存",
+        "value": "单控FC 2GB；双控FC 4GB"
+      },
+      {
+        "section": "规格特性",
+        "name": "处理器",
+        "value": "每控制器1颗1.2GHz RISC存储专用处理器，整合XOR引擎"
+      },
+      {
+        "section": "扩展特性",
+        "name": "主机连接",
+        "value": "单控FC为2个8Gb/s FC 接口，1600MB/s理论带宽；双控FC为4个8Gb/s FC 接口，3200MB/s理论带宽"
+      },
+      {
+        "section": "扩展特性",
+        "name": "主机协议",
+        "value": "光纤通道交换(FC-SW)、光纤仲裁环路(FC-AL)"
+      },
+      {
+        "section": "扩展特性",
+        "name": "磁盘扩展",
+        "value": "单控FC为1个6Gb External Mini SAS；双控FC为2个6Gb External Mini SAS"
+      },
+      {
+        "section": "规格特性",
+        "name": "支持RAID级别",
+        "value": "0、1、3、5、6、10、50、60"
+      },
+      {
+        "section": "规格特性",
+        "name": "LUN数量",
+        "value": "256"
+      },
+      {
+        "section": "规格特性",
+        "name": "最大硬盘数量",
+        "value": "96"
+      },
+      {
+        "section": "常规特性",
+        "name": "外形尺寸",
+        "value": "2U高19英寸机架设备 (8.9cm H×44.7cm W×60.2cm D)"
+      },
+      {
+        "section": "常规特性",
+        "name": "重量",
+        "value": "30.8Kg"
+      },
+      {
+        "section": "操作供电规范",
+        "name": "功率",
+        "value": "436W(最大持续功率)"
+      }
+    ],
+    "summary": "SureSAS112F 是同一张商城规格表里的 FC 列，单控 2 个 8Gb/s FC、缓存 2GB，双控 4 个 8Gb/s FC、缓存 4GB。",
+    "basis": "联想商城商品 5824 的技术规格表有 SureSAS112F 单控FC、双控FC 两列。单控FC 对应单控制器、缓存 2GB、2 个 8Gb/s FC、1600MB/s、1 个 6Gb External Mini SAS。双控FC 对应冗余双活双控、缓存 4GB、4 个 8Gb/s FC、3200MB/s、2 个 6Gb External Mini SAS。主机协议一行在 FC 列写光纤通道交换(FC-SW)、光纤仲裁环路(FC-AL)。iSCSI 列的 1Gb/s 口和 1GB 缓存没有写入。处理器、RAID、LUN 256、96 盘、2U、30.8Kg、436W 为各列相同的行。表头型号 SureSAS112F 与库内 SureSAS 112F 只差空格。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://item.lenovo.com.cn/product/5824.html"
+    ],
+    "alias": "SureSAS 112F",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02437",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "联想/Lenovo",
+    "series": "ThinkServer Storage",
+    "model": "SureSAS 2050",
+    "disposition": "写法偏差改名",
+    "official_model": "SureSAS2050",
+    "source_kind": "官网",
+    "source_name": "联想商城",
+    "page_url": "https://item.lenovo.com.cn/product/5901.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "RAID技术特性",
+        "name": "RAID控制器",
+        "value": "Symmetric Active-Active 对称式双活控制器，支持动态负载均衡和冗余故障切换功能"
+      },
+      {
+        "section": "RAID技术特性",
+        "name": "处理器",
+        "value": "2个1.67GHz Processor；独立的硬件RAID Processor负担RAID运算"
+      },
+      {
+        "section": "RAID技术特性",
+        "name": "数据缓存",
+        "value": "4GB或8GB 支持电池后备(BBU， Battery Backup Unit)"
+      },
+      {
+        "section": "RAID技术特性",
+        "name": "控制缓存",
+        "value": "2GB"
+      },
+      {
+        "section": "RAID技术特性",
+        "name": "支持RAID级别",
+        "value": "0、1、0+1、5、6"
+      },
+      {
+        "section": "RAID技术特性",
+        "name": "最大LUN数量",
+        "value": "2048"
+      },
+      {
+        "section": "RAID技术特性",
+        "name": "单个LUN最大容量",
+        "value": "60TB"
+      },
+      {
+        "section": "主机接口",
+        "name": "主机接口特性",
+        "value": "支持光纤通道交换(FC-SW) and iSCSI"
+      },
+      {
+        "section": "磁盘接口",
+        "name": "磁盘接口特性",
+        "value": "SAS 全交换结构"
+      },
+      {
+        "section": "常规特性",
+        "name": "外形尺寸",
+        "value": "4U高19英寸机架设备(174mm H×483mm W×649mm D)"
+      },
+      {
+        "section": "常规特性",
+        "name": "重量",
+        "value": "51 kg"
+      },
+      {
+        "section": "磁盘扩展单元",
+        "name": "支持硬盘数量",
+        "value": "单柜支持15个SAS或SATA硬盘（可混插）"
+      }
+    ],
+    "summary": "联想商城商品名是 SureSAS2050，规格写了对称双活控制器、1.67GHz 处理器、4GB 或 8GB 数据缓存和 4U。",
+    "basis": "联想商城商品 5901 标题为联想SureSAS2050。技术规格写 Symmetric Active-Active 对称式双活控制器、2 个 1.67GHz Processor、独立硬件 RAID Processor、数据缓存 4GB 或 8GB 并支持电池后备、控制缓存 2GB、RAID 0、1、0+1、5、6、最大 LUN 2048、单个 LUN 最大 60TB、主机接口支持 FC-SW 和 iSCSI、磁盘接口 SAS 全交换、4U（174mm H×483mm W×649mm D）、重量 51 kg。磁盘扩展单元写单柜支持 15 个 SAS 或 SATA 硬盘，可混插。知识库 043096 写基本单元含 4 到 15 块 SAS 和/或 SATA 硬盘、扩展单元 0 到 3 个，与单柜 15 盘一致，没有另抄一套。商品名 SureSAS2050 与库内 SureSAS 2050 只差空格。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://item.lenovo.com.cn/product/5901.html",
+      "https://iknow.lenovo.com.cn/detail/043096"
+    ],
+    "alias": "SureSAS 2050",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02439",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "联想/Lenovo",
+    "series": "ThinkServer Storage",
+    "model": "SureSAS 212G2",
+    "disposition": "写法偏差改名",
+    "official_model": "SureSAS212 G2",
+    "source_kind": "官网",
+    "source_name": "联想商城",
+    "page_url": "https://item.lenovo.com.cn/product/5700.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "主机连接",
+        "name": "主机端口",
+        "value": "SureSAS212G2采用4×的宽端口作为主机连接，使得主机端口的理论传输速率为12Gbps，对于4×的宽端口的实测，其数据传输带宽超过750MB/s（持续的磁盘介质传输带宽）"
+      },
+      {
+        "section": "扩展",
+        "name": "磁盘数量",
+        "value": "SureSAS212G2可以轻松实现对48颗磁盘驱动器的支持"
+      },
+      {
+        "section": "主机连接",
+        "name": "主机数量",
+        "value": "SureSAS212G2可以支持多达6台主机的连接（双控配置下）"
+      },
+      {
+        "section": "配置",
+        "name": "控制器",
+        "value": "单控制器，或双控制器"
+      },
+      {
+        "section": "配置",
+        "name": "磁盘",
+        "value": "可选 SAS或SATA II磁盘驱动器"
+      },
+      {
+        "section": "配置",
+        "name": "扩展上限",
+        "value": "最多扩展至 48颗磁盘驱动器"
+      },
+      {
+        "section": "接口",
+        "name": "SAS速率",
+        "value": "第一代的 SAS标准的传输速率为3Gbps，使得单路数据传输的理论带宽达到600MB/s"
+      },
+      {
+        "section": "快照",
+        "name": "数据快照",
+        "value": "为每个逻辑卷创建 4个快照，为整个存储系统创建多达32个数据快照"
+      }
+    ],
+    "summary": "联想商城商品名是 SureSAS212 G2，写了 4× SAS 主机宽端口、最多 48 块磁盘和双控下最多 6 台主机。",
+    "basis": "联想商城商品 5700 标题为联想SureSAS212 G2。正文点名 SureSAS212G2：4×宽端口主机连接、理论 12Gbps、实测持续磁盘介质带宽超过 750MB/s，可支持 48 颗磁盘驱动器，双控配置下最多 6 台主机，可选单控或双控、SAS 或 SATA II，每个逻辑卷 4 个快照、系统最多 32 个快照。同页写第一代 SAS 标准传输速率 3Gbps、单路理论带宽 600MB/s。知识库《联想SureSAS212磁盘阵列用户手册》对应的是 SureSAS212，不是 G2，没有把该手册的参数写入。商品名 SureSAS212 G2 与库内 SureSAS 212G2 的差别是空格位置，代数都是 G2。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://item.lenovo.com.cn/product/5700.html",
+      "https://iknow.lenovo.com.cn/detail/030694"
+    ],
+    "alias": "SureSAS 212G2",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02440",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "联想/Lenovo",
+    "series": "ThinkServer Storage",
+    "model": "SureSCSI 212",
+    "disposition": "写法偏差改名",
+    "official_model": "SureSCSI212",
+    "source_kind": "官网",
+    "source_name": "联想商城",
+    "page_url": "https://item.lenovo.com.cn/product/5447.html",
+    "pdf_url": "https://webdoc.lenovo.com.cn/lenovowsi/cskb/data/2006-04-13/18646/SureSCSI212%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8CV1.0.pdf",
+    "fields": [
+      {
+        "section": "产品说明",
+        "name": "通道带宽",
+        "value": "双通道提供640MB/S的数据存储速度"
+      },
+      {
+        "section": "产品说明",
+        "name": "风扇",
+        "value": "N+1冗余、热插拔冷却风扇确保数据安全，风扇模块可以根据环境状况自动调整"
+      },
+      {
+        "section": "产品说明",
+        "name": "电源",
+        "value": "冗余、热插拔负载均衡电源系统减少峰值、浪涌电流"
+      },
+      {
+        "section": "产品说明",
+        "name": "逻辑盘",
+        "value": "最大支持96个Logical Drives Partition，每个Logical Drives支持超过2TB容量"
+      },
+      {
+        "section": "产品说明",
+        "name": "LUN",
+        "value": "最多支持32LUN/SCSI ID"
+      },
+      {
+        "section": "产品说明",
+        "name": "扩容",
+        "value": "动态RAID扩容无需任何存储停机时间"
+      },
+      {
+        "section": "配置方式",
+        "name": "管理接口",
+        "value": "SureSCSI 212 磁盘阵列支持RS232，LCD控制面板，以太网连接三种配置方式"
+      }
+    ],
+    "summary": "联想商城商品名是 SureSCSI212，写了双通道 640MB/S、最多 96 个逻辑盘分区和 32 个 LUN/SCSI ID。",
+    "basis": "联想商城商品 5447 标题为联想SureSCSI212磁盘阵列。产品说明写双通道 640MB/S、N+1 冗余热插拔风扇、冗余热插拔负载均衡电源、最大 96 个 Logical Drives Partition、每个超过 2TB、最多 32 LUN/SCSI ID、动态 RAID 扩容无需停机。技术规格单元格是空的。知识库 028871 写 SureSCSI 212 支持 RS232、LCD 控制面板、以太网连接三种配置方式。用户手册 PDF 已下载，pdftotext 抽不出中文正文，没有从 PDF 补盘位或缓存。中关村在线商家参数页上的 12 盘、256MB 缓存和 Ultra320 没有写入。商品名 SureSCSI212 与库内 SureSCSI 212 只差空格。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://item.lenovo.com.cn/product/5447.html",
+      "https://iknow.lenovo.com.cn/detail/018646",
+      "https://webdoc.lenovo.com.cn/lenovowsi/cskb/data/2006-04-13/18646/SureSCSI212%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8CV1.0.pdf",
+      "https://iknow.lenovo.com.cn/detail/028871",
+      "https://s.zol.com.cn/shop_2170343/40057563.html"
+    ],
+    "alias": "SureSCSI 212",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02441",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "联想/Lenovo",
+    "series": "ThinkServer Storage",
+    "model": "SureSCSI 310",
+    "disposition": "完全匹配",
+    "official_model": "SureSCSI 310",
+    "source_kind": "官网",
+    "source_name": "联想知识库",
+    "page_url": "https://iknow.lenovo.com.cn/detail/011517",
+    "pdf_url": "https://webdoc.lenovo.com.cn/lenovowsi/cskb/data/2004-08-26/11517/stcG9U5332rLoYH8.pdf",
+    "fields": [
+      {
+        "section": "产品介绍",
+        "name": "型号构成",
+        "value": "SureSCSI 310R1：单控制器磁盘阵列；SureSCSI 310R2：双控制器磁盘阵列"
+      },
+      {
+        "section": "特点",
+        "name": "盘位",
+        "value": "SureSCSI 310R1/R2 是 3U 高、10 个 Ultra 160 SCA 热插拔硬盘槽位、高密度高性能存储系统"
+      },
+      {
+        "section": "特点",
+        "name": "主机接口",
+        "value": "2 个 Ultra 160 SCSI 主机接口"
+      },
+      {
+        "section": "特点",
+        "name": "扩展通道",
+        "value": "可选 4 个 Ultra 160 SCSI 扩展通道"
+      },
+      {
+        "section": "通道",
+        "name": "SCSI通道",
+        "value": "SureSCSI 310 共提供 4 条 Ultra 160 的 SCSI 通道，每条通道的带宽为 160MB/s，总带宽 640MB/s"
+      },
+      {
+        "section": "尺寸",
+        "name": "外形",
+        "value": "SureSCSI 310 为标准 3U 高、机架式设备，428 x 133 x 552mm（宽 x 高 x 长）"
+      },
+      {
+        "section": "重量",
+        "name": "满配重量",
+        "value": "SureSCSI 310 如果插满 10 块 SCSI 磁盘，总质量约为 30 千克"
+      },
+      {
+        "section": "环境",
+        "name": "温度",
+        "value": "5℃ - 40℃"
+      },
+      {
+        "section": "环境",
+        "name": "湿度",
+        "value": "20% - 80% （非凝结环境）"
+      },
+      {
+        "section": "供电",
+        "name": "电压",
+        "value": "100 – 240 V"
+      },
+      {
+        "section": "供电",
+        "name": "电流",
+        "value": "2.5 – 5.0 A"
+      },
+      {
+        "section": "供电",
+        "name": "频率",
+        "value": "47 – 63 Hz"
+      }
+    ],
+    "summary": "官方手册把 SureSCSI 310 写成 3U、10 个 Ultra160 盘位，R1 单控、R2 双控，4 条 Ultra160 通道合计 640MB/s。",
+    "basis": "《联想SureSCSI310磁盘阵列用户手册V1.0》第 1 章写 SureSCSI 310R1 为单控制器、310R2 为双控制器，R1/R2 为 3U、10 个 Ultra 160 SCA 热插拔硬盘槽位，2 个 Ultra 160 SCSI 主机接口，可选 4 个 Ultra 160 SCSI 扩展通道。第 4 章写共 4 条 Ultra 160 通道，每条 160MB/s，总带宽 640MB/s。尺寸 428 x 133 x 552mm，插满 10 块 SCSI 磁盘约 30 千克。环境 5℃ - 40℃、湿度 20% - 80%，供电 100 – 240 V、2.5 – 5.0 A、47 – 63 Hz。同手册的 SureSCSI 310J 是 3U、15 个热插拔硬盘槽位的扩展单元，15 盘没有写入主机柜。联想商城商品 4911 标题为联想SureSCSI 310，与库内型号一致。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://iknow.lenovo.com.cn/detail/011517",
+      "https://webdoc.lenovo.com.cn/lenovowsi/cskb/data/2004-08-26/11517/stcG9U5332rLoYH8.pdf",
+      "https://item.lenovo.com.cn/product/4911.html"
+    ],
+    "alias": "SureSCSI310",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02418",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "联想/Lenovo",
+    "series": "ThinkServer Storage",
+    "model": "si",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有找到型号就是 si 的联想存储产品规格。",
+    "basis": "检索联想知识库和联想商城的 Sure、ThinkServer Storage 条目，没有名为 si 或 ThinkServer Storage si 的磁盘阵列。si 单独两个字母对不上 SureSCSI、SureSAS 或其他已见型号。没有可用的官网规格表，也没有可核对到这个型号的产品库页面。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://iknow.lenovo.com.cn/knowledgeapi/api/knowledge/searchknowledgeList?keyWord=ThinkServer%20Storage",
+      "https://item.lenovo.com.cn/product/4916.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02453",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "联想/Lenovo",
+    "series": "ThinkSystem",
+    "model": "DXS3000",
+    "disposition": "完全匹配",
+    "official_model": "DXS3000",
+    "source_kind": "官网",
+    "source_name": "联想凌拓",
+    "page_url": "https://lenovonetapp.com/products/sds/block/lenovo-dxs.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品规格",
+        "name": "外形/高度（每个节点）",
+        "value": "2U 机架式"
+      },
+      {
+        "section": "产品规格",
+        "name": "处理器（每个节点）",
+        "value": "英特尔 Intel Xeon Scalable Processors 系列处理器"
+      },
+      {
+        "section": "产品规格",
+        "name": "处理器数量（每个节点）",
+        "value": "1~2"
+      },
+      {
+        "section": "产品规格",
+        "name": "内存（每个节点）",
+        "value": "128GB 或更高配置"
+      },
+      {
+        "section": "产品规格",
+        "name": "硬盘数量（每个节点）",
+        "value": "12 驱动器 3.5 寸 HDD 或 SSD 或 NVMe"
+      },
+      {
+        "section": "产品规格",
+        "name": "网络接口（每个节点）",
+        "value": "支持 10Gb、25Gb、40Gb、100Gb 以太网络"
+      },
+      {
+        "section": "技术规格",
+        "name": "系统架构",
+        "value": "采用全对称体系架构，无独立元数据节点"
+      },
+      {
+        "section": "技术规格",
+        "name": "系统特性",
+        "value": "IP SAN 分布式文件系统"
+      },
+      {
+        "section": "技术规格",
+        "name": "支持协议",
+        "value": "LibRBD；iSCSI"
+      },
+      {
+        "section": "技术规格",
+        "name": "系统扩展性",
+        "value": "存储节点，最小 3 节点起，支持最大 256 节点扩展"
+      },
+      {
+        "section": "技术规格",
+        "name": "副本及纠删码",
+        "value": "可支持 2 或 3 副本"
+      },
+      {
+        "section": "技术规格",
+        "name": "存储网络",
+        "value": "10Gb、25Gb、40Gb、100Gb 以太网络"
+      }
+    ],
+    "summary": "联想凌拓产品规格表的 DXS3000 列是每节点 2U、12 个 3.5 寸盘位、128GB 起。",
+    "basis": "联想凌拓页面《Lenovo ThinkSystem DXS 系列分布式块存储》的产品规格表分 DXS3000、DXS5000 两列。DXS3000 列写外形 2U 机架式、英特尔 Xeon Scalable Processors、处理器数量 1~2、内存 128GB 或更高配置、硬盘数量 12 驱动器 3.5 寸 HDD 或 SSD 或 NVMe、网络支持 10Gb、25Gb、40Gb、100Gb 以太网络。DXS5000 列的 24 驱动器 2.5 寸没有写入。技术规格一节没有按型号分列，写入的是全对称架构、IP SAN 分布式文件系统、LibRBD 与 iSCSI、最小 3 节点到最大 256 节点、2 或 3 副本。同一节“每节点最大支持 24 块数据盘”与 DXS3000 列的 12 驱动器不一致，没有写入。表头就是 DXS3000。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://lenovonetapp.com/products/sds/block/lenovo-dxs.html",
+      "https://lenovonetapp.com/products/list.html",
+      "https://www.shenma.com.cn/product/23.html"
+    ],
+    "alias": "ThinkSystem DXS 3000",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02470",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "联想/Lenovo",
+    "series": "ThinkSystem B",
+    "model": "B6520",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "联想现网存储交换机清单里没有 B6520。",
+    "basis": "联想凌拓产品家族页的光纤交换机列出 B6510、DB730S、DB720S、DB630S、DB620S、DB610S，没有 B6520。Lenovo Press 的 B6505、B6510 产品指南也没有 B6520。Broadcom 的 Brocade 6520 数据表是博科型号，没有写成联想 ThinkSystem B6520，其 96 口和 16Gbps 没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://lenovonetapp.com/products/list.html",
+      "https://lenovopress.lenovo.com/ds0096.pdf",
+      "https://lenovopress.lenovo.com/lp0045-brocade-6505-and-6510-fc-san-switches",
+      "https://docs.broadcom.com/doc/12379876"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02490",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "联想/Lenovo",
+    "series": "ThinkSystem DF",
+    "model": "DF MDSA",
+    "disposition": "待核",
+    "official_model": "DF MDS",
+    "source_kind": "官网",
+    "source_name": "联想商用官网",
+    "page_url": "https://biz.lenovo.com.cn/product/012060O3C.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "配置",
+        "name": "处理器",
+        "value": "英特尔Intel Xeon Scalable Processors系列处理器"
+      },
+      {
+        "section": "配置",
+        "name": "处理器数量",
+        "value": "1~2"
+      },
+      {
+        "section": "配置",
+        "name": "最大硬盘数量",
+        "value": "2块操作系统SSD；2块480G或960G SSD"
+      },
+      {
+        "section": "配置",
+        "name": "网络接口",
+        "value": "2/4 端口 1GbE LOM；2 端口以上 10GbE网卡或Infiniband"
+      },
+      {
+        "section": "配置",
+        "name": "内存",
+        "value": "32GB或更高配置"
+      },
+      {
+        "section": "配置",
+        "name": "外形设计",
+        "value": "1U 机架式"
+      }
+    ],
+    "summary": "官网 ThinkSystem DF 页有 DF MDS，没有 DF MDSA；DF MDS 是 1U，配 2 块系统 SSD 和 2 块 480G 或 960G SSD。",
+    "basis": "联想商用官网 Thinksystem DF 商品页列出 DF3600、DF2400、DF1200、DF MDS，没有 DF MDSA。DF MDS 的物料号是 502010，参数为英特尔 Xeon Scalable Processors、处理器数量 1~2、最大硬盘数量 2 块操作系统 SSD 加 2 块 480G 或 960G SSD、2/4 端口 1GbE LOM 以及 2 端口以上 10GbE 或 Infiniband、内存 32GB 或更高、1U 机架式。库内型号把系列名 DF 再写在型号前，并且比 DF MDS 多一个末尾 A。DF1200 的 6~12 块 7.2K HDD 和 DF3600 的 4U 没有写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://biz.lenovo.com.cn/product/012060O3C.html",
+      "https://lenovonetapp.com/products/list.html"
+    ],
+    "alias": "DF MDS",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02492",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "联想/Lenovo",
+    "series": "ThinkSystem DF",
+    "model": "DF1200A",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网 DF 系列有 DF1200，没有 DF1200A。",
+    "basis": "联想商用官网 Thinksystem DF 商品页的型号是 DF3600、DF2400、DF1200、DF MDS。DF1200 物料号 502011，是 2U、6~12 块 7.2K HDD。页面和联想凌拓产品家族页都没有 DF1200A。末尾 A 不是空格或连字符差异，DF1200 的盘位和高度没有写入 DF1200A。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://biz.lenovo.com.cn/product/012060O3C.html",
+      "https://lenovonetapp.com/products/list.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02498",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "联想/Lenovo",
+    "series": "ThinkSystem DM",
+    "model": "DM4000H",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "Lenovo Press 的 ThinkSystem DM 清单里没有 DM4000H。",
+    "basis": "Lenovo Press 的 DM 系列说明列出 DM3000H、DM3010H、DM5000H、DM7000H、DM7100H 以及 DM5000F、DM5100F、DM7000F、DM7100F，没有 DM4000H。当前混合闪存数据表只有 DM5200H 和 DM3010H。经销页面把 DM4000H 写成现货，但没有控制器、盘位或接口表，没有采用。DE4000H 是 DE 系列，型号数字相同但系列不同，其规格没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://lenovopress.lenovo.com/lp0941-lenovo-thinksystem-dm-series-unified-storage-arrays",
+      "https://lenovopress.lenovo.com/storage/thinksystem/dm-series?product_family=dm-series&sort=relevance&term=&withdrawn=1",
+      "https://lenovopress.lenovo.com/ds0048.pdf",
+      "https://lenovopress.lenovo.com/lp0882-lenovo-thinksystem-de4000h-hybrid-storage-array"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02903",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "腾凌/TengLing",
+    "series": "TL",
+    "model": "TL T2000-E-12S",
+    "disposition": "待核",
+    "official_model": "T2000-E-12S",
+    "source_kind": "官网",
+    "source_name": "腾凌",
+    "page_url": "http://www.bjtengling.com/html/cipanzhenlie-tongyong.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "T2000-E系列",
+        "name": "缓存",
+        "value": "每控制器配置缓存最大可支持＞4TB，不含有任何第三方性能加速模块/卡/盘"
+      },
+      {
+        "section": "T2000-E系列",
+        "name": "盘位",
+        "value": "可插入12/24块3.5寸SAS/NL-SAS/SSD硬盘"
+      },
+      {
+        "section": "T2000-E系列",
+        "name": "访问协议",
+        "value": "可提供S3数据访问协议，并兼容S3标准API"
+      },
+      {
+        "section": "T2000-E系列",
+        "name": "RAID",
+        "value": "采用硬件实现RAID算法，支持RAID0、1、5、6、10、50、60，线性 RAID"
+      },
+      {
+        "section": "T2000-E系列",
+        "name": "双控",
+        "value": "双控支持Active-Active和Active-Passive两种工作模式"
+      },
+      {
+        "section": "T2000-E系列",
+        "name": "集群",
+        "value": "集群控制器数量≥24"
+      },
+      {
+        "section": "T2000-E系列",
+        "name": "前端接口",
+        "value": "支持1Gbps iSCSI、10Gbps iSCSI、16Gbps FC连接方式"
+      },
+      {
+        "section": "T2000-E系列",
+        "name": "扩展接口",
+        "value": "具备4个MiniSAS HD接口"
+      },
+      {
+        "section": "T2000-E系列",
+        "name": "控制器功耗",
+        "value": "控制器功耗不到60W"
+      }
+    ],
+    "summary": "腾凌官网点名 T2000-E-12S，但盘位、接口和缓存写在 T2000-E 系列段，库内型号前面多了系列名 TL。",
+    "basis": "腾凌通用磁盘阵列页把参数写在 T2000-E系列下：每控制器缓存最大可支持＞4TB，可插入 12/24 块 3.5 寸 SAS/NL-SAS/SSD，S3，硬件 RAID0、1、5、6、10、50、60 和线性 RAID，双控 Active-Active 与 Active-Passive，集群控制器数量≥24，前端 1Gbps iSCSI、10Gbps iSCSI、16Gbps FC，4 个 MiniSAS HD，控制器功耗不到 60W。同一页只有一句点名型号：腾凌T2000-E-12S较同等产品性能提升30%~50%，这句没有硬件数字，没有单独写入。页面没有把 12 盘和 24 盘分成两列，所以 12/24 仍按系列原文保留。库内型号 TL T2000-E-12S 在 T2000-E-12S 前重复了系列名 TL。苏宁参数页写盘位 4、容量 32GB，与官网系列段不一致，没有写入。同页 T5000 的 24 块硬盘没有写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "http://www.bjtengling.com/html/cipanzhenlie-tongyong.html",
+      "https://www.suning.com/itemcanshu/0071302535/12195649150.html",
+      "http://www.bjtengling.com/plugin/T2000-K-24S4C%E7%A3%81%E7%9B%98%E9%98%B5%E5%88%97%E4%BA%A7%E5%93%81%E5%BD%A9%E9%A1%B5.pdf"
+    ],
+    "alias": "T2000-E-12S",
+    "delete_proof": ""
+  }
+]
