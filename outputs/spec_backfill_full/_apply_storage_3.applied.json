@@ -1,0 +1,1686 @@
+[
+  {
+    "standard_id": "STO-00160",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "NetApp/NetApp",
+    "series": "FAS",
+    "model": "V-3050C",
+    "disposition": "写法偏差改名",
+    "official_model": "V3050/c",
+    "source_kind": "官网",
+    "source_name": "NetApp",
+    "page_url": "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+    "pdf_url": "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+    "fields": [
+      {
+        "section": "规格",
+        "name": "ONTAP 7.2.4 / 7.2.5.1 / 7.2.6.1 / 7.2.7 Max Raw Connected Capacity Single / Cluster in TB",
+        "value": "168 / 168 TB"
+      },
+      {
+        "section": "规格",
+        "name": "ONTAP 7.2.4 / 7.2.5.1 / 7.2.6.1 / 7.2.7 Recommended Minimum Capacity",
+        "value": "507 GB"
+      },
+      {
+        "section": "规格",
+        "name": "ONTAP 7.2.4 / 7.2.5.1 / 7.2.6.1 / 7.2.7 Absolute Minimum Capacity",
+        "value": "304 GB"
+      },
+      {
+        "section": "规格",
+        "name": "Max # Unique back end storage array LUNS per Single/Cluster system",
+        "value": "V3050/c (336/336)"
+      },
+      {
+        "section": "规格",
+        "name": "Maximum number of LUNs visible in a V-Series Neighborhood",
+        "value": "V3050 672"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum root volume size Prior to 8.0x",
+        "value": "V3050, V3050c: 16 GB"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum size of the array LUN needed for the root volume Prior to 8.0x",
+        "value": "V3050, V3050c: 25 GB"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum size of a Spare Core Array LUN",
+        "value": "V3050/c 4 GB"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum Aggregate Size for each V-Series Controller",
+        "value": "V3050/c 5 GB"
+      },
+      {
+        "section": "规格",
+        "name": "Earlier Max Raw Connected Capacity Single / Cluster in TB",
+        "value": "7.2 / 7.2.1 / 7.2.2: 96 / 96 TB; 7.0.5 / 7.1.1: 96 / 96 TB; 7.0.1.1 / 7.0.2 / 7.0.3: 80 / 80 TB"
+      },
+      {
+        "section": "规格",
+        "name": "Native Disk Support Controllers",
+        "value": "V3050/C listed for 7.3 and later, including 8.x if controller is supported in that release"
+      }
+    ],
+    "summary": "支持矩阵容量表有独立行 V3050/c。ONTAP 7.2.4 至 7.2.7 的最大原始连接容量是 168 / 168 TB，后端 LUN 上限 V3050/c (336/336)。8.0 and later 的容量表没有这一行。",
+    "basis": "库内 V-3050C 与容量行 V3050/c、根卷行 V3050, V3050c 只差连字符和大小写。7.3 容量页因括号换行和相邻行挤在一起，没有采用那一页的数字。未抄 V3040/A 或 V3020/c。 容量按 V-Series 视角，原文注：1 TB = 1000 x 1000 x 1024 x 1024 Bytes。注 4：Maximum raw connected capacity should only be used with archive work-loads. For heavy production loads, reduce maximum by 50%。只抄该型号自己的行。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+      "https://library.netapp.com/ecmdocs/ECMP1155730/html/GUID-C02F59CE-CA26-4313-8874-FE27C1E3C59E.html",
+      "https://docs.netapp.com/us-en/ontap-systems/fas/",
+      "https://hwu.netapp.com/"
+    ],
+    "alias": "V-3050C; V3050/c",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "V3050/c",
+    "alias_written": "V-3050C; V3050/c",
+    "pdf_filename": "存储-NetApp/V-Series_SupportMatrix_1_.pdf",
+    "field_count": 11,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 5291,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-00161",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "NetApp/NetApp",
+    "series": "FAS",
+    "model": "V-3070C",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "NetApp",
+    "page_url": "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+    "pdf_url": "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+    "fields": [],
+    "summary": "支持矩阵写 V3070/A 和 V3070a，没有 V3070C。C 与 /A 不是同一种后缀，不把 V3070/A 的容量行抄到这个型号上。",
+    "basis": "V-Series System Capacities 的 8.0 and later 行是 V3070/A：1008 / 1008 TB。根卷行写 V3070, V3070a。LUN 行写 V3070/A (504/504)。全文有 V3050/c、V3020/C，没有 V3070/c 或 V3070C。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+      "https://library.netapp.com/ecmdocs/ECMP1155730/html/GUID-C02F59CE-CA26-4313-8874-FE27C1E3C59E.html",
+      "https://docs.netapp.com/us-en/ontap-systems/fas/",
+      "https://hwu.netapp.com/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00162",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "NetApp/NetApp",
+    "series": "FAS",
+    "model": "V-3140",
+    "disposition": "待核",
+    "official_model": "V3140/A",
+    "source_kind": "官网",
+    "source_name": "NetApp",
+    "page_url": "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+    "pdf_url": "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+    "fields": [
+      {
+        "section": "规格",
+        "name": "ONTAP 8.0 and later Max Raw Connected Capacity Single / Cluster in TB",
+        "value": "840 / 840 TB"
+      },
+      {
+        "section": "规格",
+        "name": "ONTAP 8.0 and later Recommended Minimum Capacity",
+        "value": "507 GB"
+      },
+      {
+        "section": "规格",
+        "name": "ONTAP 8.0 and later Absolute Minimum Capacity",
+        "value": "304 GB"
+      },
+      {
+        "section": "规格",
+        "name": "Max # Unique back end storage array LUNS per Single/Cluster system",
+        "value": "V3140/A (420/420)"
+      },
+      {
+        "section": "规格",
+        "name": "Maximum number of LUNs visible in a V-Series Neighborhood",
+        "value": "V3140 1008"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum root volume size",
+        "value": "V3140, V3140a: Prior to 8.0x 16 GB; Starting in 8.0.x 160 GB"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum size of the array LUN needed for the root volume",
+        "value": "V3140, V3140a: Prior to 8.0x 25 GB; Starting in 8.0.x 256"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum size of a Spare Core Array LUN",
+        "value": "V3140/a 6 GB"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum Aggregate Size for each V-Series Controller",
+        "value": "V3140/a 5 GB"
+      }
+    ],
+    "summary": "ONTAP 8.0 and later 容量行 V3140/A：最大原始连接容量 840 / 840 TB，推荐最小容量 507 GB。后端 LUN 上限 V3140/A (420/420)。",
+    "basis": "库内 V-3140 与容量行、LUN 行的 V3140/A 相差连字符和配置后缀 /A。根卷行同时写了 V3140, V3140a。未抄 V3160/A 的 1344 TB 或 V3170/A 的 1680 TB。 容量按 V-Series 视角，原文注：1 TB = 1000 x 1000 x 1024 x 1024 Bytes。注 4：Maximum raw connected capacity should only be used with archive work-loads. For heavy production loads, reduce maximum by 50%。只抄该型号自己的行。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+      "https://library.netapp.com/ecmdocs/ECMP1155730/html/GUID-C02F59CE-CA26-4313-8874-FE27C1E3C59E.html",
+      "https://docs.netapp.com/us-en/ontap-systems/fas/",
+      "https://hwu.netapp.com/"
+    ],
+    "alias": "V-3140; V3140/A",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 9,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00163",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "NetApp/NetApp",
+    "series": "FAS",
+    "model": "V-3160",
+    "disposition": "待核",
+    "official_model": "V3160/A",
+    "source_kind": "官网",
+    "source_name": "NetApp",
+    "page_url": "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+    "pdf_url": "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+    "fields": [
+      {
+        "section": "规格",
+        "name": "ONTAP 8.0 and later Max Raw Connected Capacity Single / Cluster in TB",
+        "value": "1344 /1344 TB"
+      },
+      {
+        "section": "规格",
+        "name": "ONTAP 8.0 and later Recommended Minimum Capacity",
+        "value": "1125 GB"
+      },
+      {
+        "section": "规格",
+        "name": "ONTAP 8.0 and later Absolute Minimum Capacity",
+        "value": "675 GB"
+      },
+      {
+        "section": "规格",
+        "name": "Max # Unique back end storage array LUNS per Single/Cluster system",
+        "value": "V3160/A (672/672)"
+      },
+      {
+        "section": "规格",
+        "name": "Maximum number of LUNs visible in a V-Series Neighborhood",
+        "value": "V3160 1008"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum root volume size",
+        "value": "V3160, V3160a: Prior to 8.0x 23 GB; Starting in 8.0.x 230 GB"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum size of the array LUN needed for the root volume",
+        "value": "V3160, V3160a: Prior to 8.0x 37 GB; Starting in 8.0.x 368"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum size of a Spare Core Array LUN",
+        "value": "V3160/a 12 GB"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum Aggregate Size for each V-Series Controller",
+        "value": "V3160/a 20 GB"
+      }
+    ],
+    "summary": "ONTAP 8.0 and later 容量行 V3160/A：最大原始连接容量 1344 /1344 TB。后端 LUN 上限 V3160/A (672/672)。",
+    "basis": "库内 V-3160 对应容量行 V3160/A，根卷行写 V3160, V3160a。未抄 V3140/A 或 V3170/A。 容量按 V-Series 视角，原文注：1 TB = 1000 x 1000 x 1024 x 1024 Bytes。注 4：Maximum raw connected capacity should only be used with archive work-loads. For heavy production loads, reduce maximum by 50%。只抄该型号自己的行。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+      "https://library.netapp.com/ecmdocs/ECMP1155730/html/GUID-C02F59CE-CA26-4313-8874-FE27C1E3C59E.html",
+      "https://docs.netapp.com/us-en/ontap-systems/fas/",
+      "https://hwu.netapp.com/"
+    ],
+    "alias": "V-3160; V3160/A",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 9,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00164",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "NetApp/NetApp",
+    "series": "FAS",
+    "model": "V-3170",
+    "disposition": "待核",
+    "official_model": "V3170/A",
+    "source_kind": "官网",
+    "source_name": "NetApp",
+    "page_url": "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+    "pdf_url": "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+    "fields": [
+      {
+        "section": "规格",
+        "name": "ONTAP 8.0 and later Max Raw Connected Capacity Single / Cluster in TB",
+        "value": "1680 /1680 TB"
+      },
+      {
+        "section": "规格",
+        "name": "ONTAP 8.0 and later Recommended Minimum Capacity",
+        "value": "1857 GB"
+      },
+      {
+        "section": "规格",
+        "name": "ONTAP 8.0 and later Absolute Minimum Capacity",
+        "value": "1114 GB"
+      },
+      {
+        "section": "规格",
+        "name": "Max # Unique back end storage array LUNS per Single/Cluster system",
+        "value": "V3170/A (840/840)"
+      },
+      {
+        "section": "规格",
+        "name": "Maximum number of LUNs visible in a V-Series Neighborhood",
+        "value": "V3170 1008"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum root volume size",
+        "value": "V3170, V3170a: Prior to 8.0x 37 GB; Starting in 8.0.x 250 GB"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum size of the array LUN needed for the root volume",
+        "value": "V3170, V3170a: Prior to 8.0x 60GB; Starting in 8.0.x 400"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum size of a Spare Core Array LUN",
+        "value": "V3170/a 21 GB"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum Aggregate Size for each V-Series Controller",
+        "value": "V3170/a 20 GB"
+      }
+    ],
+    "summary": "ONTAP 8.0 and later 容量行 V3170/A：最大原始连接容量 1680 /1680 TB。后端 LUN 上限 V3170/A (840/840)。",
+    "basis": "库内 V-3170 对应容量行 V3170/A。未抄 V3160/A 或 V6080/A。 容量按 V-Series 视角，原文注：1 TB = 1000 x 1000 x 1024 x 1024 Bytes。注 4：Maximum raw connected capacity should only be used with archive work-loads. For heavy production loads, reduce maximum by 50%。只抄该型号自己的行。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+      "https://library.netapp.com/ecmdocs/ECMP1155730/html/GUID-C02F59CE-CA26-4313-8874-FE27C1E3C59E.html",
+      "https://docs.netapp.com/us-en/ontap-systems/fas/",
+      "https://hwu.netapp.com/"
+    ],
+    "alias": "V-3170; V3170/A",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 9,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00165",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "NetApp/NetApp",
+    "series": "FAS",
+    "model": "V-3210",
+    "disposition": "待核",
+    "official_model": "V3210/A",
+    "source_kind": "官网",
+    "source_name": "NetApp",
+    "page_url": "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+    "pdf_url": "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+    "fields": [
+      {
+        "section": "规格",
+        "name": "ONTAP 8.0.1 and later Max Raw Connected Capacity Single / Cluster in TB",
+        "value": "960/960"
+      },
+      {
+        "section": "规格",
+        "name": "ONTAP 8.0.1 and later Recommended Minimum Capacity",
+        "value": "506 GB"
+      },
+      {
+        "section": "规格",
+        "name": "ONTAP 8.0.1 and later Absolute Minimum Capacity",
+        "value": "304 GB"
+      },
+      {
+        "section": "规格",
+        "name": "Max # Unique back end storage array LUNS per Single/Cluster system",
+        "value": "V3210/A (480/480)"
+      },
+      {
+        "section": "规格",
+        "name": "Maximum number of LUNs visible in a V-Series Neighborhood",
+        "value": "V3210/A 1008"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum root volume size",
+        "value": "V3210A, V3210A: Prior to 8.0x 10 GB; Starting in 8.0.x 151 GB"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum size of the array LUN needed for the root volume",
+        "value": "V3210A, V3210A: Prior to 8.0x 16 GB; Starting in 8.0.x 242 GB"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum size of a Spare Core Array LUN",
+        "value": "V3210/a 6 GB"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum Aggregate Size for each V-Series Controller",
+        "value": "V3210/a 5 GB"
+      },
+      {
+        "section": "规格",
+        "name": "4-Array Port Model",
+        "value": "Excludes V3210 controllers, since these controllers are not supported for more than a single storage array LUN group."
+      },
+      {
+        "section": "规格",
+        "name": "Multiple arrays from one vendor",
+        "value": "Not supported with V3210 controllers - for all other supported controllers, follow guidelines in V-Series Systems Planning Guide."
+      }
+    ],
+    "summary": "ONTAP 8.0.1 and later 容量行 V3210/A：最大原始连接容量 960/960 TB。后端 LUN 上限 V3210/A (480/480)。矩阵写明 V3210 不支持多个存储阵列，也不支持超过一个 array LUN group。",
+    "basis": "库内 V-3210 对应容量行 V3210/A，根卷行写 V3210A。安装指南另有一条：没有加 FC HBA 时只能接一台存储阵列，且全部 LUN 必须在同一个 LUN group。未抄 V3240A/E/AE 的 1200/1200。 容量按 V-Series 视角，原文注：1 TB = 1000 x 1000 x 1024 x 1024 Bytes。注 4：Maximum raw connected capacity should only be used with archive work-loads. For heavy production loads, reduce maximum by 50%。只抄该型号自己的行。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+      "https://library.netapp.com/ecmdocs/ECMP1155730/html/GUID-C02F59CE-CA26-4313-8874-FE27C1E3C59E.html",
+      "https://docs.netapp.com/us-en/ontap-systems/fas/",
+      "https://hwu.netapp.com/",
+      "https://library.netapp.com/ecmdocs/ECMP1155730/html/GUID-C02F59CE-CA26-4313-8874-FE27C1E3C59E.html"
+    ],
+    "alias": "V-3210; V3210/A",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 11,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00166",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "NetApp/NetApp",
+    "series": "FAS",
+    "model": "V-3220",
+    "disposition": "待核",
+    "official_model": "V3220",
+    "source_kind": "三方",
+    "source_name": "PTSDCS（NetApp Tech OnTap 转载）",
+    "page_url": "https://media.ptsdcs.com/wpp/NetApp/NetApp%20FAS3200%20Models%20-%20New%20Cluster-Ready%20FAS3200%20Models.pdf",
+    "pdf_url": "https://media.ptsdcs.com/wpp/NetApp/NetApp%20FAS3200%20Models%20-%20New%20Cluster-Ready%20FAS3200%20Models.pdf",
+    "fields": [
+      {
+        "section": "规格",
+        "name": "Table 2 FAS/V3220",
+        "value": "HA Configuration A or AE"
+      },
+      {
+        "section": "规格",
+        "name": "Table 2 FAS/V3220",
+        "value": "CPU Cores 8"
+      },
+      {
+        "section": "规格",
+        "name": "Table 2 FAS/V3220",
+        "value": "Physical Memory 24GB"
+      },
+      {
+        "section": "规格",
+        "name": "Table 2 FAS/V3220",
+        "value": "NVMEM 3.2GB"
+      },
+      {
+        "section": "规格",
+        "name": "Table 2 FAS/V3220",
+        "value": "Max Drive Count 480"
+      },
+      {
+        "section": "规格",
+        "name": "Table 2 FAS/V3220",
+        "value": "Max Capacity 1920TB**"
+      },
+      {
+        "section": "规格",
+        "name": "Table 2 FAS/V3220",
+        "value": "On-Board Ports 4 GbE, 4 FC, 4 6Gb SAS"
+      },
+      {
+        "section": "规格",
+        "name": "Table 2 FAS/V3220",
+        "value": "PCIe Slots 4 or 12"
+      },
+      {
+        "section": "规格",
+        "name": "Table 4 FAS/V3220",
+        "value": "Flash Cache per HA Pair 1TB"
+      },
+      {
+        "section": "规格",
+        "name": "Table 4 FAS/V3220",
+        "value": "Flash Pool per HA Pair 1TB"
+      },
+      {
+        "section": "规格",
+        "name": "Table 2 notes",
+        "value": "*NVMEM consumes part of physical memory. **Using 4TB drives."
+      },
+      {
+        "section": "规格",
+        "name": "Table 1",
+        "value": "Single-Chassis HA FAS/V3220A; Single-Chassis with IOXM FAS/V3220E; Dual-Chassis HA FAS/V3220AE"
+      }
+    ],
+    "summary": "NetApp 文章的 FAS/V3220 列：HA 为 A or AE，8 核，物理内存 24GB，NVMEM 3.2GB，最大盘数 480，最大容量 1920TB（4TB 盘）。2011 年 8 月的 V-Series 支持矩阵还没有 V3220。",
+    "basis": "库内 V-3220 与列名 FAS/V3220 只差连字符。数字只取 FAS/V3220 列，未取旁边 FAS/V3210 的 4 核、10GB、240 盘、720TB。Table 1 把单机箱 HA 写成 FAS/V3220A。现行官网 FAS 页没有该停产型号。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "低",
+    "searched_urls": [
+      "https://media.ptsdcs.com/wpp/NetApp/NetApp%20FAS3200%20Models%20-%20New%20Cluster-Ready%20FAS3200%20Models.pdf",
+      "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+      "https://docs.netapp.com/us-en/ontap-systems/fas/",
+      "https://hwu.netapp.com/"
+    ],
+    "alias": "V-3220; V3220",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "pdf_error": "Command '['curl', '-fsSL', '-A', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36', '-L', '--retry', '2', '--max-time', '90', '-o', '/Users/yangkun/orca/workspaces/AI报价系统/bowhead/data/device_specs/pdfs/存储-NetApp/NetApp_FAS3200_Mod",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-00167",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "NetApp/NetApp",
+    "series": "FAS",
+    "model": "V-3240",
+    "disposition": "待核",
+    "official_model": "V3240A/E/AE",
+    "source_kind": "官网",
+    "source_name": "NetApp",
+    "page_url": "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+    "pdf_url": "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+    "fields": [
+      {
+        "section": "规格",
+        "name": "ONTAP 8.0.1 and later Max Raw Connected Capacity Single / Cluster in TB",
+        "value": "1200/1200"
+      },
+      {
+        "section": "规格",
+        "name": "ONTAP 8.0.1 and later Recommended Minimum Capacity",
+        "value": "1013 GB"
+      },
+      {
+        "section": "规格",
+        "name": "ONTAP 8.0.1 and later Absolute Minimum Capacity",
+        "value": "608 GB"
+      },
+      {
+        "section": "规格",
+        "name": "Max # Unique back end storage array LUNS per Single/Cluster system",
+        "value": "V3240A/E/AE (600/600)"
+      },
+      {
+        "section": "规格",
+        "name": "Maximum number of LUNs visible in a V-Series Neighborhood",
+        "value": "V3240A/E/AE 1008"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum root volume size",
+        "value": "V3240A, V3240A: Prior to 8.0x 15 GB; Starting in 8.0.x 205 GB"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum size of the array LUN needed for the root volume",
+        "value": "V3240A, V3240A: Prior to 8.0x 24 GB; Starting in 8.0.x 328 GB"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum size of a Spare Core Array LUN",
+        "value": "V3240A/E/AE 11 GB"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum Aggregate Size for each V-Series Controller",
+        "value": "V3240A/E/AE 10 GB"
+      }
+    ],
+    "summary": "ONTAP 8.0.1 and later 容量行 V3240A/E/AE：最大原始连接容量 1200/1200 TB。后端 LUN 上限 V3240A/E/AE (600/600)。",
+    "basis": "库内 V-3240 对应容量行 V3240A/E/AE。A/E/AE 是矩阵里这一行的配置后缀。未抄 V3210/A 的 960/960 或 V3270A/E/AE 的 1920/1920。 容量按 V-Series 视角，原文注：1 TB = 1000 x 1000 x 1024 x 1024 Bytes。注 4：Maximum raw connected capacity should only be used with archive work-loads. For heavy production loads, reduce maximum by 50%。只抄该型号自己的行。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+      "https://library.netapp.com/ecmdocs/ECMP1155730/html/GUID-C02F59CE-CA26-4313-8874-FE27C1E3C59E.html",
+      "https://docs.netapp.com/us-en/ontap-systems/fas/",
+      "https://hwu.netapp.com/"
+    ],
+    "alias": "V-3240; V3240A/E/AE",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 9,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00168",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "NetApp/NetApp",
+    "series": "FAS",
+    "model": "V-3250",
+    "disposition": "待核",
+    "official_model": "V3250",
+    "source_kind": "三方",
+    "source_name": "PTSDCS（NetApp Tech OnTap 转载）",
+    "page_url": "https://media.ptsdcs.com/wpp/NetApp/NetApp%20FAS3200%20Models%20-%20New%20Cluster-Ready%20FAS3200%20Models.pdf",
+    "pdf_url": "https://media.ptsdcs.com/wpp/NetApp/NetApp%20FAS3200%20Models%20-%20New%20Cluster-Ready%20FAS3200%20Models.pdf",
+    "fields": [
+      {
+        "section": "规格",
+        "name": "Table 3 FAS/V3250",
+        "value": "HA Configuration AE only"
+      },
+      {
+        "section": "规格",
+        "name": "Table 3 FAS/V3250",
+        "value": "CPU Cores 16"
+      },
+      {
+        "section": "规格",
+        "name": "Table 3 FAS/V3250",
+        "value": "Physical Memory 40GB"
+      },
+      {
+        "section": "规格",
+        "name": "Table 3 FAS/V3250",
+        "value": "NVMEM 4GB"
+      },
+      {
+        "section": "规格",
+        "name": "Table 3 FAS/V3250",
+        "value": "Max Drive Count 720"
+      },
+      {
+        "section": "规格",
+        "name": "Table 3 FAS/V3250",
+        "value": "Max Capacity 2880TB**"
+      },
+      {
+        "section": "规格",
+        "name": "Table 3 FAS/V3250",
+        "value": "On-Board Ports 4 GbE, 4 FC, 4 6Gb SAS"
+      },
+      {
+        "section": "规格",
+        "name": "Table 3 FAS/V3250",
+        "value": "Standard I/O Cards 10GbE or 8Gb FC"
+      },
+      {
+        "section": "规格",
+        "name": "Table 3 FAS/V3250",
+        "value": "PCIe Slots 4 or 12"
+      },
+      {
+        "section": "规格",
+        "name": "Table 4 FAS/V3250",
+        "value": "Flash Cache per HA Pair 2TB"
+      },
+      {
+        "section": "规格",
+        "name": "Table 4 FAS/V3250",
+        "value": "Flash Pool per HA Pair 2TB"
+      },
+      {
+        "section": "规格",
+        "name": "Table 3 notes",
+        "value": "*NVMEM consumes part of physical memory. **Using 4TB drives."
+      }
+    ],
+    "summary": "同一篇文章的 FAS/V3250 列：HA 仅 AE，16 核，物理内存 40GB，最大盘数 720，最大容量 2880TB（4TB 盘），每 HA 对 Flash Cache 2TB。2011 年支持矩阵没有 V3250。",
+    "basis": "库内 V-3250 与列名 FAS/V3250 只差连字符。未取旁边 FAS/V3240 的 8 核、16GB、600 盘、2400TB。正文写 there are V-Series versions of each model。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "低",
+    "searched_urls": [
+      "https://media.ptsdcs.com/wpp/NetApp/NetApp%20FAS3200%20Models%20-%20New%20Cluster-Ready%20FAS3200%20Models.pdf",
+      "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+      "https://docs.netapp.com/us-en/ontap-systems/fas/",
+      "https://hwu.netapp.com/"
+    ],
+    "alias": "V-3250; V3250",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "pdf_error": "Command '['curl', '-fsSL', '-A', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36', '-L', '--retry', '2', '--max-time', '90', '-o', '/Users/yangkun/orca/workspaces/AI报价系统/bowhead/data/device_specs/pdfs/存储-NetApp/NetApp_FAS3200_Mod",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-00169",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "NetApp/NetApp",
+    "series": "FAS",
+    "model": "V-3270",
+    "disposition": "待核",
+    "official_model": "V3270A/E/AE",
+    "source_kind": "官网",
+    "source_name": "NetApp",
+    "page_url": "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+    "pdf_url": "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+    "fields": [
+      {
+        "section": "规格",
+        "name": "ONTAP 8.0.1 and later Max Raw Connected Capacity Single / Cluster in TB",
+        "value": "1920/1920"
+      },
+      {
+        "section": "规格",
+        "name": "ONTAP 8.0.1 and later Recommended Minimum Capacity",
+        "value": "1969 GB"
+      },
+      {
+        "section": "规格",
+        "name": "ONTAP 8.0.1 and later Absolute Minimum Capacity",
+        "value": "1182 GB"
+      },
+      {
+        "section": "规格",
+        "name": "Max # Unique back end storage array LUNS per Single/Cluster system",
+        "value": "V3270A/E/AE (960/960)"
+      },
+      {
+        "section": "规格",
+        "name": "Maximum number of LUNs visible in a V-Series Neighborhood",
+        "value": "V3270A/E/AE 1008"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum root volume size",
+        "value": "V3270A, V3270A: Prior to 8.0x 30 GB; Starting in 8.0.x 300 GB"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum size of the array LUN needed for the root volume",
+        "value": "V3270A, V3270A: Prior to 8.0x 48 GB; Starting in 8.0.x 480 GB"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum size of a Spare Core Array LUN",
+        "value": "V3270A/E/AE 20 GB"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum Aggregate Size for each V-Series Controller",
+        "value": "V3270A/E/AE 20 GB"
+      }
+    ],
+    "summary": "ONTAP 8.0.1 and later 容量行 V3270A/E/AE：最大原始连接容量 1920/1920 TB。后端 LUN 上限 V3270A/E/AE (960/960)。",
+    "basis": "库内 V-3270 对应容量行 V3270A/E/AE。未抄 V3240A/E/AE。 容量按 V-Series 视角，原文注：1 TB = 1000 x 1000 x 1024 x 1024 Bytes。注 4：Maximum raw connected capacity should only be used with archive work-loads. For heavy production loads, reduce maximum by 50%。只抄该型号自己的行。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+      "https://library.netapp.com/ecmdocs/ECMP1155730/html/GUID-C02F59CE-CA26-4313-8874-FE27C1E3C59E.html",
+      "https://docs.netapp.com/us-en/ontap-systems/fas/",
+      "https://hwu.netapp.com/"
+    ],
+    "alias": "V-3270; V3270A/E/AE",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 9,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00170",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "NetApp/NetApp",
+    "series": "FAS",
+    "model": "V-6030C",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "NetApp",
+    "page_url": "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+    "pdf_url": "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+    "fields": [],
+    "summary": "支持矩阵的型号是 V6030/A 与 V6030a，不是 V6030C。C 与 /A 字母不同，不把 V6030/A 行抄到 V-6030C。",
+    "basis": "容量行是 V6030/A：ONTAP 8.0 and later 为 1680 /1680 TB。LUN 行写 V6030/A (672/672) -> 840/840 with ONTAP 7.2.3。根卷行写 V6030, V6030a。注释写 V6070 and V6030 require the use of 4Gb Initiators, part numbers X2054A-R6 and X2055A-R6。没有 V6030/C 或 V6030C。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+      "https://library.netapp.com/ecmdocs/ECMP1155730/html/GUID-C02F59CE-CA26-4313-8874-FE27C1E3C59E.html",
+      "https://docs.netapp.com/us-en/ontap-systems/fas/",
+      "https://hwu.netapp.com/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00171",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "NetApp/NetApp",
+    "series": "FAS",
+    "model": "V-6040",
+    "disposition": "待核",
+    "official_model": "V6040/A",
+    "source_kind": "官网",
+    "source_name": "NetApp",
+    "page_url": "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+    "pdf_url": "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+    "fields": [
+      {
+        "section": "规格",
+        "name": "ONTAP 8.0 and later Max Raw Connected Capacity Single / Cluster in TB",
+        "value": "1680 / 1680 TB"
+      },
+      {
+        "section": "规格",
+        "name": "ONTAP 8.0 and later Recommended Minimum Capacity",
+        "value": "1857 GB"
+      },
+      {
+        "section": "规格",
+        "name": "ONTAP 8.0 and later Absolute Minimum Capacity",
+        "value": "1114 GB"
+      },
+      {
+        "section": "规格",
+        "name": "Max # Unique back end storage array LUNS per Single/Cluster system",
+        "value": "V6040/A (840/840)"
+      },
+      {
+        "section": "规格",
+        "name": "Maximum number of LUNs visible in a V-Series Neighborhood",
+        "value": "V6040 1008"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum root volume size",
+        "value": "V6040, V6040a: Prior to 8.0x 37 GB; Starting in 8.0.x 250 GB"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum size of the array LUN needed for the root volume",
+        "value": "V6040, V6040a: Prior to 8.0x 60 GB; Starting in 8.0.x 400"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum size of a Spare Core Array LUN",
+        "value": "V6040/a 21 GB"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum Aggregate Size for each V-Series Controller",
+        "value": "V6040/a 20 GB"
+      }
+    ],
+    "summary": "ONTAP 8.0 and later 容量行 V6040/A：最大原始连接容量 1680 / 1680 TB。后端 LUN 上限 V6040/A (840/840)。",
+    "basis": "库内 V-6040 对应容量行 V6040/A，根卷行写 V6040, V6040a。未抄 V6080/A 的 2352 TB 或 V6030/A 的 1680 TB 以外的本行。 容量按 V-Series 视角，原文注：1 TB = 1000 x 1000 x 1024 x 1024 Bytes。注 4：Maximum raw connected capacity should only be used with archive work-loads. For heavy production loads, reduce maximum by 50%。只抄该型号自己的行。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+      "https://library.netapp.com/ecmdocs/ECMP1155730/html/GUID-C02F59CE-CA26-4313-8874-FE27C1E3C59E.html",
+      "https://docs.netapp.com/us-en/ontap-systems/fas/",
+      "https://hwu.netapp.com/"
+    ],
+    "alias": "V-6040; V6040/A",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 9,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00172",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "NetApp/NetApp",
+    "series": "FAS",
+    "model": "V-6070C",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "NetApp",
+    "page_url": "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+    "pdf_url": "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+    "fields": [],
+    "summary": "支持矩阵的型号是 V6070/A 与 V6070a，不是 V6070C。C 与 /A 字母不同，不把 V6070/A 行抄到 V-6070C。",
+    "basis": "容量行是 V6070/A：ONTAP 8.0 and later 为 2016 / 2016 TB。LUN 行写 V6070/A (672/672) -> 1008/1008 with ONTAP 7.2.3。根卷行写 V6070, V6070a。没有 V6070/C 或 V6070C。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+      "https://library.netapp.com/ecmdocs/ECMP1155730/html/GUID-C02F59CE-CA26-4313-8874-FE27C1E3C59E.html",
+      "https://docs.netapp.com/us-en/ontap-systems/fas/",
+      "https://hwu.netapp.com/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00173",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "NetApp/NetApp",
+    "series": "FAS",
+    "model": "V-6080",
+    "disposition": "待核",
+    "official_model": "V6080/A",
+    "source_kind": "官网",
+    "source_name": "NetApp",
+    "page_url": "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+    "pdf_url": "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+    "fields": [
+      {
+        "section": "规格",
+        "name": "ONTAP 8.0 and later Max Raw Connected Capacity Single / Cluster in TB",
+        "value": "2352 / 2352 TB"
+      },
+      {
+        "section": "规格",
+        "name": "ONTAP 8.0 and later Recommended Minimum Capacity",
+        "value": "3925 GB"
+      },
+      {
+        "section": "规格",
+        "name": "ONTAP 8.0 and later Absolute Minimum Capacity",
+        "value": "2295 GB"
+      },
+      {
+        "section": "规格",
+        "name": "Max # Unique back end storage array LUNS per Single/Cluster system",
+        "value": "V6080/A (1176/1176)"
+      },
+      {
+        "section": "规格",
+        "name": "Maximum number of LUNs visible in a V-Series Neighborhood",
+        "value": "V6080 1176"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum root volume size",
+        "value": "V6080, V6080a: Prior to 8.0x 69 GB; Starting in 8.0.x 250 GB"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum size of the array LUN needed for the root volume",
+        "value": "V6080, V6080a: Prior to 8.0x 111 GB; Starting in 8.0.x 400"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum size of a Spare Core Array LUN",
+        "value": "V6080/a 43 GB"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum Aggregate Size for each V-Series Controller",
+        "value": "V6080/a 40 GB"
+      }
+    ],
+    "summary": "ONTAP 8.0 and later 容量行 V6080/A：最大原始连接容量 2352 / 2352 TB。后端 LUN 上限 V6080/A (1176/1176)。",
+    "basis": "库内 V-6080 对应容量行 V6080/A，根卷行写 V6080, V6080a。未抄 V6040/A。 容量按 V-Series 视角，原文注：1 TB = 1000 x 1000 x 1024 x 1024 Bytes。注 4：Maximum raw connected capacity should only be used with archive work-loads. For heavy production loads, reduce maximum by 50%。只抄该型号自己的行。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+      "https://library.netapp.com/ecmdocs/ECMP1155730/html/GUID-C02F59CE-CA26-4313-8874-FE27C1E3C59E.html",
+      "https://docs.netapp.com/us-en/ontap-systems/fas/",
+      "https://hwu.netapp.com/"
+    ],
+    "alias": "V-6080; V6080/A",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 9,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00174",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "NetApp/NetApp",
+    "series": "FAS",
+    "model": "V-6080C",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "NetApp",
+    "page_url": "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+    "pdf_url": "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+    "fields": [],
+    "summary": "支持矩阵没有 V6080C。C 与官方 /A 不是同一后缀，不把 V6080/A 行抄到 V-6080C。",
+    "basis": "容量行是 V6080/A：2352 / 2352 TB。根卷行写 V6080, V6080a。没有 V6080/C 或 V6080C。同批另有不带 C 的 V-6080。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+      "https://library.netapp.com/ecmdocs/ECMP1155730/html/GUID-C02F59CE-CA26-4313-8874-FE27C1E3C59E.html",
+      "https://docs.netapp.com/us-en/ontap-systems/fas/",
+      "https://hwu.netapp.com/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00175",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "NetApp/NetApp",
+    "series": "FAS",
+    "model": "V-6210",
+    "disposition": "待核",
+    "official_model": "V6210/A",
+    "source_kind": "官网",
+    "source_name": "NetApp",
+    "page_url": "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+    "pdf_url": "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+    "fields": [
+      {
+        "section": "规格",
+        "name": "ONTAP 8.0.1 and later Max Raw Connected Capacity Single / Cluster in TB",
+        "value": "2400/2400"
+      },
+      {
+        "section": "规格",
+        "name": "ONTAP 8.0.1 and later Recommended Minimum Capacity",
+        "value": "3150 GB"
+      },
+      {
+        "section": "规格",
+        "name": "ONTAP 8.0.1 and later Absolute Minimum Capacity",
+        "value": "1890 GB"
+      },
+      {
+        "section": "规格",
+        "name": "Max # Unique back end storage array LUNS per Single/Cluster system",
+        "value": "V6210/A (1200/1200)"
+      },
+      {
+        "section": "规格",
+        "name": "Maximum number of LUNs visible in a V-Series Neighborhood",
+        "value": "V6210/A 1200"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum root volume size Starting in 8.0.x",
+        "value": "V6210A, V6210A 300 GB"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum size of the array LUN needed for the root volume Starting in 8.0.x",
+        "value": "V6210A, V6210A 481 GB"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum size of a Spare Core Array LUN",
+        "value": "V6210/A 32 GB"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum Aggregate Size for each V-Series Controller",
+        "value": "V6210/A 40 GB"
+      }
+    ],
+    "summary": "ONTAP 8.0.1 and later 容量行 V6210/A：最大原始连接容量 2400/2400 TB。后端 LUN 上限 V6210/A (1200/1200)。",
+    "basis": "库内 V-6210 对应容量行 V6210/A，根卷行写 V6210A。未抄 V6240/A 或 V6280/A。 容量按 V-Series 视角，原文注：1 TB = 1000 x 1000 x 1024 x 1024 Bytes。注 4：Maximum raw connected capacity should only be used with archive work-loads. For heavy production loads, reduce maximum by 50%。只抄该型号自己的行。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+      "https://library.netapp.com/ecmdocs/ECMP1155730/html/GUID-C02F59CE-CA26-4313-8874-FE27C1E3C59E.html",
+      "https://docs.netapp.com/us-en/ontap-systems/fas/",
+      "https://hwu.netapp.com/"
+    ],
+    "alias": "V-6210; V6210/A",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 9,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00176",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "NetApp/NetApp",
+    "series": "FAS",
+    "model": "V-6220",
+    "disposition": "待核",
+    "official_model": "V6220A",
+    "source_kind": "三方",
+    "source_name": "Arrow ECS",
+    "page_url": "https://doczz.net/doc/4270436/netapp---arrow-ecs",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "规格",
+        "name": "New FAS/V6200 Model Highlights HA Pairs",
+        "value": "FAS/V6220A: 2X memory increase versus FAS/V6210A. Increases from 48GB to 96GB per HA pair"
+      },
+      {
+        "section": "规格",
+        "name": "FAS/V6220A vs. FAS/V3270A",
+        "value": "HA configurations A"
+      },
+      {
+        "section": "规格",
+        "name": "FAS/V6220A vs. FAS/V3270A",
+        "value": "CPU cores 16"
+      },
+      {
+        "section": "规格",
+        "name": "FAS/V6220A vs. FAS/V3270A",
+        "value": "Physical memory 96GB"
+      },
+      {
+        "section": "规格",
+        "name": "FAS/V6220A vs. FAS/V3270A",
+        "value": "NVMEM*/NVRAM 8GB"
+      },
+      {
+        "section": "规格",
+        "name": "FAS/V6220A vs. FAS/V3270A",
+        "value": "Max drive count 1200"
+      },
+      {
+        "section": "规格",
+        "name": "FAS/V6220A vs. FAS/V3270A",
+        "value": "Max capacity 4800"
+      },
+      {
+        "section": "规格",
+        "name": "FAS/V6220A vs. FAS/V3270A",
+        "value": "Onboard 10GbE 8"
+      },
+      {
+        "section": "规格",
+        "name": "FAS/V6220A vs. FAS/V3270A",
+        "value": "Onboard FC/speed 8 or 16 8Gb"
+      },
+      {
+        "section": "规格",
+        "name": "FAS/V6220A vs. FAS/V3270A",
+        "value": "Onboard 6Gb SAS 0 or 8"
+      },
+      {
+        "section": "规格",
+        "name": "FAS/V6220A vs. FAS/V3270A",
+        "value": "PCIe slots 8"
+      },
+      {
+        "section": "规格",
+        "name": "FAS/V6220A vs. FAS/V3270A",
+        "value": "Flash Cache support 3TB; Flash Pool support 4TB"
+      }
+    ],
+    "summary": "Arrow ECS 2013 硬件材料把规格列标成 FAS/V6220A：HA 为 A，16 核，物理内存 96GB，相对 FAS/V6210A 从 48GB 增到 96GB，最大盘数 1200。2011 年支持矩阵没有 V6220。",
+    "basis": "库内 V-6220 与列名 FAS/V6220A 相差连字符和 HA 后缀 A。基础配置清单另写 FAS/V6220。比较表右列才是 6220，左列 40GB、8 核、960 盘、3840TB 属于 FAS/V3270A，未抄。Max capacity 右格原文是 4800，左格是 3840TB。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://doczz.net/doc/4270436/netapp---arrow-ecs",
+      "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+      "https://www.storagereview.com/news/netapp-announces-fas6200-flash-optimized-storage-systems",
+      "https://docs.netapp.com/us-en/ontap-systems/fas/"
+    ],
+    "alias": "V-6220; V6220A",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00177",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "NetApp/NetApp",
+    "series": "FAS",
+    "model": "V-6240",
+    "disposition": "待核",
+    "official_model": "V6240/A",
+    "source_kind": "官网",
+    "source_name": "NetApp",
+    "page_url": "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+    "pdf_url": "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+    "fields": [
+      {
+        "section": "规格",
+        "name": "ONTAP 8.0.1 and later Max Raw Connected Capacity Single / Cluster in TB",
+        "value": "2880/2880"
+      },
+      {
+        "section": "规格",
+        "name": "ONTAP 8.0.1 and later Recommended Minimum Capacity",
+        "value": "5850 GB"
+      },
+      {
+        "section": "规格",
+        "name": "ONTAP 8.0.1 and later Absolute Minimum Capacity",
+        "value": "3510 GB"
+      },
+      {
+        "section": "规格",
+        "name": "Max # Unique back end storage array LUNS per Single/Cluster system",
+        "value": "V6240/A (1440/1440)"
+      },
+      {
+        "section": "规格",
+        "name": "Maximum number of LUNs visible in a V-Series Neighborhood",
+        "value": "V6240/A 1440"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum root volume size Starting in 8.0.x",
+        "value": "V6240A, V6240A 300 GB"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum size of the array LUN needed for the root volume Starting in 8.0.x",
+        "value": "V6240A, V6240A 481 GB"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum size of a Spare Core Array LUN",
+        "value": "V6240/A 59 GB"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum Aggregate Size for each V-Series Controller",
+        "value": "V6240/A 60 GB"
+      }
+    ],
+    "summary": "ONTAP 8.0.1 and later 容量行 V6240/A：最大原始连接容量 2880/2880 TB。后端 LUN 上限 V6240/A (1440/1440)。根卷行写 V6240A。",
+    "basis": "库内 V-6240 对应容量行 V6240/A。矩阵没有不带 /A 的 V6240 容量行。未抄 V6210/A 的 2400/2400 或 V6280/A 的 11250 GB 推荐最小容量。 容量按 V-Series 视角，原文注：1 TB = 1000 x 1000 x 1024 x 1024 Bytes。注 4：Maximum raw connected capacity should only be used with archive work-loads. For heavy production loads, reduce maximum by 50%。只抄该型号自己的行。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+      "https://library.netapp.com/ecmdocs/ECMP1155730/html/GUID-C02F59CE-CA26-4313-8874-FE27C1E3C59E.html",
+      "https://docs.netapp.com/us-en/ontap-systems/fas/",
+      "https://hwu.netapp.com/"
+    ],
+    "alias": "V-6240; V6240/A",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 9,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00178",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "NetApp/NetApp",
+    "series": "FAS",
+    "model": "V-6240A",
+    "disposition": "写法偏差改名",
+    "official_model": "V6240A",
+    "source_kind": "官网",
+    "source_name": "NetApp",
+    "page_url": "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+    "pdf_url": "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+    "fields": [
+      {
+        "section": "规格",
+        "name": "ONTAP 8.0.1 and later Max Raw Connected Capacity Single / Cluster in TB",
+        "value": "2880/2880"
+      },
+      {
+        "section": "规格",
+        "name": "ONTAP 8.0.1 and later Recommended Minimum Capacity",
+        "value": "5850 GB"
+      },
+      {
+        "section": "规格",
+        "name": "ONTAP 8.0.1 and later Absolute Minimum Capacity",
+        "value": "3510 GB"
+      },
+      {
+        "section": "规格",
+        "name": "Max # Unique back end storage array LUNS per Single/Cluster system",
+        "value": "V6240/A (1440/1440)"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum root volume size Starting in 8.0.x",
+        "value": "V6240A, V6240A 300 GB"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum size of the array LUN needed for the root volume Starting in 8.0.x",
+        "value": "V6240A, V6240A 481 GB"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum size of a Spare Core Array LUN",
+        "value": "V6240/A 59 GB"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum Aggregate Size for each V-Series Controller",
+        "value": "V6240/A 60 GB"
+      },
+      {
+        "section": "规格",
+        "name": "Maximum number of LUNs visible in a V-Series Neighborhood",
+        "value": "V6240/A 1440"
+      }
+    ],
+    "summary": "根卷行写 V6240A，容量行写 V6240/A，是同一种写法。ONTAP 8.0.1 and later 最大原始连接容量 2880/2880 TB。",
+    "basis": "库内 V-6240A 与根卷行 V6240A 只差连字符。容量、LUN、备用核和最小聚合取的是同一紧凑写法的 V6240/A 行，不是 V6280/A 或 V6210/A。 容量按 V-Series 视角，原文注：1 TB = 1000 x 1000 x 1024 x 1024 Bytes。注 4：Maximum raw connected capacity should only be used with archive work-loads. For heavy production loads, reduce maximum by 50%。只抄该型号自己的行。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+      "https://library.netapp.com/ecmdocs/ECMP1155730/html/GUID-C02F59CE-CA26-4313-8874-FE27C1E3C59E.html",
+      "https://docs.netapp.com/us-en/ontap-systems/fas/",
+      "https://hwu.netapp.com/"
+    ],
+    "alias": "V-6240A; V6240A",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "V6240A",
+    "alias_written": "V-6240A; V6240A",
+    "pdf_filename": "存储-NetApp/V-Series_SupportMatrix_1_.pdf",
+    "field_count": 9,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 5309,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-00179",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "NetApp/NetApp",
+    "series": "FAS",
+    "model": "V-6250",
+    "disposition": "待核",
+    "official_model": "V6250A",
+    "source_kind": "三方",
+    "source_name": "Arrow ECS",
+    "page_url": "https://doczz.net/doc/4270436/netapp---arrow-ecs",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "规格",
+        "name": "New FAS/V6200 Model Highlights HA Pairs",
+        "value": "FAS/V6250A: 1.5X memory increase versus FAS/V6240A. Increases from 96GB to 144GB per HA pair"
+      },
+      {
+        "section": "规格",
+        "name": "New FAS/V6200 Model Highlights HA Pairs",
+        "value": "Note: Flash Cache not included in base"
+      },
+      {
+        "section": "规格",
+        "name": "FAS/V6200 Base Configurations Single Chassis",
+        "value": "FAS/V6250"
+      }
+    ],
+    "summary": "Arrow ECS 材料写 FAS/V6250A 的内存相对 FAS/V6240A 从 96GB 增到 144GB，且基础配置不含 Flash Cache。同一页的基础配置清单有 FAS/V6250。没有单独的容量、盘数表。",
+    "basis": "库内 V-6250 与 FAS/V6250A 相差连字符和 HA 后缀 A。只抄点名 FAS/V6250A 的句子。FAS6290/FAS6250/FAS6220 数据表的列名是 FAS 不是 V，未把 FAS6250 的 5760TB、1440 盘抄过来。2011 年支持矩阵没有 V6250。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://doczz.net/doc/4270436/netapp---arrow-ecs",
+      "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+      "https://docs.netapp.com/us-en/ontap-systems/fas/",
+      "https://www.storagereview.com/news/netapp-announces-fas6200-flash-optimized-storage-systems"
+    ],
+    "alias": "V-6250; V6250A",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 3,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00180",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "NetApp/NetApp",
+    "series": "FAS",
+    "model": "V-6270",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "NetApp",
+    "page_url": "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "2011 年 V-Series 支持矩阵的 6200 只有 V6210/A、V6240/A、V6280/A。2013 年 Arrow ECS 更新只列 FAS/V6220、FAS/V6250、FAS/V6290。没有 V6270 的规格行。",
+    "basis": "支持矩阵、Arrow ECS PA2013 硬件材料和 StorageReview 对 FAS/V6220、FAS/V6250、FAS/V6290 的发布说明都没有 V6270。没有一份官方型号清单声明“完整名单且明确无此型号”，因此不作为删除候选。停产或检索不到记仍未找到。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+      "https://doczz.net/doc/4270436/netapp---arrow-ecs",
+      "https://www.storagereview.com/news/netapp-announces-fas6200-flash-optimized-storage-systems",
+      "https://docs.netapp.com/us-en/ontap-systems/fas/",
+      "https://hwu.netapp.com/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-00181",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "NetApp/NetApp",
+    "series": "FAS",
+    "model": "V-6280",
+    "disposition": "待核",
+    "official_model": "V6280/A",
+    "source_kind": "官网",
+    "source_name": "NetApp",
+    "page_url": "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+    "pdf_url": "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+    "fields": [
+      {
+        "section": "规格",
+        "name": "ONTAP 8.0.1 and later Max Raw Connected Capacity Single / Cluster in TB",
+        "value": "2880/2880"
+      },
+      {
+        "section": "规格",
+        "name": "ONTAP 8.0.1 and later Recommended Minimum Capacity",
+        "value": "11250 GB"
+      },
+      {
+        "section": "规格",
+        "name": "ONTAP 8.0.1 and later Absolute Minimum Capacity",
+        "value": "6750 GB"
+      },
+      {
+        "section": "规格",
+        "name": "Max # Unique back end storage array LUNS per Single/Cluster system",
+        "value": "V6280/A (1440/1440)"
+      },
+      {
+        "section": "规格",
+        "name": "Maximum number of LUNs visible in a V-Series Neighborhood",
+        "value": "V6280/A 1440"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum root volume size Starting in 8.0.x",
+        "value": "V6280A, V6280A 300 GB"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum size of the array LUN needed for the root volume Starting in 8.0.x",
+        "value": "V6280A, V6280A 481 GB"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum size of a Spare Core Array LUN",
+        "value": "V6280/A 113 GB"
+      },
+      {
+        "section": "规格",
+        "name": "Minimum Aggregate Size for each V-Series Controller",
+        "value": "V6280/A 120 GB"
+      }
+    ],
+    "summary": "ONTAP 8.0.1 and later 容量行 V6280/A：最大原始连接容量 2880/2880 TB，推荐最小容量 11250 GB。后端 LUN 上限 V6280/A (1440/1440)。",
+    "basis": "库内 V-6280 对应容量行 V6280/A，根卷行写 V6280A。未抄 V6240/A 的 5850 GB 推荐最小容量。 容量按 V-Series 视角，原文注：1 TB = 1000 x 1000 x 1024 x 1024 Bytes。注 4：Maximum raw connected capacity should only be used with archive work-loads. For heavy production loads, reduce maximum by 50%。只抄该型号自己的行。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+      "https://library.netapp.com/ecmdocs/ECMP1155730/html/GUID-C02F59CE-CA26-4313-8874-FE27C1E3C59E.html",
+      "https://docs.netapp.com/us-en/ontap-systems/fas/",
+      "https://hwu.netapp.com/"
+    ],
+    "alias": "V-6280; V6280/A",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 9,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00182",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "NetApp/NetApp",
+    "series": "FAS",
+    "model": "V-6290",
+    "disposition": "待核",
+    "official_model": "V6290A",
+    "source_kind": "三方",
+    "source_name": "Arrow ECS",
+    "page_url": "https://doczz.net/doc/4270436/netapp---arrow-ecs",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "规格",
+        "name": "New FAS/V6200 Model Highlights HA Pairs",
+        "value": "FAS/V6290A: 16 additional FC or SAS ports bundled in versus FAS/V6280A"
+      },
+      {
+        "section": "规格",
+        "name": "New FAS/V6200 Model Highlights HA Pairs",
+        "value": "Additional vertical boards in slots 11 and 12"
+      },
+      {
+        "section": "规格",
+        "name": "New FAS/V6200 Model Highlights HA Pairs",
+        "value": "Select appropriate FC or SAS bundle when ordering"
+      },
+      {
+        "section": "规格",
+        "name": "New FAS/V6200 Model Highlights HA Pairs",
+        "value": "Note: Flash Cache not included in base"
+      },
+      {
+        "section": "规格",
+        "name": "FAS/V6200 Slot Configuration Rules",
+        "value": "FAS/V6290 bundles include boards in slots 11 and 12"
+      },
+      {
+        "section": "规格",
+        "name": "NAS File System Performance Estimates",
+        "value": "FAS/V6290 comparable to FAS/V6280 as both have the same amount of memory"
+      },
+      {
+        "section": "规格",
+        "name": "FAS/V6200 Base Configurations",
+        "value": "FAS/V6290"
+      }
+    ],
+    "summary": "Arrow ECS 材料写 FAS/V6290A 比 FAS/V6280A 多捆绑 16 个 FC 或 SAS 口，槽位 11 和 12 有附加竖板，基础配置不含 Flash Cache，并写两者内存相同。没有单独给出容量和内存数字。",
+    "basis": "库内 V-6290 与 FAS/V6290A 相差连字符和 HA 后缀 A。只抄点名 FAS/V6290 或 FAS/V6290A 的句子，没有把 V6280/A 的 2880/2880 TB、11250 GB 填进这一条。FAS6290 数据表列名是 FAS，未抄。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://doczz.net/doc/4270436/netapp---arrow-ecs",
+      "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf",
+      "https://docs.netapp.com/us-en/ontap-systems/fas/",
+      "https://www.storagereview.com/news/netapp-announces-fas6200-flash-optimized-storage-systems"
+    ],
+    "alias": "V-6290; V6290A",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 7,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-03322",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "NetApp/NetApp",
+    "series": "NearStore",
+    "model": "VTL1200",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "NetApp",
+    "page_url": "https://www.spectra.com/wp-content/uploads/nearstorevtl.pdf",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有找到 NearStore VTL1200 的官网或经销商规格页。Spectra 上的 NearStore VTL 手册列的是 VTL300、VTL700、VTL1400，不是 VTL1200。",
+    "basis": "2006 年新闻稿写过 VTL1200，但论坛式新闻和百科不作为规格来源。SEC 10-K 只给 NearStore VTL 家族 4.5TB 到 168TB，没有拆开 VTL1200。不把 VTL300/700/1400 或新闻稿数字写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.spectra.com/wp-content/uploads/nearstorevtl.pdf",
+      "https://www.sec.gov/Archives/edgar/data/1002047/000095013406013059/f21341e10vk.htm",
+      "https://www.netapp.com/",
+      "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-03320",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "NetApp/NetApp",
+    "series": "NearStore",
+    "model": "VTL600",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "NetApp",
+    "page_url": "https://www.spectra.com/wp-content/uploads/nearstorevtl.pdf",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有找到 NearStore VTL600 的官网或经销商规格页。Spectra 上的 NearStore VTL 手册列的是 VTL300、VTL700、VTL1400，不是 VTL600。",
+    "basis": "2006 年新闻稿写过单控制器的 VTL600，但不作为规格来源。不把后一代 VTL300/700/1400 的数字，或只写到产品族的 10-K 范围，记到这个型号上。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.spectra.com/wp-content/uploads/nearstorevtl.pdf",
+      "https://www.sec.gov/Archives/edgar/data/1002047/000095013406013059/f21341e10vk.htm",
+      "https://www.netapp.com/",
+      "https://learningcenter.netapp.com/content/public/production/wbt/STRSW-WBT-D817MNF/resources/pdf/V-Series_SupportMatrix%5B1%5D.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  }
+]

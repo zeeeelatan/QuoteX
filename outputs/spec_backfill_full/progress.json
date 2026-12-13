@@ -25,7 +25,8 @@
   "next": "存储",
   "storage_applied_batches": [
     1,
-    2
+    2,
+    3
   ],
   "storage_apply": {
     "batch": 1,
