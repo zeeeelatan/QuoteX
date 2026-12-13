@@ -1,0 +1,1451 @@
+[
+  {
+    "standard_id": "STO-00809",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Storage NX",
+    "model": "NX3240",
+    "disposition": "待核",
+    "official_model": "PowerVault NX3240",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://www.dell.com/support/product-details/en-us/product/storage-nx3240/resources/manuals",
+    "pdf_url": "https://dl.dell.com/topicspdf/storage-nx3240_owners-manual_en-us.pdf",
+    "fields": [
+      {
+        "section": "概述",
+        "name": "系统类型",
+        "value": "The NX3240 system is a 2U rack-mount Windows Storage Server system"
+      },
+      {
+        "section": "处理器",
+        "name": "处理器",
+        "value": "The NX3240 system supports up to two Intel Xeon Processor Scalable Family processors."
+      },
+      {
+        "section": "内存",
+        "name": "插槽与容量",
+        "value": "24 DIMM slots supporting up to 384 GB of memory"
+      },
+      {
+        "section": "内存",
+        "name": "DIMM",
+        "value": "The NX3240 system supports up to twenty four 288-pins RDIMMS with speeds of 3200 MT/s or 2666 MT/s with support for memory optimized operation."
+      },
+      {
+        "section": "磁盘",
+        "name": "硬盘数量",
+        "value": "The NX3240 system supports 18 SAS and SATA hard drives."
+      },
+      {
+        "section": "磁盘",
+        "name": "盘位",
+        "value": "Up to 12 3.5-inch (SAS or SATA) front accessible drives in slots 0 to 11; Up to four 3.5-inch (SAS or SATA) mid drives in slots 14 to 17; Up to two 3.5-inch (SAS or SATA) rear accessible drives in slots 12 to 13. The rear accessible drives can also be 2.5-inch (SAS or SATA) in a hybrid carrier."
+      },
+      {
+        "section": "RAID",
+        "name": "内部控制器",
+        "value": "Internal storage controller cards: PowerEdge RAID Controller (PERC) H730P mini"
+      },
+      {
+        "section": "扩展",
+        "name": "PCIe",
+        "value": "The NX3240 system supports up to four PCI express (PCIe) 3.0 expansion cards which are installed on the system board using expansion card risers. This system supports 1B and 2B expansion card risers."
+      },
+      {
+        "section": "电源",
+        "name": "电源",
+        "value": "The NX3240 system supports up to two AC power supply units (PSUs). 750 W AC Platinum, 100–240 V AC, autoranging; 1100 W AC Platinum, 100–240 V AC, autoranging."
+      },
+      {
+        "section": "网络",
+        "name": "板载网口",
+        "value": "The NX3240 system supports up to four Network Interface Controller (NIC) ports that are integrated on the network daughter card (NDC)."
+      },
+      {
+        "section": "外形",
+        "name": "最大重量",
+        "value": "The maximum weight of the NX3240 system with all drives installed is 33.1 kg (72.91 lb)."
+      },
+      {
+        "section": "环境",
+        "name": "工作温度",
+        "value": "10°C to 35°C (50°F to 95°F) with no direct sunlight on the equipment."
+      }
+    ],
+    "summary": "戴尔安装与服务手册标题即为 PowerVault NX3240，正文按该型号给出 2U Windows Storage Server、最多两颗至强可扩展处理器、24 条内存最高 384 GB、18 块 SAS/SATA 盘和双交流电源。",
+    "basis": "手册 Regulatory Model E38S Series、Regulatory Type E38S001，June 2021 Rev. A06。概述写 The NX3240 system is a 2U rack-mount Windows Storage Server system，最多两颗 Intel Xeon Processor Scalable Family、24 DIMM slots supporting up to 384 GB of memory、Two AC power supply units、18 SAS, SATA hard drives。盘位为前 12×3.5 英寸（槽 0–11）、中 4×3.5 英寸（槽 14–17）、后 2 块（槽 12–13，也可为 2.5 英寸混合托架）。内存规格写最多 24 条 288-pin RDIMM，3200 MT/s 或 2666 MT/s；双列 16 GB 在双处理器时最大 384 GB。内部控制器为 PERC H730P mini。电源表列出 750 W AC 与 1100 W AC，均为 Platinum、100–240 V AC autoranging。重量为满配 33.1 kg。工作温度 10°C to 35°C。2019 年配置指南另写最大重量 28.1 kg，未写入本条。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://dl.dell.com/topicspdf/storage-nx3240_owners-manual_en-us.pdf",
+      "https://www.dell.com/support/product-details/en-us/product/storage-nx3240/resources/manuals",
+      "https://www.dell.com/support/manuals/en-us/storage-nx3240/nx3240_ism_pub/documentation-resources?guid=guid-e2aefc7f-a0fc-4f9b-b7c3-3cd940903bda&lang=en-us",
+      "https://i.dell.com/sites/csdocuments/Business_large-Business_Documents/en/dell_emc_storage_nx_windows_nas_series_configuration_guide.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00811",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Storage NX",
+    "model": "NX3340",
+    "disposition": "待核",
+    "official_model": "Dell EMC NX3340",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://www.dell.com/support/manuals/en-us/storage-nx440/nx_support_matrix/nx3340-standard-configurations?guid=guid-e30dfa49-060b-403d-82ec-ed92ed7e8351&lang=en-us",
+    "pdf_url": "https://i.dell.com/sites/csdocuments/Business_large-Business_Documents/en/dell_emc_storage_nx_windows_nas_series_configuration_guide.pdf",
+    "fields": [
+      {
+        "section": "概述",
+        "name": "系统类型",
+        "value": "the Dell EMC NX3340, a 1U gateway appliance based on PowerEdge R640 rack server"
+      },
+      {
+        "section": "集群",
+        "name": "扩展",
+        "value": "It provides built-in clustering and failover capabilities for high availability, can scale to 64 cluster nodes, and supports both file (SMB and NFS) and block (iSCSI) protocols."
+      },
+      {
+        "section": "处理器",
+        "name": "处理器",
+        "value": "Dual; Intel Xeon Silver 4208, 2.1G, 8C/16T, 11MB Cache or Intel Xeon Silver 4214, 2.2G, 12C/24T, 16.5MB Cache"
+      },
+      {
+        "section": "内存",
+        "name": "内存",
+        "value": "Up to 64GB memory"
+      },
+      {
+        "section": "磁盘",
+        "name": "系统盘",
+        "value": "Two or four hot-swap 2.5” NL-SAS or SAS drives for the operating system depending on the level of redundancy desired"
+      },
+      {
+        "section": "磁盘",
+        "name": "出厂配置",
+        "value": "2x2.5” HDDs for OS (RAID 1) or 4x2.5” HDDs for OS (RAID 5)"
+      },
+      {
+        "section": "容量",
+        "name": "内部容量",
+        "value": "Leverages shared storage arrays attached via SAS, iSCSI or FC"
+      },
+      {
+        "section": "协议",
+        "name": "文件访问",
+        "value": "CIFS, NFS, FTP, SMB3.0, SMB Direct (RDMA)"
+      },
+      {
+        "section": "协议",
+        "name": "块访问",
+        "value": "Leverages shared storage backend for block access"
+      },
+      {
+        "section": "系统",
+        "name": "操作系统",
+        "value": "Microsoft Windows Storage Server 2016 Standard Edition"
+      },
+      {
+        "section": "外形",
+        "name": "尺寸与重量",
+        "value": "Height: 42.8mm (1.68”); Width: 482.0mm (18.98”, with rack ears); Maximum Depth: 705.05mm; Maximum weight: 21.9 kg (48.28 lbs)"
+      },
+      {
+        "section": "电源",
+        "name": "电源",
+        "value": "Redundant and non-redundant hot-plug 750W PSU"
+      }
+    ],
+    "summary": "戴尔 2019 年 NX Windows NAS 配置指南把 NX3340 单列为一款基于 PowerEdge R640 的 1U 网关，双路至强 Silver、最高 64GB 内存，系统盘为两块或四块 2.5 英寸盘，容量来自外接阵列，最多 64 节点集群。",
+    "basis": "pdftotext 自 dell_emc_storage_nx_windows_nas_series_configuration_guide.pdf，文末编号 FY20Q3_1408，©2019 Dell Inc.。NX3340 专段写 1U gateway appliance based on PowerEdge R640，可扩到 64 cluster nodes。Table 4 只取 Dell EMC NX3340 列：处理器为 Silver 4208 或 Silver 4214，存储为 2x2.5” HDDs for OS (RAID 1) or 4x2.5” HDDs for OS (RAID 5)，块访问为 Leverages shared storage backend for block access，电源为 hot-plug 750W PSU，高度 42.8mm、最大重量 21.9 kg。Highlights 写 Up to 64GB memory，以及 Two or four hot-swap 2.5” NL-SAS or SAS drives。内部 RAID 该表写 PERC H730 (internal drives)，2019-05 Rev. A02 支持矩阵同型号写 PERC H730p mini，控制器未混入字段。支持矩阵 Table 1 的 NX3340 列另写 Chassis has a total of eight drive bays, but only two or four OS drives are configured as-shipped from the factory，与配置指南的两盘或四盘系统盘一致。未抄 NX3240、NX440 列。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://i.dell.com/sites/csdocuments/Business_large-Business_Documents/en/dell_emc_storage_nx_windows_nas_series_configuration_guide.pdf",
+      "https://dl.dell.com/manuals/all-products/esuprt_storage_int/esuprt_storage_entry_level_midrange/storage-nx430_support-matrix_en-us.pdf",
+      "https://www.dell.com/support/manuals/en-us/storage-nx440/nx_support_matrix/nx3340-standard-configurations?guid=guid-e30dfa49-060b-403d-82ec-ed92ed7e8351&lang=en-us"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00816",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Storage NX",
+    "model": "NX440",
+    "disposition": "待核",
+    "official_model": "Dell EMC NX440",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://www.dell.com/support/manuals/en-us/storage-nx440/nx_support_matrix/introduction?guid=guid-abf54961-e09c-4d14-ad29-f3f8d8422ebf&lang=en-us",
+    "pdf_url": "https://i.dell.com/sites/csdocuments/Business_large-Business_Documents/en/dell_emc_storage_nx_windows_nas_series_configuration_guide.pdf",
+    "fields": [
+      {
+        "section": "概述",
+        "name": "平台",
+        "value": "Based on PowerEdge R340 server platform, the Dell EMC NX440 is a great entry-level NAS solution"
+      },
+      {
+        "section": "处理器",
+        "name": "处理器",
+        "value": "Intel Xeon E-2124, 3.3G, 4C, 8M Cache"
+      },
+      {
+        "section": "内存",
+        "name": "内存",
+        "value": "8GB / 16GB"
+      },
+      {
+        "section": "磁盘",
+        "name": "盘位",
+        "value": "Always 4x3.5” drives identical in capacity and type"
+      },
+      {
+        "section": "容量",
+        "name": "原始容量",
+        "value": "48TB raw capacity (with 12TB NL-SAS, SATA)"
+      },
+      {
+        "section": "磁盘",
+        "name": "可选容量",
+        "value": "SATA 7.2K: 1TB, 2TB, 4TB, 8TB, 10TB, 12TB; NL-SAS 7.2K: 2TB. 4TB, 8TB, 10TB, 12TB"
+      },
+      {
+        "section": "协议",
+        "name": "文件访问",
+        "value": "CIFS, NFS, FTP, SMB3.0, SMB Direct (RDMA)"
+      },
+      {
+        "section": "协议",
+        "name": "块访问",
+        "value": "Microsoft iSCSI target"
+      },
+      {
+        "section": "系统",
+        "name": "操作系统",
+        "value": "Microsoft Windows Storage Server 2016 Standard Edition and Workgroup Edition"
+      },
+      {
+        "section": "RAID",
+        "name": "内部 RAID",
+        "value": "Always four HDDs for OS (RAID 5); PERC H730P (internal drives)"
+      },
+      {
+        "section": "外形",
+        "name": "尺寸与重量",
+        "value": "Height 42.8 mm (1.68 inches); Width: 482.00 mm (18.98 inches) with rack latches; Maximum Depth: 573.6 mm (22.58 inches); Maximum Weight 13.2 kg (29.10 lb)"
+      },
+      {
+        "section": "电源",
+        "name": "电源",
+        "value": "Redundant and non-redundant hot-plug 350W PSU"
+      }
+    ],
+    "summary": "戴尔配置指南把 NX440 单列为一款基于 PowerEdge R340 的 1U 入门 NAS，单颗至强 E-2124，固定四块 3.5 英寸盘，用 12TB 盘时原始容量 48TB，预装 Windows Storage Server 2016 Standard 或 Workgroup。",
+    "basis": "pdftotext 自 2019 年 Dell EMC NX Windows NAS Series Configuration Guide。开篇型号清单写 Dell EMC NX440: 1U NAS appliance that pairs an Intel Xeon Processor E-2124 with up to 48TB of raw disk capacity。专段写 Based on PowerEdge R340，Windows Storage Server 2016 Standard or Workgroup preinstalled，delivers up to 48TB of storage when populated with four 12TB drives。Table 4 只取 NX440 列：Always 4x3.5” drives identical in capacity and type；48TB raw capacity (with 12TB NL-SAS, SATA)；处理器 Intel Xeon E-2124, 3.3G, 4C, 8M Cache；块访问 Microsoft iSCSI target；RAID 为 Always four HDDs for OS (RAID 5) 且 PERC H730P；电源 hot-plug 350W PSU；高度 42.8 mm，最大重量 13.2 kg。External RAID 该列写 Not available。内存 8GB / 16GB 取自 2019-05 Rev. A02 支持矩阵 Table 2 的 NX440 列，同表写 Form Factor 1U rack-mount、Leveraged Server Platform PowerEdge R340。盘容量原文为 “NL-SAS 7.2K: 2TB. 4TB”，句点按原文保留。未抄 NX3240、NX3340 列。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://i.dell.com/sites/csdocuments/Business_large-Business_Documents/en/dell_emc_storage_nx_windows_nas_series_configuration_guide.pdf",
+      "https://dl.dell.com/manuals/all-products/esuprt_storage_int/esuprt_storage_entry_level_midrange/storage-nx430_support-matrix_en-us.pdf",
+      "https://www.dell.com/support/manuals/en-us/storage-nx440/nx_support_matrix/introduction?guid=guid-abf54961-e09c-4d14-ad29-f3f8d8422ebf&lang=en-us"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00817",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Storage NX",
+    "model": "NX480",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://www.dell.com/support/manuals/en-us/storage-nx440/nx_support_matrix/introduction?guid=guid-abf54961-e09c-4d14-ad29-f3f8d8422ebf&lang=en-us",
+    "pdf_url": "https://dl.dell.com/manuals/all-products/esuprt_storage_int/esuprt_storage_entry_level_midrange/storage-nx430_support-matrix_en-us.pdf",
+    "fields": [],
+    "summary": "戴尔 NX 系列支持矩阵和 2019 年配置指南列出的型号是 NX3340、NX3240、NX440、NX430，没有 NX480 的规格。",
+    "basis": "2019-05 Rev. A02《Dell EMC NX Series Product Support Matrix》写 Dell EMC offers the following NX systems：NX3340、NX3240、NX440、NX430，正文各有独立配置节，没有 NX480。2019 年配置指南开篇写 Available in three base models，只列 NX3240、NX3340、NX440。更早的 Windows Storage Server 管理员指南硬件表列出 NX3330、NX3230、NX430，同样没有 NX480。检索 “NX480” 与 PowerVault、Storage NX、Windows Storage Server 没有落到戴尔产品页。中关村在线有一条富士通 NX480，厂商不是戴尔，规格未采用。因此不把 NX440 或其他型号的盘位、容量写到本条。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://dl.dell.com/manuals/all-products/esuprt_storage_int/esuprt_storage_entry_level_midrange/storage-nx430_support-matrix_en-us.pdf",
+      "https://i.dell.com/sites/csdocuments/Business_large-Business_Documents/en/dell_emc_storage_nx_windows_nas_series_configuration_guide.pdf",
+      "https://dl.dell.com/topicspdf/storage-nx430_administrator-guide3_en-us.pdf",
+      "https://www.dell.com/support/manuals/en-us/storage-nx440/nx_support_matrix/introduction?guid=guid-abf54961-e09c-4d14-ad29-f3f8d8422ebf&lang=en-us",
+      "https://detail.zol.com.cn/333/332502/param.shtml"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-00836",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Symmetrix DMX",
+    "model": "DMX800",
+    "disposition": "待核",
+    "official_model": "EMC Symmetrix DMX800",
+    "source_kind": "三方",
+    "source_name": "Spectra",
+    "page_url": "https://www.spectra.com/wp-content/uploads/dmx800.pdf",
+    "pdf_url": "https://www.spectra.com/wp-content/uploads/dmx800.pdf",
+    "fields": [
+      {
+        "section": "概述",
+        "name": "系统",
+        "value": "The EMC Symmetrix DMX800 is a modular rack-mountable storage system that can be configured with up to 120 2Gb/s high-performance Fibre Channel disk drives providing a maximum raw capacity of over 35 TB."
+      },
+      {
+        "section": "架构",
+        "name": "背板",
+        "value": "The 8-slot Direct Matrix backplane accommodates configurations of two global memory directors, two or four channel I/O directors, and two disk I/O directors."
+      },
+      {
+        "section": "性能",
+        "name": "数据通路",
+        "value": "DMX data paths 16-32; DMX data bandwidth 8-16 GB/s; DMX message bandwidth 0.6-1.2 GB/s"
+      },
+      {
+        "section": "处理器",
+        "name": "处理器",
+        "value": "PowerPC CPUs 16-24 1GHz"
+      },
+      {
+        "section": "缓存",
+        "name": "全局内存",
+        "value": "Global Memory 4-64 GB Available in 2, 4, 8, 16 and 32 GB increments"
+      },
+      {
+        "section": "主机",
+        "name": "FC 主机端口",
+        "value": "2Gb/s Fibre Channel host/SAN ports 8-16 8 per Fibre Channel Director"
+      },
+      {
+        "section": "磁盘",
+        "name": "磁盘数量",
+        "value": "2GB/s FC Disk Drives Min Capacity 8 Max Capacity 120"
+      },
+      {
+        "section": "磁盘",
+        "name": "通道",
+        "value": "Disk Channels Min Capacity 8 Max Capacity 16 Each drive supported by 2 channels"
+      },
+      {
+        "section": "保护",
+        "name": "RAID",
+        "value": "RAID 0: Data striped across two to eight hypervolumes; RAID 1: Mirrored pair of two hypervolumes; RAID 1/0: Data striped across four mirrored pairs of hypervolumes; RAID 5: Data striped on four or eight hypervolumes (with rotating parity)"
+      },
+      {
+        "section": "外形",
+        "name": "机柜",
+        "value": "Height 75.0/190.5 in/cm; Width 24.0/61.0 in/cm; Depth 41.9/106.4 in/cm; Weight 1,596/723.9 lb/kg; Power 4.46 kVA"
+      },
+      {
+        "section": "电源",
+        "name": "输入",
+        "value": "Input Voltage (VAC) 200-240, single phase; Frequency (Hz) 47-63"
+      },
+      {
+        "section": "环境",
+        "name": "运行温度",
+        "value": "Temperature (˚F/˚C) 50–90˚F/10–32˚C; Humidity (%), non-condensing 20-80"
+      }
+    ],
+    "summary": "Spectra 转载的 EMC 规格书 C1007.9 标题就是 Symmetrix DMX800，写明最多 120 块 2Gb/s FC 盘、原始容量超过 35 TB、全局内存 4–64 GB。",
+    "basis": "pdftotext 自 spectra.com 上的 dmx800.pdf。页眉为 Specification Sheet / EMC Symmetrix DMX800，页脚 © Copyright 2002, 2005 EMC Corporation，Published in the USA. 04/05，Specification Sheet C1007.9。正文按该型号给出 8 槽 Direct Matrix、16–32 条数据通路、PowerPC 16–24 颗 1GHz、全局内存 4–64 GB、FC 主机口 8–16、磁盘 8–120、机柜高 75.0 in、满配功率 4.46 kVA、输入 200–240 VAC 单相。戴尔支持站 Symmetrix 手册页和新闻稿没有这份 DMX800 规格表，故来源记三方、置信度低。未把 DMX1000 或 DMX2000 的盘数写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.spectra.com/wp-content/uploads/dmx800.pdf",
+      "https://www.dell.com/support/product-details/en-us/product/symmetrix/resources/manuals",
+      "https://www.dell.com/en-us/dt/corporate/newsroom/announcements/2006/10/10232006-4656.htm"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-00822",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Symmetrix DMX",
+    "model": "DMX2000",
+    "disposition": "待核",
+    "official_model": "EMC Symmetrix DMX2000",
+    "source_kind": "三方",
+    "source_name": "Spectra",
+    "page_url": "https://www.spectra.com/wp-content/uploads/dmx2000.pdf",
+    "pdf_url": "https://www.spectra.com/wp-content/uploads/dmx2000.pdf",
+    "fields": [
+      {
+        "section": "概述",
+        "name": "系统",
+        "value": "The EMC Symmetrix DMX2000 is a double-bay storage system that can be configured with up to 288 2Gb/s high-performance Fibre Channel disk drives providing a maximum raw capacity of over 86 TB."
+      },
+      {
+        "section": "架构",
+        "name": "背板",
+        "value": "The 24-slot Direct Matrix backplane accommodates configurations of up to eight global memory directors, up to twelve channel I/O directors, and either four or eight dedicated disk I/O directors."
+      },
+      {
+        "section": "性能",
+        "name": "数据通路",
+        "value": "DMX data paths 32-128; DMX data bandwidth 16-64 GB/s; DMX message bandwidth 3.2-6.4 GB/s"
+      },
+      {
+        "section": "处理器",
+        "name": "处理器",
+        "value": "PowerPC CPUs 20-116 1GHz"
+      },
+      {
+        "section": "缓存",
+        "name": "全局内存",
+        "value": "Global Memory 4-256 GB Available in 2, 4, 8, 16 and 32 GB increments"
+      },
+      {
+        "section": "主机",
+        "name": "通道导演",
+        "value": "The Symmetrix DMX2000 supports up to twelve (12) high-speed Channel I/O Directors with four SMP-driven pipeline slices each."
+      },
+      {
+        "section": "主机",
+        "name": "FC 主机端口",
+        "value": "2Gb/s Fibre Channel host/SAN ports 16-96 8 per Fibre Channel Director"
+      },
+      {
+        "section": "磁盘",
+        "name": "磁盘数量",
+        "value": "2GB/s FC Disk Drives Min Capacity 128 Max Capacity 288"
+      },
+      {
+        "section": "保护",
+        "name": "RAID",
+        "value": "RAID 1: Mirrored pair of two hypervolumes; RAID 1/0: Data striped across four mirrored pairs of hypervolumes"
+      },
+      {
+        "section": "外形",
+        "name": "机柜",
+        "value": "Height 75.4/191.5 in/cm; Width 48.0/121.9 in/cm; Depth 37.5/95.3 in/cm; Weight 3,154/1,433 lb/kg; Power 9.5 kVA"
+      },
+      {
+        "section": "电源",
+        "name": "输入",
+        "value": "Input Voltage (VAC) 200-240"
+      },
+      {
+        "section": "环境",
+        "name": "运行环境",
+        "value": "Temperature (˚F/˚C) 50–90˚F/10–32˚C; Humidity (%), non-condensing 20-80; Raised Floor Recommended"
+      }
+    ],
+    "summary": "Spectra 转载的 EMC 规格书 C1004.9 标题为 Symmetrix DMX2000，双机柜，最多 288 块 2Gb/s FC 盘，原始容量超过 86 TB，全局内存 4–256 GB。",
+    "basis": "pdftotext 自 spectra.com/wp-content/uploads/dmx2000.pdf。页脚 © Copyright 2002, 2005 EMC Corporation，04/05，Specification Sheet C1004.9。开篇写 double-bay、up to 288 2Gb/s Fibre Channel disk drives、maximum raw capacity of over 86 TB。数据通路 32–128，带宽 16–64 GB/s，PowerPC CPUs 20–116 1GHz，全局内存 4–256 GB，FC 主机口 16–96，磁盘最少 128、最多 288。外形表该型号一行：高 75.4/191.5 in/cm，宽 48.0/121.9，深 37.5/95.3，重量 3,154/1,433 lb/kg，功率 9.5 kVA。输入电压表各列均为 200–240。戴尔官网未再挂出该 PDF。未抄 DMX800、DMX3000 的盘数。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.spectra.com/wp-content/uploads/dmx2000.pdf",
+      "https://www.dell.com/support/product-details/en-us/product/symmetrix/resources/manuals"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00827",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Symmetrix DMX",
+    "model": "DMX3000",
+    "disposition": "待核",
+    "official_model": "EMC Symmetrix DMX3000",
+    "source_kind": "三方",
+    "source_name": "Spectra",
+    "page_url": "https://www.spectra.com/wp-content/uploads/dmx3000.pdf",
+    "pdf_url": "https://www.spectra.com/wp-content/uploads/dmx3000.pdf",
+    "fields": [
+      {
+        "section": "概述",
+        "name": "系统",
+        "value": "The EMC Symmetrix DMX3000 is a triple-bay storage system that can be configured with up to 576 2Gb/s high-performance Fibre Channel disk drives providing a maximum raw capacity of over 172 TB."
+      },
+      {
+        "section": "架构",
+        "name": "背板",
+        "value": "The 24-slot Direct Matrix backplane accommodates configurations of up to eight global memory directors, up to eight channel I/O directors, and eight dedicated disk I/O directors."
+      },
+      {
+        "section": "性能",
+        "name": "数据通路",
+        "value": "DMX data paths 32-128; DMX data bandwidth 16-64GB/s; DMX message bandwidth 4.0-6.4 GB/s"
+      },
+      {
+        "section": "处理器",
+        "name": "处理器",
+        "value": "PowerPC CPUs 40-100 1GHz"
+      },
+      {
+        "section": "缓存",
+        "name": "全局内存",
+        "value": "Global Memory 8-256 GB Available in 2, 4, 8, 16 and 32 GB increments"
+      },
+      {
+        "section": "主机",
+        "name": "FC 主机端口",
+        "value": "2Gb/s Fibre Channel host/SAN ports 16-64 8 per Fibre Channel Director"
+      },
+      {
+        "section": "磁盘",
+        "name": "磁盘数量",
+        "value": "2GB/s FC Disk Drives Min Capacity 289 Max Capacity 576"
+      },
+      {
+        "section": "保护",
+        "name": "RAID",
+        "value": "RAID 1: Mirrored pair of two hypervolumes; RAID 1/0: Data striped across four mirrored pairs of hypervolumes"
+      },
+      {
+        "section": "外形",
+        "name": "机柜",
+        "value": "Height 75.4/191.5 in/cm; Width 70.3/178.6 in/cm; Depth 37.5/95.3 in/cm; Weight 4,606/2,094 lb/kg; Power 15.2 kVA"
+      },
+      {
+        "section": "电源",
+        "name": "输入",
+        "value": "Input Voltage (VAC) 200-240"
+      },
+      {
+        "section": "电源",
+        "name": "冗余",
+        "value": "Redundant main and auxiliary power connections; 2 (N+1) power supply redundancy"
+      },
+      {
+        "section": "环境",
+        "name": "运行环境",
+        "value": "Temperature (˚F/˚C) 50–90˚F/10–32˚C; Humidity (%), non-condensing 20-80; Raised Floor Recommended"
+      }
+    ],
+    "summary": "Spectra 转载的 EMC 规格书 C1049.8 标题为 Symmetrix DMX3000，三机柜，最多 576 块 2Gb/s FC 盘，原始容量超过 172 TB，全局内存 8–256 GB。",
+    "basis": "pdftotext 自 spectra.com/wp-content/uploads/dmx3000.pdf。页脚 © Copyright 2002, 2005 EMC Corporation，04/05，Specification Sheet C1049.8。开篇写 triple-bay、up to 576 2Gb/s drives、maximum raw capacity of over 172 TB。数据带宽原文为 16-64GB/s，PowerPC CPUs 40–100 1GHz，全局内存 8–256 GB，FC 主机口 16–64，磁盘最少 289、最多 576。外形表：高 75.4/191.5 in/cm，宽 70.3/178.6，重量 4,606/2,094 lb/kg，功率 15.2 kVA。输入电压 200–240。戴尔官网未再挂出该 PDF。未抄 DMX2000 的 288 盘或 DMX800 的 120 盘。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.spectra.com/wp-content/uploads/dmx3000.pdf",
+      "https://www.dell.com/support/product-details/en-us/product/symmetrix/resources/manuals"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00835",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Symmetrix DMX",
+    "model": "DMX-4 950",
+    "disposition": "待核",
+    "official_model": "EMC Symmetrix DMX-4 950",
+    "source_kind": "三方",
+    "source_name": "Spectra",
+    "page_url": "https://www.spectra.com/wp-content/uploads/dmx4950.pdf",
+    "pdf_url": "https://www.spectra.com/wp-content/uploads/dmx4950.pdf",
+    "fields": [
+      {
+        "section": "概述",
+        "name": "容量",
+        "value": "It can be configured with as few as 32 4 Gb/s high-performance Fibre Channel disk drives, up to 120 disk drives in a single cabinet."
+      },
+      {
+        "section": "容量",
+        "name": "扩展",
+        "value": "The DMX-4 950 system’s incrementally expandable packaging facilitates the online addition of an additional independent storage bay containing an additional 240 drives for a total system capacity of 360 disk drives providing a maximum raw capacity of over 360 TB."
+      },
+      {
+        "section": "架构",
+        "name": "背板",
+        "value": "The eight-slot Direct Matrix backplane accommodates configurations of two global memory directors, two or four channel/disk I/O directors, and two front-end/back-end adapters."
+      },
+      {
+        "section": "性能",
+        "name": "数据通路",
+        "value": "DMX data paths 16–32; DMX data bandwidth 16–32 GB/s; DMX message bandwidth 0.6–1.6 GB/s"
+      },
+      {
+        "section": "处理器",
+        "name": "处理器",
+        "value": "PowerPC processors 16–32 Four dual 1.3 GHz processor complexes per director"
+      },
+      {
+        "section": "缓存",
+        "name": "全局内存",
+        "value": "Global Memory 16–128 GB Available in 8, 16, 32 and 64 GB increments"
+      },
+      {
+        "section": "主机",
+        "name": "FC 主机端口",
+        "value": "4 Gb/s Fibre Channel host/SAN ports 8–16 8 front-end ports per Channel/Disk Director pair"
+      },
+      {
+        "section": "磁盘",
+        "name": "磁盘数量",
+        "value": "2/4 Gb/s FC Disk Drives Min 32 Max 360 Each drive supported by 2 disk channels for redundancy"
+      },
+      {
+        "section": "保护",
+        "name": "RAID",
+        "value": "RAID 1: Mirrored pair of two hypervolumes; RAID 1/0: Data striped across four mirrored pairs of hypervolumes; RAID 5: Data striped on four or eight hypervolumes with rotating parity; RAID 6: Data striped on 8 or 16 hypervolumes with dual rotating parity"
+      },
+      {
+        "section": "外形",
+        "name": "系统柜",
+        "value": "System Bay Height 76.66/194.7 in/cm; Width 24.02/61.0 in/cm; Depth 41.16/104.5 in/cm; Weight 1,879/852.3 lb/kg; Power 4.7 kVA"
+      },
+      {
+        "section": "电源",
+        "name": "输入",
+        "value": "Input Voltage (VAC) 200–240 for 3-phase (Delta—4 Wire) and 3-phase (Wye—5 Wire); 208-240 single-phase North America; 220-230-240 single-phase International"
+      },
+      {
+        "section": "环境",
+        "name": "运行温度",
+        "value": "Temperature (oF/oC) 50–90/10–32"
+      }
+    ],
+    "summary": "Spectra 转载的 EMC 规格书 C1165.4 标题为 Symmetrix DMX-4 950，单柜最多 120 块盘，加扩展柜后共 360 块盘，原始容量超过 360 TB，全局内存 16–128 GB。",
+    "basis": "pdftotext 自 spectra.com/wp-content/uploads/dmx4950.pdf。页脚 © Copyright 2007, 2008 EMC Corporation，Published in the USA.04/08，Specification Sheet C1165.4，标题 EMC Symmetrix DMX-4 950。开篇写最少 32 块 4 Gb/s FC 盘、单柜最多 120 块，再加一个存储柜 240 块，系统合计 360 块、原始容量 over 360 TB。全局内存 16–128 GB，处理器 16–32 个、每个导演四个双核 1.3 GHz PPC。磁盘表 Min 32 Max 360。系统柜高 76.66/194.7 in/cm，重量 1,879/852.3 lb/kg，功率 4.7 kVA。同站另一份 C1166 是整代 DMX-4（最多 2,400 盘），没有写入本条。戴尔官网未再挂出 C1165.4。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.spectra.com/wp-content/uploads/dmx4950.pdf",
+      "https://www.spectra.com/wp-content/uploads/dmx4.pdf",
+      "https://www.dell.com/support/product-details/en-us/product/symmetrix/resources/manuals"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00878",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "VMAX",
+    "model": "VMAX 40K",
+    "disposition": "待核",
+    "official_model": "EMC VMAX 40K",
+    "source_kind": "三方",
+    "source_name": "Base IT",
+    "page_url": "https://www.baseitltd.com/assets/uploaded/files/documents/h10989-symmetrix-vmax-40k-ss.pdf",
+    "pdf_url": "https://www.baseitltd.com/assets/uploaded/files/documents/h10989-symmetrix-vmax-40k-ss.pdf",
+    "fields": [
+      {
+        "section": "引擎",
+        "name": "单引擎上限",
+        "value": "Four six-core 2.8 GHz Intel Xeon processors; Up to 256 GB of cache memory; Virtual Matrix bandwidth: 50 GB/s; PCIe Gen 2 I/O interconnect"
+      },
+      {
+        "section": "系统",
+        "name": "系统上限",
+        "value": "Eight VMAX 40K engines; 2 TB of memory; Virtual Matrix bandwidth: 400 GB/s"
+      },
+      {
+        "section": "架构",
+        "name": "互联",
+        "value": "Industry-standard RapidIO fabric (dual redundant fabric interconnect; Virtual Matrix Architecture is extensible to other standard interconnects)"
+      },
+      {
+        "section": "主机",
+        "name": "前端端口",
+        "value": "VMAX 40K systems are available in configurations supporting up to eight VMAX 40K engines with a maximum of 128 front-end ports."
+      },
+      {
+        "section": "主机",
+        "name": "FC 主机端口",
+        "value": "8 Gb/s Fibre Channel Host/ SAN Ports 4-128 per array, 4-16 ports per engine"
+      },
+      {
+        "section": "容量",
+        "name": "机柜与可用容量",
+        "value": "EMC VMAX 40K systems are available in two to 11-bay configurations for up to four petabytes of usable storage capacity in a single system."
+      },
+      {
+        "section": "磁盘",
+        "name": "高密度",
+        "value": "VMAX 40K high-density configurations support up to 3,200 drives, consuming 33 percent less space, 35 percent less weight, and 27 percent less power compared with 3.5-inch drives."
+      },
+      {
+        "section": "磁盘",
+        "name": "容量表盘数",
+        "value": "# OF DRIVES MIN 42 MAX 2,400"
+      },
+      {
+        "section": "磁盘",
+        "name": "驱动器",
+        "value": "The VMAX 40K drive infrastructure is architected with 4 Gb/s dual-ported Fibre Channel drives, Enterprise Flash drives, and SAS drives, each supported by two independent I/O channels with automatic failover and fault isolation"
+      },
+      {
+        "section": "外形",
+        "name": "四引擎系统柜",
+        "value": "4-Engine System Bay HEIGHT 76/194.7 in/cm; WIDTH 30/76.2 in/cm; DEPTH 42/106.7 in/cm; WEIGHT 1,703/850 lb/kg; POWER 3.9 kVA; COOLING 12,900 BTU/hr"
+      },
+      {
+        "section": "布局",
+        "name": "系统柜分散",
+        "value": "System bay dispersion allows customers to separate a single VMAX 40K array utilizing two system bays dispersed by up to 82 feet (25 meters, measured from system bay to system bay)"
+      },
+      {
+        "section": "电源",
+        "name": "输入电压",
+        "value": "INPUT VOLTAGE (VAC) 200-240; FREQUENCY (HZ) 50-60"
+      }
+    ],
+    "summary": "Base IT 转载的 EMC 规格书 H10989.3 标题为 VMAX 40K，单引擎四颗六核 2.8 GHz 至强、缓存最高 256 GB，整机最多八引擎、2 TB 内存、128 个前端端口。",
+    "basis": "pdftotext 自 baseitltd.com 上的 h10989-symmetrix-vmax-40k-ss.pdf。页脚 © Copyright 2012, 2013, 2014 EMC Corporation，Published in the USA. 5/14 Specification Sheet H10989.3。引擎上限、系统上限、RapidIO、128 个前端端口、8 Gb/s FC 4–128 口、两到 11 个机柜、最多 4 PB 可用容量均写在 VMAX 40K 名下。侧栏写高密度配置 up to 3,200 drives；系统容量表另写 # OF DRIVES 最少 42、最多 2,400，两处都按原文保留。四引擎系统柜高 76/194.7 in/cm、功率 3.9 kVA。输入电压 200–240 VAC、50–60 Hz。同页 D@RE 一段写的是 VMAX 20K engine model，未写入。戴尔支持页有 VMAX 10K/20K/40K 文档集说明，但当前下载到的规格数字来自这份转载 PDF，故置信度低。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.baseitltd.com/assets/uploaded/files/documents/h10989-symmetrix-vmax-40k-ss.pdf",
+      "https://www.dunaelektronika.com/cms/upload/image/product_pdf/478_1.pdf",
+      "https://www.dell.com/support/product-details/en-pr/product/symmetrix-vmaxvmax-20k/resources/manuals",
+      "https://www.dell.com/en-uk/dt/storage/vmax.htm"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00826",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Symmetrix DMX",
+    "model": "DMX-3 950",
+    "disposition": "待核",
+    "official_model": "Symmetrix DMX-3 model 950",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://www.dell.com/en-us/dt/corporate/newsroom/announcements/2006/10/10232006-4656.htm",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "概述",
+        "name": "定位",
+        "value": "The Symmetrix DMX-3 model 950 offers customers a new, cost-effective entry point for enterprise-class storage, delivering the full performance, functionality and availability of Symmetrix DMX-3 systems in a compact footprint for maximum storage density and power/cooling efficiency."
+      },
+      {
+        "section": "架构",
+        "name": "架构",
+        "value": "The Symmetrix DMX-3 model 950 uses EMC's Direct Matrix Architecture to deliver superior, predictable and reliable performance for data-intensive work loads."
+      },
+      {
+        "section": "容量",
+        "name": "磁盘与容量",
+        "value": "scaling both performance and capacity from 32 disk drives to 360 disk drives to store and protect up to 180 terabytes of data."
+      },
+      {
+        "section": "磁盘",
+        "name": "盘型",
+        "value": "The Symmetrix DMX-3 model 950 supports both 300 gigabyte and 500 gigabyte disk drives simultaneously."
+      },
+      {
+        "section": "可靠性",
+        "name": "冗余",
+        "value": "The Symmetrix DMX-3 model 950 hardware design is fully fault-tolerant, offering component-level redundancy and the ability to replace all critical system components without affecting information availability or performance."
+      }
+    ],
+    "summary": "戴尔 2006 年 10 月 23 日新闻稿点名 Symmetrix DMX-3 model 950，从 32 块盘扩到 360 块盘，可存储并保护最多 180 TB，同时支持 300 GB 和 500 GB 盘。",
+    "basis": "戴尔新闻稿 Hopkinton, Mass. - October 23, 2006，标题 New EMC Symmetrix DMX 3 950。正文写 The Symmetrix DMX-3 model 950，compact footprint，Direct Matrix Architecture，from 32 disk drives to 360 disk drives to store and protect up to 180 terabytes of data，同时支持 300 gigabyte and 500 gigabyte disk drives，硬件 fully fault-tolerant、component-level redundancy。同站 Spectra 上的 C1304.6 / H1304.10 是整代 DMX-3（最少 96 盘、最多 1,920 或 2,400 盘），没有 950 型号，未写入。C1165.4 是 DMX-4 950，代际不同，未写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.dell.com/en-us/dt/corporate/newsroom/announcements/2006/10/10232006-4656.htm",
+      "https://www.spectra.com/wp-content/uploads/dmx3.pdf",
+      "https://www.spectra.com/wp-content/uploads/dmx3950.pdf",
+      "https://www.spectra.com/wp-content/uploads/dmx4950.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 5,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-00906",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "VNX",
+    "model": "VNX-VSS100",
+    "disposition": "待核",
+    "official_model": "VNX-VSS100",
+    "source_kind": "官网",
+    "source_name": "EMC",
+    "page_url": "https://www.dell.com/support/product-details/en-us/product/vnx-vss100/resources/manuals",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "配置",
+        "name": "基本配置",
+        "value": "VNX-VSS100 24TB base configuration: DPE (3U) + Power Supply (1U)"
+      },
+      {
+        "section": "磁盘",
+        "name": "最少/最多",
+        "value": "MIN/MAX DRIVES 6/120"
+      },
+      {
+        "section": "机箱",
+        "name": "阵列机箱",
+        "value": "3U Disk Processor Enclosure (Holds 15x3.5” drives)"
+      },
+      {
+        "section": "扩展",
+        "name": "DAE",
+        "value": "15x3.5” NL-SAS drives–3 U"
+      },
+      {
+        "section": "电源",
+        "name": "备用电源",
+        "value": "STANDBY POWER SYSTEM 1U 1.2KW"
+      },
+      {
+        "section": "保护",
+        "name": "RAID",
+        "value": "RAID OPTIONS 5/6"
+      },
+      {
+        "section": "处理器",
+        "name": "CPU 与内存",
+        "value": "CPU/MEMORY PER ARRAY Intel Xeon 5600/16 GB"
+      },
+      {
+        "section": "主机",
+        "name": "板载端口",
+        "value": "EMBEDDED USABLE IO PORTS PER ARRAY 4 FC ports or 2 FC ports/SP (auto-negotiate 2/4/8Gb/s); 1 GB ISCSI MAX TOTAL PORTS PER ARRAY 8"
+      },
+      {
+        "section": "容量",
+        "name": "功能上限",
+        "value": "VNX-VSS100 FUNCTIONAL LIMITS: MAX RAW CAPACITY 480 TB; MAX SAN HOSTS 2,048; MAX NUMBER OF POOLS 20; MAX NUMBER OF LUNS 2,048; MAX LUN SIZE 16 TB (Virtual Pool LUN)"
+      },
+      {
+        "section": "磁盘",
+        "name": "Vault",
+        "value": "VNX-VSS100 requires a minimum of four “vault” drives (Near-line SAS)"
+      },
+      {
+        "section": "外形",
+        "name": "DPE 尺寸",
+        "value": "VNX-VSS DPE (15x3.5” drives): Height 5.25 in/13.34 cm; Width 17.5 in/44.45 cm; Depth 24.25 in/61.6 cm; Weight Full: 96.8/44.0; Empty: 61.8/28.1"
+      },
+      {
+        "section": "电源",
+        "name": "DPE 交流",
+        "value": "AC Line Voltage 100 to 240 Vac± 10%, single-phase, 47 to 63 Hz; Power Consumption (operating maximum) 599 VA (574 W) max"
+      }
+    ],
+    "summary": "EMC 规格书 H13311.5 把 VNX-VSS100 单列为视频监控存储，基本配置是 3U DPE 加 1U 电源，盘数 6/120，原始容量上限 480 TB，每阵列至强 5600 和 16 GB 内存。",
+    "basis": "pdftotext 自 2016-01-31 存档的 http://www.emc.com/collateral/data-sheet/h13311-vnx-vss-ss.pdf。页脚 © Copyright 2014, 2015 EMC Corporation，Published in the USA. 6/15 Specification Sheet H13311.5。脚注写 VNX-VSS100 24TB base configuration: DPE (3U) + Power Supply (1U)。规格表型号列为 VNX-VSS100：MIN/MAX DRIVES 6/120，3U DPE 容纳 15 块 3.5 英寸盘，RAID 5/6，Intel Xeon 5600/16 GB，板载 4 个 FC 口或每 SP 2 个 FC 口（2/4/8Gb/s），1 Gb iSCSI 整机最多 8 口。专节 VNX-VSS100 FUNCTIONAL LIMITS 写最大原始容量 480 TB、最多 2,048 个 SAN 主机、最大 LUN 16 TB。后端段点名 VNX-VSS100 requires a minimum of four vault drives。DPE 电气与尺寸写在 VNX-VSS DPE (15x3.5” drives) 下：高 5.25 in，满配重量 96.8/44.0 lb/kg，功耗 599 VA (574 W) max。同页脚注的 VNX-VSS200 120TB 基本配置没有写入。戴尔支持页仍挂着 VNX-VSS100，并列出 VNX-VSS100 Installation Guide，但现行页没有这组数字。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "高",
+    "searched_urls": [
+      "https://web.archive.org/web/20160131083335id_/http://www.emc.com/collateral/data-sheet/h13311-vnx-vss-ss.pdf",
+      "https://www.dell.com/support/product-details/en-us/product/vnx-vss100/resources/manuals",
+      "http://www.emc.com/collateral/data-sheet/h13311-vnx-vss-ss.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-03239",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Unity",
+    "model": "D3122F",
+    "disposition": "待核",
+    "official_model": "D3122F",
+    "source_kind": "三方",
+    "source_name": "Express Computer Systems",
+    "page_url": "https://expresscomputersystems.com/products/d3122f",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "部件号",
+        "value": "Part Number: D3122F"
+      },
+      {
+        "section": "产品",
+        "name": "订货描述",
+        "value": "Unity 2U 25x2.5 Drive DAE FLD Rck"
+      },
+      {
+        "section": "磁盘",
+        "name": "盘位",
+        "value": "Drive Bays: 25x 2.5in hot-swap"
+      },
+      {
+        "section": "接口",
+        "name": "接口",
+        "value": "Interface: 12Gb/s SAS"
+      },
+      {
+        "section": "控制",
+        "name": "链路控制卡",
+        "value": "Link Control Cards: 2x 12Gb/s SAS LCC (A and B)"
+      },
+      {
+        "section": "电源",
+        "name": "电源",
+        "value": "Power: 2x power supply/cooling modules"
+      },
+      {
+        "section": "平台",
+        "name": "平台",
+        "value": "Platform: Dell EMC Unity All Flash and Unity Hybrid"
+      },
+      {
+        "section": "外形",
+        "name": "形态与尺寸",
+        "value": "Form Factor: 2U, 3.40 x 17.50 x 14.0 in"
+      },
+      {
+        "section": "外形",
+        "name": "重量",
+        "value": "Weight: 44.61 lb (20.23 kg) with 25 drives"
+      }
+    ],
+    "summary": "经销商页和 IT Price 都把订货码 D3122F 写成 Unity 的 2U、25 个 2.5 英寸盘位 DAE，接口 12Gb/s SAS，带两块链路控制卡和两套电源冷却模块。",
+    "basis": "Express Computer Systems 产品页标题为 Refurbished D3122F - Dell EMC Unity 25x 2.5in 12Gb SAS 2U Disk Array Enclosure (DAE)，Quick Specs 写 25x 2.5in hot-swap、12Gb/s SAS、2x 12Gb/s SAS LCC (A and B)、2x power supply/cooling modules、Platform Dell EMC Unity All Flash and Unity Hybrid、Form Factor 2U, 3.40 x 17.50 x 14.0 in、Weight 44.61 lb (20.23 kg) with 25 drives，Part Number D3122F。IT Price 同一型号代码的 DESCRIPTION 为 Unity 2U 25x2.5 Drive DAE FLD Rck，与 2U、25 个 2.5 英寸、现场机架一致；标价未写入。该页下方出现的 CPU QTY 4 CPUs 是页面模板，不属于这块 DAE，未写入。戴尔 Unity 硬件信息指南写了 2U 25 盘 DAE 的电源，但正文没有印出 D3122F，那些电流和瓦数未写入。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "低",
+    "searched_urls": [
+      "https://expresscomputersystems.com/products/d3122f",
+      "https://itprice.com/emc/d3122f.html",
+      "https://www.dell.com/support/manuals/en-us/unity-300f/unity_p_unity_platforms_hardware_information_specs/disk-array-enclosures?guid=guid-312bd195-233e-4ad0-bf37-d26890b0c1af&lang=en-us",
+      "https://www.core4solutions.com/products/unity-25-x-2-5-tae-expansion-array-12gbps-sas"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 9,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-03127",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "VNX",
+    "model": "VNXB6GSDAE25F",
+    "disposition": "完全匹配",
+    "official_model": "VNXB6GSDAE25F",
+    "source_kind": "三方",
+    "source_name": "Primenet",
+    "page_url": "https://www.primenetgmbh.com/products/dell-emc/vnxb6gsdae25f",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "产品名称",
+        "value": "Dell EMC VNXB 25X2.5 6G SAS EXP DAE-FIELD INST"
+      },
+      {
+        "section": "产品",
+        "name": "货号",
+        "value": "Artikelnummer VNXB6GSDAE25F"
+      },
+      {
+        "section": "产品",
+        "name": "型号",
+        "value": "Modellnummer VNXB6GSDAE25F"
+      },
+      {
+        "section": "产品",
+        "name": "类别",
+        "value": "Kategorie DAE"
+      },
+      {
+        "section": "产品",
+        "name": "厂商",
+        "value": "Hersteller Dell EMC"
+      }
+    ],
+    "summary": "Primenet 的戴尔易安信备件页把货号 VNXB6GSDAE25F 写成 25 个 2.5 英寸、6G SAS 的扩展 DAE，并标明 FIELD INST。",
+    "basis": "Primenet 产品页标题 Dell EMC VNXB 25X2.5 6G SAS EXP DAE-FIELD INST，Artikelnummer 与 Modellnummer 都是 VNXB6GSDAE25F，Kategorie DAE，Hersteller Dell EMC。页内没有盘位表、电源或尺寸，只采用产品名称里写出的 25X2.5、6G SAS、EXP DAE、FIELD INST。VNX 系列规格书里的 25 x 2.5 英寸 DAE 一行没有这个订货码，未把该行的 FLASH/SAS/NL-SAS 混入。Inside Systems 把 VNXB6GSDAE25F 列为另一部件号 V2-DAE-N-25-A 的替代号，未改用那个名称。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.primenetgmbh.com/products/dell-emc/vnxb6gsdae25f",
+      "https://insidesystems.com/product/v2-dae-n-25-a/",
+      "https://corerex.com/product/emc-vnxb6gsdae25-vnxb-2u-25x25in-6g-sas-ssd-dae-disk-array-enclosure",
+      "https://www.baseitltd.com/assets/uploaded/files/documents/h8514-vnx-series-ss.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "VNXB6GSDAE25F",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 5,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 4040,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-00818",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Symmetrix DMX",
+    "model": "DMX-1",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "已核对的 EMC DMX、DMX-3、DMX-4 规格书和戴尔 Symmetrix 支持页都没有名为 DMX-1 的型号。",
+    "basis": "Spectra 上的规格书分别是 DMX800（C1007.9）、DMX1000（C999.9）、DMX2000（C1004.9）、DMX3000（C1049.8）、DMX-3（C1304.6）和 DMX-4（C1166），没有 DMX-1。Quest 软件兼容清单只写 DMX、DMX2、DMX3，也没有 DMX-1，且没有硬件规格。戴尔 Symmetrix 支持页和 2006 年 DMX-3 950 新闻稿同样没有这个名称。未把 DMX800 的 120 盘或其他型号参数写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.spectra.com/wp-content/uploads/dmx800.pdf",
+      "https://www.spectra.com/wp-content/uploads/dmx1000.pdf",
+      "https://www.spectra.com/wp-content/uploads/Quest-EMC-Symmetrix.pdf",
+      "https://www.dell.com/support/product-details/en-us/product/symmetrix/resources/manuals"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-00821",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Symmetrix DMX",
+    "model": "DMX-2",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "检索到的 EMC 硬件规格书没有以 DMX-2 为标题的型号参数。",
+    "basis": "DMX800/1000/2000/3000 规格书标题是具体型号，不是 DMX-2。DMX-3、DMX-4 规格书是后一代。Quest 兼容清单有一行 “DMX - Models: DMX, DMX2, DMX3 (5771)”，注明 partial list，没有盘数、缓存或端口，不能当成 DMX-2 的硬件规格。未把 DMX800 或 DMX1000 的参数写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.spectra.com/wp-content/uploads/Quest-EMC-Symmetrix.pdf",
+      "https://www.spectra.com/wp-content/uploads/dmx800.pdf",
+      "https://www.spectra.com/wp-content/uploads/dmx3.pdf",
+      "https://www.spectra.com/wp-content/uploads/dmx4.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-00824",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Symmetrix DMX",
+    "model": "DMX-2G10",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有找到名为 DMX-2G10 的 EMC 存储型号或规格表。",
+    "basis": "检索 DMX-2G10、DMX2G10 没有落到戴尔或 EMC 规格书。已下载的 DMX、DMX-3、DMX-4 规格书型号清单里没有这一字符串。输入变体里的 dmx-2gen10、dmx-2generation 10 是把字母 G 展开成 Generation 的检索式，规格书里没有对应名称，未据此改名或删除。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.spectra.com/wp-content/uploads/dmx800.pdf",
+      "https://www.spectra.com/wp-content/uploads/dmx4.pdf",
+      "https://www.dell.com/support/product-details/en-us/product/symmetrix/resources/manuals"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-00820",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Symmetrix DMX",
+    "model": "DMX1000M2",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "EMC DMX1000 规格书没有 M2 这一后缀，也没有找到 DMX1000M2 的单独规格。",
+    "basis": "pdftotext 的 DMX1000 规格书 C999.9 标题是 EMC Symmetrix DMX1000，正文没有 DMX1000M2 或 DMX1000-M2。连字符或订货后缀可以改名，但没有一份核对过的规格书使用 M2 这个后缀。未把 DMX1000 的 144 块盘和 4–128 GB 内存写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://spectra.com/wp-content/uploads/dmx1000.pdf",
+      "https://www.dell.com/support/product-details/en-us/product/symmetrix/resources/manuals"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-00823",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Symmetrix DMX",
+    "model": "DMX2000M2",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "EMC DMX2000 规格书没有 M2 后缀，没有找到 DMX2000M2 的规格。",
+    "basis": "规格书 C1004.9 标题是 EMC Symmetrix DMX2000，正文没有 DMX2000M2。没有可核对的来源把 M2 写成该型号的订货后缀。未把 DMX2000 的 288 块盘写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.spectra.com/wp-content/uploads/dmx2000.pdf",
+      "https://www.dell.com/support/product-details/en-us/product/symmetrix/resources/manuals"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-00828",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Symmetrix DMX",
+    "model": "DMX3000M2",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "EMC DMX3000 规格书没有 M2 后缀，没有找到 DMX3000M2 的规格。",
+    "basis": "规格书 C1049.8 标题是 EMC Symmetrix DMX3000，正文没有 DMX3000M2。未把 DMX3000 的 576 块盘写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.spectra.com/wp-content/uploads/dmx3000.pdf",
+      "https://www.dell.com/support/product-details/en-us/product/symmetrix/resources/manuals"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-00829",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Symmetrix DMX",
+    "model": "DMX3-1500",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "已核对的 DMX-3 规格书按整代或按导演数量写配置，没有名为 DMX-3 1500 或 DMX3-1500 的型号。",
+    "basis": "C1304.6 与 H1304.10 的标题是 EMC Symmetrix DMX-3，磁盘范围是整代的 96 到 1,920 或 2,400，没有 1500 这个型号。另有网页转载的配置表按 2/4/6/8 个 disk directors 分行，列的是 96–240、192–960、360–1,440、480–1,920 块盘，正文没有 DMX-3 1500。不能把四导演那一列当成 1500。新闻稿里的具体型号是 DMX-3 model 950，不是 1500。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.spectra.com/wp-content/uploads/dmx3.pdf",
+      "https://www.spectra.com/wp-content/uploads/dmx3950.pdf",
+      "https://www.easymanua.ls/emc/symmetrix-dmx-3/manual?p=51",
+      "https://www.dell.com/en-us/dt/corporate/newsroom/announcements/2006/10/10232006-4656.htm"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-00837",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Symmetrix DMX",
+    "model": "DMX801",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "规格书里的型号是 DMX800，没有 DMX801。",
+    "basis": "C1007.9 标题为 EMC Symmetrix DMX800。801 与 800 不是大小写、空格或连字符差别，没有把 DMX800 的 120 块盘改记到 DMX801。戴尔支持和已下载的 DMX 规格书都没有 DMX801。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.spectra.com/wp-content/uploads/dmx800.pdf",
+      "https://www.dell.com/support/product-details/en-us/product/symmetrix/resources/manuals"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-00838",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Symmetrix DMX",
+    "model": "DMX950",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "DMX950 对得上的官方写法有 DMX-3 model 950 和 DMX-4 950 两代，代际数字不同，不能改名。",
+    "basis": "戴尔 2006-10-23 新闻稿写 Symmetrix DMX-3 model 950。规格书 C1165.4 标题是 EMC Symmetrix DMX-4 950。两份材料都带代际数字，库内型号 DMX950 没有 3 或 4。规则要求同一代的数字必须相同，因此不改成其中任一款，也不抄 360 块盘或 180 TB。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.dell.com/en-us/dt/corporate/newsroom/announcements/2006/10/10232006-4656.htm",
+      "https://www.spectra.com/wp-content/uploads/dmx4950.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00876",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "VMAX",
+    "model": "VMAX 25K",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://www.dell.com/support/product-details/en-pr/product/symmetrix-vmaxvmax-20k/resources/manuals",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "戴尔 VMAX 这一代文档集写的是 VMAX 10K、VMAX 20K 和 VMAX 40K，没有 VMAX 25K 的规格。",
+    "basis": "戴尔支持页 “VMAX Family 10K 20K 40K Documentation Set” 以及 “Symmetrix VMAX Family Product Guide (Symmetrix VMAX 10K (SN xxx987xxxx), VMAX 20K, VMAX 40K)” 列出的是 10K、20K、40K。已下载的 H10989.3 是 VMAX 40K 规格书，没有 25K。后一代 VMAX All Flash 的 250F 与 25K 不是同一代数字，未改名。该页没有写成“仅有这三款、25K 不存在”的封闭清单，所以记仍未找到，不记删除候选。未把 40K 的八引擎或 2 TB 内存写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.dell.com/support/product-details/en-pr/product/symmetrix-vmaxvmax-20k/resources/manuals",
+      "https://www.baseitltd.com/assets/uploaded/files/documents/h10989-symmetrix-vmax-40k-ss.pdf",
+      "https://www.dell.com/en-uk/dt/storage/vmax.htm"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-00886",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "VNX",
+    "model": "VNX100-SSD",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "VNX 规格书里的型号是 VNX5200 到 VNX8000，没有 VNX100-SSD。",
+    "basis": "H8514《EMC VNX SERIES UNIFIED STORAGE SYSTEMS》的型号列是 VNX5200、VNX5400、VNX5600、VNX5800、VNX7600、VNX8000。固态盘容量表有 100 GB SSD，那是盘片容量，不是阵列型号 VNX100-SSD。没有把 100 GB SSD 的格式化容量记到本条。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.baseitltd.com/assets/uploaded/files/documents/h8514-vnx-series-ss.pdf",
+      "https://www.dell.com/support/product-details/en-us/product/vnx-vss100/resources/manuals"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-00888",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "VNX",
+    "model": "VNX4PDAE",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有找到订货码或型号 VNX4PDAE 的规格页。",
+    "basis": "VNX 系列规格书的磁盘柜写法是 15 x 3.5 英寸、25 x 2.5 英寸、60 x 3.5 英寸和 120 x 2.5 英寸 DAE，没有 VNX4PDAE。Primenet 与 Inside Systems 能对上的 DAE 订货码是 VNXB6GSDAE25F 一类，不是 VNX4PDAE。未把 25 盘位 DAE 的参数写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.baseitltd.com/assets/uploaded/files/documents/h8514-vnx-series-ss.pdf",
+      "https://www.primenetgmbh.com/products/dell-emc/vnxb6gsdae25f"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  }
+]
