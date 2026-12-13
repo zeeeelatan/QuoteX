@@ -1,0 +1,1308 @@
+[
+  {
+    "standard_id": "STO-01842",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "model": "NAS 9000",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "HPE",
+    "page_url": "https://support.hpe.com/hpesc/public/docDisplay?docId=c00616839&docLocale=en_US",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网写的是 HP StorageWorks NAS 9000s，库内型号少一个 s。",
+    "basis": "support.hpe.com 公告 c00616839 的产品范围列出 HP StorageWorks NAS 9000s，同一段还有 NAS 2000s、NAS 4000s，没有不带 s 的 NAS 9000。Service Release 5.6 快速入门（部件号 366578-006）同样只写 NAS 9000s。多出来的 s 不是大小写、空格或连字符，不改名，也不把 9000s 的机箱和接口写入。psnow 上能打开的是 NAS 2000s（c04283069）、NAS 4000s（c04283086），没有 NAS 9000 的规格页。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://support.hpe.com/hpesc/public/docDisplay?docId=c00616839&docLocale=en_US",
+      "https://www.hpe.com/psnow/doc/c04283086",
+      "https://www.hpe.com/psnow/doc/c04283069"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-01846",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "model": "STORAGEWORKS 2/128",
+    "disposition": "待核",
+    "official_model": "SAN Director 2/128",
+    "source_kind": "官网",
+    "source_name": "HPE",
+    "page_url": "https://h10032.www1.hp.com/ctg/Manual/c00093936.pdf",
+    "pdf_url": "https://h10032.www1.hp.com/ctg/Manual/c00093936.pdf",
+    "fields": [
+      {
+        "section": "可用性",
+        "name": "Redundant Power, Hot Swap Power",
+        "value": "Yes, Yes"
+      },
+      {
+        "section": "可用性",
+        "name": "Redundant Cooling, Hot Swap Cooling",
+        "value": "Yes, Yes"
+      },
+      {
+        "section": "可用性",
+        "name": "Redundant Control Processor",
+        "value": "Yes"
+      },
+      {
+        "section": "维护",
+        "name": "Non-disruptive Code Activation",
+        "value": "Yes"
+      },
+      {
+        "section": "端口",
+        "name": "Non-disruptive Port Expansion",
+        "value": "Yes"
+      },
+      {
+        "section": "可用性",
+        "name": "High Availability (Redundant Active Components)",
+        "value": "Yes"
+      }
+    ],
+    "summary": "设计指南 Table 4 单独一行是 SAN Director 2/128，冗余电源、风扇和控制处理器都是 Yes。",
+    "basis": "已用 curl 下载并用 pdftotext -layout 阅读 h10032 上的 SAN Design Reference Guide（c00093936，2005-01-26）。Table 4 标题是 B-Series switch model features，SAN Director 2/128 独占一行：Redundant Power, Hot Swap 为 Yes, Yes，Redundant Cooling, Hot Swap 为 Yes, Yes，Redundant Control Processor、Non-disruptive Code Activation、Non-disruptive Port Expansion、High Availability 均为 Yes。下一行 Core Switch 2/64 没有抄。库内型号把系列名 StorageWorks 再写了一遍，正式名称还有 SAN Director，不是只差大小写或连字符，不改名。psnow c04284078 页面能打开，PDF 直链超时，端口和 14U 那一段没有从镜像简介补进这条。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://h10032.www1.hp.com/ctg/Manual/c00093936.pdf",
+      "https://www.hpe.com/psnow/doc/c04284078",
+      "https://ftpmirror2.infania.net/sites/ftp.compaq.com/pub/products/storageworks/san/5982-4227EN.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 6,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-01847",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "model": "STORAGEWORKS 2/16",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "HPE",
+    "page_url": "https://h10032.www1.hp.com/ctg/Manual/c00093936.pdf",
+    "pdf_url": "https://h10032.www1.hp.com/ctg/Manual/c00093936.pdf",
+    "fields": [],
+    "summary": "同一本设计指南里，SAN Switch 2/16 和 Edge Switch 2/16 是两个产品名。",
+    "basis": "c00093936 正文把 “SAN Switch 2/16” 和 “Edge Switch 2/16” 都写成具体型号。Table 4 有 SAN Switch 2/16 自己的一行，B 系列安装指南 AA-RR84B-TE 写的是 hp StorageWorks SAN switch 2/16。M 系列另有 Edge Switch 2/16。库内只写 STORAGEWORKS 2/16，系列名又重复粘在前面，不能确定是哪一款，所以不改名，也不把 16 口或 1U 写入。2/16-EL、2/16V、2/16N 是带后缀的别的型号。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://h10032.www1.hp.com/ctg/Manual/c00093936.pdf",
+      "https://www.hpe.com/psnow/doc/c04282851",
+      "http://ftp.zx.net.nz/pub/archive/ftp.compaq.com/pub/products/storageworks/techdoc/fcsanswitch216/AA-RR84B-TE.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "系列里有多款，不能确定是哪一款"
+  },
+  {
+    "standard_id": "STO-01848",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "model": "STORAGEWORKS 2/16V",
+    "disposition": "待核",
+    "official_model": "SAN Switch 2/16V",
+    "source_kind": "三方",
+    "source_name": "Icecat",
+    "page_url": "https://objects.icecat.biz/objects/HP_literature_uk_en_c00603228.pdf",
+    "pdf_url": "https://objects.icecat.biz/objects/HP_literature_uk_en_c00603228.pdf",
+    "fields": [
+      {
+        "section": "端口",
+        "name": "Fibre Channel ports",
+        "value": "16 universal ports"
+      },
+      {
+        "section": "性能",
+        "name": "Performance",
+        "value": "2.125 Gbit/sec line speed, full duplex"
+      },
+      {
+        "section": "架构",
+        "name": "Switch core",
+        "value": "Non-blocking"
+      },
+      {
+        "section": "概述",
+        "name": "Ports",
+        "value": "It delivers sixteen high performance Auto Sensing 1 and 2 Gb Fibre Channel ports."
+      },
+      {
+        "section": "性能",
+        "name": "Capacity",
+        "value": "provides 32 Gb capacity for un-congested sustained, 2 Gb full duplex throughput"
+      },
+      {
+        "section": "机械",
+        "name": "Height",
+        "value": "1.71 in (8.73 cm)"
+      },
+      {
+        "section": "机械",
+        "name": "Width",
+        "value": "16.87 in (42.86 cm)"
+      },
+      {
+        "section": "机械",
+        "name": "Depth",
+        "value": "12.1 in (30.73 cm)"
+      },
+      {
+        "section": "机械",
+        "name": "Weight",
+        "value": "9.4 lb (4.3 kg)"
+      },
+      {
+        "section": "帧",
+        "name": "Maximum frame size",
+        "value": "2112-byte payload"
+      },
+      {
+        "section": "管理",
+        "name": "Management access",
+        "value": "10/100 Ethernet (RJ-45), serial port"
+      },
+      {
+        "section": "电源",
+        "name": "Supported power range",
+        "value": "Nominal 100 to 240 VAC contiguous, 0.5 A for each power supply"
+      }
+    ],
+    "summary": "QuickSpecs DA-11908 的技术规格写 SAN Switch 2/16V 为 16 个通用口、2.125 Gbit/s 全双工。",
+    "basis": "Icecat 上的 HP QuickSpecs《HP StorageWorks SAN Switch 2/16V B-Series Switch Family》，DA-11908 Worldwide Version 10，2005-11-23。技术规格章 Fibre Channel ports 为 16 universal ports，Performance 为 2.125 Gbit/sec line speed, full duplex，Switch core 为 Non-blocking。概述写 sixteen high performance Auto Sensing 1 and 2 Gb Fibre Channel ports，以及 32 Gb capacity。高度单元格原文是 1.71 in (8.73 cm)。同页互操作名单里的 2/32、2/64、2/128 没有抄。库内把 StorageWorks 再贴在 2/16V 前面，正式名称是 SAN Switch 2/16V，不改名。hpe.com QuickSpecs PDF 直链超时，本条用这份转载，置信度低。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://objects.icecat.biz/objects/HP_literature_uk_en_c00603228.pdf",
+      "https://h10032.www1.hp.com/ctg/Manual/c00093936.pdf",
+      "https://ftpmirror2.infania.net/sites/ftp.compaq.com/pub/products/storageworks/san/5982-4227EN.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-01849",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "model": "STORAGEWORKS 2/24",
+    "disposition": "待核",
+    "official_model": "Edge Switch 2/24",
+    "source_kind": "官网",
+    "source_name": "HPE",
+    "page_url": "https://h10032.www1.hp.com/ctg/Manual/c00093936.pdf",
+    "pdf_url": "https://h10032.www1.hp.com/ctg/Manual/c00093936.pdf",
+    "fields": [
+      {
+        "section": "端口",
+        "name": "Min / Max ports",
+        "value": "8, 16, 24"
+      },
+      {
+        "section": "机械",
+        "name": "Size",
+        "value": "1U"
+      },
+      {
+        "section": "可用性",
+        "name": "Redundant Control Processor, Switching",
+        "value": "No"
+      },
+      {
+        "section": "端口",
+        "name": "Non-disruptive Port Expansion",
+        "value": "Yes"
+      },
+      {
+        "section": "可用性",
+        "name": "High Availability (Redundant Active Components)",
+        "value": "No"
+      },
+      {
+        "section": "特性",
+        "name": "Fibre Channel loop",
+        "value": "Edge Switch 2/24 supports Fibre Channel loop connectivity"
+      }
+    ],
+    "summary": "设计指南 Table 9 里 Edge Switch 2/24 自己的一行是 8、16、24 口，高度 1U。",
+    "basis": "c00093936 Table 9 标题 M-Series Switch Model Features。Edge Switch 2/24 这一行 Min/Max ports 为 8, 16, 24，Size 为 1U，Redundant Control Processor 为 No，Non-disruptive Port Expansion 为 Yes，High Availability 为 No。上文单独一句 Edge Switch 2/24 supports Fibre Channel loop connectivity，没有写在 2/12 或 2/32 行上。同一张表的 Edge Switch 2/12、2/32 和 Director 2/64、2/140 没有抄。这份 2005-01 指南里没有 SAN Switch 2/24。库内型号仍是 STORAGEWORKS 2/24，正式名称多了 Edge Switch，不改名。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://h10032.www1.hp.com/ctg/Manual/c00093936.pdf",
+      "https://h10032.www1.hp.com/ctg/Manual/c00093931.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 6,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-01850",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "model": "STORAGEWORKS 2/32",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "HPE",
+    "page_url": "https://h10032.www1.hp.com/ctg/Manual/c00093936.pdf",
+    "pdf_url": "https://h10032.www1.hp.com/ctg/Manual/c00093936.pdf",
+    "fields": [],
+    "summary": "SAN Switch 2/32 和 Edge Switch 2/32 在同一本设计指南里都有，数字相同。",
+    "basis": "c00093936 Table 4 把 SAN Switch 2/32 与 4/32 写在同一行，Table 9 另有 Edge Switch 2/32，Min/Max ports 为 16, 24, 32，Size 为 1.5 U。两行不是同一款。库内 STORAGEWORKS 2/32 没有 SAN 或 Edge，不改名，两行的端口和高度都不写入。psnow 有 SAN Switch 2/32 文档 c04282957，PDF 直链超时。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://h10032.www1.hp.com/ctg/Manual/c00093936.pdf",
+      "https://www.hpe.com/psnow/doc/c04282957",
+      "https://www.teamkci.com/wp-content/uploads/2-32-SAN-Switch.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-01851",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "model": "STORAGEWORKS 2/64",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "HPE",
+    "page_url": "https://h10032.www1.hp.com/ctg/Manual/c00093936.pdf",
+    "pdf_url": "https://h10032.www1.hp.com/ctg/Manual/c00093936.pdf",
+    "fields": [],
+    "summary": "B 系列 Core Switch 2/64 和 M 系列 Director Switch 2/64 是两款。",
+    "basis": "c00093936 Table 4 有 Core Switch 2/64 自己的一行，Table 9 有 Director Switch 2/64，端口写成 33-64、4 port cards，高度 9U。正文还把 Core Switch 2/64 与 SAN Director 2/128 并列。库内只有 2/64，不能选定哪一款，不写入任何一行的冗余或高度。psnow 上 Core Switch 2/64 的文档是 c04283909，PDF 直链超时。Integrated/64 是另一个名字，也没有当成这一条。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://h10032.www1.hp.com/ctg/Manual/c00093936.pdf",
+      "https://www.hpe.com/psnow/doc/c04283909"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-01852",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "model": "STORAGEWORKS 2/8",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "HPE",
+    "page_url": "https://h10032.www1.hp.com/ctg/Manual/c00093936.pdf",
+    "pdf_url": "https://h10032.www1.hp.com/ctg/Manual/c00093936.pdf",
+    "fields": [],
+    "summary": "设计指南把 SAN Switch 2/8 和 2/8-EL 写在同一行，另外还有 MSA SAN Switch 2/8。",
+    "basis": "c00093936 Table 4 最后一行同时写着 SAN Switch 8, 16, 2/8, 2/8-EL，没有拆开。2/8V 在选型表里单独出现，而且库里已有 STORAGEWORKS 2/8V。资料 5982-4227EN 的第一列是 MSA SAN Switch 2/8，嵌入 MSA1000，不是机架式 SAN Switch 2/8。psnow c04283015 的标题是 SAN Switch 2/8-EL 与 SAN Switch 2/8 Power Pack，PDF 超时，没有把 EL 或 Power Pack 的端口写进来。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://h10032.www1.hp.com/ctg/Manual/c00093936.pdf",
+      "https://www.hpe.com/psnow/doc/c04283015",
+      "https://ftpmirror2.infania.net/sites/ftp.compaq.com/pub/products/storageworks/san/5982-4227EN.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-01853",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "model": "STORAGEWORKS 2/8V",
+    "disposition": "待核",
+    "official_model": "SAN Switch 2/8V",
+    "source_kind": "三方",
+    "source_name": "Infania（ftp.compaq.com 镜像）",
+    "page_url": "https://ftpmirror2.infania.net/sites/ftp.compaq.com/pub/products/storageworks/san/5982-4227EN.pdf",
+    "pdf_url": "https://ftpmirror2.infania.net/sites/ftp.compaq.com/pub/products/storageworks/san/5982-4227EN.pdf",
+    "fields": [
+      {
+        "section": "概述",
+        "name": "SAN Switch 2/8V",
+        "value": "This fourth-generation entry-level 8-port, 2 Gb/s fabric SAN switch features eight non-blocking auto-sensing 1 Gb/s and 2 Gb/s ports in a 1U form factor."
+      },
+      {
+        "section": "电源",
+        "name": "Power supply/fans",
+        "value": "Fixed power supply"
+      },
+      {
+        "section": "机械",
+        "name": "Form factor",
+        "value": "1U"
+      },
+      {
+        "section": "端口",
+        "name": "Port types",
+        "value": "Universal self-configuring ports (F, FL, E)"
+      },
+      {
+        "section": "架构",
+        "name": "Fabric",
+        "value": "2-Switch Fabric Limit"
+      },
+      {
+        "section": "硬件",
+        "name": "Hardware features",
+        "value": "Rack-mount kit Firmware version 4.4.x"
+      },
+      {
+        "section": "光模块",
+        "name": "SFP",
+        "value": "SFPs sold separately"
+      }
+    ],
+    "summary": "资料 5982-4227EN 中间一列是 SAN Switch 2/8V：8 口、1U、固定电源。",
+    "basis": "curl 下载并用 pdftotext -layout 阅读 5982-4227EN。概述段标题是 HP StorageWorks SAN Switch 2/8V and 2/8V power pack，写 eight non-blocking auto-sensing 1 Gb/s and 2 Gb/s ports in a 1U form factor。技术规格表三列分别是 MSA SAN Switch 2/8、SAN Switch 2/8V、SAN Switch 2/8V power pack。本条只取中间列：Fixed power supply、1U、Universal self-configuring ports (F, FL, E)、2-Switch Fabric Limit、Rack-mount kit、Firmware version 4.4.x、SFPs sold separately。左边 MSA 的嵌入式和 4 个 SFP，右边 Power Pack 的 All e-ports enabled 没有写入。正式名称多了 SAN Switch，库内又重复了系列名，不改名。这份 PDF 在镜像站，hpe.com 直链超时，置信度低。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://ftpmirror2.infania.net/sites/ftp.compaq.com/pub/products/storageworks/san/5982-4227EN.pdf",
+      "https://www.hpe.com/psnow/doc/c04283152",
+      "https://h10032.www1.hp.com/ctg/Manual/c00093936.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 7,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-01854",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "model": "STORAGEWORKS 4/12",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "HPE",
+    "page_url": "https://h10032.www1.hp.com/ctg/Manual/c00093936.pdf",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "读过的 QuickSpecs 和设计指南里没有名叫 4/12 的交换机或带库。",
+    "basis": "c00093936 的 B 系列与 M 系列表有 2/12、4/8、4/16、4/32，没有 4/12。4/8、4/16、4/32、4/64、4/256 的 QuickSpecs 互操作名单写的是 Brocade 4Gb SAN Switch for HP p-Class/c-Class BladeSystem，没有 4/12 这个型号。Edge Switch 2/12 的口数不同，未把它的 4 到 12 口写入。停产或页面超时也不作为删除证明。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://h10032.www1.hp.com/ctg/Manual/c00093936.pdf",
+      "https://objects.icecat.biz/objects/HP_literature_uk_en_c00603124.pdf",
+      "https://sup.xenya.si/sup/info/hp/quickspecs/fc-switch/12344_div.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-01855",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "model": "STORAGEWORKS 4/16",
+    "disposition": "待核",
+    "official_model": "4/16 SAN Switch",
+    "source_kind": "三方",
+    "source_name": "Icecat",
+    "page_url": "https://objects.icecat.biz/objects/HP_literature_uk_en_c00603125.pdf",
+    "pdf_url": "https://objects.icecat.biz/objects/HP_literature_uk_en_c00603125.pdf",
+    "fields": [
+      {
+        "section": "端口",
+        "name": "Fibre Channel ports",
+        "value": "16 universal ports"
+      },
+      {
+        "section": "性能",
+        "name": "Performance",
+        "value": "4.25 Gbit/sec line speed, full duplex"
+      },
+      {
+        "section": "架构",
+        "name": "Switch core",
+        "value": "Non-blocking"
+      },
+      {
+        "section": "概述",
+        "name": "Ports",
+        "value": "The new switches deliver sixteen high performance auto Sensing 1, 2, and 4 Gb/s Fibre Channel ports."
+      },
+      {
+        "section": "性能",
+        "name": "Switching capacity",
+        "value": "provide 128 Gb switching (4 Gb full duplex) capacity for un-congested sustained, 4 Gb full duplex throughput"
+      },
+      {
+        "section": "时延",
+        "name": "Fabric latency",
+        "value": "<2 µ sec. with no contention, cut-through routing"
+      },
+      {
+        "section": "帧",
+        "name": "Maximum frame size",
+        "value": "2112-byte payload"
+      },
+      {
+        "section": "机械",
+        "name": "Height",
+        "value": "1.69 in (4.29 cm)"
+      },
+      {
+        "section": "机械",
+        "name": "Enclosure",
+        "value": "Back-to-front airflow, 1 u, 19-in.–EIA compliant"
+      },
+      {
+        "section": "电源",
+        "name": "Power supply",
+        "value": "All models include one power supply."
+      },
+      {
+        "section": "管理",
+        "name": "Management access",
+        "value": "10/100 Ethernet (RJ-45), serial port"
+      }
+    ],
+    "summary": "4/16 SAN Switch 的 QuickSpecs 技术规格是 16 个通用口、4.25 Gbit/s、1U。",
+    "basis": "Icecat 转载 HP QuickSpecs《HP StorageWorks 4/16 SAN Switch and 4/16 SAN Switch Power Pack Family》，DA-12343，2009-01-26。技术规格章写 16 universal ports、4.25 Gbit/sec line speed, full duplex、Non-blocking、高度 1.69 in (4.29 cm)。概述写 sixteen auto Sensing 1, 2, and 4 Gb/s 口，以及 128 Gb switching (4 Gb full duplex)。Power Pack 是同一交换机加软件包，硬件句写 All models include one power supply，没有把软件包拆成另一台。互操作名单里的 4/8、4/32、4/64、8/40 没有抄。psnow 文档 c04284174 能打开标题，PDF 超时。库内型号多了系列名前缀，正式名称是 4/16 SAN Switch，不改名。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://objects.icecat.biz/objects/HP_literature_uk_en_c00603125.pdf",
+      "https://www.hpe.com/psnow/doc/c04284174"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 11,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-01856",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "model": "STORAGEWORKS 4/24",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "HPE",
+    "page_url": "https://h10032.www1.hp.com/ctg/Manual/c00093936.pdf",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "4 Gb 这一代的交换机表里没有 4/24，8/24 的速率数字不同。",
+    "basis": "c00093936 有 Edge Switch 2/24，没有 4/24。4/8、4/16、4/32、4/64、4/256 的 QuickSpecs 和 8/8 QuickSpecs 的家族表列出 8/24 SAN Switch，没有 4/24 SAN Switch。8/24 的第一个数字不同，不改名，也不把 8/24 的 16 口启用、24 口上限写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://h10032.www1.hp.com/ctg/Manual/c00093936.pdf",
+      "https://sup.xenya.si/sup/info/hp/quickspecs/SanSW8-8/13042_div.pdf",
+      "https://www.hpe.com/psnow/doc/c04111723"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-01857",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "model": "STORAGEWORKS 4/256",
+    "disposition": "待核",
+    "official_model": "4/256 SAN Director",
+    "source_kind": "三方",
+    "source_name": "Xenya",
+    "page_url": "https://sup.xenya.si/sup/info/hp/quickspecs/fc-switch/12344_div.pdf",
+    "pdf_url": "https://sup.xenya.si/sup/info/hp/quickspecs/fc-switch/12344_div.pdf",
+    "fields": [
+      {
+        "section": "端口",
+        "name": "Fibre Channel ports",
+        "value": "Up to 384 ports, universal (E, F, and FL); up to eight Fibre Channel modules, either 16 port, 32 port, or 48 port"
+      },
+      {
+        "section": "控制",
+        "name": "Control processor",
+        "value": "Redundant (active/standby) control processor modules"
+      },
+      {
+        "section": "性能",
+        "name": "Aggregate bandwidth",
+        "value": "3.264 Tbit/sec"
+      },
+      {
+        "section": "性能",
+        "name": "Performance",
+        "value": "1.063 Gb line speed, full duplex; 2.125 Gb line speed, full duplex ; 4.25 Gb line speed, full duplex; auto-sensing of 1 Gb, 2 Gb, 4Gb, and 8Gb port speeds"
+      },
+      {
+        "section": "机械",
+        "name": "Height",
+        "value": "24.11 in (61.24 cm) 14U"
+      },
+      {
+        "section": "机械",
+        "name": "Width",
+        "value": "17.22 in (43.74 cm)"
+      },
+      {
+        "section": "可用性",
+        "name": "Chassis power",
+        "value": "Dual AC-DC power supply modules"
+      },
+      {
+        "section": "可用性",
+        "name": "Cooling",
+        "value": "Three blower assembly modules (two operational required)"
+      },
+      {
+        "section": "帧",
+        "name": "Maximum frame size",
+        "value": "2112-byte payload"
+      }
+    ],
+    "summary": "4/256 SAN Director 的 QuickSpecs 写最多 384 口、14U、聚合带宽 3.264 Tbit/s。",
+    "basis": "Xenya 上的 HP QuickSpecs DA-12344 Worldwide Version 12，2008-04-25，标题 HP StorageWorks 4/256 SAN Director and 4/256 Power Pack。技术规格章写 Up to 384 ports，模块为 16、32 或 48 口，最多八块；Control processor 为 Redundant (active/standby)；Aggregate bandwidth 为 3.264 Tbit/sec；Height 为 24.11 in (61.24 cm) 14U。384 口是这一章自己的句子，不是别的导向器的列。Power Pack 与基础机的差别在软件，机箱规格没有分开。库内型号没有 SAN Director，只把系列名贴在 4/256 前，不改名。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://sup.xenya.si/sup/info/hp/quickspecs/fc-switch/12344_div.pdf",
+      "https://h10032.www1.hp.com/ctg/Manual/c00093936.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 9,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-01858",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "model": "STORAGEWORKS 4/32",
+    "disposition": "待核",
+    "official_model": "SAN Switch 4/32",
+    "source_kind": "三方",
+    "source_name": "CASA",
+    "page_url": "https://www.casa.co.nz/Computers/Network/Fibre/HP-StorageWorks-4-32%20SAN%20Switch_c04283136-Data_11p.pdf",
+    "pdf_url": "https://www.casa.co.nz/Computers/Network/Fibre/HP-StorageWorks-4-32%20SAN%20Switch_c04283136-Data_11p.pdf",
+    "fields": [
+      {
+        "section": "端口",
+        "name": "Fibre Channel ports",
+        "value": "32 ports, universal (E, F, and FL)"
+      },
+      {
+        "section": "性能",
+        "name": "Aggregate bandwidth",
+        "value": "256 Gbit/sec end to end"
+      },
+      {
+        "section": "性能",
+        "name": "Performance",
+        "value": "1.063 Gbit/sec line speed (full duplex); 2.125 Gbit/sec line speed (full duplex); 4.25 Gbit/sec line speed (full duplex); auto-sensing of 1 Gbit/sec, 2 Gbit/sec, and 4 Gbit/sec port speeds"
+      },
+      {
+        "section": "时延",
+        "name": "Fabric latency",
+        "value": "<2.1 µsec with no contention, cut-through routing at 4 Gbit/sec"
+      },
+      {
+        "section": "机械",
+        "name": "Enclosure",
+        "value": "Back-to-front airflow (non-Fibre Channel port side to Fibre Channel port side). Power from rear. 1.0U, 19-inch EIA compliant"
+      },
+      {
+        "section": "机械",
+        "name": "Height",
+        "value": "4.24 cm (1.67 in)"
+      },
+      {
+        "section": "概述",
+        "name": "Full",
+        "value": "HP StorageWorks 4/32 with 32 active ports (Full)"
+      },
+      {
+        "section": "概述",
+        "name": "Base",
+        "value": "HP StorageWorks 4/32 with 16 active ports (Base)"
+      },
+      {
+        "section": "电源",
+        "name": "Power supplies",
+        "value": "Each switch variant has removable redundant power supplies and removable redundant cooling units."
+      }
+    ],
+    "summary": "SAN Switch 4/32 的技术规格写 32 个通用口、256 Gbit/s、1U；概述把 Base 写成 16 个激活口。",
+    "basis": "CASA 保存的 HP QuickSpecs，文档号 c04283136，DA-12151 Worldwide Version 4，2005-11-18。技术规格章 Fibre Channel ports 为 32 ports, universal (E, F, and FL)，Aggregate bandwidth 为 256 Gbit/sec end to end，高度 4.24 cm (1.67 in)，机箱 1.0U。这一章没有按 Base 和 Full 分列。概述另写 HP StorageWorks 4/32 with 16 active ports (Base) 和 with 32 active ports (Full)。Power Pack 只在概述里作为带软件的型号出现，软件清单没有写入。Xenya 的 12151_div.pdf 标题相同。设计指南里 Edge Switch 2/32 是 2 Gb 的另一款，没有把 1.5U 写入。库内型号带系列名前缀，不改成 SAN Switch 4/32。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.casa.co.nz/Computers/Network/Fibre/HP-StorageWorks-4-32%20SAN%20Switch_c04283136-Data_11p.pdf",
+      "https://sup.xenya.si/sup/info/hp/quickspecs/fc-switch/12151_div.pdf",
+      "https://h10032.www1.hp.com/ctg/Manual/c00093936.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 9,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-01859",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "model": "STORAGEWORKS 4/48",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "HPE",
+    "page_url": "https://h10032.www1.hp.com/ctg/Manual/c00093936.pdf",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "4 Gb 交换机和导向器的规格表里没有 4/48 这个型号。",
+    "basis": "4/256 QuickSpecs 写的是最多八块 16、32 或 48 口模块，48 是线卡口数，不是型号 4/48。4/32、4/64 的型号列表是 Base、Full 和 Power Pack，没有 4/48。MSL4048 的正式名称是 MSL4048，不是 4/48，槽位数没有写入。设计指南 c00093936 也没有 4/48。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://sup.xenya.si/sup/info/hp/quickspecs/fc-switch/12344_div.pdf",
+      "https://h10032.www1.hp.com/ctg/Manual/c00093936.pdf",
+      "https://www.casa.co.nz/Computers/Network/Fibre/HP-StorageWorks-4-32%20SAN%20Switch_c04283136-Data_11p.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-01860",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "model": "STORAGEWORKS 4/64",
+    "disposition": "待核",
+    "official_model": "4/64 SAN Switch",
+    "source_kind": "三方",
+    "source_name": "ServerSwitch.ir",
+    "page_url": "https://serverswitch.ir/quickspecs/HP%20StorageWorks%20464%20SAN%20Switch%20%26%20464%20SAN%20Switch%20Power%20Pack%20B-Series%20Family.pdf",
+    "pdf_url": "https://serverswitch.ir/quickspecs/HP%20StorageWorks%20464%20SAN%20Switch%20%26%20464%20SAN%20Switch%20Power%20Pack%20B-Series%20Family.pdf",
+    "fields": [
+      {
+        "section": "概述",
+        "name": "Footprint",
+        "value": "The 4/64 SAN Switch is a 4Gb Fire Channel Switch and delivers 64 ports in a 2u footprint."
+      },
+      {
+        "section": "概述",
+        "name": "Base",
+        "value": "HP StorageWorks 4/64 SAN Switch with 32 active ports (Base)"
+      },
+      {
+        "section": "概述",
+        "name": "Full",
+        "value": "HP StorageWorks 4/64 SAN Switch with 64 active ports (Full)"
+      },
+      {
+        "section": "端口",
+        "name": "Fibre Channel ports",
+        "value": "64 ports, universal (E, F, and FL)"
+      },
+      {
+        "section": "性能",
+        "name": "Aggregate bandwidth",
+        "value": "512 Gbit/sec end to end"
+      },
+      {
+        "section": "性能",
+        "name": "Fabric latency",
+        "value": "<2.4 µsec with no contention, cut-through routing at 4 Gbit/sec"
+      },
+      {
+        "section": "机械",
+        "name": "Enclosure",
+        "value": "Non-port side to port side (port side exhaust); back-to-front airflow; power from rear; 2.0U, 19-in.-EIA compliant"
+      },
+      {
+        "section": "机械",
+        "name": "Height",
+        "value": "8.60 cm (3.39 in)"
+      },
+      {
+        "section": "电源",
+        "name": "Power supplies",
+        "value": "Each switch variant has removable redundant power supplies and removable redundant cooling units."
+      }
+    ],
+    "summary": "4/64 SAN Switch 的概述写 2U、64 口机箱；Base 是 32 个激活口，Full 是 64 个激活口。",
+    "basis": "ServerSwitch.ir 转载的 HP QuickSpecs，标题 HP StorageWorks 4/64 SAN Switch & 4/64 SAN Switch Power Pack /B-Series Family。概述原文 The 4/64 SAN Switch is a 4Gb Fire Channel Switch and delivers 64 ports in a 2u footprint，并分列 with 32 active ports (Base) 与 with 64 active ports (Full)。技术规格章 Fibre Channel ports 为 64 ports, universal (E, F, and FL)，Aggregate bandwidth 为 512 Gbit/sec end to end，高度 8.60 cm (3.39 in)，机箱 2.0U。这一章没有把 Base 和 Full 分成两列。Power Pack 的软件名没有写入。家族对照表里 4/8、4/16、4/256 的带宽没有抄。库内型号带系列名前缀，不改名。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://serverswitch.ir/quickspecs/HP%20StorageWorks%20464%20SAN%20Switch%20%26%20464%20SAN%20Switch%20Power%20Pack%20B-Series%20Family.pdf",
+      "https://h10032.www1.hp.com/ctg/Manual/c00093936.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 9,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-01861",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "model": "STORAGEWORKS 4/8",
+    "disposition": "待核",
+    "official_model": "4/8 SAN Switch",
+    "source_kind": "三方",
+    "source_name": "Icecat",
+    "page_url": "https://objects.icecat.biz/objects/HP_literature_uk_en_c00603124.pdf",
+    "pdf_url": "https://objects.icecat.biz/objects/HP_literature_uk_en_c00603124.pdf",
+    "fields": [
+      {
+        "section": "概述",
+        "name": "4/8 SAN Switch",
+        "value": "The 4/8 SAN Switch has 8 active ports and can be connected to multiple switches and scale to full fabric limits as defined in the SAN Design Guide."
+      },
+      {
+        "section": "端口",
+        "name": "Ports On Demand",
+        "value": "Both new 8 port switches provide growth options with Ports On Demand, the ability to activate additional ports in 4 port increments to a maximum of 16 ports."
+      },
+      {
+        "section": "端口",
+        "name": "Fibre Channel ports",
+        "value": "The new switches deliver eight high performance auto Sensing 1, 2, and 4Gb/s Fibre Channel ports."
+      },
+      {
+        "section": "性能",
+        "name": "Switching capacity",
+        "value": "the 4/8 Base SAN Switch and the 4/8 SAN Switch are fully non-blocking and provide 64Gb switching (4Gb full duplex) capacity"
+      },
+      {
+        "section": "性能",
+        "name": "Performance",
+        "value": "4.25 Gbit/sec line speed, full duplex"
+      },
+      {
+        "section": "机械",
+        "name": "Height",
+        "value": "1.69 in (4.29 cm)"
+      },
+      {
+        "section": "机械",
+        "name": "Enclosure",
+        "value": "Back-to-front airflow, power inlet on port side 1 u, 19-in.-EIA compliant"
+      },
+      {
+        "section": "电源",
+        "name": "Power supply",
+        "value": "All models include one power supply"
+      },
+      {
+        "section": "帧",
+        "name": "Maximum frame size",
+        "value": "2112-byte payload"
+      }
+    ],
+    "summary": "4/8 SAN Switch 与 4/8 Base 共用技术规格：8 个激活口，可扩到 16 口，1U。",
+    "basis": "Icecat 转载 HP QuickSpecs DA-12345 EMEA Version 10，2008-11-17，标题 HP StorageWorks 4/8 Base SAN Switch and 4/8 SAN Switch Family。点名 4/8 SAN Switch 的句子是 has 8 active ports and can be connected to multiple switches。两款共用的句子是 4 口一步扩到最多 16 口，以及 fully non-blocking、64Gb switching (4Gb full duplex)。技术规格章 Performance 为 4.25 Gbit/sec line speed, full duplex，高度 1.69 in (4.29 cm)。同一章里 “0 E-port (4/8 Base)” 只写了 Base，没有写入。psnow 文档 c04284176 标题一致，PDF 超时。库内没有 Base 或 SAN Switch 这两个词，不改名。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://objects.icecat.biz/objects/HP_literature_uk_en_c00603124.pdf",
+      "https://www.hpe.com/psnow/doc/c04284176",
+      "https://sup.xenya.si/sup/info/hp/quickspecs/SanSW4-8/12345_div.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 9,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "系列里有多款，不能确定是哪一款"
+  },
+  {
+    "standard_id": "STO-01862",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "model": "STORAGEWORKS 8/12",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "三方",
+    "source_name": "Xenya",
+    "page_url": "https://sup.xenya.si/sup/info/hp/quickspecs/SanSW8-8/13042_div.pdf",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "8 Gb 家族表里是 8/8、8/24、8/40、8/80，没有 8/12。",
+    "basis": "8/8 QuickSpecs DA-13042 的 Family Information 列了 8/8、8/24、8/40、8/80 和两款导向器，没有 8/12。设计指南里的 Edge Switch 2/12 是 2 Gb、4 到 12 口，数字不同，未写入。psnow 上的 8/24 文档是 c04111723，不是 8/12。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://sup.xenya.si/sup/info/hp/quickspecs/SanSW8-8/13042_div.pdf",
+      "https://www.hpe.com/psnow/doc/c04111723",
+      "https://h10032.www1.hp.com/ctg/Manual/c00093936.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-01864",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "model": "STORAGEWORKS 8/40",
+    "disposition": "待核",
+    "official_model": "8/40 SAN Switch",
+    "source_kind": "三方",
+    "source_name": "Xenya",
+    "page_url": "https://sup.xenya.si/sup/info/hp/quickspecs/SanSW8-8/13042_div.pdf",
+    "pdf_url": "https://sup.xenya.si/sup/info/hp/quickspecs/SanSW8-8/13042_div.pdf",
+    "fields": [
+      {
+        "section": "端口",
+        "name": "Ports",
+        "value": "24 Enabled 40 Max"
+      },
+      {
+        "section": "性能",
+        "name": "Port Bandwidth",
+        "value": "8Gbit/sec"
+      },
+      {
+        "section": "机械",
+        "name": "Form factor",
+        "value": "1U"
+      },
+      {
+        "section": "电源",
+        "name": "Hot plug, redundant power supplies",
+        "value": "Yes"
+      },
+      {
+        "section": "散热",
+        "name": "Hot plug fans",
+        "value": "Yes"
+      },
+      {
+        "section": "环境",
+        "name": "Targeted Environment",
+        "value": "Workgroups, Departments"
+      }
+    ],
+    "summary": "8/8 QuickSpecs 家族表里，8/40 这一列是 24 口启用、最多 40 口、1U。",
+    "basis": "curl 下载并用 pdftotext -layout 阅读 Xenya 上的 DA-13042《HP StorageWorks 8/8 Base SAN Switch and 8/8 SAN Switch Family》。Family Information 的列标题依次是 8/8、8/24、8/40 SAN Switch and 8/40 SAN Switch Power Pack+、8/80、DC04、DC SAN Backbone。8/40 这一列 Ports 为 24 Enabled、40 Max，Port Bandwidth 为 8Gbit/sec，Form factor 为 1U，Hot plug, redundant power supplies 为 Yes，Hot plug fans 为 Yes。8/8 的 8/24 Max、8/80 的 48/80 和后面的技术规格章属于 8/8 机箱，没有写入。8/40 自己的 QuickSpecs PDF 在 servak.com.ua 返回 403。库内型号带系列名前缀，不改名。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://sup.xenya.si/sup/info/hp/quickspecs/SanSW8-8/13042_div.pdf",
+      "https://servak.com.ua/image/manual/Switch/HP_StorageWorks_8_40_40-Port_8Gb_FC_SAN_Switch_Quick_Specs_Servak.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 6,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-01865",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "model": "STORAGEWORKS 8/8",
+    "disposition": "待核",
+    "official_model": "8/8 SAN Switch",
+    "source_kind": "三方",
+    "source_name": "Xenya",
+    "page_url": "https://sup.xenya.si/sup/info/hp/quickspecs/SanSW8-8/13042_div.pdf",
+    "pdf_url": "https://sup.xenya.si/sup/info/hp/quickspecs/SanSW8-8/13042_div.pdf",
+    "fields": [
+      {
+        "section": "概述",
+        "name": "8/8 SAN Switch",
+        "value": "The 8/8 SAN Switch has 8 active ports and can be connected to multiple switches and scale to full fabric limits as defined in the SAN Design Guide."
+      },
+      {
+        "section": "端口",
+        "name": "Ports On Demand",
+        "value": "Both new 8 port switches provide growth options with Ports On Demand, the ability to activate additional ports in 8 port increments to a maximum of 24 ports."
+      },
+      {
+        "section": "性能",
+        "name": "Throughput",
+        "value": "The 8/8 SAN Switch provides auto-sensing 1, 2, 4, and 8 Gbit/sec full duplex performance to enable up to 128 Gbit/sec of uncongested throughput."
+      },
+      {
+        "section": "性能",
+        "name": "Performance",
+        "value": "8 Gbit/sec line speed, full duplex"
+      },
+      {
+        "section": "架构",
+        "name": "Switch core",
+        "value": "Non-blocking"
+      },
+      {
+        "section": "时延",
+        "name": "Fabric latency",
+        "value": "700 nanoseconds with no contention, cut-through routing at 8 Gbit/sec"
+      },
+      {
+        "section": "机械",
+        "name": "Height",
+        "value": "4.29 cm (1.69 inches)"
+      },
+      {
+        "section": "机械",
+        "name": "Enclosure",
+        "value": "Back-to-front airflow, power inlet on port side 1U"
+      },
+      {
+        "section": "电源",
+        "name": "AC Input",
+        "value": "100 to 240 VAC nominal"
+      },
+      {
+        "section": "电源",
+        "name": "Supported power range",
+        "value": "Nominal 48 Watts Maximum 57 Watts"
+      },
+      {
+        "section": "帧",
+        "name": "Maximum frame size",
+        "value": "2112-byte payload"
+      }
+    ],
+    "summary": "8/8 SAN Switch 的技术规格是 8 个激活口、可扩到 24 口、8 Gbit/s、1U。",
+    "basis": "Xenya 上的 DA-13042 Worldwide Version 4，2009-01-26。点名 8/8 SAN Switch 的句子是 has 8 active ports，以及 auto-sensing 1, 2, 4, and 8 Gbit/sec、up to 128 Gbit/sec。两款 8 口交换机共用 Ports On Demand，8 口一步扩到最多 24 口。技术规格章 Performance 为 8 Gbit/sec line speed, full duplex，高度 4.29 cm (1.69 inches)，功耗 Nominal 48 Watts、Maximum 57 Watts。“0 E-port (8/8 Base)” 只属于 Base，没有写入。家族表里 8/24、8/40、8/80 的口数没有抄。库内型号带系列名前缀，不改名。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://sup.xenya.si/sup/info/hp/quickspecs/SanSW8-8/13042_div.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 11,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "系列里有多款，不能确定是哪一款"
+  },
+  {
+    "standard_id": "STO-01866",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "model": "STORAGEWORKS 8/80",
+    "disposition": "待核",
+    "official_model": "8/80 SAN Switch",
+    "source_kind": "三方",
+    "source_name": "Xenya",
+    "page_url": "https://sup.xenya.si/sup/info/hp/quickspecs/SanSW8-8/13042_div.pdf",
+    "pdf_url": "https://sup.xenya.si/sup/info/hp/quickspecs/SanSW8-8/13042_div.pdf",
+    "fields": [
+      {
+        "section": "端口",
+        "name": "Ports",
+        "value": "48 Enabled 80 Max"
+      },
+      {
+        "section": "性能",
+        "name": "Port Bandwidth",
+        "value": "8Gbit/sec"
+      },
+      {
+        "section": "机械",
+        "name": "Form factor",
+        "value": "2U"
+      },
+      {
+        "section": "电源",
+        "name": "Hot plug, redundant power supplies",
+        "value": "Yes"
+      },
+      {
+        "section": "散热",
+        "name": "Hot plug fans",
+        "value": "Yes"
+      },
+      {
+        "section": "环境",
+        "name": "Targeted Environment",
+        "value": "Workgroups, Departments"
+      }
+    ],
+    "summary": "同一张家族表里，8/80 这一列是 48 口启用、最多 80 口、2U。",
+    "basis": "仍是 DA-13042 的 Family Information。8/80 SAN Switch and 8/80 SAN Switch Power Pack+ 这一列 Ports 为 48 Enabled、80 Max，Port Bandwidth 为 8Gbit/sec，Form factor 为 2U，冗余热插拔电源和风扇为 Yes。左边 8/40 的 24/40 和 1U，以及 8/8 技术规格章的 48 Watts，没有写入。psnow 文档 c04123373 标题是 HP 8/80 SAN Switch，PDF 直链超时，所以没有从那份独立 QuickSpecs 补聚合带宽。库内型号带系列名前缀，不改名。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://sup.xenya.si/sup/info/hp/quickspecs/SanSW8-8/13042_div.pdf",
+      "https://www.hpe.com/psnow/doc/c04123373"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 6,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-01873",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "model": "STORAGEWORKS U215",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "三方",
+    "source_name": "Shoredata",
+    "page_url": "https://shoredata.us.com/wp-content/uploads/2016/03/Storageworks-ultrium.pdf",
+    "pdf_url": "https://shoredata.us.com/wp-content/uploads/2016/03/Storageworks-ultrium.pdf",
+    "fields": [],
+    "summary": "Ultrium 磁带机 QuickSpecs 写的是 Ultrium 215，正文没有 U215。",
+    "basis": "Shoredata 转载的 HP QuickSpecs DA-11739《HP StorageWorks Ultrium Tape Drives》有 Ultrium 215 自己的一列，容量和尺寸都按 215、230、460 分列。全文型号是 Ultrium 215，没有出现 U215。U215 与 Ultrium 215 不是大小写或连字符差异，不改名，也不把 215 那一列的 100 GB、7.5 MB/s 写入。hpe.com 上没有另找到标题为 U215 的规格页。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://shoredata.us.com/wp-content/uploads/2016/03/Storageworks-ultrium.pdf",
+      "https://h10032.www1.hp.com/ctg/Manual/c00093936.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-01876",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "model": "SU960",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "三方",
+    "source_name": "1WorldSync",
+    "page_url": "https://cdn.cs.1worldsync.com/syndication/feeds/hp-ent/inline-content/3C/F/6/F6352BAF712F9FF22B03C2FCF44109BB1B7FF076_source.PDF",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "读过的磁带和交换机文档里没有 SU960 这个型号字符串。",
+    "basis": "1/8 Tape Autoloader QuickSpecs 写的是 Ultrium 960，型号行是 1/8 Ultrium 960 Tape Autoloader，部件号 AF204A，没有 SU960。Ultrium 215/230/460 的 DA-11739 也没有 SU960。不把 Ultrium 960 的 6.4 TB 或 160 MB/s 写入。设计指南和 SAN 交换机 QuickSpecs 里同样没有这个字符串。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://cdn.cs.1worldsync.com/syndication/feeds/hp-ent/inline-content/3C/F/6/F6352BAF712F9FF22B03C2FCF44109BB1B7FF076_source.PDF",
+      "https://shoredata.us.com/wp-content/uploads/2016/03/Storageworks-ultrium.pdf",
+      "https://h10032.www1.hp.com/ctg/Manual/c00093936.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-01877",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "model": "SURESTORE 1/8",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "三方",
+    "source_name": "1WorldSync",
+    "page_url": "https://cdn.cs.1worldsync.com/syndication/feeds/hp-ent/inline-content/3C/F/6/F6352BAF712F9FF22B03C2FCF44109BB1B7FF076_source.PDF",
+    "pdf_url": "https://cdn.cs.1worldsync.com/syndication/feeds/hp-ent/inline-content/3C/F/6/F6352BAF712F9FF22B03C2FCF44109BB1B7FF076_source.PDF",
+    "fields": [],
+    "summary": "这份自动装载机 QuickSpecs 的标题是 StorageWorks 1/8，不是 SureStore 1/8。",
+    "basis": "1WorldSync 上的 HP QuickSpecs 标题是 HP StorageWorks 1/8 Tape Autoloader Family，型号分成 1/8 Ultrium 960、Ultrium 448、Ultrium 232，正文没有 SureStore 或 SURESTORE。SureStore 与 StorageWorks 不是大小写差异。库内系列已经是 StorageWorks，型号又写成 SURESTORE 1/8，不把 2U、八槽或 Ultrium 960 的 6.4 TB 写入。没有找到标题就是 SureStore 1/8 的规格表。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://cdn.cs.1worldsync.com/syndication/feeds/hp-ent/inline-content/3C/F/6/F6352BAF712F9FF22B03C2FCF44109BB1B7FF076_source.PDF",
+      "https://downloads.arcserve.com/Arcserve-CDL-Pages/win-17-cdls/4536_165_hp_basecdl.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-01878",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "model": "SURESTORE 1/9",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "三方",
+    "source_name": "Icecat",
+    "page_url": "https://icecat.co.uk/en/p/vendorName/mpn/desc-2171.html",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "Icecat 有一条产品名 surestore 1/9 tape autoloader，页面没有容量或槽位表。",
+    "basis": "Icecat 产品页标题是 HP surestore 1/9 tape autoloader, ultrium, standalone, lvds, no rmc，产品码 C7147CB。摘要只写了产品类别，没有驱动器数量、槽位数或传输率。Arcserve 兼容表写过 Autoloader 1/9，槽位格是 1 和 9，但那是软件兼容表，不是这台机器的规格页，未写入。StorageWorks 1/8 的八槽也没有写入。没有改名为 1/9。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://icecat.co.uk/en/p/vendorName/mpn/desc-2171.html",
+      "https://downloads.arcserve.com/Arcserve-CDL-Pages/win-17.5-cdls/4536_165_hp_basecdl.html",
+      "https://cdn.cs.1worldsync.com/syndication/feeds/hp-ent/inline-content/3C/F/6/F6352BAF712F9FF22B03C2FCF44109BB1B7FF076_source.PDF"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  }
+]
