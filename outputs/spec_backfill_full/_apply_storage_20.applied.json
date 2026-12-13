@@ -1,0 +1,1840 @@
+[
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "standard_id": "STO-01879",
+    "model": "SURESTORE 10/100",
+    "disposition": "待核",
+    "official_model": "hp surestore tape library 10/100 series",
+    "source_kind": "三方",
+    "source_name": "Manuals.plus",
+    "page_url": "https://manuals.plus/m/e76eac05c97d81472681d11dd08e8184891ba9c4cdaf07c9a44ccf3ba8aca698",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "性能",
+        "name": "平均取带时间",
+        "value": "15 seconds"
+      },
+      {
+        "section": "性能",
+        "name": "平均换带时间",
+        "value": "46 seconds"
+      },
+      {
+        "section": "可靠性",
+        "name": "MTBF",
+        "value": "100,000 Hours (robotics only); 50,000 Hours (including drives)"
+      },
+      {
+        "section": "电源",
+        "name": "输入电压",
+        "value": "100-127/200-240 VAC Auto-selecting"
+      },
+      {
+        "section": "电源",
+        "name": "频率",
+        "value": "50-60 HZ"
+      },
+      {
+        "section": "环境",
+        "name": "工作温度",
+        "value": "10º to 35º C"
+      },
+      {
+        "section": "接口",
+        "name": "SCSI",
+        "value": "Two ports, Very High Density Cable Interconnect (VHDCI), small form factor"
+      },
+      {
+        "section": "接口",
+        "name": "Fibre Channel",
+        "value": "One 1.0625 Gbps port"
+      },
+      {
+        "section": "外形",
+        "name": "高度",
+        "value": "8/80 & 10/100 Series 1,969 mm(78 in)"
+      },
+      {
+        "section": "外形",
+        "name": "宽度",
+        "value": "8/80 & 10/100 Series 597 mm (24 in)"
+      },
+      {
+        "section": "外形",
+        "name": "深度",
+        "value": "8/80 & 10/100 Series 940 mm (37 in)"
+      },
+      {
+        "section": "外形",
+        "name": "净重",
+        "value": "The 8/80 and 10/100 series libraries weigh approximately 227 kg (500 lb)."
+      }
+    ],
+    "summary": "2002年6月用户手册 C9521-90002 把 10/100 与 8/80 列在同一外形行，净重约 227 kg，高度 1,969 mm。",
+    "basis": "手册封面写 hp surestore tape library 2/20, 4/40, 6/60, 8/80, and 10/100 series，产品号 C9521-90002，Edition 5，June 2002。表 31 里高度、宽度、深度、净重都标了 8/80 & 10/100 Series，正文另写 The 8/80 and 10/100 series libraries weigh approximately 227 kg (500 lb)。取带 15 秒、换带 46 秒、电压和 SCSI/FC 标的是 All models。没有把 2/20 的 216 mm 或 6/60 的 104 kg 抄过来。hpe.com 现行 QuickSpecs 已没有这本手册。包装重量大约 318 kg 是 8/80 与 10/100 共用的下一行，未单独拆开。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://manuals.plus/m/e76eac05c97d81472681d11dd08e8184891ba9c4cdaf07c9a44ccf3ba8aca698",
+      "https://www.manualslib.com/manual/580852/Hp-Surestore-Tape-Library-Model-2-20.html",
+      "https://www.premisesnetworks.com/doc/tape-libraries-0001",
+      "https://www.hpe.com/psnow/doc/c04123270.pdf"
+    ],
+    "alias": "SURESTORE 10/100",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "standard_id": "STO-01880",
+    "model": "SURESTORE 10/180",
+    "disposition": "待核",
+    "official_model": "HP Surestore Tape Library Model 10/180",
+    "source_kind": "三方",
+    "source_name": "Manualzz",
+    "page_url": "https://manualzz.com/doc/55217791/hp-surestore-10---180-tape-library-owner-manual",
+    "fields": [
+      {
+        "section": "容量",
+        "name": "10/180-80",
+        "value": "84 data cartridge slots, 6 reserved cartridge slots, one DC power supply, one AC power distribution unit (PDU)"
+      },
+      {
+        "section": "容量",
+        "name": "10/180-140",
+        "value": "140 data cartridge slots, 6 reserved cartridge slots, one DC power supply, one AC PDU"
+      },
+      {
+        "section": "容量",
+        "name": "10/180-180",
+        "value": "174 data cartridge slots, 6 reserved cartridge slots, one DC power supply, one AC PDU"
+      },
+      {
+        "section": "驱动器",
+        "name": "DLT 或 Ultrium 最大驱动器数",
+        "value": "The maximum number of DLT or Ultrium drives is 10."
+      },
+      {
+        "section": "驱动器",
+        "name": "9840 最大驱动器数",
+        "value": "The maximum number of 9840 drives is 6."
+      },
+      {
+        "section": "驱动器",
+        "name": "可用驱动器类型",
+        "value": "HP Ultrium; Digital Linear Tape (DLT) 8000; 9840"
+      }
+    ],
+    "summary": "手册产品名是 HP Surestore Tape Library Model 10/180，三种容量是 84、140、174 个数据槽，DLT 或 Ultrium 最多 10 个驱动器。",
+    "basis": "Manualzz 转载的用户手册写明 HP Product: HP Surestore Tape Library Model 10/180。表 1 把 10/180-80、10/180-140、10/180-180 都列在这一型号下，分别是 84、140、174 个数据槽加 6 个保留槽。驱动器段写 The maximum number of DLT or Ultrium drives is 10，9840 最多 6 个。三种容量都是 10/180 自己的配置，没有改用 20/700 的 228 到 690 槽。hpe.com 没有留下这本手册。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://manualzz.com/doc/55217791/hp-surestore-10---180-tape-library-owner-manual",
+      "https://www.hpe.com/psnow/doc/c04123270.pdf"
+    ],
+    "alias": "SURESTORE 10/180",
+    "delete_proof": "",
+    "pdf_url": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 6,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "standard_id": "STO-01881",
+    "model": "SURESTORE 10/588",
+    "disposition": "待核",
+    "official_model": "HP Surestore Tape Library Model 10/588",
+    "source_kind": "三方",
+    "source_name": "ManualsLib",
+    "page_url": "https://www.manualslib.com/manual/580846/Hp-Surestore-Tape-Library-Model-10-588.html",
+    "fields": [
+      {
+        "section": "标识",
+        "name": "文档",
+        "value": "A4845A LSM Hardware Operator’s Guide; Customer Doc PN: A4845-90000"
+      },
+      {
+        "section": "容量",
+        "name": "盒式磁带",
+        "value": "The LSM contains storage cells for 224 to 588 cartridges, excluding the CAP cells."
+      },
+      {
+        "section": "容量",
+        "name": "扩展门",
+        "value": "The expansion door provides additional storage space for 168 cartridges."
+      },
+      {
+        "section": "外形",
+        "name": "高度",
+        "value": "Height 183 cm (72 in.)"
+      },
+      {
+        "section": "外形",
+        "name": "宽度",
+        "value": "Width with covers 148 cm (58 in.)"
+      },
+      {
+        "section": "外形",
+        "name": "深度",
+        "value": "Depth with standard door and covers 79 cm (31 in.)"
+      }
+    ],
+    "summary": "A4845A 库模块手册对应 Surestore Tape Library Model 10/588，槽位 224 到 588，带标准门高度 183 cm。",
+    "basis": "ManualsLib 页面标题是 HP Surestore Tape Library Model 10/588 Hardware Manual，正文是 A4845A LSM Hardware Operator’s Guide，客户文档号 A4845-90000。容量句写 224 to 588 cartridges, excluding the CAP cells；扩展门一句是 The expansion door provides additional storage space for 168 cartridges。表 A-7 的两驱动器列和十驱动器列高度都是 183 cm、带盖宽度都是 148 cm，所以高度不是从另一个型号抄来的。十驱动器加扩展门的更低槽位数没有拿来代替 588 这句上限。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.manualslib.com/manual/580846/Hp-Surestore-Tape-Library-Model-10-588.html",
+      "https://www.manualslib.com/manual/580846/Hp-Surestore-Tape-Library-Model-10-588.html?page=28"
+    ],
+    "alias": "SURESTORE 10/588",
+    "delete_proof": "",
+    "pdf_url": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 6,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "standard_id": "STO-01882",
+    "model": "SURESTORE 2/15",
+    "disposition": "待核",
+    "official_model": "HP Surestore Tape Library Model 2/15",
+    "source_kind": "三方",
+    "source_name": "Manualzz",
+    "page_url": "https://www.manualzz.com/doc/6900726/hp-surestore-2---15-tape-library-owner-manual",
+    "fields": [
+      {
+        "section": "标识",
+        "name": "机型",
+        "value": "HP DLT Tape Library 15-Slot User's Guide, Model A4851A, November 1997"
+      },
+      {
+        "section": "配置",
+        "name": "DLT4000 2/15",
+        "value": "A4851A, Two DLT4000, 15 slots"
+      },
+      {
+        "section": "配置",
+        "name": "DLT7000 2/15",
+        "value": "A4851A, Two DLT7000, 15 slots"
+      },
+      {
+        "section": "性能",
+        "name": "平均取带时间",
+        "value": "<12 seconds"
+      },
+      {
+        "section": "性能",
+        "name": "平均换带时间",
+        "value": "24 seconds (mean time to eject tape from drive, robotically exchange tape from magazine and reload drive)"
+      },
+      {
+        "section": "接口",
+        "name": "接口",
+        "value": "SCSI-2 (single ended or differential)"
+      },
+      {
+        "section": "可靠性",
+        "name": "MTBF",
+        "value": "100,000 hours"
+      },
+      {
+        "section": "可靠性",
+        "name": "MSBF",
+        "value": "1 million swaps"
+      },
+      {
+        "section": "电源",
+        "name": "功耗",
+        "value": "140 W (typical); 150 W (maximum)"
+      },
+      {
+        "section": "电源",
+        "name": "电压与频率",
+        "value": "100 - 127/200 - 240 Vac; 50 to 60 Hz"
+      }
+    ],
+    "summary": "1997年手册型号 A4851A，2/15 是两个 DLT4000 或两个 DLT7000、15 个槽，典型功耗 140 W。",
+    "basis": "手册封面是 HP DLT Tape Library 15-Slot，Model A4851A，November 1997。产品矩阵里 DLT4000 2/15 和 DLT7000 2/15 都是 A4851A、两个驱动器、15 槽。1/15 那两行是一个驱动器，没有抄。库规格表写的是 A4851A Library：取带小于 12 秒，换带 24 秒，SCSI-2，MTBF 100,000 hours，功耗 140 W typical / 150 W maximum。外形毫米数在转载里和表头错位，没有写成高度或宽度。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.manualzz.com/doc/6900726/hp-surestore-2---15-tape-library-owner-manual",
+      "https://www.manualslib.com/manual/580847/Hp-Surestore-Tape-Library-Model-2-15.html"
+    ],
+    "alias": "SURESTORE 2/15",
+    "delete_proof": "",
+    "pdf_url": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 10,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "standard_id": "STO-01883",
+    "model": "SURESTORE 2/20",
+    "disposition": "待核",
+    "official_model": "hp surestore tape library 2/20 series",
+    "source_kind": "三方",
+    "source_name": "Manuals.plus",
+    "page_url": "https://manuals.plus/m/e76eac05c97d81472681d11dd08e8184891ba9c4cdaf07c9a44ccf3ba8aca698",
+    "fields": [
+      {
+        "section": "性能",
+        "name": "平均取带时间",
+        "value": "15 seconds"
+      },
+      {
+        "section": "性能",
+        "name": "平均换带时间",
+        "value": "46 seconds"
+      },
+      {
+        "section": "可靠性",
+        "name": "MTBF",
+        "value": "100,000 Hours (robotics only); 50,000 Hours (including drives)"
+      },
+      {
+        "section": "电源",
+        "name": "输入电压",
+        "value": "100-127/200-240 VAC Auto-selecting"
+      },
+      {
+        "section": "电源",
+        "name": "频率",
+        "value": "50-60 HZ"
+      },
+      {
+        "section": "环境",
+        "name": "工作温度",
+        "value": "10º to 35º C"
+      },
+      {
+        "section": "接口",
+        "name": "SCSI",
+        "value": "Two ports, Very High Density Cable Interconnect (VHDCI), small form factor"
+      },
+      {
+        "section": "接口",
+        "name": "Fibre Channel",
+        "value": "One 1.0625 Gbps port"
+      },
+      {
+        "section": "外形",
+        "name": "高度",
+        "value": "2/20 Series 216 mm (9 in)"
+      },
+      {
+        "section": "外形",
+        "name": "宽度",
+        "value": "2/20, 4/40 & 6/60 Series 442 mm (17 in)"
+      },
+      {
+        "section": "外形",
+        "name": "深度",
+        "value": "2/20, 4/40 & 6/60 Series 696 mm (27 in)"
+      },
+      {
+        "section": "外形",
+        "name": "净重",
+        "value": "The 2/20 series library weighs 40 kg (87 lb)."
+      }
+    ],
+    "summary": "用户手册把 2/20 series 单列：高 216 mm，净重 40 kg，取带 15 秒。",
+    "basis": "C9521-90002（2002年6月）封面是 hp surestore tape library 2/20, 4/40, 6/60, 8/80, and 10/100 series。表 31 的 2/20 Series 高度是 216 mm (9 in)，净重正文写 The 2/20 series library weighs 40 kg (87 lb)。宽度 442 mm 和深度 696 mm 的格子同时标了 2/20、4/40 和 6/60，不是只属于 4/40。取带、电压、SCSI 和 1.0625 Gbps 光纤口标的是 All models。没有使用 4/40 的 489 mm 或 75 kg。槽位数不在这本规格表里，没有把通稿里的 20-slot 写进字段。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://manuals.plus/m/e76eac05c97d81472681d11dd08e8184891ba9c4cdaf07c9a44ccf3ba8aca698",
+      "https://www.manualslib.com/manual/580852/Hp-Surestore-Tape-Library-Model-2-20.html",
+      "https://www.premisesnetworks.com/doc/tape-libraries-0001"
+    ],
+    "alias": "SURESTORE 2/20",
+    "delete_proof": "",
+    "pdf_url": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "standard_id": "STO-01884",
+    "model": "SURESTORE 2/28",
+    "disposition": "待核",
+    "official_model": "HP Surestore Tape Library Model 2/28",
+    "source_kind": "三方",
+    "source_name": "ManualsLib",
+    "page_url": "https://www.manualslib.com/manual/580849/Hp-Surestore-Tape-Library-Model-2-28.html",
+    "fields": [
+      {
+        "section": "标识",
+        "name": "手册",
+        "value": "HP DLT Tape Library 28/48-Slot User's Guide, Models A4850A and A4855A, November 1997"
+      },
+      {
+        "section": "配置",
+        "name": "DLT4000 2/28",
+        "value": "A4850A #402, Two DLT4000, 28 slots"
+      },
+      {
+        "section": "配置",
+        "name": "DLT7000 2/28",
+        "value": "A4850A #702, Two DLT7000, 28 slots"
+      },
+      {
+        "section": "性能",
+        "name": "平均取带时间",
+        "value": "<12 seconds"
+      },
+      {
+        "section": "性能",
+        "name": "平均换带时间",
+        "value": "24 seconds (mean time to eject tape from drive, robotically exchange tape from magazine and reload drive)"
+      },
+      {
+        "section": "接口",
+        "name": "接口",
+        "value": "SCSI-2 (single ended or differential)"
+      },
+      {
+        "section": "可靠性",
+        "name": "MTBF",
+        "value": "100,000 hours"
+      },
+      {
+        "section": "可靠性",
+        "name": "MSBF",
+        "value": "1 million swaps"
+      },
+      {
+        "section": "电源",
+        "name": "功耗",
+        "value": "200 W (typical); 260 W (maximum)"
+      },
+      {
+        "section": "电源",
+        "name": "电压与频率",
+        "value": "100 - 127/200 - 240 Vac; 50 to 60 Hz"
+      },
+      {
+        "section": "外形",
+        "name": "净重",
+        "value": "Weight (net) 100 kg (220 lbs)"
+      }
+    ],
+    "summary": "1997年 28/48 槽手册里，2/28 是 A4850A，两个 DLT4000 或两个 DLT7000、28 槽。",
+    "basis": "手册型号是 A4850A 和 A4855A。产品矩阵按列对齐后，DLT4000 2/28 是 A4850A #402、Two DLT4000、28 槽；DLT7000 2/28 是 A4850A #702、Two DLT7000、28 槽。DLT7000 4/48 的 Four DLT7000 和 48 槽没有写入。性能和功耗表头写的是 A4850A and A4855A Libraries，所以小于 12 秒、24 秒、SCSI-2、200 W 是这两台库共用的，不是 4/48 单独一列。净重 100 kg 也在这份共用外形里，手册没有把 2/28 和 4/48 拆成两个重量。高度三个毫米数和表头错位，没有拆成高宽深。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.manualslib.com/manual/580849/Hp-Surestore-Tape-Library-Model-2-28.html",
+      "https://manualzz.com/doc/53860498/hp-surestore-4---48-tape-library-owner-manual"
+    ],
+    "alias": "SURESTORE 2/28",
+    "delete_proof": "",
+    "pdf_url": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 11,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "standard_id": "STO-01885",
+    "model": "SURESTORE 20/700",
+    "disposition": "待核",
+    "official_model": "HP Surestore Tape Library Model 20/700",
+    "source_kind": "三方",
+    "source_name": "Manualzz",
+    "page_url": "https://manualzz.com/doc/58418773/hp-surestore-20---700-tape-library-user-s-guide",
+    "fields": [
+      {
+        "section": "标识",
+        "name": "产品",
+        "value": "HP Product: HP Surestore Tape Library Model 20/700"
+      },
+      {
+        "section": "标识",
+        "name": "产品号",
+        "value": "A5597A transitioning to A5597B"
+      },
+      {
+        "section": "容量",
+        "name": "存储单元",
+        "value": "The library contains storage cells for 228 to 690 cartridges, excluding the CAP cells."
+      },
+      {
+        "section": "容量",
+        "name": "扩展框架",
+        "value": "The expansion frame provides additional storage cells for 294 cartridges."
+      },
+      {
+        "section": "驱动器",
+        "name": "DLT 或 Ultrium",
+        "value": "The maximum number of DLT or Ultrium drives is 20."
+      },
+      {
+        "section": "驱动器",
+        "name": "9840",
+        "value": "The maximum number of 9840 drives is 12."
+      },
+      {
+        "section": "驱动器",
+        "name": "驱动器类型",
+        "value": "HP Ultrium; Digital Linear Tape (DLT) 8000; 9840"
+      }
+    ],
+    "summary": "用户手册的产品名是 HP Surestore Tape Library Model 20/700，产品号 A5597A/A5597B，槽位 228 到 690，DLT 或 Ultrium 最多 20 个驱动器。",
+    "basis": "Manualzz 转载写 HP Product: HP Surestore Tape Library Model 20/700。正文写 storage cells for 228 to 690 cartridges, excluding the CAP cells，扩展框架再加 294 个单元。驱动器上限是 DLT 或 Ultrium 20 个、9840 为 12 个。产品号说明写 HP Surestore Tape Library Model 20/700 (product number A5597A)，并过渡到 A5597B。没有把 10/180 的 84/140/174 槽写进来。通稿里的 28 TB 和 450 GB/hour 不在这本手册正文的这几句里，未写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://manualzz.com/doc/58418773/hp-surestore-20---700-tape-library-user-s-guide",
+      "https://www.premisesnetworks.com/doc/tape-libraries-0001"
+    ],
+    "alias": "SURESTORE 20/700",
+    "delete_proof": "",
+    "pdf_url": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 7,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "standard_id": "STO-01886",
+    "model": "SURESTORE 3/30",
+    "disposition": "待核",
+    "official_model": "HP Surestore Tape Library Model 3/30",
+    "source_kind": "三方",
+    "source_name": "ManualsLib",
+    "page_url": "https://www.manualslib.com/manual/580855/Hp-Surestore-Tape-Library-Model-3-30.html",
+    "fields": [
+      {
+        "section": "标识",
+        "name": "文档",
+        "value": "A4853A Hardware Operator’s Guide, Customer Document PN: A4853–90000, 1 November 1997"
+      },
+      {
+        "section": "容量",
+        "name": "磁带与驱动器",
+        "value": "The Digital Linear Tape (DLT) Library is a self-contained, rack-mountable, fully automated cartridge system that can accommodate three tape drives and 30 cartridges."
+      },
+      {
+        "section": "容量",
+        "name": "存储单元",
+        "value": "The DLT Library contains storage cells for 30 DLT type IV or type IIIXT cartridge tapes."
+      },
+      {
+        "section": "驱动器",
+        "name": "驱动器",
+        "value": "Up to three DLT4000/DLT7000 tape drives"
+      },
+      {
+        "section": "介质",
+        "name": "介质",
+        "value": "DLTtape type IV or IIIXT"
+      },
+      {
+        "section": "性能",
+        "name": "平均取带时间",
+        "value": "Six seconds"
+      },
+      {
+        "section": "电源",
+        "name": "输入电压",
+        "value": "90–264 VAC, single phase"
+      },
+      {
+        "section": "电源",
+        "name": "频率",
+        "value": "47–63 Hz"
+      },
+      {
+        "section": "电源",
+        "name": "最大功耗",
+        "value": "1.0 A at 120 V or 0.5 A at 240 V"
+      }
+    ],
+    "summary": "A4853A 硬件操作手册对应 Model 3/30，可装 3 个 DLT 驱动器和 30 盒磁带，平均取带 6 秒。",
+    "basis": "ManualsLib 标题是 HP Surestore Tape Library Model 3/30 Hardware Operator's Manual。正文文档是 A4853A Hardware Operator’s Guide，客户文档号 A4853–90000，1997年11月1日。开篇写 can accommodate three tape drives and 30 cartridges，存储单元写 storage cells for 30 DLT type IV or type IIIXT cartridge tapes。表 A-3 写 Up to three DLT4000/DLT7000 tape drives，平均存取 Six seconds。电压 90–264 VAC 来自表 A-5。没有从 2/15 或 6/100 的槽位数改写。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.manualslib.com/manual/580855/Hp-Surestore-Tape-Library-Model-3-30.html"
+    ],
+    "alias": "SURESTORE 3/30",
+    "delete_proof": "",
+    "pdf_url": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 9,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "standard_id": "STO-01887",
+    "model": "SURESTORE 4/40",
+    "disposition": "待核",
+    "official_model": "hp surestore tape library 4/40 series",
+    "source_kind": "三方",
+    "source_name": "Manuals.plus",
+    "page_url": "https://manuals.plus/m/e76eac05c97d81472681d11dd08e8184891ba9c4cdaf07c9a44ccf3ba8aca698",
+    "fields": [
+      {
+        "section": "性能",
+        "name": "平均取带时间",
+        "value": "15 seconds"
+      },
+      {
+        "section": "性能",
+        "name": "平均换带时间",
+        "value": "46 seconds"
+      },
+      {
+        "section": "可靠性",
+        "name": "MTBF",
+        "value": "100,000 Hours (robotics only); 50,000 Hours (including drives)"
+      },
+      {
+        "section": "电源",
+        "name": "输入电压",
+        "value": "100-127/200-240 VAC Auto-selecting"
+      },
+      {
+        "section": "电源",
+        "name": "频率",
+        "value": "50-60 HZ"
+      },
+      {
+        "section": "环境",
+        "name": "工作温度",
+        "value": "10º to 35º C"
+      },
+      {
+        "section": "接口",
+        "name": "SCSI",
+        "value": "Two ports, Very High Density Cable Interconnect (VHDCI), small form factor"
+      },
+      {
+        "section": "接口",
+        "name": "Fibre Channel",
+        "value": "One 1.0625 Gbps port"
+      },
+      {
+        "section": "外形",
+        "name": "高度",
+        "value": "4/40 Series 489 mm (19 in)"
+      },
+      {
+        "section": "外形",
+        "name": "宽度",
+        "value": "2/20, 4/40 & 6/60 Series 442 mm (17 in)"
+      },
+      {
+        "section": "外形",
+        "name": "深度",
+        "value": "2/20, 4/40 & 6/60 Series 696 mm (27 in)"
+      },
+      {
+        "section": "外形",
+        "name": "净重",
+        "value": "The 4/40 series library weighs 75 kg (165 lb)."
+      }
+    ],
+    "summary": "同一本 C9521-90002 里，4/40 series 高 489 mm，净重 75 kg。",
+    "basis": "表 31 单独一行是 4/40 Series 489 mm (19 in)。正文写 The 4/40 series library weighs 75 kg (165 lb)。宽度和深度那一格写明包含 4/40。取带 15 秒和 1.0625 Gbps 光纤口是 All models。没有使用 2/20 的 216 mm、40 kg，也没有使用 6/60 的 711 mm、104 kg。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://manuals.plus/m/e76eac05c97d81472681d11dd08e8184891ba9c4cdaf07c9a44ccf3ba8aca698",
+      "https://www.manualslib.com/manual/580852/Hp-Surestore-Tape-Library-Model-2-20.html",
+      "https://www.premisesnetworks.com/doc/tape-libraries-0001"
+    ],
+    "alias": "SURESTORE 4/40",
+    "delete_proof": "",
+    "pdf_url": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "standard_id": "STO-01888",
+    "model": "SURESTORE 4/48",
+    "disposition": "待核",
+    "official_model": "HP Surestore Tape Library Model 4/48",
+    "source_kind": "三方",
+    "source_name": "Manualzz",
+    "page_url": "https://manualzz.com/doc/53860498/hp-surestore-4---48-tape-library-owner-manual",
+    "fields": [
+      {
+        "section": "标识",
+        "name": "手册",
+        "value": "HP DLT Tape Library 28/48-Slot User's Guide, Models A4850A and A4855A, November 1997"
+      },
+      {
+        "section": "配置",
+        "name": "DLT7000 4/48",
+        "value": "A4855A #704, Four DLT7000, 48 slots"
+      },
+      {
+        "section": "配置",
+        "name": "升级说明",
+        "value": "To convert a DLT4000 4/48 to a DLT7000 4/48, order two DLT7000 2-Drive Conversion Kits (A4863A)."
+      },
+      {
+        "section": "性能",
+        "name": "平均取带时间",
+        "value": "<12 seconds"
+      },
+      {
+        "section": "性能",
+        "name": "平均换带时间",
+        "value": "24 seconds (mean time to eject tape from drive, robotically exchange tape from magazine and reload drive)"
+      },
+      {
+        "section": "接口",
+        "name": "接口",
+        "value": "SCSI-2 (single ended or differential)"
+      },
+      {
+        "section": "可靠性",
+        "name": "MTBF",
+        "value": "100,000 hours"
+      },
+      {
+        "section": "电源",
+        "name": "功耗",
+        "value": "200 W (typical); 260 W (maximum)"
+      },
+      {
+        "section": "电源",
+        "name": "电压与频率",
+        "value": "100 - 127/200 - 240 Vac; 50 to 60 Hz"
+      },
+      {
+        "section": "外形",
+        "name": "净重",
+        "value": "Weight (net) 100 kg (220 lbs)"
+      }
+    ],
+    "summary": "28/48 槽手册里的 DLT7000 4/48 是 A4855A #704，四个 DLT7000、48 槽。",
+    "basis": "产品矩阵第四行是 DLT7000 4/48、A4855A #704、Four DLT7000、48 slots。升级注记另写 DLT4000 4/48。2/28 的两个驱动器和 28 槽没有写入。小于 12 秒、SCSI-2、200 W 和净重 100 kg 的表头是 A4850A and A4855A Libraries，手册没有按 2/28 与 4/48 拆开这些项。高宽深三个毫米数和轴标签错位，未拆开填写。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://manualzz.com/doc/53860498/hp-surestore-4---48-tape-library-owner-manual",
+      "https://www.manualslib.com/manual/580849/Hp-Surestore-Tape-Library-Model-2-28.html"
+    ],
+    "alias": "SURESTORE 4/48",
+    "delete_proof": "",
+    "pdf_url": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 10,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "standard_id": "STO-01889",
+    "model": "SURESTORE 6/100",
+    "disposition": "待核",
+    "official_model": "HP Surestore Tape Library Model 6/100",
+    "source_kind": "三方",
+    "source_name": "ManualsLib",
+    "page_url": "https://www.manualslib.com/manual/580856/Hp-Surestore-Tape-Library-Model-6-100.html",
+    "fields": [
+      {
+        "section": "标识",
+        "name": "文档",
+        "value": "A4846A LSM Hardware Operator’s Guide, Customer Doc PN: A4846–90000, 1 November 1997"
+      },
+      {
+        "section": "容量",
+        "name": "存储单元",
+        "value": "The LSM contains storage cells for 40, 60, 80, or 100 cartridges."
+      },
+      {
+        "section": "驱动器",
+        "name": "驱动器",
+        "value": "The LSM uses either DLT4000 or DLT7000 drives. From one to six drives can be installed, numbered 0 to 5, with 0 at the bottom."
+      },
+      {
+        "section": "外形",
+        "name": "高度",
+        "value": "Height 109 cm (43 in.)"
+      },
+      {
+        "section": "外形",
+        "name": "深度",
+        "value": "Depth w/Covers 66 cm (26 in.)"
+      },
+      {
+        "section": "环境",
+        "name": "工作温度",
+        "value": "Operating 15 to 32 C (59 to 90 F)"
+      },
+      {
+        "section": "环境",
+        "name": "工作湿度",
+        "value": "Operating 20% to 80% (noncondensing)"
+      }
+    ],
+    "summary": "1997年 A4846A 手册标题就是 Model 6/100，槽位 40 到 100，DLT4000 或 DLT7000，一到六个驱动器，高 109 cm。",
+    "basis": "页面标题是 HP Surestore Tape Library Model 6/100 Hardware Operator's Manual，文档 A4846A，客户号 A4846–90000。槽位句和驱动器句都是在描述这台 LSM。表 A-4 的 2 Drives 列和 6 Drives 列高度都是 109 cm、带盖深度都是 66 cm，所以不是另一个型号的列。2000年 C9179-90000《SureStore E Tape Library Model 12/140》的表 A-3 另有一行 Model 6/100，写 DLT 4 TB、HP Ultrium 10 TB，那一行没有抄进本条。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.manualslib.com/manual/580856/Hp-Surestore-Tape-Library-Model-6-100.html",
+      "https://www.manualowl.com/m/Hewlett-Packard/Surestore-Tape-Library-Model-6%2F140/Manual/400482"
+    ],
+    "alias": "SURESTORE 6/100",
+    "delete_proof": "",
+    "pdf_url": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 7,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "standard_id": "STO-01890",
+    "model": "SURESTORE 6/140",
+    "disposition": "待核",
+    "official_model": "HP Surestore Tape Library Model 6/140",
+    "source_kind": "三方",
+    "source_name": "ManualOwl",
+    "page_url": "https://www.manualowl.com/m/Hewlett-Packard/Surestore-Tape-Library-Model-6%2F140/Manual/400482",
+    "fields": [
+      {
+        "section": "标识",
+        "name": "手册",
+        "value": "HP SureStore E Tape Library Model 12/140 User's Guide, Edition 2, Part Number C9179-90000, December 2000"
+      },
+      {
+        "section": "容量",
+        "name": "原生容量",
+        "value": "Model 6/140 DLT: 5.6 TB HP Ultrium: 14 TB"
+      },
+      {
+        "section": "接口",
+        "name": "光纤跳线 50/125",
+        "value": "50/125 fibre-optic cable 500 meters"
+      },
+      {
+        "section": "接口",
+        "name": "光纤跳线 62.5/125",
+        "value": "62.5/125 fibre-optic cable 175 meters"
+      },
+      {
+        "section": "电源",
+        "name": "频率",
+        "value": "50-60 Hz"
+      },
+      {
+        "section": "电源",
+        "name": "供电",
+        "value": "A dedicated circuit is required"
+      }
+    ],
+    "summary": "C9179-90000 的型号表里，Model 6/140 原生容量是 DLT 5.6 TB、HP Ultrium 14 TB。",
+    "basis": "ManualOwl 把这本手册同时挂在 HP Surestore Tape Library Model 6/140 和 HP SureStore E Tape Library Model 6/140 下。封面是 HP SureStore E Tape Library Model 12/140 User's Guide，C9179-90000，2000年12月。表 A-3 有单独一行 Model 6/140 DLT: 5.6 TB HP Ultrium: 14 TB。8/140、10/140、12/140 各行也是同样两个数，字段取的是标了 Model 6/140 的那一行，没有取 Model 6/100 的 DLT 4 TB / Ultrium 10 TB，也没有取 Model 6/120 的 4.8 TB。Model 6/140 的瓦数在转载换页处被截断，没有补写。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.manualowl.com/m/Hewlett-Packard/Surestore-Tape-Library-Model-6%2F140/Manual/400482"
+    ],
+    "alias": "SURESTORE 6/140",
+    "delete_proof": "",
+    "pdf_url": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 6,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "standard_id": "STO-01891",
+    "model": "SURESTORE 6/60",
+    "disposition": "待核",
+    "official_model": "hp surestore tape library 6/60 series",
+    "source_kind": "三方",
+    "source_name": "Manuals.plus",
+    "page_url": "https://manuals.plus/m/e76eac05c97d81472681d11dd08e8184891ba9c4cdaf07c9a44ccf3ba8aca698",
+    "fields": [
+      {
+        "section": "性能",
+        "name": "平均取带时间",
+        "value": "15 seconds"
+      },
+      {
+        "section": "性能",
+        "name": "平均换带时间",
+        "value": "46 seconds"
+      },
+      {
+        "section": "可靠性",
+        "name": "MTBF",
+        "value": "100,000 Hours (robotics only); 50,000 Hours (including drives)"
+      },
+      {
+        "section": "电源",
+        "name": "输入电压",
+        "value": "100-127/200-240 VAC Auto-selecting"
+      },
+      {
+        "section": "电源",
+        "name": "频率",
+        "value": "50-60 HZ"
+      },
+      {
+        "section": "环境",
+        "name": "工作温度",
+        "value": "10º to 35º C"
+      },
+      {
+        "section": "接口",
+        "name": "SCSI",
+        "value": "Two ports, Very High Density Cable Interconnect (VHDCI), small form factor"
+      },
+      {
+        "section": "接口",
+        "name": "Fibre Channel",
+        "value": "One 1.0625 Gbps port"
+      },
+      {
+        "section": "外形",
+        "name": "高度",
+        "value": "6/60 Series 711 mm (28 in)"
+      },
+      {
+        "section": "外形",
+        "name": "宽度",
+        "value": "2/20, 4/40 & 6/60 Series 442 mm (17 in)"
+      },
+      {
+        "section": "外形",
+        "name": "深度",
+        "value": "2/20, 4/40 & 6/60 Series 696 mm (27 in)"
+      },
+      {
+        "section": "外形",
+        "name": "净重",
+        "value": "The 6/60 series library weighs 104 kg (249 lb)."
+      }
+    ],
+    "summary": "C9521-90002 里 6/60 series 高 711 mm，净重 104 kg。",
+    "basis": "表 31 的 6/60 Series 高度是 711 mm (28 in)。正文写 The 6/60 series library weighs 104 kg (249 lb)。宽度 442 mm、深度 696 mm 的格子写明包含 6/60。没有使用 10/100 的 1,969 mm 和大约 227 kg，也没有使用 4/40 的 75 kg。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://manuals.plus/m/e76eac05c97d81472681d11dd08e8184891ba9c4cdaf07c9a44ccf3ba8aca698",
+      "https://www.manualslib.com/manual/580852/Hp-Surestore-Tape-Library-Model-2-20.html",
+      "https://www.premisesnetworks.com/doc/tape-libraries-0001"
+    ],
+    "alias": "SURESTORE 6/60",
+    "delete_proof": "",
+    "pdf_url": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "standard_id": "STO-01892",
+    "model": "SURESTORE E 2/20",
+    "disposition": "待核",
+    "official_model": "HP SureStore E 2/20",
+    "source_kind": "三方",
+    "source_name": "Premises Networks",
+    "page_url": "https://www.premisesnetworks.com/doc/tape-libraries-0001",
+    "fields": [
+      {
+        "section": "配置",
+        "name": "2/20",
+        "value": "a one- or two-drive 20-slot configuration (2/20)"
+      },
+      {
+        "section": "介质",
+        "name": "磁带机",
+        "value": "The libraries feature the DLT 8000 (digital linear tape)"
+      },
+      {
+        "section": "接口",
+        "name": "主机接口",
+        "value": "SCSI and Fibre Channel interfaces"
+      },
+      {
+        "section": "升级",
+        "name": "现场升级",
+        "value": "all models are field-upgrade-ready for next-generation drives, such as Linear Tape Open (LTO) or Super DLT (SDLT)"
+      },
+      {
+        "section": "管理",
+        "name": "远程管理",
+        "value": "The libraries can now be managed remotely using the company's Web-based library administration software."
+      }
+    ],
+    "summary": "惠普通稿把 HP SureStore E 磁带库和 2/20 写在一起：一或两个驱动器、20 个槽，磁带机是 DLT 8000。",
+    "basis": "Premises Networks 页面标明 Source: Hewlett-Packard。正文写 the tape-library family consists of the HP SureStore and the HP SureStore E tape libraries，接着写 a one- or two-drive 20-slot configuration (2/20)。DLT 8000、SCSI 和 Fibre Channel 是这段对上述库的共用描述，不是 4/40 或 6/60 的槽位数。家族容量 800 GB 到 2.4 TB 跨了多个配置，没有记到 2/20 上。C9521-90002 用户手册封面没有 Surestore E 字样，所以没有把那本手册里 2/20 的 216 mm 抄进本条。ManualsLib 产品页标题是 HP Surestore E Tape Library Model 2/20，但页面返回 403，规格数字以这篇通稿为准。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.premisesnetworks.com/doc/tape-libraries-0001",
+      "https://www.manualslib.com/products/Hp-Surestore-E-Tape-Library-Model-2-20-4248508.html",
+      "https://manuals.plus/m/e76eac05c97d81472681d11dd08e8184891ba9c4cdaf07c9a44ccf3ba8aca698"
+    ],
+    "alias": "SURESTORE E 2/20",
+    "delete_proof": "",
+    "pdf_url": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 5,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "standard_id": "STO-01893",
+    "model": "SURESTORE E 4/40",
+    "disposition": "待核",
+    "official_model": "HP SureStore E 4/40",
+    "source_kind": "三方",
+    "source_name": "Premises Networks",
+    "page_url": "https://www.premisesnetworks.com/doc/tape-libraries-0001",
+    "fields": [
+      {
+        "section": "配置",
+        "name": "4/40",
+        "value": "a two- or four-drive 40-slot configuration (4/40)"
+      },
+      {
+        "section": "介质",
+        "name": "磁带机",
+        "value": "The libraries feature the DLT 8000 (digital linear tape)"
+      },
+      {
+        "section": "接口",
+        "name": "主机接口",
+        "value": "SCSI and Fibre Channel interfaces"
+      },
+      {
+        "section": "升级",
+        "name": "现场升级",
+        "value": "all models are field-upgrade-ready for next-generation drives, such as Linear Tape Open (LTO) or Super DLT (SDLT)"
+      },
+      {
+        "section": "管理",
+        "name": "远程管理",
+        "value": "The libraries can now be managed remotely using the company's Web-based library administration software."
+      }
+    ],
+    "summary": "同一篇惠普通稿把 SureStore E 的 4/40 写成两或四个驱动器、40 个槽。",
+    "basis": "通稿在 HP SureStore E tape libraries 这一段里写 a two- or four-drive 40-slot configuration (4/40)。没有把 2/20 的 20-slot 或 6/60 的 60-slot 写进来，也没有把家族 800 GB 到 2.4 TB 当成这一条的容量。C9521-90002 的 4/40 高度 489 mm 封面不带 E，未抄入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.premisesnetworks.com/doc/tape-libraries-0001",
+      "https://manuals.plus/m/e76eac05c97d81472681d11dd08e8184891ba9c4cdaf07c9a44ccf3ba8aca698"
+    ],
+    "alias": "SURESTORE E 4/40",
+    "delete_proof": "",
+    "pdf_url": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 5,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "standard_id": "STO-01894",
+    "model": "SURESTORE E 6/60",
+    "disposition": "待核",
+    "official_model": "HP SureStore E 6/60",
+    "source_kind": "三方",
+    "source_name": "Premises Networks",
+    "page_url": "https://www.premisesnetworks.com/doc/tape-libraries-0001",
+    "fields": [
+      {
+        "section": "配置",
+        "name": "6/60",
+        "value": "a two-, four- or six-drive 60-slot configuration (6/60)"
+      },
+      {
+        "section": "介质",
+        "name": "磁带机",
+        "value": "The libraries feature the DLT 8000 (digital linear tape)"
+      },
+      {
+        "section": "接口",
+        "name": "主机接口",
+        "value": "SCSI and Fibre Channel interfaces"
+      },
+      {
+        "section": "升级",
+        "name": "现场升级",
+        "value": "all models are field-upgrade-ready for next-generation drives, such as Linear Tape Open (LTO) or Super DLT (SDLT)"
+      },
+      {
+        "section": "管理",
+        "name": "远程管理",
+        "value": "The libraries can now be managed remotely using the company's Web-based library administration software."
+      }
+    ],
+    "summary": "通稿里 SureStore E 的 6/60 是两、四或六个驱动器、60 个槽，磁带机为 DLT 8000。",
+    "basis": "原文是 a two-, four- or six-drive 60-slot configuration (6/60)，出现在 HP SureStore and the HP SureStore E tape libraries 这段。20/700 的 28 TB、20 个 DLT 8000 和 450 GB/hour 属于后文的高端型号，没有写入 6/60。用户手册 C9521-90002 的 711 mm 没有 E 字样，未抄入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.premisesnetworks.com/doc/tape-libraries-0001",
+      "https://manuals.plus/m/e76eac05c97d81472681d11dd08e8184891ba9c4cdaf07c9a44ccf3ba8aca698"
+    ],
+    "alias": "SURESTORE E 6/60",
+    "delete_proof": "",
+    "pdf_url": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 5,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "standard_id": "STO-01874",
+    "model": "StorageWorks X3800",
+    "disposition": "待核",
+    "official_model": "HP StorageWorks X3800 Network Storage Systems",
+    "source_kind": "官网",
+    "source_name": "惠普",
+    "page_url": "http://www.hp.com/latam/mitos/Network_Attached_Storag.pdf",
+    "pdf_url": "http://www.hp.com/latam/mitos/Network_Attached_Storag.pdf",
+    "fields": [
+      {
+        "section": "存储",
+        "name": "系统盘",
+        "value": "146 GB 6G 10K SFF Dual-port SAS; 2 Included for O/S mirror"
+      },
+      {
+        "section": "系统",
+        "name": "操作系统",
+        "value": "Microsoft Windows Storage Server 2008 Enterprise x64 Edition Pre-installed"
+      },
+      {
+        "section": "处理器",
+        "name": "处理器",
+        "value": "(2) Intel Xeon E5530 (2.40 GHz) Standard per node"
+      },
+      {
+        "section": "容量",
+        "name": "容量",
+        "value": "292 GB Raw Internal SAS; 0 GB Useable; 292 GB Raw Internal SAS; 12 TB Maximum; Supported depending on number of nodes.; Designed to utilize external array/SAN storage."
+      },
+      {
+        "section": "扩展",
+        "name": "外接阵列",
+        "value": "Attach to EVA, P2000, XP, or P4000 arrays/SANs"
+      },
+      {
+        "section": "存储",
+        "name": "控制器",
+        "value": "(1) Smart Array P410i/256 MB Controller with BBWC Included"
+      },
+      {
+        "section": "规格",
+        "name": "用户数",
+        "value": "400–3300 per node"
+      },
+      {
+        "section": "外形",
+        "name": "形态",
+        "value": "2U, 6U Depending on number of nodes"
+      }
+    ],
+    "summary": "惠普家族手册右栏是 HP StorageWorks X3800：双路 Xeon E5530，两块 146 GB 系统盘，设计为挂外部阵列。",
+    "basis": "用 curl 下载并用 pdftotext -layout 读了 http://www.hp.com/latam/mitos/Network_Attached_Storag.pdf。技术规格页并排两栏，左栏是 X3400，右栏标题是 HP StorageWorks X3800 Network Storage Systems。只抄了右栏：146 GB 6G 10K SFF、两颗 E5530、292 GB Raw Internal SAS、0 GB Useable、12 TB Maximum、外接 EVA/P2000/XP/P4000、P410i、400–3300 用户、2U/6U。左栏的 E5405、300 GB 15K 和 24 TB Maximum 没有写入。表底只印了一个 QuickSpecs 地址 13333，版面没有把它标成 X3800，未当作本型号规格来源。",
+    "confidence": "高",
+    "searched_urls": [
+      "http://www.hp.com/latam/mitos/Network_Attached_Storag.pdf",
+      "http://h18000.www1.hp.com/products/quickspecs/13334_div/13334_div.pdf"
+    ],
+    "alias": "StorageWorks X3800",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 8,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "standard_id": "STO-01896",
+    "model": "Ultrium 215",
+    "disposition": "待核",
+    "official_model": "HP StorageWorks Ultrium 215",
+    "source_kind": "三方",
+    "source_name": "Shore Data",
+    "page_url": "https://shoredata.us.com/wp-content/uploads/2016/03/Storageworks-ultrium.pdf",
+    "pdf_url": "https://shoredata.us.com/wp-content/uploads/2016/03/Storageworks-ultrium.pdf",
+    "fields": [
+      {
+        "section": "概述",
+        "name": "定位",
+        "value": "the Ultrium 215 stores 200 GB of compressed data on a single tape at up to 54 GB per hour"
+      },
+      {
+        "section": "外形",
+        "name": "形态",
+        "value": "5¼-inch half-height"
+      },
+      {
+        "section": "外形",
+        "name": "内置尺寸",
+        "value": "1.6 x 5.8 x 8.7 in (4.06 x 14.7 x 22.1 cm)"
+      },
+      {
+        "section": "容量",
+        "name": "容量",
+        "value": "100 GB (200 GB per cartridge at 54 GB per hour with 2:1 compression)"
+      },
+      {
+        "section": "性能",
+        "name": "持续传输率",
+        "value": "7.5 MB/s native (15 MB/s with 2:1 compression)"
+      },
+      {
+        "section": "性能",
+        "name": "突发传输率",
+        "value": "80 MB/s (with Ultra2 SCSI wide)"
+      },
+      {
+        "section": "性能",
+        "name": "定位时间",
+        "value": "142s typical for a 100 GB tape (native)"
+      },
+      {
+        "section": "接口",
+        "name": "接口",
+        "value": "Wide Ultra2 SCSI (LVDS) (Ultrium 215, Ultrium 230)"
+      },
+      {
+        "section": "缓存",
+        "name": "缓存",
+        "value": "16 MB (Ultrium 215, Ultrium 230)"
+      },
+      {
+        "section": "记录",
+        "name": "记录格式",
+        "value": "LTO Ultrium generation 1 (Ultrium 215, Ultrium 230)"
+      },
+      {
+        "section": "订货",
+        "name": "内置 ProLiant",
+        "value": "Ultrium 215 for ProLiant, Internal (carbon) Q1543A"
+      }
+    ],
+    "summary": "QuickSpecs DA-11739 的 Ultrium 215 列是半高 LTO-1，原生 100 GB，持续 7.5 MB/s，Ultra2 SCSI。",
+    "basis": "Shore Data 上的 PDF 是 HP QuickSpecs DA-11739，North America Version 1，2003年7月28日。技术规格表第一列标题是 Ultrium 215。容量、7.5 MB/s、80 MB/s、142 秒和半高尺寸都在这一列。接口和 16 MB 缓存的格子写明包含 Ultrium 215。Ultrium 230 的 15 MB/s 和 Ultrium 460 的 30 MB/s、Ultra3 没有写入。现行 HPE QuickSpecs c04123270 只剩 LTO-8/LTO-9，已经没有 215。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://shoredata.us.com/wp-content/uploads/2016/03/Storageworks-ultrium.pdf",
+      "https://www.hpe.com/psnow/doc/c04123270.pdf",
+      "https://www.hpe.com/us/en/collaterals/collateral.c04123270.html"
+    ],
+    "alias": "Ultrium 215",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 11,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "standard_id": "STO-01902",
+    "model": "VLS6000",
+    "disposition": "待核",
+    "official_model": "HP StorageWorks 6000 Virtual Library System",
+    "source_kind": "三方",
+    "source_name": "Spectra Logic",
+    "page_url": "https://www.spectra.com/wp-content/uploads/storageworks_6000-vls.pdf",
+    "pdf_url": "https://www.spectra.com/wp-content/uploads/storageworks_6000-vls.pdf",
+    "fields": [
+      {
+        "section": "架构",
+        "name": "节点",
+        "value": "It is a single-node solution"
+      },
+      {
+        "section": "可靠性",
+        "name": "RAID",
+        "value": "The VLS6000 uses proven hardware RAID 6 technology"
+      },
+      {
+        "section": "性能",
+        "name": "家族上限",
+        "value": "easily scales in performance and capacity to 600 MB/sec and 106 TB of useable storage with 2:1 hardware compression (VLS 6600 only)"
+      },
+      {
+        "section": "仿真",
+        "name": "仿真对象",
+        "value": "Emulations include the HP ESL E-series and MSL tape libraries as well as 1/8 autoloaders. The VLS6000 also emulates the HP Ultrium 230 (LTO-1), HP Ultrium 460 (LTO-2), HP Ultrium 960 (LTO-3), HP Ultrium 1840 (LTO-4 In September, 2008), DLT 7000, DLT 8000, and SDLT 320."
+      },
+      {
+        "section": "容量",
+        "name": "虚拟槽位",
+        "value": "The VLS6000 now supports up to 10,000 slots and 32,000 cartridges (only when using the VLS firmware version 3.0 required for Accelerated deduplication)."
+      },
+      {
+        "section": "可靠性",
+        "name": "节点硬件",
+        "value": "a highly available solution using HP ProLiant servers with redundant subsystems: fans, power supply units, and hardware-mirrored system disks"
+      }
+    ],
+    "summary": "QuickSpecs 把 VLS6000 当作 6000 虚拟带库家族名，单节点、硬件 RAID 6，容量和性能上限注明只适用于 VLS6600。",
+    "basis": "pdftotext 读取的是 Spectra Logic 转载的 HP QuickSpecs DA-12233 Worldwide Version 18，2008年6月23日，标题 HP StorageWorks 6000 Virtual Library System。正文用 HP VLS6000 指整个家族，下面的具体型号是 6218、6227、6636、6653。本条只抄家族概述，没有把 VLS6218 的 4.4 TB 或 VLS6227 的 6.6 TB 写成 VLS6000 的容量。106 TB 和 600 MB/sec 在原文括号里限定 VLS 6600 only。2005年数据表 4AA0-0586ENW 也用 HP VLS6000 这个名字，但对应的是 6105/6510/6840 且 RAID 为 5，那些列没有并进本条。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.spectra.com/wp-content/uploads/storageworks_6000-vls.pdf",
+      "https://ftpmirror2.infania.net/sites/ftp.compaq.com/pub/products/storageworks/6000vls/4AA0-0586ENW.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 6,
+    "batch": "规格补采_存储_20261213",
+    "pdf_error": "Command '['curl', '-fsSL', '-A', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36', '-L', '--retry', '2', '--max-time', '90', '-o', '/Users/yangkun/orca/workspaces/AI报价系统/bowhead/data/device_specs/pdfs/存储-惠普_慧与/storageworks_6000-v",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "standard_id": "STO-01903",
+    "model": "VLS6105",
+    "disposition": "待核",
+    "official_model": "HP 6105 Virtual Library System",
+    "source_kind": "三方",
+    "source_name": "Infania（Compaq FTP 镜像）",
+    "page_url": "https://ftpmirror2.infania.net/sites/ftp.compaq.com/pub/products/storageworks/6000vls/4AA0-0586ENW.pdf",
+    "pdf_url": "https://ftpmirror2.infania.net/sites/ftp.compaq.com/pub/products/storageworks/6000vls/4AA0-0586ENW.pdf",
+    "fields": [
+      {
+        "section": "订货",
+        "name": "产品号",
+        "value": "AF728A HP 6105 Virtual Library System; 2.5 TB Virtual Library System"
+      },
+      {
+        "section": "容量",
+        "name": "基础容量",
+        "value": "3 TB raw; 2.5 TB usable"
+      },
+      {
+        "section": "容量",
+        "name": "最大容量",
+        "value": "6 TB raw; 5 TB usable. NOTE: Accepts one additional capacity expansion unit (AF730A)"
+      },
+      {
+        "section": "性能",
+        "name": "按配置",
+        "value": "2.5 TB usable —115 MB/s (0.4 TB/hr); 5 TB usable—225 MB/s (0.8 TB/hr)"
+      },
+      {
+        "section": "仿真",
+        "name": "虚拟带库数",
+        "value": "1 to 16"
+      },
+      {
+        "section": "仿真",
+        "name": "虚拟磁带机数",
+        "value": "1 to 64"
+      },
+      {
+        "section": "可靠性",
+        "name": "RAID",
+        "value": "RAID 5"
+      },
+      {
+        "section": "配置",
+        "name": "随箱",
+        "value": "HP VLS6100 node; HP MSA20 storage enclosure (335921-B21) configured with twelve 250 GB SATA disk drives (349239-B21)"
+      }
+    ],
+    "summary": "2005年数据表第一列是 HP 6105：原始 3 TB、可用 2.5 TB，一块装了 12 块 250 GB 盘的 MSA20，RAID 5。",
+    "basis": "PDF 为 4AA0-0586ENW rev. 2，September 2005，版权 Hewlett-Packard，地址是 Compaq 公开 FTP 的镜像，不是 hpe.com，所以记三方。技术规格三列分别是 HP 6105、HP 6510、HP 6840。本条只用 6105 列：3 TB raw / 2.5 TB usable，最大 6 TB raw / 5 TB usable，以及该列的 115 MB/s 和 225 MB/s。6510 的 6 TB raw 和 6840 的 12 TB raw 没有写入。随箱清单标题是 HP 6105 Virtual Library System。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://ftpmirror2.infania.net/sites/ftp.compaq.com/pub/products/storageworks/6000vls/4AA0-0586ENW.pdf",
+      "https://www.hpe.com/psnow/doc/4AA0-0586ENW.pdf"
+    ],
+    "alias": "VLS6105",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 8,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "standard_id": "STO-01904",
+    "model": "VLS6218",
+    "disposition": "待核",
+    "official_model": "HP StorageWorks 6218 Virtual Library System",
+    "source_kind": "三方",
+    "source_name": "Spectra Logic",
+    "page_url": "https://www.spectra.com/wp-content/uploads/storageworks_6000-vls.pdf",
+    "pdf_url": "https://www.spectra.com/wp-content/uploads/storageworks_6000-vls.pdf",
+    "fields": [
+      {
+        "section": "订货",
+        "name": "产品号",
+        "value": "HP StorageWorks 6218 Virtual Library System AH809A"
+      },
+      {
+        "section": "容量",
+        "name": "可用容量",
+        "value": "VLS6218 Usable Capacity (std - non compressed) 4.4 TB"
+      },
+      {
+        "section": "容量",
+        "name": "2:1 压缩可用容量",
+        "value": "VLS6218 Usable Capacity (2:1 compression) 8.8 TB"
+      },
+      {
+        "section": "容量",
+        "name": "最大可用容量",
+        "value": "VLS6218 Max Usable Capacity (std – non compressed) 17.6 TB"
+      },
+      {
+        "section": "配置",
+        "name": "随箱",
+        "value": "HP StorageWorks 6200 Virtual Library System node; HP StorageWorks MSA20 Storage Enclosure configured with twelve 500 GB SATA disk drives"
+      },
+      {
+        "section": "接口",
+        "name": "主机接口",
+        "value": "6200 is Two 4 Gb Fibre Channel Ports (LC connectors, auto-negotiating)"
+      },
+      {
+        "section": "可靠性",
+        "name": "RAID",
+        "value": "VLS6200, VLS6600 RAID 5 or RAID 6"
+      },
+      {
+        "section": "性能",
+        "name": "单盘柜",
+        "value": "HP 6200 Virtual Library System w/ compression disabled, 1 disk enclosure: 0.4 TB/hr (100 MB/s)"
+      }
+    ],
+    "summary": "DA-12233 里 VLS6218 是 AH809A，非压缩可用 4.4 TB，随箱是 6200 节点加一台 12 块 500 GB 盘的 MSA20。",
+    "basis": "QuickSpecs 型号表写 HP StorageWorks 6218 Virtual Library System AH809A。容量表第一列标题是 VLS6218：4.4 TB、压缩 8.8 TB、最大 17.6 TB。套件内容写的是 6200 节点和 twelve 500 GB SATA，不是 6227 的 750 GB，也不是 6636 的 8.8 TB 基础容量。接口行写 6200 is Two 4 Gb Fibre Channel Ports，6218 的套件写明节点是 6200，所以用了 6200 这一列，没有用 6600 的四个光纤口。单盘柜 0.4 TB/hr 也在 HP 6200 列。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.spectra.com/wp-content/uploads/storageworks_6000-vls.pdf"
+    ],
+    "alias": "VLS6218",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 8,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "standard_id": "STO-01905",
+    "model": "VLS6227",
+    "disposition": "待核",
+    "official_model": "HP StorageWorks 6227 Virtual Library System",
+    "source_kind": "三方",
+    "source_name": "Spectra Logic",
+    "page_url": "https://www.spectra.com/wp-content/uploads/storageworks_6000-vls.pdf",
+    "pdf_url": "https://www.spectra.com/wp-content/uploads/storageworks_6000-vls.pdf",
+    "fields": [
+      {
+        "section": "订货",
+        "name": "产品号",
+        "value": "HP StorageWorks 6227 Virtual Library System AH810A"
+      },
+      {
+        "section": "容量",
+        "name": "可用容量",
+        "value": "VLS6227 Usable Capacity (std - non compressed) 6.6 TB"
+      },
+      {
+        "section": "容量",
+        "name": "2:1 压缩可用容量",
+        "value": "VLS6227 Usable Capacity (2:1 compression) 13.2 TB"
+      },
+      {
+        "section": "容量",
+        "name": "最大可用容量",
+        "value": "VLS6227 Max Usable Capacity (std – non compressed) 26.4 TB"
+      },
+      {
+        "section": "配置",
+        "name": "随箱",
+        "value": "HP StorageWorks 6200 Virtual Library System node; HP StorageWorks MSA20 Storage Enclosure configured with twelve 750 GB SATA disk drives"
+      },
+      {
+        "section": "接口",
+        "name": "主机接口",
+        "value": "6200 is Two 4 Gb Fibre Channel Ports (LC connectors, auto-negotiating)"
+      },
+      {
+        "section": "可靠性",
+        "name": "RAID",
+        "value": "VLS6200, VLS6600 RAID 5 or RAID 6"
+      }
+    ],
+    "summary": "同一份 QuickSpecs 里 VLS6227 是 AH810A，非压缩可用 6.6 TB，盘是 12 块 750 GB。",
+    "basis": "型号表写 HP StorageWorks 6227 Virtual Library System AH810A。容量表 VLS6227 列是 6.6 TB、压缩 13.2 TB、最大非压缩 26.4 TB。套件写 twelve 750 GB SATA disk drives。没有使用 VLS6218 的 4.4 TB 和 500 GB 盘，也没有使用 VLS6653 的 13.2 TB 基础容量。节点仍是 6200，所以光纤口用的是 Two 4 Gb，不是 6600 的四个口。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.spectra.com/wp-content/uploads/storageworks_6000-vls.pdf"
+    ],
+    "alias": "VLS6227",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 7,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "standard_id": "STO-01906",
+    "model": "VLS6510",
+    "disposition": "待核",
+    "official_model": "HP 6510 Virtual Library System",
+    "source_kind": "三方",
+    "source_name": "Infania（Compaq FTP 镜像）",
+    "page_url": "https://ftpmirror2.infania.net/sites/ftp.compaq.com/pub/products/storageworks/6000vls/4AA0-0586ENW.pdf",
+    "pdf_url": "https://ftpmirror2.infania.net/sites/ftp.compaq.com/pub/products/storageworks/6000vls/4AA0-0586ENW.pdf",
+    "fields": [
+      {
+        "section": "订货",
+        "name": "产品号",
+        "value": "AF729A HP 6510 Virtual Library System; 5 TB Virtual Library System"
+      },
+      {
+        "section": "容量",
+        "name": "基础容量",
+        "value": "6 TB raw; 5 TB usable"
+      },
+      {
+        "section": "容量",
+        "name": "最大容量",
+        "value": "12 TB raw; 10 TB usable"
+      },
+      {
+        "section": "性能",
+        "name": "按配置",
+        "value": "5 TB usable—225 MB/s (0.8 TB/hr); 7.5 TB usable—337 MB/s (1.2 TB/hr); 10 TB usable—450 MB/s (1.6 TB/hr)"
+      },
+      {
+        "section": "仿真",
+        "name": "虚拟带库数",
+        "value": "1 to 16"
+      },
+      {
+        "section": "仿真",
+        "name": "虚拟磁带机数",
+        "value": "1 to 64"
+      },
+      {
+        "section": "可靠性",
+        "name": "RAID",
+        "value": "RAID 5"
+      },
+      {
+        "section": "配置",
+        "name": "随箱",
+        "value": "HP VLS6500 node; Two HP MSA20 storage enclosure (335921-B21) each configured with twelve 250 GB SATA disk drives (349239-B21)"
+      }
+    ],
+    "summary": "2005年数据表中间列是 HP 6510：原始 6 TB、可用 5 TB，两台各 12 块 250 GB 盘的 MSA20。",
+    "basis": "4AA0-0586ENW 第二列标题是 HP 6510 Virtual Library System。基础容量 6 TB raw / 5 TB usable，最大 12 TB raw / 10 TB usable。性能只取了这一列里不是 n/a 的三行。6105 的 3 TB raw 和 6840 的 48 TB raw 没有写入。随箱标题是 HP 6510 Virtual Library System，写的是两台 MSA20。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://ftpmirror2.infania.net/sites/ftp.compaq.com/pub/products/storageworks/6000vls/4AA0-0586ENW.pdf"
+    ],
+    "alias": "VLS6510",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 8,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "standard_id": "STO-01907",
+    "model": "VLS6840",
+    "disposition": "待核",
+    "official_model": "HP 6840 Virtual Library System",
+    "source_kind": "三方",
+    "source_name": "Infania（Compaq FTP 镜像）",
+    "page_url": "https://ftpmirror2.infania.net/sites/ftp.compaq.com/pub/products/storageworks/6000vls/4AA0-0586ENW.pdf",
+    "pdf_url": "https://ftpmirror2.infania.net/sites/ftp.compaq.com/pub/products/storageworks/6000vls/4AA0-0586ENW.pdf",
+    "fields": [
+      {
+        "section": "订货",
+        "name": "产品号",
+        "value": "AG051A HP 6840 Virtual Library System; 10 TB Virtual Library System"
+      },
+      {
+        "section": "容量",
+        "name": "基础容量",
+        "value": "12 TB raw; 10 TB usable"
+      },
+      {
+        "section": "容量",
+        "name": "最大容量",
+        "value": "48 TB raw; 40 TB usable"
+      },
+      {
+        "section": "性能",
+        "name": "按配置",
+        "value": "10 TB usable—450 MB/s (1.6 TB/hr); 12.5–20 TB usable—530 MB/s (1.9 TB/hr); 22.5–40 TB usable—575 MB/s (2.1 TB/hr)"
+      },
+      {
+        "section": "仿真",
+        "name": "虚拟带库数",
+        "value": "1 to 16"
+      },
+      {
+        "section": "仿真",
+        "name": "虚拟磁带机数",
+        "value": "1 to 64"
+      },
+      {
+        "section": "可靠性",
+        "name": "RAID",
+        "value": "RAID 5"
+      },
+      {
+        "section": "配置",
+        "name": "随箱",
+        "value": "HP VLS6800 node; Four HP StorageWorks MSA20 Storage Enclosure (335921-B21) each configured with twelve 250 GB SATA disk drives (349239-B21)"
+      },
+      {
+        "section": "供应",
+        "name": "上市说明",
+        "value": "Available late 2005"
+      }
+    ],
+    "summary": "数据表第三列是 HP 6840：原始 12 TB、可用 10 TB，四台 MSA20，最大可用 40 TB。",
+    "basis": "4AA0-0586ENW 第三列标题是 HP 6840 Virtual Library System。基础 12 TB raw / 10 TB usable，最大 48 TB raw / 40 TB usable。性能只取该列非 n/a 的三档。6105 和 6510 的基础容量没有写入。随箱写 Four MSA20。脚注 Available late 2005 打在 6840 上。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://ftpmirror2.infania.net/sites/ftp.compaq.com/pub/products/storageworks/6000vls/4AA0-0586ENW.pdf"
+    ],
+    "alias": "VLS6840",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 9,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "StorageWorks",
+    "standard_id": "STO-01908",
+    "model": "VLS9000",
+    "disposition": "待核",
+    "official_model": "HP VLS9000",
+    "source_kind": "三方",
+    "source_name": "Spectra Logic",
+    "page_url": "https://www.spectra.com/wp-content/uploads/storageworks_9000-vls.pdf",
+    "pdf_url": "https://www.spectra.com/wp-content/uploads/storageworks_9000-vls.pdf",
+    "fields": [
+      {
+        "section": "架构",
+        "name": "规模",
+        "value": "a multi-node solution (scales up to eight nodes and 16 arrays)"
+      },
+      {
+        "section": "性能",
+        "name": "上限",
+        "value": "easily scales in performance and capacity to 4800 MB/sec and 1280 TB of useable storage with 2:1 hardware compression"
+      },
+      {
+        "section": "可靠性",
+        "name": "RAID",
+        "value": "The VLS9000 uses proven hardware RAID 6 technology"
+      },
+      {
+        "section": "仿真",
+        "name": "每节点仿真",
+        "value": "Emulates popular tape libraries and tape formats with up to 16 libraries and 128 drives emulated per node"
+      },
+      {
+        "section": "容量",
+        "name": "虚拟槽位",
+        "value": "The VLS9000 now supports up to 10,000 slots and 32,000 cartridges (only when using the VLS firmware version 3.0 required for Accelerated deduplication)."
+      },
+      {
+        "section": "管理",
+        "name": "管理方式",
+        "value": "Although the VLS9000 is a multi-node product, it is managed as a single virtual library device."
+      },
+      {
+        "section": "可靠性",
+        "name": "节点硬件",
+        "value": "HP ProLiant servers with redundant subsystems: fans, power supply units, and hardware-mirrored system disks"
+      }
+    ],
+    "summary": "QuickSpecs DA-12812 把 HP VLS9000 写成最多 8 节点、16 个阵列，硬件 RAID 6，2:1 压缩下可用容量写到 1280 TB。",
+    "basis": "pdftotext 读取 Spectra Logic 转载的 HP QuickSpecs DA-12812 Worldwide Version 6，2008年6月23日，标题 HP StorageWorks 9000 Virtual Library System。概述里的节点数、4800 MB/sec、1280 TB、RAID 6 和每节点 16 个虚拟库都是对 VLS9000 整机的描述，不是某一容量扩展包的订货行。扩展包 AG307A、AG310A 等没有被写成另一个型号的容量。hpe.com/psnow/doc/c04282617 本次没有返回正文。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.spectra.com/wp-content/uploads/storageworks_9000-vls.pdf",
+      "https://www.hpe.com/psnow/doc/c04282617",
+      "https://support.hpe.com/hpesc/public/docDisplay?docId=c01701632&docLocale=en_US"
+    ],
+    "alias": "VLS9000",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 7,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  }
+]
