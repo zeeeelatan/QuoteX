@@ -1084,6 +1084,152 @@ def write_excel_round2(rows: list[dict], dest: Path = ROUND2_EXCEL) -> None:
     print("excel", dest)
 
 
+def write_library_excel(rows: list[dict], dest: Path, library: str) -> None:
+    """单个设备库的修改映射表。汇总数量用公式。"""
+    detail_headers = [
+        "设备库", "standard_id", "品牌", "原型号", "处理方式", "新型号", "写入的别名",
+        "规格来源链接", "PDF文件名", "补了多少个参数字段", "关键参数摘要", "判定依据", "置信度",
+        "来源类型", "来源名称", "未命中原因",
+    ]
+    wb = Workbook()
+    summary = wb.active
+    summary.title = "汇总"
+    detail = wb.create_sheet("明细")
+    params = wb.create_sheet("参数明细")
+    deleted = wb.create_sheet("删除候选")
+    third = wb.create_sheet("三方来源")
+    for col, header in enumerate(detail_headers, 1):
+        _write_cell(detail.cell(1, col), header, header=True)
+    for row_index, item in enumerate(rows, 2):
+        values = [
+            item.get("library") or "", item.get("standard_id") or "", item.get("manufacturer") or "",
+            item.get("model") or "", item.get("disposition") or "", item.get("new_model") or "",
+            item.get("alias_written") or "", item.get("page_url") or item.get("pdf_url") or "",
+            item.get("pdf_filename") or "", int(item.get("field_count") or len(item.get("fields") or [])),
+            item.get("summary") or "", item.get("basis") or "", item.get("confidence") or "",
+            item.get("source_kind") or "", item.get("source_name") or "", item.get("miss_reason") or "",
+        ]
+        for col, value in enumerate(values, 1):
+            _write_cell(detail.cell(row_index, col), value)
+    last_detail = max(2, len(rows) + 1)
+    _autosize(detail, {1: 10, 2: 16, 3: 28, 4: 28, 5: 16, 6: 28, 7: 36, 8: 42, 9: 36, 10: 18, 11: 42, 12: 48, 13: 12, 14: 12, 15: 24, 16: 42})
+    detail.auto_filter.ref = f"A1:P{last_detail}"
+
+    param_headers = ["设备库", "standard_id", "品牌", "原型号", "处理方式", "规格小节", "字段名", "字段值"]
+    for col, header in enumerate(param_headers, 1):
+        _write_cell(params.cell(1, col), header, header=True)
+    param_row = 2
+    for item in rows:
+        for field in item.get("fields") or []:
+            values = [
+                item.get("library") or "", item.get("standard_id") or "", item.get("manufacturer") or "",
+                item.get("model") or "", item.get("disposition") or "", field.get("section") or "",
+                field.get("name") or "", field.get("value") or "",
+            ]
+            for col, value in enumerate(values, 1):
+                _write_cell(params.cell(param_row, col), value)
+            param_row += 1
+    _autosize(params, {1: 10, 2: 16, 3: 28, 4: 28, 5: 16, 6: 24, 7: 28, 8: 64})
+    params.auto_filter.ref = f"A1:H{max(2, param_row - 1)}"
+
+    delete_headers = ["设备库", "standard_id", "品牌", "原型号", "查过的地址", "判断理由", "证明类型", "置信度", "已归档"]
+    for col, header in enumerate(delete_headers, 1):
+        _write_cell(deleted.cell(1, col), header, header=True)
+    delete_row = 2
+    for item in rows:
+        if item.get("disposition") != DELETE:
+            continue
+        urls = item.get("searched_urls") or []
+        values = [
+            item.get("library") or "", item.get("standard_id") or "", item.get("manufacturer") or "",
+            item.get("model") or "", "\n".join(str(url) for url in urls), item.get("basis") or "",
+            item.get("delete_proof") or "", item.get("confidence") or "", item.get("archived") or "",
+        ]
+        for col, value in enumerate(values, 1):
+            _write_cell(deleted.cell(delete_row, col), value)
+        delete_row += 1
+    _autosize(deleted, {1: 10, 2: 16, 3: 28, 4: 28, 5: 64, 6: 64, 7: 18, 8: 12, 9: 12})
+    deleted.auto_filter.ref = f"A1:I{max(2, delete_row - 1)}"
+
+    third_headers = ["设备库", "standard_id", "品牌", "原型号", "新型号", "来源名称", "完整地址", "PDF文件名", "补了多少个参数字段", "关键参数摘要", "判定依据", "置信度"]
+    for col, header in enumerate(third_headers, 1):
+        _write_cell(third.cell(1, col), header, header=True)
+    third_row = 2
+    for item in rows:
+        if item.get("source_kind") != "三方" or not item.get("written"):
+            continue
+        values = [
+            item.get("library") or "", item.get("standard_id") or "", item.get("manufacturer") or "",
+            item.get("model") or "", item.get("new_model") or item.get("model") or "",
+            item.get("source_name") or "", item.get("page_url") or item.get("pdf_url") or "",
+            item.get("pdf_filename") or "", int(item.get("field_count") or 0),
+            item.get("summary") or "", item.get("basis") or "", item.get("confidence") or "",
+        ]
+        for col, value in enumerate(values, 1):
+            _write_cell(third.cell(third_row, col), value)
+        third_row += 1
+    _autosize(third, {1: 10, 2: 16, 3: 28, 4: 28, 5: 28, 6: 24, 7: 64, 8: 36, 9: 18, 10: 42, 11: 48, 12: 12})
+    third.auto_filter.ref = f"A1:L{max(2, third_row - 1)}"
+
+    summary["A1"] = f"规格补采 · {library}"
+    summary["A1"].font = TITLE_FONT
+    summary["A2"] = "命中 = 完全匹配 + 写法偏差改名 + 系列级参数。查不到、停产、404 记仍未找到。删除候选只保留三种证明。数量由明细表计数。"
+    summary["A2"].font = NOTE_FONT
+    summary.merge_cells("A2:J2")
+    headers = ["设备库", EXACT, RENAME, SERIES, DELETE, NOT_FOUND, PENDING, "合计", "命中数", "命中率"]
+    for col, header in enumerate(headers, 1):
+        _write_cell(summary.cell(4, col), header, header=True)
+    _write_cell(summary.cell(5, 1), library)
+    for col in range(2, 8):
+        cell = summary.cell(5, col)
+        cell.value = f"=COUNTIFS(明细!$A:$A,$A5,明细!$E:$E,{get_column_letter(col)}$4)"
+        cell.font = FONT
+    summary.cell(5, 8).value = "=SUM(B5:G5)"
+    summary.cell(5, 9).value = "=SUM(B5:D5)"
+    summary.cell(5, 10).value = '=IF(H5=0,"",I5/H5)'
+    summary.cell(5, 10).number_format = "0.0%"
+    for col in range(8, 11):
+        summary.cell(5, col).font = FONT
+    summary["A7"] = "三方来源写入"
+    summary["A7"].font = FONT
+    summary["B7"] = '=COUNTA(三方来源!B:B)-1'
+    summary["B7"].font = FONT
+    summary["A8"] = "三方占命中"
+    summary["A8"].font = FONT
+    summary["B8"] = '=IF(I5=0,"",B7/I5)'
+    summary["B8"].number_format = "0.0%"
+    summary["B8"].font = FONT
+    summary["A10"] = "仍未命中按原因"
+    summary["A10"].font = Font(name="Arial", size=12, bold=True)
+    _write_cell(summary.cell(11, 1), "原因", header=True)
+    _write_cell(summary.cell(11, 2), "数量", header=True)
+    for offset, reason in enumerate(MISS_REASONS):
+        row = 12 + offset
+        _write_cell(summary.cell(row, 1), reason)
+        cell = summary.cell(row, 2)
+        cell.value = f"=COUNTIF(明细!P:P,A{row})"
+        cell.font = FONT
+    other_row = 12 + len(MISS_REASONS)
+    _write_cell(summary.cell(other_row, 1), "其它未命中")
+    summary.cell(other_row, 2).value = f'=COUNTIF(明细!E:E,"{NOT_FOUND}")+COUNTIF(明细!E:E,"{PENDING}")-SUM(B12:B{other_row - 1})'
+    summary.cell(other_row, 2).font = FONT
+    summary.column_dimensions["A"].width = 42
+    summary.column_dimensions["B"].width = 18
+    for letter in "CDEFGHIJ":
+        summary.column_dimensions[letter].width = 16
+    summary.freeze_panes = "A5"
+    summary.page_setup.orientation = "landscape"
+    summary.page_setup.fitToPage = True
+    summary.page_setup.fitToWidth = 1
+    summary.page_setup.fitToHeight = 0
+    summary.page_setup.paperSize = summary.PAPERSIZE_A4
+    summary.oddFooter.right.text = "第 &P 页"
+    summary.sheet_properties.pageSetUpPr.fitToPage = True
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    wb.save(dest)
+    print("excel", dest)
+
+
 def archive_deletes(path: Path) -> list[dict]:
     """把结果里的删除候选软删除，并重写核对表。"""
     rows = load_results(path)
@@ -1113,6 +1259,9 @@ def main() -> None:
     parser.add_argument("--results")
     parser.add_argument("--apply", action="store_true")
     parser.add_argument("--round2", action="store_true")
+    parser.add_argument("--batch-name")
+    parser.add_argument("--excel-out")
+    parser.add_argument("--library-name")
     args = parser.parse_args()
     if args.command == "sample":
         write_sample()
@@ -1124,13 +1273,17 @@ def main() -> None:
         archive_deletes(path)
         return
     if args.command == "apply":
+        batch_name = args.batch_name or (ROUND2_BATCH if args.round2 else None)
         rows = apply_results(
             path,
             args.apply,
-            merge_sample=not args.round2,
-            batch=ROUND2_BATCH if args.round2 else None,
+            merge_sample=not args.round2 and not args.batch_name,
+            batch=batch_name,
         )
-        if args.round2 and args.apply:
+        if args.excel_out and (args.apply or args.command == "apply"):
+            if args.apply:
+                write_library_excel(rows, Path(args.excel_out), args.library_name or "设备库")
+        elif args.round2 and args.apply:
             write_excel_round2(rows)
         elif args.apply:
             write_excel(rows)
