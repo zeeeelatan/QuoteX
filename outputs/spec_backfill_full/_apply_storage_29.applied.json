@@ -1,0 +1,1435 @@
+[
+  {
+    "standard_id": "STO-03210",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "数普/Supool",
+    "series": "DS",
+    "model": "数普DS3712",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "数普官网现行产品页和 Storage Manager 手册没有出现 DS3712 或「数普DS3712」，没有可抄的型号规格。",
+    "basis": "打开数普官网首页和产品分类页，存储系列写的是 NS8000、VS8200-GC 和 DS 混闪系统，没有 DS3712。官网《SUPOOL Storage Manager 5.01 管理员手册》只写 DS 存储系统的主机兼容性，没有型号 DS3712。第三方转载的 DS3000 介绍点名 DS3300、DS3500、DS3700，没有 DS3712，系列性能数字未写入。2018 年央采转载名单里的数普磁盘阵列是 DS3600、DS3605、DS3760、DS5760，也没有 DS3712。中关村在线没有该型号参数页。型号前的「数普」是厂商名，未把它改成其他型号。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://supool.com/",
+      "https://www.supool.com/ProductInfoCategory?PageInfoId=0&categoryId=948594",
+      "https://supool.com/filedownload/1017410",
+      "https://doc.guandang.net/b0d214a1ee07472c938534835.html",
+      "https://cloud.tencent.com/developer/news/294532"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-02868",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "数普/Supool",
+    "series": "VS8200",
+    "model": "VS8200-J",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "alias": "",
+    "delete_proof": "",
+    "confidence": "低",
+    "disposition": "仍未找到",
+    "summary": "数普官网现行备份一体机只写 VS8200-GC，没有 VS8200-J 的规格页。",
+    "basis": "打开数普官网首页、产品分类页和 VS8200-GC 产品页，备份一体机点名的是 VS8200-GC，没有 VS8200-J。2018 年央采入围转载列出 VS8200、VS8200-D、VS8200-F、VS8201、VS8201-J，没有 VS8200-J，且只有采购品类名称，没有可抄规格。未把 VS8200-GC 或 VS8201-J 的文字写到本型号。",
+    "searched_urls": [
+      "https://supool.com/",
+      "https://supool.com/productinfo/3145579.html",
+      "https://www.supool.com/ProductInfoCategory?PageInfoId=0&categoryId=948594",
+      "https://cloud.tencent.com/developer/news/294532"
+    ],
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-02869",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "数普/Supool",
+    "series": "VS8200",
+    "model": "VS8201",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "alias": "",
+    "delete_proof": "",
+    "confidence": "低",
+    "disposition": "仍未找到",
+    "summary": "数普官网没有 VS8201 产品页；2018 年央采转载只列出名称，没有规格。",
+    "basis": "数普官网存储系列写的是 VS8200-GC，产品分类页和 VS8200-GC 产品页都没有 VS8201。2018 年央采入围转载把「数普（Supool） VS8201」列为备份一体机，旁边只有采购链接，没有容量、接口或控制器参数，不能当规格来源。未抄 VS8200-GC 的介绍。",
+    "searched_urls": [
+      "https://supool.com/",
+      "https://supool.com/productinfo/3145579.html",
+      "https://www.supool.com/ProductInfoCategory?PageInfoId=0&categoryId=948594",
+      "https://cloud.tencent.com/developer/news/294532"
+    ],
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-02948",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "新华三/H3C",
+    "series": "CN",
+    "model": "CN8800B 4",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "alias": "",
+    "delete_proof": "",
+    "confidence": "低",
+    "disposition": "仍未找到",
+    "summary": "新华三现行导向器规格页和彩页没有 CN8800B，4 插槽一列写的是 CN8880B 和 CN8870B。",
+    "basis": "浏览器打开现行《H3C CN光纤通道导向器》产品规格页，表内只有 H3C CN8880B 8插槽、H3C CN8880B 4插槽、H3C CN8870B 8插槽、H3C CN8870B 4插槽，没有 CN8800B。同页彩页 PDF（download id 17186018）经 pdftotext 检索，CN8800 出现 0 次，CN8870、CN8880 各有记录。2018 年导向器规格页列的是 CN8870B 与 CN8860B 的 4 插槽和 8 插槽，也没有 CN8800B。CN8870B、CN8860B、CN8880B 的端口和带宽未写入。知了社区帖子未采用。",
+    "searched_urls": [
+      "https://www.h3c.com/cn/Products_And_Solution/Storage/H3C/Products/Storage_Network_Equipment/Products_Series/H3C_CN_fiber/H3C_CN_fiber/",
+      "https://download.h3c.com/app/cn/download.do?id=17186018",
+      "https://www.h3c.com/cn/d_201801/1057391_30003_0.htm"
+    ],
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-02949",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "新华三/H3C",
+    "series": "CN",
+    "model": "CN8800B 8",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "alias": "",
+    "delete_proof": "",
+    "confidence": "低",
+    "disposition": "仍未找到",
+    "summary": "新华三现行导向器规格页和彩页没有 CN8800B，8 插槽一列写的是 CN8880B 和 CN8870B。",
+    "basis": "浏览器打开现行《H3C CN光纤通道导向器》产品规格页，表内只有 H3C CN8880B 8插槽、H3C CN8880B 4插槽、H3C CN8870B 8插槽、H3C CN8870B 4插槽，没有 CN8800B。同页彩页 PDF（download id 17186018）经 pdftotext 检索，CN8800 出现 0 次，CN8870、CN8880 各有记录。2018 年导向器规格页列的是 CN8870B 与 CN8860B 的 4 插槽和 8 插槽，也没有 CN8800B。CN8870B、CN8860B、CN8880B 的端口和带宽未写入。知了社区帖子未采用。",
+    "searched_urls": [
+      "https://www.h3c.com/cn/Products_And_Solution/Storage/H3C/Products/Storage_Network_Equipment/Products_Series/H3C_CN_fiber/H3C_CN_fiber/",
+      "https://download.h3c.com/app/cn/download.do?id=17186018",
+      "https://www.h3c.com/cn/d_201801/1057391_30003_0.htm"
+    ],
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-03317",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "新华三/H3C",
+    "series": "DE",
+    "model": "DE1116",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "alias": "",
+    "delete_proof": "",
+    "confidence": "低",
+    "disposition": "仍未找到",
+    "summary": "新华三停售清单里能对上的磁盘柜是 DE3116，没有 DE1116 这一行。",
+    "basis": "浏览器打开《H3C Neocean IX3080S&IX3620S、IX3000产品停止销售公告》，表2有编码 0235A35T「装配组件-Neocean IX3000-NI1Z1DE3116-磁盘柜-最多可配置16块SAS或者SATA磁盘-国内版」，型号是 DE3116，不是 DE1116。站点检索没有 DE1116 的产品页或停售行。DE3116 的 16 块磁盘描述未写入。供应商网页上的简介未采用。",
+    "searched_urls": [
+      "https://www.h3c.com/cn/d_201407/833498_30005_0.htm",
+      "https://www.h3c.com/cn/Home/Search/?keyword=DE1116"
+    ],
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-03318",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "新华三/H3C",
+    "series": "DE",
+    "model": "DEU16",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "alias": "",
+    "delete_proof": "",
+    "confidence": "低",
+    "disposition": "仍未找到",
+    "summary": "新华三官网停售公告和产品页没有 DEU16 这一型号。",
+    "basis": "在已打开的 Neocean 停售公告和站点检索里没有 DEU16。EX1500S、EX1540S 的装配描述只写「支持DEU扩展」，没有名为 DEU16 的扩展柜行。未把 DE1116 或 DE3116 当成 DEU16。",
+    "searched_urls": [
+      "https://www.h3c.com/cn/d_201703/980959_30005_0.htm",
+      "https://www.h3c.com/cn/d_201407/833498_30005_0.htm",
+      "https://www.h3c.com/cn/Home/Search/?keyword=DEU16"
+    ],
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-02955",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "新华三/H3C",
+    "series": "FlexStorage",
+    "model": "FlexStorage P5730",
+    "disposition": "完全匹配",
+    "official_model": "FlexStorage P5730",
+    "source_kind": "官网",
+    "source_name": "新华三",
+    "page_url": "https://www.h3c.com/cn/d_201809/1107334_30005_0.htm",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "产品说明",
+        "value": "H3C FlexStorage P5730 is an H3C-proprietary storage device that accommodates various virtual environments."
+      },
+      {
+        "section": "配置",
+        "name": "600GB SAS",
+        "value": "数据通信-H3C FlexStorage P5730-600GB*25 SAS Storage-H6Z77A-国内版"
+      },
+      {
+        "section": "配置",
+        "name": "900GB SAS",
+        "value": "数据通信-H3C FlexStorage P5730-900GB*25 SAS Storage-H6Z78A-国内版"
+      },
+      {
+        "section": "配置",
+        "name": "900GB SAS FC",
+        "value": "数据通信-H3C FlexStorage P5730-900GB*25 SAS FC Storage-H6Z79A-国内版"
+      },
+      {
+        "section": "管理",
+        "name": "默认服务端口",
+        "value": "By default, the H3C P5730 uses ports 8081 and 16022 for REST and SSH services respectively."
+      },
+      {
+        "section": "生命周期",
+        "name": "停止销售日期",
+        "value": "2018-9-6"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止软件维护日期",
+        "value": "2020-9-6"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止服务日期",
+        "value": "2023-9-6"
+      }
+    ],
+    "summary": "新华三停售清单单列三款 FlexStorage P5730，分别是 600GB 和 900GB 的 25 盘位配置，监控文档写明它是自有存储设备。",
+    "basis": "浏览器打开 2018-09-06 停售公告，表2里 P5730 三行是 9801A0HG、9801A0HH、9801A0HJ，描述分别为 600GB*25 SAS、900GB*25 SAS、900GB*25 SAS FC。同页 P8200 各行未写入。表1停止销售、停止软件维护、停止服务日期是 2018-9-6、2020-9-6、2023-9-6。浏览器打开 U-Center 配置示例，引言原文是 “H3C FlexStorage P5730 is an H3C-proprietary storage device that accommodates various virtual environments.”，默认端口原文是 “By default, the H3C P5730 uses ports 8081 and 16022 for REST and SSH services respectively.”。示例里的 “Port 8081 is used in this example” 未当成另一条端口规格。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.h3c.com/cn/d_201809/1107334_30005_0.htm",
+      "http://wwwsg.h3c.com/en/d_202503/2381287_294551_0.htm"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "FlexStorage P5730",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 8,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 5810,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-02956",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "新华三/H3C",
+    "series": "GX",
+    "model": "GX2000",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "alias": "",
+    "delete_proof": "",
+    "confidence": "低",
+    "disposition": "仍未找到",
+    "summary": "新华三官网没有名为 GX2000 的存储型号，检索到的是 X20000 系列。",
+    "basis": "在新华三存储产品页和新闻里没有 GX2000。现行海量存储写的是 UniStor Polaris X20000，型号如 X20828 G7，与 GX2000 不是同一型号，其规格未写入。爱数 AnyStorage GX2000 属于另一厂商，未采用。",
+    "searched_urls": [
+      "https://www.h3c.com/cn/Products_And_Solution/Storage/H3C/Products/Mass_Storage_Device/Products_Series/Polaris_X20000/X20828_G7/",
+      "https://www.h3c.com/cn/d_202410/2294265_30008_0.htm"
+    ],
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-02957",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "新华三/H3C",
+    "series": "Mellanox",
+    "model": "MellanoxSX1410",
+    "disposition": "待核",
+    "official_model": "SX1410",
+    "source_kind": "三方",
+    "source_name": "NVIDIA",
+    "page_url": "https://network.nvidia.com/files/doc-2020/pb-sx1410.pdf",
+    "pdf_url": "https://network.nvidia.com/files/doc-2020/pb-sx1410.pdf",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "产品名称",
+        "value": "48-port 10GbE + 12-port 40/56GbE SDN Switch System"
+      },
+      {
+        "section": "端口",
+        "name": "主机与上行",
+        "value": "48 port of 10GbE and 12 uplink ports of 40/56GbE"
+      },
+      {
+        "section": "接口",
+        "name": "接口形态",
+        "value": "packs 48 SFP+ and 12 QSFP interfaces in an ultra-dense 1U form factor"
+      },
+      {
+        "section": "端口",
+        "name": "10GbE上限",
+        "value": "up to as much as 64 10GbE ports"
+      },
+      {
+        "section": "架构",
+        "name": "无阻塞",
+        "value": "Non-Blocking ToR for 48 10GbE ports"
+      },
+      {
+        "section": "时延",
+        "name": "40GbE",
+        "value": "220nsec for 40GbE"
+      },
+      {
+        "section": "时延",
+        "name": "10GbE",
+        "value": "270nsec for 10GbE"
+      },
+      {
+        "section": "控制平面",
+        "name": "CPU",
+        "value": "Dual core x86 CPU"
+      },
+      {
+        "section": "控制平面",
+        "name": "SSD",
+        "value": "16GB SSD"
+      },
+      {
+        "section": "控制平面",
+        "name": "内存",
+        "value": "4GB DIMM"
+      },
+      {
+        "section": "外形",
+        "name": "尺寸",
+        "value": "43.6mm (H) x 428mm (W) x 428.9mm (D)"
+      },
+      {
+        "section": "订货",
+        "name": "描述",
+        "value": "SwitchX®-2 based 48-port SFP+ 10GbE and 12-port QSFP 40GbE 1U Ethernet Switch"
+      }
+    ],
+    "summary": "库内型号把系列名 Mellanox 粘在 SX1410 前面；硬件规格来自 NVIDIA 上的 SX1410 产品简介，不是新华三手册正文。",
+    "basis": "浏览器打开新华三《H3C Mellanox SX1410 Switch User Manual-5W100》，页面标题和面包屑有 Mellanox SX1410，下载的手册 PDF（download id 3267587）经 pdftotext 后全文没有 SX1410，不能从中抄端口数。NVIDIA 产品简介标题为 SX1410，正文写 48 port of 10GbE and 12 uplink ports of 40/56GbE，以及 48 SFP+、12 QSFP、1U、220nsec for 40GbE、270nsec for 10GbE、Dual core x86 CPU、16GB SSD、4GB DIMM。订货行 MSX1410-BB2F2 与 MSX1410-BB2R2 的描述相同，只是气流方向不同，字段只保留共同描述。简介里 SX1710 对照图的数字未写入。库内写法是系列名与型号连写，记待核。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.h3c.com/en/Support/Resource_Center/HK/Switches/H3C_Mellanox_SX1410_Switch/H3C_Mellanox_SX1410_Switch/Technical_Documents/Configure___Deploy/User_Manuals/H3C_Mellanox_SX1410_UM-5W100/",
+      "https://download.h3c.com/download.do?id=3267587",
+      "https://network.nvidia.com/files/doc-2020/pb-sx1410.pdf"
+    ],
+    "alias": "MSX1410-BB2F2",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "页面需要浏览器渲染，正文里没有看到型号"
+  },
+  {
+    "standard_id": "STO-02958",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "新华三/H3C",
+    "series": "Neocean",
+    "model": "DL1000",
+    "disposition": "完全匹配",
+    "official_model": "DL1000",
+    "source_kind": "官网",
+    "source_name": "新华三",
+    "page_url": "https://www.h3c.com/cn/d_201001/663051_30005_0.htm",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "产品描述",
+        "value": "DL1000虚拟磁带库"
+      },
+      {
+        "section": "产品",
+        "name": "装配描述",
+        "value": "装配组件-Neocean DL1000-NI0Z1DL1000-虚拟磁带库-国内版"
+      },
+      {
+        "section": "软件",
+        "name": "基础软件",
+        "value": "Neocean DL1000-基础软件"
+      },
+      {
+        "section": "软件",
+        "name": "远程复制",
+        "value": "Neocean DL1000-基于IP的远程复制功能"
+      },
+      {
+        "section": "软件",
+        "name": "自动磁带缓冲",
+        "value": "Neocean DL1000-自动磁带缓冲选项"
+      },
+      {
+        "section": "软件",
+        "name": "安全磁带传输",
+        "value": "Neocean DL1000-安全磁带传输选项"
+      },
+      {
+        "section": "软件",
+        "name": "扩展主机连接",
+        "value": "扩展主机连接选项"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止销售日期",
+        "value": "2009年12月30日"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止软件维护日期",
+        "value": "2011年12月30日"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止服务日期",
+        "value": "2014年12月30日"
+      }
+    ],
+    "summary": "新华三停售公告把 DL1000 单列为虚拟磁带库，并列出基础软件、基于 IP 的远程复制、自动磁带缓冲和安全磁带传输选项。",
+    "basis": "浏览器打开《H3C Neocean DL1000系列产品停止销售公告》，发布时间2010-01-22。表2型号 NI0Z1DL1000 的描述是「DL1000虚拟磁带库」。同表 LIS-NeoVTL-BAS 为「Neocean DL1000-基础软件」，LIS-NeoVTL-REP 为「Neocean DL1000-基于IP的远程复制功能」，LIS-NeoVTL-ATC 为「Neocean DL1000-自动磁带缓冲选项」，LIS-NeoVTL-STO 为「Neocean DL1000-安全磁带传输选项」，LIS-DL1000-HST 为「扩展主机连接选项」。表1停止销售、停止软件维护、停止服务日期分别是2009年12月30日、2011年12月30日、2014年12月30日，公告写这些日期适用于本清单产品。2016-02-29停止服务公告编码0235A30H写「装配组件-Neocean DL1000-NI0Z1DL1000-虚拟磁带库-国内版」。DL1000S 行、硬盘行和压缩/加密选项未写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.h3c.com/cn/d_201001/663051_30005_0.htm",
+      "https://www.h3c.com/cn/d_201602/919028_30005_0.htm"
+    ],
+    "alias": "NI0Z1DL1000",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "DL1000",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 10,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 5813,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-02959",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "新华三/H3C",
+    "series": "Neocean",
+    "model": "DL1000S",
+    "disposition": "完全匹配",
+    "official_model": "DL1000S",
+    "source_kind": "官网",
+    "source_name": "新华三",
+    "page_url": "https://www.h3c.com/cn/d_201001/663051_30005_0.htm",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "产品描述",
+        "value": "DL1000S虚拟磁带库"
+      },
+      {
+        "section": "产品",
+        "name": "装配描述",
+        "value": "装配组件-Neocean DL1000-NI0Z1DL1000S-虚拟磁带库-国内版"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止销售日期",
+        "value": "2009年12月30日"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止软件维护日期",
+        "value": "2011年12月30日"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止服务日期",
+        "value": "2014年12月30日"
+      }
+    ],
+    "summary": "新华三停售公告把 DL1000S 单独写成虚拟磁带库，与 DL1000 分行列出。",
+    "basis": "同一公告表2型号 NI0Z1DL1000S 的描述是「DL1000S虚拟磁带库」。表1日期适用于本清单，停止销售、停止软件维护、停止服务分别是2009年12月30日、2011年12月30日、2014年12月30日。2016-02-29停止服务公告编码0235A30J写「装配组件-Neocean DL1000-NI0Z1DL1000S-虚拟磁带库-国内版」。写着 Neocean DL1000- 的基础软件和远程复制行没有 DL1000S，未写入。硬盘容量行也未写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.h3c.com/cn/d_201001/663051_30005_0.htm",
+      "https://www.h3c.com/cn/d_201602/919028_30005_0.htm"
+    ],
+    "alias": "NI0Z1DL1000S",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "DL1000S",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 5,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 5814,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-02960",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "新华三/H3C",
+    "series": "Neocean",
+    "model": "EX1000S",
+    "disposition": "完全匹配",
+    "official_model": "EX1000S",
+    "source_kind": "官网",
+    "source_name": "新华三",
+    "page_url": "https://www.h3c.com/cn/d_200911/656257_30005_0.htm",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "产品描述",
+        "value": "EX1000S存储产品"
+      },
+      {
+        "section": "产品",
+        "name": "装配描述",
+        "value": "装配组件-Neocean EX1000-NI0Z1E1000A-低端网络存储主机-最多可配置16个硬盘-国内版"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止销售日期",
+        "value": "2009-11-30"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止软件维护日期",
+        "value": "2011-11-30"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止服务日期",
+        "value": "2014-11-30"
+      }
+    ],
+    "summary": "新华三停售公告把 EX1000S 单列为一款存储产品，对应订货码 NI0Z1E1000A，主机最多可配置 16 个硬盘。",
+    "basis": "浏览器打开《H3C Neocean EX1000系列产品停止销售公告》，发布时间2009-11-30。表2型号 NI0Z1E1000A 的描述是「EX1000S存储产品」，NI0Z1E1000B 是 EX1000T，未写入。表1停止销售、停止软件维护、停止服务日期分别是2009-11-30、2011-11-30、2014-11-30。表3表头是「EX1000系列」和「EX1500系列」，不是 EX1000S 单独一列，支持SAS磁盘、纵向扩展、最大磁盘数16和最大主机连接数64未写入。2016-02-29停止服务公告编码0235A18T写「装配组件-Neocean EX1000-NI0Z1E1000A-低端网络存储主机-最多可配置16个硬盘-国内版」。0235A25B 的 NI0Z1E1000C 没有写成 EX1000S，未写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.h3c.com/cn/d_200911/656257_30005_0.htm",
+      "https://www.h3c.com/cn/d_201602/919028_30005_0.htm"
+    ],
+    "alias": "NI0Z1E1000A",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "EX1000S",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 5,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 5815,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-02961",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "新华三/H3C",
+    "series": "Neocean",
+    "model": "EX1000T",
+    "disposition": "完全匹配",
+    "official_model": "EX1000T",
+    "source_kind": "官网",
+    "source_name": "新华三",
+    "page_url": "https://www.h3c.com/cn/d_200911/656257_30005_0.htm",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "产品描述",
+        "value": "EX1000T存储产品"
+      },
+      {
+        "section": "产品",
+        "name": "装配描述",
+        "value": "装配组件-Neocean EX1000-NI0Z1E1000B-低端网络存储主机-最多可配置16个硬盘-国内版"
+      },
+      {
+        "section": "配置",
+        "name": "捆绑配置",
+        "value": "组合产品-EX1000T捆绑8个500G SATA硬盘-0235A25A+0231A48P*8"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止销售日期",
+        "value": "2009-11-30"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止软件维护日期",
+        "value": "2011-11-30"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止服务日期",
+        "value": "2014-11-30"
+      }
+    ],
+    "summary": "新华三停售公告把 EX1000T 单列为存储产品，主机最多 16 个硬盘，另有捆绑 8 个 500G SATA 硬盘的组合。",
+    "basis": "同一公告表2型号 NI0Z1E1000B 的描述是「EX1000T存储产品」。表1日期为停止销售2009-11-30、停止软件维护2011-11-30、停止服务2014-11-30。表3是 EX1000系列与 EX1500系列对照，没有 EX1000T 单独一列，系列格未写入。2016-02-29公告编码0235A25A写「装配组件-Neocean EX1000-NI0Z1E1000B-低端网络存储主机-最多可配置16个硬盘-国内版」，编码0150A10V写「组合产品-EX1000T捆绑8个500G SATA硬盘-0235A25A+0231A48P*8」。EX1000S 行未写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.h3c.com/cn/d_200911/656257_30005_0.htm",
+      "https://www.h3c.com/cn/d_201602/919028_30005_0.htm"
+    ],
+    "alias": "NI0Z1E1000B",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "EX1000T",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 6,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 5816,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-02962",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "新华三/H3C",
+    "series": "Neocean",
+    "model": "EX1500S",
+    "disposition": "完全匹配",
+    "official_model": "EX1500S",
+    "source_kind": "官网",
+    "source_name": "新华三",
+    "page_url": "https://www.h3c.com/cn/d_200911/656256_30005_0.htm",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "装配描述",
+        "value": "装配组件-Neocean VX1500-NI0Z1EX1500S-网络存储主机-支持DEU扩展-国内海外合一版"
+      },
+      {
+        "section": "磁盘",
+        "name": "支持SAS磁盘",
+        "value": "是"
+      },
+      {
+        "section": "扩展",
+        "name": "支持纵向扩展",
+        "value": "是"
+      },
+      {
+        "section": "磁盘",
+        "name": "最大磁盘数",
+        "value": "32"
+      },
+      {
+        "section": "主机",
+        "name": "最大主机连接数",
+        "value": "128"
+      },
+      {
+        "section": "磁盘",
+        "name": "硬盘类型",
+        "value": "支持高性能的SAS硬盘和高性价比的SATA硬盘"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止销售日期",
+        "value": "2011-12-31"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止软件维护日期",
+        "value": "2013-12-31"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止服务日期",
+        "value": "2016-12-31"
+      }
+    ],
+    "summary": "新华三把 EX1500S 单列：支持 SAS 和纵向扩展，最大 32 块硬盘、128 个主机连接，并支持 DEU 扩展。",
+    "basis": "浏览器打开《H3C Neocean EX800系列产品停止销售公告》。正文写「EX1500S支持先进的SAS技术，支持高性能的SAS硬盘和高性价比的SATA硬盘，最大支持32块硬盘和128个主机连接」。表3 EX1500S 列是支持SAS磁盘「是」、支持纵向扩展「是」、最大磁盘数「32」、最大主机连接数「128」。EX800 列未写入。浏览器打开《H3C Neocean EX1540、EX1500S&EX1540S产品停止销售公告》，编码 0235A37B 写「装配组件-Neocean VX1500-NI0Z1EX1500S-网络存储主机-支持DEU扩展-国内海外合一版」。该公告表1停止销售、停止软件维护、停止服务日期是 2011-12-31、2013-12-31、2016-12-31。EX1540 行「最多可配置16个硬盘,可选双电源」未写入本型号。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.h3c.com/cn/d_200911/656256_30005_0.htm",
+      "https://www.h3c.com/cn/d_201703/980959_30005_0.htm"
+    ],
+    "alias": "NI0Z1EX1500S",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "EX1500S",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 9,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 5817,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-02963",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "新华三/H3C",
+    "series": "Neocean",
+    "model": "EX1540S",
+    "disposition": "完全匹配",
+    "official_model": "EX1540S",
+    "source_kind": "官网",
+    "source_name": "新华三",
+    "page_url": "https://www.h3c.com/cn/d_201703/980959_30005_0.htm",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "装配描述",
+        "value": "装配组件-Neocean VX1500-NI0Z1EX1540S-网络存储主机-支持DEU扩展-国内海外合一版"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止销售日期",
+        "value": "2011-12-31"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止软件维护日期",
+        "value": "2013-12-31"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止服务日期",
+        "value": "2016-12-31"
+      }
+    ],
+    "summary": "新华三停售公告单列 EX1540S，装配描述写明它是支持 DEU 扩展的网络存储主机。",
+    "basis": "浏览器打开该公告，发布时间 2017-03-28。正文停止销售日期是 2011/12/31。表2编码 0235A35R 的描述是「装配组件-Neocean VX1500-NI0Z1EX1540S-网络存储主机-支持DEU扩展-国内海外合一版」。表1停止销售、停止软件维护、停止服务日期是 2011-12-31、2013-12-31、2016-12-31。0235A39U 是 EX1540，写有「最多可配置16个硬盘,可选双电源」，未写入 EX1540S。EX1500S 行和 EX800 公告里的 32 盘、128 主机连接也未写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.h3c.com/cn/d_201703/980959_30005_0.htm"
+    ],
+    "alias": "NI0Z1EX1540S",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "EX1540S",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 4,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 5818,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-02964",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "新华三/H3C",
+    "series": "Neocean",
+    "model": "EX800",
+    "disposition": "完全匹配",
+    "official_model": "EX800",
+    "source_kind": "官网",
+    "source_name": "新华三",
+    "page_url": "https://www.h3c.com/cn/d_200911/656256_30005_0.htm",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "产品描述",
+        "value": "EX800存储产品"
+      },
+      {
+        "section": "产品",
+        "name": "装配描述",
+        "value": "装配组件-Neocean EX800-NI0Z1E800A-低端网络存储主机-最多可配置8个硬盘-国内版"
+      },
+      {
+        "section": "磁盘",
+        "name": "支持SAS磁盘",
+        "value": "否"
+      },
+      {
+        "section": "扩展",
+        "name": "支持纵向扩展",
+        "value": "否"
+      },
+      {
+        "section": "磁盘",
+        "name": "最大磁盘数",
+        "value": "8"
+      },
+      {
+        "section": "主机",
+        "name": "最大主机连接数",
+        "value": "64"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止销售日期",
+        "value": "2009-10-30"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止软件维护日期",
+        "value": "2011-10-30"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止服务日期",
+        "value": "2014-10-30"
+      }
+    ],
+    "summary": "新华三停售公告把 EX800 单列，不支持 SAS 磁盘和纵向扩展，最大 8 块硬盘、64 个主机连接。",
+    "basis": "浏览器打开该公告，发布时间2009-11-30。表2型号 NI0Z1E800A 的描述是「EX800存储产品」。表3 EX800 列：支持SAS磁盘「否」，支持纵向扩展「否」，最大磁盘数「8」，最大主机连接数「64」。EX1500S 列未写入。表1停止销售、停止软件维护、停止服务日期分别是2009-10-30、2011-10-30、2014-10-30。2016-02-29公告编码0235A18U写「装配组件-Neocean EX800-NI0Z1E800A-低端网络存储主机-最多可配置8个硬盘-国内版」。0235A18N 只写存储控制模块 NI0Z1SC1240，没有端口数，未写入。硬盘和700W电源模块是另行列出的选件，未写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.h3c.com/cn/d_200911/656256_30005_0.htm",
+      "https://www.h3c.com/cn/d_201602/919028_30005_0.htm"
+    ],
+    "alias": "NI0Z1E800A",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "EX800",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 9,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 5819,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-02965",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "新华三/H3C",
+    "series": "Neocean",
+    "model": "IV5240",
+    "disposition": "完全匹配",
+    "official_model": "IV5240",
+    "source_kind": "官网",
+    "source_name": "新华三",
+    "page_url": "https://www.h3c.com/cn/d_201109/724406_30005_0.htm",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "装配描述",
+        "value": "装配组件-Neocean IV5240-NI1Z16G4FD-虚拟化数据管理模块-国内版"
+      },
+      {
+        "section": "软件",
+        "name": "基本软件",
+        "value": "License授权函-Neocean IV5240-LIS-IV5240-BASE-基本软件(支持ISCSI/FC协议)-国内版"
+      },
+      {
+        "section": "软件",
+        "name": "多路径",
+        "value": "License授权函-Neocean IV5240-LIS-IV5240-MPOL-主机软件-NeoStor 多路径功能选项-国内版"
+      },
+      {
+        "section": "软件",
+        "name": "故障切换",
+        "value": "License授权函-Neocean IV5240-LIS-IV5240-HAOL-主机软件-NeoStor Active-Active Failover 功能选项-国内版"
+      },
+      {
+        "section": "软件",
+        "name": "镜像",
+        "value": "License授权函-Neocean IV5240-LIS-IV5240-MIR-主机软件-NeoStor 镜像选项-国内版"
+      },
+      {
+        "section": "软件",
+        "name": "复制",
+        "value": "License授权函-Neocean IV5240-LIS-IV5240-REPL-主机软件-NeoStor 复制选项-国内版"
+      },
+      {
+        "section": "软件",
+        "name": "时间标记",
+        "value": "License授权函-Neocean IV5240-LIS-IV5240-TMK/CDP-主机软件-NeoStor 时间标记选项-国内版"
+      },
+      {
+        "section": "软件",
+        "name": "扩展容量",
+        "value": "License授权函-Neocean IV5240-LIS-IV5240-128T-支持扩展128TB存储选项-国内版"
+      },
+      {
+        "section": "软件",
+        "name": "存储服务使能",
+        "value": "License授权函-Neocean IV5240-LIS-IV5240-SEOL-主机软件-NeoStor 存储服务使能选项-国内版"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止销售日期",
+        "value": "2011-09-30"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止软件维护日期",
+        "value": "2013-09-30"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止服务日期",
+        "value": "2016-09-30"
+      }
+    ],
+    "summary": "新华三停售公告把 IV5240 单列为虚拟化数据管理模块，并列出该型号自己的软件授权。",
+    "basis": "浏览器打开《H3C Neocean IV5680/IV5240产品停止销售公告》，发布时间 2011-09-13，停止销售日期 2011/09/30。表2中 IV5240 装配编码 0235A315，以及 LIS-IV5240-BASE、MPOL、HAOL、MIR、REPL、TMK/CDP、128T、SEOL 各行均写明 Neocean IV5240。表1停止销售、停止软件维护、停止服务日期是 2011-09-30、2013-09-30、2016-09-30。IV5680 的主机连接选项和其余 IV5680 授权行未写入。SafeCache 行未写入，以免超过 12 条。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.h3c.com/cn/d_201109/724406_30005_0.htm"
+    ],
+    "alias": "NI1Z16G4FD",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "IV5240",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 5820,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-02966",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "新华三/H3C",
+    "series": "Neocean",
+    "model": "IV5680",
+    "disposition": "完全匹配",
+    "official_model": "IV5680",
+    "source_kind": "官网",
+    "source_name": "新华三",
+    "page_url": "https://www.h3c.com/cn/d_201109/724406_30005_0.htm",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "装配描述",
+        "value": "装配组件-Neocean IV5680-NI1Z18G8FD-虚拟化数据管理模块-国内版"
+      },
+      {
+        "section": "软件",
+        "name": "基本软件",
+        "value": "License授权函-Neocean IV5680-LIS-IV5680-BASE-基本软件(支持ISCSI/FC协议)-国内版"
+      },
+      {
+        "section": "软件",
+        "name": "多路径",
+        "value": "License授权函-Neocean IV5680-LIS-IV5680-MPOL-主机软件-NeoStor 多路径功能选项-国内版"
+      },
+      {
+        "section": "软件",
+        "name": "主机连接",
+        "value": "License授权函-Neocean IV5680-LIS-IV5680-HCC-主机软件-NeoStor 主机连接选项(1个主机连接)-国内版"
+      },
+      {
+        "section": "软件",
+        "name": "故障切换",
+        "value": "License授权函-Neocean IV5680-LIS-IV5680-HAOL-主机软件-NeoStor Active-Active Failover 功能选项-国内版"
+      },
+      {
+        "section": "软件",
+        "name": "镜像",
+        "value": "License授权函-Neocean IV5680-LIS-IV5680-MIR-主机软件-NeoStor 镜像选项-国内版"
+      },
+      {
+        "section": "软件",
+        "name": "复制",
+        "value": "License授权函-Neocean IV5680-LIS-IV5680-REPL-主机软件-NeoStor 复制选项-国内版"
+      },
+      {
+        "section": "软件",
+        "name": "时间标记",
+        "value": "License授权函-Neocean IV5680-LIS-IV5680-TMK/CDP-主机软件-NeoStor 时间标记选项-国内版"
+      },
+      {
+        "section": "软件",
+        "name": "扩展容量",
+        "value": "License授权函-Neocean IV5680-LIS-IV5680-128T-支持扩展128TB存储选项-国内版"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止销售日期",
+        "value": "2011-09-30"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止软件维护日期",
+        "value": "2013-09-30"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止服务日期",
+        "value": "2016-09-30"
+      }
+    ],
+    "summary": "新华三停售公告把 IV5680 单列为虚拟化数据管理模块，并列出该型号自己的软件授权。",
+    "basis": "浏览器打开同一公告。表2装配编码 0235A316 写「装配组件-Neocean IV5680-NI1Z18G8FD-虚拟化数据管理模块-国内版」。主机连接选项一行只出现在 IV5680：LIS-IV5680-HCC「主机连接选项(1个主机连接)」。BASE、MPOL、HAOL、MIR、REPL、TMK/CDP、128T 均带 IV5680。表1日期与 IV5240 公告相同：2011-09-30、2013-09-30、2016-09-30。IV5240 各授权行未写入。SafeCache 与存储服务使能行未写入，以免超过 12 条。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.h3c.com/cn/d_201109/724406_30005_0.htm"
+    ],
+    "alias": "NI1Z18G8FD",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "IV5680",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 5821,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-02967",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "新华三/H3C",
+    "series": "Neocean",
+    "model": "IX1000S",
+    "disposition": "完全匹配",
+    "official_model": "IX1000S",
+    "source_kind": "官网",
+    "source_name": "新华三",
+    "page_url": "https://www.h3c.com/cn/d_200911/656258_30005_0.htm",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "产品描述",
+        "value": "IX1000S存储产品"
+      },
+      {
+        "section": "产品",
+        "name": "装配描述",
+        "value": "装配组件-Neocean IX1000-NI0Z110212P-低端网络存储主机-最多可配置16个硬盘-国内版"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止销售日期",
+        "value": "2009-10-30"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止软件维护日期",
+        "value": "2011-10-30"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止服务日期",
+        "value": "2014-10-30"
+      }
+    ],
+    "summary": "新华三停售公告把 IX1000S 单列为存储产品，主机最多可配置 16 个硬盘。",
+    "basis": "浏览器打开《H3C Neocean IX1000系列产品停止销售公告》，发布时间2009-11-30。表2型号 NI0Z110212P 的描述是「IX1000S存储产品」，NI0Z110422P 是 IX1000T，未写入。表1停止销售、停止软件维护、停止服务日期分别是2009-10-30、2011-10-30、2014-10-30。表3表头是「IX1000系列」和「IX1500系列」，IX1000系列列的支持SAS磁盘「否」、最大磁盘数16、最大主机连接数64、RAID 0、1、10、5等没有拆成 IX1000S，未写入。2016-02-29公告编码0235A06E写「装配组件-Neocean IX1000-NI0Z110212P-低端网络存储主机-最多可配置16个硬盘-国内版」。写着 IX1000 而不是 IX1000S 的 NeoStor 选项未写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.h3c.com/cn/d_200911/656258_30005_0.htm",
+      "https://www.h3c.com/cn/d_201602/919028_30005_0.htm"
+    ],
+    "alias": "NI0Z110212P",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "IX1000S",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 5,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 5822,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-02968",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "新华三/H3C",
+    "series": "Neocean",
+    "model": "IX1000T",
+    "disposition": "完全匹配",
+    "official_model": "IX1000T",
+    "source_kind": "官网",
+    "source_name": "新华三",
+    "page_url": "https://www.h3c.com/cn/d_200911/656258_30005_0.htm",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "产品描述",
+        "value": "IX1000T存储产品"
+      },
+      {
+        "section": "产品",
+        "name": "装配描述",
+        "value": "装配组件-Neocean IX1000-NI0Z110422P-低端网络存储主机-最多可配置16个硬盘-国内版"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止销售日期",
+        "value": "2009-10-30"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止软件维护日期",
+        "value": "2011-10-30"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止服务日期",
+        "value": "2014-10-30"
+      }
+    ],
+    "summary": "新华三停售公告把 IX1000T 单列为存储产品，主机最多可配置 16 个硬盘。",
+    "basis": "同一公告表2型号 NI0Z110422P 的描述是「IX1000T存储产品」。表1日期为停止销售2009-10-30、停止软件维护2011-10-30、停止服务2014-10-30。表3是 IX1000系列对照，没有 IX1000T 单独一列，未写入。2016-02-29公告编码0235A06D写「装配组件-Neocean IX1000-NI0Z110422P-低端网络存储主机-最多可配置16个硬盘-国内版」。IX1000S 行未写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.h3c.com/cn/d_200911/656258_30005_0.htm",
+      "https://www.h3c.com/cn/d_201602/919028_30005_0.htm"
+    ],
+    "alias": "NI0Z110422P",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "IX1000T",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 5,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 5823,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-02969",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "新华三/H3C",
+    "series": "Neocean",
+    "model": "IX1540",
+    "disposition": "完全匹配",
+    "official_model": "IX1540",
+    "source_kind": "官网",
+    "source_name": "新华三",
+    "page_url": "https://www.h3c.com/cn/d_201203/741534_30005_0.htm",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "装配描述",
+        "value": "装配组件-Neocean IX1500-NI0Z1IX1540-网络存储主机-最多可配置16个硬盘-支持DEU扩展-国内海外合一版"
+      },
+      {
+        "section": "磁盘",
+        "name": "硬盘数量",
+        "value": "最多可配置16个硬盘"
+      },
+      {
+        "section": "扩展",
+        "name": "DEU",
+        "value": "支持DEU扩展"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止销售日期",
+        "value": "2012-03-31"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止软件维护日期",
+        "value": "2014-03-31"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止服务日期",
+        "value": "2017-03-31"
+      }
+    ],
+    "summary": "新华三停售公告只列 IX1540 一行，写明最多 16 个硬盘并支持 DEU 扩展。",
+    "basis": "浏览器打开《H3C Neocean IX1540产品停止销售公告》，发布时间 2012-03-30，正文停止销售日期是 2012/03/31。表2只有编码 0235A32S「装配组件-Neocean IX1500-NI0Z1IX1540-网络存储主机-最多可配置16个硬盘-支持DEU扩展-国内海外合一版」。表1停止销售、停止软件维护、停止服务日期是 2012-03-31、2014-03-31、2017-03-31。硬盘数和 DEU 两句都取自这一行，没有从 EX1540 或 IX1000 系列表抄。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.h3c.com/cn/d_201203/741534_30005_0.htm"
+    ],
+    "alias": "NI0Z1IX1540",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "IX1540",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 6,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 5824,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-02970",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "新华三/H3C",
+    "series": "Neocean",
+    "model": "IX3040",
+    "disposition": "完全匹配",
+    "official_model": "IX3040",
+    "source_kind": "官网",
+    "source_name": "新华三",
+    "page_url": "https://www.h3c.com/cn/d_201109/724407_30005_0.htm",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "产品描述",
+        "value": "装配组件-Neocean IX3040-NI1Z1SC2140-存储控制单元-国内版"
+      },
+      {
+        "section": "接口",
+        "name": "SCU后端接口",
+        "value": "IX3040每个控制器两个×4 SAS端口"
+      },
+      {
+        "section": "磁盘",
+        "name": "支持的最大磁盘数",
+        "value": "IX3040：224个"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止销售日期",
+        "value": "2011-09-30"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止软件维护日期",
+        "value": "2013-09-30"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止服务日期",
+        "value": "2016-09-30"
+      }
+    ],
+    "summary": "新华三停售公告把 IX3040 写成存储控制单元，每个控制器两个×4 SAS 端口，最大磁盘数写明 224 个。",
+    "basis": "浏览器打开《H3C Neocean IX3620/IX3240/IX3080/IX3040产品停止销售公告》，发布时间2011-09-13。表2编码0235A407的描述是「装配组件-Neocean IX3040-NI1Z1SC2140-存储控制单元-国内版」，替代产品是 IX3080S，替代行未当作 IX3040 规格写入。表3 IX3000产品格里单独一句是「IX3040每个控制器两个×4 SAS端口」，最大磁盘数一句是「IX3040：224个」。同格「IX3620/IX3240/IX3080每个控制器三个×4 SAS端口」和「336个」，以及 IX3000E/S 列的「每个控制器四个×4 SAS端口」「480个」未写入。正文写停止销售日期是2011/09/30，表1停止软件维护2013-09-30、停止服务2016-09-30，公告写这些日期适用于 IX3620/IX3240/IX3080/IX3040。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.h3c.com/cn/d_201109/724407_30005_0.htm"
+    ],
+    "alias": "NI1Z1SC2140",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "IX3040",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 6,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 5825,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-02972",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "新华三/H3C",
+    "series": "Neocean",
+    "model": "IX3080S",
+    "disposition": "完全匹配",
+    "official_model": "IX3080S",
+    "source_kind": "官网",
+    "source_name": "新华三",
+    "page_url": "https://www.h3c.com/cn/d_201407/833498_30005_0.htm",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "装配描述",
+        "value": "装配组件-Neocean IX3080S-NI1Z1SC2280S-存储控制单元-国内版"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止销售日期",
+        "value": "2014-06-30"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止软件维护日期",
+        "value": "2016-06-30"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止服务日期",
+        "value": "2019-06-30"
+      }
+    ],
+    "summary": "新华三 2014 年停售公告把 IX3080S 单列为存储控制单元，停售日是 2014-06-30。",
+    "basis": "浏览器打开《H3C Neocean IX3080S&IX3620S、IX3000产品停止销售公告》，发布时间 2014-07-10。正文写 IX3080S&IX3620S、IX3000 的停止销售日期是 2014/06/30。表2编码 0235A41P 是「装配组件-Neocean IX3080S-NI1Z1SC2280S-存储控制单元-国内版」。表1停止销售、停止软件维护、停止服务日期是 2014-06-30、2016-06-30、2019-06-30。同页 DE3116 磁盘柜和 IX3620S 控制单元未写入。2011 年公告里 IX3000E/S 整组的「四个×4 SAS端口」和「480个」磁盘不是 IX3080S 单独一行，未写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.h3c.com/cn/d_201407/833498_30005_0.htm",
+      "https://www.h3c.com/cn/d_201109/724407_30005_0.htm"
+    ],
+    "alias": "NI1Z1SC2280S",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "IX3080S",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 4,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 5827,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-02973",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "新华三/H3C",
+    "series": "Neocean",
+    "model": "IX3240",
+    "disposition": "完全匹配",
+    "official_model": "IX3240",
+    "source_kind": "官网",
+    "source_name": "新华三",
+    "page_url": "https://www.h3c.com/cn/d_201109/724407_30005_0.htm",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "产品描述",
+        "value": "装配组件-Neocean IX3240-NI1Z1SC2244-存储控制单元-国内版"
+      },
+      {
+        "section": "接口",
+        "name": "SCU后端接口",
+        "value": "IX3620/IX3240/IX3080每个控制器三个×4 SAS端口"
+      },
+      {
+        "section": "磁盘",
+        "name": "支持的最大磁盘数",
+        "value": "IX3620/IX3240/IX3080：336个"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止销售日期",
+        "value": "2011-09-30"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止软件维护日期",
+        "value": "2013-09-30"
+      },
+      {
+        "section": "生命周期",
+        "name": "停止服务日期",
+        "value": "2016-09-30"
+      }
+    ],
+    "summary": "新华三停售公告把 IX3240 写成存储控制单元，并与 IX3620、IX3080 写在同一句：每控制器三个×4 SAS 端口，最大磁盘 336 个。",
+    "basis": "同一公告表2编码0235A34A的描述是「装配组件-Neocean IX3240-NI1Z1SC2244-存储控制单元-国内版」。表3没有 IX3240 单独一列，IX3240 出现在合写句「IX3620/IX3240/IX3080每个控制器三个×4 SAS端口」和「IX3620/IX3240/IX3080：336个」里，按原句整句写入。IX3040 的两个×4 SAS、224个，以及 IX3000E/S 列的四个×4 SAS、480个未写入。停止销售日期2011-09-30，停止软件维护2013-09-30，停止服务2016-09-30。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.h3c.com/cn/d_201109/724407_30005_0.htm"
+    ],
+    "alias": "NI1Z1SC2244",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "IX3240",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 6,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 5828,
+    "miss_reason": ""
+  }
+]
