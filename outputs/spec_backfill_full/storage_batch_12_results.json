@@ -1,0 +1,1327 @@
+[
+  {
+    "standard_id": "STO-01223",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "TotalStorage",
+    "model": "3580-H11",
+    "disposition": "完全匹配",
+    "official_model": "3580-H11",
+    "source_kind": "三方",
+    "source_name": "kev009（IBM 手册存档）",
+    "page_url": "http://ps-2.kev009.com/rs6000/manuals/Tape/358x/3580/3580_SCSI_Reference_WB-1109-01.pdf",
+    "pdf_url": "http://ps-2.kev009.com/rs6000/manuals/Tape/358x/3580/3580_SCSI_Reference_WB-1109-01.pdf",
+    "fields": [
+      {
+        "section": "容量",
+        "name": "Native storage capacity",
+        "value": "100 GB per cartridge (200 GB at 2:1 compression)"
+      },
+      {
+        "section": "性能",
+        "name": "Native sustained data transfer rate",
+        "value": "15 MB per second (30 MB at 2:1 compression)"
+      },
+      {
+        "section": "接口",
+        "name": "Model H11 interface",
+        "value": "Ultra, High Voltage Differential (HVD) interface"
+      },
+      {
+        "section": "性能",
+        "name": "Burst data transfer rate",
+        "value": "40 MB per second"
+      }
+    ],
+    "summary": "2001 年 IBM SCSI Reference 把 3580 只分成 Model L11 和 Model H11，H11 是 Ultra HVD，突发 40 MB/s。",
+    "basis": "Third Edition (May 2001) 先写磁带机 Native storage capacity of 100 GB per cartridge (200 GB at 2:1 compression)、Native sustained data transfer rate of 15 MB per second，再单列 “Model H11 uses the Ultra, High Voltage Differential (HVD) interface. It has a burst data transfer rate of 40 MB per second.” 该版只出现 L11/H11，未把 L13 或 Ultrium 2 的数字写入。手册现不在 ibm.com，存档站转载，置信度低。IBM 生命周期页确认机器型号 3580H11，GA 20-Oct-2000，撤市 30-Jul-2004，该页没有规格表。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://ps-2.kev009.com/rs6000/manuals/Tape/358x/3580/3580_SCSI_Reference_WB-1109-01.pdf",
+      "https://www.ibm.com/support/pages/node/7093764",
+      "https://www.ibm.com/support/pages/3580-model-l38f38-tape-drive"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01224",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "TotalStorage",
+    "model": "3580-H13",
+    "disposition": "完全匹配",
+    "official_model": "3580-H13",
+    "source_kind": "官网",
+    "source_name": "IBM Support",
+    "page_url": "https://www.ibm.com/support/pages/3580-model-l38f38-tape-drive",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "接口",
+        "name": "Interface",
+        "value": "H23, H13, H11-HVD"
+      },
+      {
+        "section": "生命周期",
+        "name": "General Availability",
+        "value": "03-Sep-2002"
+      },
+      {
+        "section": "产品",
+        "name": "Machine Type Model",
+        "value": "3580H13"
+      }
+    ],
+    "summary": "IBM 确认有 3580-H13，支持页把它和 H11、H23 标成 HVD；没有单独的容量行。",
+    "basis": "生命周期页机器型号 3580H13，General Availability 03-Sep-2002。3580 L38/F38 支持页接口行原文是 “L33, L23, L13, L11-LVD H23, H13, H11-HVD”。同一页的 400/800GB、80MB/sec 写在 Ultrium 3 行，不是 H13 这一格，未抄。Setup and Operator Guide 标题为 Models L13/H13（GA32-0456-00），页面没有给出可下载的规格表。经销商页面的 100GB/15MB/s 未采用。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.ibm.com/support/pages/3580-model-l38f38-tape-drive",
+      "https://www.ibm.com/support/pages/node/7094044",
+      "https://www.ibm.com/support/pages/ibm-3580-ultrium-tape-drive-setup-and-operator-guide-models-l13h13"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01225",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "TotalStorage",
+    "model": "3580-H23",
+    "disposition": "完全匹配",
+    "official_model": "3580-H23",
+    "source_kind": "三方",
+    "source_name": "casa.co.nz（IBM 公告转载）",
+    "page_url": "https://www.casa.co.nz/Computers/Storage/Tape/IBM/LTO/ENUS103-011.pdf",
+    "pdf_url": "https://www.casa.co.nz/Computers/Storage/Tape/IBM/LTO/ENUS103-011.pdf",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "Announcement",
+        "value": "IBM TotalStorage Ultrium Tape Drive 3580 Models H23 and L23"
+      },
+      {
+        "section": "接口",
+        "name": "Model H23 interface",
+        "value": "Ultra/Wide SCSI High Voltage Differential (HVD) interface"
+      },
+      {
+        "section": "性能",
+        "name": "Native data transfer rate",
+        "value": "up to 35 MB/sec native data transfer rate (70 MB/sec with 2:1 compression)"
+      },
+      {
+        "section": "容量",
+        "name": "Cartridge capacity",
+        "value": "up to 200 GB native capacity (400 GB with 2:1 compression)"
+      },
+      {
+        "section": "缓存",
+        "name": "Internal buffer",
+        "value": "doubled over the Ultrium 1 to 64 MB"
+      },
+      {
+        "section": "环境",
+        "name": "Temperature",
+        "value": "10° to 38°C (50° to 100°F)"
+      },
+      {
+        "section": "环境",
+        "name": "Relative Humidity",
+        "value": "20 to 80 (percent)"
+      },
+      {
+        "section": "电源",
+        "name": "Voltage",
+        "value": "100-240 V ac, 50-60 Hz auto-ranging"
+      },
+      {
+        "section": "电源",
+        "name": "Heat Output",
+        "value": "94 watts (81 calories/hour)"
+      }
+    ],
+    "summary": "IBM 美国公告 103-011 的型号就是 3580 H23 和 L23，H23 为 Ultra SCSI HVD。",
+    "basis": "Hardware Announcement January 28, 2003，文号 103-011。正文写 Models H23 and L23 采用 Ultrium 2，up to 35 MB/sec native（70 MB/sec with 2:1 compression），200 GB native（400 GB with 2:1 compression），buffer doubled over the Ultrium 1 to 64 MB。硬件要求单列 “The Model H23 has an Ultra/Wide SCSI High Voltage Differential (HVD) interface.” L23 的 Ultra160 LVD 没有写入本条。ibm.com 上原公告链接已跳到首页，本条用 casa.co.nz 保存的公告 PDF，置信度低。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.casa.co.nz/Computers/Storage/Tape/IBM/LTO/ENUS103-011.pdf",
+      "https://www.ibm.com/common/ssi/rep_ca/1/897/ENUS103-011/ENUS103-011.PDF",
+      "https://www.ibm.com/support/pages/3580-model-l38f38-tape-drive"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01226",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "TotalStorage",
+    "model": "3580-L11",
+    "disposition": "完全匹配",
+    "official_model": "3580-L11",
+    "source_kind": "三方",
+    "source_name": "kev009（IBM 手册存档）",
+    "page_url": "http://ps-2.kev009.com/rs6000/manuals/Tape/358x/3580/3580_SCSI_Reference_WB-1109-01.pdf",
+    "pdf_url": "http://ps-2.kev009.com/rs6000/manuals/Tape/358x/3580/3580_SCSI_Reference_WB-1109-01.pdf",
+    "fields": [
+      {
+        "section": "容量",
+        "name": "Native storage capacity",
+        "value": "100 GB per cartridge (200 GB at 2:1 compression)"
+      },
+      {
+        "section": "性能",
+        "name": "Native sustained data transfer rate",
+        "value": "15 MB per second (30 MB at 2:1 compression)"
+      },
+      {
+        "section": "接口",
+        "name": "Model L11 interface",
+        "value": "Ultra2, Low Voltage Differential/Single Ended (LVD/SE) interface"
+      },
+      {
+        "section": "性能",
+        "name": "Burst data transfer rate",
+        "value": "80 MB per second"
+      }
+    ],
+    "summary": "同一本 2001 年 SCSI Reference 把 Model L11 写成 Ultra2 LVD/SE，突发 80 MB/s。",
+    "basis": "手册原文 “Model L11 uses the Ultra2, Low Voltage Differential/Single Ended (LVD/SE) interface. It has a burst data transfer rate of 80 MB per second.” 容量和持续速率写在区分 L11/H11 之前，适用于该版所覆盖的 3580。未把 H11 的 40 MB/s 突发写入。IBM 生命周期页确认 3580L11，GA 01-Sep-2000，撤市 30-Jul-2004，无规格表。手册不在 ibm.com，置信度低。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://ps-2.kev009.com/rs6000/manuals/Tape/358x/3580/3580_SCSI_Reference_WB-1109-01.pdf",
+      "https://www.ibm.com/support/pages/node/7093862",
+      "https://www.ibm.com/support/pages/3580-model-l38f38-tape-drive"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01227",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "TotalStorage",
+    "model": "3580-L13",
+    "disposition": "完全匹配",
+    "official_model": "3580-L13",
+    "source_kind": "官网",
+    "source_name": "IBM Support",
+    "page_url": "https://www.ibm.com/support/pages/3580-model-l38f38-tape-drive",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "接口",
+        "name": "Interface",
+        "value": "L33, L23, L13, L11-LVD"
+      },
+      {
+        "section": "产品",
+        "name": "Publication",
+        "value": "IBM 3580 Ultrium Tape Drive Setup and Operator Guide, Models L13/H13, GA32-0456-00"
+      }
+    ],
+    "summary": "IBM 操作手册标题包含 Models L13/H13，支持页把 L13 标在 LVD 一组。",
+    "basis": "3580 L38/F38 支持页接口行把 L13 与 L33、L23、L11 标为 LVD。操作指南页标题为 Models L13/H13，出版号 GA32-0456-00，日期 07 December 2002，正文未附规格表。容量表按 Ultrium 1/2/3 分行，没有 L13 专列，未把 100GB 或 200GB 写入。经销商页未采用。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.ibm.com/support/pages/3580-model-l38f38-tape-drive",
+      "https://www.ibm.com/support/pages/ibm-3580-ultrium-tape-drive-setup-and-operator-guide-models-l13h13",
+      "https://publibfi.dhe.ibm.com/epubs/pdf/32045010.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01228",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "TotalStorage",
+    "model": "3580-L23",
+    "disposition": "完全匹配",
+    "official_model": "3580-L23",
+    "source_kind": "三方",
+    "source_name": "casa.co.nz（IBM 公告转载）",
+    "page_url": "https://www.casa.co.nz/Computers/Storage/Tape/IBM/LTO/ENUS103-011.pdf",
+    "pdf_url": "https://www.casa.co.nz/Computers/Storage/Tape/IBM/LTO/ENUS103-011.pdf",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "Announcement",
+        "value": "IBM TotalStorage Ultrium Tape Drive 3580 Models H23 and L23"
+      },
+      {
+        "section": "接口",
+        "name": "Model L23 interface",
+        "value": "Ultra160 SCSI Low Voltage Differential (LVD) interface"
+      },
+      {
+        "section": "性能",
+        "name": "Native data transfer rate",
+        "value": "up to 35 MB/sec native data transfer rate (70 MB/sec with 2:1 compression)"
+      },
+      {
+        "section": "容量",
+        "name": "Cartridge capacity",
+        "value": "up to 200 GB native capacity (400 GB with 2:1 compression)"
+      },
+      {
+        "section": "缓存",
+        "name": "Internal buffer",
+        "value": "doubled over the Ultrium 1 to 64 MB"
+      },
+      {
+        "section": "环境",
+        "name": "Temperature",
+        "value": "10° to 38°C (50° to 100°F)"
+      },
+      {
+        "section": "电源",
+        "name": "Voltage",
+        "value": "100-240 V ac, 50-60 Hz auto-ranging"
+      },
+      {
+        "section": "电源",
+        "name": "Heat Output",
+        "value": "94 watts (81 calories/hour)"
+      }
+    ],
+    "summary": "公告 103-011 写明 Model L23 为 SCSI Ultra160 LVD，与 H23 同为 Ultrium 2。",
+    "basis": "同一份 2003-01-28 公告 103-011。原文 “The Model L23 comes with a SCSI Ultra160 LVD attachment, while the Model H23 comes with a UltraSCSI HVD attachment.” 硬件要求再写 “The Model L23 has an Ultra160 SCSI Low Voltage Differential (LVD) interface.” 35 MB/sec、200 GB、64 MB buffer 是 H23 与 L23 共用的 Ultrium 2 描述，不是别的型号列。官网原公告地址已失效，用转载 PDF，置信度低。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.casa.co.nz/Computers/Storage/Tape/IBM/LTO/ENUS103-011.pdf",
+      "https://www.ibm.com/common/ssi/ShowDoc.wss?docURL=/common/ssi/rep_ca/1/897/ENUS103-011/index.html",
+      "https://www.ibm.com/support/pages/3580-model-l38f38-tape-drive"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01229",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "TotalStorage",
+    "model": "3580-L33",
+    "disposition": "完全匹配",
+    "official_model": "3580-L33",
+    "source_kind": "三方",
+    "source_name": "iljas.net（IBM Sales Manual 转载）",
+    "page_url": "http://iljas.net/oix/3580-_h03.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "Model Abstract",
+        "value": "IBM 3580 Ultrium 3 Tape Drive Model L33"
+      },
+      {
+        "section": "性能",
+        "name": "Native data transfer rate",
+        "value": "up to 80 MB/sec native data transfer rate"
+      },
+      {
+        "section": "容量",
+        "name": "Native physical capacity",
+        "value": "400 GB native physical capacity (800 GB with 2:1 compression)"
+      },
+      {
+        "section": "接口",
+        "name": "Attachment",
+        "value": "SCSI Ultra160 LVD attachment"
+      },
+      {
+        "section": "缓存",
+        "name": "Internal buffer",
+        "value": "128 MB"
+      },
+      {
+        "section": "介质",
+        "name": "Cartridge compatibility",
+        "value": "read and write LTO Ultrium 2 Data Cartridges and read LTO Ultrium 1 Data Cartridges"
+      },
+      {
+        "section": "结构",
+        "name": "Form",
+        "value": "external stand-alone or rack-mountable unit"
+      },
+      {
+        "section": "生命周期",
+        "name": "Available",
+        "value": "2004/12/17"
+      }
+    ],
+    "summary": "IBM 美国销售手册的 Model Abstract 就是 3580-L33，Ultrium 3、Ultra160 LVD、400 GB。",
+    "basis": "转载页标明 IBM U.S. Sales Manual Revised: November 23, 2004，生命周期表 Type Model 3580-L33，Available 2004/12/17。Model Abstract 写 up to 80 MB/sec native，400 GB native physical capacity (800 GB with 2:1 compression)，SCSI Ultra160 LVD。Highlights 写 internal buffer doubled over the Ultrium 2 to 128 MB。未把半高 Ultrium 3 的 60 MB/s 写入。publib 的 SCSI Reference 第十一版修订说明把 “3580 Tape Drive Models L33/L3H” 与 Ultrium 3、400 GB Data Cartridge 放在同一次增补，用来核对代际，字段仍以销售手册的 L33 摘要为准。置信度低。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://iljas.net/oix/3580-_h03.html",
+      "https://publibfi.dhe.ibm.com/epubs/pdf/32045010.pdf",
+      "https://www.ibm.com/support/pages/3580-model-l38f38-tape-drive"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01232",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "TotalStorage",
+    "model": "7214-1U2",
+    "disposition": "完全匹配",
+    "official_model": "7214-1U2",
+    "source_kind": "官网",
+    "source_name": "IBM Documentation",
+    "page_url": "https://www.ibm.com/docs/en/power5?topic=sheets-7214-1u2-media-drawer",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "结构",
+        "name": "Width",
+        "value": "440 mm (17.3 in.)"
+      },
+      {
+        "section": "结构",
+        "name": "Depth",
+        "value": "735 mm (28.9 in.)"
+      },
+      {
+        "section": "结构",
+        "name": "Height",
+        "value": "45 mm (1.7 in.)"
+      },
+      {
+        "section": "结构",
+        "name": "Weight",
+        "value": "12.25 kg (27 lb.)"
+      },
+      {
+        "section": "电源",
+        "name": "Rated voltage and frequency",
+        "value": "100-127 V ac or 200-240 V ac at 50-60 Hz"
+      },
+      {
+        "section": "电源",
+        "name": "Power requirements (maximum)",
+        "value": "90 W"
+      },
+      {
+        "section": "电源",
+        "name": "kVA (maximum)",
+        "value": "0.092"
+      },
+      {
+        "section": "环境",
+        "name": "Operating temperature",
+        "value": "10 degrees to 35 degrees C (50 degrees to 95 degrees F)"
+      },
+      {
+        "section": "环境",
+        "name": "Noncondensing humidity",
+        "value": "20 to 80% (allowable) 40 to 55% (recommended)"
+      },
+      {
+        "section": "环境",
+        "name": "Maximum altitude",
+        "value": "2134 m (7000 ft.) above sea level"
+      }
+    ],
+    "summary": "IBM POWER5 硬件规格页的标题就是 7214-1U2 media drawer。",
+    "basis": "ibm.com/docs 页 Table 1. Hardware specifications 给出机架式尺寸 440 mm × 735 mm × 45 mm，重量 12.25 kg，最大 90 W，电压 100-127 V ac 或 200-240 V ac at 50-60 Hz。生命周期页机器型号 72141U2，GA 30-Nov-2007。未把 7214-TT2 的驱动器选件写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.ibm.com/docs/en/power5?topic=sheets-7214-1u2-media-drawer",
+      "https://www.ibm.com/support/pages/node/7094149"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01233",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "TotalStorage",
+    "model": "7214-TT2",
+    "disposition": "完全匹配",
+    "official_model": "7214-TT2",
+    "source_kind": "三方",
+    "source_name": "StorageNewsletter",
+    "page_url": "https://www.storagenewsletter.com/2008/10/20/ibm-7214-model-tt2-attach-tape-optical-sas-drive/",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "接口",
+        "name": "Attachment",
+        "value": "external Serial Attached SCSI (SAS) adapter"
+      },
+      {
+        "section": "结构",
+        "name": "Bays",
+        "value": "two bays designed to accommodate up to two tape or DVD optical storage drives"
+      },
+      {
+        "section": "选件",
+        "name": "Optional drive technologies",
+        "value": "DAT160 80 GB Tape Drive; Half-high LTO Ultrium 4 800 GB tape drive; DVD-RAM 9.4 GB Slim Optical Drive; DVD-ROM 9.4 GB Slim Optical Drive"
+      }
+    ],
+    "summary": "IBM 生命周期页有机器型号 7214TT2；仓位和 SAS 描述来自该型号新闻稿转载。",
+    "basis": "IBM Support 生命周期页标题 IBM Tape Drive (7214-TT2)，Machine Type Model 7214TT2，GA 21-Nov-2008，EOM 23-Feb-2010，该页没有规格表。StorageNewsletter 2008-10-20 转载的说明写 “The 7214 Model TT2 is designed to attach … through an external Serial Attached SCSI (SAS) adapter”，以及 “has two bays designed to accommodate up to two tape or DVD optical storage drives”。选件行是这篇稿子列出的 7214 offering，不是 7226 或 7216 的驱动器表。置信度低。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.ibm.com/support/pages/node/7094468",
+      "https://www.storagenewsletter.com/2008/10/20/ibm-7214-model-tt2-attach-tape-optical-sas-drive/",
+      "https://www.ibm.com/docs/en/power5?topic=sheets-7214-1u2-media-drawer"
+    ],
+    "alias": "IBM System Storage 7214 Tape and DVD Enclosure",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01234",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "TotalStorage",
+    "model": "7216-1U3",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "IBM Documentation",
+    "page_url": "https://www.ibm.com/docs/en/7m1sde?topic=overview",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "IBM 文档里的 1U3 机柜是 7226 Model 1U3，7216 公开稿写的是 Model 1U2，没有 7216-1U3。",
+    "basis": "IBM Documentation 标题为 IBM 7226 Model 1U3 Storage Device Enclosure，机器型号写成 7226-1U3。检索到的 7216 说明是 System Storage 7216 Multi-Media Enclosure (Model 1U2)。7216 与 7226 差一位机器类型，1U2 与 1U3 也不同，不能改名，也没有把 7226-1U3 的尺寸抄到 7216-1U3。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.ibm.com/docs/en/7m1sde?topic=overview",
+      "https://www.storagenewsletter.com/2011/04/21/ibm-system-storage-7216/",
+      "https://www.storagenewsletter.com/2010/08/24/ibm-system-storage-7216/"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01235",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "TotalStorage",
+    "model": "7226-1U3",
+    "disposition": "完全匹配",
+    "official_model": "7226-1U3",
+    "source_kind": "官网",
+    "source_name": "IBM Documentation",
+    "page_url": "https://www.ibm.com/docs/en/7m1sde?topic=overview-specifications",
+    "pdf_url": "https://www.ibm.com/docs/en/HW2T8/pdf/7m1sde-documentation.pdf",
+    "fields": [
+      {
+        "section": "结构",
+        "name": "Mounting",
+        "value": "1 EIA Unit (1.75\") of a standard 19-inch rack"
+      },
+      {
+        "section": "结构",
+        "name": "Bays",
+        "value": "two bays"
+      },
+      {
+        "section": "结构",
+        "name": "Width",
+        "value": "438 mm (17.5 in.)"
+      },
+      {
+        "section": "结构",
+        "name": "Depth",
+        "value": "454 mm (17.9 in.)"
+      },
+      {
+        "section": "结构",
+        "name": "Height",
+        "value": "43 mm (1.69 in.)"
+      },
+      {
+        "section": "结构",
+        "name": "Weight",
+        "value": "5.1 kg (10.2 lbs.) Empty Enclosure; 7.1 kg (15.6 lbs.) Typical Configuration"
+      },
+      {
+        "section": "电源",
+        "name": "V AC",
+        "value": "100 to 240"
+      },
+      {
+        "section": "电源",
+        "name": "Btu Maximum (watts)",
+        "value": "478 Btu/hr (140 watts) @ 240 V AC"
+      },
+      {
+        "section": "环境",
+        "name": "Operating temperature",
+        "value": "10 to 40°C (50 to 104°F)"
+      },
+      {
+        "section": "环境",
+        "name": "Altitude Maximum",
+        "value": "3058 m (10000 ft.)"
+      }
+    ],
+    "summary": "IBM 文档标题就是 7226 Model 1U3，规格表按该机柜给出尺寸和电源。",
+    "basis": "Overview 写 “The 7226 Model 1U3 storage enclosure (option part number 72261UX)” ，“two bays”，安装在 1 EIA Unit of a standard 19-inch rack。Specifications 页 Table 1 为 7226 Model 1U3：宽 438 mm，深 454 mm，高 43 mm，空机 5.1 kg，典型配置 7.1 kg，最大 140 watts。表中的 LTO/RDX/DVD 是功能代码选件，未把某一代磁带机容量写成机柜容量。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.ibm.com/docs/en/7m1sde?topic=overview",
+      "https://www.ibm.com/docs/en/7m1sde?topic=overview-specifications",
+      "https://www.ibm.com/docs/en/HW2T8/pdf/7m1sde-documentation.pdf"
+    ],
+    "alias": "72261UX",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01236",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "TotalStorage",
+    "model": "B16",
+    "disposition": "完全匹配",
+    "official_model": "2005-B16",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://public.dhe.ibm.com/software/uk/itsolutions/optimiseit/storageinfo/IBM_System_Storage_Product_Guide.pdf",
+    "pdf_url": "https://public.dhe.ibm.com/software/uk/itsolutions/optimiseit/storageinfo/IBM_System_Storage_Product_Guide.pdf",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "Product name",
+        "value": "IBM TotalStorage SAN16B-2 (2005-B16)"
+      },
+      {
+        "section": "端口",
+        "name": "Ports",
+        "value": "8, 12 or 16 ports operating at 1, 2 and 4 Gbps"
+      },
+      {
+        "section": "软件",
+        "name": "Included software",
+        "value": "Advanced Web Tools"
+      }
+    ],
+    "summary": "IBM 产品对照表和产品指南里的型号就是 2005-B16，产品名 SAN16B-2。",
+    "basis": "b-type 产品矩阵 Gen 3 行：IBM TotalStorage SAN16B-2，机器型号 2005-B16。产品指南该标题下的项目符号写 “8, 12 or 16 ports operating at 1, 2 and 4 Gbps”，并写明 SAN16B-2 includes Advanced Web Tools。未把 SAN16M-2 或 SAN32B-2 的端口数写入。库内型号 B16 与机器型号后缀一致。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.ibm.com/support/pages/ibm-b-type-san-switch-and-broadcom-switch-product-matrix",
+      "https://public.dhe.ibm.com/software/uk/itsolutions/optimiseit/storageinfo/IBM_System_Storage_Product_Guide.pdf"
+    ],
+    "alias": "IBM TotalStorage SAN16B-2",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01237",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "TotalStorage",
+    "model": "B24",
+    "disposition": "完全匹配",
+    "official_model": "2498-B24",
+    "source_kind": "官网",
+    "source_name": "IBM Redbooks",
+    "page_url": "https://www.redbooks.ibm.com/redbooks/pdfs/sg246116.pdf",
+    "pdf_url": "https://www.redbooks.ibm.com/redbooks/pdfs/sg246116.pdf",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "IBM name",
+        "value": "IBM System Storage SAN24B-4"
+      },
+      {
+        "section": "产品",
+        "name": "Machine type and model",
+        "value": "2498-B24"
+      },
+      {
+        "section": "端口",
+        "name": "Fabric ports",
+        "value": "8, 16, or 24 fabric ports enabled"
+      },
+      {
+        "section": "端口",
+        "name": "Link speeds",
+        "value": "auto-sensing link speeds at 1, 2, 4, and 8 Gbps"
+      },
+      {
+        "section": "结构",
+        "name": "Form factor",
+        "value": "1U form factor"
+      },
+      {
+        "section": "电源",
+        "name": "Power and fans",
+        "value": "one power supply and three integrated fans"
+      },
+      {
+        "section": "端口",
+        "name": "Ports on Demand",
+        "value": "eight default ports and Ports on Demand (POD) licenses are available in 8-port increments"
+      }
+    ],
+    "summary": "IBM 对照表把型号 B24 对应到 SAN24B-4，机器型号 2498-B24。",
+    "basis": "b-type 矩阵 Gen 4 (8 Gbps) 行：IBM System Storage SAN24B-4，2498-B24。Redbook SG24-6116 第 1.2.1 节只写 SAN24B-4：8, 16, or 24 fabric ports，1/2/4/8 Gbps，1U，one power supply and three integrated fans。同书 SAN40B-4、SAN80B-4 分节，未混用。另有 2498-24E，不是型号 B24。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.ibm.com/support/pages/ibm-b-type-san-switch-and-broadcom-switch-product-matrix",
+      "https://www.redbooks.ibm.com/redbooks/pdfs/sg246116.pdf",
+      "https://www.ibm.com/support/pages/node/7094219"
+    ],
+    "alias": "SAN24B-4",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01238",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "TotalStorage",
+    "model": "B24-4 8GB",
+    "disposition": "写法偏差改名",
+    "official_model": "SAN24B-4",
+    "source_kind": "官网",
+    "source_name": "IBM Redbooks",
+    "page_url": "https://www.redbooks.ibm.com/redbooks/pdfs/sg246116.pdf",
+    "pdf_url": "https://www.redbooks.ibm.com/redbooks/pdfs/sg246116.pdf",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "IBM name",
+        "value": "IBM System Storage SAN24B-4"
+      },
+      {
+        "section": "产品",
+        "name": "Machine type and model",
+        "value": "2498-B24"
+      },
+      {
+        "section": "端口",
+        "name": "Fabric ports",
+        "value": "8, 16, or 24 fabric ports enabled"
+      },
+      {
+        "section": "端口",
+        "name": "Link speeds",
+        "value": "auto-sensing link speeds at 1, 2, 4, and 8 Gbps"
+      },
+      {
+        "section": "结构",
+        "name": "Form factor",
+        "value": "1U form factor"
+      },
+      {
+        "section": "电源",
+        "name": "Power and fans",
+        "value": "one power supply and three integrated fans"
+      }
+    ],
+    "summary": "库内 B24-4 8GB 对到官网产品名 SAN24B-4，机器型号 2498-B24，速率为 8 Gbps。",
+    "basis": "写法偏差：连字符位置，以及 8 Gbps 写成 8GB。产品矩阵把 SAN24B-4 放在 Gen 4 (8 Gbps) Family，机器型号 2498-B24。Redbook 写 SAN24B-4 的链路速率为 1, 2, 4, and 8 Gbps，端口 8/16/24。没有另一台叫 B24-4 8GB 的机器。未把 SAN40B-4 的 40 口写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.ibm.com/support/pages/ibm-b-type-san-switch-and-broadcom-switch-product-matrix",
+      "https://www.redbooks.ibm.com/redbooks/pdfs/sg246116.pdf",
+      "https://www.ibm.com/docs/en/HW29A/b-type.doc/networkadvisor-1421-san-installguide.pdf"
+    ],
+    "alias": "2498-B24",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01239",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "TotalStorage",
+    "model": "B32",
+    "disposition": "完全匹配",
+    "official_model": "2005-B32",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://public.dhe.ibm.com/software/uk/itsolutions/optimiseit/storageinfo/IBM_System_Storage_Product_Guide.pdf",
+    "pdf_url": "https://public.dhe.ibm.com/software/uk/itsolutions/optimiseit/storageinfo/IBM_System_Storage_Product_Guide.pdf",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "Product name",
+        "value": "IBM TotalStorage SAN32B-2 (2005-B32)"
+      },
+      {
+        "section": "端口",
+        "name": "Ports",
+        "value": "16, 24 or 32 ports operating at 1, 2 and 4 Gbps"
+      },
+      {
+        "section": "电源",
+        "name": "Power supplies",
+        "value": "dual replaceable power supplies"
+      },
+      {
+        "section": "软件",
+        "name": "Included software",
+        "value": "Advanced Zoning, Fabric Watch and Web Tools"
+      }
+    ],
+    "summary": "产品矩阵把 B32 定为 2005-B32，产品名 IBM TotalStorage SAN32B-2。",
+    "basis": "b-type 矩阵：IBM TotalStorage SAN32B-2，2005-B32。产品指南里点名 “The SAN32B-2 and SAN32B-3 include dual replaceable power supplies, Advanced Zoning, Fabric Watch and Web Tools” 的那一条写 16, 24 or 32 ports operating at 1, 2 and 4 Gbps。该条同时覆盖 SAN32B-3（2005-B5K），没有拆成两列不同端口数，因此按原文共用描述记录，置信度为中。未把 SAN32M-2 的 EFCM 条目写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.ibm.com/support/pages/ibm-b-type-san-switch-and-broadcom-switch-product-matrix",
+      "https://public.dhe.ibm.com/software/uk/itsolutions/optimiseit/storageinfo/IBM_System_Storage_Product_Guide.pdf"
+    ],
+    "alias": "IBM TotalStorage SAN32B-2",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01240",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "TotalStorage",
+    "model": "B40",
+    "disposition": "完全匹配",
+    "official_model": "2498-B40",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://www.ibm.com/support/pages/system/files/support/ssg/ssgdocs.nsf/0/d6b0d46cabb4a05485257459006e32d1/$FILE/b40isug01.pdf",
+    "pdf_url": "https://www.ibm.com/support/pages/system/files/support/ssg/ssgdocs.nsf/0/d6b0d46cabb4a05485257459006e32d1/$FILE/b40isug01.pdf",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "Product",
+        "value": "IBM System Storage SAN40B-4"
+      },
+      {
+        "section": "产品",
+        "name": "Service information",
+        "value": "2498 - B40, 40E"
+      },
+      {
+        "section": "端口",
+        "name": "Ports",
+        "value": "On-demand scaling of twenty-four to forty 8 Gbit/sec ports"
+      },
+      {
+        "section": "端口",
+        "name": "Link speeds",
+        "value": "ASIC technology supporting 1, 2, 4 and 8 Gbit/sec auto-sensing Fibre Channel ports"
+      },
+      {
+        "section": "结构",
+        "name": "Chassis",
+        "value": "1U chassis"
+      },
+      {
+        "section": "电源",
+        "name": "Power supplies",
+        "value": "Two hot-swappable, redundant integrated power supply and fan field replaceable units (FRUs)"
+      },
+      {
+        "section": "性能",
+        "name": "Aggregate switch I/O bandwidth",
+        "value": "640 Gbps if all 40 ports are running at 8 Gbps, full duplex"
+      }
+    ],
+    "summary": "IBM 安装指南的服务信息就是 2498-B40，产品名 SAN40B-4。",
+    "basis": "SAN40B-4 Installation, Service, and User Guide，Service information: 2498 - B40, 40E。正文写 enterprise-class 8 Gbps Fibre Channel switch，On-demand scaling of twenty-four to forty 8 Gbit/sec ports，1U chassis，两套热插拔电源风扇。产品矩阵同一行是 2498-B40。40E 是并列型号，字段取指南里对这台交换机的描述，不是 SAN24B-4 或 SAN80B-4 的节。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.ibm.com/support/pages/system/files/support/ssg/ssgdocs.nsf/0/d6b0d46cabb4a05485257459006e32d1/$FILE/b40isug01.pdf",
+      "https://www.ibm.com/support/pages/ibm-b-type-san-switch-and-broadcom-switch-product-matrix",
+      "https://www.redbooks.ibm.com/redbooks/pdfs/sg246116.pdf"
+    ],
+    "alias": "SAN40B-4",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01241",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "TotalStorage",
+    "model": "B48",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "IBM Support",
+    "page_url": "https://www.ibm.com/support/pages/ibm-b-type-san-switch-and-broadcom-switch-product-matrix",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "IBM b-type 对照表没有型号 B48；48 口交换机是 SAN48B-5，机器型号 2498-F48。",
+    "basis": "产品矩阵 Gen 5 行是 IBM System Storage SAN48B-5，2498-F48，不是 B48。Gen 4 有 2498-B24、2498-B40、2498-B80，没有 B48。Redbook SG24-6116 的型号表同样没有 2498-B48。不能把 F48 改成 B48，也没有抄 SAN48B-5 的端口数。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.ibm.com/support/pages/ibm-b-type-san-switch-and-broadcom-switch-product-matrix",
+      "https://www.ibm.com/docs/en/storage-networking?topic=pd-brocade-product-matrix-8",
+      "https://www.redbooks.ibm.com/redbooks/pdfs/sg246116.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01242",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "TotalStorage",
+    "model": "B64",
+    "disposition": "完全匹配",
+    "official_model": "2005-B64",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://public.dhe.ibm.com/software/uk/itsolutions/optimiseit/storageinfo/IBM_System_Storage_Product_Guide.pdf",
+    "pdf_url": "https://public.dhe.ibm.com/software/uk/itsolutions/optimiseit/storageinfo/IBM_System_Storage_Product_Guide.pdf",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "Product name",
+        "value": "IBM TotalStorage SAN64B-2 (2005-B64)"
+      },
+      {
+        "section": "端口",
+        "name": "Ports",
+        "value": "32, 48 or 64 ports operating at 1, 2 and 4 Gbps"
+      },
+      {
+        "section": "电源",
+        "name": "Power supplies",
+        "value": "dual replaceable power supplies"
+      },
+      {
+        "section": "软件",
+        "name": "Included software",
+        "value": "Advanced Zoning, Fabric Watch and Web Tools"
+      }
+    ],
+    "summary": "产品指南单列 IBM TotalStorage SAN64B-2 (2005-B64)，32/48/64 口、1/2/4 Gbps。",
+    "basis": "b-type 矩阵：IBM System Storage SAN64B-2，2005-B64。产品指南该标题下的项目符号写 “32, 48 or 64 ports operating at 1, 2 and 4 Gbps”，并写 “The SAN64B-2 includes dual replaceable power supplies, Advanced Zoning, Fabric Watch and Web Tools”。未把 SAN32B-2 的 16/24/32 口写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.ibm.com/support/pages/ibm-b-type-san-switch-and-broadcom-switch-product-matrix",
+      "https://public.dhe.ibm.com/software/uk/itsolutions/optimiseit/storageinfo/IBM_System_Storage_Product_Guide.pdf"
+    ],
+    "alias": "IBM TotalStorage SAN64B-2",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01243",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "TotalStorage",
+    "model": "B80",
+    "disposition": "完全匹配",
+    "official_model": "2498-B80",
+    "source_kind": "官网",
+    "source_name": "IBM Redbooks",
+    "page_url": "https://www.redbooks.ibm.com/redbooks/pdfs/sg246116.pdf",
+    "pdf_url": "https://www.redbooks.ibm.com/redbooks/pdfs/sg246116.pdf",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "Product",
+        "value": "2498-B80 (also know as SAN80B-4)"
+      },
+      {
+        "section": "端口",
+        "name": "Ports",
+        "value": "80-port, 8 Gbps"
+      },
+      {
+        "section": "结构",
+        "name": "Form factor",
+        "value": "2U form factor"
+      },
+      {
+        "section": "端口",
+        "name": "Base ports",
+        "value": "base model of the switch comes with 48 ports enabled"
+      },
+      {
+        "section": "端口",
+        "name": "Ports on Demand",
+        "value": "POD licenses are available in 16-port increments"
+      },
+      {
+        "section": "端口",
+        "name": "Link speeds",
+        "value": "1, 2, 4, and 8 Gbps link speeds"
+      },
+      {
+        "section": "电源",
+        "name": "Power supplies",
+        "value": "two hot-swappable, redundant 300 W power supplies and three hot-swappable fan assemblies"
+      }
+    ],
+    "summary": "Redbook 写明 2498-B80 也就是 SAN80B-4，80 口、8 Gbps、2U。",
+    "basis": "产品矩阵：IBM System Storage SAN80B-4，2498-B80。SG24-6116 原文 “The 2498-B80 (also know as SAN80B-4) is an 80-port, 8 Gbps enterprise fabric switch with 2U form factor.” 基本型 48 ports enabled，POD 以 16 口递增，两套 300 W 电源和三组风扇。未把 SAN40B-4 的 40 口写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.ibm.com/support/pages/ibm-b-type-san-switch-and-broadcom-switch-product-matrix",
+      "https://www.redbooks.ibm.com/redbooks/pdfs/sg246116.pdf",
+      "https://www.ibm.com/support/pages/ibm-system-storage-san80b-4-installation-service-and-users-guide"
+    ],
+    "alias": "SAN80B-4",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01245",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "TotalStorage",
+    "model": "DS400-270",
+    "disposition": "删除候选",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://public.dhe.ibm.com/systems/support/system_x_pdf/25k8190.pdf",
+    "pdf_url": "https://public.dhe.ibm.com/systems/support/system_x_pdf/25k8190.pdf",
+    "fields": [],
+    "summary": "IBM DS400 的型号清单只有 1700-1RS 和 1700-2RD，没有 DS400-270。",
+    "basis": "Hardware Maintenance Manual 第五章标题为 “IBM TotalStorage DS400 type 1700 (models 1RS, 2RD)”。正文分别写 model 1700-1RS（一个 Fibre Channel RAID 控制器）和 model 1700-2RD（两个控制器）。Redbook SG24-7121 的 DS400 models 表同样只有 1700-1RS 与 1700-2RD。没有 270 这一型号，未把这两款的缓存或盘位数抄过来。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://public.dhe.ibm.com/systems/support/system_x_pdf/25k8190.pdf",
+      "https://www.redbooks.ibm.com/redbooks/pdfs/sg247121.pdf",
+      "https://public.dhe.ibm.com/systems/support/system_x_pdf/31r1649.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "官方清单无此型号"
+  },
+  {
+    "standard_id": "STO-01246",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "TotalStorage",
+    "model": "DS4300 SCU/FASTT600 SCU",
+    "disposition": "写法偏差改名",
+    "official_model": "DS4300 Model 6LU/6LX",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://public.dhe.ibm.com/systems/support/system_x_pdf/42d3300.pdf",
+    "pdf_url": "https://public.dhe.ibm.com/systems/support/system_x_pdf/42d3300.pdf",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "Previous name",
+        "value": "FAStT600"
+      },
+      {
+        "section": "产品",
+        "name": "Current name",
+        "value": "DS4300"
+      },
+      {
+        "section": "控制器",
+        "name": "Single-controller contents",
+        "value": "one RAID controller, one power supply, and two cooling units"
+      },
+      {
+        "section": "盘位",
+        "name": "Internal disk drive slots",
+        "value": "fourteen hot-swap internal disk drive slots"
+      },
+      {
+        "section": "容量",
+        "name": "Internal capacity",
+        "value": "over 4 TBs of storage capacity when using 300 GB Fibre Channel disk drives"
+      },
+      {
+        "section": "扩展",
+        "name": "Expansion enclosures",
+        "value": "does not support storage capacity expansion using external storage expansion enclosures"
+      },
+      {
+        "section": "接口",
+        "name": "Host connections",
+        "value": "Two auto-negotiate 1 Gbps/2 Gbps fibre-channel host-side connections per controller"
+      },
+      {
+        "section": "接口",
+        "name": "SFP modules",
+        "value": "For Model 6LU/6LX, two SFP modules for incoming fibre-channel cables"
+      },
+      {
+        "section": "缓存",
+        "name": "Standard memory",
+        "value": "standard 256-MB memory"
+      }
+    ],
+    "summary": "库内 SCU 对到安装指南里的 DS4300 单控制器 Model 6LU/6LX，旧名 FAStT600。",
+    "basis": "安装指南改名表：FAStT600 的现用名是 DS4300；FAStT600 with Turbo Feature 才是 DS4300 Turbo。单控制器一节标题为 DS4300 single-controller storage subsystem (Model 6LU/6LX)，原文 one RAID controller, one power supply, and two cooling units，fourteen hot-swap internal disk drive slots，不支持外接扩展柜。256-MB 出现在从 6LU/6LX 升级到 Turbo 的句子 “instead of the standard 256-MB memory”。Turbo 的 1 GB 缓存和七台扩展柜没有写入。SCU 不是指南用词，按单控制器型号改名。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://public.dhe.ibm.com/systems/support/system_x_pdf/42d3300.pdf",
+      "https://www.ibm.com/support/pages/ibm-totalstorage-fastt-family-has-been-renamed-ibm-totalstorage-ds4000-series"
+    ],
+    "alias": "FAStT600 single-controller",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01247",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "TotalStorage",
+    "model": "DS4300 TURBO/FASTT600",
+    "disposition": "写法偏差改名",
+    "official_model": "DS4300 Turbo",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://public.dhe.ibm.com/systems/support/system_x_pdf/42d3300.pdf",
+    "pdf_url": "https://public.dhe.ibm.com/systems/support/system_x_pdf/42d3300.pdf",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "Previous name",
+        "value": "FAStT600 with Turbo Feature"
+      },
+      {
+        "section": "产品",
+        "name": "Current name",
+        "value": "DS4300 Turbo"
+      },
+      {
+        "section": "控制器",
+        "name": "Turbo option",
+        "value": "Two 1-GB memory RAID controllers"
+      },
+      {
+        "section": "扩展",
+        "name": "Expansion license",
+        "value": "License for connecting up to seven 14 drive EXP storage expansion enclosures or six 16 drive EXP storage expansion enclosures"
+      },
+      {
+        "section": "软件",
+        "name": "Storage partitioning",
+        "value": "Entitlement for eight partitions using the Storage Partitioning premium feature"
+      },
+      {
+        "section": "扩展",
+        "name": "Standard dual-controller limit",
+        "value": "supports a maximum of three EXP storage expansion enclosures"
+      }
+    ],
+    "summary": "改名表把 FAStT600 with Turbo Feature 对应到 DS4300 Turbo，不是单控制器。",
+    "basis": "安装指南 Table 1：Previous FAStT Product Name “FAStT600 with Turbo Feature”，Current DS4000 Product Name “DS4300 Turbo”。Turbo 选项原文为 Two 1-GB memory RAID controllers，最多七台 14 盘位 EXP 或六台 16 盘位 EXP，八个分区授权。标准双控最多三台 EXP 的句子也在 Turbo 小节，用来说明必须购买 Turbo 才能到七台。单控制器 6LU/6LX 的 256 MB、不能接扩展柜没有写入。库内斜线后只写了 FAStT600，指南全称带 with Turbo Feature。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://public.dhe.ibm.com/systems/support/system_x_pdf/42d3300.pdf",
+      "https://www.ibm.com/support/pages/ibm-totalstorage-fastt-family-has-been-renamed-ibm-totalstorage-ds4000-series"
+    ],
+    "alias": "FAStT600 with Turbo Feature",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01249",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "TotalStorage",
+    "model": "ESS SHARK",
+    "disposition": "系列级参数",
+    "official_model": "Enterprise Storage Server (ESS)",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://public.dhe.ibm.com/software/data/ims/shelf/quarterly/news402.pdf",
+    "pdf_url": "https://public.dhe.ibm.com/software/data/ims/shelf/quarterly/news402.pdf",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "Code name",
+        "value": "The IBM Enterprise Storage Server (ESS) — also known by its code name, “Shark”"
+      },
+      {
+        "section": "主机",
+        "name": "Workloads",
+        "value": "Shark is designed specifically to support both S/390 and open systems workloads at the same time"
+      },
+      {
+        "section": "结构",
+        "name": "Racks",
+        "value": "Housed in one to three storage racks"
+      },
+      {
+        "section": "接口",
+        "name": "Attachment",
+        "value": "attaches to S/390 via ESCON adapters and open-system platforms via SCSI adapters"
+      },
+      {
+        "section": "容量",
+        "name": "Logical volumes",
+        "value": "Allows 256 volumes per control unit and 16 control units per ESS"
+      },
+      {
+        "section": "软件",
+        "name": "Copy services",
+        "value": "Supports the FlashCopy service; Supports the enhanced peer-to-peer remote copy (PPRC) service"
+      }
+    ],
+    "summary": "Shark 是 Enterprise Storage Server 的代号，不是某一台 2105 型号。",
+    "basis": "IBM 期刊原文把 ESS 称为 code name Shark，并写它同时面向 S/390 与开放系统。1999 年 Software Support for IBM Enterprise Storage Server 写整机 “Housed in one to three storage racks”，ESCON 与 SCSI，256 volumes per control unit and 16 control units per ESS，FlashCopy 与 PPRC。这些是 ESS 产品级描述。Model 750/800 的 4.6 TB、55.9 TB 只属于具体型号，未写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://public.dhe.ibm.com/software/data/ims/shelf/quarterly/news402.pdf",
+      "https://publibz.boulder.ibm.com/epubs/pdf/dgt1es00.pdf",
+      "https://public.dhe.ibm.com/eserver/zseries/zos/vse/pdf3/zVSE_History.pdf"
+    ],
+    "alias": "Shark",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01255",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "TotalStorage",
+    "model": "Half High LTO Gen 5",
+    "disposition": "系列级参数",
+    "official_model": "IBM Half-High LTO Generation 5 SAS Tape Drive",
+    "source_kind": "官网",
+    "source_name": "IBM Support",
+    "page_url": "https://www.ibm.com/support/pages/overview-ibm-half-high-lto-generation-5-sas-tape-drive",
+    "pdf_url": "https://public.dhe.ibm.com/systems/support/system_x_pdf/60y1487_english.pdf",
+    "fields": [
+      {
+        "section": "容量",
+        "name": "Native capacity",
+        "value": "Up to 1.5 TB native capacity, and up to 3.0 TB in compressed mode"
+      },
+      {
+        "section": "性能",
+        "name": "Native back-up rate",
+        "value": "Up to 140 MB/s native back-up rate, and up to 280 MB/s in compressed mode"
+      },
+      {
+        "section": "接口",
+        "name": "Interface",
+        "value": "SAS interface"
+      },
+      {
+        "section": "介质",
+        "name": "Backward compatibility",
+        "value": "Read and Write to LTO 4, Read only LTO 3"
+      },
+      {
+        "section": "结构",
+        "name": "Form factor",
+        "value": "5.25-inch, half-high form factor"
+      },
+      {
+        "section": "性能",
+        "name": "Burst data transfer rate",
+        "value": "up to 600 MB/s"
+      },
+      {
+        "section": "缓存",
+        "name": "Cache",
+        "value": "256 MB read-and-write cache"
+      },
+      {
+        "section": "结构",
+        "name": "Approximate height",
+        "value": "58 mm (2.3 inch)"
+      },
+      {
+        "section": "结构",
+        "name": "Approximate width",
+        "value": "213 mm (8.4 inch)"
+      },
+      {
+        "section": "结构",
+        "name": "Approximate depth",
+        "value": "332 mm (13.1 inch)"
+      },
+      {
+        "section": "结构",
+        "name": "Approximate weight",
+        "value": "4.3 kg (9.4 lb)"
+      }
+    ],
+    "summary": "官网产品名是 Half-High LTO Generation 5，这一页写的是 SAS 半高驱动器，含内置和外置。",
+    "basis": "IBM Support 标题 Overview - IBM Half-High LTO Generation 5 SAS tape drive。At a glance 写 1.5 TB native、3.0 TB compressed、140 MB/s native、280 MB/s compressed、SAS、Read and Write to LTO 4, Read only LTO 3。功能列表另有 burst up to 600 MB/s、256 MB cache。物理尺寸对应营销件 49Y9898。同一概述写明 internal device or an external device。安装指南还列出内置 46X5683 与外置 3628L5X/3628N5X。7226 上的 FC 8248 是 HHLTO5 Fibre Channel，容量数字未从那一列抄入。Gen 与 Generation 数字都是 5。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.ibm.com/support/pages/overview-ibm-half-high-lto-generation-5-sas-tape-drive",
+      "https://public.dhe.ibm.com/systems/support/system_x_pdf/60y1487_english.pdf",
+      "https://www.ibm.com/docs/en/7m1sde?topic=overview"
+    ],
+    "alias": "Half-High LTO Generation 5",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-03144",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "TotalStorage",
+    "model": "LTO 3582",
+    "disposition": "系列级参数",
+    "official_model": "3582",
+    "source_kind": "官网",
+    "source_name": "IBM Support",
+    "page_url": "https://www.ibm.com/support/pages/tape-drive-model-characteristics-legacy-tape-devices",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "Marketing Name",
+        "value": "3582"
+      },
+      {
+        "section": "工作方式",
+        "name": "Modes of Operation",
+        "value": "Random/ Sequential"
+      },
+      {
+        "section": "驱动器",
+        "name": "Maximum Number of Drives",
+        "value": "2 LTO1/2/3 Drives"
+      },
+      {
+        "section": "容量",
+        "name": "Number of Tape Cartridges",
+        "value": "23"
+      },
+      {
+        "section": "结构",
+        "name": "I/O Station",
+        "value": "Yes - 1"
+      },
+      {
+        "section": "接口",
+        "name": "Fiber/SCSI/SAS",
+        "value": "Fiber/SCSI"
+      }
+    ],
+    "summary": "IBM 磁带库表里的营销名就是 3582，一行写明最多 2 个 LTO1/2/3 驱动器和 23 盒磁带。",
+    "basis": "Tape Drive Model Characteristics - Legacy tape devices 的 Table 3：System i Name 3582，Marketing Name 3582，Random/ Sequential，Maximum Number of Drives “2 LTO1/2/3 Drives”，Number of Tape Cartridges 23，I/O Station Yes - 1，Fiber/SCSI。这一行覆盖 3582 带库，不是某一代驱动器的单独列。库内 “LTO” 是驱动器技术前缀，没有改成 3583 或 TS3500 的槽位数。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.ibm.com/support/pages/tape-drive-model-characteristics-legacy-tape-devices",
+      "https://www.redbooks.ibm.com/redbooks/pdfs/sg246268.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  }
+]
