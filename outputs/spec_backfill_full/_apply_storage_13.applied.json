@@ -1,0 +1,1339 @@
+[
+  {
+    "standard_id": "STO-01256",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "TotalStorage",
+    "model": "LTO 3583",
+    "disposition": "系列级参数",
+    "official_model": "3583",
+    "source_kind": "官网",
+    "source_name": "IBM Support",
+    "page_url": "https://www.ibm.com/support/pages/tape-drive-model-characteristics-legacy-tape-devices",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "Marketing Name",
+        "value": "3583"
+      },
+      {
+        "section": "工作方式",
+        "name": "Modes of Operation",
+        "value": "Random Only"
+      },
+      {
+        "section": "驱动器",
+        "name": "Maximum Number of Drives",
+        "value": "6 LTO1/2/3 Drives"
+      },
+      {
+        "section": "容量",
+        "name": "Number of Tape Cartridges",
+        "value": "72"
+      },
+      {
+        "section": "结构",
+        "name": "I/O Station",
+        "value": "Yes - 1 or 12"
+      },
+      {
+        "section": "接口",
+        "name": "Fiber/SCSI/SAS",
+        "value": "Fiber/SCSI"
+      }
+    ],
+    "summary": "IBM 磁带库表里的营销名就是 3583，一行写明最多 6 个 LTO1/2/3 驱动器和 72 盒磁带。",
+    "basis": "Tape Drive Model Characteristics - Legacy tape devices 的 Table 3：System i Name 3583，Marketing Name 3583，Random Only，Maximum Number of Drives “6 LTO1/2/3 Drives”，Number of Tape Cartridges 72，I/O Station Yes - 1 or 12，Fiber/SCSI。这一行覆盖 3583 带库，没有拆成 L18、L36、L72。库内 “LTO” 是驱动器技术前缀。操作员手册里 Ultrium 2 与 Ultrium 3 分列的容量没有写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.ibm.com/support/pages/tape-drive-model-characteristics-legacy-tape-devices",
+      "https://www.ibm.com/support/pages/ibm-totalstorage-ultrium-scalable-tape-library-3583-setup-and-operator-guide-multi-path-libraries",
+      "https://aix.software.ibm.com/storage/358x/a67lo4ci.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "pdf_url": "",
+    "written": true,
+    "new_model": "LTO 3583",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 6,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 4867,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-01257",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "TotalStorage",
+    "model": "LTO 3584",
+    "disposition": "系列级参数",
+    "official_model": "3584",
+    "source_kind": "官网",
+    "source_name": "IBM Support",
+    "page_url": "https://www.ibm.com/support/pages/tape-drive-model-characteristics-legacy-tape-devices",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "Marketing Name",
+        "value": "TS3500"
+      },
+      {
+        "section": "产品",
+        "name": "System i Name",
+        "value": "3584"
+      },
+      {
+        "section": "工作方式",
+        "name": "Modes of Operation",
+        "value": "Random Only"
+      },
+      {
+        "section": "驱动器",
+        "name": "Maximum Number of Drives",
+        "value": "192 (12 drives per frame)"
+      },
+      {
+        "section": "结构",
+        "name": "I/O Station",
+        "value": "Yes - 16 or 32"
+      },
+      {
+        "section": "接口",
+        "name": "Fiber/SCSI/SAS",
+        "value": "All (See Note 8)"
+      }
+    ],
+    "summary": "同一张表里机器类型 3584 的营销名是 TS3500，最多 192 个驱动器。",
+    "basis": "Legacy tape devices 表有两行 System i Name 都是 3584。本条用营销名 TS3500 那一行：Random Only，Maximum Number of Drives “192 (12 drives per frame)”，I/O Station Yes - 16 or 32，Fiber/SCSI/SAS “All (See Note 8)”。盒位数单元格写成 “L23 models - 6260 L53 models - 6887”，是两列机框，未抄。另一行营销名 TS4500 的 60 drives、4690 盒也未抄。库内 “LTO” 仍是技术前缀。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.ibm.com/support/pages/tape-drive-model-characteristics-legacy-tape-devices",
+      "https://www.ibm.com/support/pages/ibm-system-storage-ts3500-tape-library-alms-introduction-and-planning-guide"
+    ],
+    "alias": "TS3500",
+    "delete_proof": "",
+    "pdf_url": "",
+    "written": true,
+    "new_model": "LTO 3584",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 6,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 4868,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-01258",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "TotalStorage",
+    "model": "LTO Ultrium 3851",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://public.dhe.ibm.com/as400/web/ecatalog/pdf/cus.pdf",
+    "pdf_url": "https://public.dhe.ibm.com/as400/web/ecatalog/pdf/cus.pdf",
+    "summary": "目录在 3581 Ultrium Tape Autoloader 标题下写过一次 “The 3851”，订货表型号是 3581-H17。",
+    "basis": "2002 年 IBM eCatalog（cus.pdf 与 cca.pdf）标题为 IBM TotalStorage 3581 Ultrium Tape Autoloader，正文接着写 “The 3851 is ideal for small- to medium-sized environments”，下一句又写回 the 3581。同页订货表是 Type 3581 Model H17，没有 3851 这一行。位数不同，不把 3851 改成 3581，也不把 3581 的 7 槽或 8 槽写入。IBM 3851 Mass Storage System 不是 LTO Ultrium。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://public.dhe.ibm.com/as400/web/ecatalog/pdf/cus.pdf",
+      "https://public.dhe.ibm.com/as400/web/ecatalog/pdf/cca.pdf",
+      "https://www.ibm.com/support/pages/tape-drive-model-characteristics-legacy-tape-devices",
+      "https://www.ibm.com/support/pages/node/7094209"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "fields": [],
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-01260",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "TotalStorage",
+    "model": "SAN12M1",
+    "disposition": "写法偏差改名",
+    "official_model": "SAN12M-1",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://www.ibm.com/support/pages/storage-and-fibre-channel-accessories-ibm-bladecenter-hs21",
+    "pdf_url": "https://aix.software.ibm.com/storage/san/dcfm/IBM_DCFM_v10.4.3_ReleaseNotes.pdf",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "Description",
+        "value": "IBM TotalStorage SAN 12M-1 Fabric Switch (12-port)"
+      },
+      {
+        "section": "产品",
+        "name": "Marketing part number",
+        "value": "2026-E12"
+      },
+      {
+        "section": "产品",
+        "name": "DCFM IBM Switch/Director",
+        "value": "SAN12M-1 (2026-E12, -12E)"
+      },
+      {
+        "section": "软件",
+        "name": "M-EOSc firmware block",
+        "value": "M-EOSc 9.6.x, 9.7.x, 9.8.x, and 9.9.x"
+      }
+    ],
+    "summary": "库内 SAN12M1 对到官网写法 SAN12M-1，HS21 配件表把它定为 12 口、机器型号 2026-E12。",
+    "basis": "写法偏差是连字符。BladeCenter HS21 配件表原文 “IBM TotalStorage SAN 12M-1 Fabric Switch (12-port)”，Marketing part number 2026-E12。DCFM 10.4.3 发行说明把 SAN12M-1 (2026-E12, -12E) 放在 M-EOSc 9.6.x 至 9.9.x 一栏，同一栏还有 SAN16M-2、SAN24M-1，端口数没有从那些行抄入。-12E 与 E12 写在同一个单元格里，4 Gb 的 2026-12E 没有单独成行，未把 4 Gb 写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.ibm.com/support/pages/storage-and-fibre-channel-accessories-ibm-bladecenter-hs21",
+      "https://aix.software.ibm.com/storage/san/dcfm/IBM_DCFM_v10.4.3_ReleaseNotes.pdf",
+      "https://aix.software.ibm.com/storage/disk/ess/interop.pdf"
+    ],
+    "alias": "2026-E12",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "SAN12M-1",
+    "alias_written": "2026-E12; SAN12M1",
+    "pdf_filename": "存储-国际商业机器/IBM_DCFM_v10.4.3_ReleaseNotes.pdf",
+    "field_count": 4,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 4871,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-01265",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "TotalStorage",
+    "model": "SVC 6240",
+    "disposition": "删除候选",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://www.ibm.com/support/pages/system/files/inline-files/MR%20Supported%20Product%20List%20for%20Storage.pdf",
+    "pdf_url": "https://www.ibm.com/support/pages/system/files/inline-files/MR%20Supported%20Product%20List%20for%20Storage.pdf",
+    "summary": "IBM 存储介质支持清单里的 2145 节点没有 SVC 6240。",
+    "basis": "Media Support Services 产品清单列出 2145-4F2、8F2、8F4、8G4、8A4、CF8、CG8、DH8、SA2、SV1、SV2、SV3，以及扩展柜 2145-12F、24F、92F。全文没有 6240 或 2145-6240。Storwize 控制柜型号 624 不是这台机器，未改名，也没有抄 SV1 或 8G4 的缓存和端口。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.ibm.com/support/pages/system/files/inline-files/MR%20Supported%20Product%20List%20for%20Storage.pdf",
+      "https://www.ibm.com/support/pages/v78x-supported-hardware-list-device-driver-firmware-and-recommended-software-levels-san-volume-controller"
+    ],
+    "delete_proof": "官方清单无此型号",
+    "alias": "",
+    "fields": [],
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "archived": "是",
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-01266",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "TotalStorage",
+    "model": "SVC 6248",
+    "disposition": "删除候选",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://www.ibm.com/support/pages/system/files/inline-files/MR%20Supported%20Product%20List%20for%20Storage.pdf",
+    "pdf_url": "https://www.ibm.com/support/pages/system/files/inline-files/MR%20Supported%20Product%20List%20for%20Storage.pdf",
+    "summary": "同一份 2145 清单里没有 SVC 6248。",
+    "basis": "清单中的 SVC 节点停在 2145-4F2 至 2145-SV3，没有 6248 或 2145-6248。Cisco UCS 6248 是光纤互联，不是 SVC 节点，未把它的 48 口写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.ibm.com/support/pages/system/files/inline-files/MR%20Supported%20Product%20List%20for%20Storage.pdf",
+      "https://www.ibm.com/docs/en/STPVGU_8.2.1/com.ibm.storage.svc.console.821.doc/svc_bkmap_instguide_sv1.pdf"
+    ],
+    "delete_proof": "官方清单无此型号",
+    "alias": "",
+    "fields": [],
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "archived": "是",
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-01267",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "TotalStorage",
+    "model": "SVC EE",
+    "disposition": "待核",
+    "official_model": "SAN Volume Controller Entry Edition",
+    "source_kind": "官网",
+    "source_name": "IBM Redbooks",
+    "page_url": "https://www.redbooks.ibm.com/redbooks/pdfs/sg247794.pdf",
+    "pdf_url": "https://www.redbooks.ibm.com/redbooks/pdfs/sg247794.pdf",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "Hardware",
+        "value": "The SVC EE hardware consists of two 2145-8A4 type of SVC nodes (one I/O group)"
+      },
+      {
+        "section": "处理器",
+        "name": "Processor",
+        "value": "Single socket Intel Xeon processor"
+      },
+      {
+        "section": "缓存",
+        "name": "Cache memory",
+        "value": "8 GB of cache memory"
+      },
+      {
+        "section": "接口",
+        "name": "Fibre Channel",
+        "value": "Four 4 Gbit Fibre Channel HBA ports"
+      },
+      {
+        "section": "软件",
+        "name": "Software base",
+        "value": "The SVC EE is running the same software base that is provided with the standard SVC nodes"
+      },
+      {
+        "section": "许可",
+        "name": "License metric",
+        "value": "based on the number of physical drives being virtualized, rather than the total capacity"
+      },
+      {
+        "section": "许可",
+        "name": "License scope",
+        "value": "The SVC EE license is per cluster"
+      }
+    ],
+    "summary": "Redbook 把 SVC EE 写成 SAN Volume Controller Entry Edition，硬件是一对 2145-8A4。",
+    "basis": "SG24-7794-01 第 1.2.3 节标题 SAN Volume Controller Entry Edition，正文使用 SVC EE。硬件概述原文两台 2145-8A4、一个 I/O group；每个节点 Single socket Intel Xeon processor、8 GB of cache memory、Four 4 Gbit Fibre Channel HBA ports。许可按虚拟化的物理磁盘数、按集群计算。标准 SVC 的 8F2/8F4/8G4 只出现在可混用的升级说明里，缓存和端口没有从那些型号抄入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.redbooks.ibm.com/redbooks/pdfs/sg247794.pdf",
+      "https://www.ibm.com/support/pages/pink-it-and-shrink-it",
+      "https://www.ibm.com/support/pages/new-ds8700-and-other-disk-announcements"
+    ],
+    "alias": "SVC EE",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 7,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-01288",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "TotalStorage",
+    "model": "TS2290-9",
+    "disposition": "待核",
+    "official_model": "TS2290",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://www.ibm.com/docs/en/t-tt-and-t?topic=ts2290-introduction",
+    "pdf_url": "https://www.ibm.com/downloads/documents/us-en/10c31775c5d40001",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "Available configuration",
+        "value": "Model 3580 H9S—One LTO Ultrium 9 tape drive, 12 Gbps SAS interface"
+      },
+      {
+        "section": "产品",
+        "name": "Tape drive type",
+        "value": "LTO Ultrium 9"
+      },
+      {
+        "section": "容量",
+        "name": "Physical capacity",
+        "value": "18 TB native; 45 TB with 2.5:1 compression"
+      },
+      {
+        "section": "驱动器",
+        "name": "Number of tape drives",
+        "value": "1"
+      },
+      {
+        "section": "容量",
+        "name": "Number of tape cartridges",
+        "value": "1"
+      },
+      {
+        "section": "性能",
+        "name": "Data transfer rate",
+        "value": "Up to 300 Mbps native, up to 1 Gbps with 2.5:1 compression"
+      },
+      {
+        "section": "介质",
+        "name": "LTO Ultrium 9 media",
+        "value": "Read and write: LTO Ultrium 9 – 18 TB data cartridge – 18 TB WORM cartridge"
+      },
+      {
+        "section": "介质",
+        "name": "LTO Ultrium 8 media",
+        "value": "Read and write: LTO Ultrium 8 – 12 TB data cartridge – 12 TB WORM cartridge"
+      },
+      {
+        "section": "结构",
+        "name": "Weight",
+        "value": "4.3 kg (9.4 lb)"
+      },
+      {
+        "section": "电源",
+        "name": "Power requirements",
+        "value": "100 – 240 V ac, 50 – 60 Hz auto-ranging"
+      },
+      {
+        "section": "结构",
+        "name": "Dimensions",
+        "value": "213 mm x 58 mm x 332 mm (8.4 in. x 2.3 in. x 13.1 in.)"
+      },
+      {
+        "section": "产品",
+        "name": "Introduction",
+        "value": "The IBM TS2290 (3580 H9S) Tape Drive ... is the ninth generation in the Ultrium series of products"
+      }
+    ],
+    "summary": "官网产品是 TS2290，订货配置 Model 3580 H9S，磁带机类型写明 LTO Ultrium 9。",
+    "basis": "文档介绍页原文 “The IBM TS2290 (3580 H9S) Tape Drive”，ninth generation，SAS，Ultrium 9 Half Height。产品单 “IBM TS2290 Tape Drive at a glance” 把容量、盘数、速率和尺寸都写在这一台下面。速率单元格原文是 “Up to 300 Mbps native”，按原文保留。LTO 8 两行在同一张 TS2290 介质表里，是这台机器的读写兼容，不是 TS2280 的列。库内后缀 -9 与 Ultrium 9 / ninth generation 的代数一致，没有另一台叫 TS2290-9 的型号。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.ibm.com/docs/en/t-tt-and-t?topic=ts2290-introduction",
+      "https://www.ibm.com/downloads/documents/us-en/10c31775c5d40001",
+      "https://www.ibm.com/docs/en/STZREP/pdf/t-tt-and-t-documentation.pdf"
+    ],
+    "alias": "3580 H9S",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-01300",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "TotalStorage",
+    "model": "TS3590",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "IBM Support",
+    "page_url": "https://www.ibm.com/support/pages/ibm-%C2%AEtotalstorage-enterprise-tape-system-3590-operator-guide",
+    "summary": "查到的产品名是 TotalStorage Enterprise Tape System 3590，没有名为 TS3590 的规格页。",
+    "basis": "操作员指南标题是 IBM TotalStorage Enterprise Tape System 3590，出版号 GA32-0330-15。生命周期检索能打开 “IBM TS3592 Tape Drive (3592-J70)”，没有对应的 TS3590 页面。不把 3590 Model H 的 60 GB 或 14 MB/s 写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.ibm.com/support/pages/ibm-%C2%AEtotalstorage-enterprise-tape-system-3590-operator-guide",
+      "http://ps-2.kev009.com/rs6000/manuals/Tape/3590/3590_Introduction_and_Planning_Guide_GA32-0329-18.pdf",
+      "https://www.ibm.com/support/pages/node/7093931"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "pdf_url": "",
+    "fields": [],
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-01301",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "TotalStorage",
+    "model": "TS3592",
+    "disposition": "待核",
+    "official_model": "3592-J70",
+    "source_kind": "官网",
+    "source_name": "IBM Support",
+    "page_url": "https://www.ibm.com/support/pages/node/7093931",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "Lifecycle name",
+        "value": "IBM TS3592 Tape Drive (3592-J70)"
+      },
+      {
+        "section": "产品",
+        "name": "Machine Type Model",
+        "value": "3592J70"
+      },
+      {
+        "section": "生命周期",
+        "name": "General Availability",
+        "value": "31-Oct-2003"
+      },
+      {
+        "section": "生命周期",
+        "name": "Withdrawn from Market",
+        "value": "09-May-2006"
+      }
+    ],
+    "summary": "IBM 生命周期页的产品名就是 IBM TS3592 Tape Drive，机器型号 3592J70。",
+    "basis": "页面标题 IBM TS3592 Tape Drive (3592-J70)，Machine Type Model 3592J70，General Availability 31-Oct-2003，Withdrawn from Market 09-May-2006。这一页没有端口或容量表。规划指南里的 2 Gb/s FICON 与 3592 驱动器容量分属 J70 与 E05/E08 等不同型号，未写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.ibm.com/support/pages/node/7093931",
+      "https://www.ibm.com/support/pages/system/files/inline-files/$FILE/GA32-0555-10_0.pdf"
+    ],
+    "alias": "IBM TS3592 Tape Drive",
+    "delete_proof": "",
+    "pdf_url": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 4,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-01306",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "TotalStorage",
+    "model": "TS7500",
+    "disposition": "待核",
+    "official_model": "IBM Virtualization Engine TS7500",
+    "source_kind": "官网",
+    "source_name": "IBM Redbooks",
+    "page_url": "https://www.redbooks.ibm.com/redbooks/pdfs/sg247520.pdf",
+    "pdf_url": "https://www.redbooks.ibm.com/redbooks/pdfs/sg247520.pdf",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "Generations",
+        "value": "The TS7530 Virtualization Engine represents the third generation of the TS7500. The predecessors of the TS7530 Virtualization Engine are the TS7520 and the TS7510."
+      },
+      {
+        "section": "产品",
+        "name": "Role",
+        "value": "The TS7500 Virtualization Engine is designed to help the tape processing requirements in Open System environments."
+      },
+      {
+        "section": "产品",
+        "name": "Emulation",
+        "value": "The TS7500 Virtualization Engine uses IBM hardware technology and virtualization software to help emulate IBM tape products."
+      },
+      {
+        "section": "结构",
+        "name": "Tiering",
+        "value": "By using the tiered storage hierarchy of disk and tape the TS7500 delivers enhanced performance"
+      }
+    ],
+    "summary": "TS7500 是虚拟磁带引擎系列名，书中列出的三代是 TS7510、TS7520、TS7530。",
+    "basis": "SG24-7520-01 写明 TS7530 是 TS7500 的第三代，前代是 TS7520 和 TS7510。同节对 TS7500 的描述是开放系统磁带处理、磁盘加磁带分层，以及用虚拟化软件模拟 IBM 磁带。3954-CV7、24 台缓存控制器和 4 Gbps 端口写在第 3 章 TS7530 组件里，没有抄进这一条。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.redbooks.ibm.com/redbooks/pdfs/sg247520.pdf",
+      "https://www.redbooks.ibm.com/abstracts/sg247520.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 4,
+    "batch": "规格补采_存储_20261213",
+    "pdf_error": "Command '['curl', '-fsSL', '-A', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36', '-L', '--retry', '2', '--max-time', '90', '-o', '/Users/yangkun/orca/workspaces/AI报价系统/bowhead/data/device_specs/pdfs/存储-国际商业机器/sg247520.pdf', 'ht",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-01307",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "TotalStorage",
+    "model": "TS7530",
+    "disposition": "待核",
+    "official_model": "TS7530",
+    "source_kind": "官网",
+    "source_name": "IBM Redbooks",
+    "page_url": "https://www.redbooks.ibm.com/redbooks/pdfs/sg247520.pdf",
+    "pdf_url": "https://www.redbooks.ibm.com/redbooks/pdfs/sg247520.pdf",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "Virtualization engines",
+        "value": "One, two, or four TS7530 Virtualization Engine servers (3954-CV7)"
+      },
+      {
+        "section": "缓存",
+        "name": "Cache controllers",
+        "value": "Up to 24 TS7500 Cache Controllers (3955-SV6)"
+      },
+      {
+        "section": "缓存",
+        "name": "Cache modules",
+        "value": "Up to 112 TS7500 Cache Modules (3955-SX6)"
+      },
+      {
+        "section": "结构",
+        "name": "Frames",
+        "value": "One or two Base 3952 Tape Frames and up to 10 Expansion 3952 Tape Frames"
+      },
+      {
+        "section": "接口",
+        "name": "Host attachment",
+        "value": "Open Systems servers connecting over Fibre Channel or Internet SCSI (iSCSI) connections"
+      },
+      {
+        "section": "接口",
+        "name": "Fibre Channel ports",
+        "value": "two quad-ported Fibre Channel adapters in PCI express slots 1 and 2, thus providing eight Fibre Channel ports operating at 4 Gbps each"
+      },
+      {
+        "section": "接口",
+        "name": "Internal ports",
+        "value": "four of these eight ports (upper two ports on each card) are used for internal connections to the cache controllers"
+      },
+      {
+        "section": "接口",
+        "name": "Host ports",
+        "value": "The remaining four ports may be used for host connections or for connections to physical tape libraries or tape drives"
+      },
+      {
+        "section": "结构",
+        "name": "PCI slots",
+        "value": "The TS7530 contains four PCI-E slots and two PCI-X slots"
+      }
+    ],
+    "summary": "Redbook 第 3 章单列 TS7530，服务器机器型号写的是 3954-CV7。",
+    "basis": "SG24-7520-01 组件清单：一至四台 TS7530 Virtualization Engine servers (3954-CV7)，最多 24 台 3955-SV6，最多 112 台 3955-SX6，一或两台基础 3952 F05 加最多 10 台扩展框。预装两块四口光纤卡，八个 4 Gbps 端口，其中四个对内、其余四个可接主机或物理磁带。后文有一处把单节点写成 3954-CV6，小节标题写成 3955-CV7，与组件清单不一致，型号以反复出现的 3954-CV7 为准。TS7520 的 112 台缓存模块句子没有混入。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.redbooks.ibm.com/redbooks/pdfs/sg247520.pdf"
+    ],
+    "alias": "3954-CV7",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 9,
+    "batch": "规格补采_存储_20261213",
+    "pdf_error": "Command '['pdftotext', '-layout', '/Users/yangkun/orca/workspaces/AI报价系统/bowhead/data/device_specs/pdfs/存储-国际商业机器/sg247520.pdf', '-']' returned non-zero exit status 1.",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-01308",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "TotalStorage",
+    "model": "TS7610",
+    "disposition": "完全匹配",
+    "official_model": "TS7610",
+    "source_kind": "官网",
+    "source_name": "IBM Redbooks",
+    "page_url": "https://www.redbooks.ibm.com/redbooks/pdfs/sg247652.pdf",
+    "pdf_url": "https://www.redbooks.ibm.com/redbooks/pdfs/sg247652.pdf",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "Product",
+        "value": "IBM System Storage TS7610 ProtecTIER Deduplication Appliance Express"
+      },
+      {
+        "section": "产品",
+        "name": "Server",
+        "value": "3959-SM1"
+      },
+      {
+        "section": "结构",
+        "name": "Nodes",
+        "value": "The TS7610 Appliance is available in a stand-alone one node configuration only"
+      },
+      {
+        "section": "结构",
+        "name": "Rack space",
+        "value": "The shelf rail kit occupies an additional 1U rack space (3U in total frame space)"
+      },
+      {
+        "section": "容量",
+        "name": "Small repository",
+        "value": "Small TS7610 Appliance repository binary capacity of 4.0 TB"
+      },
+      {
+        "section": "容量",
+        "name": "Medium repository",
+        "value": "Medium TS7610 Appliance repository binary capacity of 5.4 TB"
+      },
+      {
+        "section": "处理器",
+        "name": "Processor",
+        "value": "One quad core 2.33 GHz Intel XEON processor"
+      },
+      {
+        "section": "盘位",
+        "name": "Disk drives",
+        "value": "Twelve 1 TB SATA hard disk drives (HDDs)"
+      },
+      {
+        "section": "电源",
+        "name": "Power supplies",
+        "value": "Two power supplies"
+      },
+      {
+        "section": "缓存",
+        "name": "Memory",
+        "value": "Six 4 GB dual in-line memory modules (DIMMs)"
+      },
+      {
+        "section": "接口",
+        "name": "Fibre Channel",
+        "value": "Dual-port 4 Gb Emulex Fibre Channel host bus adapter (for VTL)"
+      },
+      {
+        "section": "容量",
+        "name": "Virtual library limits",
+        "value": "Up to 4 x TS3500 virtual tape libraries; Up to 64 x LTO 3 virtual tape drives; Up to 8,000 virtual cartridges"
+      }
+    ],
+    "summary": "Redbook 第 2.5 节就是 TS7610，机器是 3959-SM1，仓库容量分成 4.0 TB 和 5.4 TB。",
+    "basis": "SG24-7652 写 TS7610 只有单节点，导轨后共 3U。两种容量都写在 TS7610 Appliance 下面，4.0 TB 可经软件升到 5.4 TB、不增加硬件。服务器组件是一颗四核 2.33 GHz Xeon、十二块 1 TB SATA、两套电源、六条 4 GB 内存、VTL 用双口 4 Gb Emulex。可定义最多 4 个 TS3500 虚拟库、64 个 LTO3 虚拟驱动器、8000 个虚拟带。同书 TS7650G 的 256 驱动器、128000 盒没有写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.redbooks.ibm.com/redbooks/pdfs/sg247652.pdf",
+      "https://www.ibm.com/docs/en/ts7620-protectier/3.3.0?topic=components-hardware"
+    ],
+    "alias": "3959-SM1",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "TS7610",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "pdf_error": "Command '['curl', '-fsSL', '-A', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36', '-L', '--retry', '2', '--max-time', '90', '-o', '/Users/yangkun/orca/workspaces/AI报价系统/bowhead/data/device_specs/pdfs/存储-国际商业机器/sg247652.pdf', 'ht",
+    "spec_product_id": 4907,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-01311",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "TotalStorage",
+    "model": "TS7680",
+    "disposition": "待核",
+    "official_model": "TS7680",
+    "source_kind": "官网",
+    "source_name": "IBM Documentation",
+    "page_url": "https://www.ibm.com/docs/en/zos/3.1.0?topic=management-ts7680-tape-virtualization",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "Library display",
+        "value": "is displayed as a 3958-DE2 by the DISPLAY SMS,LIBRARY command"
+      },
+      {
+        "section": "结构",
+        "name": "Nodes",
+        "value": "the TS7680 supports two nodes, with each node consisting of an enterprise tape control unit and deduplication engine"
+      },
+      {
+        "section": "驱动器",
+        "name": "Devices per node",
+        "value": "Each node supports up to 128 virtual tape devices (8 logical control units with 16 devices per logical control unit)"
+      },
+      {
+        "section": "驱动器",
+        "name": "Maximum devices",
+        "value": "a maximum configuration supporting up to 256 devices"
+      },
+      {
+        "section": "介质",
+        "name": "Emulated drive and media",
+        "value": "emulates the IBM System Storage 3592 Model J1A tape drive and JA (MEDIA5) media"
+      },
+      {
+        "section": "容量",
+        "name": "Logical volume capacity",
+        "value": "The capacity of a TS7680 logical volume is less than a traditional JA (MEDIA5) physical cartridge (100 GB versus 300 GB)"
+      },
+      {
+        "section": "容量",
+        "name": "Logical volumes",
+        "value": "The TS7680 will support up to a million logical volumes"
+      },
+      {
+        "section": "复制",
+        "name": "Replication",
+        "value": "The TS7680 also supports asynchronous replication to another TS7680"
+      }
+    ],
+    "summary": "z/OS 文档把 TS7680 写成双节点去重网关，主机侧显示为 3958-DE2。",
+    "basis": "IBM Documentation “TS7680 tape virtualization”：两节点，每节点最多 128 个虚拟带设备，整机最多 256 个；模拟 3592 Model J1A 和 JA (MEDIA5)；逻辑卷容量原文 “100 GB versus 300 GB”；最多一百万个逻辑卷；支持异步复制到另一台 TS7680。同页对比 TS7720、TS7700 的句子没有把它们的策略管理功能写入。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.ibm.com/docs/en/zos/3.1.0?topic=management-ts7680-tape-virtualization",
+      "https://www.redbooks.ibm.com/redbooks/pdfs/sg247796.pdf",
+      "https://www.ibm.com/support/pages/ts7680-protectier-deduplication-mainframe"
+    ],
+    "alias": "3958-DE2",
+    "delete_proof": "",
+    "pdf_url": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 8,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-01316",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "XIV Storage System",
+    "model": "XIV GEN1",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://aix.software.ibm.com/storage/san/sanvc/V4.3.x/pubs/Japanese/Software_Installation_and_Configuration_Guide_Errata.pdf",
+    "pdf_url": "https://aix.software.ibm.com/storage/san/sanvc/V4.3.x/pubs/Japanese/Software_Installation_and_Configuration_Guide_Errata.pdf",
+    "summary": "IBM 把早期 XIV 分成 XIV Nextra 和 Type 2810，后来又把 Model A14 称作第 2 代；没有一份规格书标题是 Generation 1。",
+    "basis": "SVC 4.3 勘误列出两代：1. XIV Nextra。2. IBM XIV (Type Number 2810)。主机连接 Redbook 把 model A14 写成 2nd Generation，把 model 114 写成 Gen 3。没有见到把某一机器型号称为 Generation 1 并给出该代自己的盘位数。Nextra 与 A14 的模块数、27 TB 都没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://aix.software.ibm.com/storage/san/sanvc/V4.3.x/pubs/Japanese/Software_Installation_and_Configuration_Guide_Errata.pdf",
+      "https://www.redbooks.ibm.com/redbooks/pdfs/sg247904.pdf",
+      "https://www.ibm.com/support/pages/ibm-acquires-xiv"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "fields": [],
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-01317",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "XIV Storage System",
+    "model": "XIV GEN2",
+    "disposition": "待核",
+    "official_model": "Model A14 (2nd Generation)",
+    "source_kind": "官网",
+    "source_name": "IBM Redbooks",
+    "page_url": "https://www.redbooks.ibm.com/redbooks/pdfs/sg247904.pdf",
+    "pdf_url": "https://www.redbooks.ibm.com/redbooks/pdfs/sg247904.pdf",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "Generation",
+        "value": "2nd Generation (model A14)"
+      },
+      {
+        "section": "产品",
+        "name": "Machine Type Model",
+        "value": "2812A14"
+      },
+      {
+        "section": "接口",
+        "name": "iSCSI ports",
+        "value": "For 2nd Generation XIV, up to three Interface Modules (Modules 7-9, if enabled) have two iSCSI ports each, for a maximum of six ports."
+      },
+      {
+        "section": "接口",
+        "name": "Six-module iSCSI",
+        "value": "A six module (27 TB) 2nd Generation XIV (model A14) does not have any iSCSI ports."
+      },
+      {
+        "section": "接口",
+        "name": "Fibre Channel ports",
+        "value": "Regardless of model, each active Interface Module (Modules 4-9, if enabled) has four Fibre Channel ports."
+      },
+      {
+        "section": "生命周期",
+        "name": "General Availability",
+        "value": "13-Aug-2009"
+      },
+      {
+        "section": "生命周期",
+        "name": "Withdrawn from Market",
+        "value": "24-Jul-2012"
+      }
+    ],
+    "summary": "Redbook 把第 2 代写成 model A14；生命周期页的机器型号是 2812-A14。",
+    "basis": "写法是 GEN 与 2nd Generation / Gen 2，代数都是 2。SG24-7904 写 “A 2nd Generation (model A14) XIV”，第 2 代最多六个 iSCSI 口；六模块（27 TB）的 model A14 没有 iSCSI 口。光纤口句子写明 Regardless of model，每个活动接口模块四个口。model 114 那一行的 22 个 iSCSI 口没有写入。2015 年产品指南里的 SAS、Xeon E5645 属于 Gen3，未写入。2812-A14 的上市日 13-Aug-2009、撤市 24-Jul-2012 来自生命周期页。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.redbooks.ibm.com/redbooks/pdfs/sg247904.pdf",
+      "https://www.ibm.com/support/pages/node/7093841",
+      "https://public.dhe.ibm.com/storage/isv/sap_on_xiv_advanced.pdf"
+    ],
+    "alias": "2812-A14",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 7,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-03080",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "壹进制/Unary",
+    "series": "Una",
+    "model": "Una/V6 UnaDPM2008",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "三方",
+    "source_name": "苏州威翰德电子科技",
+    "page_url": "https://www.56js.com/st45530/product_1878696.html",
+    "summary": "型号串把 Una 和 V6 粘在 UnaDPM2008 前面；公开页面只见到同系列 UnaDPM3012，没有 2008 自己的规格。",
+    "basis": "系列名 Una 重复出现在型号前，按规则记待核，不作为删除。经销商页面的产品型号是 UnaDPM2008 的同系列 UnaDPM3012，写的是 2U、64GB、12 盘位。这些数字属于 3012，没有写入。培训题只把 UnaDPM2008 称作渠道机，没有高度或盘位数，未当作规格来源。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.56js.com/st45530/product_1878696.html",
+      "http://www.xz023.com/show.asp?id=153",
+      "https://www.renrendoc.com/paper/240579679.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "pdf_url": "",
+    "fields": [],
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-03159",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "大华/DAHUA",
+    "series": "EVS",
+    "model": "DH-EVS7148D",
+    "disposition": "待核",
+    "official_model": "DH-EVS7148D",
+    "source_kind": "官网",
+    "source_name": "大华",
+    "page_url": "https://www.dahuasecurity.com/asset/upload/uploads/soft/20210728/VDH-915-CE-Doc-File.pdf",
+    "pdf_url": "https://www.dahuasecurity.com/asset/upload/uploads/soft/20210728/VDH-915-CE-Doc-File.pdf",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "Product description",
+        "value": "Embedded Video Storage, Cloud Storage Node Server"
+      },
+      {
+        "section": "产品",
+        "name": "Type designation",
+        "value": "DH-EVS7148*"
+      },
+      {
+        "section": "控制器",
+        "name": "Controller code",
+        "value": "being “D” indicates dual controller models"
+      },
+      {
+        "section": "处理器",
+        "name": "Platform 7",
+        "value": "7: Intel Ivybridge"
+      },
+      {
+        "section": "产品",
+        "name": "Generation 1",
+        "value": "1: 2nd"
+      },
+      {
+        "section": "盘位",
+        "name": "HDD Bay 48",
+        "value": "48: 48HDD"
+      },
+      {
+        "section": "控制器",
+        "name": "Function D",
+        "value": "D: Dual controller"
+      }
+    ],
+    "summary": "符合性声明列出 DH-EVS7148*，D 表示双控；命名页把 48 定义为 48 个硬盘位。",
+    "basis": "dahuasecurity.com 的 EU Declaration of Conformity 产品描述为 Embedded Video Storage, Cloud Storage Node Server，型号样式 DH-EVS7148*，并写 being “D” indicates dual controller models。france.dahuatech.com 的 EVS 命名页把平台 7 定义为 Intel Ivybridge、代次 1 定义为 2nd、盘位 48 定义为 48HDD、功能 D 定义为 Dual controller。按 DH-EVS7148D 逐位对应。DHI-EVS7148D-V2 彩页上的 1024 Mbps、6U、18 TB 以及用户手册里 EVS7148S 的后板端口没有写入。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.dahuasecurity.com/asset/upload/uploads/soft/20210728/VDH-915-CE-Doc-File.pdf",
+      "https://france.dahuatech.com/upload/202202/18/202202181451373531.pdf",
+      "https://material.dahuasecurity.com/uploads/cpq/DOR/PUM0003935/Dahua_Embedded_Video_Storage_User_s_Manual_V5.3.1.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 7,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-00389",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "大华/DAHUA",
+    "series": "NMS",
+    "model": "DH-NMS-B8100S3C-1U/2000",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "大华",
+    "page_url": "https://www.dahuatech.com/product/info/12622.html",
+    "summary": "没有找到订货型号 DH-NMS-B8100S3C-1U/2000 的规格页。",
+    "basis": "大华官网网络管理主机页和检索结果里有 DH-NMS8100 运维平台，以及另一型号 DH-AGS-B8101S3C-B。没有 DH-NMS-B8100S3C-1U/2000 这一整串。B8101 的 E3-1225 v5、1U 和 438.5 mm 机箱没有写入，/2000 也没有对应的授权说明。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.dahuatech.com/product/info/12622.html",
+      "https://product.asmag.com.cn/46083.html",
+      "http://www.tuifa.cn/detail/5315347108.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "pdf_url": "",
+    "fields": [],
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-03130",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "天华星航/Tianhua Xinghang",
+    "series": "/",
+    "model": "THE VTL6300",
+    "disposition": "待核",
+    "official_model": "THE VTL6300",
+    "source_kind": "官网",
+    "source_name": "天华星航",
+    "page_url": "https://thedatasys.com/disclosure/12/9",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "系列划分",
+        "value": "分为THE VTL6300、THE VTL6700、THE VTL8500等多个系列"
+      },
+      {
+        "section": "接口",
+        "name": "接入方式",
+        "value": "以磁带驱动器的形式接入服务器，存储空间以磁带形式使用"
+      },
+      {
+        "section": "安全",
+        "name": "磁带加密",
+        "value": "使用256位AES(Advanced Encryption Standard)加密算法"
+      },
+      {
+        "section": "接口",
+        "name": "通道",
+        "value": "后端采用多个SAS通道，前端支持光纤通道或iSCSI通道"
+      },
+      {
+        "section": "性能",
+        "name": "备份速度",
+        "value": "备份速度高达65TB/小时"
+      },
+      {
+        "section": "介质",
+        "name": "备份介质",
+        "value": "底层采用磁盘备份介质"
+      },
+      {
+        "section": "结构",
+        "name": "部署",
+        "value": "通过分布式多节点部署，支持多副本、纠删码及混合冗余策略技术"
+      },
+      {
+        "section": "处理器",
+        "name": "处理器适配",
+        "value": "支持飞腾、鲲鹏、海光等"
+      },
+      {
+        "section": "软件",
+        "name": "操作系统适配",
+        "value": "支持银河麒麟、中标麒麟、统信、欧拉、凝思磐石、中科方德、龙蜥等"
+      }
+    ],
+    "summary": "官网把 THE VTL6300 列为虚拟磁带库的一个系列，规格段没有单独分列。",
+    "basis": "天华星航产品页把 THE VTL6300、THE VTL6700、THE VTL8500 写在同一句 “多个系列” 里，后面的加密、通道、65TB/小时和处理器适配都主语是 “THE VTL虚拟磁带库”，没有按型号分列。因此记为系列级参数，不把 65TB/小时写成某一型号独有。三个系列的句子没有拆开改写。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "中",
+    "searched_urls": [
+      "https://thedatasys.com/disclosure/12/9",
+      "https://www.thedatasys.com.cn/disclosure/12/9",
+      "https://www.thedatasys.com.cn/business/56/10"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "pdf_url": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 9,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-03131",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "天华星航/Tianhua Xinghang",
+    "series": "/",
+    "model": "THE VTL6700",
+    "disposition": "待核",
+    "official_model": "THE VTL6700",
+    "source_kind": "官网",
+    "source_name": "天华星航",
+    "page_url": "https://thedatasys.com/disclosure/12/9",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "系列划分",
+        "value": "分为THE VTL6300、THE VTL6700、THE VTL8500等多个系列"
+      },
+      {
+        "section": "接口",
+        "name": "接入方式",
+        "value": "以磁带驱动器的形式接入服务器，存储空间以磁带形式使用"
+      },
+      {
+        "section": "安全",
+        "name": "磁带加密",
+        "value": "使用256位AES(Advanced Encryption Standard)加密算法"
+      },
+      {
+        "section": "接口",
+        "name": "通道",
+        "value": "后端采用多个SAS通道，前端支持光纤通道或iSCSI通道"
+      },
+      {
+        "section": "性能",
+        "name": "备份速度",
+        "value": "备份速度高达65TB/小时"
+      },
+      {
+        "section": "介质",
+        "name": "备份介质",
+        "value": "底层采用磁盘备份介质"
+      },
+      {
+        "section": "结构",
+        "name": "部署",
+        "value": "通过分布式多节点部署，支持多副本、纠删码及混合冗余策略技术"
+      },
+      {
+        "section": "处理器",
+        "name": "处理器适配",
+        "value": "支持飞腾、鲲鹏、海光等"
+      },
+      {
+        "section": "软件",
+        "name": "操作系统适配",
+        "value": "支持银河麒麟、中标麒麟、统信、欧拉、凝思磐石、中科方德、龙蜥等"
+      }
+    ],
+    "summary": "官网把 THE VTL6700 与 VTL6300、VTL8500 列在同一产品段，没有单独的槽位或端口表。",
+    "basis": "天华星航产品页把 THE VTL6300、THE VTL6700、THE VTL8500 写在同一句 “多个系列” 里，后面的加密、通道、65TB/小时和处理器适配都主语是 “THE VTL虚拟磁带库”，没有按型号分列。因此记为系列级参数，不把 65TB/小时写成某一型号独有。三个系列的句子没有拆开改写。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "中",
+    "searched_urls": [
+      "https://thedatasys.com/disclosure/12/9",
+      "https://www.thedatasys.com.cn/disclosure/12/9",
+      "https://www.thedatasys.com.cn/business/56/10"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "pdf_url": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 9,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-03228",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "天华星航/Tianhua Xinghang",
+    "series": "THE",
+    "model": "THE SV3200",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "天华星航",
+    "page_url": "https://www.thedatasys.com.cn/business/56/10",
+    "summary": "天华星航手册目录和产品页没有 THE SV3200。",
+    "basis": "用户手册目录列出 THE VTL、THE USS5000、THE USS3000，产品页有 THE VTL 与 THE USS。没有 SV3200。未把 VTL 的 65TB/小时或 USS 系列的接口写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.thedatasys.com.cn/business/56/10",
+      "https://thedatasys.com/disclosure/12/9",
+      "https://thedatasys.com/disclosure/6/9"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "pdf_url": "",
+    "fields": [],
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-03230",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "天华星航/Tianhua Xinghang",
+    "series": "THE",
+    "model": "THE USS5000",
+    "disposition": "待核",
+    "official_model": "THE USS5000",
+    "source_kind": "官网",
+    "source_name": "天华星航",
+    "page_url": "https://www.thedatasys.com.cn/business/56/10",
+    "summary": "官网手册目录有 “THE USS5000系列磁盘阵列用户手册”，页面没有展开该系列的盘位或端口。",
+    "basis": "thedatasys.com.cn 用户手册列表写有 THE USS5000系列磁盘阵列用户手册，同页还有 THE USS3000，没有在列表里给出控制器、盘位或主机口。产品介绍页讲的是 THE USS 磁盘阵列整族，没有点名 5000。天极产品库把 THE USS5000-A16RF、A24RF、A8RF 分成不同端口配置，属于订货子型号，未抄其中一列，也没有写入价格。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.thedatasys.com.cn/business/56/10",
+      "https://www.thedatasys.com/disclosure/6/9",
+      "https://product.yesky.com/product/1128/1128433/",
+      "https://product.yesky.com/product/1128/1128432/param.shtml"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "pdf_url": "",
+    "fields": [],
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-03229",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "天华星航/Tianhua Xinghang",
+    "series": "TUSS",
+    "model": "TUSS12GES",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "天华星航",
+    "page_url": "https://www.thedatasys.com.cn/business/56/10",
+    "summary": "天华星航手册目录和产品页没有 TUSS12GES。",
+    "basis": "手册目录中的存储型号是 THE VTL、THE USS5000、THE USS3000。没有 TUSS 或 TUSS12GES。未把 USS5000 子型号的端口数写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.thedatasys.com.cn/business/56/10",
+      "https://thedatasys.com/disclosure/6/9",
+      "https://product.yesky.com/discarray/thxh/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "pdf_url": "",
+    "fields": [],
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-02905",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "天华星航/Tianhua Xinghang",
+    "series": "USS",
+    "model": "USS4000",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "天华星航",
+    "page_url": "https://www.thedatasys.com.cn/business/56/10",
+    "summary": "手册目录有 USS3000 和 USS5000，没有 USS4000。",
+    "basis": "用户手册列表的磁盘阵列是 THE USS5000系列和 THE USS3000系列。天极产品库能看到 THE USS3000、THE USS5000、THE USS8000A，没有 USS4000。未把这些型号的端口或缓存写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.thedatasys.com.cn/business/56/10",
+      "https://www.thedatasys.com/disclosure/6/9",
+      "https://product.yesky.com/discarray/thxh/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "pdf_url": "",
+    "fields": [],
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  }
+]
