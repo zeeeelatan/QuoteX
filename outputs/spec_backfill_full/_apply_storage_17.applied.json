@@ -1,0 +1,1285 @@
+[
+  {
+    "standard_id": "STO-00962",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "富士通/Fujitsu",
+    "series": "ETERNUS DX",
+    "model": "DX8700 S2",
+    "disposition": "待核",
+    "official_model": "DX8700 S2",
+    "source_kind": "三方",
+    "source_name": "Spectra",
+    "page_url": "https://www.spectra.com/wp-content/uploads/ds-eternus-dx8700s2-ww-en.pdf",
+    "pdf_url": "https://www.spectra.com/wp-content/uploads/ds-eternus-dx8700s2-ww-en.pdf",
+    "fields": [
+      {
+        "section": "Technical details / GENERAL SPECIFICATION",
+        "name": "Supported RAID Levels",
+        "value": "0, 1, 1+0, 5, 5+0, 6"
+      },
+      {
+        "section": "Technical details / GENERAL SPECIFICATION",
+        "name": "Host Interfaces",
+        "value": "Fibre Channel (8/4/2Gbit/s); FCoE (10Gbit/s); iSCSI (10/1Gbit/s)"
+      },
+      {
+        "section": "Technical details / GENERAL SPECIFICATION",
+        "name": "Number of controllers",
+        "value": "2-8"
+      },
+      {
+        "section": "Technical details / GENERAL SPECIFICATION",
+        "name": "Number of host interfaces",
+        "value": "4 – 128 ports"
+      },
+      {
+        "section": "Technical details / GENERAL SPECIFICATION",
+        "name": "Number of hosts",
+        "value": "Max. 8,192"
+      },
+      {
+        "section": "Technical details / GENERAL SPECIFICATION",
+        "name": "Cache memory capacity",
+        "value": "Max. 768 GB"
+      },
+      {
+        "section": "Technical details / GENERAL SPECIFICATION",
+        "name": "Number of drives",
+        "value": "Max. 3,072 (2.5\") / Max. 1,536 (3.5\")"
+      },
+      {
+        "section": "Technical details / GENERAL SPECIFICATION",
+        "name": "Storage capacity / Physical capacity",
+        "value": "Max. 4,608.0 TB"
+      },
+      {
+        "section": "Technical details / GENERAL SPECIFICATION",
+        "name": "Drive interface",
+        "value": "Serial Attached SCSI (6Gbit/s)"
+      },
+      {
+        "section": "Technical details / GENERAL SPECIFICATION",
+        "name": "Number of LUN",
+        "value": "Max. 65,535"
+      },
+      {
+        "section": "Technical details / GENERAL SPECIFICATION",
+        "name": "LUN capacity",
+        "value": "Max. 128TB"
+      },
+      {
+        "section": "Installation Specification",
+        "name": "Dimensions (W x D x H) / Controller enclosure (CE)",
+        "value": "482 × 940 × 840 mm (19 x 37.0x 33.1 inch) (19U)"
+      }
+    ],
+    "summary": "富士通 ETERNUS DX8700 S2 企业级磁盘阵列。规格表列名就是 DX8700 S2：控制器 2–8、主机接口最多 128 口、2.5 英寸盘最多 3072 块、物理容量最大 4608.0 TB。",
+    "basis": "规格表只有 DX8700 S2 一列，与库内型号在忽略大小写后相同。PDF 为富士通 2012 年数据表（页脚 www.fujitsu.com/eternus/，版权 Fujitsu），由 Spectra 站点转载。富士通产品页 https://www.fujitsu.com/global/products/computing/storage/disk/eternus-dx/dx8700/8700-s2.html 返回 429，未能用该页覆盖。官网检索摘要里的容量与 16 Gbit/s FC 与这份 2012 年数据表不一致，字段只抄本 PDF 的 DX8700 S2 列。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.fujitsu.com/global/products/computing/storage/disk/eternus-dx/dx8700/8700-s2.html",
+      "https://sp.ts.fujitsu.com/dmsp/Publications/public/ds-eternus-dx8700-s2-ww-en.pdf",
+      "https://www.spectra.com/wp-content/uploads/ds-eternus-dx8700s2-ww-en.pdf"
+    ],
+    "alias": "ETERNUS DX8700 S2",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "pdf_error": "Command '['curl', '-fsSL', '-A', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36', '-L', '--retry', '2', '--max-time', '90', '-o', '/Users/yangkun/orca/workspaces/AI报价系统/bowhead/data/device_specs/pdfs/存储-富士通/ds-eternus-dx8700s2-w",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-00917",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "德拓/DataTom",
+    "series": "DATRIX",
+    "model": "D1600",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "德拓 DATRIX 公开硬件清单里没有 D1600。",
+    "basis": "德拓官网 DATRIX 一体机列出的是 M1600、M3600、X1600、X3600、X1200 等，没有 D1600。M1600 是另一型号，未抄其规格。未找到授权经销商或产品库上的 D1600 规格表。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.datatom.com/p/datrix/a.html",
+      "http://www.datatom.com/p/datrix/g.html",
+      "https://www.datatom.com/p/d/j/d/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-00918",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "德拓/DataTom",
+    "series": "INFINITY",
+    "model": "I120",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "德拓 INFINITY 产品页没有 I120 这个整机型号。",
+    "basis": "官网 INFINITY 页是分布式存储软件说明，硬件节点清单里没有 I120。相近写法是应用一体机 X1200，型号不同，未抄。未找到能对上 I120 的规格表。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.datatom.com/p/c/c/i/",
+      "https://www.datatom.com/p/datrix/g.html",
+      "https://www.datatom.com/view/pdf/INFINITY%E5%88%86%E5%B8%83%E5%BC%8F%E5%AD%98%E5%82%A8%E4%BA%A7%E5%93%81%E5%BD%A9%E9%A1%B5"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-03221",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "德拓/DataTom",
+    "series": "INFINITY",
+    "model": "INFINITY V3.9",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有找到德拓 INFINITY V3.9 的规格页。",
+    "basis": "官网有 INFINITY 产品页，以及 V3.7 的新闻标题，正文都没有 V3.9 的规格表。当前产品页未按版本分列，不能把现行说明记到 V3.9。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.datatom.com/p/c/c/i/",
+      "https://www.datatom.com/n/2020/07/31-24.html",
+      "https://www.datatom.com/view/pdf/INFINITY%E5%88%86%E5%B8%83%E5%BC%8F%E5%AD%98%E5%82%A8%E4%BA%A7%E5%93%81%E5%BD%A9%E9%A1%B5"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-02870",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "思科/Cisco",
+    "series": "DS",
+    "model": "DS-C9148D-8G16P-K9",
+    "disposition": "待核",
+    "official_model": "DS-C9148D-8G16P-K9",
+    "source_kind": "官网",
+    "source_name": "Cisco",
+    "page_url": "https://www.cisco.com/c/en/us/products/collateral/storage-networking/mds-9100-series-multilayer-fabric-switches/eos-eol-notice-c51-734274.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Table 2. Product Part Numbers Affected by This Announcement",
+        "name": "Product Description",
+        "value": "MDS 9148 with 16p enabled, 16x8GFC SW optics, 2 PS"
+      },
+      {
+        "section": "Table 2. Product Part Numbers Affected by This Announcement",
+        "name": "End-of-Sale Product Part Number",
+        "value": "DS-C9148D-8G16P-K9"
+      },
+      {
+        "section": "Table 2. Product Part Numbers Affected by This Announcement",
+        "name": "Replacement Product Part Number",
+        "value": "DS-C9148S-D12P8K9"
+      },
+      {
+        "section": "Table 2. Product Part Numbers Affected by This Announcement",
+        "name": "Replacement Product Description",
+        "value": "MDS 9148S 16G FC switch, w/ 12 active ports + 8G SW SFPs"
+      },
+      {
+        "section": "Table 1. End-of-Life Milestones and Dates for the Cisco MDS 9148 Multilayer Fabric Switch",
+        "name": "End-of-Sale Date",
+        "value": "October 16, 2015"
+      },
+      {
+        "section": "Table 1. End-of-Life Milestones and Dates for the Cisco MDS 9148 Multilayer Fabric Switch",
+        "name": "Last Date of Support: HW",
+        "value": "October 31, 2020"
+      }
+    ],
+    "summary": "思科订货码 DS-C9148D-8G16P-K9，EOL 公告写明是 MDS 9148，启用 16 口、带 16 个 8G FC 短波光模块和双电源。",
+    "basis": "思科 EOL10276 的 Table 2 有与库内型号完全相同的订货行，描述只属于这一行，未抄同表其他端口配置。MDS 9148 数据表 PDF 在 cisco.com 上 curl 返回 403，未用论坛转载补平台级参数。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.cisco.com/c/en/us/products/collateral/storage-networking/mds-9100-series-multilayer-fabric-switches/eos-eol-notice-c51-734274.html",
+      "https://www.cisco.com/c/en/us/products/collateral/storage-networking/mds-9148-multilayer-fabric-switch/data_sheet_c78-571411.html",
+      "https://www.cisco.com/c/dam/en/us/products/collateral/storage-networking/mds-9148-multilayer-fabric-switch/at_a_glance_c45-577446.pdf"
+    ],
+    "alias": "MDS 9148 with 16p enabled, 16x8GFC SW optics, 2 PS",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 6,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "只有论坛百科或地址不完整"
+  },
+  {
+    "standard_id": "STO-02877",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "思科/Cisco",
+    "series": "MDS 3600",
+    "model": "MDS 3604",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有找到思科存储交换机 MDS 3604。",
+    "basis": "思科存储交换机家族是 MDS 9000。官网交换机指南列出的是 9700、9100、9300 等 9 字头型号，没有 MDS 3600/3604。该指南只覆盖在售型号，不含已停产机型，不能当作完整历史清单来删除。检索到的 MDS3604 是 MOSFET 器件，不是思科存储产品。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.cisco.com/c/en/us/products/collateral/storage-networking/mds-9700-series-multilayer-directors/guide-c07-738795.html",
+      "https://www.cisco.com/c/en/us/products/storage-networking/mds-9000-series-multilayer-switches/datasheet-listing.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-02885",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "思科/Cisco",
+    "series": "MDS 9250",
+    "model": "MDS 9248S",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "思科官网上没有 MDS 9248S 这台交换机。",
+    "basis": "cisco.com 检索不到 MDS 9248S。相近名称是 MDS 9148S 交换机，以及线卡 DS-X9248-96K9 / DS-X9248-48K9。型号数字或产品形态都不同，不改名，也不抄这些页面的规格。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.cisco.com/c/en/us/products/collateral/storage-networking/mds-9148s-16g-multilayer-fabric-switch/datasheet-c78-731523.html",
+      "https://www.cisco.com/c/en/us/products/collateral/storage-networking/mds-9000-series-multilayer-switches/product_data_sheet09186a00801bc698.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-02887",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "思科/Cisco",
+    "series": "MDS 9300",
+    "model": "MDS 9396",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "Cisco",
+    "page_url": "https://www.cisco.com/c/en/us/products/storage-networking/mds-9300-series-multilayer-fabric-switches/datasheet-listing.html",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网没有不带后缀的 MDS 9396，同时存在 9396S、9396T 和 9396V。",
+    "basis": "MDS 9300 数据表目录列出 Cisco MDS 9396S 与 Cisco MDS 9396T；现行指南还有 Cisco MDS 9396V。尾字母区分不同代端口速率，超出大小写、空格和订货码前后缀，不能改成其中一款，也不抄任一款的列。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.cisco.com/c/en/us/products/storage-networking/mds-9300-series-multilayer-fabric-switches/datasheet-listing.html",
+      "https://www.cisco.com/c/en/us/products/collateral/storage-networking/mds-9396s-16g-multilayer-fabric-switch/datasheet-c78-734525.html",
+      "https://www.cisco.com/c/en/us/products/collateral/storage-networking/mds-9700-series-multilayer-directors/guide-c07-738795.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-02890",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "思科/Cisco",
+    "series": "MDS 9500",
+    "model": "MDS 9508",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有找到思科 MDS 9508 导向器。",
+    "basis": "2002 年思科公告写 MDS 9500 系列为 6、9、13 槽的 MDS 9506、9509、9513。现行支持页 Retired Models 只列了 MDS 9506 和 MDS 9513，漏了确有数据表的 MDS 9509，这份清单不完整，不能作为「官方清单无此型号」的删除证明。Nexus 9508 属于另一产品线，未采用。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2002/m08/cisco-announces-the-cisco-mds-9000-family-of-multilayer-intelligent-storage-switches.html",
+      "https://www.cisco.com/c/en/us/support/storage-networking/mds-9500-series-multilayer-directors/series.html",
+      "https://www.cisco.com/c/en/us/products/storage-networking/mds-9500-series-multilayer-directors/datasheet-listing.html",
+      "https://www.cisco.com/c/en/us/products/collateral/storage-networking/mds-9506-multilayer-director/product_data_sheet09186a00801ce948.html",
+      "https://www.cisco.com/c/en/us/products/collateral/storage-networking/mds-9000-series-multilayer-switches/product_data_sheet09186a00801ce945.html",
+      "https://www.cisco.com/c/en/us/products/collateral/storage-networking/mds-9513-multilayer-director/product_data_sheet0900aecd80446023.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-01663",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "3PAR StoreServ",
+    "model": "3PAR-P6000",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "HPE",
+    "page_url": "https://www.hpe.com/psnow/doc/c04111568",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有 3PAR-P6000 这个 3PAR 型号；P6000 是 EVA 产品线。",
+    "basis": "系列名 3PAR 粘在 P6000 前面。惠普文档把 HP EVA P6000 与 HP 3PAR StoreServ 当作两套存储来对照和迁移，没有名为 3PAR-P6000 的整机。按「系列名重复粘在型号前记待核」处理，不删，也不把 EVA P6000 或 3PAR 其他型号的规格写进来。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.hpe.com/psnow/doc/c04111568",
+      "https://www.bitcon.be/wp-content/uploads/2009/03/3PAR-StoreServ-for-the-EVA-Administrator-dec2012.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-01668",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "3PAR StoreServ",
+    "model": "3PAR-S9450",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "HPE",
+    "page_url": "https://support.hpe.com/hpesc/public/docDisplay?docId=a00119073en_us&docLocale=en_US",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网型号是 HPE 3PAR StoreServ 9450，规格表列名是 9450，不是 3PAR-S9450。",
+    "basis": "系列名 3PAR 粘在型号前。QuickSpecs 摘要列标题是 9450，订货描述为 HPE 3PAR 9450 2-node Storage Base。3PAR-S9450 与 9450 多出的 S，以及与 StoreServ 9450 的写法距离，都不在大小写、空格、连字符或订货码前后缀之内，不改名，不抄 9450 列。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://support.hpe.com/hpesc/public/docDisplay?docId=a00119073en_us&docLocale=en_US",
+      "https://cdn.blueally.com/servercomputeworks/datasheets/hpe-3par-storeserv-9000-storage-quickspecs.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-01671",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "3PAR StoreServ",
+    "model": "K2Q36B",
+    "disposition": "待核",
+    "official_model": "K2Q36B",
+    "source_kind": "官网",
+    "source_name": "HPE Support",
+    "page_url": "https://support.hpe.com/hpesc/public/docDisplay?docId=c04821623&docLocale=en_US",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Standard models / Field integrated",
+        "name": "Description",
+        "value": "HPE 3PAR 8200 2-node+software storage field base"
+      },
+      {
+        "section": "Standard models / Field integrated",
+        "name": "Model Number",
+        "value": "K2Q36B"
+      },
+      {
+        "section": "HPE 3PAR StoreServ 8000 base configuration",
+        "name": "Drive bays",
+        "value": "24 Small form factor drive bays per node pair"
+      },
+      {
+        "section": "HPE 3PAR StoreServ 8000 base configuration",
+        "name": "Built-in FC ports",
+        "value": "4 Built-in 16 Gb/s FC ports per node pair"
+      },
+      {
+        "section": "Summary / 8200",
+        "name": "Number of Controller Nodes",
+        "value": "2"
+      },
+      {
+        "section": "Summary / 8200",
+        "name": "HPE 3PAR Gen5 ASICs",
+        "value": "2"
+      },
+      {
+        "section": "Summary / 8200",
+        "name": "Processors",
+        "value": "2 x 6-core 2.2 GHz"
+      },
+      {
+        "section": "Summary / 8200",
+        "name": "On-Node Cache",
+        "value": "64 GiB"
+      },
+      {
+        "section": "Summary / 8200",
+        "name": "Maximum Host Ports",
+        "value": "12 ports"
+      },
+      {
+        "section": "Summary / 8200",
+        "name": "16Gb/s Fibre Channel Host Ports",
+        "value": "4 - 12 ports"
+      },
+      {
+        "section": "Summary / 8200",
+        "name": "Number of Hard Disk Drives",
+        "value": "6 – 240"
+      },
+      {
+        "section": "Summary / 8200",
+        "name": "Number of Solid State Drives",
+        "value": "6 – 120"
+      }
+    ],
+    "summary": "K2Q36B 是 HPE 3PAR 8200 双控现场集成基础柜，订货页与库内订货码一致。8200 列写明 2 个控制器、板载缓存 64 GiB、主机端口最多 12 个。",
+    "basis": "订货页 Field integrated 行的型号就是 K2Q36B，描述为 HPE 3PAR 8200 2-node+software storage field base。数量上限只取 QuickSpecs c04607918 的 8200 列，未抄 8400、8440、8450。底座段落写的是全部 8000 底座的共同配置，与 8200 列的 24 盘位、4 个 16Gb FC 口一致。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "高",
+    "searched_urls": [
+      "https://support.hpe.com/hpesc/public/docDisplay?docId=c04821623&docLocale=en_US",
+      "https://support.hpe.com/hpesc/public/api/document/c04607918"
+    ],
+    "alias": "HPE 3PAR 8200 2-node+software storage field base",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-01687",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "AK",
+    "model": "AK381A",
+    "disposition": "待核",
+    "official_model": "AK381A",
+    "source_kind": "三方",
+    "source_name": "hp-pro.net",
+    "page_url": "https://www.hp-pro.net/netcat_files/311/1077/Product_Highlights_HPE_StoreEver_MSL2024_and_MSL4048_Tape_Libraries.PDF",
+    "pdf_url": "https://www.hp-pro.net/netcat_files/311/1077/Product_Highlights_HPE_StoreEver_MSL2024_and_MSL4048_Tape_Libraries.PDF",
+    "fields": [
+      {
+        "section": "Step 1 - Select Base Library",
+        "name": "Description",
+        "value": "HPE StoreEver MSL4048 0-drive Tape Library"
+      },
+      {
+        "section": "Step 1 - Select Base Library",
+        "name": "Part Number",
+        "value": "AK381A"
+      },
+      {
+        "section": "Step 1 - Select Base Library",
+        "name": "NOTE",
+        "value": "Includes 48 slots, zero drives."
+      },
+      {
+        "section": "Step 1 - Select Base Library",
+        "name": "Kit Contents (for each library)",
+        "value": "One 2.5M PDU Power Cord, C13/C14, 10A (part number 142257-002); One RJ-45 Ethernet cable; Rack-mount hardware"
+      },
+      {
+        "section": "Technical Specifications / MSL4048",
+        "name": "Number of Slots",
+        "value": "48"
+      },
+      {
+        "section": "Technical Specifications / MSL4048",
+        "name": "Maximum Number of Drives",
+        "value": "2 (Ultrium 3280, 1840) or up to 4 (Ultrium 15000, 6250, 3000, 1760)"
+      },
+      {
+        "section": "Technical Specifications / MSL4048",
+        "name": "Drive Interface",
+        "value": "8 Gb Native Fibre Channel; 4 Gb Native Fibre Channel; 6 Gb/sec SAS; 3 Gb/sec SAS"
+      },
+      {
+        "section": "Technical Specifications / MSL4048",
+        "name": "Drive Technology",
+        "value": "LTO-7 Ultrium 15000; LTO-6 Ultrium 6250; LTO-5 Ultrium 3280; LTO-5 Ultrium 3000; LTO-4 Ultrium 1840; LTO-4 Ultrium 1760"
+      },
+      {
+        "section": "Technical Specifications",
+        "name": "Power",
+        "value": "MSL4048: 312 Watts (max)"
+      },
+      {
+        "section": "Technical Specifications",
+        "name": "Inventory Time",
+        "value": "2:15 minutes (using bar code labeled cartridges)"
+      }
+    ],
+    "summary": "AK381A 是 HPE StoreEver MSL4048 零驱动器磁带库，订货说明为 48 个槽位、不含驱动器。",
+    "basis": "转载的 HPE QuickSpecs DA-13258 在 Step 1 把 AK381A 单列，备注 Includes 48 slots, zero drives。Technical Specifications 只取 MSL4048 列，未抄 MSL2024 列。尺寸行在 pdftotext 里两列粘在一起，未收录。慧与客户通知 c01808952 也写 AK381A–HP StorageWorks MSL4048 0-Drive Tape Library，但没有槽位表，规格改用这份能对上订货码的 QuickSpecs 转载。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "低",
+    "searched_urls": [
+      "https://support.hpe.com/hpesc/public/docDisplay?docId=c01808952&docLocale=en_US",
+      "https://support.hpe.com/hpesc/public/docDisplay?docId=c00667627&docLocale=en_US",
+      "https://www.hp-pro.net/netcat_files/311/1077/Product_Highlights_HPE_StoreEver_MSL2024_and_MSL4048_Tape_Libraries.PDF"
+    ],
+    "alias": "HPE StoreEver MSL4048 0-drive Tape Library; HP StorageWorks MSL4048 0-Drive Tape Library",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 10,
+    "batch": "规格补采_存储_20261213",
+    "pdf_error": "Command '['curl', '-fsSL', '-A', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36', '-L', '--retry', '2', '--max-time', '90', '-o', '/Users/yangkun/orca/workspaces/AI报价系统/bowhead/data/device_specs/pdfs/存储-惠普_慧与/Product_Highlights_",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-01682",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "AiO",
+    "model": "AiO1200",
+    "disposition": "完全匹配",
+    "official_model": "AiO1200",
+    "source_kind": "三方",
+    "source_name": "zx.net.nz",
+    "page_url": "https://ftp.zx.net.nz/pub/archive/ftp.compaq.com/pub/la/doc/pdf/4AA0-6894ENW%20-%20AiO%20Family.pdf",
+    "pdf_url": "https://ftp.zx.net.nz/pub/archive/ftp.compaq.com/pub/la/doc/pdf/4AA0-6894ENW%20-%20AiO%20Family.pdf",
+    "fields": [
+      {
+        "section": "Technical specifications / HP StorageWorks 1200 All-in-One Storage System",
+        "name": "Processor",
+        "value": "Dual-core Intel Xeon 2.67 GHz/1066 MHz FSB"
+      },
+      {
+        "section": "Technical specifications / HP StorageWorks 1200 All-in-One Storage System",
+        "name": "Cache",
+        "value": "2 x 2 MB L2"
+      },
+      {
+        "section": "Technical specifications / HP StorageWorks 1200 All-in-One Storage System",
+        "name": "RAM standard/maximum",
+        "value": "2 GB/4 GB"
+      },
+      {
+        "section": "Technical specifications / HP StorageWorks 1200 All-in-One Storage System",
+        "name": "Hard drives",
+        "value": "12 hot plug SATA or SAS HDDs"
+      },
+      {
+        "section": "Technical specifications / HP StorageWorks 1200 All-in-One Storage System",
+        "name": "Storage included",
+        "value": "3.0 TB SATA (250 GB); 6.0 TB SATA (500 GB); 9.0 TB SATA (750 GB); 1.7 TB SAS (146 GB); 3.6 TB SAS (300 GB)"
+      },
+      {
+        "section": "Technical specifications / HP StorageWorks 1200 All-in-One Storage System",
+        "name": "Storage expansion",
+        "value": "MSA50/60/70"
+      },
+      {
+        "section": "Technical specifications / HP StorageWorks 1200 All-in-One Storage System",
+        "name": "Form factor",
+        "value": "2U (rack)"
+      },
+      {
+        "section": "Technical specifications / HP StorageWorks 1200 All-in-One Storage System",
+        "name": "Storage controller",
+        "value": "Smart Array P400/512 MB Controller with BBWC (with ADG; x1 through x8, RAID 0/1/5/6/10)"
+      },
+      {
+        "section": "Technical specifications / HP StorageWorks 1200 All-in-One Storage System",
+        "name": "Network controller",
+        "value": "Embedded NC324i PCIe dual-port gigabit server adapter"
+      },
+      {
+        "section": "Technical specifications / HP StorageWorks 1200 All-in-One Storage System",
+        "name": "Remote management",
+        "value": "iLO"
+      },
+      {
+        "section": "Technical specifications / HP StorageWorks 1200 All-in-One Storage System",
+        "name": "Operating system",
+        "value": "Microsoft Windows Storage Server 2003 R2 (Standard Edition)"
+      },
+      {
+        "section": "Technical specifications / HP StorageWorks 1200 All-in-One Storage System",
+        "name": "File serving support",
+        "value": "CIFS and NFS"
+      }
+    ],
+    "summary": "AiO1200 是 HP StorageWorks 1200 All-in-One，2U 机架，最多 12 块热插拔 SATA 或 SAS 盘，控制器为 Smart Array P400。",
+    "basis": "惠普彩页 4AA0-6894ENW（2007）正文写 The HP AiO1200，技术表有独立的 1200 列。只抄该列，未抄 400、600 和 SB600c。文件来自 ftp.compaq.com 的第三方存档，不是现行 hpe.com 页面。这是早期 AiO1200，与后文 AiO1200r 不是同一张表。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://ftp.zx.net.nz/pub/archive/ftp.compaq.com/pub/la/doc/pdf/4AA0-6894ENW%20-%20AiO%20Family.pdf",
+      "https://www.hpe.com/psnow/doc/c04282570"
+    ],
+    "alias": "HP StorageWorks 1200 All-in-One Storage System",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "AiO1200",
+    "alias_written": "",
+    "pdf_filename": "存储-惠普_慧与/4AA0-6894ENW_-_AiO_Family.pdf",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 4197,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-01683",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "AiO",
+    "model": "AiO1200r",
+    "disposition": "完全匹配",
+    "official_model": "AiO1200r",
+    "source_kind": "三方",
+    "source_name": "ManualsDir",
+    "page_url": "https://www.manualsdir.com/manuals/100502/hp-2354.html?page=5",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "HP StorageWorks All-in-One Storage Systems",
+        "name": "Product",
+        "value": "HP StorageWorks 1200r All-in-One Storage System (AiO1200r)"
+      },
+      {
+        "section": "HP StorageWorks All-in-One Storage Systems",
+        "name": "Processor type and description",
+        "value": "Quad-Core AMD Opteron Model 2354 2.2 GHz"
+      },
+      {
+        "section": "HP StorageWorks All-in-One Storage Systems",
+        "name": "Memory standard/max",
+        "value": "2 GB or 4 GB/4 GB"
+      },
+      {
+        "section": "HP StorageWorks All-in-One Storage Systems",
+        "name": "Storage included",
+        "value": "Up to 12 Hot Plug drives: 3 TB SATA (12 X 250 GB); 6 TB SATA (8 X 750 GB); 9 TB SATA (12 X 750 GB); 12 TB SATA (12 X 1 TB); 2.4 TB SAS (8 X 300 GB); 3.6 TB SAS (12 X 300 GB); 5.4 TB SAS (12 X 450 GB)"
+      },
+      {
+        "section": "HP StorageWorks All-in-One Storage Systems",
+        "name": "Storage controller",
+        "value": "Smart Array P800/512 MB Controller (RAID 0/1/5/6) with BBWC and 2 external SAS expansion ports"
+      },
+      {
+        "section": "HP StorageWorks All-in-One Storage Systems",
+        "name": "Network controller",
+        "value": "Embedded NC326i PCIe Dual Port Gigabit Server Adapter"
+      },
+      {
+        "section": "HP StorageWorks All-in-One Storage Systems",
+        "name": "Operating system",
+        "value": "Microsoft Windows Storage Server 2003 R2 (Standard Edition)"
+      },
+      {
+        "section": "HP StorageWorks All-in-One Storage Systems",
+        "name": "QuickSpec URL",
+        "value": "http://h18000.www1.hp.com/products/quickspecs/12866_div/12866_div.pdf"
+      }
+    ],
+    "summary": "AiO1200r 是 HP StorageWorks 1200r All-in-One，最多 12 块热插拔盘，处理器为 Opteron 2354，存储控制器为 Smart Array P800。",
+    "basis": "ManualsDir 转载的惠普家族页第三列标题就是 (AiO1200r)。慧与规格页 c01527899 标题为 HP StorageWorks 1200r All-in-One Storage System，处理器同为 Opteron 2354、网卡同为 NC326i、控制器同为 P800，但该页正文没有 AiO1200r 这串，字段只抄含有该型号的转载列。未抄早期彩页的 AiO1200（P400、NC324i）。旧 QuickSpec 12866 地址空响应。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.manualsdir.com/manuals/100502/hp-2354.html?page=5",
+      "https://support.hpe.com/hpesc/public/docDisplay?docId=c01527899&docLocale=en_US",
+      "http://h18000.www1.hp.com/products/quickspecs/12866_div/12866_div.pdf"
+    ],
+    "alias": "HP StorageWorks 1200r All-in-One Storage System",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "AiO1200r",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 8,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 4198,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-01684",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "AiO",
+    "model": "AiO400r",
+    "disposition": "完全匹配",
+    "official_model": "AiO400r",
+    "source_kind": "三方",
+    "source_name": "ManualsDir",
+    "page_url": "https://www.manualsdir.com/manuals/100502/hp-2354.html?page=5",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "HP StorageWorks All-in-One Storage Systems",
+        "name": "Product",
+        "value": "HP StorageWorks 400r All-in-One Storage System (AiO400r)"
+      },
+      {
+        "section": "HP StorageWorks All-in-One Storage Systems",
+        "name": "Processor type and description",
+        "value": "Quad-Core Intel Xeon processor E5405 (2.00 GHz, 80W, 1333 MHz FSB) (One processor standard; up to 2 supported)"
+      },
+      {
+        "section": "HP StorageWorks All-in-One Storage Systems",
+        "name": "Memory standard/max",
+        "value": "2 GB/4 GB"
+      },
+      {
+        "section": "HP StorageWorks All-in-One Storage Systems",
+        "name": "Storage included",
+        "value": "4 Hot-Plug drives: 1 TB SATA (250 GB); 2 TB SATA (500 GB); 1.2 TB SAS (300 GB)"
+      },
+      {
+        "section": "HP StorageWorks All-in-One Storage Systems",
+        "name": "Network controller",
+        "value": "Embedded NC320i PCIe Dual Port Gigabit Server Adapter"
+      },
+      {
+        "section": "HP StorageWorks All-in-One Storage Systems",
+        "name": "Storage controller",
+        "value": "Smart Array E200/128 MB Controller with BBWC"
+      },
+      {
+        "section": "HP StorageWorks All-in-One Storage Systems",
+        "name": "Operating system",
+        "value": "Microsoft Windows Storage Server 2003 R2 (Standard Edition)"
+      },
+      {
+        "section": "HP StorageWorks All-in-One Storage Systems",
+        "name": "QuickSpec URL",
+        "value": "http://h18000.www1.hp.com/products/quickspecs/12913_div/12913_div.html"
+      }
+    ],
+    "summary": "AiO400r 是 HP StorageWorks 400r All-in-One，四盘位热插拔机架机，标配一颗 Xeon E5405，可装到两颗。",
+    "basis": "ManualsDir 转载的惠普家族页把第二列标成 (AiO400r)。列顺序用官网 AiO1200r 页上的 Opteron 2354 与 NC326i 对过第三列，因此第二列归 AiO400r。QuickSpec 12913 的旧地址已空响应。存储控制器一行对应 400t/400r 共用的 12913，未把 P800 记到本型号。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.manualsdir.com/manuals/100502/hp-2354.html?page=5",
+      "http://h18000.www1.hp.com/products/quickspecs/12913_div/12913_div.pdf",
+      "https://www.manualslib.com/manual/72286/Hp-Storageworks-400r.html"
+    ],
+    "alias": "HP StorageWorks 400r All-in-One Storage System",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "AiO400r",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 8,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 4199,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-01685",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "AiO",
+    "model": "AiO400t",
+    "disposition": "完全匹配",
+    "official_model": "AiO400t",
+    "source_kind": "三方",
+    "source_name": "ManualsDir",
+    "page_url": "https://www.manualsdir.com/manuals/100502/hp-2354.html?page=5",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "HP StorageWorks All-in-One Storage Systems",
+        "name": "Product",
+        "value": "HP StorageWorks 400t All-in-One Storage System (AiO400t)"
+      },
+      {
+        "section": "HP StorageWorks All-in-One Storage Systems",
+        "name": "Processor type and description",
+        "value": "Dual-Core Intel Pentium E2160 1.8 GHz with 1x1 MB L2 cache"
+      },
+      {
+        "section": "HP StorageWorks All-in-One Storage Systems",
+        "name": "Memory standard/max",
+        "value": "2 GB/4 GB"
+      },
+      {
+        "section": "HP StorageWorks All-in-One Storage Systems",
+        "name": "Storage included",
+        "value": "4 non-Hot-Plug drives: 1 TB SATA (250 GB); 584 GB SAS (146 GB)"
+      },
+      {
+        "section": "HP StorageWorks All-in-One Storage Systems",
+        "name": "Network controller",
+        "value": "Embedded NC105i PCIe Gigabit Ethernet Server Adapter plus additional NC360T dual-port Gigabit Ethernet Server Adapter"
+      },
+      {
+        "section": "HP StorageWorks All-in-One Storage Systems",
+        "name": "Storage controller",
+        "value": "Smart Array E200/128 MB Controller with BBWC"
+      },
+      {
+        "section": "HP StorageWorks All-in-One Storage Systems",
+        "name": "Operating system",
+        "value": "Microsoft Windows Storage Server 2003 R2 (Standard Edition)"
+      },
+      {
+        "section": "HP StorageWorks All-in-One Storage Systems",
+        "name": "QuickSpec URL",
+        "value": "http://h18000.www1.hp.com/products/quickspecs/12913_div/12913_div.html"
+      }
+    ],
+    "summary": "AiO400t 是 HP StorageWorks 400t All-in-One 塔式机，四个非热插拔盘位，处理器为 Pentium E2160。",
+    "basis": "同一份惠普家族页转载的第一列标题是 (AiO400t)。处理器、内存、内置磁盘和网卡按四列从左到右对应。未使用 2007 年彩页里 Pentium D 的 1U「400」，那是更早的机架型号。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.manualsdir.com/manuals/100502/hp-2354.html?page=5",
+      "http://h18000.www1.hp.com/products/quickspecs/12913_div/12913_div.pdf",
+      "https://ftp.zx.net.nz/pub/archive/ftp.compaq.com/pub/la/doc/pdf/4AA0-6894ENW%20-%20AiO%20Family.pdf"
+    ],
+    "alias": "HP StorageWorks 400t All-in-One Storage System",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "AiO400t",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 8,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 4200,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-01686",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "AiO",
+    "model": "AiOSB600c",
+    "disposition": "写法偏差改名",
+    "official_model": "AiO SB600c",
+    "source_kind": "三方",
+    "source_name": "ManualsDir",
+    "page_url": "https://www.manualsdir.com/manuals/100502/hp-2354.html?page=5",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "HP StorageWorks All-in-One Storage Systems",
+        "name": "Product",
+        "value": "HP StorageWorks All-in-One SB600c Storage Blade (AiO SB600c)"
+      },
+      {
+        "section": "HP StorageWorks All-in-One Storage Systems",
+        "name": "Processor type and description",
+        "value": "One Quad-Core Intel Xeon E5410 (2.33 GHz, 1333 FSB, 80w)"
+      },
+      {
+        "section": "HP StorageWorks All-in-One Storage Systems",
+        "name": "Memory standard/max",
+        "value": "2 GB/4 GB"
+      },
+      {
+        "section": "HP StorageWorks All-in-One Storage Systems",
+        "name": "Storage included",
+        "value": "292 GB 2x146 GB 10K SFF SAS have the OS pre-installed on the server. Choose up to 6 SFF drives: 146 GB 10K SAS SFF; 250 GB 5.4K SATA SFF"
+      },
+      {
+        "section": "HP StorageWorks All-in-One Storage Systems",
+        "name": "Storage controller",
+        "value": "Smart Array E200i"
+      },
+      {
+        "section": "HP StorageWorks All-in-One Storage Systems",
+        "name": "Network controller",
+        "value": "Integrated single port NC373i Multifunction Gigabit Server Adapter"
+      },
+      {
+        "section": "HP StorageWorks All-in-One Storage Systems",
+        "name": "Operating system",
+        "value": "Microsoft Windows Storage Server 2003 R2 (Standard Edition)"
+      },
+      {
+        "section": "HP StorageWorks All-in-One Storage Systems",
+        "name": "QuickSpec URL",
+        "value": "http://h18000.www1.hp.com/products/quickspecs/12789_div/12789_div.pdf"
+      }
+    ],
+    "summary": "库内 AiOSB600c 与彩页上的 AiO SB600c 是同一刀片，差别只是空格。配置为一颗 Xeon E5410，存储控制器 Smart Array E200i。",
+    "basis": "转载页第四列标题为 (AiO SB600c)。去掉空格后与 AiOSB600c 相同，按写法偏差改名。处理器、网卡和 E200i 对应该列，未抄 400t、400r、1200r。旧 QuickSpec 12789 地址已空响应。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.manualsdir.com/manuals/100502/hp-2354.html?page=5",
+      "http://h18000.www1.hp.com/products/quickspecs/12789_div/12789_div.pdf",
+      "https://ftp.zx.net.nz/pub/archive/ftp.compaq.com/pub/la/doc/pdf/4AA0-6894ENW%20-%20AiO%20Family.pdf"
+    ],
+    "alias": "AiOSB600c; HP StorageWorks All-in-One SB600c Storage Blade",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "AiO SB600c",
+    "alias_written": "AiOSB600c; HP StorageWorks All-in-One SB600c Storage Blade",
+    "pdf_filename": "",
+    "field_count": 8,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 4201,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-01699",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "DC",
+    "model": "DC",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "型号只有 DC，对不上惠普或慧与的某一台存储。",
+    "basis": "用 DC 加 HP/HPE 存储检索，只能落到电源、机房或别的产品线上的 DC 字样，没有型号为 DC 的存储规格表。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.hpe.com/psnow/doc/c04111568",
+      "https://www.hpe.com/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-01701",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "DSA",
+    "model": "DSAXP10000",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "系列名 DSA 粘在型号前，没有查到字面型号 DSAXP10000。",
+    "basis": "未检索到订货字符串 DSAXP10000 的规格表。库内系列是 DSA，型号以 DSA 开头，属于系列名重复粘在型号前，记待核，不删除，也不写入名称相近的 XP 阵列规格。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.hpe.com/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-01702",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "DSA",
+    "model": "DSAXP1024",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "系列名 DSA 粘在型号前，没有查到字面型号 DSAXP1024。",
+    "basis": "未检索到订货字符串 DSAXP1024 的规格表。库内系列是 DSA，型号以 DSA 开头，属于系列名重复粘在型号前，记待核，不删除，也不写入名称相近的 XP 阵列规格。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.hpe.com/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-01703",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "DSA",
+    "model": "DSAXP12000",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "系列名 DSA 粘在型号前，没有查到字面型号 DSAXP12000。",
+    "basis": "未检索到订货字符串 DSAXP12000 的规格表。库内系列是 DSA，型号以 DSA 开头，属于系列名重复粘在型号前，记待核，不删除，也不写入名称相近的 XP 阵列规格。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.hpe.com/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-01704",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "DSA",
+    "model": "DSAXP128",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "系列名 DSA 粘在型号前，没有查到字面型号 DSAXP128。",
+    "basis": "未检索到订货字符串 DSAXP128 的规格表。库内系列是 DSA，型号以 DSA 开头，属于系列名重复粘在型号前，记待核，不删除，也不写入名称相近的 XP 阵列规格。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.hpe.com/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-01705",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "DSA",
+    "model": "DSAXP512",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "系列名 DSA 粘在型号前，没有查到字面型号 DSAXP512。",
+    "basis": "未检索到订货字符串 DSAXP512 的规格表。库内系列是 DSA，型号以 DSA 开头，属于系列名重复粘在型号前，记待核，不删除，也不写入名称相近的 XP 阵列规格。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.hpe.com/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-01700",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "Disk System",
+    "model": "Disk System 2405",
+    "disposition": "完全匹配",
+    "official_model": "Disk System 2405",
+    "source_kind": "三方",
+    "source_name": "iStorage Networks",
+    "page_url": "https://www.istoragenetworks.com/servermanuals/ds2405_manual.pdf",
+    "pdf_url": "https://www.istoragenetworks.com/servermanuals/ds2405_manual.pdf",
+    "fields": [
+      {
+        "section": "Product Description / General Description",
+        "name": "Product",
+        "value": "Hewlett-Packard’s StorageWorks Disk System 2405"
+      },
+      {
+        "section": "Product Description / General Description",
+        "name": "Host connection",
+        "value": "Dual optical fiber ports on dual link controllers provide Fibre Channel connections to the host."
+      },
+      {
+        "section": "Product Description / General Description",
+        "name": "Disk slots",
+        "value": "Fifteen slots accept high-speed, high-capacity FC disks connected to a FC midplane."
+      },
+      {
+        "section": "Product Description / General Description",
+        "name": "Data throughput",
+        "value": "200 Mbytes/sec"
+      },
+      {
+        "section": "Components / Disks and Disk Fillers",
+        "name": "Disks",
+        "value": "Disks are 3.5-inch Low Profile disks in open metal carriers. Disks are Fibre Channel."
+      },
+      {
+        "section": "Components / Disks and Disk Fillers",
+        "name": "Initial disk options",
+        "value": "The initial disk options for this product are 73-Gbyte, 36-GByte and 18-GByte drives."
+      },
+      {
+        "section": "Reference",
+        "name": "Product ID",
+        "value": "A6250A, the HP product number of the disk system"
+      },
+      {
+        "section": "Specifications / Dimensions",
+        "name": "Height",
+        "value": "12.9 cm (5.10 in.)"
+      },
+      {
+        "section": "Specifications / Dimensions",
+        "name": "Width",
+        "value": "44.7 cm (17.60 in.)"
+      },
+      {
+        "section": "Specifications / Dimensions",
+        "name": "Depth",
+        "value": "50.5 cm (19.90 in.)"
+      },
+      {
+        "section": "Specifications / Weight",
+        "name": "Fully loaded weight",
+        "value": "A fully loaded disk system weighs approximately 78 pounds."
+      },
+      {
+        "section": "Product Description / High Availability",
+        "name": "Replaceable parts",
+        "value": "Disks, power supplies, and link control cards (LCCs) are replaceable parts that plug into individual slots in the front and back of the disk system."
+      }
+    ],
+    "summary": "HP StorageWorks Disk System 2405 是 15 槽光纤通道磁盘柜，产品号 A6250A，数据吞吐 200 MB/s。",
+    "basis": "用户指南标题和正文都是 StorageWorks Disk System 2405，与库内 Disk System 2405 在忽略大小写后一致。PDF 用 curl 下载并用 pdftotext 读取，文档号 A6250-96020，版权 Hewlett-Packard 2002。现行 hpe.com 未打开到这份指南，来源记为转载站。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.istoragenetworks.com/servermanuals/ds2405_manual.pdf",
+      "https://h20195.www2.hp.com/v2/Library.aspx?doctype=41"
+    ],
+    "alias": "HP StorageWorks Disk System 2405; A6250A",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "Disk System 2405",
+    "alias_written": "",
+    "pdf_filename": "存储-惠普_慧与/ds2405_manual.pdf",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 4219,
+    "miss_reason": ""
+  }
+]
