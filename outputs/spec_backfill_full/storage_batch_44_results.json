@@ -1,0 +1,918 @@
+[
+  {
+    "standard_id": "STO-02512",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "迈络思/Mellanox",
+    "series": "InfiniBand",
+    "model": "IS5023",
+    "disposition": "完全匹配",
+    "official_model": "IS5023",
+    "source_kind": "三方",
+    "source_name": "InfiniBand Trade Association",
+    "page_url": "https://cw.infinibandta.org/files/showcase_product/120329.130345.395.PB_IS5023.pdf",
+    "pdf_url": "https://cw.infinibandta.org/files/showcase_product/120329.130345.395.PB_IS5023.pdf",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "名称",
+        "value": "18-port Non-blocking Unmanaged 40Gb/s InfiniBand Switch System"
+      },
+      {
+        "section": "端口",
+        "name": "QSFP",
+        "value": "18 QSFP non-blocking ports"
+      },
+      {
+        "section": "交换",
+        "name": "聚合吞吐",
+        "value": "Aggregate data throughput up to 1.44 Tb/s"
+      },
+      {
+        "section": "时延",
+        "name": "端口到端口",
+        "value": "Port-to-port latency < 100ns"
+      },
+      {
+        "section": "协议",
+        "name": "IBTA",
+        "value": "IBTA 1.21 compliant"
+      },
+      {
+        "section": "交换",
+        "name": "虚拟通道",
+        "value": "9 virtual lanes: 8 data + 1 management"
+      },
+      {
+        "section": "交换",
+        "name": "转发表",
+        "value": "48K entry linear forwarding data base"
+      },
+      {
+        "section": "管理",
+        "name": "管理口",
+        "value": "I2C (RJ45)"
+      },
+      {
+        "section": "接口",
+        "name": "连接器",
+        "value": "QSFP connectors"
+      },
+      {
+        "section": "电源",
+        "name": "输入",
+        "value": "Input range: 100 - 240VAC"
+      },
+      {
+        "section": "电源",
+        "name": "频率",
+        "value": "Frequency: 50-60Hz, single phase AC"
+      },
+      {
+        "section": "外形",
+        "name": "机架",
+        "value": "Rack-mountable, 1U"
+      }
+    ],
+    "summary": "IS5023 对得上 Mellanox 2012 年产品简介：1U、18 口无阻塞非网管 40Gb/s InfiniBand 交换机。",
+    "basis": "pdftotext 自 IBTA 存档的 Mellanox 产品简介 3552PB Rev 1.1，页眉型号 IS5023，标题为 18-port Non-blocking Unmanaged 40Gb/s InfiniBand Switch System。规格表写 18 QSFP non-blocking ports、Aggregate data throughput up to 1.44 Tb/s、Port-to-port latency < 100ns、IBTA 1.21 compliant、9 virtual lanes、48K entry linear forwarding data base、I2C (RJ45)、100 - 240VAC、Rack-mountable, 1U。订货号 MIS5023Q-1BFR 与 MIS5023Q-1BRR 只差气流方向，未写入字段。NVIDIA 固件页把 MIS5023Q 写成 18 QSFP ports、externally managed，与简介一致；network.nvidia.com 上同名简介路径返回 404，字段按 IBTA 这份转载抄。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://cw.infinibandta.org/files/showcase_product/120329.130345.395.PB_IS5023.pdf",
+      "https://network.nvidia.com/support/firmware/is4/",
+      "https://www.nvidia.com/en-us/networking/dismantling-procedures/",
+      "https://network.nvidia.com/related-docs/prod_ib_switch_systems/PB_IS5023.pdf"
+    ],
+    "alias": "MIS5023Q-1BFR",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02513",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "迈络思/Mellanox",
+    "series": "InfiniBand",
+    "model": "IS5024",
+    "disposition": "完全匹配",
+    "official_model": "IS5024",
+    "source_kind": "官网",
+    "source_name": "NVIDIA",
+    "page_url": "https://network.nvidia.com/support/firmware/is4/",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "名称",
+        "value": "InfiniScale® IV QDR InfiniBand Switch"
+      },
+      {
+        "section": "端口",
+        "name": "QSFP",
+        "value": "36 QSFP ports"
+      },
+      {
+        "section": "管理",
+        "name": "管理方式",
+        "value": "externally managed"
+      },
+      {
+        "section": "硬件",
+        "name": "FRU",
+        "value": "No FRUs"
+      },
+      {
+        "section": "合规",
+        "name": "RoHS",
+        "value": "ROHS6"
+      }
+    ],
+    "summary": "NVIDIA 固件页把订货号 MIS5024Q 写成 36 口 QSFP 的 InfiniScale IV QDR 交换机，拆解指南的型号栏是 IS5024。",
+    "basis": "打开 https://network.nvidia.com/support/firmware/is4/ ，OPN 为 MIS5024Q、PSID 为 MT_0F80110002 的产品名称原文是 InfiniScale® IV QDR InfiniBand Switch, 36 QSFP ports, externally managed, No FRUs, ROHS6。NVIDIA 拆解指南把 IS5023 与 IS5024 写在同一格「18 or 36 Port」，这一格没有分开，未把 18 口写入 IS5024。同站 PB_IS5024.pdf 路径返回 404，经销商页面自相矛盾的 24 口说法未采用。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://network.nvidia.com/support/firmware/is4/",
+      "https://www.nvidia.com/en-us/networking/dismantling-procedures/",
+      "https://network.nvidia.com/related-docs/prod_ib_switch_systems/PB_IS5024.pdf",
+      "https://www.telecomdatasheets.com/doc/492/is5024%28mellanox%29-datasheet.html"
+    ],
+    "alias": "MIS5024Q",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02514",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "迈络思/Mellanox",
+    "series": "InfiniBand",
+    "model": "ISR9024D-M",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "公开资料点到 ISR9024D-M 这个名字，没有该型号自己的规格表。",
+    "basis": "IBM 2009 年白皮书把 The Voltaire ISR 9024D-M InfiniBand Switch Module for BladeCenter 写进正文，后面的 91 million messages per second 是 WebSphere MQ 的测试结果，不是交换机端口表。QLogic《SilverStorm 9024 Switch》数据表的订货号是 9024-CU24-ST2 与 9024-CU24-ST2-DDR，不是 ISR9024D-M，其中 24 口和 960 Gbps 没有写入。HP 翻新页标题写 HP BRANDED VOLTAIRE ISR 9024D-M INFINIBAND 24 PORT，没有规格表。NVIDIA 论坛说明该产品已停产，公开页没有用户手册规格章。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://public.dhe.ibm.com/software/integration/wmq/llm/7233_Low_Latency_White_Paper_WSW14066-USEN-00_Final_Oct8_09.pdf",
+      "https://andovercg.com/datasheets/qlogic-9024-datasheet.pdf",
+      "https://shop.ultratec.co.uk/product/409367-B21",
+      "https://forums.developer.nvidia.com/t/docs-for-older-voltaire-gear/208190"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02520",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "迈络思/Mellanox",
+    "series": "InfiniBand",
+    "model": "MGA100-HS2 InfiniBand",
+    "disposition": "待核",
+    "official_model": "MGA100-HS2",
+    "source_kind": "官网",
+    "source_name": "NVIDIA",
+    "page_url": "https://docs.nvidia.com/nvidia-skyway-infiniband-to-ethernet-gateway-user-manual.pdf",
+    "pdf_url": "https://docs.nvidia.com/nvidia-skyway-infiniband-to-ethernet-gateway-user-manual.pdf",
+    "fields": [
+      {
+        "section": "外形",
+        "name": "机箱",
+        "value": "2U rackmount: 19″"
+      },
+      {
+        "section": "外形",
+        "name": "尺寸",
+        "value": "Dimensions (W x H x D): 438 x 88 x 760 (17.24\" x 3.46\" x 29.92\")"
+      },
+      {
+        "section": "外形",
+        "name": "重量",
+        "value": "NVIDIA Skyway gateway: 21kg"
+      },
+      {
+        "section": "接口卡",
+        "name": "PCIe",
+        "value": "8x NVIDIA® ConnectX®-6 VPI dual-port network interface cards"
+      },
+      {
+        "section": "端口",
+        "name": "InfiniBand",
+        "value": "8x InfiniBand ports"
+      },
+      {
+        "section": "端口",
+        "name": "以太网",
+        "value": "8x Ethernet ports"
+      },
+      {
+        "section": "速率",
+        "name": "InfiniBand",
+        "value": "InfiniBand: SDR/EDR/HDR100/HDR"
+      },
+      {
+        "section": "速率",
+        "name": "以太网",
+        "value": "Ethernet: 25/50/100/200 Gb/s"
+      },
+      {
+        "section": "带宽",
+        "name": "每端口",
+        "value": "Up to 100Gb/s bi-directional per port"
+      },
+      {
+        "section": "电源",
+        "name": "电源",
+        "value": "2x AC power supplies"
+      },
+      {
+        "section": "电源",
+        "name": "冗余",
+        "value": "80 PLUS Platinum 1+1 redundant power supply"
+      },
+      {
+        "section": "电源",
+        "name": "交流功率",
+        "value": "1000 W @ 100 ~ 127 V"
+      }
+    ],
+    "summary": "库内型号在 MGA100-HS2 后面粘了系列名 InfiniBand。NVIDIA Skyway 手册的 Legacy OPN 就是 MGA100-HS2。",
+    "basis": "pdftotext 自 NVIDIA《Skyway InfiniBand-to-Ethernet Gateway User Manual》。订货表 Legacy OPN 为 MGA100-HS2，说明为 NVIDIA Skyway InfiniBand to Ethernet Gateway Appliance, 8x IB and 8x Ethernet ports, 2U server, 8x ConnectX-6 VPI dual-port HDR/200GbE adapters, 2 power supplies (AC)。亮点表表头是 MGA100-HS2，写 2U rackmount: 19″、21kg、8x InfiniBand ports、8x Ethernet ports、SDR/EDR/HDR100/HDR、25/50/100/200 Gb/s、Up to 100Gb/s bi-directional per port、2x AC power supplies。第 9.1 节标题为 MGA100-HS2 Specifications，写 438 x 88 x 760 和 80 PLUS Platinum 1+1 redundant power supply、1000 W @ 100 ~ 127 V。同一节还有 2000 W @ 200 ~ 240 V，已超过 12 条未写入。库内多出的 InfiniBand 是系列名，不是大小写或连字符差别，不改名。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://docs.nvidia.com/nvidia-skyway-infiniband-to-ethernet-gateway-user-manual.pdf",
+      "https://docs.nvidia.com/networking/display/SkywayUM/Technical-Specifications",
+      "https://networking-docs.nvidia.com/skywayhw/introduction"
+    ],
+    "alias": "920-9B020-00FA-0D2",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02521",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "迈络思/Mellanox",
+    "series": "InfiniBand",
+    "model": "MIS5035",
+    "disposition": "写法偏差改名",
+    "official_model": "IS5035",
+    "source_kind": "三方",
+    "source_name": "Geizhals",
+    "page_url": "https://gzhls.at/blob/ldb/a/a/d/3/c6aa94bd1025964169ec4c729809187fb0c1.pdf",
+    "pdf_url": "https://gzhls.at/blob/ldb/a/a/d/3/c6aa94bd1025964169ec4c729809187fb0c1.pdf",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "名称",
+        "value": "36-port Non-blocking Managed 40Gb/s InfiniBand Switch System"
+      },
+      {
+        "section": "端口",
+        "name": "QSFP",
+        "value": "36 QSFP non blocking ports with aggregate throughput up to 2.88Tb/s"
+      },
+      {
+        "section": "时延",
+        "name": "端口到端口",
+        "value": "Port-to-port latency < 100 ns"
+      },
+      {
+        "section": "协议",
+        "name": "IBTA",
+        "value": "IBTA 1.21 compliant"
+      },
+      {
+        "section": "交换",
+        "name": "虚拟通道",
+        "value": "9 Virtual lanes: 8 data + 1 management"
+      },
+      {
+        "section": "交换",
+        "name": "转发表",
+        "value": "48K entry linear forwarding data base"
+      },
+      {
+        "section": "管理",
+        "name": "控制台",
+        "value": "RS232 Console (RJ45)"
+      },
+      {
+        "section": "管理",
+        "name": "以太网",
+        "value": "Dual 1GbE ports"
+      },
+      {
+        "section": "管理",
+        "name": "子网管理",
+        "value": "onboard subnet manager, enabling simple, out-of-the-box fabric bring up for up to 648 nodes"
+      },
+      {
+        "section": "电源",
+        "name": "冗余",
+        "value": "Dual redundant slots"
+      },
+      {
+        "section": "电源",
+        "name": "输入",
+        "value": "Input range: 100 - 240VAC"
+      },
+      {
+        "section": "外形",
+        "name": "机架",
+        "value": "Rack-mountable, 1U"
+      }
+    ],
+    "summary": "产品简介的型号是 IS5035。库内 MIS5035 是订货号前缀，简介里同时有 DDR 与 QDR 两行订货号。",
+    "basis": "pdftotext 自 Geizhals 保存的 Mellanox 产品简介，页眉 IS5035，标题 36-port Non-blocking Managed 40Gb/s InfiniBand Switch System。硬件表写 36 QSFP non blocking ports with aggregate throughput up to 2.88Tb/s、Port-to-port latency < 100 ns、IBTA 1.21 compliant、9 Virtual lanes、48K entry linear forwarding data base、RS232 Console (RJ45)、Dual 1GbE ports、Dual redundant slots、100 - 240VAC、Rack-mountable, 1U。正文写 onboard subnet manager，fabric bring up for up to 648 nodes。订货表同一段说明下分列 MIS5035D-1SFC、MIS5035D-1SRC（DDR）和 MIS5035Q-1SFC、MIS5035Q-1SRC（QDR）。库内没有 D 或 Q，字段按简介给 IS5035 的那一块抄，没有改用 IS5030 对照页。M 前缀按订货号处理。NVIDIA 固件页的 IS4 表没有 MIS5035。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://gzhls.at/blob/ldb/a/a/d/3/c6aa94bd1025964169ec4c729809187fb0c1.pdf",
+      "https://andovercg.com/datasheets/mellanox-IS5030-series-switches.pdf",
+      "https://network.nvidia.com/support/firmware/is4/",
+      "https://www.nvidia.com/en-us/networking/dismantling-procedures/"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02563",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "迈络思/Mellanox",
+    "series": "Voltaire",
+    "model": "4036",
+    "disposition": "完全匹配",
+    "official_model": "4036",
+    "source_kind": "三方",
+    "source_name": "InfiniBand Trade Association",
+    "page_url": "https://cw.infinibandta.org/files/showcase_product/110810.143805.288.Grid-Director-4036-WEB-043009.pdf",
+    "pdf_url": "https://cw.infinibandta.org/files/showcase_product/110810.143805.288.Grid-Director-4036-WEB-043009.pdf",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "名称",
+        "value": "Voltaire Grid Director 4036"
+      },
+      {
+        "section": "端口",
+        "name": "InfiniBand",
+        "value": "36 4X Quad Data Rate ports (QDR – 40 or 20 or 10 Gb/s auto-negotiate)"
+      },
+      {
+        "section": "交换",
+        "name": "聚合吞吐",
+        "value": "Aggregate data throughput: 2.88 Tb/s (QDR), 1440 Gb/s (DDR) or 720Gb/s (SDR)"
+      },
+      {
+        "section": "时延",
+        "name": "端口到端口",
+        "value": "Port-to-port Latency: less than 100 nanoseconds latency"
+      },
+      {
+        "section": "交换",
+        "name": "虚拟通道",
+        "value": "9 Virtual lanes: 8 data + 1 management"
+      },
+      {
+        "section": "交换",
+        "name": "MTU",
+        "value": "MTU: 4096 Bytes (max.)"
+      },
+      {
+        "section": "协议",
+        "name": "IBTA",
+        "value": "IBTA 1.2 compliant"
+      },
+      {
+        "section": "外形",
+        "name": "机箱",
+        "value": "19” rack mountable chassis, 1U height"
+      },
+      {
+        "section": "外形",
+        "name": "尺寸",
+        "value": "1.69 in. (43 mm) x 16.93 in. (430 mm) x 15.7 in. (400 mm) [including handles]"
+      },
+      {
+        "section": "外形",
+        "name": "重量",
+        "value": "17 Lbs (7.7 Kgs)"
+      },
+      {
+        "section": "管理",
+        "name": "子网管理",
+        "value": "On-board SM for fabrics up to 648 nodes"
+      },
+      {
+        "section": "电源",
+        "name": "输入",
+        "value": "Power entries: 100 to 240 VAC, 50/60 Hz, auto-sensing"
+      }
+    ],
+    "summary": "Voltaire Grid Director 4036 产品简介的型号就是 4036，36 口 QDR、1U。",
+    "basis": "pdftotext 自 IBTA 存档的 Voltaire 产品简介，文号 P/N: DOC-00603 Rev. A01，标题 Voltaire Grid Director 4036。规格表写 36 4X Quad Data Rate ports (QDR – 40 or 20 or 10 Gb/s auto-negotiate)、Aggregate data throughput: 2.88 Tb/s (QDR), 1440 Gb/s (DDR) or 720Gb/s (SDR)、Port-to-port Latency: less than 100 nanoseconds、9 Virtual lanes、MTU: 4096 Bytes (max.)、IBTA 1.2 compliant、1U、尺寸 1.69 in. (43 mm) x 16.93 in. (430 mm) x 15.7 in. (400 mm)、17 Lbs (7.7 Kgs)、On-board SM for fabrics up to 648 nodes、100 to 240 VAC。同一页的 2036 没有出现，未抄其他型号。voltaire.com 已不可用，字段按这份转载抄。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://cw.infinibandta.org/files/showcase_product/110810.143805.288.Grid-Director-4036-WEB-043009.pdf",
+      "https://public.dhe.ibm.com/systems/support/system_x_pdf/4036_2036_user_manual_doc-00619-a01.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-03051",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "鑫云/Singstor",
+    "series": "SS",
+    "model": "SS300G-24R",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "鑫云官网、中关村在线和经销商目录里没有型号 SS300G-24R。",
+    "basis": "检索 SS300G-24R。singstor.com 首页没有这个型号。中关村在线鑫云网络存储列表有 SS300G-24S Pro、SS500G-24R、SS320G-24R，没有 SS300G-24R。经销商目录有 SS300G-24S Pro、SS350G-24R，产品型号行是 SS300G-24S Pro。24S Pro 的二十四盘位和 4U 没有写入 SS300G-24R。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.singstor.com/",
+      "https://stor.zol.com.cn/manu_49276.shtml",
+      "https://detail.zol.com.cn/nas_networkstorage/index1465341.shtml",
+      "https://bjzbkm.com/category.php?id=843",
+      "https://bjzbkm.com/goods.php?id=1560"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-03155",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "长虹佳华/ChangHongIT",
+    "series": "CNX",
+    "model": "CNX680",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "采购合同写了型号 CNX680，没有规格表。",
+    "basis": "国家林业和草原局合同公告的规格型号是 CNX680，标的名称 CHANGHONG统一存储，公告没有盘位、缓存或接口。长虹佳华《CHANGHONG VSP G 系列产品介绍》的规格列是 VSP G590E、VSP G790E、VSP G1090E，没有 CNX680。深圳政采条目是 CNX380，型号数字不同，其硬盘配置没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.forestry.gov.cn/c/www/htgk/601768.jhtml",
+      "https://www2.changhongit.com/pub/resource/application/CHANGHONG%20VSP%20G-serie%E4%BA%A7%E5%93%81%E4%BB%8B%E7%BB%8Dv2.0.pdf",
+      "https://www.changhongit.com/product/list-412.html",
+      "https://zfcg.szmall.com/items_126676"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-03415",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "长虹佳华/ChangHongIT",
+    "series": "DDN EXAScaler",
+    "model": "ES7990",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "DDN 新闻稿点名 ES7990，没有该型号的规格表。带 X 的 ES7990X 没有拿来填。",
+    "basis": "DDN 2018 年 11 月新闻稿写 DDN ES7990™ and GS7990™，没有端口、盘位或带宽。现行 ddn.com 数据表目录和 EXAScaler 产品家族表写的是 ES7990X，型号多了 X。SFA7990X 数据表的 90 个 3.5 英寸盘位、24GB/s 和 4 x EDR/HDR100 属于 ES7990X，没有写入 ES7990。长虹佳华页面没有 ES7990 规格列。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.ddn.com/press-releases/ddn-reveal-worlds-fastest-storage-new-innovations-sc18/",
+      "https://www.ddn.com/resources/brochures-and-datasheets/",
+      "https://www.ddn.com/wp-content/uploads/2024/08/ddn-exa-family-data-sheet-2024-v1-1.pdf",
+      "https://www.aspsys.com/wp-content/uploads/2022/01/ddn-sfa-7990x-data-sheet.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-03091",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "长虹佳华/ChangHongIT",
+    "series": "DW800",
+    "model": "DW800-CBSS",
+    "disposition": "完全匹配",
+    "official_model": "DW800-CBSS",
+    "source_kind": "三方",
+    "source_name": "device.report",
+    "page_url": "https://device.report/manuals/hitachi-vsp-g350-g370-hardware-reference-guide",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "机箱",
+        "name": "部件说明",
+        "value": "2U chassis"
+      },
+      {
+        "section": "盘位",
+        "name": "前置槽位",
+        "value": "provides 24 slots at the front for loading large-form-factor (2.5-inch) data drives"
+      }
+    ],
+    "summary": "日立 VSP G350 硬件指南的部件表把 DW800-CBSS 写成 2U 机箱，CBSS 这一节写前置 24 个 2.5 英寸槽。",
+    "basis": "device.report 转载的《Hitachi Virtual Storage Platform G350, G370 Hardware Reference Guide》MK-97HM85012。CBSS 一节写 The CBSS controller chassis ... provides 24 slots at the front for loading large-form-factor (2.5-inch) data drives，紧接着的 Chassis (2U) 一行是 DW800-CBSS 与 DW800-CBSSP。附录 Table 4 的 Model number 一列有 DW800-CBSS，Part description 一列有 2U chassis。数量列和电源行在转载文本里串了列，电源数量没有写入。缓存 32 GiB / 64 GiB / 128 GiB 与 DW800-CBSSP、多块控制器板写在同一张表里，没有单独给 DW800-CBSS，未写入。长虹佳华 VSP G 介绍只有 G590E、G790E、G1090E。docs.hitachivantara.com 上同一章节页面停在 Loading，没有改用经销商页面的 64 GB 缓存。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://device.report/manuals/hitachi-vsp-g350-g370-hardware-reference-guide",
+      "https://docs.hitachivantara.com/r/en-us/virtual-storage-platform-g130-g/f350-g/f370-g/f700-g/f900/88-07-0x/mk-97hm85012/system-controllers/controller-chassis-with-small-form-factor-drive-bays-cbss",
+      "https://www2.changhongit.com/pub/resource/application/CHANGHONG%20VSP%20G-serie%E4%BA%A7%E5%93%81%E4%BB%8B%E7%BB%8Dv2.0.pdf",
+      "https://compan-it.com/en/storage/100965434-dw800cbss-hitachi-vsp-g200-storage-system-dual-controller-24bay-sff.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-03146",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "阿里云/aliyun",
+    "series": "DR",
+    "model": "DR408",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "阿里云云维帮助点名硬件型号 DR408，这一页没有规格表。",
+    "basis": "帮助中心《如何使用云维查看硬件设备状态和报警信息》写硬件监控适用于灾备存储 A系、C系以及 S系，支持的硬件型号为 DR208和 DR408。正文是面板图标和 CPU、内存监控，没有盘位、接口或缓存。混合云存储阵列产品页没有 DR408。没有从 DR208 推断盘位数。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://help.aliyun.com/zh/cloud-backup/use-cloudops-to-monitor-hardware-components",
+      "https://www.alibabacloud.com/zh/product/storage-array",
+      "https://help.aliyun.com/zh/hcs/product-overview/hybrid-cloud-storage-array"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00203",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "阿里云/aliyun",
+    "series": "SA",
+    "model": "A5600",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "阿里云混合云存储规格表里没有 A5600。",
+    "basis": "pdftotext 自阿里云《全新一代混合云存储阵列》DataSheet。产品型号列是 SA2600、SA3700、SA5700，海光机型是 SA3700-H、SA3700-H25N，没有 A5600。帮助中心同一张表也没有 A5600。浪潮 AS5600 多一个 S，其控制器和盘位没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://help-static-aliyun-doc.aliyuncs.com/file-manage-files/zh-CN/20241025/atmbpf/SA%E6%B7%B7%E5%90%88%E4%BA%91%E5%AD%98%E5%82%A8%E9%98%B5%E5%88%97DataSheet.pdf",
+      "https://help.aliyun.com/zh/hcs/product-overview/hybrid-cloud-storage-array",
+      "https://www.ieisystem.com/product/storage/9705.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00205",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "阿里云/aliyun",
+    "series": "SA",
+    "model": "SA3600",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "阿里云退市通知点名 SA3600，现行规格表没有这一列。",
+    "basis": "帮助中心《SA3600产品退市通知》的产品型号是 SA3600，停止销售时间 2020-8-30，表里没有控制器、缓存或盘位。pdftotext 自现行 DataSheet，型号列是 SA2600、SA3700、SA5700 以及 SA3700-H、SA3700-H25N，没有 SA3600，这些列的 2U12/2U25/3U48 和缓存没有写入。群晖 NAS 也叫 SA3600，厂商不是阿里云，其 12 盘和 Xeon D-1567 没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://help.aliyun.com/zh/hcs/product-overview/sa3600-product-delisting-notice",
+      "https://help.aliyun.com/zh/hcs/product-overview/hybrid-cloud-storage-array",
+      "https://help-static-aliyun-doc.aliyuncs.com/file-manage-files/zh-CN/20241025/atmbpf/SA%E6%B7%B7%E5%90%88%E4%BA%91%E5%AD%98%E5%82%A8%E9%98%B5%E5%88%97DataSheet.pdf",
+      "https://global.download.synology.com/download/Document/Hardware/DataSheet/SA/20-year/SA3600/enu/Synology_SA3600_Data_Sheet_enu.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00207",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "阿里云/aliyun",
+    "series": "SA",
+    "model": "SA3600S",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "阿里云退市通知和规格表都没有 SA3600S。",
+    "basis": "检索 SA3600S。退市通知的型号是 SA3600，没有 S 后缀。DataSheet 与帮助中心规格表的型号是 SA2600、SA3700、SA5700、SA3700-H、SA3700-H25N。群晖 SA 系列页现在是 SA3610、SA3410，没有 SA3600S。没有把 SA3600 或 SA3700 的参数写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://help.aliyun.com/zh/hcs/product-overview/sa3600-product-delisting-notice",
+      "https://help.aliyun.com/zh/hcs/product-overview/hybrid-cloud-storage-array",
+      "https://help-static-aliyun-doc.aliyuncs.com/file-manage-files/zh-CN/20241025/atmbpf/SA%E6%B7%B7%E5%90%88%E4%BA%91%E5%AD%98%E5%82%A8%E9%98%B5%E5%88%97DataSheet.pdf",
+      "https://www.synology.com/en-us/products/SA3000"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00206",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "阿里云/aliyun",
+    "series": "SA",
+    "model": "SA3600（25）扩展柜",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "退市通知里的型号是 SA3600，没有「（25）扩展柜」这个后缀。",
+    "basis": "《SA3600产品退市通知》只列 SA3600。现行 DataSheet 没有 SA3600，也没有名为 SA3600（25）扩展柜 的型号。2U25 出现在 SA2600、SA3700 的控制器形态，以及海光机型 SA3700-H25N 的 2U25盘控一体，都不是这一字符串。（25）未证实是订货后缀，不改名，这些 2U25 没有写入。群晖给 SA3600 配的扩展柜型号是 RX2417sas、RX1217sas，也没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://help.aliyun.com/zh/hcs/product-overview/sa3600-product-delisting-notice",
+      "https://help-static-aliyun-doc.aliyuncs.com/file-manage-files/zh-CN/20241025/atmbpf/SA%E6%B7%B7%E5%90%88%E4%BA%91%E5%AD%98%E5%82%A8%E9%98%B5%E5%88%97DataSheet.pdf",
+      "https://kb.synology.com/en-us/DSM/tutorial/Which_Synology_DiskStation_RackStation_can_I_use_with_Synology_Expansion_Units"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01623",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "黄河/Huanghe",
+    "series": "HinerStor",
+    "model": "HinerStor 5110 G1",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "黄河官网有这个型号名称，页面没有规格表。",
+    "basis": "黄河产品页标题是 Huanghe HinerStor 5110/5210 G1，正文只有一句：Huanghe HinerStor 5110/5210 V5增强版中端入门级存储系统是面向企业级应用的新一代智能混合闪存存储产品。5110 与 5210 没有分开的规格列，页面没有缓存、盘位或端口。华为 OceanStor 5110/5210 V5 增强版页面有分列规格，厂商不是黄河，其 256GB 缓存和双控最大盘位 500 没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://www.chinahuanghe.com/product/51.html",
+      "http://www.chinahuanghe.com/product/19/",
+      "https://e.huawei.com/cn/products/storage/hybrid-flash-storage/oceanstor-5110-5210-v5"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01624",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "黄河/Huanghe",
+    "series": "HinerStor",
+    "model": "HinerStor 5210 G1",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "黄河官网有这个型号名称，页面没有规格表。",
+    "basis": "同一页标题是 Huanghe HinerStor 5110/5210 G1，正文没有把 5210 单独成列，也没有缓存、盘位或端口。华为 OceanStor 5210 V5 增强版列的 512GB 缓存和双控最大盘位 1000 没有写入这一行。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://www.chinahuanghe.com/product/51.html",
+      "http://www.chinahuanghe.com/product/19/",
+      "https://e.huawei.com/cn/products/storage/hybrid-flash-storage/oceanstor-5110-5210-v5"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01625",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "黄河/Huanghe",
+    "series": "HinerStor",
+    "model": "HinerStor 5310 G1",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "黄河官网有这个型号名称，页面没有规格表。",
+    "basis": "黄河产品页标题是 Huanghe HinerStor 5310/5510/5610/5810 G1，正文写 Huanghe HinerStor 5110/5210/5310/5510/5610/5810 V5系列是基于华为自研多核处理器的中端智能混合闪存存储系统，为用户提供卓越的数据服务。四个型号没有各自的规格列，没有盘位或缓存。未从华为同数字型号抄参数。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://www.chinahuanghe.com/product/52.html",
+      "http://www.chinahuanghe.com/product/19/",
+      "https://e.huawei.com/cn/products/storage/hybrid-flash-storage/oceanstor-5110-5210-v5"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01626",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "黄河/Huanghe",
+    "series": "HinerStor",
+    "model": "HinerStor 5510 G1",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "黄河官网有这个型号名称，页面没有规格表。",
+    "basis": "同一页把 5310、5510、5610、5810 写在一个标题下，正文没有 5510 单独的规格列。未从华为 OceanStor 5510 页面抄缓存或盘位。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://www.chinahuanghe.com/product/52.html",
+      "http://www.chinahuanghe.com/product/19/",
+      "https://e.huawei.com/cn/products/storage/hybrid-flash-storage/oceanstor-5110-5210-v5"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01627",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "黄河/Huanghe",
+    "series": "HinerStor",
+    "model": "HinerStor 5610 G1",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "黄河官网有这个型号名称，页面没有规格表。",
+    "basis": "同一页把 5310、5510、5610、5810 写在一个标题下，正文没有 5610 单独的规格列。未从华为 OceanStor 5610 页面抄缓存或盘位。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://www.chinahuanghe.com/product/52.html",
+      "http://www.chinahuanghe.com/product/19/",
+      "https://e.huawei.com/cn/products/storage/hybrid-flash-storage/oceanstor-5110-5210-v5"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01628",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "黄河/Huanghe",
+    "series": "HinerStor",
+    "model": "HinerStor 5810 G1",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "黄河官网有这个型号名称，页面没有规格表。",
+    "basis": "同一页把 5310、5510、5610、5810 写在一个标题下，正文没有 5810 单独的规格列。未从华为 OceanStor 5810 页面抄缓存或盘位。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://www.chinahuanghe.com/product/52.html",
+      "http://www.chinahuanghe.com/product/19/",
+      "https://e.huawei.com/cn/products/storage/hybrid-flash-storage/oceanstor-5110-5210-v5"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01629",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "黄河/Huanghe",
+    "series": "HinerStor",
+    "model": "HinerStor 6810 G1",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "黄河官网有这个型号名称，页面没有规格表。",
+    "basis": "黄河产品页标题是 Huanghe HinerStor 6810 G1，正文是 Huanghe HinerStor 6810 V5是基于华为自研多核处理器和SmartMatrix系统架构的高端智能混合闪存存储系统，为企业核心业务提供最高水平的数据服务。没有缓存、盘位、端口或尺寸。华为 OceanStor 6810 页面的规格没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://www.chinahuanghe.com/product/53.html",
+      "http://www.chinahuanghe.com/product/19/",
+      "https://e.huawei.com/cn/products/storage/hybrid-flash-storage/oceanstor-5110-5210-v5"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01630",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "黄河/Huanghe",
+    "series": "HinerStor",
+    "model": "HinerStor F5300 G2",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "黄河官网有这个型号名称，页面没有规格表。",
+    "basis": "黄河产品页标题是 Huanghe HinerStor F5300/F5500/F5600 G2，正文是中端全闪存存储产品。存储系统利用专为全闪存打造的FlashLink®技术提供快速数据访问，可靠数据存储服务。三个型号没有分开的规格列，没有盘位或端口。未从华为 OceanStor Dorado 同数字型号抄参数。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://www.chinahuanghe.com/product/49.html",
+      "http://www.chinahuanghe.com/product/19/",
+      "https://e.huawei.com/cn/products/storage/hybrid-flash-storage/oceanstor-5110-5210-v5"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01631",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "黄河/Huanghe",
+    "series": "HinerStor",
+    "model": "HinerStor F5500 G2",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "黄河官网有这个型号名称，页面没有规格表。",
+    "basis": "同一页把 F5300、F5500、F5600 写在一个标题下，正文没有 F5500 单独的规格列。FlashLink 这句话没有盘位或端口，未把华为全闪型号的规格写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://www.chinahuanghe.com/product/49.html",
+      "http://www.chinahuanghe.com/product/19/",
+      "https://e.huawei.com/cn/products/storage/hybrid-flash-storage/oceanstor-5110-5210-v5"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01632",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "黄河/Huanghe",
+    "series": "HinerStor",
+    "model": "HinerStor F5600 G2",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "黄河官网有这个型号名称，页面没有规格表。",
+    "basis": "同一页把 F5300、F5500、F5600 写在一个标题下，正文没有 F5600 单独的规格列。未把华为全闪型号的规格写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://www.chinahuanghe.com/product/49.html",
+      "http://www.chinahuanghe.com/product/19/",
+      "https://e.huawei.com/cn/products/storage/hybrid-flash-storage/oceanstor-5110-5210-v5"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  }
+]
