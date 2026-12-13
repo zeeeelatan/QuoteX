@@ -1,0 +1,955 @@
+[
+  {
+    "standard_id": "STO-02808",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "神州云科/Yunke China",
+    "series": "NCS",
+    "model": "DCN NCS4750H",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网现行 NCS4000H/F 规格表没有 NCS4750H，也没有该型号的规格列。",
+    "basis": "神州云科官网 NCS4000H/F 第二代介绍和彩页型号列为 NCS4280H/F、NCS4480H/F、NCS4680H/F、NCS4780H/F，没有 NCS4750H。2017 年中央国家机关协议供货公告出现过 NAS 型号 NCS4750，没有 H 后缀，也没有控制器、盘位或接口。经销商页有 NCS4650、NCS4450、NCS4250，型号数字不同，其盘位和端口没有写入。NCS4780H 的 6/1500 盘、768GB 缓存没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.yunke-china.com/index.php/kongzhiqicunchu/141.html",
+      "https://yunke-china.com/uploads/20240307/74cd2084cc2c411250178049cd245d62.pdf",
+      "https://www.yunke-china.com/yunkecunchu.html",
+      "https://www.sohu.com/a/145181711_465914",
+      "https://www.nw0898.com/goods-10650.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02809",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "神州云科/Yunke China",
+    "series": "NCS",
+    "model": "NCS 5100T",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网 NCS5000T 规格表没有 NCS5100T 列。",
+    "basis": "神州云科官网 NCS5000 第二代产品页和 NCS5000 系列彩页的型号列是 NCS5050T、NCS5120T、NCS5320T、NCS5520T、NCS5920T。没有 NCS5100T。NCS5120T 的 384GB 内存和 93 盘没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://yunke-china.com/kongzhiqicunchu/237.html",
+      "https://www.yunke-china.com/uploads/20240920/545b117427adbaca99f986d5199718d6.pdf",
+      "https://www.yunke-china.com/yunkecunchu.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02811",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "神州云科/Yunke China",
+    "series": "NCS",
+    "model": "NCS4250H",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网 NCS4000H/F 规格表没有 NCS4250H。",
+    "basis": "神州云科官网 NCS4000H/F 第二代型号列为 NCS4280H/F、NCS4480H/F、NCS4680H/F、NCS4780H/F，没有 NCS4250H。经销商页型号是 NCS4250，没有 H 后缀，其 24 盘位和 4 个 16Gb FC 没有写入 NCS4250H。NCS4280H/F 的 6/750 盘和 128GB 缓存没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.yunke-china.com/index.php/kongzhiqicunchu/141.html",
+      "https://yunke-china.com/uploads/20240307/74cd2084cc2c411250178049cd245d62.pdf",
+      "https://yunke-china.com/kongzhiqicunchu.html",
+      "https://www.nw0898.com/goods-10652.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02812",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "神州云科/Yunke China",
+    "series": "NCS",
+    "model": "NCS4400",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网现行存储页没有 NCS4400 的规格表。",
+    "basis": "神州云科控制器存储目录和 NCS4000H/F、NCS4000A 规格页没有 NCS4400。招标说明里出现过“神州云科NCS4400磁盘柜DAE6S硬盘扩展柜”，写的是一次扩容配置，不是该型号规格表。用户上传文档的 OCR 表格里有 NCS 4400 字样，版面错乱，没有采用。NCS4480H/F 的 6/1000 盘和 192GB 缓存没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.yunke-china.com/yunkecunchu.html",
+      "https://www.yunke-china.com/kongzhiqicunchu/142.html",
+      "https://yunke-china.com/uploads/20240307/74cd2084cc2c411250178049cd245d62.pdf",
+      "http://jinmi8.com/doc/12459/36347",
+      "https://www.renrendoc.com/paper/193700663.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02814",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "神州云科/Yunke China",
+    "series": "NCS",
+    "model": "NDP340P",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网 NDP300P 规格表没有 NDP340P 列。",
+    "basis": "神州云科 NCS NDP300P 产品页和彩页型号列为 NDP330P、NDP345P、NDP355P、NDP365P、NDP380P，没有 NDP340P。NDP345P 的 8-172TB 和 2 颗至强 4114 没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.yunke-china.com/shujubaohuxitong/123.html",
+      "https://yunke-china.com/uploads/20240814/9e5959129dd857c3ee34a3a9ea485572.pdf",
+      "https://www.yunke-china.com/yunkecunchu.html",
+      "https://www.yunke-china.com/index.php/shujubaohuxitong.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02119",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "科达/KEDACOM",
+    "series": "KCloudStor",
+    "model": "KCloudStor2100-F-C",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网产品页型号是 KCloudStor2100，页面上没有 KCloudStor2100-F-C。",
+    "basis": "科达官网云存储页标题和正文型号是 KCloudStor2100，特性是 4T/6T 及以上磁盘、双万兆、单台写性能不小于 12Gbps，没有 -F-C 后缀。安防知识网测评写的是天际 KCloudStor 系列，没有 KCloudStor2100-F-C 这个字符串，其 3U 24 盘和 8GB 内存没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.kedacom.com/cn/yuncunchu/4541.jhtml",
+      "https://www.asmag.com.cn/test/201710/70450.html",
+      "https://kedacom.corp.dav01.com/product/2019/11/p292423.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-03119",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "紫光华智/UNISINSIGHT",
+    "series": "UNISINSIGHT",
+    "model": "HS-US5160-C",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "紫光华智视图云存储产品页没有 HS-US5160-C。",
+    "basis": "紫光华智视图云存储目录和已打开的规格页型号是 HS-US2160-C、HS-US2112D-C、HS-US2124D-F-C、HS-US5136-G5-H3-C，没有 HS-US5160-C。HS-US2160-C 的 6U 60 盘和 32GB 缓存没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.unisinsight.com/product/control/",
+      "https://www.unisinsight.com/product/control/cloud/202409/1969.html",
+      "https://www.unisinsight.com/product/control/cloud/202503/1991.html",
+      "https://www.unisinsight.com/product/control/cloud/202412/1986.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-03121",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "紫光华智/UNISINSIGHT",
+    "series": "UNISINSIGHT",
+    "model": "US3040",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "紫光华智 US3000 系列页和视图云存储目录没有 US3040 规格表。",
+    "basis": "紫光华智 US3000 系列云存储页只出现 US3000，没有 US3040。视图云存储目录列出的是 US2112D、US2124D、US2160、US5136，没有 US3040。交易平台有一条“unisinsight us3040系列视图云存储”标题，没有规格表，也没有采用。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.unisinsight.com/zbs/storage/cloudstor/US3000/",
+      "https://www.unisinsight.com/zbs/storage/",
+      "https://www.unisinsight.com/product/control/",
+      "https://www.gkzhan.com/chanpin/4622/"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02615",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "群晖/synology",
+    "series": "DS Value",
+    "model": "DS220",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "群晖 CPU 清单里没有不带后缀的 DS220，相近的是 DS220+ 和 DS220j。",
+    "basis": "群晖知识中心 CPU 表 x20 系列同时列出 DS220+（Intel Celeron J4025，DDR4 2 GB）和 DS220j（Realtek RTD1296，DDR4 512 MB）。两款处理器和内存不同，不能并成 DS220。两款的盘位和接口没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://kb.synology.com/en-global/DSM/tutorial/What_kind_of_CPU_does_my_NAS_have",
+      "https://global.download.synology.com/download/Document/Hardware/DataSheet/DiskStation/20-year/DS220+/enu/Synology_DS220_Plus_Data_Sheet_enu.pdf",
+      "https://www.synology.com/en-us/products/status?status=all"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02643",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "群晖/synology",
+    "series": "RS Plus",
+    "model": "RS3619RPXS",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "群晖产品支持状态和 CPU 清单没有 RS3619RPXS。",
+    "basis": "群晖 RackStation 支持状态列出 RS3614xs、RS3614RPxs、RS3617xs、RS3617RPxs、RS3617xs+、RS3618xs、RS3621RPxs、RS3621xs+，没有 RS3619RPXS。CPU 表 x19 系列是 RS1619xs+，x18 是 RS3618xs，x17 是 RS3617RPxs。RS3617RPxs 和 RS3618xs 的处理器与盘位没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.synology.com/en-us/products/status?status=all",
+      "https://kb.synology.com/en-global/DSM/tutorial/What_kind_of_CPU_does_my_NAS_have",
+      "https://www.synology.com/en-us/products/compare/RS1619xs+/RS3618xs/RS3621RPxs"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02650",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "群晖/synology",
+    "series": "RS Value",
+    "model": "RS1221",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "群晖没有不带后缀的 RS1221，相近型号是 RS1221+ 和 RS1221RP+。",
+    "basis": "群晖 CPU 表把 RS1221+ 和 RS1221RP+ 写成两款，处理器同为 AMD Ryzen V1500B。产品规格 PDF 和对比页标题是 RS1221+，另有带冗余电源的 RS1221RP+。库内型号没有加号，也没有 RP，两款的 8 盘位和 4 个 1GbE 没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://kb.synology.com/en-global/DSM/tutorial/What_kind_of_CPU_does_my_NAS_have",
+      "https://global.download.synology.com/download/Document/Hardware/ProductSpec/RackStation/21-year/RS1221+/enu/Product_Spec_RS1221+_enu.pdf",
+      "https://www.synology.com/en-us/products/compare/RS1221+/RS822+"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02387",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "联想/Lenovo",
+    "series": "NAS Storage (Iomega)",
+    "model": "ix12-350r (Iomega)",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "LenovoEMC 手册索引没有 ix12-350r，索引里是 ix12-300r 和 px12-350r。",
+    "basis": "LenovoEMC NAS 手册页 StorCenter ix 系列列出 ix12-300r、ix4-300d、ix2/ix2-dl、ix4-200d Cloud Edition、ix2-200 Cloud Edition，没有 ix12-350r。同页 px 系列有 px12-350r。零售页标题写过 IOMEGA StorCenter ix12-350r，和上述两个官方型号都对不上，其 12 盘和 RAID 没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://download.lenovo.com/lenovoemc/na/en/app/answers/detail/a_id/26380.html",
+      "https://www.alza.de/EN/iomega-storcenter-ix12-350r-nas-8000gb-d269066.htm",
+      "https://microage.com/wp-content/uploads/2016/02/Iomega-StorCenter-px-Series-data-sheet.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02388",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "联想/Lenovo",
+    "series": "NAS Storage (Iomega)",
+    "model": "ix2-ng (Iomega)",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "LenovoEMC 把 ix2-ng 用作 ix2 与 ix2-dl 共用的固件包名，不是单一硬件型号。",
+    "basis": "LenovoEMC 固件说明写 Version 4.1.408.34845 适用于 ix2 and ix2-dl，升级文件名是 ix2-ng-4.1.408.34845.tgz。手册索引的硬件名称是 StorCenter ix2/ix2-dl，两款分开。ix2-ng 同时对应这两款，ix2 的 128MB 内存和 ix2-dl 的参数都没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://download.lenovo.com/lenovoemc/na/en/app/answers/detail/a_id/31178.html",
+      "https://download.lenovo.com/lenovoemc/na/en/app/answers/detail/a_id/26380.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02389",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "联想/Lenovo",
+    "series": "NAS Storage (Iomega)",
+    "model": "ix4-200d (Iomega)",
+    "disposition": "写法偏差改名",
+    "official_model": "StorCenter ix4-200d Cloud Edition",
+    "source_kind": "官网",
+    "source_name": "LenovoEMC",
+    "page_url": "https://download.lenovo.com/lenovoemc/na/en/app/answers/detail/a_id/27157.html",
+    "pdf_url": "http://download.lenovo.com/nasupdate/manuals/ix4-200d_cloud/ix4-200d_en_us.pdf",
+    "fields": [
+      {
+        "section": "Device Specifications",
+        "name": "Processor",
+        "value": "Marvell 6281 CPU at 1.2GHz with 512MB RAM"
+      },
+      {
+        "section": "Device Specifications",
+        "name": "Capacity (4 x SATA II HDD)",
+        "value": "4 TB; 8 TB; 12 TB"
+      },
+      {
+        "section": "Device Specifications",
+        "name": "Supported RAID Levels",
+        "value": "RAID 5 (with automatic RAID rebuild); RAID 10 (with automatic RAID rebuild); JBOD"
+      },
+      {
+        "section": "Device Specifications",
+        "name": "Ethernet ports",
+        "value": "2 x RJ45 10/100/1000Mbps (GbE) Ethernet ports"
+      },
+      {
+        "section": "Device Specifications",
+        "name": "LAN standards",
+        "value": "IEEE 802.3, IEEE 802.3u"
+      },
+      {
+        "section": "Device Specifications",
+        "name": "USB",
+        "value": "3 x USB 2.0 host ports for external USB devices"
+      },
+      {
+        "section": "Device Specifications",
+        "name": "Desktop form factor — Dimensions",
+        "value": "Length: 20.0 cm (7.9\"); Width: 19.6 cm (7.7\"); Height: 16.8 cm (6.6\")"
+      },
+      {
+        "section": "Device Specifications",
+        "name": "Weight",
+        "value": "5.8 kg (12.8 lbs)"
+      },
+      {
+        "section": "External Power Supply",
+        "name": "Input Voltage",
+        "value": "100VAC - 240VAC +/- 10%"
+      },
+      {
+        "section": "Power Consumption",
+        "name": "Maximum",
+        "value": "45 Watts"
+      },
+      {
+        "section": "Network Storage Specifications",
+        "name": "Supported network file protocols",
+        "value": "CIFS/SMB/Rally (Microsoft); NFS (Linux/UNIX); AFP/Bonjour (Apple); FTP, TFTP; HTTP, HTTPS; WebDAV; Windows DFS; SNMP"
+      },
+      {
+        "section": "Network Storage Specifications",
+        "name": "Certifications",
+        "value": "Windows Server 2003 and Windows Server 2008; VMware vSphere ESX4 iSCSI and NFS; Citrix XenServer 5.5, 5.6 (w/ MPIO), iSCSI & NFS"
+      }
+    ],
+    "summary": "LenovoEMC 规格页型号是 StorCenter ix4-200d Cloud Edition，4 盘 SATA II，双千兆。",
+    "basis": "LenovoEMC 手册索引条目为 Iomega StorCenter ix4-200d Network Storage, Cloud Edition。技术规格页标题是 StorCenter ix4-200d Cloud Edition Network Storage。库内型号多了括号里的 (Iomega)，官网名称带 StorCenter 和 Cloud Edition。用户指南 PDF 用 pdftotext 读到标题 Iomega StorCenter ix4-200d。规格数字取自技术规格页，不取用户指南操作章节。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://download.lenovo.com/lenovoemc/na/en/app/answers/detail/a_id/26380.html",
+      "https://download.lenovo.com/lenovoemc/na/en/app/answers/detail/a_id/27157.html",
+      "http://download.lenovo.com/nasupdate/manuals/ix4-200d_cloud/ix4-200d_en_us.pdf"
+    ],
+    "alias": "ix4-200d (Iomega)",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02395",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "联想/Lenovo",
+    "series": "Storage",
+    "model": "SA1210",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有找到 SA1210 的规格页。联想公开的直连盘柜是 SA120。",
+    "basis": "检索 SA1210。Lenovo Press 和 PSREF 有 ThinkServer SA120，型号数字是 120，不是 1210。SA120 的 12 个 3.5 英寸盘位和 2U 尺寸没有写入 SA1210。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://lenovopress.lenovo.com/tips1234-sa120-storage-array",
+      "https://psref.lenovo.com/syspool/Sys/PDF/ThinkServer/ThinkServer_SA120/ThinkServer_SA120_Spec.PDF"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02396",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "联想/Lenovo",
+    "series": "Storage Hyperscale",
+    "model": "J2010 MLK JBOD (Hyperscale)",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有找到写明 J2010 MLK JBOD 整机规格的页面。",
+    "basis": "配件页有 Lenovo J2010 JBOD AC PDB，零件号 4C57A99923，是电源分配板，没有盘位、高度或接口。Lenovo Press 的 D1212、D1224 产品指南正文没有 J2010，也没有 MLK。D1212 的 12 盘和 2U 没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.aztekcomputers.com/4c57a99923-j2010-jbod-ac-pdb-lenovo/p",
+      "https://www.shopblt.com/item/lenovo-j2010-jbod-ac-pdb/lenovo_4c57a99923.html",
+      "https://lenovopress.lenovo.com/lp0512-lenovo-storage-d1212-d1224-drive-enclosures"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02397",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "联想/Lenovo",
+    "series": "Storage Hyperscale",
+    "model": "SJ035S (Hyperscale)",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "联想支持站有 SJ035S (Hyperscale) 产品路径，维修页没有规格表。",
+    "basis": "datacentersupport.lenovo.com 的 Storage Hyperscale / SJ035S 维修页只有导航，没有盘位、控制器或接口。Lenovo Press D4390 产品指南全文没有 SJ035S。D4390 的 4U 90 盘没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://datacentersupport.lenovo.com/gb/en/products/storage/storagehyperscale/sj035s/repair",
+      "https://lenovopress.lenovo.com/lp1681-lenovo-storage-thinksystem-d4390-high-density-expansion-enclosure"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02401",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "联想/Lenovo",
+    "series": "Storwize",
+    "model": "V3000 (Storwize)",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "联想 Storwize 支持清单没有 V3000。",
+    "basis": "联想支持文档标题列出 Flex System V7000 以及 Storwize V3500、V3700、V5000。Lenovo Press 互操作说明列出 Storwize V3700、V5000、V7000，没有 V3000。V3700 和 V5000 的缓存与盘位没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://support.lenovo.com/us/en/solutions/ht115543-supported-hardware-list-device-driver-firmware-and-recommended-software-levels-for-flex-system-v7000-and-storwize-v3500-v3700-and-v5000-for-lenovo",
+      "https://lenovopress.lenovo.com/lp0584-lenovo-storage-interoperability-links",
+      "https://lenovopress.lenovo.com/tips1301-ibm-storwize-v5000-for-lenovo"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02410",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "联想/Lenovo",
+    "series": "SureFiber",
+    "model": "SBOD",
+    "disposition": "写法偏差改名",
+    "official_model": "SureFibre 4Gb/s SBOD",
+    "source_kind": "官网",
+    "source_name": "联想商城",
+    "page_url": "https://item.lenovo.com.cn/product/5510.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "技术规格",
+        "name": "支持硬盘数量",
+        "value": "单柜支持16个FC或SATA硬盘"
+      },
+      {
+        "section": "技术规格",
+        "name": "支持硬盘容量",
+        "value": "146GB (4Gb/s FC,15krpm) 300GB (2Gb/s FC,10krpm) 500GB (SATA, 7200rpm)"
+      },
+      {
+        "section": "技术规格",
+        "name": "风扇和电源",
+        "value": "双冗余、热插拔"
+      },
+      {
+        "section": "技术规格",
+        "name": "外形尺寸",
+        "value": "3U高19英寸机架设备(129.5mm H×482.6mm W×571.5mm D)"
+      }
+    ],
+    "summary": "联想商城 SureFibre940 页的规格块标题是 SureFibre 4Gb/s SBOD，单柜 16 盘、3U。",
+    "basis": "联想商城 SureFibre940 产品页技术规格末段单独列出 SureFibre 4Gb/s SBOD：单柜支持 16 个 FC 或 SATA 硬盘，硬盘容量三档，风扇和电源双冗余、热插拔，外形 3U。同页 SureFibre940 控制器的 8 个 4Gb FC、224 盘和 575,000 IOPS 属于控制器，没有写入 SBOD。SureFibre640 页只把 SBOD 写成 Loop-Switch 架构说明，没有另一套 SBOD 数字。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://item.lenovo.com.cn/product/5510.html",
+      "https://item.lenovo.com.cn/product/5509.html"
+    ],
+    "alias": "SBOD",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02414",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "联想/Lenovo",
+    "series": "ThinkServer",
+    "model": "DXS5000",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有找到 DXS5000 的规格表。",
+    "basis": "集成商产品列表有一行“联想ThinkServer DXS5000分布式存储”，旁边是“大规模横向扩展IP SAN云存储”，没有控制器、盘位或接口。联想 Press 和商城检索没有 DXS5000 规格页。同页 DXS3000 的文字没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://www.tqinfo.cn/product/san_storage.html",
+      "https://lenovopress.lenovo.com/lp0584-lenovo-storage-interoperability-links"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02415",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "联想/Lenovo",
+    "series": "ThinkServer Storage",
+    "model": "SF640",
+    "disposition": "写法偏差改名",
+    "official_model": "SureFibre640",
+    "source_kind": "官网",
+    "source_name": "联想商城",
+    "page_url": "https://item.lenovo.com.cn/product/5509.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "技术规格",
+        "name": "RAID控制器",
+        "value": "Active-Active 双控制器"
+      },
+      {
+        "section": "技术规格",
+        "name": "处理器",
+        "value": "Intel XScale 667MHz RISC存储专用处理器,整合XOR引擎"
+      },
+      {
+        "section": "技术规格",
+        "name": "支持RAID级别",
+        "value": "0、1、3、5和10"
+      },
+      {
+        "section": "技术规格",
+        "name": "LUN数量",
+        "value": "1024"
+      },
+      {
+        "section": "技术规格",
+        "name": "RAID卷组支持最大硬盘数量",
+        "value": "30"
+      },
+      {
+        "section": "技术规格",
+        "name": "主机接口数量",
+        "value": "4个4Gb/s FC 接口(理论带宽1600MB/s)"
+      },
+      {
+        "section": "技术规格",
+        "name": "磁盘通道接口",
+        "value": "4个4Gb/s FC 接口(理论带宽1600MB/s)"
+      },
+      {
+        "section": "技术规格",
+        "name": "外形尺寸",
+        "value": "3U高19英寸机架设备(129.5mm H×482.6mm W×571.5mm D)"
+      },
+      {
+        "section": "技术规格",
+        "name": "重量",
+        "value": "38.5 kg"
+      },
+      {
+        "section": "技术规格",
+        "name": "支持最大硬盘数量",
+        "value": "112"
+      },
+      {
+        "section": "技术规格",
+        "name": "风扇和电源",
+        "value": "双冗余、热插拔"
+      },
+      {
+        "section": "技术规格",
+        "name": "支持硬盘容量",
+        "value": "146GB (4Gb/s FC,15krpm) 300GB (2Gb/s FC,10krpm) 400GB (4Gb/s FC,10krpm) 750GB (SATA, 7200rpm) 1TB (SATA, 7200rpm)"
+      }
+    ],
+    "summary": "联想商城产品名是 SureFibre640，Active-Active 双控，4 个 4Gb FC，最大 112 盘。",
+    "basis": "联想商城标题和 h1 是联想SureFibre640。技术规格段以 SureFibre640 开头。页面正文没有打印 SF640 四个字符。联想知道有《SureFibre 640磁盘阵列快速安装指南V1.0》，空格写法与商城连写对应。SureFibre940 的 8 口 FC 和 224 盘没有写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://item.lenovo.com.cn/product/5509.html",
+      "https://item.lenovo.com.cn/product/8493.html",
+      "https://iknow.lenovo.com.cn/detail/025226"
+    ],
+    "alias": "SF640; SureFibre 640",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02416",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "联想/Lenovo",
+    "series": "ThinkServer Storage",
+    "model": "SF920",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "联想商城对应页标题是 SureFibre920G2，不是不带 G2 的 SF920。",
+    "basis": "联想商城产品名是联想SureFibre920G2光纤磁盘阵列柜。正文同一段里既写 SF920，又写 SF920G2。G2 是代际后缀。没有单独的 SF920 规格列，920G2 页上的 160K IOPS、795MB/s 读和 14 盘 JBOD 没有写入 SF920。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://item.lenovo.com.cn/product/5431.html",
+      "https://item.lenovo.com.cn/product/5509.html",
+      "https://item.lenovo.com.cn/product/5510.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02417",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "联想/Lenovo",
+    "series": "ThinkServer Storage",
+    "model": "SF940",
+    "disposition": "写法偏差改名",
+    "official_model": "SureFibre940",
+    "source_kind": "官网",
+    "source_name": "联想商城",
+    "page_url": "https://item.lenovo.com.cn/product/5510.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "技术规格",
+        "name": "RAID控制器",
+        "value": "Active-Active 双控制器"
+      },
+      {
+        "section": "技术规格",
+        "name": "处理器",
+        "value": "Intel Xeon 2.4GHz, ASIC"
+      },
+      {
+        "section": "技术规格",
+        "name": "控制器缓存/控制器",
+        "value": "1/2/3/4GB，支持电池后备(BBU, Battery Backup Unit)"
+      },
+      {
+        "section": "技术规格",
+        "name": "支持RAID级别",
+        "value": "0、1、3、5和10"
+      },
+      {
+        "section": "技术规格",
+        "name": "LUN数量",
+        "value": "2048"
+      },
+      {
+        "section": "技术规格",
+        "name": "主机接口数量",
+        "value": "8个4Gb/s FC 接口(理论带宽3200MB/s)"
+      },
+      {
+        "section": "技术规格",
+        "name": "磁盘通道接口",
+        "value": "8个4Gb/s FC 接口(理论带宽3200MB/s)"
+      },
+      {
+        "section": "技术规格",
+        "name": "外形尺寸",
+        "value": "4U高19英寸机架设备(175mm H×482mm W×632mm D)"
+      },
+      {
+        "section": "技术规格",
+        "name": "重量",
+        "value": "36.5 kg"
+      },
+      {
+        "section": "技术规格",
+        "name": "支持最大硬盘数量",
+        "value": "224"
+      },
+      {
+        "section": "技术规格",
+        "name": "最大缓存突发读I/O速率",
+        "value": "575,000 IOPS"
+      },
+      {
+        "section": "技术规格",
+        "name": "最大磁盘持续读传输速率",
+        "value": "1680MB/s"
+      }
+    ],
+    "summary": "联想商城产品名是 SureFibre940，4U，8 个 4Gb FC，最大 224 盘。",
+    "basis": "联想商城标题是联想SureFibre940。技术规格段以 SureFibre940 开头，主机和磁盘通道都是 8 个 4Gb/s FC。页面正文没有打印 SF940。同页后面的 SureFibre 4Gb/s SBOD 单柜 16 盘没有写入本型号。SureFibre640 的 4 口 FC 和 112 盘没有写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://item.lenovo.com.cn/product/5510.html",
+      "https://item.lenovo.com.cn/product/5509.html"
+    ],
+    "alias": "SF940",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02419",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "联想/Lenovo",
+    "series": "ThinkServer Storage",
+    "model": "SMS100",
+    "disposition": "完全匹配",
+    "official_model": "SMS100",
+    "source_kind": "官网",
+    "source_name": "联想商城",
+    "page_url": "https://item.lenovo.com.cn/product/5654.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "技术规格",
+        "name": "控制器",
+        "value": "双控制器"
+      },
+      {
+        "section": "技术规格",
+        "name": "主机端口",
+        "value": "4 个用于iSCSI连接的1Gbit/s以太网端口"
+      },
+      {
+        "section": "技术规格",
+        "name": "主机连接",
+        "value": "支持最多255台主机(通过以太网交换机以iSCSI协议连接)"
+      },
+      {
+        "section": "技术规格",
+        "name": "缓存容量",
+        "value": "2GB 缓存，每控制器1GB缓存"
+      },
+      {
+        "section": "技术规格",
+        "name": "逻辑卷(LUN)",
+        "value": "支持最多2,048个LUN"
+      },
+      {
+        "section": "技术规格",
+        "name": "RAID级别",
+        "value": "RAID 0，1，5，6 等"
+      },
+      {
+        "section": "技术规格",
+        "name": "维修插槽",
+        "value": "2个"
+      },
+      {
+        "section": "技术规格",
+        "name": "外形尺寸",
+        "value": "2U高19英寸机架设备 (87mm H×482.6mm W×731.4mm D)"
+      },
+      {
+        "section": "技术规格",
+        "name": "重量",
+        "value": "33公斤(最大)"
+      },
+      {
+        "section": "技术规格",
+        "name": "电源",
+        "value": "800VA(电源开启、正常模式下)"
+      },
+      {
+        "section": "技术规格",
+        "name": "电压",
+        "value": "100-120伏特、200-240伏特"
+      },
+      {
+        "section": "技术规格",
+        "name": "数据应用软件 (标配)",
+        "value": "Lenovo-HDS Copy-on-Write Snapshot软件，可“即写即复制”地创建数据卷快照，每个逻辑卷支持最多15个快照"
+      }
+    ],
+    "summary": "联想商城技术规格写明 Lenovo-HDS Simple Modular Storage 100 (SMS100)，双控，4 个 1Gb iSCSI。",
+    "basis": "联想商城产品页 h1 是 Lenovo-HDS SMS100。技术规格段标题是 Lenovo-HDS Simple Modular Storage 100 (SMS100)，随后是双控制器、4 个 1Gbit/s iSCSI、2GB 缓存。另一条订货配置 SMS100-DC/2GB/SAS300*6 的 6 颗 300GB 硬盘是单次配置，没有写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://item.lenovo.com.cn/product/5654.html",
+      "https://item.lenovo.com.cn/product/8490.html",
+      "https://item.lenovo.com.cn/product/8244.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02420",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "联想/Lenovo",
+    "series": "ThinkServer Storage",
+    "model": "SureATA 308",
+    "disposition": "系列级参数",
+    "official_model": "SureATA308",
+    "source_kind": "三方",
+    "source_name": "ManualLib",
+    "page_url": "https://www.lenovo.com.cn/wiki/article-010390.html",
+    "pdf_url": "http://www.manuallib.com/download/pdf12/LENOVO-SUREATA-SERIES-RAID-USER-MANUAL.PDF",
+    "fields": [
+      {
+        "section": "表2-3",
+        "name": "磁盘接口数目",
+        "value": "8"
+      },
+      {
+        "section": "表2-3",
+        "name": "外形尺寸",
+        "value": "3U x 18.9W x 19.3D"
+      },
+      {
+        "section": "表2-3",
+        "name": "重量",
+        "value": "20.7Kg"
+      },
+      {
+        "section": "表2-3",
+        "name": "支持硬盘数量",
+        "value": "8 HDDs"
+      },
+      {
+        "section": "表2-3",
+        "name": "电源输出",
+        "value": "14Amax@12V，16Amax@5V，250W"
+      },
+      {
+        "section": "表2-3",
+        "name": "CPU",
+        "value": "400MHz RISC 处理器（256KB 二级缓存）"
+      },
+      {
+        "section": "表2-3",
+        "name": "控制器缓存",
+        "value": "支持 128/256/512MB SODIMM SDRAM Cache Memory"
+      },
+      {
+        "section": "表2-3",
+        "name": "RAID 级别",
+        "value": "0、1（0+1）、3、5"
+      },
+      {
+        "section": "表2-3",
+        "name": "磁盘接口特性",
+        "value": "EIDE ATA-100/ATA-133"
+      },
+      {
+        "section": "表2-3",
+        "name": "主机通道数量",
+        "value": "2 Host/Terminal"
+      },
+      {
+        "section": "表2-3",
+        "name": "风扇和电源",
+        "value": "双冗余、可热插拔"
+      },
+      {
+        "section": "表2-3",
+        "name": "温度",
+        "value": "5℃－40℃"
+      }
+    ],
+    "summary": "手册把 8 盘位写成 SureATA 308，订货型号分成 SureATA308A 和 SureATA308F。",
+    "basis": "联想知识库《联想SureATA系列磁盘阵列用户手册V1.0》点名 SureATA308a 与 SureATA312a。官网 webdoc 直链本次返回的是 HTML，不是 PDF。ManualLib 上的同名手册 V1.0 表 2-1 把 8 盘位分成 SureATA308A（SCSI-IDE）和 SureATA308F（Fibre-IDE）。表 2-3 中磁盘接口数目、外形、重量、硬盘数量、电源输出按 SureATA308 与 SureATA312 分列，这里只取 308。CPU、缓存、RAID、磁盘接口、主机通道数量、风扇电源和温度是全系列共用行。主机通道特性 A 为 Ultra160 SCSI、F 为 2Gb/s FC，两列不同，没有合并写入。312 的 12 盘和 28.1Kg 没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.lenovo.com.cn/wiki/article-010390.html",
+      "https://webdoc.lenovo.com.cn/data/2004-07-30/10390/T8VJne8I03wJ7SvI.pdf",
+      "http://www.manuallib.com/download/pdf12/LENOVO-SUREATA-SERIES-RAID-USER-MANUAL.PDF"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  }
+]
