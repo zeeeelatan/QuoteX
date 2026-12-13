@@ -389,6 +389,20 @@ def test_p0_p1_price_collision_fixes_and_dynamic_factors(ctx):
     assert drv_line["qty"] == 2.0 and drv_line["full_qty"] == 4.0
 
     # 模块化磁带库：单模块上限驱动标配（≤3 半高），满配按 ≤2 模块封顶，不用满堆叠 48 驱
+    # 预注入扩展模块部件（正式写库由 apply 脚本完成）
+    if "STO-LIB-EXP" not in ctx.parts:
+        ctx.param_rows.append(StoragePricingParam(
+            sort_order=9990, section="磁带库体", name="P_STO_LIB_EXP",
+            label="模块化磁带库扩展模块", value=86000.0, formula=None, note="IBM官网差额反推", is_section=False,
+        ))
+        ctx.parts["STO-LIB-EXP"] = StoragePricingPart(
+            sort_order=9990, pn="STO-LIB-EXP", part_class="磁带库体",
+            description="模块化磁带库扩展模块(约40槽/可装驱动器/含电源)",
+            apply_brand_coef=True, price_formula="=P_STO_LIB_EXP",
+            price_nature="推算", price_source="IBM官网TS4300差额反推×0.75",
+        )
+        ctx.refresh_formulas()
+
     d_mod = StorageDevice(
         id=905, standard_id="STO-T-TS4300", manufacturer="国际商业机器/IBM", model="TS4300",
         template_id="T-LIB-M", tape_max_drives=48.0, tape_max_slots=640.0,
@@ -398,6 +412,20 @@ def test_p0_p1_price_collision_fixes_and_dynamic_factors(ctx):
     mod_drv = next(x for x in r_mod["bom_lines"] if x["pn"] == "STO-LTO-DRV")
     assert mod_drv["qty"] == 3.0 and mod_drv["full_qty"] == 6.0
     assert "模块化" in (mod_drv.get("sizing_rule") or "")
+    mod_exp = next(x for x in r_mod["bom_lines"] if x["pn"] == "STO-LIB-EXP")
+    assert mod_exp["qty"] == 0.0 and mod_exp["full_qty"] == 1.0
+
+    # 两模块 SKU（80 槽）：标配即含 1 个扩展模块；驱动器标配仍按基础模块 ≤3
+    d_80 = StorageDevice(
+        id=906, standard_id="STO-T-TS4300-80", manufacturer="国际商业机器/IBM", model="TS4300-80",
+        template_id="T-LIB-M", tape_max_drives=6.0, tape_max_slots=80.0,
+        tape_module_max_drives=3.0, tape_module_max_slots=40.0, lto_gen="LTO-9", rack_units=6.0,
+    )
+    r_80 = ctx.compute_device(d_80)
+    exp80 = next(x for x in r_80["bom_lines"] if x["pn"] == "STO-LIB-EXP")
+    assert exp80["qty"] == 1.0 and exp80["full_qty"] == 1.0
+    drv80 = next(x for x in r_80["bom_lines"] if x["pn"] == "STO-LTO-DRV")
+    assert drv80["qty"] == 3.0 and drv80["full_qty"] == 6.0
 
 
 def test_device_own_bom_overrides_template_and_supports_trial(ctx):

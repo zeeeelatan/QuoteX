@@ -573,10 +573,14 @@ class StoragePricingContext:
 
             # 型号级硬件上限驱动 5（P1）：磁带库驱动器数与旧代 LTO 切换
             # 模块化识别：tape_module_max_drives 有值 = 按模块堆叠扩展（如 TS4300）。
-            # 模块化标配按基础模块（半高驱动器 ≤3），满配按至多 2 个模块封顶，避免把满堆叠当模板满配。
+            # 模块化：标配=基础模块（半高驱动器 ≤3）；满配=基础+1 扩展模块（驱动器 ≤2×单模块）。
+            # 若本 SKU 槽位正好落在 (单模块, 2×单模块]（如 TS4300-80），标配即含 1 个扩展模块。
+            # 家族/满堆叠行（槽位 > 2×单模块）标配仍为基础模块，满配仍按 2 模块封顶。
             # 非模块化保持原规则：满配=tape_max_drives，标配=ceil(满配/2)。
             tape_drv = getattr(device, "tape_max_drives", None)
             tape_mod_drv = getattr(device, "tape_module_max_drives", None)
+            tape_mod_slots = getattr(device, "tape_module_max_slots", None)
+            tape_slots = getattr(device, "tape_max_slots", None)
             lto_gen = getattr(device, "lto_gen", None)
             if device.template_id in ("T-LIB-S", "T-LIB-M", "T-LIB-L"):
                 for item in working:
@@ -596,7 +600,7 @@ class StoragePricingContext:
                             item["qty"] = float(d_std)
                             item["full_qty"] = float(d_full)
                             prev_rule = item.get("sizing_rule")
-                            mod_rule = f"模块化单模块{d_mod}驱 · 标配{d_std}/满配{d_full}(≤2模块)"
+                            mod_rule = f"模块化单模块{d_mod}驱 · 标配{d_std}/满配{d_full}(满配≤2模块)"
                             item["sizing_rule"] = f"{prev_rule} · {mod_rule}" if prev_rule else mod_rule
                         elif tape_drv is not None and 1 <= tape_drv <= 64:
                             d_full = int(round(tape_drv))
@@ -606,6 +610,35 @@ class StoragePricingContext:
                             prev_rule = item.get("sizing_rule")
                             item["sizing_rule"] = f"{prev_rule} · 本机{d_full}驱半配" if prev_rule else f"本机{d_full}驱半配"
                         break
+
+                # 模块化：注入扩展模块（STO-LIB-EXP）。满配固定 1；两模块 SKU 标配也为 1。
+                if tape_mod_drv is not None and tape_mod_drv >= 1 and "STO-LIB-EXP" in self.parts:
+                    two_module_sku = (
+                        tape_mod_slots is not None
+                        and tape_slots is not None
+                        and tape_mod_slots >= 1
+                        and tape_slots > tape_mod_slots
+                        and tape_slots <= 2 * tape_mod_slots
+                    )
+                    exp_std = 1.0 if two_module_sku else 0.0
+                    exp_full = 1.0
+                    existing = next((x for x in working if x["pn"] == "STO-LIB-EXP"), None)
+                    if existing:
+                        existing["qty"] = exp_std
+                        existing["full_qty"] = exp_full
+                        existing["sizing_rule"] = (
+                            "两模块SKU标配含扩展" if two_module_sku else "满配=基础+1扩展"
+                        )
+                    else:
+                        working.append({
+                            "pn": "STO-LIB-EXP",
+                            "qty": exp_std,
+                            "full_qty": exp_full,
+                            "is_scalable": True,
+                            "sizing_rule": (
+                                "两模块SKU标配含扩展" if two_module_sku else "满配=基础+1扩展"
+                            ),
+                        })
 
             # 方案A：型号级控制器数覆盖（官方规格核实的单控型号等），引擎机框随之联动
             ctl_override = getattr(device, "controller_count", None)

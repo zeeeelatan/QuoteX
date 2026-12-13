@@ -106,6 +106,7 @@ SPEC_ATTRS: Dict[str, Dict[str, Any]] = {
     "STO-LIB-S": {"spec_level": "小型磁带库（24-48 槽）"},
     "STO-LIB-M": {"spec_level": "中型磁带库（80-200 槽）"},
     "STO-LIB-L": {"spec_level": "大型企业磁带库"},
+    "STO-LIB-EXP": {"spec_level": "模块化磁带库扩展模块（约40槽，可装驱动器，含电源）"},
     "STO-BKP-HEAD-S": {"spec_level": "备份一体机标准控制机头"},
     "STO-BKP-HEAD-H": {"spec_level": "备份一体机高端双控机头"},
     "STO-BKP-SHELF": {"spec_level": "备份一体机外接扩展柜（含盘）"},
