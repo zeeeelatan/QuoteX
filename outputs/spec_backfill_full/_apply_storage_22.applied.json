@@ -1,0 +1,1335 @@
+[
+  {
+    "standard_id": "STO-00439",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "CLS",
+    "model": "CLS D2024",
+    "disposition": "待核",
+    "official_model": "D2024",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "戴尔白皮书支持交换机表里的型号是 Celestica D2024，库内写成 CLS D2024。",
+    "basis": "Dell InfoHub《Dell PowerScale: Ethernet Back-end Network Overview》（H16346，表 Supported back-end switches）厂商列 Celestica、型号列 D2024，原生速率 10 GbE，支持速率 10, 40 GbE，EOL 5/5/2023。当前后端交换机清单 KB 000195220 只列到 Celestica D4040、D2060、D2040，没有 D2024，也没有字符串 CLS D2024。系列字段已是 CLS，型号再带 CLS 属于系列名重复粘在型号前。CLS 与 Celestica 不是大小写、空格、连字符或订货码前后缀，不改名，不把 D2024 行的速率写进本型号。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.dell.com/en-us/infohub/articles/dell-powerscale-ethernet-back-end-network-overview",
+      "https://www.dell.com/support/kbdoc/en-us/000195220/powerscale-current-target-os-for-switches-used-as-isilon-backend",
+      "https://www.dell.com/support/manuals/en-us/isilon-onefs/ifs_pub_software_hardware_compatibility_guide/internal-network-switches-and-life-cycle-dates?guid=guid-81336e3b-aa1f-4914-8cf2-dbf23b0b0e00&lang=en-us"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00392",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Celerra",
+    "model": "NS-20",
+    "disposition": "待核",
+    "official_model": "NS20",
+    "source_kind": "三方",
+    "source_name": "Computer Weekly",
+    "page_url": "https://www.computerweekly.com/news/2240079269/NAS-appliance-specifications",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Product Snapshot #10",
+        "name": "Raw Storage Capacity",
+        "value": "NS20 stores up to 40 TBs raw (RAID 1 active/active config). With the Fibre Channel Option, raw capacity increases to 45TB"
+      },
+      {
+        "section": "Product Snapshot #10",
+        "name": "Usable Storage Capacity",
+        "value": "NS20 stores up to 10 TB useable IP Storage per active blade, or 20 TBs usable for an active/active config."
+      },
+      {
+        "section": "Product Snapshot #10",
+        "name": "Total Number of Disks",
+        "value": "60 disks"
+      },
+      {
+        "section": "Product Snapshot #10",
+        "name": "Disk Types Supported",
+        "value": "146 GB and 300 GB 10K rpm FC drives; 73 GB, 146 GB and 300 GB 15K rpm FC drives; 500 GB and 750 GB SATA II 7200 rpm drives"
+      },
+      {
+        "section": "Product Snapshot #10",
+        "name": "RAID Support",
+        "value": "RAID 1, 3, 5, 6"
+      },
+      {
+        "section": "Product Snapshot #10",
+        "name": "Onboard Cache",
+        "value": "4 GB RAM per blade"
+      },
+      {
+        "section": "Product Snapshot #10",
+        "name": "File Systems Supported",
+        "value": "Extended Universal File System (UxFS)"
+      },
+      {
+        "section": "Product Snapshot #10",
+        "name": "Network Protocols Supported",
+        "value": "NFS v2, v3, & v4, CIFS, FTP, SNMP, NDMP, NTP, SNTP, TFTP, iSCSI, Fibre Channel"
+      },
+      {
+        "section": "Product Snapshot #10",
+        "name": "Connectivity",
+        "value": "NS20: 4 copper GigE ports per blade, maximum 8 ports; 8 optional 4Gb/s Fibre Channel Ports for Host Access"
+      },
+      {
+        "section": "Product Snapshot #10",
+        "name": "Form Factor",
+        "value": "NS20 - Minimum - 7U"
+      }
+    ],
+    "summary": "库内 NS-20 与厂商规格快照上的 Celerra NS20 是同一台入门多协议存储，差别是连字符。快照写明最多 60 块盘、每刀片 4 GB 内存、最低 7U。",
+    "basis": "戴尔新闻稿把产品写成 Celerra NS20，没有连字符。规格取 Computer Weekly 2007-08 的 Product Snapshot #10，标题是 EMC Celerra IP Storage - Celerra NS20，文内容量、盘数和端口都写 NS20。未抄同页 Snapshot #12 的 NS80。该页给出的详细规格链接 www.emc.com/celerra 已不可用，戴尔官网没有留下可下载的 NS20 规格表，故来源记三方。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.computerweekly.com/news/2240079269/NAS-appliance-specifications",
+      "https://www.dell.com/en-us/dt/corporate/newsroom/announcements/2007/07/07162007-5183.htm",
+      "http://demartek.principledtechnologies.com/Reports_Free/Demartek_Celerra_NS20_Whitepaper_2007-07.pdf"
+    ],
+    "alias": "NS-20",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 10,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-00393",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Celerra",
+    "model": "NS-350",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "能对上 Celerra NS350 这个名字，但没有读到可逐项抄录的规格表。",
+    "basis": "Park Place 的 EOSL 页标题为 Celerra NS-350，只写停服日期和“1 or 2 Data Movers”，没有规格表。检索没有找到 EMC specification sheet 或用户指南中带 NS350/NS-350 列的 PDF。停产不作为删除。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.parkplacetechnologies.com/eosl/emc/celerra-ns350/",
+      "https://www.parkplacetechnologies.com/eosl/family/celerra/",
+      "https://eol.network/dell/celerra-ns"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-00398",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Celerra",
+    "model": "NS-500",
+    "disposition": "待核",
+    "official_model": "NS500",
+    "source_kind": "三方",
+    "source_name": "StudyLib",
+    "page_url": "https://studylib.net/doc/5539335/emc-nas-product-overview",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "NS Series/Integrated: NS700 / NS500",
+        "name": "Single Data Mover",
+        "value": "Online upgrade to dual"
+      },
+      {
+        "section": "NS Series/Integrated: NS700 / NS500",
+        "name": "Dual Data Mover",
+        "value": "Automatic failover"
+      },
+      {
+        "section": "NS Series/Integrated: NS700 / NS500",
+        "name": "Dual Data Mover",
+        "value": "High performance"
+      },
+      {
+        "section": "Usable capacity (Fibre Channel, ATA)",
+        "name": "NS500 Single Data Mover",
+        "value": "8 TB"
+      },
+      {
+        "section": "Usable capacity (Fibre Channel, ATA)",
+        "name": "NS500 Dual Data Mover",
+        "value": "16 TB"
+      },
+      {
+        "section": "NS Series/Integrated: NS700 / NS500",
+        "name": "Upgrade",
+        "value": "All upgradeable to gateway"
+      }
+    ],
+    "summary": "库内 NS-500 对应 EMC 2005 年 NAS 产品概览里的集成型 NS500。该页给 NS500 的可用容量是单 Data Mover 8 TB、双 Data Mover 16 TB。",
+    "basis": "StudyLib 转载的 EMC NAS Product Overview（Copyright 2005 EMC）在 “NS Series/Integrated: NS700 / NS500” 下把容量分开写。NS500 的两行是 Single Data Mover: 8 TB、Dual Data Mover: 16 TB。工作模式子弹在 NS700/NS500 共同标题下，原样保留；未抄 NS700 的 16 TB/32 TB。连字符差异按写法偏差改名。这不是完整规格表，没有处理器和端口列。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "低",
+    "searched_urls": [
+      "https://studylib.net/doc/5539335/emc-nas-product-overview",
+      "https://spec.org/sfs97r1/results/res2004q3/sfs97r1-20040816-00193.html",
+      "https://esemanal.mx/2004/09/celerra_combina_nas_y_san/"
+    ],
+    "alias": "NS-500",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 6,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-00399",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Celerra",
+    "model": "NS-501",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "只看到 NS501G 一类网关零件名，没有不带 G 的 NS-501 规格表。",
+    "basis": "硬件维护商型号表出现 EMC CELERRA NS501G NAS Head。G 在这里是网关后缀，不是同一代 Gen 的另一种写法。NS-501 与 NS501G、NS500 都不是大小写、空格或连字符差别，不改名，也不把 NS500 的容量写进来。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.hardwarewartung.com/en/emc-celerra-en/",
+      "https://eol.network/dell/celerra-ns",
+      "https://studylib.net/doc/5539335/emc-nas-product-overview"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00400",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Celerra",
+    "model": "NS-600",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有找到可核对到 NS600 或 NS-600 的规格表或规格 PDF。",
+    "basis": "Network World 与 iThome 有 NS600 评测，论坛和杂志评测不采用。EMC 2005 NAS 概览幻灯片列出 NS500、NS700、NS704，没有 NS600 的规格列。未找到 specification sheet。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.networkworld.com/article/889226/data-center-emc-s-celerra-ns600.html",
+      "https://www.ithome.com.tw/review/30548",
+      "https://studylib.net/doc/5539335/emc-nas-product-overview"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-00401",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Celerra",
+    "model": "NS-700",
+    "disposition": "写法偏差改名",
+    "official_model": "NS700",
+    "source_kind": "三方",
+    "source_name": "Alimartech",
+    "page_url": "http://www.alimartech.com/pdfs/EMC%20Celerra%20NS700%20Series.pdf",
+    "pdf_url": "http://www.alimartech.com/pdfs/EMC%20Celerra%20NS700%20Series.pdf",
+    "fields": [
+      {
+        "section": "Architecture",
+        "name": "Data Mover configurations",
+        "value": "NS700 and NS700G products support both single and dual Data Mover configurations. Dual Data Mover configurations can be deployed in Primary/Primary mode for performance-oriented environments or Primary/Standby for additional hardware availability protection."
+      },
+      {
+        "section": "Architecture",
+        "name": "Each Data Mover CPUs",
+        "value": "Dual 3.0 GHz Pentium IV CPUs"
+      },
+      {
+        "section": "Architecture",
+        "name": "Each Data Mover RAM",
+        "value": "4 GB Double Data Rate RAM (266 MHz)"
+      },
+      {
+        "section": "Architecture",
+        "name": "Each Data Mover Fibre Channel",
+        "value": "2x2 Gbps Fibre Channel ports for array/switch connectivity"
+      },
+      {
+        "section": "Architecture",
+        "name": "Each Data Mover Ethernet",
+        "value": "6 10/100/1000 BaseT ports"
+      },
+      {
+        "section": "Architecture",
+        "name": "Each Data Mover optical",
+        "value": "2 optical Gigabit Ethernet ports"
+      },
+      {
+        "section": "Architecture",
+        "name": "Control Station",
+        "value": "Single control station for NS700 and NS700G"
+      },
+      {
+        "section": "Array Connectivity",
+        "name": "Integrated storage",
+        "value": "NS700/NS704 come with integrated storage."
+      },
+      {
+        "section": "Dimensions",
+        "name": "Height",
+        "value": "14.00 in. (35.56 cm), 8 NEMA units (U), including mounting rails"
+      },
+      {
+        "section": "Dimensions",
+        "name": "Width",
+        "value": "17.5 in. (44.45 cm); mounting bars fit standard 19-inch NEMA cabinets"
+      },
+      {
+        "section": "Dimensions",
+        "name": "Depth",
+        "value": "Front door to rear: 27.57 in. (70.02 cm)"
+      },
+      {
+        "section": "Dimensions",
+        "name": "Weight",
+        "value": "SPE (max): 230 lbs (104.4 kg) (fully configured)"
+      }
+    ],
+    "summary": "库内 NS-700 对应规格表上的集成型 NS700。单或双 Data Mover，高度 8U，满配 SPE 最重 230 磅。",
+    "basis": "Alimartech 转载 EMC Specification Sheet C1088.3《EMC NS700 Series Network-Attached Storage》。标题与正文使用 NS700，没有连字符。Data Mover 硬件是系列共用描述；高度和重量只取尺寸表 NS700 列，未抄 NS700G、NS704、NS704G 列。电源小节没有按型号分开，未写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://www.alimartech.com/pdfs/EMC%20Celerra%20NS700%20Series.pdf",
+      "http://www.sansky.net/files/C1088.1_NS700_ss_LDV.pdf"
+    ],
+    "alias": "NS-700",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "NS700",
+    "alias_written": "NS-700",
+    "pdf_filename": "存储-戴尔_易安信/EMC_Celerra_NS700_Series.pdf",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 3618,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-00402",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Celerra",
+    "model": "NS-702",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "零件站出现 NS702G，没有不带 G 的 NS-702 整机规格表。",
+    "basis": "itinstock 列出订货码 NS702G-4-A-FD，说明是 CX600 存储处理器组件，不是型号 NS-702。NS700 规格表的型号是 NS700、NS700G、NS704、NS704G，没有 NS702 或 NS-702。不能把 NS704 的四 Data Mover 或 NS700 的尺寸写到 NS-702。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://www.alimartech.com/pdfs/EMC%20Celerra%20NS700%20Series.pdf",
+      "https://itinstock.com/emc-xpen-ns702g-4-a-fd-dell-0u632-storage-processor-cx600-fibre-channel-fc-san-3297-p.asp",
+      "https://www.hardwarewartung.com/en/emc-celerra-en/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00403",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Celerra",
+    "model": "NS-704",
+    "disposition": "写法偏差改名",
+    "official_model": "NS704",
+    "source_kind": "三方",
+    "source_name": "Alimartech",
+    "page_url": "http://www.alimartech.com/pdfs/EMC%20Celerra%20NS700%20Series.pdf",
+    "pdf_url": "http://www.alimartech.com/pdfs/EMC%20Celerra%20NS700%20Series.pdf",
+    "fields": [
+      {
+        "section": "Architecture",
+        "name": "Data Movers",
+        "value": "The NS704 and NS704G models feature four Data Movers in N+1 availability configurations."
+      },
+      {
+        "section": "Architecture",
+        "name": "Each Data Mover CPUs",
+        "value": "Dual 3.0 GHz Pentium IV CPUs"
+      },
+      {
+        "section": "Architecture",
+        "name": "Each Data Mover RAM",
+        "value": "4 GB Double Data Rate RAM (266 MHz)"
+      },
+      {
+        "section": "Architecture",
+        "name": "Each Data Mover Fibre Channel",
+        "value": "2x2 Gbps Fibre Channel ports for array/switch connectivity"
+      },
+      {
+        "section": "Architecture",
+        "name": "Each Data Mover Ethernet",
+        "value": "6 10/100/1000 BaseT ports"
+      },
+      {
+        "section": "Architecture",
+        "name": "Each Data Mover optical",
+        "value": "2 optical Gigabit Ethernet ports"
+      },
+      {
+        "section": "Architecture",
+        "name": "Control Station",
+        "value": "Dual control stations supported on NS704 and NS704G"
+      },
+      {
+        "section": "Array Connectivity",
+        "name": "Integrated storage",
+        "value": "NS700/NS704 come with integrated storage."
+      },
+      {
+        "section": "Dimensions",
+        "name": "Height",
+        "value": "21.00 in. (53.34 cm), 12 NEMA units (U), including mounting rails"
+      },
+      {
+        "section": "Dimensions",
+        "name": "Width",
+        "value": "17.5 in. (44.45 cm); mounting bars fit standard 19-inch NEMA cabinets"
+      },
+      {
+        "section": "Dimensions",
+        "name": "Depth",
+        "value": "Front door to rear: 27.57 in. (70.02 cm)"
+      },
+      {
+        "section": "Dimensions",
+        "name": "Weight",
+        "value": "SPE (max): 345 lbs (156.6 kg) (fully configured)"
+      }
+    ],
+    "summary": "库内 NS-704 对应规格表上的 NS704。四个 Data Mover 按 N+1 配置，高度 12U，满配 SPE 最重 345 磅。",
+    "basis": "同一份 C1088.3。四 Data Mover、双控制站和 12U/345 磅只取写明 NS704 的句子和尺寸表 NS704 列。未抄 NS700 的 8U 与 230 磅，也未抄 NS704G 列。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://www.alimartech.com/pdfs/EMC%20Celerra%20NS700%20Series.pdf",
+      "http://www.sansky.net/files/C1088.1_NS700_ss_LDV.pdf"
+    ],
+    "alias": "NS-704",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "NS704",
+    "alias_written": "NS-704",
+    "pdf_filename": "存储-戴尔_易安信/EMC_Celerra_NS700_Series.pdf",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 3620,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-00404",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Celerra",
+    "model": "NS-80",
+    "disposition": "待核",
+    "official_model": "NS80",
+    "source_kind": "三方",
+    "source_name": "Computer Weekly",
+    "page_url": "https://www.computerweekly.com/news/2240079269/NAS-appliance-specifications",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Product Snapshot #12",
+        "name": "Raw Storage Capacity",
+        "value": "NS80 stores up to 96 TBs raw (RAID 1 config 3 active/1 passive config)"
+      },
+      {
+        "section": "Product Snapshot #12",
+        "name": "Usable Storage Capacity",
+        "value": "NS80 stores up to 20 useable TB per active blade or 60 TBs usable for a 3+1 active/passive config."
+      },
+      {
+        "section": "Product Snapshot #12",
+        "name": "Total Number of Disks",
+        "value": "240 disks"
+      },
+      {
+        "section": "Product Snapshot #12",
+        "name": "Disk Types Supported",
+        "value": "146 GB and 300 GB 10K rpm FC drives; 73 GB, 146 GB and 300 GB 15K rpm FC drives; 500 GB and 750 GB SATA II 7200 rpm drives"
+      },
+      {
+        "section": "Product Snapshot #12",
+        "name": "RAID Support",
+        "value": "RAID 1, 3, 5, 6"
+      },
+      {
+        "section": "Product Snapshot #12",
+        "name": "Onboard Cache",
+        "value": "4 GB RAM per blade"
+      },
+      {
+        "section": "Product Snapshot #12",
+        "name": "File Systems Supported",
+        "value": "Extended Universal File System (UxFS)"
+      },
+      {
+        "section": "Product Snapshot #12",
+        "name": "Network Protocols Supported",
+        "value": "NFS v2, v3, & v4, CIFS, FTP, SNMP, NDMP, NTP, SNTP, TFTP, iSCSI"
+      },
+      {
+        "section": "Product Snapshot #12",
+        "name": "Connectivity",
+        "value": "NS80: 6 copper and 2 optical GigE ports per blade, 10GbE optical port connectivity add on option for a maximum of up to 36 ports"
+      },
+      {
+        "section": "Product Snapshot #12",
+        "name": "Form Factor",
+        "value": "NS80 - Minimum - 19U"
+      }
+    ],
+    "summary": "库内 NS-80 对应快照上的 Celerra NS80。最多 240 块盘，每活动刀片 20 TB 可用，3+1 时 60 TB，最低 19U。",
+    "basis": "Computer Weekly Product Snapshot #12 标题为 EMC Celerra IP Storage - Celerra NS80。容量、盘数、端口和高度都写在 NS80 名下。未使用 Snapshot #10 的 NS20 数字。戴尔官网没有检索到可打开的 NS80 规格表；Scribd 上有 C1154 标题但没有读到正文，未把那份未打开的 PDF 数字写入。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.computerweekly.com/news/2240079269/NAS-appliance-specifications",
+      "https://www.scribd.com/doc/235732109/c1154-Celerra-Ns80-Series-Ip-Storage",
+      "https://www.parkplacetechnologies.com/eosl/emc/celerra-ns80/"
+    ],
+    "alias": "NS-80",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 10,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-00405",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Celerra",
+    "model": "NS-80G",
+    "disposition": "待核",
+    "official_model": "NS80G",
+    "source_kind": "三方",
+    "source_name": "Computer Weekly",
+    "page_url": "https://www.computerweekly.com/news/2240022033/NAS-gateway-specifications",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Product Snapshot",
+        "name": "Product",
+        "value": "EMC Corp.; Celerra NS40G/NS80G NAS gateway"
+      },
+      {
+        "section": "External Storage",
+        "name": "NS80G usable capacity",
+        "value": "The NS80G supports up to 60 TB usable per system."
+      },
+      {
+        "section": "Onboard Cache",
+        "name": "NS80G cache",
+        "value": "the NS80G has up to 24 GB"
+      },
+      {
+        "section": "Internal Storage",
+        "name": "Gateway storage",
+        "value": "The EMC Celerra gateway systems exclusively use external storage via a SAN connection to an EMC CLARiiON and Symmetrix storage systems."
+      },
+      {
+        "section": "RAID Support",
+        "name": "RAID levels",
+        "value": "The Celerra gateway systems provide multiple RAID levels and disk types in a single array, and support RAID levels 1, 3, 5 and 10, depending on the storage platform."
+      },
+      {
+        "section": "Operating System",
+        "name": "Client access",
+        "value": "The Celerra products support NAS and iSCSI access from clients running UNIX, Windows, Linux, Novell (iSCSI only), Mac (NAS only)"
+      }
+    ],
+    "summary": "库内 NS-80G 对应网关快照里的 NS80G。该句写明系统可用容量最多 60 TB，缓存最多 24 GB，后端走 SAN 上的 CLARiiON 或 Symmetrix。",
+    "basis": "Computer Weekly《NAS gateway specifications》的第一则快照标题同时包含 NS40G/NS80G。60 TB 与 24 GB 是原文里点名 NS80G 的分句，未写入同句中 NS40G 的 32 TB 和 8 GB。SAN 连接和 RAID 是这一则网关快照的共用句。连字符差异按写法偏差改名。未使用集成型 NS80 快照的 240 盘和 19U。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.computerweekly.com/news/2240022033/NAS-gateway-specifications",
+      "https://www.computerweekly.com/news/2240079269/NAS-appliance-specifications",
+      "https://www.parkplacetechnologies.com/eosl/emc/celerra-ns80g/"
+    ],
+    "alias": "NS-80G",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 6,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-00396",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Celerra",
+    "model": "NS42G-A-FD",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "经销商把相近订货码 NS42G-B-FD 标成 NS40G，没有看到 NS42G-A-FD 的规格行。",
+    "basis": "Avanti 的零件页标题是 EMC Celerra NS40G - NAS server (NS42G-B-FD)，另有 NS41G-A-FD。A 与 B 不是已说明的同一型号电源后缀。NS40 规格表 H2272.3 写的是 NS40/NS40G，正文没有 NS42G-A-FD。不把 NS40G 的 X-Blade 规格写入这个订货码。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://store.avantiglobalresources.com/ns42g-b-fd",
+      "https://www.baseitltd.com/assets/uploaded/files/documents/emccelerrans40datasheet.pdf",
+      "https://www.orangehardwares.com/products/emc-100-561-923-storage-processor-for-ns42g"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-00407",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Celerra",
+    "model": "NSD-960",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "停服清单把 NSD-960 和 NS-960 分成两行，但没有 NSD-960 自己的规格表。",
+    "basis": "eol.network 与 CDS 的停服表同时列出 Celerra NS-960 和 Celerra NSD-960。经销商零件 NSD960-DME0 的页面标题是 EMC Celerra NS-960 的 Data Mover Enclosure，不是整机型号 NSD-960。多出来的 D 不是连字符或订货码前后缀。EMC 规格表 H6035.3 的标题是 NS-960，正文没有 NSD-960。不把 NS-960 的 960 盘和 X-Blade 规格写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://eol.network/dell/celerra-ns",
+      "https://www.cds.net/eosl",
+      "https://www.baseitltd.com/assets/uploaded/files/documents/emccelerra-ns960-spec-sheet.pdf",
+      "https://store.avantiglobalresources.com/nsd960-dme0"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-00411",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Celerra",
+    "model": "NX4FC",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网和规格转载写的是 Celerra NX4，没有型号字符串 NX4FC。",
+    "basis": "戴尔法文对照表和 Elite.Parts 转载的 NX4 数据表标题都是 Celerra NX4。FC 不是已说明的电源选配后缀，页面也没有把 NX4FC 写成 NX4 的订货写法。不把 NX4 的盘数和 X-Blade 数量写入 NX4FC。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://i.dell.com/sites/csdocuments/Business_solutions_brochures_Documents/fr/fr/ds612-dell-emc-ns-nx-unified-storage_fr.pdf",
+      "https://www.elite.parts/emc/celerra%20nx4",
+      "https://techhead.co/files/h6861-introduction-celerra-unified-storage-wp.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00442",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Connectrix",
+    "model": "DS-16B",
+    "disposition": "待核",
+    "official_model": "DS-16B",
+    "source_kind": "官网",
+    "source_name": "Dell Support",
+    "page_url": "https://www.dell.com/support/kbdoc/en-us/000082340/emc112746-brocade-switch-types-versus-asic-versus-fos-family-code",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Switchtype table",
+        "name": "Switchtype",
+        "value": "2.y"
+      },
+      {
+        "section": "Switchtype table",
+        "name": "DELL Technologies / Brocade assignment / port / speed",
+        "value": "DS-16B / 2800 series / 16 port / 1 Gbit.sec"
+      },
+      {
+        "section": "Switchtype table",
+        "name": "FOS - / NOS -Family",
+        "value": "2.x"
+      },
+      {
+        "section": "Switchtype table",
+        "name": "ASIC",
+        "value": "LOOM"
+      }
+    ],
+    "summary": "戴尔支持库的 Brocade 交换机类型表把 DS-16B 标成 2800 系列，16 口、1 Gbit/sec。",
+    "basis": "KB 000082340 的 switchtype 2.y 一行原文是 DS-16B / 2800 series / 16 port / 1 Gbit.sec，与库内型号大小写一致。同表 6.y 还有 DS-16b，并注明 includes parity checking on all paths，端口和速率相同。字段只取大小写一致的 2.y 行，不把 6.y 的校验说明写进来。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.dell.com/support/kbdoc/en-us/000082340/emc112746-brocade-switch-types-versus-asic-versus-fos-family-code",
+      "https://manuals.plus/m/b2861150e255b858029b068dec0bcda49d728331c7dca8ee0c0da562c7399edd.pdf"
+    ],
+    "alias": "Connectrix DS-16B",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 4,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-00443",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Connectrix",
+    "model": "DS-200B",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官方 Brocade 类型表没有 DS-200B。经销商页面把 16 口和 24 口、200 与 200E 说成不同的东西。",
+    "basis": "KB 000082340 把 SW200E (Stealth) 标成 DS-220B，16 port，1、2、4 Gbit/sec，表中没有 DS-200B。maximummidrange 既写 DS-200B 等于 Brocade 200，又在同页把 DS-220B 写成 Brocade 200E；vertical-enterprise 则把 DS-200B 写成 Brocade 200E、最多 16 口。几份三方说明互相冲突，不能选定一份写入，也不把 DS-220B 的行抄过来。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.dell.com/support/kbdoc/en-us/000082340/emc112746-brocade-switch-types-versus-asic-versus-fos-family-code",
+      "https://www.maximummidrange.com/DS-200B.html/",
+      "https://vertical-enterprise.com/store/ds-200b-brocade-emc-8-24-port-4-gbit-sec-san-switch/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00444",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Connectrix",
+    "model": "DS-220B",
+    "disposition": "待核",
+    "official_model": "DS-220B",
+    "source_kind": "官网",
+    "source_name": "Dell Support",
+    "page_url": "https://www.dell.com/support/kbdoc/en-us/000082340/emc112746-brocade-switch-types-versus-asic-versus-fos-family-code",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Switchtype table",
+        "name": "Switchtype",
+        "value": "34.y"
+      },
+      {
+        "section": "Switchtype table",
+        "name": "DELL Technologies / Brocade assignment / port / speed",
+        "value": "DS-220B / SW200E (Stealth) / 16 port / 1, 2, 4 Gbit.sec"
+      },
+      {
+        "section": "Switchtype table",
+        "name": "FOS - / NOS -Family",
+        "value": "5.x"
+      },
+      {
+        "section": "Switchtype table",
+        "name": "ASIC",
+        "value": "Goldeneye"
+      }
+    ],
+    "summary": "戴尔支持库把 DS-220B 标成 Brocade SW200E，16 口，端口速率 1、2、4 Gbit/sec。",
+    "basis": "KB 000082340 的 switchtype 34.y 一行型号为 DS-220B，与库内字符串一致。未采用经销商把 DS-200B 说成 200E 的页面。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.dell.com/support/kbdoc/en-us/000082340/emc112746-brocade-switch-types-versus-asic-versus-fos-family-code",
+      "https://www.scribd.com/document/1006380454/EMC-SAN-Product-Description-Guide"
+    ],
+    "alias": "Connectrix DS-220B",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 4,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-00445",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Connectrix",
+    "model": "DS-24M2",
+    "disposition": "待核",
+    "official_model": "DS-24M2",
+    "source_kind": "三方",
+    "source_name": "ManualsLib",
+    "page_url": "https://www.manualslib.com/manual/1647043/Emc-Connectrix-Ds-24m2.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Switch Operating Features",
+        "name": "Product",
+        "value": "This chapter introduces the operating features of the EMC Connectrix DS-24M2 2 Gb/s fabric switch, including hardware features and components."
+      },
+      {
+        "section": "Overview",
+        "name": "Mounting",
+        "value": "The DS-24M2 can be installed on a table or desk top, mounted in an EMC EC-1200 equipment cabinet, or mounted in any standard 19-inch equipment rack."
+      },
+      {
+        "section": "Overview",
+        "name": "Bandwidth",
+        "value": "The DS-24M2 implements Fibre Channel technology that provides high-performance scalable bandwidth (2 Gb/s), highly available operation, and high device population."
+      },
+      {
+        "section": "Hardware Features",
+        "name": "Role",
+        "value": "The DS-24M2 is an enterprise-class Fibre Channel switch that provides high performance, high-availability connectivity, and enterprise-class manageability for an Open Systems environment."
+      },
+      {
+        "section": "Hardware Features",
+        "name": "Ports",
+        "value": "The DS-24M2 provides 24 Fibre Channel G_Ports for attachment to device N_Ports or NL_Ports, or switch E_Ports, through fiber-optic links."
+      },
+      {
+        "section": "Rear Panel",
+        "name": "Modules",
+        "value": "The switch rear panel includes two power supply modules and an RS-232 maintenance port."
+      },
+      {
+        "section": "Power Supplies",
+        "name": "Assemblies",
+        "value": "The switch contains two power supply assemblies with internal cooling fans."
+      },
+      {
+        "section": "Specifications",
+        "name": "Input voltage",
+        "value": "90 to 264 VAC, 47 to 63 Hz"
+      },
+      {
+        "section": "Specifications",
+        "name": "Average Power",
+        "value": "120Vrms Irms = 1.61 A; 220Vrms Irms = 0.94 A"
+      }
+    ],
+    "summary": "Connectrix DS-24M2 是 2 Gb/s 光纤交换机，提供 24 个 G_Port，后部两块电源和一个 RS-232 维护口。",
+    "basis": "ManualsLib 转载 EMC《Connectrix DS-24M2 Fibre Channel Switch User Guide》P/N 069001203 REV A02。端口、带宽和电源句子都写 DS-24M2。FlexPort 那一句在网页抽取里被截断，未写入。该站 PDF 直链返回 403，文字来自手册页抽取。EMC SAN Product Description Guide 只在 M 系列名单里点到 DS-24M2，没有单独规格段，未用那一句代替手册。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.manualslib.com/manual/1647043/Emc-Connectrix-Ds-24m2.html",
+      "https://www.scribd.com/document/1006380454/EMC-SAN-Product-Description-Guide"
+    ],
+    "alias": "Connectrix DS-24M2",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 9,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-00447",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Connectrix",
+    "model": "DS-32B",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "规格表和戴尔类型表写的是 DS-32B2，不是 DS-32B。",
+    "basis": "filibeto.org 上的 EMC 规格表文件名含 ds_32B，标题是 EMC Connectrix DS-32B2，文档号 L975.3，写 32 个通用端口。KB 000082340 的 12.1 行是 DS-32B2 / 3900 series / 32 port / 1, 2 Gbit.sec。末尾的 2 不是连字符，也不把 DS-32B2 改成 DS-32B。不抄 DS-32B2 的端口速率。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.filibeto.org/sun/lib/nonsun/emc/connectrix_ds_32B_ss.pdf",
+      "https://www.dell.com/support/kbdoc/en-us/000082340/emc112746-brocade-switch-types-versus-asic-versus-fos-family-code",
+      "https://manuals.plus/m/233b3d862798317269d6fb283e7f4e671b57dcd93903052e0da35c62caf487db.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00449",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Connectrix",
+    "model": "DS-32M2",
+    "disposition": "待核",
+    "official_model": "DS-32M2",
+    "source_kind": "三方",
+    "source_name": "ManualsLib",
+    "page_url": "https://www.manualslib.com/manual/1658540/Emc-Connectrix-Ds-32m2.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Overview",
+        "name": "Product",
+        "value": "The Connectrix DS-32M2 is a 32-port Fibre Channel switch that provides high-performance connections between computers, storage devices, and other peripherals in an Open Systems Fibre Channel switched network."
+      },
+      {
+        "section": "Fibre Channel Ports",
+        "name": "Front panel",
+        "value": "The front panel provides 32 G_Ports that transmit or receive data at 2.125 Gbps."
+      },
+      {
+        "section": "Fibre Channel Ports",
+        "name": "Port type",
+        "value": "The G_Port can function as either an F_Port (fabric port) or an E_Port (expansion port). If the G_Port is attached to an N_Port (on an end device), it functions as an F_Port."
+      },
+      {
+        "section": "Specifications",
+        "name": "Input voltage",
+        "value": "100 to 230 VAC, 47 to 63 Hz"
+      },
+      {
+        "section": "Specifications",
+        "name": "Current",
+        "value": "Plan for single-phase or phase-to-phase connections and 5-amp dedicated service."
+      },
+      {
+        "section": "Specifications",
+        "name": "Average Power",
+        "value": "120Vrms Irms = 1.61 A; 220Vrms Irms = 0.94 A"
+      }
+    ],
+    "summary": "Connectrix DS-32M2 是 32 口光纤交换机，前面板 32 个 G_Port，端口速率最高 2.125 Gbps。",
+    "basis": "ManualsLib 转载 EMC《Connectrix DS-32M2 Fibre Channel Switch User Guide》P/N 069001176 REV A01。端口数和 2.125 Gbps 写在 DS-32M2 章节。未使用 DS-32B2 规格表。PDF 直链被站点拒绝，文字来自手册页。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.manualslib.com/manual/1658540/Emc-Connectrix-Ds-32m2.html",
+      "https://www.filibeto.org/sun/lib/nonsun/emc/connectrix_ds_32B_ss.pdf"
+    ],
+    "alias": "Connectrix DS-32M2",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 6,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-00450",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Connectrix",
+    "model": "DS-4100B",
+    "disposition": "待核",
+    "official_model": "DS-4100B",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://www.dell.com/support/kbdoc/en-us/000082340/emc112746-brocade-switch-types-versus-asic-versus-fos-family-code",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Switchtype table",
+        "name": "Switchtype",
+        "value": "32.y"
+      },
+      {
+        "section": "Switchtype table",
+        "name": "DELL Technologies / Brocade assignment / port / speed",
+        "value": "DS-4100B / 4100 series (Pulsar) / 32 port / 1, 2, 4 Gbit.sec"
+      },
+      {
+        "section": "Switchtype table",
+        "name": "FOS - / NOS -Family",
+        "value": "4.4.x"
+      },
+      {
+        "section": "Switchtype table",
+        "name": "ASIC",
+        "value": "CONDOR"
+      },
+      {
+        "section": "Dell announcement, February 07, 2005",
+        "name": "Ports on demand",
+        "value": "The Connectrix DS-4100B is available in a base 16-port configuration that can be non-disruptively scaled with 8-port upgrade licenses to 24 and 32 ports."
+      },
+      {
+        "section": "Dell announcement, February 07, 2005",
+        "name": "Family",
+        "value": "Based on the Brocade SilkWorm 4100 family of SAN switches, the Connectrix DS-4100B provides twice the data transfer rate of other switches used today."
+      },
+      {
+        "section": "Dell announcement, February 07, 2005",
+        "name": "Port speed",
+        "value": "Each of the up to 32 ports is auto-sensing for data link speeds of 1, 2, or 4 Gbit/sec, offering full forward and backward compatibility with the thousands of installed EMC and Brocade SANs in place today."
+      },
+      {
+        "section": "Dell announcement, February 07, 2005",
+        "name": "Serviceability",
+        "value": "The SilkWorm 4100 family features an industry-leading set of enterprise-class features, including redundant and hot-swappable power supplies and fans; hot-swappable SFP media; hot code loading and activation; extensive enterprise-level security; fabric management; and ease-of-use features."
+      }
+    ],
+    "summary": "DS-4100B 是 4 Gbit/sec 交换机，基本 16 口，可扩到 32 口，端口自动识别 1、2、4 Gbit/sec。",
+    "basis": "KB 000082340 的 32.y 行型号为 DS-4100B。2005-02-07 戴尔新闻稿单独描述 Connectrix DS-4100B 的 16/24/32 口和自动识别速率。热插拔电源那句原文说的是 SilkWorm 4100 family，按原句保留。两处都是戴尔官网。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.dell.com/support/kbdoc/en-us/000082340/emc112746-brocade-switch-types-versus-asic-versus-fos-family-code",
+      "https://www.dell.com/en-us/dt/corporate/newsroom/announcements/2005/02/20050207-2939.htm",
+      "https://www.scribd.com/document/1006380454/EMC-SAN-Product-Description-Guide"
+    ],
+    "alias": "Connectrix DS-4100B",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 8,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-00451",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Connectrix",
+    "model": "DS-4400M",
+    "disposition": "待核",
+    "official_model": "DS-4400M",
+    "source_kind": "三方",
+    "source_name": "Scribd",
+    "page_url": "https://www.scribd.com/document/1006380454/EMC-SAN-Product-Description-Guide",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Connectrix DS-4400M and DS-4700M Switches",
+        "name": "Ports",
+        "value": "The DS-4400M combines up to 16 Fibre Channel auto-sensing ports capable of 1, 2, and 4 Gb/s with high-availability features and ports-on-demand flexibility."
+      },
+      {
+        "section": "Connectrix DS-4400M and DS-4700M Switches",
+        "name": "Scalability",
+        "value": "For pay-as-you-grow scalability, the DS-4400M starts from a base of 8 ports and grows in 4-port increments."
+      },
+      {
+        "section": "Connectrix DS-4400M and DS-4700M Switches",
+        "name": "Form",
+        "value": "The DS-4400M is the only full-feature Fibre-Channel switch available in a half-rack width configuration, making it the smallest size 16-port switch."
+      },
+      {
+        "section": "Connectrix DS-4400M and DS-4700M Switches",
+        "name": "Firmware",
+        "value": "The DS-4400M supports online, non-disruptive firmware load and activation."
+      },
+      {
+        "section": "Connectrix DS-4400M and DS-4700M Switches",
+        "name": "Hot-swap",
+        "value": "The DS-4400M’s hot-swappable components are redundant power supplies and redundant cooling fans."
+      },
+      {
+        "section": "Connectrix DS-4400M and DS-4700M Switches",
+        "name": "Architecture",
+        "value": "Non-blocking crossbar architecture."
+      }
+    ],
+    "summary": "DS-4400M 最多 16 个 1/2/4 Gb/s 自适应光纤口，基本 8 口，按 4 口递增，半机架宽度。",
+    "basis": "Scribd 上的 EMC SAN Product Description Guide（文档号 C997.8）有独立小节 Connectrix DS-4400M and DS-4700M Switches。以上句子都点名 DS-4400M。同节后半写 DS-4700M，未抄入。戴尔 B 系列 switchtype 表不含 M 系列，故来源记三方。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.scribd.com/document/1006380454/EMC-SAN-Product-Description-Guide",
+      "https://www.dell.com/support/kbdoc/en-us/000082340/emc112746-brocade-switch-types-versus-asic-versus-fos-family-code"
+    ],
+    "alias": "Connectrix DS-4400M",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 6,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-00452",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Connectrix",
+    "model": "DS-4700M",
+    "disposition": "待核",
+    "official_model": "DS-4700M",
+    "source_kind": "三方",
+    "source_name": "Scribd",
+    "page_url": "https://www.scribd.com/document/1006380454/EMC-SAN-Product-Description-Guide",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Connectrix DS-4400M and DS-4700M Switches",
+        "name": "Ports",
+        "value": "The DS-4700M combines up to 32 Fibre Channel auto-sensing ports capable of 1, 2, and 4 Gb/s with high availability features and ports-on-demand flexibility."
+      },
+      {
+        "section": "Connectrix DS-4400M and DS-4700M Switches",
+        "name": "Scalability",
+        "value": "DS-4700M starts from a base of 16 ports and grows in 8-port increments."
+      },
+      {
+        "section": "Connectrix DS-4400M and DS-4700M Switches",
+        "name": "Role",
+        "value": "The DS-4700M switch meets a broad range of needs, from entry-level SANs to an edge-switch in a core-switch topology."
+      },
+      {
+        "section": "Connectrix DS-4400M and DS-4700M Switches",
+        "name": "Hot-swap",
+        "value": "The DS-4700M’s hot-swappable components are redundant power supplies and redundant cooling fans."
+      }
+    ],
+    "summary": "DS-4700M 最多 32 个 1/2/4 Gb/s 自适应光纤口，基本 16 口，按 8 口递增。",
+    "basis": "同一份 EMC SAN Product Description Guide 中，DS-4700M 有自己的段落。未抄上一节 DS-4400M 的 16 口和半机架宽度。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.scribd.com/document/1006380454/EMC-SAN-Product-Description-Guide",
+      "https://www.dell.com/support/kbdoc/en-us/000082340/emc112746-brocade-switch-types-versus-asic-versus-fos-family-code"
+    ],
+    "alias": "Connectrix DS-4700M",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 4,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-00453",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Connectrix",
+    "model": "DS-4900B",
+    "disposition": "待核",
+    "official_model": "DS-4900B",
+    "source_kind": "官网",
+    "source_name": "Dell Support",
+    "page_url": "https://www.dell.com/support/kbdoc/en-us/000082340/emc112746-brocade-switch-types-versus-asic-versus-fos-family-code",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Switchtype table",
+        "name": "Switchtype",
+        "value": "44.y"
+      },
+      {
+        "section": "Switchtype table",
+        "name": "DELL Technologies / Brocade assignment / port / speed",
+        "value": "DS-4900B/ SW4900 series (Viking) / 64port / 1, 2, 4 Gbit.sec"
+      },
+      {
+        "section": "Switchtype table",
+        "name": "FOS - / NOS -Family",
+        "value": "5.1.x"
+      },
+      {
+        "section": "Switchtype table",
+        "name": "ASIC",
+        "value": "CONDOR"
+      }
+    ],
+    "summary": "戴尔支持库把 DS-4900B 标成 SW4900 Viking，64 口，端口速率 1、2、4 Gbit/sec。",
+    "basis": "KB 000082340 的 44.y 行原文保留 “DS-4900B/” 和 “64port” 的写法。型号与库内 DS-4900B 一致。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.dell.com/support/kbdoc/en-us/000082340/emc112746-brocade-switch-types-versus-asic-versus-fos-family-code",
+      "https://www.scribd.com/document/1006380454/EMC-SAN-Product-Description-Guide"
+    ],
+    "alias": "Connectrix DS-4900B",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 4,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-00454",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Connectrix",
+    "model": "DS-5000B",
+    "disposition": "待核",
+    "official_model": "DS-5000B",
+    "source_kind": "官网",
+    "source_name": "Dell Support",
+    "page_url": "https://www.dell.com/support/kbdoc/en-us/000082340/emc112746-brocade-switch-types-versus-asic-versus-fos-family-code",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Switchtype table",
+        "name": "Switchtype",
+        "value": "58.y"
+      },
+      {
+        "section": "Switchtype table",
+        "name": "DELL Technologies / Brocade assignment / port / speed",
+        "value": "DS-5000B / Brocade 5000 (Pulsar2) / 32 port / 1, 2, 4 Gbit.sec"
+      },
+      {
+        "section": "Switchtype table",
+        "name": "FOS - / NOS -Family",
+        "value": "5.2.1 / -"
+      },
+      {
+        "section": "Switchtype table",
+        "name": "ASIC",
+        "value": "CONDOR"
+      }
+    ],
+    "summary": "戴尔支持库把 DS-5000B 标成 Brocade 5000，32 口，端口速率 1、2、4 Gbit/sec。",
+    "basis": "KB 000082340 的 58.y 行型号为 DS-5000B，与库内字符串一致。2006 年 SAN Product Description Guide 的交换机表还没有这一行，未用那份旧表补端口以外的句子。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.dell.com/support/kbdoc/en-us/000082340/emc112746-brocade-switch-types-versus-asic-versus-fos-family-code",
+      "https://www.scribd.com/document/1006380454/EMC-SAN-Product-Description-Guide"
+    ],
+    "alias": "Connectrix DS-5000B",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 4,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  }
+]
