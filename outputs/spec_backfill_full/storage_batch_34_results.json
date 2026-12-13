@@ -1,0 +1,802 @@
+[
+  {
+    "standard_id": "STO-02858",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "曙光/Sugon",
+    "series": "ParaStor",
+    "model": "ParaStor200A",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有核对到 ParaStor200A 的规格表。",
+    "basis": "曙光官网硅立方页只在对照表写 ParaStor200，100PB+100GB/s级，没有 ParaStor200A 这一列。ParaStor 并行存储产品页和液冷存储页也没有 200A。IT168 2016-04-06 厂商稿把 ParaStor200A 写成归档控制器，正文没有盘位、接口或协议表，字段没有从新闻稿抄入。安装维护幻灯没有标出 ParaStor200A 这个型号。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.sugon.com/product/226.html",
+      "https://www.sugon.com/product/380.html",
+      "https://www.sugon.com/market/parastor/index.html",
+      "https://storage.it168.com/a2016/0406/2585/000002585304.shtml"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02859",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "曙光/Sugon",
+    "series": "ParaStor",
+    "model": "ParaStor200G",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有核对到 ParaStor200G 的规格表。",
+    "basis": "按 ParaStor200G、ParaStor200-G 检索，曙光官网没有该型号。人人文库上的手册标题是 ParaStor200-G10，G 后面的数字是 10，和库内 ParaStor200G 对不上，不能按写法偏差改名，也不把 ParaStor200 云存储系统的 EB 级、128 个索引节点抄过来。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.sugon.com/product/380.html",
+      "https://www.sugon.com/product/226.html",
+      "https://www.renrendoc.com/paper/213557334.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02860",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "曙光/Sugon",
+    "series": "ParaStor",
+    "model": "ParaStor200T",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有核对到 ParaStor200T 的规格表。",
+    "basis": "曙光官网没有 ParaStor200T 产品页。IT168 2016-04-06 厂商稿写 2015 年下半年推出双节点存储系统 ParaStor200T，支持 2U12、4U36，这是新闻稿，没有单独的规格表，盘位句没有写入字段。现行 ParaStor 液冷页的节点类型是 2U24 和 4U60，不是 200T。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.sugon.com/product/226.html",
+      "https://www.sugon.com/market/parastor/index.html",
+      "https://storage.it168.com/a2016/0406/2585/000002585304.shtml"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02863",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "曙光/Sugon",
+    "series": "S",
+    "model": "S240-H35",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有曙光或中科可控、宁畅公开的 S240-H35 规格表。",
+    "basis": "曙光存储产品列表只有 S640-G30，没有 S240-H35。中科可控产品页是 S640-H35，规格表型号不是 S240-H35。宁畅资料中心按型号检索没有落到该型号文档。二手转让和回收页只出现「S240-H35存储型服务器」名称，没有处理器、盘位或接口表，不采用，也不把 S640-H35 的规格抄过来。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.sugon.com/product/lists?cate_id=72&category_id=69",
+      "https://www.cancon.com.cn/product/1549.html",
+      "https://www.nettrix.com.cn/download/index",
+      "https://gf.gateface.com/vote/view/11217.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02864",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "曙光/Sugon",
+    "series": "S",
+    "model": "S640-G20",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网新闻点名 S640-G20，没有规格表。",
+    "basis": "曙光存储新闻《订单额超千万，曙光存储服务器首次进军智慧金融》写此次中标的是曙光 S640-G20 存储服务器，正文没有盘位、内存、接口或电源。现行高密度存储产品页是 S640-G30，代际是 G30，不抄 G30 的 24/36 盘位和 Purley 规格。海南新南宝商品页有一套 36 盘、16GB 的描述，不能确认为授权经销商或产品库规格表，没有采用。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.sugon.com/product/storage/news_detail/761?cate_p_id=",
+      "https://www.sugon.com/product/335.html",
+      "https://www.newnanbao.com/Home/Goods/goodsInfo/id/2647.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02866",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "曙光/Sugon",
+    "series": "S",
+    "model": "S650-G20",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有 S650-G20 的规格表。",
+    "basis": "曙光现行存储列表没有 S650-G20。企业网 D1Net 转述曙光存储负责人，称 5U88 盘位、Haswell、DDR4、最大可到 1PB，这是新闻稿，没有规格表，这些句子没有写入字段。IT168 厂商稿只说 ParaStor 海量离线形态采用 S650-G20，同样没有该机自身的处理器、内存和接口表。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.sugon.com/product/lists?cate_id=72&category_id=69",
+      "https://www.d1net.com/bigdata/news/363824.html",
+      "https://storage.it168.com/a2016/0406/2585/000002585304.shtml"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00232",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "柏科数据/Rorke",
+    "series": "VTL",
+    "model": "VTL-SA",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "柏科官网虚拟带库参数表没有 VTL-SA。",
+    "basis": "rorke.com.cn 的 VTL 迁移归档一体机和 VTL 虚拟带库方案参数表，产品型号列是 VTL-100、VTL-200、VTL-400。没有 VTL-SA 列，不把这三列的端口、内存和容量抄过来。现行清单未收录不能单独证明是拼接错误，不记删除候选。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.rorke.com.cn/index.php/Home/Goods/vtlTransfer.html",
+      "http://www.rorke.com.cn/index.php/Home/Solution/solutionCont.html?id=18"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-03137",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "/",
+    "model": "J012HG2",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有浪潮 J012HG2 的规格页。",
+    "basis": "2018 年浪潮全产品手册的扩展柜写法是 2U12、2U25、3U48、4U24JBOD，没有 J012HG2。按型号检索没有落到产品页或中关村在线参数页。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-03248",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "/",
+    "model": "J025SG2",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有浪潮 J025SG2 的规格页。",
+    "basis": "配件页把 J025SG2 和 AS2200G2、AS5300G2 写在同一条控制器电池兼容说明里，没有盘位、接口或电源表。2018 年产品手册没有这个型号。不把 AS2200G2 的 2U25 控制柜规格抄过来。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf",
+      "http://www.dqdf.com/supplys/1_5_38150591.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-03138",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "/",
+    "model": "J4U24",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有浪潮 J4U24 的规格页。",
+    "basis": "2018 年产品手册给 AS1300G2/AS1500G2/AS1600G2 写的扩展柜是 2U12JBOD、4U24JBOD、4U36JBOD，型号行不是 J4U24。4U24 是盘位形态，不把扩展柜尺寸抄成这个型号的规格。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02192",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS1000",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有型号恰好是 AS1000 的规格表。",
+    "basis": "2018 年浪潮全产品手册「AS1000G2 系列」标题下的型号行是 AS1300G2、AS1500G2、AS1600G2，不是 AS1000。中关村在线能查到的是 AS1000G5、AS1000G6，代际数字不同，不抄。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf",
+      "https://detail.zol.com.cn/raid/index357740.shtml",
+      "https://detail.zol.com.cn/series/375/10724332_1.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02193",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS10000",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有 AS10000 的规格表。",
+    "basis": "2014 年巡展报道把海量存储 AS10000 当作展品名称，没有缓存、端口或盘数。一份 2014 年存储产品手册目录写有「浪潮AS10000控海量统一存储系统」，页面只给出目录，没有该节参数表。2018 年全产品手册的多控型号是 AS18000，不是 AS10000。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://article.pchome.net/content-1724897.html",
+      "https://www.guifanku.com/865377.html",
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02195",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS1000G3",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有 AS1000G3 的规格页。",
+    "basis": "按 AS1000G3 检索，没有浪潮产品页或中关村在线参数页。AS1000G5、AS1000G6 的代际数字不同，不抄。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://detail.zol.com.cn/raid/index357740.shtml",
+      "https://detail.zol.com.cn/series/375/10724332_1.html",
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02196",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS1000G6",
+    "disposition": "完全匹配",
+    "official_model": "AS1000G6(双控)",
+    "source_kind": "三方",
+    "source_name": "中关村在线",
+    "page_url": "https://detail.zol.com.cn/358/357740/param.shtml",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "性能",
+        "name": "平均传输率",
+        "value": "6000MB/s"
+      },
+      {
+        "section": "缓存",
+        "name": "高速缓存",
+        "value": "标配12GB，最大支持到48GB"
+      },
+      {
+        "section": "系统",
+        "name": "系统支持",
+        "value": "IBM AIX，HP-UX，SUN Solaris，Windows，Linux，Netware，IRIX"
+      },
+      {
+        "section": "接口",
+        "name": "接口",
+        "value": "标配8个8Gb FC主机接口，最大支持16个8Gb FC主机接口；支持8个8Gb FC和4个40Gb Infiniband主机接口；支持8个8Gb FC和4个10Gb iSCSI主机接口；支持8个8Gb FC和8个6Gb SAS主机接口"
+      },
+      {
+        "section": "磁盘",
+        "name": "单机磁盘数量",
+        "value": "12-384个"
+      },
+      {
+        "section": "磁盘",
+        "name": "内置硬盘接口",
+        "value": "SAS、SSD"
+      },
+      {
+        "section": "性能",
+        "name": "IOPS",
+        "value": "900,000"
+      },
+      {
+        "section": "主机",
+        "name": "支持最大主机",
+        "value": "512"
+      },
+      {
+        "section": "通道",
+        "name": "磁盘通道数目",
+        "value": "6Gb SAS×2"
+      },
+      {
+        "section": "LUN",
+        "name": "支持LUN数",
+        "value": "2048"
+      },
+      {
+        "section": "功能",
+        "name": "其他功能",
+        "value": "路径冗余软件，数据卷隔离映射，数据快照软件，数据卷复制软件，数据远程同步软件"
+      }
+    ],
+    "summary": "中关村在线参数页型号是浪潮 AS1000G6(双控)，给出 8Gb FC 主机接口、12GB 至 48GB 缓存和 12-384 个磁盘。",
+    "basis": "参数页标题为浪潮 AS1000G6(双控)参数，产品首页标题同为 AS1000G6(双控)。平均传输率 6000MB/s。高速缓存标配 12GB，最大支持到 48GB。系统支持 IBM AIX，HP-UX，SUN Solaris，Windows，Linux，Netware，IRIX。接口单元格写标配 8 个 8Gb FC，最大 16 个 8Gb FC，并列出与 40Gb Infiniband、10Gb iSCSI、6Gb SAS 的搭配。单机磁盘数量 12-384 个，内置硬盘接口 SAS、SSD。其它参数单元格内分行列出 IOPS：900,000、支持最大主机：512、磁盘通道数目：6Gb SAS×2、支持 LUN 数：2048，以及其他功能。页面另有参考报价，未写入。2018 年浪潮全产品手册没有 AS1000G6 这一行。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://detail.zol.com.cn/358/357740/param.shtml",
+      "https://detail.zol.com.cn/raid/index357740.shtml",
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02197",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS1000N",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有 AS1000N 的规格页。",
+    "basis": "按 AS1000N 检索，没有浪潮产品页或中关村在线参数页。2014 年手册目录里的 NAS 型号是 AS500N2、AS510N、AS500N6，不是 AS1000N。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.guifanku.com/865377.html",
+      "https://detail.zol.com.cn/raid/index357740.shtml"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02198",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS1000N-2",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有 AS1000N-2 的规格页。",
+    "basis": "按 AS1000N-2 和 AS1000N2 检索，没有产品页或参数页。不把 AS500N2 的缓存和盘数抄过来。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.guifanku.com/865377.html",
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02199",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS1000N-3",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有 AS1000N-3 的规格页。",
+    "basis": "按 AS1000N-3 和 AS1000N3 检索，没有产品页或参数页。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.guifanku.com/865377.html",
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02200",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS1020G5",
+    "disposition": "完全匹配",
+    "official_model": "AS1020G5",
+    "source_kind": "三方",
+    "source_name": "Manualzz",
+    "page_url": "https://manualzz.com/doc/74138408/inspur-as1020g5-%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "概述",
+        "name": "产品定位",
+        "value": "浪潮 AS1020G5 是浪潮基于英特尔 Purley 平台至强可扩展处理器设计的一款 1U 2 路存储服务器"
+      },
+      {
+        "section": "处理器",
+        "name": "处理器",
+        "value": "支持 1 到 2 颗英特尔至强 3100、4100、5100、6100、8100 系列可扩展处理器或 1 到 2 颗英特尔至强 4200、5200、6200、8200 系列可扩展处理器；单颗处理器最多支持 28 核（频率 2.5GHz）；最高频率 3.8GHz（4 核）；两条 UPI 互连链路，单条链路速率高达 10.4GT/s；最大热设计功率 205W"
+      },
+      {
+        "section": "芯片组",
+        "name": "芯片组",
+        "value": "Intel C622/C624"
+      },
+      {
+        "section": "内存",
+        "name": "内存",
+        "value": "最大支持 24 根内存；内存最大速度可达 2933MT/s；支持 RDIMM、LRDIMM；RDIMM：两颗处理器最大支持 24×64GB 内存条，1.5TB；LRDIMM：两颗处理器最大支持 24×128GB，容量可达 3TB"
+      },
+      {
+        "section": "存储",
+        "name": "前置面板",
+        "value": "3.5″ ×4 SATA/SAS/NVMe 支持热插拔 +2.5″ ×2 SSD；3.5″ ×3 SATA/SAS+1×NVMe 支持热插拔 +2.5″ ×2 SSD"
+      },
+      {
+        "section": "存储",
+        "name": "后置面板",
+        "value": "2.5″ × 2 SATA SSD 支持热插拔"
+      },
+      {
+        "section": "网络",
+        "name": "网络接口",
+        "value": "PHY 速率：10Gb/s；OCP 速率：10Gb/s、25Gb/s；标准 PCIE 网卡速率：1/10/25/40/100 Gb/s"
+      },
+      {
+        "section": "电源",
+        "name": "电源",
+        "value": "支持 1+1 冗余电源 550W/800W/1300W/1600W"
+      },
+      {
+        "section": "散热",
+        "name": "风扇",
+        "value": "7 个热插拔 N+1 冗余 4056 双转子风扇"
+      },
+      {
+        "section": "管理",
+        "name": "系统管理",
+        "value": "集成 1 个独立的 1000Mbps 网络接口，专门用于 IPMI2.0 的远程管理"
+      },
+      {
+        "section": "外形",
+        "name": "尺寸",
+        "value": "主机：435 宽 × 43.05 高 × 750.5 深（单位 mm）"
+      },
+      {
+        "section": "外形",
+        "name": "重量",
+        "value": "满配：27.2kg"
+      }
+    ],
+    "summary": "转载的浪潮 AS1020G5 产品白皮书把该机写成 1U 2 路存储服务器，表 4-1 给出至强可扩展处理器、24 根内存和前置 3.5 英寸盘位。",
+    "basis": "页面标题为 Inspur AS1020G5，正文是《AS1020G5 产品白皮书》，文档版本 1.0，发布日期 2020-02-07，版权写浪潮电子信息产业股份有限公司。1.1 产品定位写明 1U 2 路存储服务器。表 4-1 系统规格：处理器为 1 到 2 颗至强可扩展处理器，单颗最多 28 核（2.5GHz），最高 3.8GHz（4 核），两条 UPI 10.4GT/s，最大热设计功率 205W；芯片组 Intel C622/C624；内存最多 24 根、2933MT/s，RDIMM 最大 1.5TB，LRDIMM 最大 3TB。前置两种盘位写法都在存储行里。后置 2.5 英寸 ×2 SATA SSD。网络速率按 PHY、OCP、标准 PCIe 网卡分列。电源为 1+1 冗余 550W/800W/1300W/1600W。风扇 7 个热插拔 N+1 冗余 4056 双转子。管理口为 1 个 1000Mbps，用于 IPMI2.0。表 5-1 主机尺寸 435 宽 × 43.05 高 × 750.5 深（mm），满配 27.2kg。同表工作温度 5~35℃。浪潮手册下载页没有检索到这份 PDF 的直链。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://manualzz.com/doc/74138408/inspur-as1020g5-%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB",
+      "https://www.inspur.com/eportal/ui?pageId=2317460&type=0",
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02201",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS1100H",
+    "disposition": "完全匹配",
+    "official_model": "AS1100H",
+    "source_kind": "三方",
+    "source_name": "中关村在线",
+    "page_url": "https://detail.zol.com.cn/401/400617/param.shtml",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "缓存",
+        "name": "高速缓存",
+        "value": "每个控制器12GB缓存，可升级至24GB"
+      },
+      {
+        "section": "接口",
+        "name": "接口",
+        "value": "8个16Gb FC主机接口 4个40Gb IB主机接口 8个10Gb iSCSI主机接口 8个6Gb SAS主机接口"
+      },
+      {
+        "section": "RAID",
+        "name": "RAID支持",
+        "value": "0，1，3，5，6，10"
+      },
+      {
+        "section": "磁盘",
+        "name": "内置硬盘接口",
+        "value": "SSD、SAS、NL-SAS"
+      },
+      {
+        "section": "控制器",
+        "name": "控制器",
+        "value": "双控制器（Active-Active）"
+      },
+      {
+        "section": "主机",
+        "name": "主机规格",
+        "value": "2U12盘位/2U24盘位"
+      },
+      {
+        "section": "磁盘",
+        "name": "硬盘数量",
+        "value": "支持768块硬盘"
+      },
+      {
+        "section": "扩展",
+        "name": "扩展接口",
+        "value": "4个24Gb SAS宽端口"
+      },
+      {
+        "section": "扩展",
+        "name": "扩展柜",
+        "value": "2U12、2U24、4U60"
+      },
+      {
+        "section": "功能",
+        "name": "高级功能",
+        "value": "SSD缓存加速功能；动态磁盘池技术；自动精简配置；远程卷镜像；卷复制；快照"
+      },
+      {
+        "section": "外形",
+        "name": "长度",
+        "value": "552.5mm"
+      },
+      {
+        "section": "外形",
+        "name": "宽度",
+        "value": "482.6mm"
+      }
+    ],
+    "summary": "中关村在线参数页型号是浪潮 AS1100H，双控 Active-Active，2U12 或 2U24 盘位，每控制器缓存 12GB 可到 24GB。",
+    "basis": "参数页标题为浪潮 AS1100H 参数。高速缓存：每个控制器 12GB 缓存，可升级至 24GB。接口单元格连写 8 个 16Gb FC、4 个 40Gb IB、8 个 10Gb iSCSI、8 个 6Gb SAS 主机接口。RAID 支持 0，1，3，5，6，10。内置硬盘接口 SSD、SAS、NL-SAS。其它参数单元格分行写控制器：双控制器（Active-Active）；主机规格：2U12 盘位/2U24 盘位；硬盘数量：支持 768 块硬盘；扩展接口：4 个 24Gb SAS 宽端口；扩展柜：2U12、2U24、4U60；高级功能为 SSD 缓存加速、动态磁盘池、自动精简配置、远程卷镜像、卷复制、快照。长度 552.5mm，宽度 482.6mm。同页还有高度 86.4mm、工作温度 10-40℃，以及一段 NAS 控制器描述，未写入字段。页面有参考报价，未写入。2018 年全产品手册没有 AS1100H 行。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://detail.zol.com.cn/401/400617/param.shtml",
+      "https://detail.zol.com.cn/raid/index400617.shtml",
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02202",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS1200",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有型号恰好是 AS1200 的规格表。",
+    "basis": "检索到的发布稿写的是 AS1200G2，代际多了 G2，不把 16 个 FC 接口、22 个 IP 接口和 512G 缓存抄到 AS1200。2018 年全产品手册没有 AS1200。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.dostor.com/p/9457.html",
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02203",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS1200G2",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "发布稿点名 AS1200G2，没有规格表。",
+    "basis": "存储在线和 IT168 2012 年 9 月的发布稿写浪潮虚拟化存储系统 AS1200G2，支持 FC-SAN、IP-SAN、NAS，最多 16 个 FC 接口或 22 个 IP 接口，缓存最多 512G。这是新闻稿，不是参数表，这些数字没有写入字段。中关村在线和 2018 年全产品手册没有 AS1200G2。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.dostor.com/p/9457.html",
+      "https://storage.it168.com/a2012/0905/1393/000001393771.shtml",
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02211",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS13000-M2",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官方参数表的节点型号没有 AS13000-M2。",
+    "basis": "2018 年浪潮全产品手册 AS13000 参数表的型号是 AS13000-M1/M3/M5/Rack，控制器类型为 2U12、2U25、4U36、42U（1U12）。2017 年技术白皮书硬件平台同样是 M1（2U12）、M3（4U36）、M5（2U25）和 Rack。没有 M2 列，不把相邻型号的处理器和缓存抄过来。维修商清单里出现过 AS13000-M2 字样，没有规格，不能据此记删除。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf",
+      "https://www.ziliaoku.com/res/info_aba65da36ee848e88813d222da2d8ae0.html",
+      "https://www.antute.com.cn/en/index.php?id=178"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02214",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS13000-NAS",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "浪潮",
+    "page_url": "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf",
+    "pdf_url": "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf",
+    "fields": [],
+    "summary": "官网把 NAS 写成 AS13000 的访问服务，参数表型号不是 AS13000-NAS。",
+    "basis": "pdftotext 自 2018 年《浪潮全产品手册》BJ1808-210-280。AS13000 产品亮点写并发提供 NAS、Object、SAN、HDFS，提供 CIFS/NFS/FTP/HTTP 等文件共享协议。产品参数表型号行是 AS13000-M1/M3/M5/Rack。没有 AS13000-NAS 这一型号列，不把 M1/M3/M5/Rack 的 E5-2600V4、32GB~640GB 缓存和 1080PB 抄到 NAS 后缀上。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf",
+      "https://www.antute.com.cn/en/index.php?id=178"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02215",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS13000-SAN",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "浪潮",
+    "page_url": "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf",
+    "pdf_url": "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf",
+    "fields": [],
+    "summary": "官网把 SAN 写成 AS13000 的访问服务，参数表型号不是 AS13000-SAN。",
+    "basis": "同一份 2018 年《浪潮全产品手册》。AS13000 亮点写并发提供 NAS、Object、SAN、HDFS。参数表型号是 AS13000-M1/M3/M5/Rack，没有 AS13000-SAN 列。维修商页面把 AS13000-SAN 列在可维护型号里，没有端口或盘位表，不把 M1/M3/M5/Rack 的规格抄过来。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf",
+      "https://www.antute.com.cn/en/index.php?id=178"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02204",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "浪潮/Inspur",
+    "series": "AS",
+    "model": "AS13000G5-E36",
+    "disposition": "待核",
+    "official_model": "AS13000-E36",
+    "source_kind": "三方",
+    "source_name": "E-Data",
+    "page_url": "https://www.e-data.com.tr/en/inspur-as13000/",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "节点",
+        "name": "AS13000-E36",
+        "value": "4U36 ,one-way"
+      }
+    ],
+    "summary": "经销页面在 AS13000 G5 硬件平台列举里写了 AS13000-E36（4U36，one-way），规格表没有 E36 这一列。",
+    "basis": "E-Data 的 Inspur AS13000 页开头写 AS13000 G5，硬件平台括号中有 AS13000-M12 (2U12 disk)、AS13000-M36 (4U36 disk)、AS13000-M25 (2U25 disk)、AS13000-E36(4U36 ,one-way)、AS13000-M72(4U72) 和 AS13000-Rack。Specifications 的 Type of nodes 只有 AS13000-M1 (2U12)、AS13000-M3 (4U36)、AS13000-M5 (2U25)、AS13000-Rack (42U)，没有 E36 列，M1/M3/M5/Rack 的重量和盘位没有写入。库内型号是 AS13000G5-E36。转载白皮书架构图写有 AS 13000 G5-E 36，该转载没有抽出 E36 自己的规格表。2018 年官方手册型号行仍是 AS13000-M1/M3/M5/Rack。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.e-data.com.tr/en/inspur-as13000/",
+      "https://manuzoid.jp/manuals/ajn9E-Inspur%20AS13000G5-E36%20%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB",
+      "https://en.inspur.com/eportal/fileDir/lcjtww/resource/cms/article/2448179/2448543/2019032710162840541.pdf",
+      "https://www.dostor.com/p/63603.html"
+    ],
+    "alias": "AS13000 G5-E36",
+    "delete_proof": ""
+  }
+]
