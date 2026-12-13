@@ -1,0 +1,1300 @@
+[
+  {
+    "standard_id": "STO-00264",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "博科/Brocade",
+    "series": "Brocade 5100",
+    "model": "BR-5120-0008",
+    "disposition": "完全匹配",
+    "official_model": "BR-5120-0008",
+    "source_kind": "官网",
+    "source_name": "Broadcom（Brocade）",
+    "page_url": "https://docs.broadcom.com/doc/brocade-5100-and-va-40fc-end-of-life-notice.pdf",
+    "pdf_url": "https://i.dell.com/sites/csdocuments/Shared-Content_data-Sheets_Documents/en/switch-brocade-5100-datasheet.pdf",
+    "fields": [
+      {
+        "section": "订货",
+        "name": "Description",
+        "value": "Brocade 5120, 24 ports enabled with Full Fabric functionality, 2 Power Supplies, 8Gbps SWL SFPs, Includes Enterprise Group Management (EGM)"
+      },
+      {
+        "section": "端口",
+        "name": "Ports on Demand",
+        "value": "scalability from 24 to 40 ports in 8-port increments"
+      },
+      {
+        "section": "性能",
+        "name": "Performance",
+        "value": "auto-sensing of 1, 2, 4, and 8 Gbit/sec port speeds"
+      },
+      {
+        "section": "性能",
+        "name": "Maximum fabric latency",
+        "value": "Locally switched ports 700 ns with no contention, cut-through routing at 8 Gbit/sec"
+      },
+      {
+        "section": "帧",
+        "name": "Maximum frame size",
+        "value": "2112-byte payload"
+      },
+      {
+        "section": "服务等级",
+        "name": "Classes of service",
+        "value": "Class 2, Class 3, Class F (inter-switch frames)"
+      },
+      {
+        "section": "结构",
+        "name": "Enclosure",
+        "value": "Non-port to port side airflow; 1U, 19-inch EIA-compliant, power from non-port side"
+      },
+      {
+        "section": "尺寸",
+        "name": "Size",
+        "value": "Width: 42.88 cm (16.88 in); Height: 4.29 cm (1.69 in); Depth: 61.05 cm (24.00 in)"
+      },
+      {
+        "section": "重量",
+        "name": "System weight",
+        "value": "9.34 kg (20.60 lbs) with dual power supplies, without SFP/SFP+ media"
+      },
+      {
+        "section": "电源",
+        "name": "Input voltage",
+        "value": "85 to 264 VAC nominal"
+      },
+      {
+        "section": "管理",
+        "name": "USB",
+        "value": "1 USB port for firmware download, support save, and configuration upload/download"
+      },
+      {
+        "section": "管理",
+        "name": "Management access",
+        "value": "10/100 Ethernet (RJ-45), in-band over Fibre Channel; serial port (RJ-45); USB"
+      }
+    ],
+    "summary": "Broadcom 上的 Brocade 停产函把 BR-5120-0008 写成 24 口启用的 Brocade 5120，并配 8Gbps 短波 SFP 和双电源。",
+    "basis": "docs.broadcom.com 的 2012 年停产函（2013-08-27 修订）Part Number 行原文为 BR-5120-0008：Brocade 5120, 24 ports enabled with Full Fabric functionality, 2 Power Supplies, 8Gbps SWL SFPs, Includes Enterprise Group Management (EGM)。机箱规格取自 Brocade 5100 数据表 DL-DS-149-00（© 2008 Brocade，Dell 站点转存），该表把 24/32/40 口写成同一产品的按需端口，不是分列。未抄 “maximum 91 watts with 40 ports” 和 “Maximum 40 ports: 311 BTU/hr”。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://docs.broadcom.com/doc/brocade-5100-and-va-40fc-end-of-life-notice.pdf",
+      "https://i.dell.com/sites/csdocuments/Shared-Content_data-Sheets_Documents/en/switch-brocade-5100-datasheet.pdf",
+      "https://www.fujitsu.com/global/products/computing/storage/switches/fc-switches/brocade5100/"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00265",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "博科/Brocade",
+    "series": "Brocade 5100",
+    "model": "BR-5130-0004",
+    "disposition": "完全匹配",
+    "official_model": "BR-5130-0004",
+    "source_kind": "三方",
+    "source_name": "中关村在线",
+    "page_url": "https://detail.zol.com.cn/286/285346/param.shtml",
+    "pdf_url": "https://i.dell.com/sites/csdocuments/Shared-Content_data-Sheets_Documents/en/switch-brocade-5100-datasheet.pdf",
+    "fields": [
+      {
+        "section": "类型",
+        "name": "产品类型",
+        "value": "SAN光纤交换机"
+      },
+      {
+        "section": "端口",
+        "name": "接口",
+        "value": "40个端口（32端口激活，含32个4Gb/s短波SFP），1个USB端口，适用于固件下载、支持保存、配置上传/下载"
+      },
+      {
+        "section": "结构",
+        "name": "热插拔",
+        "value": "支持"
+      },
+      {
+        "section": "尺寸",
+        "name": "产品尺寸",
+        "value": "610.5*42.9*428.8mm"
+      },
+      {
+        "section": "电源",
+        "name": "产品电源",
+        "value": "AC 85-264V，1A，双电源"
+      },
+      {
+        "section": "重量",
+        "name": "产品重量",
+        "value": "9.34kg"
+      },
+      {
+        "section": "软件",
+        "name": "其他特点",
+        "value": "包含Web tools、Zoning、EGM软件授权，全光纤支持级联，可按需扩展到40端口，双电源（热拔插），机架套件，原厂保修1年"
+      }
+    ],
+    "summary": "中关村在线参数页的型号就是 BR-5130-0004，写明 40 口机箱里激活 32 口，并带 32 个 4Gb/s 短波 SFP。",
+    "basis": "停产函只列出 BR-5120-0008、BR-5140-0008、BR-5140-1008，没有 BR-5130-0004。detail.zol.com.cn 该型号页写接口为 40个端口（32端口激活，含32个4Gb/s短波SFP）。尺寸 610.5*42.9*428.8mm 与 Brocade 5100 数据表的深 61.05 cm、高 4.29 cm、宽 42.88 cm 一致，重量 9.34kg 也与数据表双电源重量一致，但端口激活数和 4Gb SFP 数量只出现在这个订货页，未从 5120/5140 行推算。页内另有参考报价，未写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://detail.zol.com.cn/286/285346/param.shtml",
+      "https://docs.broadcom.com/doc/brocade-5100-and-va-40fc-end-of-life-notice.pdf",
+      "http://www.cpooo.com/products/5650013.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00266",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "博科/Brocade",
+    "series": "Brocade 5100",
+    "model": "BR-5140-0004",
+    "disposition": "完全匹配",
+    "official_model": "BR-5140-0004",
+    "source_kind": "三方",
+    "source_name": "产品网",
+    "page_url": "http://www.cpooo.com/products/5650013.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "端口",
+        "name": "光模块",
+        "value": "含40个4Gb/s短波SFP"
+      },
+      {
+        "section": "端口",
+        "name": "端口规模",
+        "value": "40端口"
+      },
+      {
+        "section": "结构",
+        "name": "电源",
+        "value": "双电源（热拔插）"
+      },
+      {
+        "section": "软件",
+        "name": "级联",
+        "value": "全光纤支持级联"
+      }
+    ],
+    "summary": "经销商订货表把 BR-5140-0004 写成 40 口、40 个 4Gb/s 短波 SFP、双热插拔电源。",
+    "basis": "Broadcom 停产函有 BR-5140-0008 和 BR-5140-1008，没有 BR-5140-0004。产品网订货表该行可见文字为含40个4Gb/s短波SFP、40端口、双电源（热拔插）、全光纤支持级联。同一行有若干“***”删节，删节片段未补写。未抄 BR-5140-0008 的 8Gbps SFP，也未写价格。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://www.cpooo.com/products/5650013.html",
+      "https://docs.broadcom.com/doc/brocade-5100-and-va-40fc-end-of-life-notice.pdf",
+      "https://detail.zol.com.cn/286/285346/param.shtml"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00267",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "博科/Brocade",
+    "series": "Brocade 5100",
+    "model": "BR-5140-0008",
+    "disposition": "完全匹配",
+    "official_model": "BR-5140-0008",
+    "source_kind": "官网",
+    "source_name": "Broadcom（Brocade）",
+    "page_url": "https://docs.broadcom.com/doc/brocade-5100-and-va-40fc-end-of-life-notice.pdf",
+    "pdf_url": "https://i.dell.com/sites/csdocuments/Shared-Content_data-Sheets_Documents/en/switch-brocade-5100-datasheet.pdf",
+    "fields": [
+      {
+        "section": "订货",
+        "name": "Description",
+        "value": "Brocade 5140, 40 ports enabled with Full Fabric functionality, 2 Power Supplies, 8Gbps SWL SFPs, Includes Enterprise Group Management (EGM)"
+      },
+      {
+        "section": "性能",
+        "name": "Performance",
+        "value": "auto-sensing of 1, 2, 4, and 8 Gbit/sec port speeds"
+      },
+      {
+        "section": "性能",
+        "name": "Aggregate bandwidth",
+        "value": "680 Gbit/sec: 40 ports × 8.5 Gbit/sec (line rate) × 2 (full duplex)"
+      },
+      {
+        "section": "性能",
+        "name": "Maximum fabric latency",
+        "value": "Locally switched ports 700 ns with no contention, cut-through routing at 8 Gbit/sec"
+      },
+      {
+        "section": "电源",
+        "name": "Power consumption",
+        "value": "Nominal 84 watts; maximum 91 watts with 40 ports at 8 Gbit/sec"
+      },
+      {
+        "section": "散热",
+        "name": "Heat dissipation",
+        "value": "Maximum 40 ports: 311 BTU/hr"
+      },
+      {
+        "section": "结构",
+        "name": "Enclosure",
+        "value": "Non-port to port side airflow; 1U, 19-inch EIA-compliant, power from non-port side"
+      },
+      {
+        "section": "尺寸",
+        "name": "Size",
+        "value": "Width: 42.88 cm (16.88 in); Height: 4.29 cm (1.69 in); Depth: 61.05 cm (24.00 in)"
+      },
+      {
+        "section": "重量",
+        "name": "System weight",
+        "value": "9.34 kg (20.60 lbs) with dual power supplies, without SFP/SFP+ media"
+      },
+      {
+        "section": "电源",
+        "name": "Input voltage",
+        "value": "85 to 264 VAC nominal"
+      },
+      {
+        "section": "帧",
+        "name": "Maximum frame size",
+        "value": "2112-byte payload"
+      },
+      {
+        "section": "服务等级",
+        "name": "Classes of service",
+        "value": "Class 2, Class 3, Class F (inter-switch frames)"
+      }
+    ],
+    "summary": "停产函把 BR-5140-0008 写成 40 口启用、8Gbps 短波 SFP、双电源的 Brocade 5140。",
+    "basis": "停产函该行原文为 BR-5140-0008：Brocade 5140, 40 ports enabled with Full Fabric functionality, 2 Power Supplies, 8Gbps SWL SFPs, Includes Enterprise Group Management (EGM)。40 口功耗、带宽和散热取自 Brocade 5100 数据表里写明 “40 ports” 的句子，与该订货号的 40 口、8Gbps SWL SFP 一致。未抄 24 口的 BR-5120 行。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://docs.broadcom.com/doc/brocade-5100-and-va-40fc-end-of-life-notice.pdf",
+      "https://i.dell.com/sites/csdocuments/Shared-Content_data-Sheets_Documents/en/switch-brocade-5100-datasheet.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00275",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "博科/Brocade",
+    "series": "Brocade 6500",
+    "model": "BR-6506",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "Broadcom（Brocade）",
+    "page_url": "https://docs.broadcom.com/doc/Brocade-6510-EOL-OT",
+    "pdf_url": "https://i.dell.com/sites/doccontent/shared-content/data-sheets/en/Documents/brocade-6505-data-sheet.pdf",
+    "fields": [],
+    "summary": "Brocade 6505/6510 的官方数据表和停产零件表里没有 BR-6506。",
+    "basis": "6510 停产通知的零件表是 BR-6510-24-16G-R、BR-6510-48-16G-R 等，没有 BR-6506。6505 数据表的型号是 Brocade 6505，12 或 24 口。HPE B 系列对照表列出的是 Brocade 6505，没有 6506。未把 6505 的端口和功耗抄到这个型号上。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://docs.broadcom.com/doc/Brocade-6510-EOL-OT",
+      "https://i.dell.com/sites/doccontent/shared-content/data-sheets/en/Documents/brocade-6505-data-sheet.pdf",
+      "https://support.hpe.com/hpesc/public/docDisplay?docId=sf000045790en_us&docLocale=en_US",
+      "https://www.broadcom.com/products/fibre-channel-networking/switches"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00283",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "博科/Brocade",
+    "series": "Brocade 6510",
+    "model": "BR-6511",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "Broadcom（Brocade）",
+    "page_url": "https://docs.broadcom.com/doc/Brocade-6510-EOL-OT",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "6510 停产零件表使用 BR-6510 开头的订货号，没有 BR-6511 这台光纤交换机。",
+    "basis": "Broadcom《Brocade 6510 Switch Product End-of-Life Notice》零件列为 BR-6510-24-16G-R、BR-6510-48-16G-R、BR-6510DC-24-8G-R 及 XBR-6510 FRU，没有 BR-6511。Ruckus 页面上的 BR-AP6511 是墙面无线接入点，不是这台 6510 系列光纤交换机，未采用。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://docs.broadcom.com/doc/Brocade-6510-EOL-OT",
+      "https://supporttest.ruckuswireless.com/software/1350-mobility-5-5-5-0-software-release-mibs-ap6511",
+      "https://support.hpe.com/hpesc/public/docDisplay?docId=sf000045790en_us&docLocale=en_US"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00302",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "博科/Brocade",
+    "series": "Brocade Director",
+    "model": "M6140 Director",
+    "disposition": "完全匹配",
+    "official_model": "M6140",
+    "source_kind": "三方",
+    "source_name": "IBM",
+    "page_url": "https://www.ibm.com/support/pages/system/files/inline-files/Brocade%20Qualification%20Letter%20for%20FOS%206.4.2a%2005-14-2013.pdf",
+    "pdf_url": "https://www.ibm.com/support/pages/system/files/inline-files/Brocade%20Qualification%20Letter%20for%20FOS%206.4.2a%2005-14-2013.pdf",
+    "fields": [
+      {
+        "section": "型号",
+        "name": "Brocade Name",
+        "value": "M6140"
+      },
+      {
+        "section": "软件",
+        "name": "Code Release",
+        "value": "M-EOSc 9.9.9"
+      },
+      {
+        "section": "型号",
+        "name": "IBM Name",
+        "value": "SAN140M"
+      },
+      {
+        "section": "型号",
+        "name": "IBM Machine Type",
+        "value": "2027-140"
+      },
+      {
+        "section": "光模块",
+        "name": "Supported SFP Optics",
+        "value": "2, 4, and 10 Gb/sec"
+      },
+      {
+        "section": "兼容",
+        "name": "Note 2",
+        "value": "The M6140 and Mi10K are not supported connected to the zEnterprise EC12."
+      }
+    ],
+    "summary": "IBM 与 Brocade 的 System z 鉴定信把该导向器写成 M6140，支持的 SFP 为 2、4 和 10 Gb/sec。",
+    "basis": "IBM 2012-01-25（2013-05-14 更新）鉴定信 Table 1 单独一行：Brocade Name M6140，Code Release M-EOSc 9.9.9，IBM Name SAN140M，Machine Type 2027-140，Supported SFP Optics 2, 4, and 10 Gb/sec。信中说明测试由 IBM 与 Brocade 共同完成，但文件发布在 ibm.com，不是 Brocade 产品页。未从 McDATA Intrepid 6140 安装手册或新闻稿另抄端口数和时延。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.ibm.com/support/pages/system/files/inline-files/Brocade%20Qualification%20Letter%20for%20FOS%206.4.2a%2005-14-2013.pdf",
+      "https://www.computerweekly.com/news/2240080562/Enterprise-switch-upgrade-specifications",
+      "https://imap.filibeto.org/products-n-solutions/hardware/docs/pdf/817-2860-11.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00303",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "博科/Brocade",
+    "series": "Brocade Director",
+    "model": "Mi10K",
+    "disposition": "完全匹配",
+    "official_model": "Mi10K",
+    "source_kind": "三方",
+    "source_name": "IBM",
+    "page_url": "https://www.ibm.com/support/pages/system/files/inline-files/Brocade%20Qualification%20Letter%20for%20FOS%206.4.2a%2005-14-2013.pdf",
+    "pdf_url": "https://www.ibm.com/support/pages/system/files/inline-files/Brocade%20Qualification%20Letter%20for%20FOS%206.4.2a%2005-14-2013.pdf",
+    "fields": [
+      {
+        "section": "型号",
+        "name": "Brocade Name",
+        "value": "Mi10K"
+      },
+      {
+        "section": "软件",
+        "name": "Code Release",
+        "value": "M-EOSn 9.9.8"
+      },
+      {
+        "section": "型号",
+        "name": "IBM Name",
+        "value": "SAN256M"
+      },
+      {
+        "section": "型号",
+        "name": "IBM Machine Type",
+        "value": "2027-256"
+      },
+      {
+        "section": "光模块",
+        "name": "Supported SFP Optics",
+        "value": "2, 4, and 10 Gb/sec"
+      },
+      {
+        "section": "兼容",
+        "name": "Note 2",
+        "value": "The M6140 and Mi10K are not supported connected to the zEnterprise EC12."
+      },
+      {
+        "section": "扩展",
+        "name": "Table 8",
+        "value": "Mi10K ⇔ 7800 ⇔ 7800 ⇔ Mi10K"
+      }
+    ],
+    "summary": "同一份 IBM 鉴定信把 Mi10K 单列，固件为 M-EOSn 9.9.8，SFP 为 2、4 和 10 Gb/sec。",
+    "basis": "Table 1 中 Mi10K 行与 M6140 分行：Code Release M-EOSn 9.9.8，IBM Name SAN256M，Machine Type 2027-256，Supported SFP Optics 2, 4, and 10 Gb/sec。Table 8 有 Mi10K 与 7800 的 FCIP 组网行。未采用 Computer Weekly 快照里的 256 口、28 微秒时延，避免和这份鉴定信混用。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.ibm.com/support/pages/system/files/inline-files/Brocade%20Qualification%20Letter%20for%20FOS%206.4.2a%2005-14-2013.pdf",
+      "https://www.computerweekly.com/feature/4-Gbit-Fibre-Channel-switch-product-specifications"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00307",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "博科/Brocade",
+    "series": "Brocade G",
+    "model": "G210",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "Broadcom（Brocade）",
+    "page_url": "https://www.broadcom.com/products/fibre-channel-networking/switches",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "Broadcom 现行光纤交换机目录和 HPE 对照表都没有 G210。",
+    "basis": "broadcom.com 光纤交换机页列出 G610、G620、G630、G710、G720、G730、G820，没有 G210。HPE 对照表的 Gen6/Gen7 入门到企业级是 G610、G620、G630、G710、G720、G730，也没有 G210。G610 的数字不同，未改名，也未抄 G610 规格。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.broadcom.com/products/fibre-channel-networking/switches",
+      "https://support.hpe.com/hpesc/public/docDisplay?docId=sf000045790en_us&docLocale=en_US",
+      "https://sp.ts.fujitsu.com/dmsp/Publications/public/ds-brocade-g610-ww-en.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00329",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "博科/Brocade",
+    "series": "SilkWorm",
+    "model": "SW-205E",
+    "disposition": "写法偏差改名",
+    "official_model": "BR-205E-0001",
+    "source_kind": "三方",
+    "source_name": "ServerBank",
+    "page_url": "https://www.serverbank.com.tw/products/index01_01_detail.asp?brand=&k1=69&k2=0&k3=0&k4=0&page=18939&sortby=&zone=1",
+    "pdf_url": "https://andovercg.com/datasheets/brocade-200e-data.pdf",
+    "fields": [
+      {
+        "section": "订货",
+        "name": "BR-205E-0001",
+        "value": "8-Port, No E-port or POD Upgradeability, 8 2Gb SFPs"
+      },
+      {
+        "section": "结构",
+        "name": "Enclosure",
+        "value": "Non-port to port side airflow; 1U, 19-inch EIA compliant"
+      },
+      {
+        "section": "尺寸",
+        "name": "Size",
+        "value": "Width: 16.87 inches (42.85 centimeters); Height: 1.69 inches (4.29 centimeters); Depth: 12.10 inches (30.73 centimeters)"
+      },
+      {
+        "section": "重量",
+        "name": "System weight",
+        "value": "8.8 lbs (without media)"
+      },
+      {
+        "section": "电源",
+        "name": "Power consumption",
+        "value": "45W nominal, 60W maximum"
+      }
+    ],
+    "summary": "订货说明把 BR-205E-0001 写成 8 口、不能做 E_Port 或端口按需升级，并带 8 个 2Gb SFP。",
+    "basis": "ServerBank 的 SilkWorm 200E 订货块原文分行写 BR-205E-0001：8-Port, No E-port or POD Upgradeability, 8 2Gb SFPs。库内型号 SW-205E 与订货号差在 SW-/BR- 前缀和 -0001 后缀。Brocade 200E 数据表 SU-DS-743-03 的机箱尺寸和功耗是整机共用项。该订货号写明不能 PoD，因此没有抄数据表里的 16 口和 128 Gbit/sec。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.serverbank.com.tw/products/index01_01_detail.asp?brand=&k1=69&k2=0&k3=0&k4=0&page=18939&sortby=&zone=1",
+      "https://andovercg.com/datasheets/brocade-200e-data.pdf",
+      "https://andovercg.com/datasheets/brocade-silkworm-200E-HW-Reference-Manual.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00331",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "博科/Brocade",
+    "series": "SilkWorm",
+    "model": "SW-210E",
+    "disposition": "待核",
+    "official_model": "BR-210E-0001-A",
+    "source_kind": "三方",
+    "source_name": "产品网",
+    "page_url": "http://www.cpooo.com/products/5650013.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "订货",
+        "name": "BR-210E-0001-A",
+        "value": "4Gb,16端口SAN交换机，单电源（固定），含8个短波SFP"
+      }
+    ],
+    "summary": "经销商订货表有 BR-210E-0001-A，可见文字是 4Gb、16 口机箱、固定单电源、8 个短波 SFP。",
+    "basis": "ServerBank 的英文订货块列出 BR-205E-0001、BR-220E-0001、BR-240E-0001，没有 210E。产品网有 Brocade 210E / BR-210E-0001-A，未删节的片段是 4Gb,16端口SAN交换机，单电源（固定），含8个短波SFP。同一行软件描述被写成“***”，未补字。与 220E 的英文订货“8 Port”口径不一致，所以记待核，不把 200E 数据表的 16 口满配带宽抄过来。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://www.cpooo.com/products/5650013.html",
+      "https://www.serverbank.com.tw/products/index01_01_detail.asp?brand=&k1=69&k2=0&k3=0&k4=0&page=18939&sortby=&zone=1",
+      "https://store.vibrant.com/models/brocade-200e/index.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00332",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "博科/Brocade",
+    "series": "SilkWorm",
+    "model": "SW-220E",
+    "disposition": "写法偏差改名",
+    "official_model": "BR-220E-0001",
+    "source_kind": "三方",
+    "source_name": "ServerBank",
+    "page_url": "https://www.serverbank.com.tw/products/index01_01_detail.asp?brand=&k1=69&k2=0&k3=0&k4=0&page=18939&sortby=&zone=1",
+    "pdf_url": "https://andovercg.com/datasheets/brocade-200e-data.pdf",
+    "fields": [
+      {
+        "section": "订货",
+        "name": "BR-220E-0001",
+        "value": "8 Port , 1 P/S, Full Fabric, 8 SFP, AWT, ADZ"
+      },
+      {
+        "section": "结构",
+        "name": "Enclosure",
+        "value": "Non-port to port side airflow; 1U, 19-inch EIA compliant"
+      },
+      {
+        "section": "尺寸",
+        "name": "Size",
+        "value": "Width: 16.87 inches (42.85 centimeters); Height: 1.69 inches (4.29 centimeters); Depth: 12.10 inches (30.73 centimeters)"
+      },
+      {
+        "section": "重量",
+        "name": "System weight",
+        "value": "8.8 lbs (without media)"
+      },
+      {
+        "section": "电源",
+        "name": "Power consumption",
+        "value": "45W nominal, 60W maximum"
+      }
+    ],
+    "summary": "英文订货行把 BR-220E-0001 写成 8 口、单电源、Full Fabric、8 个 SFP。",
+    "basis": "ServerBank 原文：BR-220E-0001 / 8 Port , 1 P/S, Full Fabric, 8 SFP, AWT, ADZ。SW-220E 与 BR-220E-0001 差在前缀和 -0001。机箱尺寸、重量和功耗来自 Brocade 200E 数据表。订货行是 8 口，未抄数据表“16 ports”和 128 Gbit/sec。产品网把 220E 写成 16 端口机箱加 8 个 SFP，与这行冲突，未采用。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.serverbank.com.tw/products/index01_01_detail.asp?brand=&k1=69&k2=0&k3=0&k4=0&page=18939&sortby=&zone=1",
+      "https://andovercg.com/datasheets/brocade-200e-data.pdf",
+      "http://www.cpooo.com/products/5650013.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00338",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "博科/Brocade",
+    "series": "SilkWorm",
+    "model": "SW-240E",
+    "disposition": "写法偏差改名",
+    "official_model": "BR-240E-0001",
+    "source_kind": "三方",
+    "source_name": "ServerBank",
+    "page_url": "https://www.serverbank.com.tw/products/index01_01_detail.asp?brand=&k1=69&k2=0&k3=0&k4=0&page=18939&sortby=&zone=1",
+    "pdf_url": "https://andovercg.com/datasheets/brocade-200e-data.pdf",
+    "fields": [
+      {
+        "section": "订货",
+        "name": "BR-240E-0001",
+        "value": "16 Port , 1 P/S, Full Fabric, 16 SFP, AWT, ADZ"
+      },
+      {
+        "section": "端口",
+        "name": "Fibre Channel ports",
+        "value": "16 ports in 4-port increments through Ports on Demand licenses at 8, 12, and 16 universal (E, F, and FL) ports"
+      },
+      {
+        "section": "性能",
+        "name": "Performance",
+        "value": "1 Gbit/sec, 2 Gbit/sec, and 4 Gbit/sec port speeds"
+      },
+      {
+        "section": "性能",
+        "name": "Aggregate bandwidth",
+        "value": "128 Gbit/sec end to end"
+      },
+      {
+        "section": "性能",
+        "name": "Maximum fabric latency",
+        "value": "1.2 µsec with no contention, cut-through routing at 4 Gbit/sec"
+      },
+      {
+        "section": "结构",
+        "name": "Enclosure",
+        "value": "Non-port to port side airflow; 1U, 19-inch EIA compliant"
+      },
+      {
+        "section": "尺寸",
+        "name": "Size",
+        "value": "Width: 16.87 inches (42.85 centimeters); Height: 1.69 inches (4.29 centimeters); Depth: 12.10 inches (30.73 centimeters)"
+      },
+      {
+        "section": "电源",
+        "name": "Power consumption",
+        "value": "45W nominal, 60W maximum"
+      }
+    ],
+    "summary": "BR-240E-0001 的订货行是 16 口、单电源、Full Fabric、16 个 SFP，与 200E 满配端口数一致。",
+    "basis": "ServerBank 原文：BR-240E-0001 / 16 Port , 1 P/S, Full Fabric, 16 SFP, AWT, ADZ。Brocade 200E 数据表写 16 口、1/2/4 Gbit/sec、聚合 128 Gbit/sec。该订货号是 16 口，因此采用满配性能句。未把 8 口的 205E/220E 订货行抄到这里。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.serverbank.com.tw/products/index01_01_detail.asp?brand=&k1=69&k2=0&k3=0&k4=0&page=18939&sortby=&zone=1",
+      "https://andovercg.com/datasheets/brocade-200e-data.pdf",
+      "http://www.cpooo.com/products/5650013.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00342",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "博科/Brocade",
+    "series": "SilkWorm",
+    "model": "SW-300E",
+    "disposition": "系列级参数",
+    "official_model": "Brocade 300",
+    "source_kind": "三方",
+    "source_name": "Lenovo",
+    "page_url": "https://download.lenovo.com/pccbbs/thinkservers/lenovo_brocade_b300_hw_inst_guide.pdf",
+    "pdf_url": "https://download.lenovo.com/pccbbs/thinkservers/lenovo_brocade_b300_hw_inst_guide.pdf",
+    "fields": [
+      {
+        "section": "端口",
+        "name": "Fibre Channel ports",
+        "value": "Switch mode (default): 8-, 16-, and 24-port configurations (8-port increments through Ports on Demand [PoD] licenses); E, F, M, and FL_Ports"
+      },
+      {
+        "section": "端口",
+        "name": "Access Gateway",
+        "value": "Brocade Access Gateway default port mapping: 16 F_Ports, 8 N_Ports"
+      },
+      {
+        "section": "性能",
+        "name": "端口速率",
+        "value": "ASIC technology supporting 1, 2, 4 and 8 Gbps auto-sensing Fibre Channel ports"
+      },
+      {
+        "section": "服务等级",
+        "name": "Modes of operation",
+        "value": "Fibre Channel Class 2, Class 3, Class F"
+      },
+      {
+        "section": "结构",
+        "name": "Enclosure",
+        "value": "1U, 19-inch EIA-compliant"
+      },
+      {
+        "section": "电源",
+        "name": "Power supplies",
+        "value": "Single, fixed power supply"
+      },
+      {
+        "section": "尺寸",
+        "name": "Brocade 300 SAN Switch",
+        "value": "Height 4.29 cm; Width 42.88 cm; Depth 30.66 cm; Weight 4.2 kg"
+      },
+      {
+        "section": "环境",
+        "name": "Ambient temperature",
+        "value": "Operational -10°C to 40°C (14°F to 104°F); Non-operational -25°C to 70°C (-13°F to 158°F)"
+      },
+      {
+        "section": "电源",
+        "name": "Power consumption",
+        "value": "Nominal 48 watts; maximum 57 watts with 24 ports at 8 Gbps"
+      },
+      {
+        "section": "散热",
+        "name": "Heat dissipation",
+        "value": "195 BTU/hr"
+      }
+    ],
+    "summary": "没有查到订货号 SW-300E。Brocade 300 硬件指南写的是同一台 8/16/24 口、1 到 8 Gbps 交换机。",
+    "basis": "Lenovo 站点上的《Brocade 300 Hardware Installation Guide》53-1000862-08 是 Brocade 原文转存，规格章标题是 Brocade 300 SAN Switch，端口为 8、16、24 口按需许可，单固定电源，高度 4.29 cm、宽 42.88 cm、深 30.66 cm、重 4.2 kg，功耗 Nominal 48 watts; maximum 57 watts with 24 ports at 8 Gbps。经销商把具体配置写成 BR-310/BR-320/BR-340/BR-360，不是 SW-300E，那些行的 SFP 数量没有抄进来。HPE 对照表把 Brocade 300 标成 80 port，与这份指南冲突，未采用。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://download.lenovo.com/pccbbs/thinkservers/lenovo_brocade_b300_hw_inst_guide.pdf",
+      "http://www.cpooo.com/products/5650013.html",
+      "https://support.hpe.com/hpesc/public/docDisplay?docId=sf000045790en_us&docLocale=en_US"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00345",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "博科/Brocade",
+    "series": "SilkWorm",
+    "model": "SW-310E",
+    "disposition": "待核",
+    "official_model": "BR-310",
+    "source_kind": "三方",
+    "source_name": "产品网",
+    "page_url": "http://www.cpooo.com/products/5650013.html",
+    "pdf_url": "https://download.lenovo.com/pccbbs/thinkservers/lenovo_brocade_b300_hw_inst_guide.pdf",
+    "fields": [
+      {
+        "section": "订货",
+        "name": "BR-310-0004",
+        "value": "8Gb,24端口光纤通道交换机，单电源（固定），含8个短波4Gb SFP模块"
+      },
+      {
+        "section": "订货",
+        "name": "BR-310-0008",
+        "value": "8Gb,24端口光纤存储交换机，单电源（固定），含8个短波8Gb SFP模块"
+      }
+    ],
+    "summary": "SW-310E 对得上 BR-310 的两行订货，差别是 4Gb 还是 8Gb 短波 SFP，型号本身没有后缀。",
+    "basis": "产品网同时列出 BR-310-0004（含8个短波4Gb SFP模块）和 BR-310-0008（含8个短波8Gb SFP模块），两行都是 8Gb、24端口、单电源（固定）。SW-310E 没有 -0004 或 -0008，不能选定光模块速率。软件授权处的“***”未补写，价格未写入。机箱级 300 指南见 SW-300E，这里不重复成已选定配置。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://www.cpooo.com/products/5650013.html",
+      "https://download.lenovo.com/pccbbs/thinkservers/lenovo_brocade_b300_hw_inst_guide.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00348",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "博科/Brocade",
+    "series": "SilkWorm",
+    "model": "SW-340",
+    "disposition": "待核",
+    "official_model": "BR-340",
+    "source_kind": "三方",
+    "source_name": "产品网",
+    "page_url": "http://www.cpooo.com/products/5650013.html",
+    "pdf_url": "https://download.lenovo.com/pccbbs/thinkservers/lenovo_brocade_b300_hw_inst_guide.pdf",
+    "fields": [
+      {
+        "section": "订货",
+        "name": "BR-340-0004",
+        "value": "博科8Gb,24端口FC交换机，单电源（固定），含16个短波4Gb SFP模块"
+      },
+      {
+        "section": "订货",
+        "name": "BR-340-0008",
+        "value": "8Gb,24端口FC-SAN交换机，单电源（固定），含16个短波8Gb SFP模块"
+      }
+    ],
+    "summary": "SW-340 对得上 BR-340 的 16 个短波 SFP 配置，但 4Gb 与 8Gb 两行都在，后缀没有写在型号里。",
+    "basis": "产品网 BR-340-0004 为含16个短波4Gb SFP模块，BR-340-0008 为含16个短波8Gb SFP模块，都写 8Gb、24端口、单电源（固定）。级联和软件字样被页内“***”删掉，未还原。未把 BR-310 的 8 个 SFP 或 BR-360 的 24 个 SFP 抄到这一条。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://www.cpooo.com/products/5650013.html",
+      "https://download.lenovo.com/pccbbs/thinkservers/lenovo_brocade_b300_hw_inst_guide.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00349",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "博科/Brocade",
+    "series": "SilkWorm",
+    "model": "SW-3600",
+    "disposition": "写法偏差改名",
+    "official_model": "SilkWorm 3600",
+    "source_kind": "三方",
+    "source_name": "HPE",
+    "page_url": "https://support.hpe.com/hpesc/public/docDisplay?docId=sf000045790en_us&docLocale=en_US",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "型号",
+        "name": "Brocade Product Name",
+        "value": "Brocade SilkWorm 3600"
+      },
+      {
+        "section": "端口",
+        "name": "Product Category/ Description",
+        "value": "16-port 2 Gb/s SAN switch"
+      },
+      {
+        "section": "型号",
+        "name": "HPE Product Name",
+        "value": "HP StorageWorks SAN switch 2/16-EL"
+      }
+    ],
+    "summary": "HPE 对照表单独一行把 Brocade SilkWorm 3600 写成 16 口 2 Gb/s SAN 交换机。",
+    "basis": "support.hpe.com 文档 sf000045790en_us 的 Older Switches 表中，SilkWorm 3600 这一格是 16-port 2 Gb/s SAN switch，对应 HP StorageWorks SAN switch 2/16-EL。相邻的 3200、3850、3900 行没有抄。同一张表把 Brocade 300 写成 80 port，与 Brocade 300 硬件指南不符，所以这条只保留 3600 自己那一格，置信度低。未找到 SilkWorm 3600 单独数据表。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://support.hpe.com/hpesc/public/docDisplay?docId=sf000045790en_us&docLocale=en_US",
+      "https://micronode.ru/enterprise/brocade/description/oem_versions"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00362",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "博科/Brocade",
+    "series": "SilkWorm",
+    "model": "SW-5020",
+    "disposition": "写法偏差改名",
+    "official_model": "BR-5020-0001",
+    "source_kind": "三方",
+    "source_name": "Essential Technologies",
+    "page_url": "https://essentialtechinc.com/used-refurbished-brocade-5000-br-5020-0001-br-5040-0001-32-port-4gb-fibre-channel-san-switch/",
+    "pdf_url": "https://i.dell.com/sites/csdocuments/shared-content_data-sheets_documents/en/brocade-5000-datasheet.pdf",
+    "fields": [
+      {
+        "section": "订货",
+        "name": "Brocade p/n",
+        "value": "BR-5020-0001 (16-ports)"
+      },
+      {
+        "section": "端口",
+        "name": "Ports on Demand",
+        "value": "It has a minimum of 16 ports enabled, and organizations can easily expand to 24 or 32 ports by activating a license"
+      },
+      {
+        "section": "端口",
+        "name": "配置",
+        "value": "configurations of 16, 24, or 32 ports in an efficiently designed 1U package"
+      },
+      {
+        "section": "性能",
+        "name": "Performance",
+        "value": "auto-sensing of 1 Gbit/sec, 2 Gbit/sec, and 4 Gbit/sec port speeds"
+      },
+      {
+        "section": "结构",
+        "name": "Enclosure",
+        "value": "Back-to-front airflow (non-Fibre Channel port side to Fibre Channel port side). Power from rear. 1.0U, 19-inch EIA compliant"
+      },
+      {
+        "section": "尺寸",
+        "name": "Size",
+        "value": "Width: 42.9 cm (16.9 in); Height: 4.4 cm (1.7 in); Depth: 26.4 cm (10.4 in)"
+      },
+      {
+        "section": "重量",
+        "name": "System weight",
+        "value": "4.9 kg (10.8 lbs) with dual power supplies, no SFP"
+      },
+      {
+        "section": "电源",
+        "name": "System power consumption",
+        "value": "70 Watts max, 60 Watts typical"
+      },
+      {
+        "section": "帧",
+        "name": "Maximum frame size",
+        "value": "2112-byte payload"
+      },
+      {
+        "section": "性能",
+        "name": "Fabric latency",
+        "value": "0.8 microseconds, cut-through routing at 4 Gbit/sec"
+      }
+    ],
+    "summary": "BR-5020-0001 被标成 5000 的 16 口配置，数据表写明该交换机最少启用 16 口。",
+    "basis": "Essential Technologies 页面原文：Brocade p/n BR-5020-0001 (16-ports), BR-5040-0001 (32-ports)，以及 16/24/32-port configurations。Brocade 5000 数据表写 It has a minimum of 16 ports enabled，并可扩到 24 或 32 口，速率 1/2/4 Gbit/sec。256 Gbit/sec 那句写的是 32 口同时工作，属于 5040 的满配，未抄到这条。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://essentialtechinc.com/used-refurbished-brocade-5000-br-5020-0001-br-5040-0001-32-port-4gb-fibre-channel-san-switch/",
+      "https://i.dell.com/sites/csdocuments/shared-content_data-sheets_documents/en/brocade-5000-datasheet.pdf",
+      "http://www.cpooo.com/products/5650013.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00363",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "博科/Brocade",
+    "series": "SilkWorm",
+    "model": "SW-5040",
+    "disposition": "写法偏差改名",
+    "official_model": "BR-5040-0001",
+    "source_kind": "三方",
+    "source_name": "Essential Technologies",
+    "page_url": "https://essentialtechinc.com/used-refurbished-brocade-5000-br-5020-0001-br-5040-0001-32-port-4gb-fibre-channel-san-switch/",
+    "pdf_url": "https://i.dell.com/sites/csdocuments/shared-content_data-sheets_documents/en/brocade-5000-datasheet.pdf",
+    "fields": [
+      {
+        "section": "订货",
+        "name": "Brocade p/n",
+        "value": "BR-5040-0001 (32-ports)"
+      },
+      {
+        "section": "端口",
+        "name": "Fibre Channel ports",
+        "value": "32 ports, universal (E, F, M, and FL)"
+      },
+      {
+        "section": "性能",
+        "name": "性能描述",
+        "value": "as many as 32 ports concurrently active at 4 Gbit/sec full duplex to provide an aggregate bandwidth of 256 Gbit/sec"
+      },
+      {
+        "section": "性能",
+        "name": "Aggregate bandwidth",
+        "value": "256 Gbit/sec end to end"
+      },
+      {
+        "section": "性能",
+        "name": "Performance",
+        "value": "auto-sensing of 1 Gbit/sec, 2 Gbit/sec, and 4 Gbit/sec port speeds"
+      },
+      {
+        "section": "性能",
+        "name": "Fabric latency",
+        "value": "0.8 microseconds, cut-through routing at 4 Gbit/sec"
+      },
+      {
+        "section": "结构",
+        "name": "Enclosure",
+        "value": "Back-to-front airflow (non-Fibre Channel port side to Fibre Channel port side). Power from rear. 1.0U, 19-inch EIA compliant"
+      },
+      {
+        "section": "尺寸",
+        "name": "Size",
+        "value": "Width: 42.9 cm (16.9 in); Height: 4.4 cm (1.7 in); Depth: 26.4 cm (10.4 in)"
+      },
+      {
+        "section": "重量",
+        "name": "System weight",
+        "value": "4.9 kg (10.8 lbs) with dual power supplies, no SFP"
+      },
+      {
+        "section": "电源",
+        "name": "System power consumption",
+        "value": "70 Watts max, 60 Watts typical"
+      }
+    ],
+    "summary": "BR-5040-0001 被标成 5000 的 32 口配置，与数据表的 32 口、256 Gbit/sec 满配一致。",
+    "basis": "Essential Technologies 写 BR-5040-0001 (32-ports)。Brocade 5000 数据表写 32 ports, universal，以及 as many as 32 ports concurrently active at 4 Gbit/sec full duplex to provide an aggregate bandwidth of 256 Gbit/sec。16 口的 BR-5020-0001 行没有抄到这里。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://essentialtechinc.com/used-refurbished-brocade-5000-br-5020-0001-br-5040-0001-32-port-4gb-fibre-channel-san-switch/",
+      "https://i.dell.com/sites/csdocuments/shared-content_data-sheets_documents/en/brocade-5000-datasheet.pdf",
+      "http://www.cpooo.com/products/5650013.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00366",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "博科/Brocade",
+    "series": "SilkWorm",
+    "model": "SW-5120",
+    "disposition": "写法偏差改名",
+    "official_model": "Brocade 5120",
+    "source_kind": "官网",
+    "source_name": "Broadcom（Brocade）",
+    "page_url": "https://docs.broadcom.com/doc/brocade-5100-and-va-40fc-end-of-life-notice.pdf",
+    "pdf_url": "https://i.dell.com/sites/csdocuments/Shared-Content_data-Sheets_Documents/en/switch-brocade-5100-datasheet.pdf",
+    "fields": [
+      {
+        "section": "订货",
+        "name": "BR-5120-0008",
+        "value": "Brocade 5120, 24 ports enabled with Full Fabric functionality, 2 Power Supplies, 8Gbps SWL SFPs, Includes Enterprise Group Management (EGM)"
+      },
+      {
+        "section": "订货",
+        "name": "XBR-5120-0000",
+        "value": "Brocade 5120, 24 ports enabled with 2 power supplies, no SFPs included"
+      },
+      {
+        "section": "端口",
+        "name": "Ports on Demand",
+        "value": "scalability from 24 to 40 ports in 8-port increments"
+      },
+      {
+        "section": "性能",
+        "name": "Performance",
+        "value": "auto-sensing of 1, 2, 4, and 8 Gbit/sec port speeds"
+      },
+      {
+        "section": "结构",
+        "name": "Enclosure",
+        "value": "Non-port to port side airflow; 1U, 19-inch EIA-compliant, power from non-port side"
+      },
+      {
+        "section": "尺寸",
+        "name": "Size",
+        "value": "Width: 42.88 cm (16.88 in); Height: 4.29 cm (1.69 in); Depth: 61.05 cm (24.00 in)"
+      }
+    ],
+    "summary": "停产函里的 Brocade 5120 都是 24 口启用、双电源；SW-5120 没有写出光模块后缀。",
+    "basis": "停产函两行都叫 Brocade 5120：BR-5120-0008 带 8Gbps SWL SFPs，XBR-5120-0000 写 no SFPs included。共同点只有 24 ports enabled 和 2 power supplies。库内型号是 SW-5120，不是 BR-5120-0008，因此两条订货说明都保留，不把 8Gbps SFP 当成已经选定的配置。40 口功耗句属于 5140，未抄。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://docs.broadcom.com/doc/brocade-5100-and-va-40fc-end-of-life-notice.pdf",
+      "https://i.dell.com/sites/csdocuments/Shared-Content_data-Sheets_Documents/en/switch-brocade-5100-datasheet.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00367",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "博科/Brocade",
+    "series": "SilkWorm",
+    "model": "SW-5130",
+    "disposition": "待核",
+    "official_model": "BR-5130",
+    "source_kind": "三方",
+    "source_name": "中关村在线",
+    "page_url": "https://detail.zol.com.cn/286/285346/param.shtml",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "订货",
+        "name": "BR-5130-0004",
+        "value": "40个端口（32端口激活，含32个4Gb/s短波SFP），1个USB端口，适用于固件下载、支持保存、配置上传/下载"
+      },
+      {
+        "section": "订货",
+        "name": "BR-5130-0008",
+        "value": "含32个8Gb/s短波SFP，可按需扩展到40端口，双电源（热拔插）"
+      }
+    ],
+    "summary": "5130 有 4Gb 和 8Gb 两套订货，都是 32 口激活；SW-5130 没有后缀，不能选定其中一行。",
+    "basis": "中关村在线 BR-5130-0004 页写 40个端口（32端口激活，含32个4Gb/s短波SFP）。产品网另有 BR-5130-0008，可见片段是含32个8Gb/s短波SFP、可按需扩展到40端口、双电源（热拔插），中间有删节，未补字。停产函没有 5130。SW-5130 与这两行都只共享 5130 和 32 口，光模块速率未选定。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://detail.zol.com.cn/286/285346/param.shtml",
+      "http://www.cpooo.com/products/5650013.html",
+      "https://docs.broadcom.com/doc/brocade-5100-and-va-40fc-end-of-life-notice.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00374",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "博科/Brocade",
+    "series": "SilkWorm",
+    "model": "SW-6548",
+    "disposition": "待核",
+    "official_model": "Brocade 6548",
+    "source_kind": "三方",
+    "source_name": "HPE",
+    "page_url": "https://downloads.hpe.com/pub/softlib2/software1/pubsw-windows/p2079154101/v146938/NA14.4.1_RN.pdf",
+    "pdf_url": "https://downloads.hpe.com/pub/softlib2/software1/pubsw-windows/p2079154101/v146938/NA14.4.1_RN.pdf",
+    "fields": [
+      {
+        "section": "型号",
+        "name": "Device name",
+        "value": "Brocade 6548 blade server SAN I/O module"
+      },
+      {
+        "section": "端口",
+        "name": "Terminology used in documentation",
+        "value": "28-port, 16-Gbps blade server SAN I/O module"
+      }
+    ],
+    "summary": "HPE 转存的 Brocade 发行说明把 6548 写成 28 口、16 Gbps 刀片 SAN 模块，系列名不是 SilkWorm。",
+    "basis": "HPE 下载的 Brocade Network Advisor 14.4.1 Release Notes（版权行同时有 Brocade 与 HPE）设备表原文：Brocade 6548 blade server SAN I/O module / 28-port, 16-Gbps blade server SAN I/O module。库内系列是 SilkWorm、型号带 SW- 前缀，属于系列名贴在后来的嵌入式交换机型号前，记待核。HPE 对照表另一格写成 24-port 16 Gb/s，与这份 28-port 原文不一致，未采用。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://downloads.hpe.com/pub/softlib2/software1/pubsw-windows/p2079154101/v146938/NA14.4.1_RN.pdf",
+      "https://support.hpe.com/hpesc/public/docDisplay?docId=sf000045790en_us&docLocale=en_US"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-03208",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "博达通信/BDCOM",
+    "series": "/",
+    "model": "S5864",
+    "disposition": "完全匹配",
+    "official_model": "S5864",
+    "source_kind": "三方",
+    "source_name": "中关村在线",
+    "page_url": "https://detail.zol.com.cn/1233/1232901/param.shtml",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "类型",
+        "name": "产品类型",
+        "value": "万兆以太网交换机"
+      },
+      {
+        "section": "层级",
+        "name": "应用层级",
+        "value": "三层"
+      },
+      {
+        "section": "交换",
+        "name": "交换方式",
+        "value": "存储-转发"
+      },
+      {
+        "section": "性能",
+        "name": "背板带宽",
+        "value": "2.56Tbps/23.04Tbp"
+      },
+      {
+        "section": "性能",
+        "name": "包转发率",
+        "value": "1080Mpps"
+      },
+      {
+        "section": "端口",
+        "name": "端口描述",
+        "value": "48个万兆/千兆自适应SFP+光口，4个40G QSFP+光口（每个40G端口可拓展成4个10G端口使用）"
+      },
+      {
+        "section": "端口",
+        "name": "端口数量",
+        "value": "64个"
+      },
+      {
+        "section": "管理",
+        "name": "控制端口",
+        "value": "1个console口，1个带外管理千兆电口，1个USB2.0接口"
+      },
+      {
+        "section": "电源",
+        "name": "电源电压",
+        "value": "2个AC220V"
+      },
+      {
+        "section": "尺寸",
+        "name": "产品尺寸",
+        "value": "442.5×404×44mm"
+      },
+      {
+        "section": "环境",
+        "name": "环境标准",
+        "value": "工作温度：0-50℃ 存储温度：-20-70℃"
+      }
+    ],
+    "summary": "中关村在线的 S5864 参数页写的是 48 个万兆 SFP+ 加 4 个 40G QSFP+。",
+    "basis": "detail.zol.com.cn 博达 S5864 页的端口描述、背板带宽 2.56Tbps/23.04Tbp、包转发率 1080Mpps、尺寸 442.5×404×44mm 都写在该型号名下。当前 bdcom.cn 产品页主推的是 S5864HB（48 个 10GE、2 个 40GE、4 个 100GE，背板 1920Gbps），与 S5864 不是同一行，未抄。固件目录把 S5864、S5864H、S5864HB 分成三个文件名。S5864 硬件安装手册页被站点拦截，未能用 pdftotext 核对。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://detail.zol.com.cn/1233/1232901/param.shtml",
+      "https://bdcom.cn/switch1/53.html",
+      "https://doc.bdcom.cn/download/firmware/switch",
+      "https://www.manualslib.com/manual/2832914/Bdcom-S5864.html?page=5"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02916",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "同有/TOYOU",
+    "series": "ACS",
+    "model": "ACS 5000A",
+    "disposition": "完全匹配",
+    "official_model": "ACS 5000A",
+    "source_kind": "官网",
+    "source_name": "同有科技",
+    "page_url": "https://web.archive.org/web/20230203104242/https://www.toyou.com.cn/News/detail/?ContentID=4536",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "定位",
+        "name": "产品定位",
+        "value": "业界成熟的商用自主创新存储系统，主要是面向中端存储市场，目前有2U26盘位和4U24盘位两种规格"
+      },
+      {
+        "section": "硬件",
+        "name": "平台",
+        "value": "基于飞腾1500A芯片，银河麒麟OS唯一内核源码授权，同有科技自主研发且经过使用验证的存储软硬件系统"
+      },
+      {
+        "section": "性能",
+        "name": "性能",
+        "value": "卓越的性能，可达80万IOPS，能满足应用对中端存储的性能需求"
+      },
+      {
+        "section": "可用性",
+        "name": "可用性",
+        "value": "提供企业级多重可用性保护，保障业务7x24小时不间断访问的需求"
+      },
+      {
+        "section": "扩展",
+        "name": "扩展",
+        "value": "多控可扩展，能够让用户根据业务发展的需求，不断扩展性能和容量"
+      },
+      {
+        "section": "管理",
+        "name": "管理",
+        "value": "一站式智能管理，帮助用户快速将ACS 5000A部署到异构IT存储环境和云计算平台"
+      }
+    ],
+    "summary": "同有官网新闻把 ACS 5000A 写成中端存储，有 2U26 和 4U24 两种盘位，性能写到 80 万 IOPS。",
+    "basis": "toyou.com.cn 新闻《同有科技闪耀“2018创新影响力年会”》（2019-01-10）现站返回空响应，打开的是 2023-02-03 的官网存档。正文写 ACS 5000A 面向中端，有2U26盘位和4U24盘位两种规格，基于飞腾1500A芯片，可达80万IOPS。现行产品页标题是 NetStor ACS5000，没有 “A”，那一页没有打开，规格未混入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://web.archive.org/web/20230203104242/https://www.toyou.com.cn/News/detail/?ContentID=4536",
+      "https://www.toyou.com.cn/News/detail/?ContentID=4536",
+      "https://www.toyou.com.cn/product/detail/?ContentID=6304",
+      "https://cs2c.com.cn/index.php/about/company/1707.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02917",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "同有/TOYOU",
+    "series": "NetStor",
+    "model": "NCS3830-10G11",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "同有科技",
+    "page_url": "https://www.toyou.com.cn/product/?ID=15",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "同有现行产品目录里没有 NCS3830-10G11。",
+    "basis": "toyou.com.cn 产品列表能看到的 NCS 型号是 NCS7000G2、NCS7300G3、NCS9000、NCS10000、NCS15000，没有 NCS3830。IT168 上的 NetStor NCS3000 是另一台集群 NAS，数字不同，未抄它的节点数和容量。型号里的 10G11 也没有单独的规格页。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.toyou.com.cn/product/?ID=15",
+      "https://www.toyou.com.cn/product/?ID=9",
+      "https://www.toyou.com.cn/product/detail/?ContentID=4493",
+      "https://storage.it168.com/a2011/0926/1251/000001251604.shtml"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  }
+]
