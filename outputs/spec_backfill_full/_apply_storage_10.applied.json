@@ -1,0 +1,1555 @@
+[
+  {
+    "standard_id": "STO-02918",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "同有/TOYOU",
+    "series": "NetStor",
+    "model": "NCS7300G2",
+    "disposition": "待核",
+    "official_model": "NetStor NCS7300G2",
+    "source_kind": "三方",
+    "source_name": "智能制造网",
+    "page_url": "https://www.gkzhan.com/chanpin/14080998.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "控制器",
+        "name": "控制器",
+        "value": "双控，Active-Active模式"
+      },
+      {
+        "section": "缓存",
+        "name": "高速数据缓存",
+        "value": "标配32GB"
+      },
+      {
+        "section": "协议",
+        "name": "支持的存储协议",
+        "value": "FCP、iSCSI、CIFS、NFS、FTP"
+      },
+      {
+        "section": "端口",
+        "name": "主机接口",
+        "value": "1Gbps iSCSI；10Gbps iSCSI ；12Gbps SAS；16Gbps FC；10Gbps FCoE"
+      },
+      {
+        "section": "扩展",
+        "name": "磁盘扩展通道",
+        "value": "12Gb SAS*2"
+      },
+      {
+        "section": "软件",
+        "name": "RAID级别",
+        "value": "RAID 1/5/6/10和ERDS"
+      },
+      {
+        "section": "硬盘",
+        "name": "支持的磁盘",
+        "value": "2.5”SSD：400GB/800GB/1.6TB； 2.5”企业级SAS 3.0 @15K RPM:300GB、600GB； 2.5”企业级SAS 3.0 @10K RPM: 900GB/1.2TB/1.8TB 3.5”企业级NL_SAS 3.0 @7.2K RPM: 4TB/6TB/8TB"
+      },
+      {
+        "section": "扩展",
+        "name": "扩展柜类型",
+        "value": "2U24、2U12"
+      },
+      {
+        "section": "容量",
+        "name": "支持磁盘数量",
+        "value": "264（2U24）、252（2U12）"
+      },
+      {
+        "section": "管理",
+        "name": "管理方式",
+        "value": "Web图形化管理界面和CLI命令行两种方式 图形化管理界面支持多种语言（支持中文）"
+      },
+      {
+        "section": "尺寸",
+        "name": "单柜物理尺寸",
+        "value": "87mm（高）*483（宽）*556（长）"
+      },
+      {
+        "section": "重量",
+        "name": "设备重量",
+        "value": "主柜：27.3kg（2U24）；28.3kg（2U12） 扩展柜：25kg（2U24）；26.7kg（2U12）"
+      }
+    ],
+    "summary": "智能制造网产品表的型号行是 NetStor NCS7300G2，表内是这一型号自己的控制器、缓存和盘数。",
+    "basis": "同有官网现行目录有 NCS7300G3，没有 NCS7300G2 产品页。2018 年节能产品政府采购清单的 NetStor 型号列写有 NCS7300G2，没有规格数字。智能制造网该页规格表产品型号为 NetStor ® NCS7300G2，控制器、32GB 缓存、主机接口、264/252 盘和尺寸都出自这一列。未采用同页旁边 NCS7500G2 的四控、64GB 和 1008 盘。参考价未写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.gkzhan.com/chanpin/14080998.html",
+      "https://www.toyou.com.cn/product/?ID=15",
+      "https://www.gibo.com.cn/upload/file/202604/1776761176437609.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-02919",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "同有/TOYOU",
+    "series": "NetStor",
+    "model": "NCS7550G2",
+    "disposition": "待核",
+    "official_model": "NetStor NCS7550G2",
+    "source_kind": "官网",
+    "source_name": "同有科技",
+    "page_url": "https://www.toyou.com.cn/product/detail/?ContentID=450",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "控制器",
+        "name": "多控集群",
+        "value": "支持双控到八控的横向扩展，从而实现多控集群架构。"
+      },
+      {
+        "section": "协议",
+        "name": "统一存储",
+        "value": "支持SAN+NAS功能，可同时满足应用系统块级和文件级存储需求。"
+      },
+      {
+        "section": "性能",
+        "name": "SAN",
+        "value": "SAN存储系统可提供大于200万IOPS"
+      },
+      {
+        "section": "性能",
+        "name": "NAS",
+        "value": "NAS存储系统支持大于10万OPS的业务支撑能力。"
+      },
+      {
+        "section": "软件",
+        "name": "数据压缩",
+        "value": "标配内置硬件压缩芯片，采用无损的压缩算法"
+      },
+      {
+        "section": "软件",
+        "name": "压缩比",
+        "value": "最大数据压缩比可达约80%。"
+      },
+      {
+        "section": "扩展",
+        "name": "高密部署",
+        "value": "支持5U92盘位高密扩展柜"
+      },
+      {
+        "section": "硬盘",
+        "name": "高密扩展柜磁盘",
+        "value": "高密扩展柜支持2.5寸磁盘，也支持3.5寸磁盘，并能够实现2.5寸磁盘和3.5寸磁盘混插部署"
+      },
+      {
+        "section": "软件",
+        "name": "ERDS",
+        "value": "其数据重构效率可提升约80%以上。"
+      },
+      {
+        "section": "可用性",
+        "name": "双活架构",
+        "value": "不仅能够实现控制器级别的故障切换与漂移，而且能够更进一步实现机柜级别乃至于站点级别的故障切换与漂移。"
+      }
+    ],
+    "summary": "同有官网产品页标题就是 NetStor NCS7550G2，特性段落给出双控到八控、SAN/NAS 性能和 5U92 扩展柜。",
+    "basis": "toyou.com.cn 产品页标题为 NetStor NCS7550G2。双控到八控、SAN 大于 200 万 IOPS、NAS 大于 10 万 OPS、标配硬件压缩芯片、最大压缩比约 80%、5U92 高密扩展柜都写在该型号的产品特性里。页面有“产品规格”标题，抓取正文没有规格表，未补表内数字。未把 NCS7500G2 或 NCS7300G2 的缓存和盘数抄过来。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.toyou.com.cn/product/detail/?ContentID=450",
+      "https://www.toyou.com.cn/product/?ID=15",
+      "https://www.gkzhan.com/chanpin/14081006.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 10,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-02920",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "同有/TOYOU",
+    "series": "NetStor",
+    "model": "NCS7700G2",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "同有科技",
+    "page_url": "https://www.toyou.com.cn/product/?ID=15",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "同有官网现行目录没有 NCS7700G2 规格页。",
+    "basis": "toyou.com.cn 产品目录列出的是 NCS7000G2、NCS7300G3、NCS9000/F，没有 NCS7700G2 产品页。2018 年节能产品政府采购清单的 NetStor 型号列有 NCS7700G2，没有缓存、盘数或端口。至顶网 2021 年稿写过双控到十六控，那不是规格表，数字未采用。未把 NCS7550G2 或 NCS7500G2 的参数抄过来。清单没有声明已穷尽历史型号，不记删除候选。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.toyou.com.cn/product/?ID=15",
+      "https://stor-age.zhiding.cn/stor-age/2021/0518/3134054.shtml",
+      "https://www.gibo.com.cn/upload/file/202604/1776761176437609.pdf",
+      "https://www.gkzhan.com/chanpin/14081006.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-02921",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "同有/TOYOU",
+    "series": "NetStor",
+    "model": "NCS9100/F",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "同有科技",
+    "page_url": "https://www.toyou.com.cn/product/detail/?ContentID=4493",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "同有官网写的是 NCS9000/F，没有这个具体型号的规格列。",
+    "basis": "toyou.com.cn 产品页和产品目录的名称是 NetStor NCS9000/F，正文没有 NCS9100/F。中国日报网和中国存储网的发布稿也只写 NetStor 9000 系列。没有该型号自己的槽位、端口或缓存，不把 NCS9000 页面上的 3,600 万 IOPS、360GB/s 和 4 PB 抄过来。发布稿不是一份穷尽子型号的订货清单，不记删除候选。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.toyou.com.cn/product/detail/?ContentID=4493",
+      "https://www.toyou.com.cn/product/?ID=15",
+      "https://caijing.chinadaily.com.cn/a/202407/02/WS6683a067a3107cd55d269840.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-02922",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "同有/TOYOU",
+    "series": "NetStor",
+    "model": "NCS9300/F",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "同有科技",
+    "page_url": "https://www.toyou.com.cn/product/detail/?ContentID=4493",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "同有官网写的是 NCS9000/F，没有这个具体型号的规格列。",
+    "basis": "toyou.com.cn 产品页和产品目录的名称是 NetStor NCS9000/F，正文没有 NCS9300/F。中国日报网和中国存储网的发布稿也只写 NetStor 9000 系列。没有该型号自己的槽位、端口或缓存，不把 NCS9000 页面上的 3,600 万 IOPS、360GB/s 和 4 PB 抄过来。发布稿不是一份穷尽子型号的订货清单，不记删除候选。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.toyou.com.cn/product/detail/?ContentID=4493",
+      "https://www.toyou.com.cn/product/?ID=15",
+      "https://caijing.chinadaily.com.cn/a/202407/02/WS6683a067a3107cd55d269840.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-02923",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "同有/TOYOU",
+    "series": "NetStor",
+    "model": "NCS9500",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "同有科技",
+    "page_url": "https://www.toyou.com.cn/product/detail/?ContentID=4493",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "同有官网写的是 NCS9000/F，没有这个具体型号的规格列。",
+    "basis": "toyou.com.cn 产品页和产品目录的名称是 NetStor NCS9000/F，正文没有 NCS9500。中国日报网和中国存储网的发布稿也只写 NetStor 9000 系列。没有该型号自己的槽位、端口或缓存，不把 NCS9000 页面上的 3,600 万 IOPS、360GB/s 和 4 PB 抄过来。发布稿不是一份穷尽子型号的订货清单，不记删除候选。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.toyou.com.cn/product/detail/?ContentID=4493",
+      "https://www.toyou.com.cn/product/?ID=15",
+      "https://caijing.chinadaily.com.cn/a/202407/02/WS6683a067a3107cd55d269840.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-02924",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "同有/TOYOU",
+    "series": "NetStor",
+    "model": "RS6050",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "同有科技",
+    "page_url": "https://www.toyou.com.cn/product/?ID=15",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "同有官网和公开产品页都没有 NetStor RS6050 的规格。",
+    "basis": "toyou.com.cn 产品目录、NCS 与 iSUM 产品页，以及智能制造网同有产品页，都没有 RS6050。节能产品政府采购清单的同有型号列也没有 RS6050。没有可核对到该型号的规格表。不把其他 RS 或 NCS 型号的数字写进来。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.toyou.com.cn/product/?ID=15",
+      "https://www.gkzhan.com/chanpin/14080998.html",
+      "https://www.gibo.com.cn/upload/file/202604/1776761176437609.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-02925",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "同有/TOYOU",
+    "series": "NetStor",
+    "model": "VTL2100",
+    "disposition": "待核",
+    "official_model": "NetStor VTL2100",
+    "source_kind": "三方",
+    "source_name": "智能制造网",
+    "page_url": "https://www.gkzhan.com/chanpin/14080989.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "型号",
+        "name": "产品型号",
+        "value": "VTL2100"
+      },
+      {
+        "section": "型号",
+        "name": "产品系列",
+        "value": "NetStor VTL2100"
+      },
+      {
+        "section": "硬件",
+        "name": "物理规格",
+        "value": "4U24盘位标准机架式"
+      },
+      {
+        "section": "硬件",
+        "name": "处理器类型",
+        "value": "2个64位多核处理器"
+      },
+      {
+        "section": "缓存",
+        "name": "高速缓存",
+        "value": "64GB ~ 1TB DDR3 ECC"
+      },
+      {
+        "section": "软件",
+        "name": "RAID类型",
+        "value": "RAID 0/1/5/6/10/50/60"
+      },
+      {
+        "section": "端口",
+        "name": "主机通道",
+        "value": "千兆iSCSI/万兆iSCSI ，8Gb FC"
+      },
+      {
+        "section": "端口",
+        "name": "主机通道数量",
+        "value": "标配：4个千兆iSCSI（RJ-45）+2个8Gb FC（多模短波LC），可扩展"
+      },
+      {
+        "section": "扩展",
+        "name": "磁盘通道",
+        "value": "1个24Gb MiniSAS（SFF-8088），可扩展"
+      },
+      {
+        "section": "容量",
+        "name": "磁盘数量",
+        "value": "336"
+      },
+      {
+        "section": "容量",
+        "name": "虚拟资源数量",
+        "value": "128个磁带库，1024个磁带驱动器，250000盘虚拟磁带"
+      },
+      {
+        "section": "性能",
+        "name": "备份性能",
+        "value": "13TB/小时"
+      }
+    ],
+    "summary": "智能制造网规格表把产品型号写成 VTL2100，系列写成 NetStor VTL2100。",
+    "basis": "同有官网现行目录没有 VTL2100 产品页。2018 年节能产品政府采购清单的 NetStor 型号列有 VTL2100，没有规格。智能制造网页面标题是 VTL2100主柜，规格表产品系列为 NetStor VTL2100、产品型号为 VTL2100。4U24、缓存、主机通道、336 盘、虚拟磁带资源和 13TB/小时都出自该表。参考价未写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.gkzhan.com/chanpin/14080989.html",
+      "https://www.toyou.com.cn/product/?ID=15",
+      "https://www.gibo.com.cn/upload/file/202604/1776761176437609.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-03177",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "同有/TOYOU",
+    "series": "iSUM",
+    "model": "同有isum A1600",
+    "disposition": "待核",
+    "official_model": "NetStor iSUM A1600",
+    "source_kind": "官网",
+    "source_name": "同有科技",
+    "page_url": "https://www.toyou.com.cn/product/detail/?ContentID=373",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "产品定位",
+        "value": "商用国产自主创新双控统一磁盘存储系统"
+      },
+      {
+        "section": "协议",
+        "name": "存储协议",
+        "value": "可同时支持IP-SAN、FC-SAN、NAS多种应用"
+      },
+      {
+        "section": "控制器",
+        "name": "控制器架构",
+        "value": "采用高可靠双活控制器架构"
+      },
+      {
+        "section": "缓存",
+        "name": "缓存镜像",
+        "value": "采用高速PCIE3.0实现缓存数据实时镜像"
+      },
+      {
+        "section": "可用性",
+        "name": "控制器切换",
+        "value": "支持控制器故障自动切换"
+      },
+      {
+        "section": "电源",
+        "name": "电源",
+        "value": "金牌1+1冗余电源"
+      },
+      {
+        "section": "软件",
+        "name": "高级功能",
+        "value": "具备自动精简配置、快照、压缩、重删等多种存储设备的高级功能"
+      },
+      {
+        "section": "管理",
+        "name": "管理界面",
+        "value": "支持全中文图形管理界面"
+      }
+    ],
+    "summary": "官网型号是 NetStor iSUM A1600。库内型号前面多了厂商名“同有”，大小写也不一致。",
+    "basis": "系列名和厂商名粘在型号前，不按删除候选处理。toyou.com.cn 产品页标题为 NetStor iSUM A1600。双控、IP-SAN/FC-SAN/NAS、双活控制器、PCIE3.0 缓存镜像、金牌 1+1 电源、精简/快照/压缩/重删都写在该页。页面有“产品规格”标题，抓取正文没有规格表，未补盘位数。库内写法是“同有isum A1600”，多了厂商前缀，且 isum 与 iSUM 只是大小写差异，整串不是单纯的空格或连字符改名，留给人工核对。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.toyou.com.cn/product/detail/?ContentID=373",
+      "https://www.toyou.com.cn/zzkk/",
+      "https://www.gibo.com.cn/upload/file/202604/1776761176437609.pdf"
+    ],
+    "alias": "iSUM A1600",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 8,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-00988",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "8767HNX",
+    "model": "8767HNX",
+    "disposition": "完全匹配",
+    "official_model": "8767HNX",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://www.ibm.com/support/pages/overview-ibm-1u-and-4u-rack-mount-and-tabletop-tape-enclosures",
+    "pdf_url": "https://public.dhe.ibm.com/systems/support/system_x_pdf/hh_ug.pdf",
+    "fields": [
+      {
+        "section": "订货",
+        "name": "Marketing part number",
+        "value": "8767HNX"
+      },
+      {
+        "section": "订货",
+        "name": "Description",
+        "value": "IBM Half-High Tabletop Tape Enclosure"
+      },
+      {
+        "section": "容量",
+        "name": "tape drives",
+        "value": "The HH and FH tape enclosures support a single tape drive."
+      },
+      {
+        "section": "尺寸",
+        "name": "Height",
+        "value": "6.4 cm (2.52 in.)"
+      },
+      {
+        "section": "尺寸",
+        "name": "Width",
+        "value": "24.71 cm (9.73 in.)"
+      },
+      {
+        "section": "尺寸",
+        "name": "Depth",
+        "value": "34.36 cm (13.49 in.)"
+      },
+      {
+        "section": "重量",
+        "name": "Weight",
+        "value": "2.72 kg (6 lb)"
+      },
+      {
+        "section": "电源",
+        "name": "Input voltage",
+        "value": "100 to 240 V ac (± 10%)"
+      },
+      {
+        "section": "电源",
+        "name": "Input frequency",
+        "value": "47 to 63 Hz"
+      },
+      {
+        "section": "电源",
+        "name": "Power",
+        "value": "40 W (rated)"
+      },
+      {
+        "section": "环境",
+        "name": "Ambient temperature range",
+        "value": "10° to 32°C (50° to 104°F)"
+      },
+      {
+        "section": "环境",
+        "name": "Relative humidity",
+        "value": "20% to 80%; non-condensing"
+      }
+    ],
+    "summary": "IBM 支持页的销售件号表把 8767HNX 写成 IBM Half-High Tabletop Tape Enclosure。",
+    "basis": "ibm.com 概述页 Marketing part number 表：IBM Half-High Tabletop Tape Enclosure 对应 8767HNX，并写明 HH 磁带外壳支持 single tape drive。pdftotext 读取 2007 年 IBM Half High Tape Enclosure Installation Guide 的 Specifications：高 6.4 cm、宽 24.71 cm、深 34.36 cm、重 2.72 kg、输入 100 to 240 V ac、40 W。该指南正文没有再印 8767HNX。另一份概述把半高台式外壳写成 8767HHX，同属机器类型 8767，尺寸未改用经销商页。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.ibm.com/support/pages/overview-ibm-1u-and-4u-rack-mount-and-tabletop-tape-enclosures",
+      "https://public.dhe.ibm.com/systems/support/system_x_pdf/hh_ug.pdf",
+      "https://www.ibm.com/support/pages/system-service-parts-ibm-1u-4u-full-high-tabletop-and-half-high-tabletop-tape-enclosure-type-8765-8766-8767-8768",
+      "https://www.ibm.com/support/pages/overview-ibm-xseries-tape-enclosure-family"
+    ],
+    "alias": "IBM Half-High Tabletop Tape Enclosure",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "8767HNX",
+    "alias_written": "",
+    "pdf_filename": "存储-国际商业机器/hh_ug.pdf",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 4595,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-03172",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "Cloud Object Storage",
+    "model": "3403-M01",
+    "disposition": "待核",
+    "official_model": "3403-M01",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://www.ibm.com/docs/en/coss/3.20.1?topic=STXNRM_3.20.1/kc_pdf_files.htm",
+    "pdf_url": "https://www.ibm.com/docs/en/STXNRM_3.20.1/pdf/coss_manager_3105_book.pdf",
+    "fields": [
+      {
+        "section": "处理器",
+        "name": "CPU",
+        "value": "Intel Xeon E5-2690v3 processor"
+      },
+      {
+        "section": "内存",
+        "name": "RAM",
+        "value": "8 x 16 GB PC4-17000 2133 MHz ECC Registered RAM modules"
+      },
+      {
+        "section": "形态",
+        "name": "机箱",
+        "value": "1U server with 8 front-accessible 2.5\" drive bays"
+      },
+      {
+        "section": "硬盘",
+        "name": "OS/data drives",
+        "value": "3 OS/data drives - Seagate ST1200MM0118 in a RAID 5 configuration"
+      },
+      {
+        "section": "端口",
+        "name": "Onboard network",
+        "value": "2 Onboard 1 Gbps network ports"
+      },
+      {
+        "section": "端口",
+        "name": "IPMI",
+        "value": "1 Onboard 1 Gbps dedicated IPMI network port"
+      },
+      {
+        "section": "电源",
+        "name": "PSU",
+        "value": "2 hot-swappable 750 W PSUs in 1+1 configuration"
+      },
+      {
+        "section": "尺寸",
+        "name": "Dimensions without front bezel (W x D x H)",
+        "value": "17.250 x 26.125 x 1.750 (in) 43.815 x 66.3575 x 4.445 (cm)"
+      },
+      {
+        "section": "重量",
+        "name": "Weight",
+        "value": "29.7 (lbs) 13.471693 (kg)"
+      },
+      {
+        "section": "环境",
+        "name": "Operating Temperature",
+        "value": "10 to 35 degrees °C (50-95 degrees °F)"
+      },
+      {
+        "section": "环境",
+        "name": "Operating humidity",
+        "value": "10-80%"
+      },
+      {
+        "section": "电源",
+        "name": "Input power options",
+        "value": "Voltage Range 100-240 V AC, FREQUENCY 50-60hz"
+      }
+    ],
+    "summary": "IBM Cloud Object Storage Manager 3105 手册封面写明机器类型包含 3403-M01。",
+    "basis": "pdftotext 读取 Manager 3105 Appliance Manual，封面为 3401-M01/3403-M01/3409-M01。第 3 章 Appliance specifications 给出 Xeon E5-2690v3、8 x 16 GB、1U 8 盘位、3 块 ST1200MM0118 RAID 5、2 个 1 Gbps 口和 1 个 IPMI 口、2 个 750 W 电源。附录 Table 33 General specifications (Manager 3105) 的 M3105 行给出外形、29.7 lbs 和工作温度。2017 年中文硬件资料图 2 的 3401/3403 M01 列写成 256 GB 和 2 x 120 GB SSD，与该手册不一致，那些数字未写入。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.ibm.com/docs/en/STXNRM_3.20.1/pdf/coss_manager_3105_book.pdf",
+      "https://www.ibm.com/docs/en/coss/3.20.1?topic=STXNRM_3.20.1/kc_pdf_files.htm",
+      "https://www.ibm.com/it-infrastructure/cn-zh/assets/pdf/storage/01_COS_HW_Datasheet_CN.pdf"
+    ],
+    "alias": "Manager 3105",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "pdf_error": "Command '['curl', '-fsSL', '-A', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36', '-L', '--retry', '2', '--max-time', '90', '-o', '/Users/yangkun/orca/workspaces/AI报价系统/bowhead/data/device_specs/pdfs/存储-国际商业机器/coss_manager_3105_",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-01068",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "StorWize",
+    "model": "ECF3700",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://www.ibm.com/docs/en/STLM5A_7.8.1/com.ibm.storwize.v3700.781.doc/v3700_bkmap_quickinstbk.pdf",
+    "pdf_url": "https://public.dhe.ibm.com/systems/support/system_x_pdf/v3700_quick_installation_guide_eng.pdf",
+    "fields": [],
+    "summary": "IBM Storwize V3700 资料里的机器类型是 2072，没有 ECF3700 这个型号。",
+    "basis": "pdftotext 检索 Storwize V3700 Quick Installation Guide，机器类型是 2072，型号为 2072-12C、2072-12E、2072-24C、2072-24E。Redbooks《Implementing the IBM Storwize V3700》和 Lenovo 的 V3700 产品指南也没有 ECF3700 字符串。不能把 ECF3700 改成 V3700。停产或检索不到，不记删除候选。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://public.dhe.ibm.com/systems/support/system_x_pdf/v3700_quick_installation_guide_eng.pdf",
+      "https://www.redbooks.ibm.com/redbooks/pdfs/sg248107.pdf",
+      "https://lenovopress.lenovo.com/tips1300-ibm-storwize-v3700-for-lenovo",
+      "https://www.ibm.com/support/pages/node/7093975"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-01031",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "Storage Networking",
+    "model": "2005-B24",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://www.ibm.com/support/pages/ibm-b-type-san-switch-and-broadcom-switch-product-matrix",
+    "pdf_url": "https://public.dhe.ibm.com/storage/san/brcd/instservhxx.pdf",
+    "fields": [],
+    "summary": "IBM 的 2005 交换机文档和 b-type 对照表里没有 2005-B24。",
+    "basis": "2005 Model H08/H16 安装指南的 Brocade 对照表列出 Silkworm 3250 对应 2005 Model H08、Silkworm 3850 对应 2005 Model H16，没有 2005-B24。现行 b-type 对照表里的 24 口 8Gb 交换机是 2498-B24（SAN24B-4），机器类型数字不同，不能按连字符或订货前后缀改名。该对照表写明已停售产品不列入，不是穷尽历史型号的清单，不记删除候选。未把 2498-B24 的端口数抄过来。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://public.dhe.ibm.com/storage/san/brcd/instservhxx.pdf",
+      "https://www.ibm.com/support/pages/ibm-b-type-san-switch-and-broadcom-switch-product-matrix",
+      "https://www.ibm.com/docs/en/storage-networking?topic=pd-brocade-product-matrix-8"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-01035",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "Storage Networking",
+    "model": "2005-H08",
+    "disposition": "待核",
+    "official_model": "2005 Model H08",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://public.dhe.ibm.com/storage/san/brcd/instservhxx.pdf",
+    "pdf_url": "https://public.dhe.ibm.com/storage/san/brcd/instservhxx.pdf",
+    "fields": [
+      {
+        "section": "端口",
+        "name": "Fibre Channel ports",
+        "value": "provides 8 Fiber Channel ports, a single power supply, and fans in 1U rack height"
+      },
+      {
+        "section": "级联",
+        "name": "E-Port",
+        "value": "The base H08 switch functionality supports one E-Port connection to one other IBM SAN switch."
+      },
+      {
+        "section": "域",
+        "name": "domain limit",
+        "value": "H08: 2 domain limit"
+      },
+      {
+        "section": "性能",
+        "name": "link speed",
+        "value": "1 and 2 Gbit/sec auto-sensing capability"
+      },
+      {
+        "section": "软件",
+        "name": "Fabric OS",
+        "value": "Fabric OS 4.2"
+      },
+      {
+        "section": "尺寸",
+        "name": "Height",
+        "value": "4.29 cm (1.69 in)"
+      },
+      {
+        "section": "尺寸",
+        "name": "Width",
+        "value": "42.85 cm (16.87 in)"
+      },
+      {
+        "section": "尺寸",
+        "name": "Depth",
+        "value": "30.734 cm (12.10 in)"
+      },
+      {
+        "section": "重量",
+        "name": "Weight",
+        "value": "3.72 kg (8.2 lb) with no media installed"
+      },
+      {
+        "section": "电源",
+        "name": "Maximum output from each power supply",
+        "value": "Model H08: 50 watts, with fans operating"
+      },
+      {
+        "section": "电源",
+        "name": "BTU rating",
+        "value": "Model H08: 120 BTU"
+      },
+      {
+        "section": "电源",
+        "name": "Input voltage",
+        "value": "100—240 VAC (nominal 80% efficiency), autoranging"
+      }
+    ],
+    "summary": "IBM 安装指南的型号就是 2005 Model H08，对照 Brocade Silkworm 3250。",
+    "basis": "pdftotext 读取 2005 Model H08 and Model H16 Installation, Service, and User’s Guide。对照表：Silkworm 3250 对应 2005 Model H08。H08 正文为 8 个光纤口、单电源、1U、一个 E-Port、2 domain limit。Table 13 的 Model H08 列：高 4.29 cm、宽 42.85 cm、深 30.734 cm、重 3.72 kg。Table 12 的 H08 行为 50 watts 和 120 BTU。未抄 H16 列的 16 口、4.27 kg、75 watts 和 266 BTU，也未使用“64 Gb/sec if all 16 ports”那一句。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://public.dhe.ibm.com/storage/san/brcd/instservhxx.pdf",
+      "https://aix.software.ibm.com/storage/disk/ess/interop.pdf"
+    ],
+    "alias": "Silkworm 3250",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-01036",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "Storage Networking",
+    "model": "2005-H16",
+    "disposition": "待核",
+    "official_model": "2005 Model H16",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://public.dhe.ibm.com/storage/san/brcd/instservhxx.pdf",
+    "pdf_url": "https://public.dhe.ibm.com/storage/san/brcd/instservhxx.pdf",
+    "fields": [
+      {
+        "section": "端口",
+        "name": "Fibre Channel ports",
+        "value": "provides 16 Fiber Channel ports, dual power supplies, and fans in 1U rack height"
+      },
+      {
+        "section": "级联",
+        "name": "E-Port",
+        "value": "The base H16 switch functionality supports connections with up to three other IBM SAN switches."
+      },
+      {
+        "section": "域",
+        "name": "domain limit",
+        "value": "H16: 4 domain limit"
+      },
+      {
+        "section": "电源",
+        "name": "redundancy",
+        "value": "The Model H16 can operate indefinitely using either one of its redundant power supplies."
+      },
+      {
+        "section": "性能",
+        "name": "link speed",
+        "value": "1 and 2 Gbit/sec auto-sensing capability"
+      },
+      {
+        "section": "软件",
+        "name": "Fabric OS",
+        "value": "Fabric OS 4.2"
+      },
+      {
+        "section": "尺寸",
+        "name": "Height",
+        "value": "4.29 cm (1.69 in)"
+      },
+      {
+        "section": "尺寸",
+        "name": "Width",
+        "value": "42.85 cm (16.87 in)"
+      },
+      {
+        "section": "尺寸",
+        "name": "Depth",
+        "value": "30.734 cm (12.10 in)"
+      },
+      {
+        "section": "重量",
+        "name": "Weight",
+        "value": "4.27 kg (9.4 lb) with no media installed"
+      },
+      {
+        "section": "电源",
+        "name": "Maximum output from each power supply",
+        "value": "Model H16: 75 watts, with fans operating"
+      },
+      {
+        "section": "电源",
+        "name": "BTU rating",
+        "value": "Model H16: 266 BTU"
+      }
+    ],
+    "summary": "同一本 IBM 安装指南把 2005 Model H16 写成 16 口、双电源，对照 Silkworm 3850。",
+    "basis": "pdftotext 读取同一本 2005 Model H08 and Model H16 指南。对照表：Silkworm 3850 对应 2005 Model H16。H16 正文为 16 个光纤口、双电源、1U、最多三台交换机级联、4 domain limit。Table 13 的 Model H16 列重量为 4.27 kg，外形与 H08 列相同但取自 H16 列。Table 12 的 H16 行为 75 watts 和 266 BTU。未抄 H08 列的 8 口、3.72 kg、50 watts 和 120 BTU。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://public.dhe.ibm.com/storage/san/brcd/instservhxx.pdf",
+      "https://aix.software.ibm.com/storage/disk/ess/interop.pdf"
+    ],
+    "alias": "Silkworm 3850",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-01037",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "Storage Networking",
+    "model": "2005-H17",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://public.dhe.ibm.com/storage/san/brcd/instservhxx.pdf",
+    "pdf_url": "https://public.dhe.ibm.com/storage/san/brcd/instservhxx.pdf",
+    "fields": [],
+    "summary": "IBM 2005 交换机指南只写了 Model H08 和 Model H16，没有 2005-H17。",
+    "basis": "pdftotext 检索 2005 Model H08 and Model H16 Installation, Service, and User’s Guide。封面、对照表和正文型号是 2005 Model H08、2005 Model H16，没有 2005-H17。b-type 产品对照表也没有这个机器型号。该指南没有声明 2005 的 H 型号只此两种，不记删除候选。未把 H08 或 H16 的端口数和重量写到这个型号上。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://public.dhe.ibm.com/storage/san/brcd/instservhxx.pdf",
+      "https://www.ibm.com/support/pages/ibm-b-type-san-switch-and-broadcom-switch-product-matrix",
+      "https://www.ibm.com/docs/en/storage-networking?topic=pd-brocade-product-matrix-8"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-01038",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "Storage Networking",
+    "model": "2005-H18",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://public.dhe.ibm.com/storage/san/brcd/instservhxx.pdf",
+    "pdf_url": "https://public.dhe.ibm.com/storage/san/brcd/instservhxx.pdf",
+    "fields": [],
+    "summary": "IBM 2005 交换机指南只写了 Model H08 和 Model H16，没有 2005-H18。",
+    "basis": "pdftotext 检索 2005 Model H08 and Model H16 Installation, Service, and User’s Guide。封面、对照表和正文型号是 2005 Model H08、2005 Model H16，没有 2005-H18。b-type 产品对照表也没有这个机器型号。该指南没有声明 2005 的 H 型号只此两种，不记删除候选。未把 H08 或 H16 的端口数和重量写到这个型号上。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://public.dhe.ibm.com/storage/san/brcd/instservhxx.pdf",
+      "https://www.ibm.com/support/pages/ibm-b-type-san-switch-and-broadcom-switch-product-matrix",
+      "https://www.ibm.com/docs/en/storage-networking?topic=pd-brocade-product-matrix-8"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-01039",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "Storage Networking",
+    "model": "2005-H19",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://public.dhe.ibm.com/storage/san/brcd/instservhxx.pdf",
+    "pdf_url": "https://public.dhe.ibm.com/storage/san/brcd/instservhxx.pdf",
+    "fields": [],
+    "summary": "IBM 2005 交换机指南只写了 Model H08 和 Model H16，没有 2005-H19。",
+    "basis": "pdftotext 检索 2005 Model H08 and Model H16 Installation, Service, and User’s Guide。封面、对照表和正文型号是 2005 Model H08、2005 Model H16，没有 2005-H19。b-type 产品对照表也没有这个机器型号。该指南没有声明 2005 的 H 型号只此两种，不记删除候选。未把 H08 或 H16 的端口数和重量写到这个型号上。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://public.dhe.ibm.com/storage/san/brcd/instservhxx.pdf",
+      "https://www.ibm.com/support/pages/ibm-b-type-san-switch-and-broadcom-switch-product-matrix",
+      "https://www.ibm.com/docs/en/storage-networking?topic=pd-brocade-product-matrix-8"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-01040",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "Storage Networking",
+    "model": "2005-H20",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://public.dhe.ibm.com/storage/san/brcd/instservhxx.pdf",
+    "pdf_url": "https://public.dhe.ibm.com/storage/san/brcd/instservhxx.pdf",
+    "fields": [],
+    "summary": "IBM 2005 交换机指南只写了 Model H08 和 Model H16，没有 2005-H20。",
+    "basis": "pdftotext 检索 2005 Model H08 and Model H16 Installation, Service, and User’s Guide。封面、对照表和正文型号是 2005 Model H08、2005 Model H16，没有 2005-H20。b-type 产品对照表也没有这个机器型号。该指南没有声明 2005 的 H 型号只此两种，不记删除候选。未把 H08 或 H16 的端口数和重量写到这个型号上。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://public.dhe.ibm.com/storage/san/brcd/instservhxx.pdf",
+      "https://www.ibm.com/support/pages/ibm-b-type-san-switch-and-broadcom-switch-product-matrix",
+      "https://www.ibm.com/docs/en/storage-networking?topic=pd-brocade-product-matrix-8"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-01042",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "Storage Networking",
+    "model": "2498-B24",
+    "disposition": "完全匹配",
+    "official_model": "2498-B24",
+    "source_kind": "官网",
+    "source_name": "IBM Redbooks",
+    "page_url": "https://www.ibm.com/support/pages/ibm-b-type-san-switch-and-broadcom-switch-product-matrix",
+    "pdf_url": "https://www.redbooks.ibm.com/redbooks/pdfs/sg246116.pdf",
+    "fields": [
+      {
+        "section": "型号",
+        "name": "IBM machine type and model",
+        "value": "2498-B24"
+      },
+      {
+        "section": "产品",
+        "name": "IBM name",
+        "value": "IBM System Storage SAN24B-4"
+      },
+      {
+        "section": "端口",
+        "name": "fabric ports",
+        "value": "provides 8, 16, or 24 fabric ports enabled"
+      },
+      {
+        "section": "性能",
+        "name": "link speeds",
+        "value": "auto-sensing link speeds at 1, 2, 4, and 8 Gbps"
+      },
+      {
+        "section": "软件",
+        "name": "Fabric OS",
+        "value": "requires Fabric OS v6.1.0 or later"
+      },
+      {
+        "section": "端口",
+        "name": "default ports",
+        "value": "The base switch also offers eight default ports"
+      },
+      {
+        "section": "端口",
+        "name": "Ports on Demand",
+        "value": "Ports on Demand (POD) licenses are available in 8-port increments"
+      },
+      {
+        "section": "硬件",
+        "name": "ASIC",
+        "value": "GoldenEye2 ASIC"
+      },
+      {
+        "section": "端口",
+        "name": "port types",
+        "value": "supports F, FL, E, and M Ports at 8 Gbps"
+      },
+      {
+        "section": "形态",
+        "name": "form factor",
+        "value": "The SAN24B-4 has a 1U form factor and is a single FRU with no field replaceable parts."
+      },
+      {
+        "section": "电源",
+        "name": "power and fans",
+        "value": "The switch has one power supply and three integrated fans."
+      }
+    ],
+    "summary": "IBM 对照表和 Redbooks 都把 2498-B24 写成 SAN24B-4，即 Brocade 300。",
+    "basis": "IBM b-type 对照表：IBM System Storage SAN24B-4，机器型号 2498-B24，Brocade 300。pdftotext 读取 SG24-6116-10 第 1.2.1 节：8、16 或 24 口，1/2/4/8 Gbps，Fabric OS v6.1.0，出厂八口，POD 按 8 口递增，GoldenEye2，F/FL/E/M 口，1U，一个电源和三个风扇。Table 1-1 同一行也是 2498-B24。未把 SAN40B-4 或 SAN80B-4 的电源和端口数写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.ibm.com/support/pages/ibm-b-type-san-switch-and-broadcom-switch-product-matrix",
+      "https://www.redbooks.ibm.com/redbooks/pdfs/sg246116.pdf",
+      "https://www.ibm.com/support/pages/node/7094219"
+    ],
+    "alias": "SAN24B-4",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "2498-B24",
+    "alias_written": "",
+    "pdf_filename": "存储-国际商业机器/sg246116.pdf",
+    "field_count": 11,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 4656,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-01044",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "Storage Networking",
+    "model": "2498-B80",
+    "disposition": "完全匹配",
+    "official_model": "2498-B80",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://www.ibm.com/support/pages/ibm-b-type-san-switch-and-broadcom-switch-product-matrix",
+    "pdf_url": "https://www.redbooks.ibm.com/redbooks/pdfs/sg246116.pdf",
+    "fields": [
+      {
+        "section": "型号",
+        "name": "IBM Machine/Device Type Model",
+        "value": "2498-B80"
+      },
+      {
+        "section": "产品",
+        "name": "IBM Product Name",
+        "value": "IBM System Storage SAN80B-4"
+      },
+      {
+        "section": "形态",
+        "name": "form factor",
+        "value": "an 80-port, 8 Gbps enterprise fabric switch with 2U form factor"
+      },
+      {
+        "section": "软件",
+        "name": "Fabric OS",
+        "value": "requires Fabric OS v6.1.0 or later"
+      },
+      {
+        "section": "硬件",
+        "name": "ASIC",
+        "value": "Each ASIC can support 32 ports at 1, 2, 4, and 8 Gbps link speeds."
+      },
+      {
+        "section": "端口",
+        "name": "base ports",
+        "value": "The base model of the switch comes with 48 ports enabled"
+      },
+      {
+        "section": "端口",
+        "name": "Ports on Demand",
+        "value": "the POD licenses are available in 16-port increments"
+      },
+      {
+        "section": "性能",
+        "name": "ISL Trunking",
+        "value": "ISL Trunking speeds of up to 64 Gbps can be achieved per trunk"
+      },
+      {
+        "section": "电源",
+        "name": "power supplies",
+        "value": "two hot-swappable, redundant 300 W power supplies"
+      },
+      {
+        "section": "硬件",
+        "name": "fans",
+        "value": "three hot-swappable fan assemblies"
+      }
+    ],
+    "summary": "IBM 对照表把 SAN80B-4 的机器型号写成 2498-B80。",
+    "basis": "IBM b-type 对照表：IBM System Storage SAN80B-4，2498-B80，Brocade 5300。停售页机器类型为 2498B80。pdftotext 读取 SG24-6116-10 第 1.2.3 节：80 口、8 Gbps、2U，Fabric OS v6.1.0，出厂 48 口，POD 按 16 口递增，每条 ISL 中继最高 64 Gbps，两个 300 W 热插拔电源和三个热插拔风扇。该书 Table 1-1 把同一行印成 2049-B80，与对照表、停售页和第 3 章 “The 2498-B80 (also know as SAN80B-4)” 不一致，2049 未当作型号。未抄 SAN24B-4 的 1U 和单电源。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.ibm.com/support/pages/ibm-b-type-san-switch-and-broadcom-switch-product-matrix",
+      "https://www.redbooks.ibm.com/redbooks/pdfs/sg246116.pdf",
+      "https://www.ibm.com/support/pages/node/7093350"
+    ],
+    "alias": "SAN80B-4",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "2498-B80",
+    "alias_written": "",
+    "pdf_filename": "存储-国际商业机器/sg246116.pdf",
+    "field_count": 10,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 4657,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-01043",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "Storage Networking",
+    "model": "2498B24-8",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "IBM Redbooks",
+    "page_url": "https://www.ibm.com/support/pages/ibm-b-type-san-switch-and-broadcom-switch-product-matrix",
+    "pdf_url": "https://www.redbooks.ibm.com/redbooks/pdfs/sg246116.pdf",
+    "fields": [],
+    "summary": "官网机器型号是 2498-B24 和 249824E。2498B24-8 没有单独的型号行。",
+    "basis": "IBM 对照表和停售页的型号是 2498-B24、249824E，没有 2498B24-8。SG24-6116-10 写 SAN24B-4 出厂为 eight default ports，Ports on Demand 按 8 口递增。库内字符串像是 2498-B24 再接端口数 8，但文档没有把 “-8” 印成订货后缀，不能直接改名，也没有把它列成另一个机器型号。未把 2498-B24 的整机规格记到这个字符串上。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.ibm.com/support/pages/ibm-b-type-san-switch-and-broadcom-switch-product-matrix",
+      "https://www.redbooks.ibm.com/redbooks/pdfs/sg246116.pdf",
+      "https://www.ibm.com/support/pages/node/7094219",
+      "https://www.ibm.com/support/pages/node/7094084"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-01047",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "Storage Networking",
+    "model": "F48",
+    "disposition": "待核",
+    "official_model": "2498-F48",
+    "source_kind": "官网",
+    "source_name": "IBM Redbooks",
+    "page_url": "https://www.redbooks.ibm.com/technotes/tips1125.pdf",
+    "pdf_url": "https://www.redbooks.ibm.com/technotes/tips1125.pdf",
+    "fields": [
+      {
+        "section": "型号",
+        "name": "Product number",
+        "value": "2498-F48"
+      },
+      {
+        "section": "端口",
+        "name": "ports",
+        "value": "can be configured for 24, 36, or 48 ports"
+      },
+      {
+        "section": "性能",
+        "name": "port speeds",
+        "value": "supports 2, 4, 8, 10, or 16 Gbps speeds"
+      },
+      {
+        "section": "形态",
+        "name": "form factor",
+        "value": "1U package"
+      },
+      {
+        "section": "端口",
+        "name": "Ports on Demand",
+        "value": "Ports on Demand (PoD) capabilities for scaling 24 - 48 ports in 12-port increments"
+      },
+      {
+        "section": "性能",
+        "name": "throughput",
+        "value": "producing an aggregate 768 Gbps full-duplex throughput"
+      },
+      {
+        "section": "端口",
+        "name": "base activation",
+        "value": "The SAN48B-5 switch ships with the first 24 ports activated"
+      },
+      {
+        "section": "端口",
+        "name": "Fibre Channel interfaces",
+        "value": "Auto-sensing of 2, 4, 8, or 16 Gbps port speeds."
+      },
+      {
+        "section": "硬件",
+        "name": "Hot-swap components",
+        "value": "Power supplies, fan modules, and small form-factor pluggables (SFPs)"
+      },
+      {
+        "section": "尺寸",
+        "name": "Size",
+        "value": "Width: 43.8 cm (17.23 in.) Height: 4.3 cm (1.7 in.) Depth: 44.3 cm (17.45 in.)"
+      },
+      {
+        "section": "重量",
+        "name": "Weight",
+        "value": "9.16 kg (20.2 lb) (maximum ports fully populated)"
+      },
+      {
+        "section": "环境",
+        "name": "Temperature (operating)",
+        "value": "0°C to 40°C (32°F to 104°F)"
+      }
+    ],
+    "summary": "IBM 产品指南的产品号是 2498-F48，库内只保留了型号后缀 F48。",
+    "basis": "写法偏差：订货码前缀 2498-。pdftotext 读取 IBM System Storage SAN48B-5 Product Guide，Table 1 的 Product number 为 2498-F48。24/36/48 口、2/4/8/10/16 Gbps、1U、出厂激活前 24 口、768 Gbps、外形和 9.16 kg 都来自该指南。IBM 文档对照表把 Brocade 6510 写成 SAN48B-5、2498 Model F48。未使用 SAN96B-5 的 96 口规格。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.redbooks.ibm.com/technotes/tips1125.pdf",
+      "https://www.ibm.com/docs/en/storage-networking?topic=pd-brocade-product-matrix-8"
+    ],
+    "alias": "SAN48B-5",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-01048",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "Storage Networking",
+    "model": "F96",
+    "disposition": "待核",
+    "official_model": "2498-F96",
+    "source_kind": "官网",
+    "source_name": "IBM Redbooks",
+    "page_url": "https://www.redbooks.ibm.com/technotes/tips1103.pdf",
+    "pdf_url": "https://www.redbooks.ibm.com/technotes/tips1103.pdf",
+    "fields": [
+      {
+        "section": "型号",
+        "name": "Product number",
+        "value": "2498-F96 / 2498-N96"
+      },
+      {
+        "section": "硬件",
+        "name": "airflow",
+        "value": "non-port-side to port-side (2498-F96)"
+      },
+      {
+        "section": "形态",
+        "name": "form factor",
+        "value": "96 Fibre Channel ports in a 2U form factor"
+      },
+      {
+        "section": "端口",
+        "name": "base ports",
+        "value": "SAN96B-5 ships with 48 ports enabled"
+      },
+      {
+        "section": "端口",
+        "name": "scale",
+        "value": "scale from 48 to 96 ports in 24-port increments, each supporting 2, 4, 8, 10, or 16 Gbps"
+      },
+      {
+        "section": "性能",
+        "name": "throughput",
+        "value": "with 96 ports enabled, SAN96B-5 provides an aggregate 1,536 Gbps full-duplex throughput"
+      },
+      {
+        "section": "软件",
+        "name": "Fabric OS",
+        "value": "Fabric OS (v7.1 or later)"
+      },
+      {
+        "section": "电源",
+        "name": "power supplies",
+        "value": "two integrated power supplies"
+      },
+      {
+        "section": "尺寸",
+        "name": "Size",
+        "value": "Width: 42.93 cm (16.90 in.) Height: 8.67 cm (3.42 in.) Depth: 60.98 cm (24.01 in.)"
+      },
+      {
+        "section": "重量",
+        "name": "Weight",
+        "value": "16.92 kg (37.3 lb) with two power supply field-replaceable units (FRUs), without transceivers"
+      },
+      {
+        "section": "电源",
+        "name": "Input voltage",
+        "value": "85 – 264 V ac, single phase"
+      },
+      {
+        "section": "电源",
+        "name": "Power consumption",
+        "value": "464 Watts with all 96 ports populated with 16 Gbps SWL optics"
+      }
+    ],
+    "summary": "IBM 产品指南把 2498-F96 写成 SAN96B-5 的标准风道型号，库内只有 F96。",
+    "basis": "写法偏差：订货码前缀 2498-。pdftotext 读取 SAN96B-5 Product Guide。Table 1 产品号为 2498-F96 / 2498-N96。脚注写明 2498-F96 为 non-port side 到 port side 的标准风道，2498-N96 为反向风道，不能互相改型号。96 口、2U、出厂 48 口、48 到 96 口、1,536 Gbps、外形、重量和 464 Watts 写在 SAN96B-5 规格表，指南说明两款差异是风道。未把 N96 的反向风道写成 F96。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.redbooks.ibm.com/technotes/tips1103.pdf",
+      "https://www.ibm.com/docs/en/storage-networking?topic=pd-brocade-product-matrix-8",
+      "https://www.redbooks.ibm.com/redbooks/pdfs/sg248186.pdf"
+    ],
+    "alias": "SAN96B-5",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "系列里有多款，不能确定是哪一款"
+  },
+  {
+    "standard_id": "STO-03324",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "StorageSmart",
+    "model": "Ultrium 3582",
+    "disposition": "待核",
+    "official_model": "IBM TotalStorage 3582 Tape Library Model L23",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://www.ibm.com/support/pages/ibm-totalstorage-3582-tape-library-setup-operator-and-service-guide",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "型号",
+        "name": "library",
+        "value": "IBM TotalStorage 3582 Tape Library Model L23"
+      },
+      {
+        "section": "容量",
+        "name": "tape drives",
+        "value": "one or two Ultrium 3 and/or Ultrium 2 tape drives"
+      },
+      {
+        "section": "容量",
+        "name": "I/O station",
+        "value": "a one-cartridge I/O station"
+      },
+      {
+        "section": "容量",
+        "name": "cartridge slots",
+        "value": "23 data cartridge slots"
+      },
+      {
+        "section": "容量",
+        "name": "native library capacity",
+        "value": "9.6 TB native (19.2 TB with 2:1 compression)"
+      },
+      {
+        "section": "容量",
+        "name": "cartridge capacity",
+        "value": "up to 400 GB native capacity (800 GB with 2:1 compression)"
+      },
+      {
+        "section": "性能",
+        "name": "data transfer rate",
+        "value": "up to 80 MB/second native data transfer rate with the IBM LTO Ultrium 3 tape drives"
+      },
+      {
+        "section": "端口",
+        "name": "drive attachment",
+        "value": "2-Gbps switched fabric Fibre Channel and Low Voltage Differential (LVD) Ultra160 SCSI"
+      },
+      {
+        "section": "软件",
+        "name": "partition",
+        "value": "the ability to partition the library into two logical libraries"
+      },
+      {
+        "section": "硬件",
+        "name": "magazines",
+        "value": "two removable cartridge magazines"
+      },
+      {
+        "section": "硬件",
+        "name": "bar code reader",
+        "value": "a bar code reader"
+      },
+      {
+        "section": "形态",
+        "name": "installation",
+        "value": "stand-alone unit or can be mounted in an industry-standard 19-inch rack"
+      }
+    ],
+    "summary": "IBM 手册说明的是 3582 Tape Library Model L23。库内型号写成 Ultrium 3582，系列名 StorageSmart 不是 IBM 的系列名。",
+    "basis": "ibm.com 支持页摘要写的是 IBM TotalStorage 3582 Tape Library Model L23，驱动为 Ultrium 2 和 Ultrium 3，23 个数据槽、单槽 I/O、原生 9.6 TB。服务备件页标题是 IBM TotalStorage Ultrium2 3582 Tape Library，带有代际数字 2。库内是 Ultrium 3582，少了这个数字，也不等于 3582-L23 的连字符写法，不能直接改名。磁带库特性表另写 3582 为 2 LTO1/2/3 Drives、23 盒磁带，LTO1 与手册摘要不一致，未写入。系列 StorageSmart 在这些页面里没有出现。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.ibm.com/support/pages/ibm-totalstorage-3582-tape-library-setup-operator-and-service-guide",
+      "https://www.ibm.com/support/pages/tape-drive-model-characteristics-lto-and-3592-drives",
+      "https://www.ibm.com/support/pages/system-service-parts-ibm-totalstorage-ultrium2-3582-tape-library"
+    ],
+    "alias": "3582-L23",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  }
+]
