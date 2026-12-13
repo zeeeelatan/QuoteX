@@ -1,0 +1,948 @@
+[
+  {
+    "standard_id": "STO-03247",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "五舟/WUZHOU",
+    "series": "Pstor",
+    "model": "Pstor544R",
+    "disposition": "待核",
+    "official_model": "P544R3",
+    "source_kind": "官网",
+    "source_name": "五舟科技",
+    "page_url": "https://www.wuzhoucloud.com/pt/index106.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "技术参数",
+        "name": "机型",
+        "value": "P542R3/544R3/546R3/548R3"
+      },
+      {
+        "section": "技术参数",
+        "name": "主机通道",
+        "value": "4个8Gb/2个16Gb & 4个1Gb"
+      },
+      {
+        "section": "技术参数",
+        "name": "控制器",
+        "value": "双控冗余控制器，64位多核存储专用处理器"
+      },
+      {
+        "section": "技术参数",
+        "name": "数据Cache",
+        "value": "标配4GB，最大支持64GB，配置缓存数据掉电保护BBU电池模块"
+      }
+    ],
+    "summary": "官网 Pstor 5003 参数表把 P544R3 与 P542R3/546R3/548R3 写在同一机型列，库内型号是 Pstor544R。",
+    "basis": "五舟官网技术参数表没有 Pstor544R。最接近的机型列是 P542R3/544R3/546R3/548R3。系列名 Pstor 粘在型号前，且官网带代次后缀 3，与库内写法代次不一致，不按改名写入。主机通道取该列；控制器和数据 Cache 是覆盖该列的合并格。磁盘接口、外形尺寸把 2U/3U/4U 写在同一格，未抄。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.wuzhoucloud.com/pt/index106.html",
+      "https://wuzhoucloud.com/pt/massive208.html"
+    ],
+    "alias": "P544R3",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-03056",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "信核数据/Infocore",
+    "series": "Tigler SC8200",
+    "model": "SC8240",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "信核官网存储网关参数表没有 SC8240。",
+    "basis": "信核官网 Tigler SC 参数表只有 SC10000 系列、SC8400 系列、SC8200 系列三列，正文没有 SC8240。关于页沿革写到 Tigler SC8200、SC8220、SC8230，没有 SC8240。未把 SC8200 系列列抄到 SC8240。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://infocore.cn/product/ruanjiandingyicunchu/4.html",
+      "https://www.infocore.cn/en/product/ruanjiandingyicunchu/123.html",
+      "https://infocore.cn/en/about.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00247",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "北方数据/SOUL",
+    "series": "SureSave",
+    "model": "VTL1000",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有找到 SureSave VTL1000 的官网规格表或产品库参数页。",
+    "basis": "检索到的是案例稿和新闻，配置容量随项目变化，不能当作型号规格。众志和达后续公开的规格书型号是 SureSave VTL-SW4200，不是 VTL1000。中关村在线、太平洋产品库没有该型号参数页。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.d1net.com/storage/technology/44926.html",
+      "https://www.dostor.com/subject/soul100205/down/6.pdf",
+      "http://www.swcpu.cn/uploadfile/2018/0731/20180731013850972.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00248",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "北方数据/SOUL",
+    "series": "SureSave",
+    "model": "VTL5200",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有找到 SureSave VTL5200 的官网规格表或产品库参数页。",
+    "basis": "公开资料是 2009 年发布会新闻和博客，不属于可用的官网、授权经销商规格或产品库。没有核对到带 VTL5200 独立规格列的说明书。未采用新闻里的性能描述。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.chinastor.cn/devices/cipan/122022009.html",
+      "https://stor-age.zhiding.cn/stor-age/2009/1215/1558338.shtml",
+      "https://storage.it168.com/a2009/1216/8251/000000825105_1.shtml"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01457",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "DAE",
+    "model": "DAE12435U4",
+    "disposition": "完全匹配",
+    "official_model": "DAE12435U4",
+    "source_kind": "三方",
+    "source_name": "ICT数通中心",
+    "page_url": "http://www.ict18.com/s2200t-dae-2.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "硬盘框",
+        "name": "产品描述",
+        "value": "硬盘框(4U,3.5\",24盘位,交流,SAS级联模块,不包含硬盘单元,DAE12435U4)"
+      },
+      {
+        "section": "硬盘框",
+        "name": "适用存储",
+        "value": "S2200T存储和S2600T存储扩展柜"
+      }
+    ],
+    "summary": "DAE12435U4 是 S2200T/S2600T 用 4U、3.5 英寸、24 盘位交流 SAS 级联硬盘框，不含硬盘。",
+    "basis": "华为现网企业业务页没有该订货型号的规格表。金牌渠道页标题写明硬盘框(4U,3.5\",24盘位,交流,SAS级联模块,不包含硬盘单元,DAE12435U4)，用于 S2200T 和 S2600T。未抄同页其他硬盘框。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://www.ict18.com/s2200t-dae-2.html",
+      "https://support.huawei.com/enterprise/zh/doc/EDOC1100098120/426cffd9"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01458",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "DAE",
+    "model": "DAE22435U4",
+    "disposition": "完全匹配",
+    "official_model": "DAE22435U4",
+    "source_kind": "三方",
+    "source_name": "ICT数通中心",
+    "page_url": "http://www.ict18.com/dae22435u4.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "硬盘框",
+        "name": "产品描述",
+        "value": "硬盘框(4U,交流,3.5\",级联模块,24盘位,不包含硬盘单元,DAE22435U4)"
+      },
+      {
+        "section": "硬盘框",
+        "name": "结构",
+        "value": "硬盘框采用部件模块化设计，主要由系统插框、级联模块、电源模块、风扇模块和硬盘模块组成。适用于2100V3存储/2200V3存储/2600V3存储。"
+      }
+    ],
+    "summary": "DAE22435U4 是 2100/2200/2600 V3 用 4U、3.5 英寸、24 盘位交流级联硬盘框，不含硬盘。",
+    "basis": "渠道页标题与 OceanStor 2100/2200/2600 V3 硬盘框表中 DAE22435U4 这一行一致。同表另一行 DAE22525U2 未抄入本型号。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://www.ict18.com/dae22435u4.html",
+      "https://support.huawei.com/enterprise/zh/doc/EDOC1100098120/426cffd9"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01459",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "DAE",
+    "model": "DAE22525U2",
+    "disposition": "完全匹配",
+    "official_model": "DAE22525U2",
+    "source_kind": "三方",
+    "source_name": "ICT数通中心",
+    "page_url": "http://www.ict18.com/dae22525u2.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "硬盘框",
+        "name": "产品描述",
+        "value": "硬盘框(2U,交流,2.5\",级联模块,25盘位,不包含硬盘单元,DAE22525U2)"
+      },
+      {
+        "section": "硬盘框",
+        "name": "结构",
+        "value": "硬盘框采用部件模块化设计，主要由系统插框、级联模块、电源模块和硬盘模块组成。2U SAS硬盘框。适用于2100V3存储/2200V3存储/2600V3存储。"
+      }
+    ],
+    "summary": "DAE22525U2 是 2100/2200/2600 V3 用 2U、2.5 英寸、25 盘位交流级联硬盘框，不含硬盘。",
+    "basis": "该页标题即 DAE22525U2。正文写 2U SAS 硬盘框，部件含系统插框、级联模块、电源模块和硬盘模块。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://www.ict18.com/dae22525u2.html",
+      "https://support.huawei.com/enterprise/zh/doc/EDOC1100098120/426cffd9"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01460",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "DAE",
+    "model": "DAE52435U2",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有找到型号 DAE52435U2。",
+    "basis": "渠道硬盘框清单里有 DAE52435U4（4U、3.5 英寸、24 盘位）和 DAE52525U2（2U、2.5 英寸、25 盘位），没有 DAE52435U2。U2 与 U4 高度不同，不把相邻型号规格抄过来。华为支持文档里的 DAE0xx 是级联框 ID，不是这个订货型号。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://www.ict18.com/dae52435u4.html",
+      "http://www.ict18.com/dae52525u2.html",
+      "https://info.support.huawei.com/hedex/api/pages/EDOC1100124614/YEM10279/11/resources/ins_low_Appendix_003_4.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01461",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "DAE",
+    "model": "DAE52435U4",
+    "disposition": "完全匹配",
+    "official_model": "DAE52435U4",
+    "source_kind": "三方",
+    "source_name": "ICT数通中心",
+    "page_url": "http://www.ict18.com/dae52435u4.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "硬盘框",
+        "name": "产品描述",
+        "value": "硬盘框(4U,交流\\240V高压直流,3.5\",级联模块,24盘位,不包含硬盘单元,DAE52435U4)"
+      },
+      {
+        "section": "硬盘框",
+        "name": "结构",
+        "value": "硬盘框采用部件模块化设计，主要由系统插框、级联模块、电源模块、风扇模块和硬盘模块组成。适用于5110 V5存储/5210 V5存储。"
+      }
+    ],
+    "summary": "DAE52435U4 是 5110/5210 V5 用 4U、3.5 英寸、24 盘位、交流或 240V 高压直流级联硬盘框，不含硬盘。",
+    "basis": "该页标题即 DAE52435U4。同站 DAE52525U2 页的部件表也有这一行，规格与本页标题一致。未把 2U 的 DAE52525U2 写入本型号。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://www.ict18.com/dae52435u4.html",
+      "https://support.huawei.com/enterprise/zh/doc/EDOC1100098120/426cffd9"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01462",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "DAE",
+    "model": "DAE52525U2",
+    "disposition": "完全匹配",
+    "official_model": "DAE52525U2",
+    "source_kind": "三方",
+    "source_name": "ICT数通中心",
+    "page_url": "http://www.ict18.com/dae52525u2.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "硬盘框",
+        "name": "产品描述",
+        "value": "硬盘框(2U,交流\\240V高压直流,2.5\",级联模块,25盘位,不包含硬盘单元,DAE52525U2)"
+      },
+      {
+        "section": "硬盘框",
+        "name": "结构",
+        "value": "硬盘框采用部件模块化设计，主要由系统插框、级联模块、电源模块和硬盘模块组成。2U SAS硬盘框。适用于5110 V5存储/5210 V5存储。"
+      }
+    ],
+    "summary": "DAE52525U2 是 5110/5210 V5 用 2U、2.5 英寸、25 盘位、交流或 240V 高压直流级联硬盘框，不含硬盘。",
+    "basis": "该页标题即 DAE52525U2，正文写 2U SAS 硬盘框。同页部件表里的 DAE52435U4 未抄入本型号。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://www.ict18.com/dae52525u2.html",
+      "https://support.huawei.com/enterprise/zh/doc/EDOC1100098120/426cffd9"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01473",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "DAE",
+    "model": "DAE62435U4",
+    "disposition": "完全匹配",
+    "official_model": "DAE62435U4",
+    "source_kind": "三方",
+    "source_name": "ICT数通中心",
+    "page_url": "http://www.ict18.com/dae62435u4.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "硬盘框",
+        "name": "产品描述",
+        "value": "SAS硬盘框(4U,交流\\240V高压直流,3.5英寸,级联模块,24盘位,不包含硬盘单元,DAE62435U4)"
+      },
+      {
+        "section": "硬盘框",
+        "name": "结构",
+        "value": "适用于2210/2810 V5/5110/5110F/5210 V5 增强版存储。硬盘框采用部件模块化设计，主要由系统插框、级联模块、电源模块、风扇模块和硬盘模块组成。"
+      }
+    ],
+    "summary": "DAE62435U4 是 4U、3.5 英寸、24 盘位 SAS 级联硬盘框，交流或 240V 高压直流，不含硬盘。",
+    "basis": "该页标题写明 DAE62435U4，适用 2210/2810 V5 以及 5110/5110F/5210 V5 增强版。未采用其他页面上适用机型不同的转述。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://www.ict18.com/dae62435u4.html",
+      "https://support.huawei.com/enterprise/zh/doc/EDOC1100098120/426cffd9"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01474",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "DAE",
+    "model": "DAE62525U2",
+    "disposition": "写法偏差改名",
+    "official_model": "DAE62525U2-10",
+    "source_kind": "三方",
+    "source_name": "ICT数通中心",
+    "page_url": "http://www.ict18.com/dae62525u2-10-2.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "硬盘框",
+        "name": "对外型号",
+        "value": "DAE62525U2"
+      },
+      {
+        "section": "硬盘框",
+        "name": "产品描述",
+        "value": "SAS硬盘框(2U,交流\\240V高压直流,2.5\",级联模块,25盘位,不包含硬盘单元,DAE62525U2-10)"
+      },
+      {
+        "section": "硬盘框",
+        "name": "适用",
+        "value": "5310/5510 V5存储"
+      },
+      {
+        "section": "硬盘框",
+        "name": "结构",
+        "value": "硬盘框采用部件模块化设计，主要由系统插框、级联模块、电源模块和硬盘模块组成。"
+      }
+    ],
+    "summary": "对外型号写 DAE62525U2，订货描述带后缀 DAE62525U2-10，为 2U、2.5 英寸、25 盘位 SAS 硬盘框。",
+    "basis": "该页部件表对外型号为 DAE62525U2，描述括号内型号为 DAE62525U2-10，差在订货后缀。页标题写适用于 5310/5510 V5。同表 DAE62435U4 未抄入。华为 eKit 上的 DAE62525U2-10EV5 是另一个后缀，未采用。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://www.ict18.com/dae62525u2-10-2.html",
+      "https://ekit.huawei.com/ekit/front/ssr/en/product/1455824202979377280"
+    ],
+    "alias": "DAE62525U2-10",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01464",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "FusionStorage",
+    "model": "FusionStorage RA",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "华为公告确认有 FusionStorage RA 这个产品名，已停止销售，公告里没有硬件规格。",
+    "basis": "支持站《华为FusionStorage、FusionStorage RA产品EOM(new site)/EOM公告》把 FusionStorage RA 与 FusionStorage 并列，停止新建站点销售日 2021年12月31日，停止销售日 2022年06月30日，替代产品为 OceanStor Pacific 9520/9540/9920/9950/9550。公告没有控制器、盘位或接口规格。浏览器打开支持站时停在安全校验，没有看到规格正文。按停产且无规格记仍未找到。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://support.huawei.com/enterprise/zh/bulletins-product/ENEWS2000011758",
+      "https://support.huawei.com/enterprise/en/bulletins-product/ENEWS2000011759",
+      "https://support.huawei.com/enterprise/zh/bulletins-product/fusionstorage-pid-1482615378731"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01465",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "HVS",
+    "model": "HVS",
+    "disposition": "系列级参数",
+    "official_model": "OceanStor HVS",
+    "source_kind": "三方",
+    "source_name": "中关村在线",
+    "page_url": "https://detail.zol.com.cn/raid/index356306.shtml",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "硬件特性",
+        "name": "系统架构",
+        "value": "Smart Matrix Architecture"
+      }
+    ],
+    "summary": "产品库没有单型号 HVS，HVS85T 与 HVS88T 都写 Smart Matrix Architecture。",
+    "basis": "中关村在线产品是 OceanStor HVS85T，太平洋电脑网产品是 OceanStor HVS88T，都没有名为 HVS 的单型号。两页系统架构都写 Smart Matrix Architecture。最大控制器数、缓存、硬盘数两款不同，未抄任一型号列。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://detail.zol.com.cn/raid/index356306.shtml",
+      "https://product.pconline.com.cn/hdd_raid/huawei/547329.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01467",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "HVS",
+    "model": "HVS88T",
+    "disposition": "完全匹配",
+    "official_model": "OceanStor HVS88T",
+    "source_kind": "三方",
+    "source_name": "太平洋电脑网",
+    "page_url": "https://product.pconline.com.cn/hdd_raid/huawei/547329.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "基础参数",
+        "name": "高速缓存",
+        "value": "3072GB"
+      },
+      {
+        "section": "基础参数",
+        "name": "尺寸",
+        "value": "1995×600×1100mm"
+      },
+      {
+        "section": "主要参数",
+        "name": "系统架构",
+        "value": "Smart Matrix Architecture"
+      },
+      {
+        "section": "主要参数",
+        "name": "最大控制器数",
+        "value": "16"
+      },
+      {
+        "section": "主要参数",
+        "name": "最大处理器数",
+        "value": "16×2×6 Core Intel Xeon"
+      },
+      {
+        "section": "主要参数",
+        "name": "最大前端主机接口数",
+        "value": "192（FC/iSCSi/FCoE）"
+      },
+      {
+        "section": "主要参数",
+        "name": "最大硬盘数",
+        "value": "3216"
+      },
+      {
+        "section": "主要参数",
+        "name": "最大LUN数量",
+        "value": "65536"
+      },
+      {
+        "section": "主要参数",
+        "name": "数据保护软件",
+        "value": "快照（HyperSnap）克隆（HyperClone） 拷贝（HyperCopy）远程复制（HyperReplication）"
+      }
+    ],
+    "summary": "太平洋电脑网全称华为 OceanStor HVS88T，缓存 3072GB，最大 16 控、3216 块硬盘。",
+    "basis": "现网企业业务站已无 HVS88T 产品页。太平洋产品库该型号参数页写出高速缓存 3072GB、尺寸 1995×600×1100mm，以及主要参数中的架构、控制器、处理器、主机接口、硬盘数和 LUN 数。未采用同表 HVS85T 的 8 控、768GB、1584 盘。电源单元格原文重复，未收。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://product.pconline.com.cn/hdd_raid/huawei/547329.html",
+      "https://detail.zol.com.cn/raid/index356306.shtml",
+      "https://actfornet.com/huawei-it/hvs88t.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01468",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "HW9110E-2KVA",
+    "model": "IVS 1800S",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "华为文档里的微边缘型号是 IVS1800-B08/C08/D08，没有 IVS 1800S。",
+    "basis": "支持文档和 FusionModule 产品概述列出 IVS1800-B08、IVS1800-C08-04T、IVS1800-D08，没有 IVS 1800S 或 IVS1800S。多出来的 S 不是空格差异，不能改成 IVS1800。系列 HW9110E-2KVA 与这些型号对不上，但型号栏本身不是两段型号粘在一起，不按删除处理。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://support.huawei.com/enterprise/zh/doc/EDOC1100294319/c6e956aa",
+      "https://support.huawei.com/enterprise/zh/doc/EDOC1100281089/3dc18dae",
+      "https://support.huawei.com/enterprise/zh/intelligent-vision/ivs1800-pid-250688940"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01470",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "NKVMSTR03",
+    "model": "IVS 3800S",
+    "disposition": "待核",
+    "official_model": "IVS3800S",
+    "source_kind": "三方",
+    "source_name": "宇洛科技",
+    "page_url": "http://www.yulotech.com/html/zh-detail-1421.html",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "经销商把 IVS3800S 写成系列，下面 V2 与高密盘款盘位数不同。",
+    "basis": "华为企业业务现网页到的是 IVS3800XF36 V5，不是 IVS 3800S。经销商页型号写 IVS3800S，其下 IVS3800S V2 为最大 38 块 SATA，高密盘款为最大 36 块，处理器和盘位数不一致。库内型号没有子型号，只差一个空格不能确定是哪一款，未抄子型号列。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://www.yulotech.com/html/zh-detail-1421.html",
+      "https://e.huawei.com/cn/products/storage/scale-out-storage/ivs3800-fusion",
+      "https://www.gianteye.cn/huawei/ivs3800s-v2(high-density-disk).html"
+    ],
+    "alias": "IVS3800S",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01469",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "NetCol8000",
+    "model": "IVS 3000S",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有找到 IVS 3000S；相近名称是 CloudIVS 3000S。",
+    "basis": "检索没有 IVS 3000S 的官网或产品库规格。经销商页有 CloudIVS 3000S，多了 Cloud，超出空格和连字符差异，规格未抄。系列 NetCol8000 是温控产品，与型号不是同一款，型号栏也不是两段粘连，不按删除处理。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://unsecurity.com.cn/zh/detail-75.html",
+      "https://e.huawei.com/cn/products/storage/scale-out-storage/ivs3800-fusion"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01518",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "5810",
+    "disposition": "写法偏差改名",
+    "official_model": "OceanStor 5810 V5",
+    "source_kind": "官网",
+    "source_name": "华为企业业务",
+    "page_url": "https://e.huawei.com/cn/products/storage/hybrid-flash-storage/oceanstor-5x10-v5",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "技术规格",
+        "name": "型号",
+        "value": "5810 V5"
+      },
+      {
+        "section": "技术规格",
+        "name": "最大系统缓存",
+        "value": "12TB"
+      },
+      {
+        "section": "技术规格",
+        "name": "存储处理器",
+        "value": "华为多核多处理器"
+      },
+      {
+        "section": "技术规格",
+        "name": "支持的存储协议",
+        "value": "FC、iSCSI、NFS、CIFS、HTTP、FTP"
+      },
+      {
+        "section": "技术规格",
+        "name": "RAID支持",
+        "value": "0、1、5、6、10、50等"
+      }
+    ],
+    "summary": "官网 5x10 V5 规格表有独立列 5810 V5，最大系统缓存 12TB。",
+    "basis": "浏览器打开该产品地址时跳到混合闪存总览，总览当前型号已不是 5810 V5。收录的该页技术规格表有 5110 V5 到 5810 V5 六列，5810 V5 的最大系统缓存为 12TB。支持站产品文档目录有 OceanStor 5810 V5，没有不带 V5 的 5810。库内型号少了 V5。前端端口和硬盘类型跨多列合并，未抄。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://e.huawei.com/cn/products/storage/hybrid-flash-storage/oceanstor-5x10-v5",
+      "https://support.huawei.cn/enterprise/zh/flash-storage/oceanstor-5810-v5-pid-23831967",
+      "https://support.huawei.com/enterprise/zh/doc/EDOC1100098120/426cffd9"
+    ],
+    "alias": "5810",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01519",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "5820 V5 信创版",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "华为 V500R007 Kunpeng 产品描述的型号表没有 OceanStor 5820 V5。",
+    "basis": "《OceanStor 2000, 5x10, 5×20, 6x10系列 V500R007 Kunpeng 产品描述》列出的 5×20 是 5120 V5/5220 V5，5x10 里最高到 5810 V5，2000 V5 是 2210/2220 和 2600 V5。没有 5820 V5，也没有 5820 V5 信创版。该文档不是全量历史清单，不按删除候选处理。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://support.huawei.com/enterprise/zh/doc/EDOC1100098120/426cffd9",
+      "https://e.huawei.com/cn/products/storage/hybrid-flash-storage/oceanstor-5x10-v5"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01475",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "DR6000盘柜",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有找到 OceanStor DR6000 盘柜。",
+    "basis": "检索没有华为 OceanStor DR6000 或 DR6000 盘柜的官网规格、产品文档型号表或产品库页面。OceanStor Dorado 6000、磁盘框 DAE 型号都不是这个名称，未改名。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://support.huawei.com/enterprise/zh/doc/EDOC1000181447/3e6e4b7e",
+      "https://e.huawei.com/cn/products/storage/hybrid-flash-storage"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-03182",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "N9000",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "核对到的华为彩页型号是 OceanStor 9000，不是 N9000。",
+    "basis": "彩页产品名是 OceanStor 9000。没有在官网或产品库看到 OceanStor N9000 的规格列。N9000 与 9000 不是空格或连字符差异，未把 9000 的 3-288 节点、100PB 写入 N9000。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://s2.51cto.com/oss/201803/20/2459e938bf91eababdc34109021456c1.pdf",
+      "https://www.doit.com.cn/article/2013-09-29/5984723.shtml"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01489",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor 18800F V5",
+    "disposition": "完全匹配",
+    "official_model": "OceanStor 18800F V5",
+    "source_kind": "三方",
+    "source_name": "华为数据手册转载",
+    "page_url": "",
+    "pdf_url": "https://www.router-switch.com/media/upload/product-pdf/huawei-oceanstor-18500f-18800f-v5-datasheet.pdf",
+    "fields": [
+      {
+        "section": "Product Specifications",
+        "name": "Name",
+        "value": "OceanStor 18800F V5"
+      },
+      {
+        "section": "Hardware Specifications",
+        "name": "Architecture",
+        "value": "SmartMatrix 2.0 all-flash architecture"
+      },
+      {
+        "section": "Hardware Specifications",
+        "name": "Latency",
+        "value": "< 1 ms"
+      },
+      {
+        "section": "Hardware Specifications",
+        "name": "Maximum number of controllers",
+        "value": "16"
+      },
+      {
+        "section": "Hardware Specifications",
+        "name": "System cache (expands with the number of controllers)",
+        "value": "1 TB to 16 TB"
+      },
+      {
+        "section": "Hardware Specifications",
+        "name": "Supported storage protocols",
+        "value": "Fibre Channel, FCoE, iSCSI, InfiniBand, NFS, CIFS, FTP, HTTP"
+      },
+      {
+        "section": "Hardware Specifications",
+        "name": "Types of front-end ports",
+        "value": "16 Gbit/s Fibre Channel, 8 Gbit/s Fibre Channel, 10 Gbit/s FCoE, 1/10 Gbit/s Ethernet, 56 Gbit/s InfiniBand"
+      },
+      {
+        "section": "Hardware Specifications",
+        "name": "Type of back-end ports",
+        "value": "SAS 3.0 (single port 4 x 12 Gbit/s)"
+      },
+      {
+        "section": "Hardware Specifications",
+        "name": "Maximum number of disks",
+        "value": "3,200"
+      },
+      {
+        "section": "Hardware Specifications",
+        "name": "Disk type",
+        "value": "Enterprise-class SSD"
+      },
+      {
+        "section": "Hardware Specifications",
+        "name": "Processor",
+        "value": "Multi-core processors"
+      },
+      {
+        "section": "Hardware Specifications",
+        "name": "Maximum number of ports per host",
+        "value": "384"
+      }
+    ],
+    "summary": "2017 年华为数据手册 18800F V5 列：最大 16 控，缓存 1 TB 到 16 TB，最大 3200 块企业级 SSD。",
+    "basis": "支持站有 OceanStor 18800F V5 文档入口，浏览器打开支持站时停在安全校验。现网企业业务高端全闪页打开的是 Dorado 18500/18800 V6，不是 18800F V5，未采用。规格来自华为版权页 2017 年的 OceanStor 18500F&18800F V5 Data Sheet，用 pdftotext 抽出。系统缓存 1 TB to 16 TB、最大硬盘数 3,200 是 18800F V5 列；18500F V5 的 512 GB to 16 TB 和 2,400 盘未抄。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.router-switch.com/media/upload/product-pdf/huawei-oceanstor-18500f-18800f-v5-datasheet.pdf",
+      "https://support.huawei.cn/enterprise/zh/flash-storage/oceanstor-18800f-v5-pid-22461988",
+      "https://e.huawei.com/cn/products/storage/all-flash-storage/oceanstor-18510f-18810f-v5"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01493",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor 2200 V3",
+    "disposition": "完全匹配",
+    "official_model": "OceanStor 2200 V3",
+    "source_kind": "三方",
+    "source_name": "华为产品彩页转载",
+    "page_url": "",
+    "pdf_url": "https://s2.51cto.com/oss/201803/20/2459e938bf91eababdc34109021456c1.pdf",
+    "fields": [
+      {
+        "section": "关键规格",
+        "name": "最大控制器数",
+        "value": "最大支持2个控制器"
+      },
+      {
+        "section": "关键规格",
+        "name": "最大缓存",
+        "value": "最大支持32GB缓存"
+      },
+      {
+        "section": "关键规格",
+        "name": "最大硬盘数",
+        "value": "最大支持300块企业级硬盘"
+      },
+      {
+        "section": "产品说明",
+        "name": "主机接口",
+        "value": "支持16Gbps FC/10Gbps FCoE等主机接口，内部采用新一代PCI-E 3.0总线，并采用12Gbps SAS 3.0高速硬盘接口"
+      },
+      {
+        "section": "产品说明",
+        "name": "时延",
+        "value": "时延小于1ms"
+      },
+      {
+        "section": "产品说明",
+        "name": "服务类型",
+        "value": "一套设备兼容SAN和NAS两种服务"
+      }
+    ],
+    "summary": "彩页中 OceanStor 2200 V3 关键规格为 2 个控制器、32GB 缓存、300 块企业级硬盘。",
+    "basis": "浏览器打开现网混闪地址时，2200 已跳到不带 V3 的 OceanStor 2200/2600，缓存区间不同，未采用。彩页在 OceanStor 2200 V3 标题下写关键规格：最大支持 2 个控制器、最大支持 32GB 缓存、最大支持 300 块企业级硬盘，并写 16Gbps FC/10Gbps FCoE、PCIe 3.0、12Gbps SAS 3.0、时延小于 1ms。同页 2600 V3 的 8 控和 256GB、5000 V5 的 4TB 与 1500 块硬盘未抄。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://s2.51cto.com/oss/201803/20/2459e938bf91eababdc34109021456c1.pdf",
+      "https://e.huawei.com/fr-MC/products/storage/massive-storage/oceanstor-2200-v3",
+      "https://e.huawei.com/en/products/storage/hybrid-flash-storage/oceanstor-2200-2600"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01495",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor 2600 V5",
+    "disposition": "完全匹配",
+    "official_model": "OceanStor 2600 V5",
+    "source_kind": "官网",
+    "source_name": "华为企业业务",
+    "page_url": "https://e.huawei.com/en/products/storage/hybrid-flash-storage/oceanstor-2600-v5",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Specifications",
+        "name": "Model",
+        "value": "OceanStor 2600 V5"
+      },
+      {
+        "section": "Specifications",
+        "name": "Processor",
+        "value": "Multi-core processors"
+      },
+      {
+        "section": "Specifications",
+        "name": "System cache",
+        "value": "32 GB to 512 GB"
+      },
+      {
+        "section": "Specifications",
+        "name": "Maximum number of controllers",
+        "value": "8"
+      },
+      {
+        "section": "Specifications",
+        "name": "Supported storage protocols",
+        "value": "Fibre Channel, iSCSI, NFS, CIFS, HTTP, and FTP"
+      },
+      {
+        "section": "Specifications",
+        "name": "Front-end ports",
+        "value": "8, 16, or 32 Gbit/s FC and 1, 10, or 25 Gbit/s Ethernet"
+      },
+      {
+        "section": "Specifications",
+        "name": "Back-end ports",
+        "value": "SAS 3.0"
+      },
+      {
+        "section": "Specifications",
+        "name": "Maximum number of hot-swappable I/O modules (per controller)",
+        "value": "2"
+      },
+      {
+        "section": "Specifications",
+        "name": "Maximum number of disks (dual controllers)",
+        "value": "500"
+      },
+      {
+        "section": "Specifications",
+        "name": "Disk types",
+        "value": "SSD, SAS, and NL-SAS"
+      },
+      {
+        "section": "Specifications",
+        "name": "Supported RAID",
+        "value": "RAID 0, 1, 3, 5, 6, 10, and 50"
+      }
+    ],
+    "summary": "OceanStor 2600 V5 单型号规格表：缓存 32 GB 到 512 GB，最多 8 个控制器，双控最多 500 块盘。",
+    "basis": "浏览器打开该地址时跳到 Hybrid Flash 总览。总览链接的 OceanStor 2200/2600 不带 V5，缓存写成 64GB–512GB，与本页收录的 32 GB to 512 GB 不是同一张表，未采用。收录页是 OceanStor 2600 V5 单型号表。Kunpeng 产品描述也将 OceanStor 2600 V5 列为 2000 V5 系列型号。未使用 2600 V3 彩页的 256GB 缓存。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://e.huawei.com/en/products/storage/hybrid-flash-storage/oceanstor-2600-v5",
+      "https://e.huawei.com/en/products/storage/hybrid-flash-storage/oceanstor-2200-2600",
+      "https://support.huawei.com/enterprise/zh/doc/EDOC1100098120/426cffd9"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  }
+]
