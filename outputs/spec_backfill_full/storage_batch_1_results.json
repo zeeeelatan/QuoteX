@@ -1,0 +1,1312 @@
+[
+  {
+    "standard_id": "STO-00006",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "ATTO/ATTO",
+    "series": "XCFC",
+    "model": "XCFC-8200",
+    "disposition": "删除候选",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "ATTO Technology",
+    "page_url": "https://www.atto.com/products/xstreamcore-intelligent-bridges/",
+    "pdf_url": "https://www.atto.com/wp-content/uploads/WebCollateral/product-brochures/ATTOProduct-Brochure-2024-36th-Edition.03-3_14_24.pdf",
+    "fields": [],
+    "summary": "官网智能桥接器清单里，光纤通道型号是 XCFC-7600，8200 的订货号是 XCET-8200 / XCET-8200T。没有 XCFC-8200。",
+    "basis": "拼接错误。ATTO 产品页把 Fibre Channel to SAS 写成 XCFC-7600，把 40Gb Ethernet to SAS 写成 XCET-8200、XCET-8200T、XCET-8100T。2024 产品手册零件号表：8200/8200T 为 XCET-8200-002 / XCET-8200-TP2，7600 为 XCFC-7600-002。XCFC 是光纤通道前缀，8200 是以太网型号，两段订货码粘在一起。经销商页标题写成 FC 8200，正文仍是 40Gb Ethernet 和 XstreamCORE ET 8200，不能当成独立型号。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.atto.com/products/xstreamcore-intelligent-bridges/",
+      "https://www.atto.com/products/xstreamcore-intelligent-bridges/xstreamcore-intelligent-bridges-for-fibre-channel/",
+      "https://www.atto.com/wp-content/uploads/WebCollateral/product-brochures/ATTOProduct-Brochure-2024-36th-Edition.03-3_14_24.pdf",
+      "https://atto.com/wp-content/uploads/WebCollateral/tech-spec/TechSpec-XstreamCORE8200T.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "拼接错误"
+  },
+  {
+    "standard_id": "STO-00008",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "Genes’Mind/Genes’mind",
+    "series": "GM",
+    "model": "GM268",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "GeneMind",
+    "page_url": "https://en.genemind.com/About-us",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网和检索都没有 Genes’Mind 存储型号 GM268 的规格表。",
+    "basis": "真迈生物 GeneMind 官网产品是 GenoCare、FASTASeq、GenoLab、SURFSeq 测序仪，没有 GM/TB/TP 这组存储型号。另查到的 GM-268 是兰泰光泽度计，TP265/TP266 是 Pass & Seymour 墙板，都不是 Genes’Mind 存储设备，未采用。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://en.genemind.com/About-us",
+      "https://en.genemind.com/",
+      "https://www.genemind.com/yiqipt_view.aspx?id=209&nid=3&typeid=10",
+      "https://www.google.com/search?q=GM268+Genes%27Mind+datasheet"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00009",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "Genes’Mind/Genes’mind",
+    "series": "GM",
+    "model": "GM269",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "GeneMind",
+    "page_url": "https://en.genemind.com/About-us",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网和检索都没有 Genes’Mind 存储型号 GM269 的规格表。",
+    "basis": "真迈生物 GeneMind 官网产品是 GenoCare、FASTASeq、GenoLab、SURFSeq 测序仪，没有 GM/TB/TP 这组存储型号。另查到的 GM-268 是兰泰光泽度计，TP265/TP266 是 Pass & Seymour 墙板，都不是 Genes’Mind 存储设备，未采用。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://en.genemind.com/About-us",
+      "https://en.genemind.com/",
+      "https://www.genemind.com/yiqipt_view.aspx?id=209&nid=3&typeid=10",
+      "https://www.google.com/search?q=GM269+Genes%27Mind+datasheet"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00010",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "Genes’Mind/Genes’mind",
+    "series": "TB",
+    "model": "TB269",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "GeneMind",
+    "page_url": "https://en.genemind.com/About-us",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网和检索都没有 Genes’Mind 存储型号 TB269 的规格表。",
+    "basis": "真迈生物 GeneMind 官网产品是 GenoCare、FASTASeq、GenoLab、SURFSeq 测序仪，没有 GM/TB/TP 这组存储型号。另查到的 GM-268 是兰泰光泽度计，TP265/TP266 是 Pass & Seymour 墙板，都不是 Genes’Mind 存储设备，未采用。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://en.genemind.com/About-us",
+      "https://en.genemind.com/",
+      "https://www.genemind.com/yiqipt_view.aspx?id=209&nid=3&typeid=10",
+      "https://www.google.com/search?q=TB269+Genes%27Mind+datasheet"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00011",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "Genes’Mind/Genes’mind",
+    "series": "TP",
+    "model": "TP265",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "GeneMind",
+    "page_url": "https://en.genemind.com/About-us",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网和检索都没有 Genes’Mind 存储型号 TP265 的规格表。",
+    "basis": "真迈生物 GeneMind 官网产品是 GenoCare、FASTASeq、GenoLab、SURFSeq 测序仪，没有 GM/TB/TP 这组存储型号。另查到的 GM-268 是兰泰光泽度计，TP265/TP266 是 Pass & Seymour 墙板，都不是 Genes’Mind 存储设备，未采用。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://en.genemind.com/About-us",
+      "https://en.genemind.com/",
+      "https://www.genemind.com/yiqipt_view.aspx?id=209&nid=3&typeid=10",
+      "https://www.google.com/search?q=TP265+Genes%27Mind+datasheet"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00012",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "Genes’Mind/Genes’mind",
+    "series": "TP",
+    "model": "TP266",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "GeneMind",
+    "page_url": "https://en.genemind.com/About-us",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网和检索都没有 Genes’Mind 存储型号 TP266 的规格表。",
+    "basis": "真迈生物 GeneMind 官网产品是 GenoCare、FASTASeq、GenoLab、SURFSeq 测序仪，没有 GM/TB/TP 这组存储型号。另查到的 GM-268 是兰泰光泽度计，TP265/TP266 是 Pass & Seymour 墙板，都不是 Genes’Mind 存储设备，未采用。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://en.genemind.com/About-us",
+      "https://en.genemind.com/",
+      "https://www.genemind.com/yiqipt_view.aspx?id=209&nid=3&typeid=10",
+      "https://www.google.com/search?q=TP266+Genes%27Mind+datasheet"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00013",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "Genes’Mind/Genes’mind",
+    "series": "TP",
+    "model": "TP270",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "GeneMind",
+    "page_url": "https://en.genemind.com/About-us",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网和检索都没有 Genes’Mind 存储型号 TP270 的规格表。",
+    "basis": "真迈生物 GeneMind 官网产品是 GenoCare、FASTASeq、GenoLab、SURFSeq 测序仪，没有 GM/TB/TP 这组存储型号。另查到的 GM-268 是兰泰光泽度计，TP265/TP266 是 Pass & Seymour 墙板，都不是 Genes’Mind 存储设备，未采用。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://en.genemind.com/About-us",
+      "https://en.genemind.com/",
+      "https://www.genemind.com/yiqipt_view.aspx?id=209&nid=3&typeid=10",
+      "https://www.google.com/search?q=TP270+Genes%27Mind+datasheet"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-03207",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "LaCie/LaCie",
+    "series": "/",
+    "model": "STEX6000300",
+    "disposition": "完全匹配",
+    "official_model": "STEX6000300",
+    "source_kind": "官网",
+    "source_name": "Seagate（LaCie）",
+    "page_url": "https://www.seagate.com/in/en/support/creative-pro/lacie-d2-thunderbolt-2/",
+    "pdf_url": "https://www.seagate.com/content/dam/seagate/migrated-assets/www-content/datasheets/pdfs/d2-thunderbolt-2DS1868-1-1602US-en_US.pdf",
+    "fields": [
+      {
+        "section": "订货",
+        "name": "Capacity",
+        "value": "6TB"
+      },
+      {
+        "section": "订货",
+        "name": "Cache",
+        "value": "128 MB"
+      },
+      {
+        "section": "订货",
+        "name": "Warranty",
+        "value": "3-year limited warranty"
+      },
+      {
+        "section": "订货",
+        "name": "Limited Warranty (years)",
+        "value": "3"
+      },
+      {
+        "section": "订货",
+        "name": "UPC Code",
+        "value": "763649087855"
+      },
+      {
+        "section": "订货",
+        "name": "Multi-Pack UPC",
+        "value": "10763649087852"
+      },
+      {
+        "section": "订货",
+        "name": "Notes",
+        "value": "LaCie d2 Thunderbolt 2"
+      },
+      {
+        "section": "接口",
+        "name": "Connectivity",
+        "value": "USB 3.0 and dual Thunderbolt 2 ports for universal compatibility"
+      },
+      {
+        "section": "硬盘",
+        "name": "Hard disk",
+        "value": "a professional Seagate 6 TB 7200 RPM hard disk"
+      },
+      {
+        "section": "尺寸",
+        "name": "Product Dimensions Length",
+        "value": "2.362in/60mm"
+      },
+      {
+        "section": "尺寸",
+        "name": "Product Dimensions Width",
+        "value": "8.543in/217mm"
+      },
+      {
+        "section": "尺寸",
+        "name": "Product Dimensions Weight",
+        "value": "3.748lb/1.7kg"
+      }
+    ],
+    "summary": "Seagate/LaCie 数据表 APAC 行和印度支持页都写明 STEX6000300 是 LaCie d2 Thunderbolt 2 6TB。",
+    "basis": "支持页型号块标题为 LaCie d2 Thunderbolt 2 (Silver) — 6TB，SKU 为 STEX6000300，其下 Capacity 6TB、Cache 128 MB、3-year limited warranty。数据表 DS1868.1-1602US 订货行：Region APAC，Model Number STEX6000300，Capacity 6TB，Limited Warranty 3 years，UPC 763649087855，Notes LaCie d2 Thunderbolt 2。接口、6TB 7200 RPM 和产品尺寸来自同一份数据表的产品级说明，不是其他容量行。未抄 3TB/4TB/8TB 行。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.seagate.com/in/en/support/creative-pro/lacie-d2-thunderbolt-2/",
+      "https://www.seagate.com/content/dam/seagate/migrated-assets/www-content/datasheets/pdfs/d2-thunderbolt-2DS1868-1-1602US-en_US.pdf",
+      "https://www.seagate.com/support/creative-pro/lacie-d2-thunderbolt-2/"
+    ],
+    "alias": "STEX6000300; LaCie d2 Thunderbolt 2",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00034",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "NetApp/NetApp",
+    "series": "Disk Shelves",
+    "model": "NAF1601",
+    "disposition": "写法偏差改名",
+    "official_model": "NAF-1601",
+    "source_kind": "三方",
+    "source_name": "Covenco",
+    "page_url": "https://covenco.com/shop/controller-3u/netapp-naf-1601/",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "形态",
+        "name": "Product Category",
+        "value": "Controller (3U)"
+      },
+      {
+        "section": "形态",
+        "name": "Product Type",
+        "value": "Controller (3U)"
+      },
+      {
+        "section": "尺寸",
+        "name": "Height (cm)",
+        "value": "13cm"
+      },
+      {
+        "section": "尺寸",
+        "name": "Width (cm)",
+        "value": "44.7cm"
+      },
+      {
+        "section": "尺寸",
+        "name": "Length/depth(cm)",
+        "value": "60.8cm"
+      },
+      {
+        "section": "尺寸",
+        "name": "Weight (kg)",
+        "value": "34.473kg"
+      }
+    ],
+    "summary": "经销商把该件写成 NAF-1601，3U 控制器机箱。库内型号只少一个连字符。",
+    "basis": "写法偏差：连字符。Covenco 产品页标题为 NETAPP NAF-1601，类别 Controller (3U)，并给出高 13cm、宽 44.7cm、深 60.8cm、重 34.473kg。NetApp 官网媒体文件名出现 FAS8200、AFF-A300、NAF-1601，但 netapp.com 该 PDF 返回 403，未能抽出官网正文，因此不把 FAS8200 控制器规格抄进来。未采用其他二手清单里互相不一致的 CPU、内存和重量。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://covenco.com/shop/controller-3u/netapp-naf-1601/",
+      "https://www.netapp.com/de/pdf.html?item=%2Fde%2Fmedia%2F12558-fas8200affa300naf1601.pdf",
+      "https://docs.netapp.com/us-en/ontap-systems/fas8200/chassis-replace-overview.html",
+      "https://www.piospartslap.de/NetApp-FAS8200-AFF-A300-NAF-1601-Storage-2x-111-02493-Controller"
+    ],
+    "alias": "NAF1601; NAF-1601",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00038",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "NetApp/NetApp",
+    "series": "E",
+    "model": "E1600",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "NetApp",
+    "page_url": "https://docs.netapp.com/us-en/e-series/getting-started/learn-hardware-concept.html",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "E-Series 文档和资料页没有名为 E1600 的阵列。相近的 DE1600 是扩展柜，不是这个型号。",
+    "basis": "docs.netapp.com 的 E-Series 硬件页列出 EF300/EF600、E4000、E2800、E5700 等，没有 E1600。旧版安装文档写的是 DE1600 扩展柜，以及 E2712/E2724/E2760、E2600。DE1600 多一个 D，是盘柜而不是 E1600，未改名，也未抄盘柜规格。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://docs.netapp.com/us-en/e-series/getting-started/learn-hardware-concept.html",
+      "https://docs.netapp.com/us-en/e-series-santricity-117/early-versions.html",
+      "http://www.unionchina.com.cn/netapp-fas3000-compare.htm",
+      "https://www.istoragenetworks.com/landings/NetApp_Storage/NetApp-E-Series-DE1600-DE5600-DE6600-Storage.php"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00044",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "NetApp/NetApp",
+    "series": "E",
+    "model": "E2700A",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "NetApp",
+    "page_url": "https://docs.netapp.com/us-en/e-series-santricity-117/early-versions.html",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "能对上的是 E2700 系列（E2712、E2724、E2760），没有见到 E2700A 这个写法。",
+    "basis": "NetApp 支持文档把 E2700 系列分成 E2760、E2724、E2712。联华产品列表有 NetApp E2700，没有 E2700A。尾部 A 不在已确认的订货后缀里，不能改成 E2700，也不把 E2712/E2724/E2760 的列抄过来。zones.com 上的 E2700 数据表 PDF 返回 403。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://docs.netapp.com/us-en/e-series/getting-started/learn-hardware-concept.html",
+      "https://docs.netapp.com/us-en/e-series-santricity-117/early-versions.html",
+      "http://www.unionchina.com.cn/netapp-fas3000-compare.htm",
+      "https://www.zones.com/images/pdf/ds-netapp-e2700-storage-system.pdf",
+      "https://mysupport.netapp.com/documentation/productlibrary/index.html?productID=61765"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00071",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "NetApp/NetApp",
+    "series": "E",
+    "model": "E6600",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "NetApp",
+    "page_url": "https://docs.netapp.com/us-en/e-series/getting-started/learn-hardware-concept.html",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有名为 E6600 的 E-Series 阵列。相近名称是扩展柜 DE6600。",
+    "basis": "官网硬件页和旧版安装文档写 DE6600 扩展柜、E2760/E5660 控制器柜，不写 E6600。不能把 DE6600 或 E5600/E2760 的规格当作 E6600。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://docs.netapp.com/us-en/e-series/getting-started/learn-hardware-concept.html",
+      "https://docs.netapp.com/us-en/e-series-santricity-117/early-versions.html",
+      "http://www.unionchina.com.cn/netapp-fas3000-compare.htm",
+      "https://www.istoragenetworks.com/landings/NetApp_Storage/NetApp-E-Series-DE1600-DE5600-DE6600-Storage.php"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00079",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "NetApp/NetApp",
+    "series": "FAS",
+    "model": "FAS-2020C",
+    "disposition": "写法偏差改名",
+    "official_model": "FAS2020",
+    "source_kind": "三方",
+    "source_name": "Justo Group（NetApp DS-2676-0909 转载）",
+    "page_url": "http://justogroup.ru/image/netapp/fas2000.pdf",
+    "pdf_url": "http://justogroup.ru/image/netapp/fas2000.pdf",
+    "fields": [
+      {
+        "section": "规格",
+        "name": "Form factor",
+        "value": "2U/12 Drive"
+      },
+      {
+        "section": "规格",
+        "name": "Dual controllers",
+        "value": "Yes"
+      },
+      {
+        "section": "规格",
+        "name": "Maximum raw capacity",
+        "value": "68TB"
+      },
+      {
+        "section": "规格",
+        "name": "Maximum disk drives",
+        "value": "68"
+      },
+      {
+        "section": "规格",
+        "name": "Maximum Ethernet ports",
+        "value": "4"
+      },
+      {
+        "section": "规格",
+        "name": "Maximum Fibre Channel ports",
+        "value": "4"
+      },
+      {
+        "section": "规格",
+        "name": "Onboard SAS port",
+        "value": "No"
+      },
+      {
+        "section": "规格",
+        "name": "10Gbe support",
+        "value": "No"
+      },
+      {
+        "section": "规格",
+        "name": "FCoE support",
+        "value": "No"
+      },
+      {
+        "section": "规格",
+        "name": "Multipath Expansion",
+        "value": "No"
+      },
+      {
+        "section": "规格",
+        "name": "Remote management",
+        "value": "Yes"
+      },
+      {
+        "section": "规格",
+        "name": "Storage protocols",
+        "value": "FCP, iSCSI, NFS, CIFS"
+      }
+    ],
+    "summary": "规格表列名是 FAS2020，双控主动-主动配置，最大原始容量 68TB、68 块盘。",
+    "basis": "NetApp 2009 年 FAS2000 Series 数据表 DS-2676-0909 的 FAS2020 列，表下注明 All specifications are for dual-controller, active-active configurations。未抄 FAS2040、FAS2050 列。库内型号比规格表多了连字符和尾部 C。NetApp 这一代把 C 用作双控/集群订货后缀；所引表格写明数字针对 dual-controller active-active 或完全硬件冗余配置，只抄该型号列。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://justogroup.ru/image/netapp/fas2000.pdf",
+      "https://www.teamkci.com/wp-content/uploads/FAS2020.pdf",
+      "https://www.questinc.com/itmanagedservices/netapp"
+    ],
+    "alias": "FAS-2020C; FAS2020",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00081",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "NetApp/NetApp",
+    "series": "FAS",
+    "model": "FAS-2040C",
+    "disposition": "写法偏差改名",
+    "official_model": "FAS2040",
+    "source_kind": "三方",
+    "source_name": "Justo Group（NetApp DS-2676-0909 转载）",
+    "page_url": "http://justogroup.ru/image/netapp/fas2000.pdf",
+    "pdf_url": "http://justogroup.ru/image/netapp/fas2000.pdf",
+    "fields": [
+      {
+        "section": "规格",
+        "name": "Form factor",
+        "value": "2U/12 Drive"
+      },
+      {
+        "section": "规格",
+        "name": "Dual controllers",
+        "value": "Yes"
+      },
+      {
+        "section": "规格",
+        "name": "Maximum raw capacity",
+        "value": "136TB"
+      },
+      {
+        "section": "规格",
+        "name": "Maximum disk drives",
+        "value": "136"
+      },
+      {
+        "section": "规格",
+        "name": "Maximum Ethernet ports",
+        "value": "8"
+      },
+      {
+        "section": "规格",
+        "name": "Maximum Fibre Channel ports",
+        "value": "4"
+      },
+      {
+        "section": "规格",
+        "name": "Onboard SAS port",
+        "value": "2"
+      },
+      {
+        "section": "规格",
+        "name": "10Gbe support",
+        "value": "No"
+      },
+      {
+        "section": "规格",
+        "name": "Remote management",
+        "value": "Yes"
+      },
+      {
+        "section": "规格",
+        "name": "Storage protocols",
+        "value": "FCP, iSCSI, NFS, CIFS"
+      }
+    ],
+    "summary": "规格表列名是 FAS2040，双控主动-主动配置，最大原始容量 136TB、136 块盘。",
+    "basis": "同一份 DS-2676-0909 的 FaS2040 列，表下注明规格针对 dual-controller, active-active。未抄 FAS2020、FAS2050 列。库内型号比规格表多了连字符和尾部 C。NetApp 这一代把 C 用作双控/集群订货后缀；所引表格写明数字针对 dual-controller active-active 或完全硬件冗余配置，只抄该型号列。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://justogroup.ru/image/netapp/fas2000.pdf",
+      "https://www.teamkci.com/wp-content/uploads/FAS2020.pdf",
+      "https://www.questinc.com/itmanagedservices/netapp"
+    ],
+    "alias": "FAS-2040C; FAS2040",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00083",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "NetApp/NetApp",
+    "series": "FAS",
+    "model": "FAS-2050A",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "三方",
+    "source_name": "Justo Group（NetApp DS-2676-0909 转载）",
+    "page_url": "http://justogroup.ru/image/netapp/fas2000.pdf",
+    "pdf_url": "http://justogroup.ru/image/netapp/fas2000.pdf",
+    "fields": [],
+    "summary": "数据表有 FAS2050，没有 FAS2050A。尾部 A 对不上已确认的订货后缀。",
+    "basis": "DS-2676-0909 只列 FAS2020、FAS2040、FAS2050，并声明数字是 dual-controller active-active。维护商清单把 FAS2050C 写成 clustered，没有把 A 定义成 FAS2050 的同一种写法。A 与 C 在 NetApp 零件号里都出现过，不能把双控列抄给 FAS-2050A。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://justogroup.ru/image/netapp/fas2000.pdf",
+      "https://www.teamkci.com/wp-content/uploads/FAS2020.pdf",
+      "https://www.questinc.com/itmanagedservices/netapp",
+      "https://www.elarasys.com/storage/netapp-storage/network-storage?page=3"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00084",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "NetApp/NetApp",
+    "series": "FAS",
+    "model": "FAS-2050C",
+    "disposition": "写法偏差改名",
+    "official_model": "FAS2050",
+    "source_kind": "三方",
+    "source_name": "Justo Group（NetApp DS-2676-0909 转载）",
+    "page_url": "http://justogroup.ru/image/netapp/fas2000.pdf",
+    "pdf_url": "http://justogroup.ru/image/netapp/fas2000.pdf",
+    "fields": [
+      {
+        "section": "规格",
+        "name": "Form factor",
+        "value": "4U/20 Drive"
+      },
+      {
+        "section": "规格",
+        "name": "Dual controllers",
+        "value": "Yes"
+      },
+      {
+        "section": "规格",
+        "name": "Maximum raw capacity",
+        "value": "104TB"
+      },
+      {
+        "section": "规格",
+        "name": "Maximum disk drives",
+        "value": "104"
+      },
+      {
+        "section": "规格",
+        "name": "Maximum Ethernet ports",
+        "value": "8*"
+      },
+      {
+        "section": "规格",
+        "name": "Maximum Fibre Channel ports",
+        "value": "8*"
+      },
+      {
+        "section": "规格",
+        "name": "Onboard SAS port",
+        "value": "4*"
+      },
+      {
+        "section": "规格",
+        "name": "10Gbe support",
+        "value": "Yes*"
+      },
+      {
+        "section": "规格",
+        "name": "FCoE support",
+        "value": "Yes*"
+      },
+      {
+        "section": "规格",
+        "name": "Multipath Expansion",
+        "value": "Yes*"
+      },
+      {
+        "section": "规格",
+        "name": "Remote management",
+        "value": "Yes"
+      },
+      {
+        "section": "规格",
+        "name": "Storage protocols",
+        "value": "FCP, iSCSI, NFS, CIFS"
+      }
+    ],
+    "summary": "规格表列名是 FAS2050，4U/20 盘、最大原始容量 104TB。星号表示含扩展卡端口。",
+    "basis": "同一份 DS-2676-0909 的 FAS2050 列。表注：All specifications are for dual-controller, active-active configurations。* Combines integrated ports with I/O expansion cards。未抄 FAS2020、FAS2040 列。库内型号比规格表多了连字符和尾部 C。NetApp 这一代把 C 用作双控/集群订货后缀；所引表格写明数字针对 dual-controller active-active 或完全硬件冗余配置，只抄该型号列。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://justogroup.ru/image/netapp/fas2000.pdf",
+      "https://www.teamkci.com/wp-content/uploads/FAS2020.pdf",
+      "https://www.questinc.com/itmanagedservices/netapp"
+    ],
+    "alias": "FAS-2050C; FAS2050",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00098",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "NetApp/NetApp",
+    "series": "FAS",
+    "model": "FAS-270C",
+    "disposition": "写法偏差改名",
+    "official_model": "FAS270c",
+    "source_kind": "三方",
+    "source_name": "Andover Consulting Group（Network Appliance DS-2461-1003 转载）",
+    "page_url": "https://www.andovercg.com/datasheets/netapp-fas200-techspecs.pdf",
+    "pdf_url": "https://www.andovercg.com/datasheets/netapp-fas200-techspecs.pdf",
+    "fields": [
+      {
+        "section": "规格",
+        "name": "Max. Raw Capacity",
+        "value": "4TB"
+      },
+      {
+        "section": "规格",
+        "name": "Max. Number of Disk Drives",
+        "value": "42"
+      },
+      {
+        "section": "规格",
+        "name": "Volumes and RAID Groups (min./max.)",
+        "value": "1/21"
+      },
+      {
+        "section": "规格",
+        "name": "Max. Volume Size",
+        "value": "4TB"
+      },
+      {
+        "section": "规格",
+        "name": "ECC Memory",
+        "value": "2GB"
+      },
+      {
+        "section": "规格",
+        "name": "Nonvolatile Memory",
+        "value": "256MB"
+      },
+      {
+        "section": "端口",
+        "name": "Ethernet 10/100/1000 Copper",
+        "value": "4"
+      },
+      {
+        "section": "端口",
+        "name": "Copper FC Adapter",
+        "value": "2 Storage"
+      },
+      {
+        "section": "端口",
+        "name": "Optical FC Adapter (host-attach SAN/TapeSAN)",
+        "value": "2"
+      },
+      {
+        "section": "规格",
+        "name": "Clustered Failover-Capable",
+        "value": "Yes"
+      },
+      {
+        "section": "规格",
+        "name": "Cabinet Configuration",
+        "value": "Yes"
+      }
+    ],
+    "summary": "数据表单独列出 FAS270c：最大原始容量 4TB、42 块盘、ECC 2GB，支持集群故障切换。",
+    "basis": "写法偏差：连字符和大小写。Network Appliance FAS200 Series 规格书 DS-2461-1003（Data ONTAP 6.5）有独立列 FAS270c，与 FAS270 分开。只抄 FAS270c 列。FAS270 列是 1GB ECC、不支持 Clustered Failover，未抄。表后的 3U 环境参数属于磁盘子系统，未抄。这是 2003 年数据表，不是后来扩容后的数字。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.andovercg.com/datasheets/netapp-fas200-techspecs.pdf",
+      "https://studylib.net/doc/18807761/fas200-series-technical-specifications"
+    ],
+    "alias": "FAS-270C; FAS270c",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00101",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "NetApp/NetApp",
+    "series": "FAS",
+    "model": "FAS-280",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "NetApp",
+    "page_url": "https://www.netapp.com/fas/",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "FAS200/FAS2000 规格表和现行 FAS 产品页都没有 FAS280。",
+    "basis": "DS-2461-1003 只列 FAS250、FAS270、FAS270c。DS-2676-0909 列 FAS2020、FAS2040、FAS2050。现行 netapp.com/fas 技术规格是 FAS90、FAS70、FAS50、FAS2820、FAS2750。没有 FAS280 或 FAS-280。FAS270 和 FAS6080 上的 Opteron 280 是处理器，不是整机型号。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.netapp.com/fas/",
+      "https://www.andovercg.com/datasheets/netapp-fas200-techspecs.pdf",
+      "http://justogroup.ru/image/netapp/fas2000.pdf",
+      "http://www.mcours.net/cours/pdf/yass1/yass1clic96.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00103",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "NetApp/NetApp",
+    "series": "FAS",
+    "model": "FAS-3020C",
+    "disposition": "写法偏差改名",
+    "official_model": "FAS3020",
+    "source_kind": "三方",
+    "source_name": "深圳市联华科技有限公司",
+    "page_url": "http://www.unionchina.com.cn/netapp-fas3000-compare.htm",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "规格",
+        "name": "完全硬件冗余",
+        "value": "是"
+      },
+      {
+        "section": "规格",
+        "name": "最大生容量",
+        "value": "84TB"
+      },
+      {
+        "section": "规格",
+        "name": "最大磁盘驱动器数",
+        "value": "168"
+      },
+      {
+        "section": "规格",
+        "name": "磁盘驱动器类型",
+        "value": "FC 和 SATA"
+      },
+      {
+        "section": "规格",
+        "name": "内存",
+        "value": "4GB"
+      },
+      {
+        "section": "端口",
+        "name": "千兆位以太网板载端口",
+        "value": "8"
+      },
+      {
+        "section": "端口",
+        "name": "千兆位以太网最大端口数",
+        "value": "24"
+      },
+      {
+        "section": "端口",
+        "name": "光纤通道板载端口",
+        "value": "8x2Gb"
+      },
+      {
+        "section": "端口",
+        "name": "光纤通道最大端口数",
+        "value": "32"
+      },
+      {
+        "section": "规格",
+        "name": "PCI 扩展插槽数",
+        "value": "6 PCI-X"
+      },
+      {
+        "section": "规格",
+        "name": "存储网络支持",
+        "value": "FC SAN、IP SAN 和 NAS"
+      }
+    ],
+    "summary": "比较表 FAS3020 列：最大生容量 84TB、168 块盘、内存 4GB，完全硬件冗余为是。",
+    "basis": "深圳市联华科技比较表表头顺序为 FAS3070、FAS3040、FAS3020。FAS3020 列：最大生容量 84TB，最大磁盘驱动器数 168，内存 4GB，千兆以太网板载 8、最大 24，光纤通道板载 8x2Gb、最大 32，PCI 为 6 PCI-X。磁盘类型和存储网络支持是 colspan 到三列的同一格。未抄 504TB/336TB 列。库内 FAS-3020C 比表上的 FAS3020 多连字符和尾部 C；该行完全硬件冗余为「是」，C 按双控订货后缀处理。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://www.unionchina.com.cn/netapp-fas3000-compare.htm",
+      "http://www.unionchina.com.cn/netapp-fas3000.htm",
+      "https://brandyfetzner.com/websites/lynx/NetApp-FAS3000.pdf"
+    ],
+    "alias": "FAS-3020C; FAS3020",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00104",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "NetApp/NetApp",
+    "series": "FAS",
+    "model": "FAS-3040",
+    "disposition": "写法偏差改名",
+    "official_model": "FAS3040",
+    "source_kind": "三方",
+    "source_name": "深圳市联华科技有限公司",
+    "page_url": "http://www.unionchina.com.cn/netapp-fas3000-compare.htm",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "规格",
+        "name": "完全硬件冗余",
+        "value": "是"
+      },
+      {
+        "section": "规格",
+        "name": "最大生容量",
+        "value": "336TB"
+      },
+      {
+        "section": "规格",
+        "name": "最大磁盘驱动器数",
+        "value": "336"
+      },
+      {
+        "section": "规格",
+        "name": "磁盘驱动器类型",
+        "value": "FC 和 SATA"
+      },
+      {
+        "section": "规格",
+        "name": "内存",
+        "value": "8GB"
+      },
+      {
+        "section": "端口",
+        "name": "千兆位以太网板载端口",
+        "value": "8"
+      },
+      {
+        "section": "端口",
+        "name": "千兆位以太网最大端口数",
+        "value": "32"
+      },
+      {
+        "section": "端口",
+        "name": "光纤通道板载端口",
+        "value": "8 x 4Gb"
+      },
+      {
+        "section": "端口",
+        "name": "光纤通道最大端口数",
+        "value": "32"
+      },
+      {
+        "section": "规格",
+        "name": "PCI 扩展插槽数",
+        "value": "6 PCI Express"
+      },
+      {
+        "section": "规格",
+        "name": "存储网络支持",
+        "value": "FC SAN、IP SAN 和 NAS"
+      }
+    ],
+    "summary": "比较表中间列是 FAS3040：最大生容量 336TB、336 块盘、内存 8GB。",
+    "basis": "写法偏差只在连字符。表头第二列 FAS3040：最大生容量 336TB，最大磁盘驱动器数 336，内存 8GB，千兆以太网板载 8、最大 32，光纤通道板载 8 x 4Gb、最大 32。PCI 一行前两列合并为 6 PCI Express，覆盖 FAS3070 和 FAS3040。未抄 FAS3070 的 504TB 和 FAS3020 的 84TB。页面声明内容来源于 NetApp 官方资料，地址不在 netapp.com，记三方。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://www.unionchina.com.cn/netapp-fas3000-compare.htm",
+      "http://www.unionchina.com.cn/netapp-fas3000.htm",
+      "https://brandyfetzner.com/websites/lynx/NetApp-FAS3000.pdf"
+    ],
+    "alias": "FAS-3040; FAS3040",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00105",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "NetApp/NetApp",
+    "series": "FAS",
+    "model": "FAS-3040C",
+    "disposition": "写法偏差改名",
+    "official_model": "FAS3040",
+    "source_kind": "三方",
+    "source_name": "深圳市联华科技有限公司",
+    "page_url": "http://www.unionchina.com.cn/netapp-fas3000-compare.htm",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "规格",
+        "name": "完全硬件冗余",
+        "value": "是"
+      },
+      {
+        "section": "规格",
+        "name": "最大生容量",
+        "value": "336TB"
+      },
+      {
+        "section": "规格",
+        "name": "最大磁盘驱动器数",
+        "value": "336"
+      },
+      {
+        "section": "规格",
+        "name": "磁盘驱动器类型",
+        "value": "FC 和 SATA"
+      },
+      {
+        "section": "规格",
+        "name": "内存",
+        "value": "8GB"
+      },
+      {
+        "section": "端口",
+        "name": "千兆位以太网板载端口",
+        "value": "8"
+      },
+      {
+        "section": "端口",
+        "name": "千兆位以太网最大端口数",
+        "value": "32"
+      },
+      {
+        "section": "端口",
+        "name": "光纤通道板载端口",
+        "value": "8 x 4Gb"
+      },
+      {
+        "section": "端口",
+        "name": "光纤通道最大端口数",
+        "value": "32"
+      },
+      {
+        "section": "规格",
+        "name": "PCI 扩展插槽数",
+        "value": "6 PCI Express"
+      },
+      {
+        "section": "规格",
+        "name": "存储网络支持",
+        "value": "FC SAN、IP SAN 和 NAS"
+      }
+    ],
+    "summary": "同一张比较表的 FAS3040 列，完全硬件冗余为是；库内多了连字符和尾部 C。",
+    "basis": "FAS3040 列数字同 STO-00104。该列完全硬件冗余为「是」。尾部 C 是这一代双控/集群订货后缀，不是另一列的容量。未把 FAS3070、FAS3020 的容量抄过来。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://www.unionchina.com.cn/netapp-fas3000-compare.htm",
+      "http://www.unionchina.com.cn/netapp-fas3000.htm",
+      "https://brandyfetzner.com/websites/lynx/NetApp-FAS3000.pdf",
+      "https://www.questinc.com/itmanagedservices/netapp"
+    ],
+    "alias": "FAS-3040C; FAS3040",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00107",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "NetApp/NetApp",
+    "series": "FAS",
+    "model": "FAS-3050C",
+    "disposition": "系列级参数",
+    "official_model": "FAS3050",
+    "source_kind": "三方",
+    "source_name": "深圳市联华科技有限公司",
+    "page_url": "http://www.unionchina.com.cn/netapp-fas3000.htm",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "规格",
+        "name": "LUN",
+        "value": "FAS3020 和 FAS3050 上最多 1,024"
+      },
+      {
+        "section": "规格",
+        "name": "SAN 协议支持",
+        "value": "用于 SCSI（2Gb和4Gb）的光纤通道协议 (Fibre Channel Protocol, FCP)；光纤连接和直接连接；iSCSI"
+      },
+      {
+        "section": "规格",
+        "name": "文件服务协议支持",
+        "value": "NFS V2/V3/V4（采用 UDP 或 TCP）PCNFSD V1/V2 for (PC) NFS 客户端身份验证，Microsoft CIFS"
+      },
+      {
+        "section": "规格",
+        "name": "其他协议支持",
+        "value": "HTTP 1.0、HTTP 1.1 虚拟主机"
+      },
+      {
+        "section": "规格",
+        "name": "FlexVol 卷",
+        "value": "每个控制器最多 500"
+      },
+      {
+        "section": "规格",
+        "name": "卷大小/合计大小",
+        "value": "16TB"
+      },
+      {
+        "section": "规格",
+        "name": "Snapshot 副本",
+        "value": "最多 127,000"
+      },
+      {
+        "section": "规格",
+        "name": "可靠性",
+        "value": "冗余热插拔控制器、冷却风扇、电源、光学和 RJ-45 端口"
+      },
+      {
+        "section": "规格",
+        "name": "支持的配置",
+        "value": "高可用性的控制器配置\n带控制器容错的双活动控制器 (CFO)3，带拉伸的双活动控制器（非交换机）MetroCluster4，带光纤连接 MetroCluster5 的双活动控制器\n高可用性的后端（磁盘）配置\n双路径，多路径HA存储(英文)"
+      }
+    ],
+    "summary": "比较表没有 FAS3050 列。系列页只在 LUN 一句里点名 FAS3050，其余是系列通用参数。",
+    "basis": "FAS3000 比较表只有 FAS3070、FAS3040、FAS3020。系列页技术亮点的 LUN 格写「FAS3040 和 FAS3070上最多 2,048，FAS3020 和 FAS3050 上最多 1,024」，只取点名 FAS3050 的后半句。SAN/文件协议、FlexVol、卷大小 16TB、Snapshot、可靠性和双活动配置没有按型号分列，按系列级抄入。未把 FAS3020 的 84TB 或 FAS3040 的 336TB 抄给本型号。库内 FAS-3050C 的连字符和尾部 C 在该页没有单独列。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://www.unionchina.com.cn/netapp-fas3000-compare.htm",
+      "http://www.unionchina.com.cn/netapp-fas3000.htm",
+      "https://brandyfetzner.com/websites/lynx/NetApp-FAS3000.pdf"
+    ],
+    "alias": "FAS-3050C; FAS3050",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00109",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "NetApp/NetApp",
+    "series": "FAS",
+    "model": "FAS-3070C",
+    "disposition": "写法偏差改名",
+    "official_model": "FAS3070",
+    "source_kind": "三方",
+    "source_name": "深圳市联华科技有限公司",
+    "page_url": "http://www.unionchina.com.cn/netapp-fas3000-compare.htm",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "规格",
+        "name": "完全硬件冗余",
+        "value": "是"
+      },
+      {
+        "section": "规格",
+        "name": "最大生容量",
+        "value": "504TB"
+      },
+      {
+        "section": "规格",
+        "name": "最大磁盘驱动器数",
+        "value": "504"
+      },
+      {
+        "section": "规格",
+        "name": "磁盘驱动器类型",
+        "value": "FC 和 SATA"
+      },
+      {
+        "section": "规格",
+        "name": "内存",
+        "value": "16GB"
+      },
+      {
+        "section": "端口",
+        "name": "千兆位以太网板载端口",
+        "value": "8"
+      },
+      {
+        "section": "端口",
+        "name": "千兆位以太网最大端口数",
+        "value": "32"
+      },
+      {
+        "section": "端口",
+        "name": "光纤通道板载端口",
+        "value": "8 x 4Gb"
+      },
+      {
+        "section": "端口",
+        "name": "光纤通道最大端口数",
+        "value": "32"
+      },
+      {
+        "section": "规格",
+        "name": "PCI 扩展插槽数",
+        "value": "6 PCI Express"
+      },
+      {
+        "section": "规格",
+        "name": "存储网络支持",
+        "value": "FC SAN、IP SAN 和 NAS"
+      }
+    ],
+    "summary": "比较表第一列 FAS3070：最大生容量 504TB、504 块盘、内存 16GB。",
+    "basis": "表头第一列 FAS3070。PCI 合并单元格 6 PCI Express 同时覆盖 FAS3070 和 FAS3040。未抄 FAS3040 的 336TB 和 FAS3020 的 84TB。完全硬件冗余为「是」，库内尾部 C 按双控订货后缀，官网写法记 FAS3070。",
+    "confidence": "低",
+    "searched_urls": [
+      "http://www.unionchina.com.cn/netapp-fas3000-compare.htm",
+      "http://www.unionchina.com.cn/netapp-fas3000.htm",
+      "https://brandyfetzner.com/websites/lynx/NetApp-FAS3000.pdf"
+    ],
+    "alias": "FAS-3070C; FAS3070",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00110",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "NetApp/NetApp",
+    "series": "FAS",
+    "model": "FAS-3140",
+    "disposition": "写法偏差改名",
+    "official_model": "FAS3140",
+    "source_kind": "三方",
+    "source_name": "Linkas（NetApp DS-2804-0709 转载）",
+    "page_url": "https://linkas.ru/upload/medialibrary/545/6o49c80t6ljv9bu51t1p7c0yc035hgae.pdf",
+    "pdf_url": "https://linkas.ru/upload/medialibrary/545/6o49c80t6ljv9bu51t1p7c0yc035hgae.pdf",
+    "fields": [
+      {
+        "section": "规格",
+        "name": "Maximum raw capacity",
+        "value": "420TB"
+      },
+      {
+        "section": "规格",
+        "name": "Maximum disk drives",
+        "value": "420"
+      },
+      {
+        "section": "规格",
+        "name": "Controller architecture",
+        "value": "64-bit"
+      },
+      {
+        "section": "规格",
+        "name": "Controller form factor",
+        "value": "1 or 2 controllers in a single 6U chassis"
+      },
+      {
+        "section": "规格",
+        "name": "Memory",
+        "value": "8GB"
+      },
+      {
+        "section": "端口",
+        "name": "Maximum 4Gb/sec FC ports",
+        "value": "40"
+      },
+      {
+        "section": "端口",
+        "name": "Maximum Ethernet ports",
+        "value": "36"
+      },
+      {
+        "section": "规格",
+        "name": "Storage networking support",
+        "value": "FC SAN (FCP), IP SAN (iSCSI, FCoE), NAS (NFS, CIFS)"
+      }
+    ],
+    "summary": "FAS3100 数据表 FAS3140 列：最大原始容量 420TB、420 块盘、6U 单机箱一或两控、内存 8GB。",
+    "basis": "写法偏差只在连字符。NetApp FAS3100 Series 数据表 DS-2804-0709 的 FAS3140 列。表注：1. Specifications are for active-active dual controller configurations. 2. Maximum ports combines integrated ports with I/O expansion cards。存储网络一行三列相同。8Gb FC 和 10GbE 两行在文本中没有抽出单元格文字，未补。未抄 FAS3160 的 672TB 和 FAS3170 的 840TB。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://linkas.ru/upload/medialibrary/545/6o49c80t6ljv9bu51t1p7c0yc035hgae.pdf",
+      "https://www.netapp.com/fas/"
+    ],
+    "alias": "FAS-3140; FAS3140",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00111",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "NetApp/NetApp",
+    "series": "FAS",
+    "model": "FAS-3140C",
+    "disposition": "写法偏差改名",
+    "official_model": "FAS3140",
+    "source_kind": "三方",
+    "source_name": "Linkas（NetApp DS-2804-0709 转载）",
+    "page_url": "https://linkas.ru/upload/medialibrary/545/6o49c80t6ljv9bu51t1p7c0yc035hgae.pdf",
+    "pdf_url": "https://linkas.ru/upload/medialibrary/545/6o49c80t6ljv9bu51t1p7c0yc035hgae.pdf",
+    "fields": [
+      {
+        "section": "规格",
+        "name": "Maximum raw capacity",
+        "value": "420TB"
+      },
+      {
+        "section": "规格",
+        "name": "Maximum disk drives",
+        "value": "420"
+      },
+      {
+        "section": "规格",
+        "name": "Controller architecture",
+        "value": "64-bit"
+      },
+      {
+        "section": "规格",
+        "name": "Controller form factor",
+        "value": "1 or 2 controllers in a single 6U chassis"
+      },
+      {
+        "section": "规格",
+        "name": "Memory",
+        "value": "8GB"
+      },
+      {
+        "section": "端口",
+        "name": "Maximum 4Gb/sec FC ports",
+        "value": "40"
+      },
+      {
+        "section": "端口",
+        "name": "Maximum Ethernet ports",
+        "value": "36"
+      },
+      {
+        "section": "规格",
+        "name": "Storage networking support",
+        "value": "FC SAN (FCP), IP SAN (iSCSI, FCoE), NAS (NFS, CIFS)"
+      }
+    ],
+    "summary": "同一 FAS3140 列，表注写明数字针对 active-active 双控；库内多了连字符和尾部 C。",
+    "basis": "DS-2804-0709 的列名是 FAS3140。表注第 1 条写明 Specifications are for active-active dual controller configurations，与库内尾部 C 的双控订货后缀对应。只抄 FAS3140 列：最大原始容量 420TB、最大磁盘 420、64-bit、1 or 2 controllers in a single 6U chassis、内存 8GB、Maximum 4Gb/sec FC ports 40、Maximum Ethernet ports 36。存储网络一行三列相同。8Gb FC 与 10GbE 两行没有抽出单元格文字，未补。未抄 FAS3160 的 672TB 和 FAS3170 的 840TB。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://linkas.ru/upload/medialibrary/545/6o49c80t6ljv9bu51t1p7c0yc035hgae.pdf",
+      "https://www.questinc.com/itmanagedservices/netapp"
+    ],
+    "alias": "FAS-3140C; FAS3140",
+    "delete_proof": ""
+  }
+]

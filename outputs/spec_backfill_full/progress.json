@@ -1,0 +1,34 @@
+{
+  "recount": {
+    "网络": 8270,
+    "安全": 6469,
+    "动环": 4667,
+    "软件": 284,
+    "主机": 178,
+    "存储": 1101
+  },
+  "done": [
+    "主机"
+  ],
+  "server": {
+    "processed": 178,
+    "exact": 4,
+    "rename": 30,
+    "series": 10,
+    "hits": 44,
+    "third": 5,
+    "not_found": 79,
+    "pending": 55,
+    "delete": 0,
+    "commit": "a20624b"
+  },
+  "next": "存储",
+  "storage_applied_batches": [
+    1
+  ],
+  "storage_apply": {
+    "batch": 1,
+    "written": 3,
+    "note": "skip archived; verify may demote to 待核"
+  }
+}
