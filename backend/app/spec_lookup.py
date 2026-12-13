@@ -20,6 +20,9 @@ NOT_FOUND = "仍未找到"
 PENDING = "待核"
 DISPOSITIONS = (EXACT, RENAME, SERIES, DELETE, NOT_FOUND, PENDING)
 
+# 只有这三种材料能证明型号不存在。官网没搜到、停产下架、页面 404 都不在里面。
+DELETE_PROOFS = frozenset({"命名不符", "官方清单无此型号", "拼接错误"})
+
 # 命中：页面或数据表能对上这个产品，可以补规格。
 HIT_DISPOSITIONS = (EXACT, RENAME, SERIES)
 
@@ -350,6 +353,17 @@ def spelling_close(library_model: str | None, official_model: str | None) -> boo
     采集人认为是同一产品也不够，距离对不上就保持待核，不改名。
     """
     return naming_equivalent(library_model, official_model)
+
+
+def confirm_delete(proof: str | None) -> str:
+    """没有证明材料时，删除候选改为仍未找到，不软删除。
+
+    证明只认三种：型号写法不符合厂商命名规律、厂商官方型号清单完整列出且明确没有这个型号、
+    型号字符串明显是拼接错误。官网和检索没找到、停产下架、官网 404 都不是证明。
+    """
+    if (proof or "").strip() in DELETE_PROOFS:
+        return DELETE
+    return NOT_FOUND
 
 
 def classify_match(

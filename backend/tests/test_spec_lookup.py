@@ -9,6 +9,7 @@ from app.spec_lookup import (
     RENAME,
     SERIES,
     classify_match,
+    confirm_delete,
     compact,
     generate_variants,
     model_in_text,
@@ -61,6 +62,13 @@ def test_classify_exact_rename_series_and_reject():
 
 def test_delete_is_a_documented_label_not_inferred_from_silence():
     assert DELETE == "删除候选"
+    assert confirm_delete("命名不符") == DELETE
+    assert confirm_delete("官方清单无此型号") == DELETE
+    assert confirm_delete("拼接错误") == DELETE
+    assert confirm_delete("") == NOT_FOUND
+    assert confirm_delete("检索没找到") == NOT_FOUND
+    assert confirm_delete("停产下架") == NOT_FOUND
+    assert confirm_delete("官网404") == NOT_FOUND
 
 
 def test_queries_include_vendor_site():

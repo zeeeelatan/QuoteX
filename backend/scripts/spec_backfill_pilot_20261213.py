@@ -7,7 +7,7 @@
   python backend/scripts/spec_backfill_pilot_20261213.py excel --results <results.json>
 
 apply 不加 --apply 时只做判定预览并回滚。加上 --apply 会先 pg_dump，再下载 PDF、补规格、改名。
-删除候选用 archive 软删除：is_archived=true，理由写明型号不存在和查过的地址。没有该字段的表只列候选。未命中不改库。
+删除候选只有 confirm_delete 认可的三种证明才软删除。没找到、停产下架、官网 404 改为仍未找到，不改库。
 """
 from __future__ import annotations
 
@@ -51,6 +51,7 @@ from app.spec_lookup import (  # noqa: E402
     PENDING,
     RENAME,
     SERIES,
+    confirm_delete,
     download_pdf,
     generate_variants,
     model_in_text,
@@ -239,7 +240,12 @@ def source_kind(item: dict) -> str:
 def decide(item: dict) -> str:
     """采集结果再过一遍写法距离。官网低置信度改为待核；三方来源允许低置信度写入。"""
     label = normalize_label(item.get("disposition"))
-    if label in (DELETE, NOT_FOUND, PENDING):
+    if label == DELETE:
+        kept = confirm_delete(item.get("delete_proof"))
+        if kept != DELETE:
+            item["basis"] = ((item.get("basis") or "") + " 没有证明型号不存在的材料，改为仍未找到，不软删除。").strip()
+        return kept
+    if label in (NOT_FOUND, PENDING):
         return label
     third_party = source_kind(item) == "三方"
     if confidence_is_low(item.get("confidence")) and not third_party:
@@ -769,7 +775,7 @@ def write_excel(rows: list[dict], dest: Path = EXCEL_PATH) -> None:
     summary["A1"].font = TITLE_FONT
     summary["A2"] = (
         f"库 device_inventory_ai_quote_test。抽样 {DATE}，种子 {SEED}。"
-        "命中 = 完全匹配 + 写法偏差改名 + 系列级参数。删除候选在有 is_archived 的库中软删除，主机表没有该字段则只列候选。数量均由明细表计数。"
+        "命中 = 完全匹配 + 写法偏差改名 + 系列级参数。删除候选只有命名不符、官方清单明确没有或拼接错误才软删除。数量均由明细表计数。"
     )
     summary["A2"].font = NOTE_FONT
     summary.merge_cells("A2:J2")
@@ -964,7 +970,7 @@ def write_excel_round2(rows: list[dict], dest: Path = ROUND2_EXCEL) -> None:
     summary["A1"].font = TITLE_FONT
     summary["A2"] = (
         "第二轮只重跑第一轮未命中的型号。命中 = 完全匹配 + 写法偏差改名 + 系列级参数。"
-        "三方来源置信度为低，不覆盖官网字段。删除候选软删除。数量由明细表和三方来源表计数。"
+        "三方来源置信度为低，不覆盖官网字段。删除候选只有三种证明才软删除，没找到不归档。数量由明细表和三方来源表计数。"
     )
     summary["A2"].font = NOTE_FONT
     summary.merge_cells("A2:J2")
