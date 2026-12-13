@@ -1,0 +1,92 @@
+[
+  {
+    "standard_id": "STO-01633",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "黄河/Huanghe",
+    "series": "HinerStor",
+    "model": "HinerStor F6800 G2",
+    "disposition": "完全匹配",
+    "official_model": "HinerStor F6800 G2",
+    "source_kind": "官网",
+    "source_name": "黄河科技集团信息产业发展有限公司",
+    "page_url": "http://www.chinahuanghe.com/product/47.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "硬件规格",
+        "name": "最大控制器数",
+        "value": "32*"
+      },
+      {
+        "section": "硬件规格",
+        "name": "最大缓存（双控，随控制器扩展）",
+        "value": "512GB~32TB"
+      },
+      {
+        "section": "硬件规格",
+        "name": "支持的存储协议",
+        "value": "FC, iSCSI, NFS*, CIFS*"
+      },
+      {
+        "section": "硬件规格",
+        "name": "前端通道端口类型",
+        "value": "8/16/32 Gbit/s FC/FC-NVMe*, 10/25/40/100 GbE, 25 Gb NVMe over RoCE*"
+      },
+      {
+        "section": "硬件规格",
+        "name": "后端通道端口类型",
+        "value": "100G RDMA/SAS 3.0"
+      },
+      {
+        "section": "硬件规格",
+        "name": "最大可热插拔I/O模块数/控制框",
+        "value": "28"
+      },
+      {
+        "section": "硬件规格",
+        "name": "最大前端主机接口数/控制框",
+        "value": "96"
+      },
+      {
+        "section": "硬件规格",
+        "name": "硬盘类型",
+        "value": "1.92TB/3.84TB/7.68TB/15.36TB* palm-sized NVMe SSD\n960GB/1.92TB/3.84TB/7.68TB/15.36TB SAS SSD"
+      },
+      {
+        "section": "硬件规格",
+        "name": "支持SCM",
+        "value": "800 GB* SCM"
+      },
+      {
+        "section": "软件规格",
+        "name": "RAID支持",
+        "value": "RAID5, RAID6, RAID10, RAID-TP, 跨框RAID"
+      },
+      {
+        "section": "软件规格",
+        "name": "增值软件",
+        "value": "智能在线重删 (SmartDedupe)；智能异构虚拟化 (SmartVirtualization)；智能在线压缩 (SmartCompression)；智能LUN迁移 (SmartMigration)；智能精简配置 (SmartThin)；智能服务质量控制 (SAN&NAS) (SmartQoS)；快照 (SAN&NAS) (HyperSnap)；阵列双活 (SAN&NAS) (HyperMetro)；克隆 (SAN&NAS) (HyperClone)；内双活 (HyperMetro-Inner)；持续数据保护 (SAN&NAS) (HyperCDP)；远程复制 (SAN&NAS) (HyperReplication)；智能SCM缓存加速 (SmartCache) *；云备份 (CloudBackup)；智能数据分级 (SmartTier) *；配额管理 (NAS) (SmartQuota) *；智能多租户 (NAS) (SmartMulti-Tenant) *"
+      },
+      {
+        "section": "软件规格",
+        "name": "存储管理软件",
+        "value": "设备管理 (DeviceManager)；多路径管理 (UltraPath)；远程维护管理 (eService)"
+      }
+    ],
+    "summary": "黄河官网产品页将本型号标为 Huanghe HinerStor F6800 G2，高端入门级全闪存，6个9可靠性（99.9999%）。规格表给出最大32个控制器、缓存512GB~32TB。",
+    "basis": "产品页标题与规格图「型号」行均为 Huanghe HinerStor F6800 G2，Huanghe 是厂商前缀，型号本身与库内 HinerStor F6800 G2 一致，G2 代际相同。规格抄自该页产品描述图中的单型号规格表，未引用同系列其他型号。资料下载列表和技术支持页没有该型号 PDF。表内星号在图上没有脚注，按原文保留。同一单元格里的多项用；连接。",
+    "confidence": "高",
+    "searched_urls": [
+      "http://www.chinahuanghe.com/product/47.html",
+      "https://omo-oss-image.thefastimg.com/portal-saas/pg2025032708423788293/cms/image/af6ff483-f075-4f24-b1f2-6a666812d224.jpg",
+      "http://www.chinahuanghe.com/Database_list.html",
+      "http://www.chinahuanghe.com/Technical_Support.html",
+      "http://www.chinahuanghe.com/product/19/",
+      "http://www.chinahuanghe.com/companyfile/64.html",
+      "http://www.chinahuanghe.com/search/p-16-16.html"
+    ],
+    "alias": "Huanghe HinerStor F6800 G2",
+    "delete_proof": ""
+  }
+]
