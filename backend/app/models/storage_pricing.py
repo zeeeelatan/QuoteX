@@ -138,6 +138,7 @@ class StorageDevice(Base):
     manufacturer = Column(String(128), nullable=False, index=True)
     series = Column(String(128), index=True)
     model = Column(String(256), nullable=False, index=True)
+    alias = Column(Text)
     category_3 = Column(String(64), index=True)
     storage_family = Column(String(64), index=True)
     template_id = Column(String(64), index=True)

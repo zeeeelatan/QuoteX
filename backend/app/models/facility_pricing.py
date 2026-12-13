@@ -96,6 +96,7 @@ class FacilityDevice(Base):
     manufacturer = Column(String(128), nullable=False, index=True)
     series = Column(String(128), index=True)
     model = Column(String(256), nullable=False, index=True)
+    alias = Column(Text)
     category_3 = Column(String(64), index=True)
     verified_subclass = Column(String(128), index=True)
     facility_family = Column(String(64), index=True)

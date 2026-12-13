@@ -101,6 +101,7 @@ class SoftwareDevice(Base):
     manufacturer = Column(String(128), nullable=False, index=True)
     series = Column(String(128), index=True)
     model = Column(String(256), nullable=False, index=True)
+    alias = Column(Text)
     canonical_name = Column(String(256))
     scenario = Column(String(64))
     category_2 = Column(String(64), index=True)
