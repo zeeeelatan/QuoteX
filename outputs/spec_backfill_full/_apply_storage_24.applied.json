@@ -1,0 +1,1574 @@
+[
+  {
+    "standard_id": "STO-00505",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "EqualLogic",
+    "model": "PS3070XV",
+    "disposition": "系列级参数",
+    "official_model": "PS3000 Series",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_equallogic/",
+    "pdf_url": "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_equallogic/equallogic-ps3070xv_Owners-Manual_en-us.pdf",
+    "fields": [
+      {
+        "section": "磁盘",
+        "name": "磁盘数量",
+        "value": "up to sixteen RAID-protected disks"
+      },
+      {
+        "section": "控制模块",
+        "name": "配置",
+        "value": "single or dual hot-swappable control modules"
+      },
+      {
+        "section": "控制模块",
+        "name": "组件",
+        "value": "Each control module includes a field-replaceable compact flash card (running PS Series firmware), in addition to cache and NVRAM batteries."
+      },
+      {
+        "section": "网络",
+        "name": "活动连接",
+        "value": "A PS3000 Series array must have at least one and can have up to three active network connections at one time."
+      },
+      {
+        "section": "网络",
+        "name": "接口顺序",
+        "value": "Connect interfaces in this order: Ethernet 0, Ethernet 1, and Ethernet 2."
+      },
+      {
+        "section": "外形",
+        "name": "Weight of fully-loaded array",
+        "value": "77.6 pounds or 35 kilograms"
+      },
+      {
+        "section": "外形",
+        "name": "Height/Width/Depth",
+        "value": "5.12” x 19” x 21.7” (13 x 48.26 x 55.1 cm)"
+      },
+      {
+        "section": "环境",
+        "name": "Operating temperature",
+        "value": "41 to 95 degrees F / 5 to 35 degrees C"
+      },
+      {
+        "section": "环境",
+        "name": "Operational relative humidity",
+        "value": "20 to 80% non-condensing"
+      },
+      {
+        "section": "环境",
+        "name": "Maximum operating altitude",
+        "value": "10,000 feet (3048 meters)"
+      },
+      {
+        "section": "电源",
+        "name": "Input voltage",
+        "value": "100 to 240 VAC (auto-sensing)"
+      },
+      {
+        "section": "电源",
+        "name": "System input power",
+        "value": "530 VA (maximum)"
+      }
+    ],
+    "summary": "戴尔把该手册挂在 PS3070XV 名下，正文是 2007 年 5 月 PS3000 Series 硬件维护手册，表 A-2 写满载约 35 kg、最多 16 块盘、最多三条网络连接。",
+    "basis": "pdftotext 自 equallogic-ps3070xv_Owners-Manual_en-us.pdf。PDF 元数据 productcode 为 equallogic-ps3070xv，Title 为 Dell EqualLogic PS3000 Series Hardware Maintenance，Part Number 110-0041-R3，May 2007。前言写 up to sixteen RAID-protected disks, and single or dual hot-swappable control modules。Table A-2: PS3000 Series Array Specifications 给出重量、温度、湿度、海拔、100 to 240 VAC 和 530 VA。网络一节写至少一条、最多三条活动连接，接口顺序 Ethernet 0、Ethernet 1、Ethernet 2。正文没有该型号单独的盘转速或单盘容量列。2006 年 9 月 QuickStart（110-0040-R2）里的 80 pounds、660 VA 和 5.25 英寸高度没有写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_equallogic/equallogic-ps3070xv_Owners-Manual_en-us.pdf",
+      "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_equallogic/",
+      "https://dl.dell.com/manuals/common/ps-series-configuration-guide-ecg_en-us.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "PS3070XV",
+    "alias_written": "",
+    "pdf_filename": "存储-戴尔_易安信/equallogic-ps3070xv_Owners-Manual_en-us.pdf",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 3688,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-00506",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "EqualLogic",
+    "model": "PS3150X",
+    "disposition": "系列级参数",
+    "official_model": "PS3000 Series",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_equallogic/",
+    "pdf_url": "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_equallogic/equallogic-ps3150x_Owners-Manual_en-us.pdf",
+    "fields": [
+      {
+        "section": "磁盘",
+        "name": "磁盘数量",
+        "value": "up to sixteen RAID-protected disks"
+      },
+      {
+        "section": "控制模块",
+        "name": "配置",
+        "value": "single or dual hot-swappable control modules"
+      },
+      {
+        "section": "控制模块",
+        "name": "组件",
+        "value": "Each control module includes a field-replaceable compact flash card (running PS Series firmware), in addition to cache and NVRAM batteries."
+      },
+      {
+        "section": "网络",
+        "name": "活动连接",
+        "value": "A PS3000 Series array must have at least one and can have up to three active network connections at one time."
+      },
+      {
+        "section": "网络",
+        "name": "接口顺序",
+        "value": "Connect interfaces in this order: Ethernet 0, Ethernet 1, and Ethernet 2."
+      },
+      {
+        "section": "外形",
+        "name": "Weight of fully-loaded array",
+        "value": "77.6 pounds or 35 kilograms"
+      },
+      {
+        "section": "外形",
+        "name": "Height/Width/Depth",
+        "value": "5.12” x 19” x 21.7” (13 x 48.26 x 55.1 cm)"
+      },
+      {
+        "section": "环境",
+        "name": "Operating temperature",
+        "value": "41 to 95 degrees F / 5 to 35 degrees C"
+      },
+      {
+        "section": "环境",
+        "name": "Operational relative humidity",
+        "value": "20 to 80% non-condensing"
+      },
+      {
+        "section": "环境",
+        "name": "Maximum operating altitude",
+        "value": "10,000 feet (3048 meters)"
+      },
+      {
+        "section": "电源",
+        "name": "Input voltage",
+        "value": "100 to 240 VAC (auto-sensing)"
+      },
+      {
+        "section": "电源",
+        "name": "System input power",
+        "value": "530 VA (maximum)"
+      }
+    ],
+    "summary": "戴尔把该手册挂在 PS3150X 名下，正文是 2007 年 5 月 PS3000 Series 硬件维护手册，表 A-2 写满载约 35 kg、最多 16 块盘、最多三条网络连接。",
+    "basis": "pdftotext 自 equallogic-ps3150x_Owners-Manual_en-us.pdf。PDF 元数据 productcode 为 equallogic-ps3150x，Title 为 Dell EqualLogic PS3000 Series Hardware Maintenance，Part Number 110-0041-R3，May 2007。前言写 up to sixteen RAID-protected disks, and single or dual hot-swappable control modules。Table A-2: PS3000 Series Array Specifications 给出重量、温度、湿度、海拔、100 to 240 VAC 和 530 VA。网络一节写至少一条、最多三条活动连接，接口顺序 Ethernet 0、Ethernet 1、Ethernet 2。正文没有该型号单独的盘转速或单盘容量列。2006 年 9 月 QuickStart（110-0040-R2）里的 80 pounds、660 VA 和 5.25 英寸高度没有写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_equallogic/equallogic-ps3150x_Owners-Manual_en-us.pdf",
+      "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_equallogic/",
+      "https://dl.dell.com/manuals/common/ps-series-configuration-guide-ecg_en-us.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "PS3150X",
+    "alias_written": "",
+    "pdf_filename": "存储-戴尔_易安信/equallogic-ps3150x_Owners-Manual_en-us.pdf",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 3689,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-00507",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "EqualLogic",
+    "model": "PS3160XV",
+    "disposition": "系列级参数",
+    "official_model": "PS3000 Series",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_equallogic/",
+    "pdf_url": "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_equallogic/equallogic-ps3160xv_Owners-Manual_en-us.pdf",
+    "fields": [
+      {
+        "section": "磁盘",
+        "name": "磁盘数量",
+        "value": "up to sixteen RAID-protected disks"
+      },
+      {
+        "section": "控制模块",
+        "name": "配置",
+        "value": "single or dual hot-swappable control modules"
+      },
+      {
+        "section": "控制模块",
+        "name": "组件",
+        "value": "Each control module includes a field-replaceable compact flash card (running PS Series firmware), in addition to cache and NVRAM batteries."
+      },
+      {
+        "section": "网络",
+        "name": "活动连接",
+        "value": "A PS3000 Series array must have at least one and can have up to three active network connections at one time."
+      },
+      {
+        "section": "网络",
+        "name": "接口顺序",
+        "value": "Connect interfaces in this order: Ethernet 0, Ethernet 1, and Ethernet 2."
+      },
+      {
+        "section": "外形",
+        "name": "Weight of fully-loaded array",
+        "value": "77.6 pounds or 35 kilograms"
+      },
+      {
+        "section": "外形",
+        "name": "Height/Width/Depth",
+        "value": "5.12” x 19” x 21.7” (13 x 48.26 x 55.1 cm)"
+      },
+      {
+        "section": "环境",
+        "name": "Operating temperature",
+        "value": "41 to 95 degrees F / 5 to 35 degrees C"
+      },
+      {
+        "section": "环境",
+        "name": "Operational relative humidity",
+        "value": "20 to 80% non-condensing"
+      },
+      {
+        "section": "环境",
+        "name": "Maximum operating altitude",
+        "value": "10,000 feet (3048 meters)"
+      },
+      {
+        "section": "电源",
+        "name": "Input voltage",
+        "value": "100 to 240 VAC (auto-sensing)"
+      },
+      {
+        "section": "电源",
+        "name": "System input power",
+        "value": "530 VA (maximum)"
+      }
+    ],
+    "summary": "戴尔把该手册挂在 PS3160XV 名下，正文是 2007 年 5 月 PS3000 Series 硬件维护手册，表 A-2 写满载约 35 kg、最多 16 块盘、最多三条网络连接。",
+    "basis": "pdftotext 自 equallogic-ps3160xv_Owners-Manual_en-us.pdf。PDF 元数据 productcode 为 equallogic-ps3160xv，Title 为 Dell EqualLogic PS3000 Series Hardware Maintenance，Part Number 110-0041-R3，May 2007。前言写 up to sixteen RAID-protected disks, and single or dual hot-swappable control modules。Table A-2: PS3000 Series Array Specifications 给出重量、温度、湿度、海拔、100 to 240 VAC 和 530 VA。网络一节写至少一条、最多三条活动连接，接口顺序 Ethernet 0、Ethernet 1、Ethernet 2。正文没有该型号单独的盘转速或单盘容量列。2006 年 9 月 QuickStart（110-0040-R2）里的 80 pounds、660 VA 和 5.25 英寸高度没有写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_equallogic/equallogic-ps3160xv_Owners-Manual_en-us.pdf",
+      "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_equallogic/",
+      "https://dl.dell.com/manuals/common/ps-series-configuration-guide-ecg_en-us.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "PS3160XV",
+    "alias_written": "",
+    "pdf_filename": "存储-戴尔_易安信/equallogic-ps3160xv_Owners-Manual_en-us.pdf",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 3690,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-00508",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "EqualLogic",
+    "model": "PS3600e",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "戴尔手册目录有 PS3600X，没有 PS3600e；手册站把 PS3000 系列快速入门标成 PS3600E，后缀对不上，不改名。",
+    "basis": "dl.dell.com EqualLogic 手册目录列出 equallogic-ps3600x_Owners-Manual 与 Setup-Guide，没有 equallogic-ps3600e。猜测地址 equallogic-ps3600e_Owners-Manual_en-us.pdf 返回 403。ManualsLib、Manuzoid 把 48 页、部件号 110-0040-R2 的 PS3000 Series QuickStart 标成 PS3600E。e 与目录里的 X 不是大小写、空格或连字符差异，不把 PS3600X 手册改记到 PS3600e，也不抄系列表。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_equallogic/",
+      "https://www.manualslib.com/products/Equallogic-Ps3600e-11193910.html",
+      "https://manuzoid.com/manuals/gadvd-Dell%20EqualLogic%20PS3600E%20storage%20Quick%20Start%20Guide"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00553",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "EqualLogic",
+    "model": "PS6120",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "戴尔 PS 系列配置指南和 EqualLogic 手册目录都没有 PS6120。",
+    "basis": "2019 年 11 月 Dell PS Series Configuration Guide 与 2014 年 2 月 EqualLogic Configuration Guide 的阵列型号表列出 PS6100、PS6110、PS6210、PS6610，没有 PS6120。EqualLogic 手册目录检索也没有 ps6120 文件。后期型号表同时省略了仍然存在的 PS3000，所以不能把“清单未列”当成删除证明。没有读到该型号规格。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://dl.dell.com/manuals/common/ps-series-configuration-guide-ecg_en-us.pdf",
+      "https://i.dell.com/sites/doccontent/shared-content/data-sheets/en/Documents/esg-TechWP-EQL-ConfigGuide-v14-4.pdf",
+      "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_equallogic/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-00576",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "FC",
+    "model": "FC4500",
+    "disposition": "待核",
+    "official_model": "EMC CLARiiON FC4500",
+    "source_kind": "三方",
+    "source_name": "Spectra",
+    "page_url": "https://www.spectra.com/wp-content/uploads/clariionfc4500.pdf",
+    "pdf_url": "https://www.spectra.com/wp-content/uploads/clariionfc4500.pdf",
+    "fields": [
+      {
+        "section": "容量",
+        "name": "容量范围",
+        "value": "Based upon Fibre Channel drive technologies, the FC4500 supports capacities from 90GB to 3.6TB."
+      },
+      {
+        "section": "性能",
+        "name": "缓存 I/O",
+        "value": "Capable of delivering more than 30,000 cached I/Os, and over 175MB/s"
+      },
+      {
+        "section": "接口",
+        "name": "主机连接",
+        "value": "Direct attachment to a single host or cluster is provided through standard FC-AL connections."
+      },
+      {
+        "section": "可靠性",
+        "name": "冗余",
+        "value": "The FC4500 is a fully redundant, high-availability array with no single point of failure."
+      },
+      {
+        "section": "可靠性",
+        "name": "高可用特性",
+        "value": "global hot spares, redundant power and cooling, dual paths to Fibre Channel disk drives, data path parity checking throughout the array"
+      },
+      {
+        "section": "产品",
+        "name": "代数",
+        "value": "The FC4500 represents the fourth generation of Fibre Channel arrays from EMC CLARiiON."
+      },
+      {
+        "section": "软件",
+        "name": "多主机",
+        "value": "The EMC CLARiiON FC4500 is the first CLARiiON system to support multiple hosts."
+      },
+      {
+        "section": "软件",
+        "name": "Access Logix",
+        "value": "For multi-host storage consolidation, Fibre Channel switches and EMC Access Logix software are available"
+      },
+      {
+        "section": "管理",
+        "name": "管理软件",
+        "value": "Through a combination of EMC ControlCenter and Navisphere software, administrators can view the complete range of their EMC storage environments"
+      },
+      {
+        "section": "可用性",
+        "name": "在线扩展",
+        "value": "As capacity requirements rise, storage can be added to the array on the fly."
+      }
+    ],
+    "summary": "EMC 2000 年 3 月数据表 C763 把型号写成 EMC CLARiiON FC4500，容量 90GB 到 3.6TB，缓存 I/O 超过 30,000，吞吐超过 175MB/s。",
+    "basis": "pdftotext 自 Spectra 转载的 EMC CLARiiON FC4500 System 数据表。页脚 © 2000 EMC Corporation，Printed in the USA. 3/00，文档号 C763，Data Sheet。上述句子都点名 FC4500。没有把硬件参考手册里其他机箱尺寸写进来，因为那份 PDF 这次没有下完。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.spectra.com/wp-content/uploads/clariionfc4500.pdf",
+      "https://cdn2.guidessimo.com/view/152/152960-fc4500.pdf",
+      "https://www.nstor.ru/ru/catalog/StorageSystems/info/624.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 10,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00578",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "FC",
+    "model": "FC5300",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "检索到 FC5300 的介绍页，没有读到可引用的规格表或规格 PDF。",
+    "basis": "检索 EMC CLARiiON FC5300。premisesnetworks.com 有一段产品介绍，nstor.ru 有经销商目录文字。两处都不是可下载的型号规格表，没有用 curl 加 pdftotext 抽出 FC5300 自己的规格，不把介绍里的盘数和吞吐写进字段。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.premisesnetworks.com/doc/storage-system-0001",
+      "https://www.nstor.ru/ru/catalog/StorageSystems/info/624.html",
+      "https://www.spectra.com/wp-content/uploads/clariionfc4500.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-00585",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Iomega StorCenter",
+    "model": "PX4-300r",
+    "disposition": "待核",
+    "official_model": "StorCenter px4-300r",
+    "source_kind": "三方",
+    "source_name": "MicroAge",
+    "page_url": "https://microage.com/wp-content/uploads/2016/02/Iomega-StorCenter-px-Series-data-sheet.pdf",
+    "pdf_url": "https://microage.com/wp-content/uploads/2016/02/Iomega-StorCenter-px-Series-data-sheet.pdf",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "SKU (CAPACITY)",
+        "value": "35661 - 0TB; 34774 - 8TB; 34775 - 12TB"
+      },
+      {
+        "section": "接口",
+        "name": "INTERFACE",
+        "value": "Ethernet Port"
+      },
+      {
+        "section": "网络",
+        "name": "KEY FEATURES",
+        "value": "EMC LifeLine; Dual GbE connectivity"
+      },
+      {
+        "section": "磁盘",
+        "name": "KEY FEATURES",
+        "value": "Solid State Drives (optional); SATA II Interface"
+      },
+      {
+        "section": "RAID",
+        "name": "KEY FEATURES",
+        "value": "RAID 1, 10 and 5 with hot spare; automatic RAID rebuild and hot swap; RAID 0 and JBOD mode"
+      },
+      {
+        "section": "配置",
+        "name": "KEY FEATURES",
+        "value": "Diskless Configuration; Device to Device Data Replication"
+      },
+      {
+        "section": "认证",
+        "name": "KEY FEATURES",
+        "value": "VMware, XenServer, Windows Certified"
+      },
+      {
+        "section": "接口",
+        "name": "USB",
+        "value": "Three (3) USB ports"
+      },
+      {
+        "section": "电源",
+        "name": "Optional Redundant Power Supply",
+        "value": "Optional Redundant Power Supply"
+      },
+      {
+        "section": "电源",
+        "name": "Dual Power Supply Option",
+        "value": "Simply add a second accessory power supply for 1+1 redundancy in the px4-300r. Product ships with a single power supply."
+      }
+    ],
+    "summary": "Iomega 2011 年 px 系列数据表把型号写成 StorCenter px4-300r，双千兆、SATA II，SKU 为 0TB、8TB、12TB，可选第二电源。",
+    "basis": "pdftotext 自 MicroAge 转载的 Iomega StorCenter px Series 数据表，页脚 © 2011 Iomega Corporation，Summer 2011，www.iomega.com，文档号 pxDS-0711-01。规格取 Product Specifications 表里 StorCenter px4-300r 这一行，以及点名 px4-300r 的 Dual Power Supply Option 句。同一页 px12-350r 的 Quad GbE、RAID 6 和最高 36TB 没有写入。系列概述里的 Atom、Celeron、Core 2 Duo 和 up to 4GB of memory 没有落到该型号行，没有写入。库内 PX4-300r 与表中 px4-300r 只差大小写。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://microage.com/wp-content/uploads/2016/02/Iomega-StorCenter-px-Series-data-sheet.pdf",
+      "http://www.backupworks.com/pdf/storcenter_px4300r_sellsheet.pdf",
+      "https://download.lenovo.com/lenovoemc/na/en/app/answers/detail/a_id/26380.html"
+    ],
+    "alias": "PX4-300r",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 10,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00584",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Iomega StorCenter",
+    "model": "PX40-300R",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "px 系列数据表有 px4-300r，没有 PX40-300R。",
+    "basis": "Iomega StorCenter px Series 数据表（pxDS-0711-01）型号行是 px4-300d、px6-300d、px4-300r、px12-350r，没有 PX40-300R。多出来的 0 不是大小写、空格、连字符或订货码前后缀，不改成 px4-300r。LenovoEMC 手册页列出的也是 StorCenter px4-300r。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://microage.com/wp-content/uploads/2016/02/Iomega-StorCenter-px-Series-data-sheet.pdf",
+      "https://download.lenovo.com/lenovoemc/na/en/app/answers/detail/a_id/26380.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-00579",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Iomega StorCenter",
+    "model": "ix12-300r",
+    "disposition": "待核",
+    "official_model": "StorCenter ix12-300r",
+    "source_kind": "三方",
+    "source_name": "Alias",
+    "page_url": "https://www.alias.it/scarica/d92715b294e5b603926dfa7b02232040/",
+    "pdf_url": "https://www.alias.it/scarica/d92715b294e5b603926dfa7b02232040/",
+    "fields": [
+      {
+        "section": "容量",
+        "name": "CAPACITY",
+        "value": "4TB; 8TB"
+      },
+      {
+        "section": "容量",
+        "name": "扩展",
+        "value": "the StorCenter ix12 can be expanded up to 24TB in a single array without I/O interruption"
+      },
+      {
+        "section": "产品",
+        "name": "SKU",
+        "value": "34656 (4TB); 34657 (8TB)"
+      },
+      {
+        "section": "磁盘",
+        "name": "KEY FEATURES",
+        "value": "Base configurations include four (4) SATA II Hard Disk drives (1TB or 2TB), expandable to 12 drives total"
+      },
+      {
+        "section": "RAID",
+        "name": "KEY FEATURES",
+        "value": "RAID 0, 1, 5, 6, 10 (JBOD also available)"
+      },
+      {
+        "section": "网络",
+        "name": "INTERFACE",
+        "value": "Four (4) Gigabit Ethernet Ports"
+      },
+      {
+        "section": "网络",
+        "name": "主机连接",
+        "value": "4 x 1 GbE host connections"
+      },
+      {
+        "section": "处理器",
+        "name": "处理器",
+        "value": "quad-Gigabit Ethernet connectivity and an Intel® Core™2 Duo Processor, plus link aggregation (port bonding)"
+      },
+      {
+        "section": "接口",
+        "name": "USB",
+        "value": "Three (3) USB ports"
+      },
+      {
+        "section": "接口",
+        "name": "打印",
+        "value": "Supports up to three (3) USB printers"
+      },
+      {
+        "section": "电源",
+        "name": "电源与风扇",
+        "value": "dual hot-swap power supplies, and redundant variable-speed hot-swap cooling fans"
+      },
+      {
+        "section": "软件",
+        "name": "KEY FEATURES",
+        "value": "EMC LifeLine"
+      }
+    ],
+    "summary": "Iomega 2010 年数据表 ix12DS-0310-09 的型号是 StorCenter ix12-300r，四口千兆，基础 4 块 SATA II，可扩到 12 盘、24TB。",
+    "basis": "pdftotext 自 alias.it 上的 Iomega 数据表。页脚 © 2010 Iomega Corporation，www.iomega.com/NAS，文档号 ix12DS-0310-09，TECHNICAL SPECIFICATIONS 的 NAME 为 StorCenter ix12-300r。处理器句原文是 Intel® Core™2 Duo Processor。容量 24TB、双热插拔电源写在点名 StorCenter ix12 的正文，不在其他型号列。脚注写 Four drive base configuration, expandable to 12 drives。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.alias.it/scarica/d92715b294e5b603926dfa7b02232040/",
+      "https://download.lenovo.com/lenovoemc/na/en/app/answers/detail/a_id/26380.html",
+      "https://www.prnewswire.com/news-releases/iomega-delivers-emc-enterprise-storage-solutions-to-smbs-and-distributed-offices-with-new-highly-affordable-12-drive-rackmount-network-storage-array-92736634.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-00580",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Iomega StorCenter",
+    "model": "ix12-350r",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "LenovoEMC 手册页有 ix12-300r 和 px12-350r，没有 ix12-350r。",
+    "basis": "LenovoEMC NAS Manuals/Specifications 页列出 StorCenter ix12-300r 与 StorCenter px12-350r，没有 ix12-350r。Iomega px 系列数据表的 350r 型号是 px12-350r。ix 与 px、300 与 350 都不同，不改名，也不把 px12-350r 的四口千兆写进来。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://download.lenovo.com/lenovoemc/na/en/app/answers/detail/a_id/26380.html",
+      "https://microage.com/wp-content/uploads/2016/02/Iomega-StorCenter-px-Series-data-sheet.pdf",
+      "https://www.alias.it/scarica/d92715b294e5b603926dfa7b02232040/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-00581",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Iomega StorCenter",
+    "model": "ix2-ng",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "LenovoEMC 手册页列出 ix2/ix2-dl，没有 ix2-ng。",
+    "basis": "LenovoEMC 手册页的 ix 系列是 StorCenter ix12-300r、ix4-300d、ix2/ix2-dl、ix4-200d Cloud Edition、ix2-200 Cloud Edition，没有 ix2-ng。没有找到把 ix2-ng 写成正式型号的规格表。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://download.lenovo.com/lenovoemc/na/en/app/answers/detail/a_id/26380.html",
+      "https://download.lenovo.com/lenovoemc/na/en/app/answers/detail/a_id/32476.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-00582",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Iomega StorCenter",
+    "model": "ix4-200d",
+    "disposition": "待核",
+    "official_model": "StorCenter ix4-200d",
+    "source_kind": "三方",
+    "source_name": "HelpTech",
+    "page_url": "https://www.helptechco.com/files/pdf_files/ix4-200d_PDF.pdf",
+    "pdf_url": "https://www.helptechco.com/files/pdf_files/ix4-200d_PDF.pdf",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "SKU (CAPACITY)",
+        "value": "35436 (4TB); 35439 (8TB); 34791 (12TB)"
+      },
+      {
+        "section": "容量",
+        "name": "容量",
+        "value": "Available in 4TB, 8TB and 12TB capacities"
+      },
+      {
+        "section": "接口",
+        "name": "INTERFACE",
+        "value": "10/100/1000 Ethernet Port"
+      },
+      {
+        "section": "网络",
+        "name": "KEY FEATURES",
+        "value": "2X GbE connectivity"
+      },
+      {
+        "section": "磁盘",
+        "name": "KEY FEATURES",
+        "value": "Four (4) SATA II Hard Disk Drives (1TB,2TB or 3TB)"
+      },
+      {
+        "section": "RAID",
+        "name": "KEY FEATURES",
+        "value": "RAID 5 and 10 (JBOD also available)"
+      },
+      {
+        "section": "接口",
+        "name": "USB",
+        "value": "Three (3) USB ports"
+      },
+      {
+        "section": "接口",
+        "name": "打印",
+        "value": "Supports up to three (3) USB printers"
+      },
+      {
+        "section": "软件",
+        "name": "KEY FEATURES",
+        "value": "EMC LifeLine"
+      },
+      {
+        "section": "认证",
+        "name": "KEY FEATURES",
+        "value": "VMware, Windows Server, and XenServer Certified"
+      },
+      {
+        "section": "认证",
+        "name": "媒体",
+        "value": "UPnP and DLNA certified"
+      },
+      {
+        "section": "外形",
+        "name": "形态",
+        "value": "The Iomega StorCenter ix4-200d is a compact desktop network storage device"
+      }
+    ],
+    "summary": "Iomega 2011 年数据表 ix4DS-0311-01 整份只写 StorCenter ix4-200d，4/8/12TB，双千兆，四块 SATA II。",
+    "basis": "pdftotext 自 HelpTech 转载的 Iomega 数据表。封面标题 StorCenter ix4-200d Network Storage Cloud Edition，Winter 2010，www.iomega.com/nas。规格表 PRODUCT 为 StorCenter ix4-200d Network Storage。页脚 ©2011 Iomega Corporation，文档号 ix4DS-0311-01。表内没有其他型号列。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.helptechco.com/files/pdf_files/ix4-200d_PDF.pdf",
+      "https://download.lenovo.com/lenovoemc/na/en/app/answers/detail/a_id/26380.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00583",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Iomega StorCenter",
+    "model": "ix4-300d",
+    "disposition": "待核",
+    "official_model": "StorCenter ix4-300d",
+    "source_kind": "三方",
+    "source_name": "JAR Computers",
+    "page_url": "https://www.jarcomputers.com/images/custom/docs/1424172757.pdf",
+    "pdf_url": "https://www.jarcomputers.com/images/custom/docs/1424172757.pdf",
+    "fields": [
+      {
+        "section": "外形",
+        "name": "形态",
+        "value": "Desktop, compact, form factor"
+      },
+      {
+        "section": "处理器",
+        "name": "处理器",
+        "value": "Marvel® Armada™ XP 1.3GHz, dual-core"
+      },
+      {
+        "section": "内存",
+        "name": "内存",
+        "value": "512MB DDR3 Memory"
+      },
+      {
+        "section": "网络",
+        "name": "Network type",
+        "value": "Ethernet 10/100/1000 Mbps"
+      },
+      {
+        "section": "网络",
+        "name": "网口",
+        "value": "2 x RJ45 10/100/1000Mbps (GbE) Ethernet port"
+      },
+      {
+        "section": "接口",
+        "name": "USB ports",
+        "value": "1x USB 3.0, 2x USB 2.0"
+      },
+      {
+        "section": "磁盘",
+        "name": "Hard drives",
+        "value": "Diskless, two (2) or four (4) SATA II (depending on model)"
+      },
+      {
+        "section": "RAID",
+        "name": "RAID level",
+        "value": "JBOD, RAID 0, RAID 5 (Parity), RAID 10 (Mirroring)"
+      },
+      {
+        "section": "电源",
+        "name": "Power consumption",
+        "value": "5 Watts (min) - 19 Watts (max)"
+      },
+      {
+        "section": "噪音",
+        "name": "Acoustic noise",
+        "value": "28 dBA maximum"
+      },
+      {
+        "section": "协议",
+        "name": "LAN standards",
+        "value": "IEEE 802.3, IEEE 802.3u"
+      },
+      {
+        "section": "容量",
+        "name": "Drive Capacities and Type",
+        "value": "0TB, 4TB, 8TB, 12TB"
+      }
+    ],
+    "summary": "Iomega ix4-300d 产品发布说明写台式、双核 1.3GHz、512MB DDR3、双千兆，功耗 5 到 19 瓦。",
+    "basis": "pdftotext 自 JAR Computers 上的 Product Release Information，标题 Iomega StorCenter ix4-300d Network Storage, 4bay。规格节按原文抄录，处理器一行原文是 Marvel® Armada™ XP，没有改成 Marvell。正文另写 Available in 0TB, 4TB, 8TB, and 12TB capacities。没有写入文末服务方案编号。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.jarcomputers.com/images/custom/docs/1424172757.pdf",
+      "https://download.lenovo.com/lenovoemc/na/en/app/answers/detail/a_id/26380.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-03152",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Isilon",
+    "model": "IQ12000X",
+    "disposition": "待核",
+    "official_model": "12000X",
+    "source_kind": "三方",
+    "source_name": "Spectra",
+    "page_url": "https://www.spectra.com/wp-content/uploads/isilon-x-series.pdf",
+    "pdf_url": "https://www.spectra.com/wp-content/uploads/isilon-x-series.pdf",
+    "fields": [
+      {
+        "section": "容量",
+        "name": "Capacity",
+        "value": "12.00 TB"
+      },
+      {
+        "section": "磁盘",
+        "name": "Hard Drives (3.5\" SATA-2)",
+        "value": "Twelve (12) 1 TB"
+      },
+      {
+        "section": "处理器",
+        "name": "CPU Type",
+        "value": "2.33 GHz Quad-core Intel Xeon"
+      },
+      {
+        "section": "内存",
+        "name": "ECC Memory (FBDiMM cache)",
+        "value": "4 GB"
+      },
+      {
+        "section": "内存",
+        "name": "Non-volatile RAM (NVRAM)",
+        "value": "512 MB"
+      },
+      {
+        "section": "网络",
+        "name": "Front-end Networking",
+        "value": "2 x GigE (Copper)"
+      },
+      {
+        "section": "网络",
+        "name": "Infrastructure Networking",
+        "value": "2 InfiniBand connections"
+      },
+      {
+        "section": "扩展",
+        "name": "Storage Expansion",
+        "value": "Serial Attached SCSI"
+      },
+      {
+        "section": "电源",
+        "name": "Power Supply",
+        "value": "Dual-redundant, hot-swappable 650W (1200W for IQ 36000X/72000X) power supplies with Power Factor Correction (PFC)"
+      },
+      {
+        "section": "电源",
+        "name": "Typical Power Consumption @ 100v",
+        "value": "3.6A"
+      },
+      {
+        "section": "电源",
+        "name": "Typical Power Consumption @ 240v",
+        "value": "1.5A"
+      },
+      {
+        "section": "散热",
+        "name": "Typical Thermal Rating",
+        "value": "1,250 BTU/hr"
+      }
+    ],
+    "summary": "Isilon 2010 年 X 系列表把 12000X 与 6000X 写在同一格，12000X 一侧是 12.00 TB、12 块 1 TB SATA-2。",
+    "basis": "pdftotext 自 Spectra 转载的 Isilon IQ X-Series 规格表，页脚 © 2001-2010 Isilon Systems，文档号 Isi-B14-0610。节点表表头是 Isilon IQ Node Attributes，列名写成 12000X，与 12000X 或 6000X 共用一格并用斜杠分开。容量格原文是 6.00 / 12.00 TB，硬盘格原文是 Twelve (12) 500 GB / 1 TB；本条只取该列名对应的一侧。CPU、4 GB ECC、512 MB NVRAM、2 x GigE、3.6A、1.5A、1,250 BTU/hr 的文字坐标落在 1920X 与 6000X/12000X 这一组，没有用 36000X/72000X 的 Dual CPU、8.0A 或 2,500 BTU/hr。外形句下一行单独写 IQ 36000X/72000X 的 6.96 英寸高度，因此 3.48 英寸那一行用于本节点。电源句写明 650W，括号内 1200W 只给 IQ 36000X/72000X。2006 年 Isilon IQ 1920, 3000 & 6000 规格表写的是 IQ 6000/6000i 和 3.2 GHz Xeon，没有写入。库内型号多了 IQ 前缀且没有空格，不属于大小写、空格、连字符或订货码前后缀，记待核。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.spectra.com/wp-content/uploads/isilon-x-series.pdf",
+      "https://andovercg.com/datasheets/Isilon-iq-1920-3000-6000-specifications.pdf",
+      "https://www.dell.com/support/kbdoc/en-us/000453567/powerscale-hardware-generations-by-node-type"
+    ],
+    "alias": "IQ12000X",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-03180",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Isilon",
+    "model": "IQ6000X",
+    "disposition": "待核",
+    "official_model": "6000X",
+    "source_kind": "三方",
+    "source_name": "Spectra",
+    "page_url": "https://www.spectra.com/wp-content/uploads/isilon-x-series.pdf",
+    "pdf_url": "https://www.spectra.com/wp-content/uploads/isilon-x-series.pdf",
+    "fields": [
+      {
+        "section": "容量",
+        "name": "Capacity",
+        "value": "6.00 TB"
+      },
+      {
+        "section": "磁盘",
+        "name": "Hard Drives (3.5\" SATA-2)",
+        "value": "Twelve (12) 500 GB"
+      },
+      {
+        "section": "处理器",
+        "name": "CPU Type",
+        "value": "2.33 GHz Quad-core Intel Xeon"
+      },
+      {
+        "section": "内存",
+        "name": "ECC Memory (FBDiMM cache)",
+        "value": "4 GB"
+      },
+      {
+        "section": "内存",
+        "name": "Non-volatile RAM (NVRAM)",
+        "value": "512 MB"
+      },
+      {
+        "section": "网络",
+        "name": "Front-end Networking",
+        "value": "2 x GigE (Copper)"
+      },
+      {
+        "section": "网络",
+        "name": "Infrastructure Networking",
+        "value": "2 InfiniBand connections"
+      },
+      {
+        "section": "扩展",
+        "name": "Storage Expansion",
+        "value": "Serial Attached SCSI"
+      },
+      {
+        "section": "电源",
+        "name": "Power Supply",
+        "value": "Dual-redundant, hot-swappable 650W (1200W for IQ 36000X/72000X) power supplies with Power Factor Correction (PFC)"
+      },
+      {
+        "section": "电源",
+        "name": "Typical Power Consumption @ 100v",
+        "value": "3.6A"
+      },
+      {
+        "section": "电源",
+        "name": "Typical Power Consumption @ 240v",
+        "value": "1.5A"
+      },
+      {
+        "section": "散热",
+        "name": "Typical Thermal Rating",
+        "value": "1,250 BTU/hr"
+      }
+    ],
+    "summary": "Isilon 2010 年 X 系列表把 6000X 与 12000X 写在同一格，6000X 一侧是 6.00 TB、12 块 500 GB SATA-2。",
+    "basis": "pdftotext 自 Spectra 转载的 Isilon IQ X-Series 规格表，页脚 © 2001-2010 Isilon Systems，文档号 Isi-B14-0610。节点表表头是 Isilon IQ Node Attributes，列名写成 6000X，与 12000X 或 6000X 共用一格并用斜杠分开。容量格原文是 6.00 / 12.00 TB，硬盘格原文是 Twelve (12) 500 GB / 1 TB；本条只取该列名对应的一侧。CPU、4 GB ECC、512 MB NVRAM、2 x GigE、3.6A、1.5A、1,250 BTU/hr 的文字坐标落在 1920X 与 6000X/12000X 这一组，没有用 36000X/72000X 的 Dual CPU、8.0A 或 2,500 BTU/hr。外形句下一行单独写 IQ 36000X/72000X 的 6.96 英寸高度，因此 3.48 英寸那一行用于本节点。电源句写明 650W，括号内 1200W 只给 IQ 36000X/72000X。2006 年 Isilon IQ 1920, 3000 & 6000 规格表写的是 IQ 6000/6000i 和 3.2 GHz Xeon，没有写入。库内型号多了 IQ 前缀且没有空格，不属于大小写、空格、连字符或订货码前后缀，记待核。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.spectra.com/wp-content/uploads/isilon-x-series.pdf",
+      "https://andovercg.com/datasheets/Isilon-iq-1920-3000-6000-specifications.pdf",
+      "https://www.dell.com/support/kbdoc/en-us/000453567/powerscale-hardware-generations-by-node-type"
+    ],
+    "alias": "IQ6000X",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00593",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Isilon",
+    "model": "Isilon ES4700",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "Isilon 节点清单没有 ES4700；去掉系列名前缀后能对上的是 EMC McData ES-4700 交换机，但没有可引用的规格表。",
+    "basis": "戴尔 PowerScale 硬件代际文章和 Isilon X 系列规格表没有 ES4700 节点。检索 ES4700 出现的是 EMC McData Sphereon 4700，商品名写作 ES-4700，经销商标题写 32 口 4Gbps。那是交换机商品页，不是规格表，没有把口数写进字段。库内型号把系列名 Isilon 粘在前面，按规则记待核，不删除，也不改成 ES-4700。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.dell.com/support/kbdoc/en-us/000453567/powerscale-hardware-generations-by-node-type",
+      "https://www.spectra.com/wp-content/uploads/isilon-x-series.pdf",
+      "https://www.compudevices.com/007-000215-001-emc-mcdata-sphereon-4700-with-24sfps-es-4700-32-port-4gbps-switc"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-00608",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Isilon",
+    "model": "Isilon X300",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "Isilon X 系列规格表列出 X200、X210、X410，没有 X300。",
+    "basis": "EMC Isilon X-Series 规格表的节点是 X200、X210、X410。2017 年戴尔 EMC Isilon X-Series 表是 X210 与 X410。戴尔节点代际文章的 Generation 5 有 X210、X410，没有 X300。没有读到 X300 规格。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.compsource.com/pdfs/pdf_new/33022.pdf",
+      "https://www.dell.com/support/kbdoc/en-us/000453567/powerscale-hardware-generations-by-node-type",
+      "https://www.spectra.com/wp-content/uploads/isilon-x-series.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-00611",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "NETWORKING",
+    "model": "MXG610S",
+    "disposition": "完全匹配",
+    "official_model": "MXG610s",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://i.dell.com/sites/csdocuments/Product_Docs/en/DellEMCNetworkingMXG610sSpecSheet.pdf",
+    "pdf_url": "https://i.dell.com/sites/csdocuments/Product_Docs/en/DellEMCNetworkingMXG610sSpecSheet.pdf",
+    "fields": [
+      {
+        "section": "产品",
+        "name": "Product",
+        "value": "MXG610s Fibre Channel IO Module"
+      },
+      {
+        "section": "端口",
+        "name": "Total Fibre Channel Ports",
+        "value": "Up to 16 internal server facing and up to 16 external fabric facing ports"
+      },
+      {
+        "section": "端口",
+        "name": "内部端口",
+        "value": "The 16 internal server facing ports operate at either 16 Gbps or 32 Gbps speed"
+      },
+      {
+        "section": "端口",
+        "name": "外部 SFP+",
+        "value": "8 external SFP+ ports operate at 8Gbps, 16Gbps, or 32Gbps speed"
+      },
+      {
+        "section": "端口",
+        "name": "外部 QSFP+",
+        "value": "2 external QSFP+ ports offer 4 ports each operate at 16Gbps or 32Gbps speed"
+      },
+      {
+        "section": "性能",
+        "name": "Max. Switching bandwidth",
+        "value": "1024 Gbps (32 * 32 Gbps) in Full Fabric Switch mode"
+      },
+      {
+        "section": "性能",
+        "name": "Max. Throughput",
+        "value": "512 Gbps (16 * 32 Gbps) in Access Gateway mode (default mode)"
+      },
+      {
+        "section": "性能",
+        "name": "Maximum port-to-port latency",
+        "value": "Latency for locally switched ports is ≤ 900 ns (including FEC)"
+      },
+      {
+        "section": "性能",
+        "name": "Maximum frame size",
+        "value": "2,112-byte payload"
+      },
+      {
+        "section": "外形",
+        "name": "Size",
+        "value": "1.08 “h x8.44” w x 9.49 “ d"
+      },
+      {
+        "section": "外形",
+        "name": "Weight",
+        "value": "3.79lbs (1.72kg)"
+      },
+      {
+        "section": "电源",
+        "name": "功耗",
+        "value": "Max. power consumption: 60 Watts; Typ. power consumption: 57 Watts"
+      }
+    ],
+    "summary": "戴尔 2020 年 8 月规格表把型号写成 MXG610s，MX7000 用的 32G 光纤 IO 模块，交换带宽 1024 Gbps。",
+    "basis": "pdftotext 自 Dell EMC Networking MXG610s Spec Sheet，页脚 August 2020 | v1.1，© 2020 Dell Inc。端口、带宽、时延、外形和功耗都在 MXG610s Fibre Channel IO Module 的规格表里。库内 MXG610S 与原文 MXG610s 只差末尾大小写。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://i.dell.com/sites/csdocuments/Product_Docs/en/DellEMCNetworkingMXG610sSpecSheet.pdf",
+      "https://www.delltechnologies.com/asset/en-my/products/networking/briefs-summaries/PowerEdge_MX_IO_Guide.pdf"
+    ],
+    "alias": "MXG610S",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "MXG610S",
+    "alias_written": "",
+    "pdf_filename": "存储-戴尔_易安信/DellEMCNetworkingMXG610sSpecSheet.pdf",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "spec_product_id": 3763,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "STO-03216",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "PowerEdge",
+    "model": "M5424",
+    "disposition": "待核",
+    "official_model": "Brocade M5424",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://i.dell.com/sites/csdocuments/Shared-Content_data-Sheets_Documents/en/brocade-m5424-data-sheet.pdf",
+    "pdf_url": "https://i.dell.com/sites/csdocuments/Shared-Content_data-Sheets_Documents/en/brocade-m5424-data-sheet.pdf",
+    "fields": [
+      {
+        "section": "端口",
+        "name": "Fibre Channel ports",
+        "value": "24 ports available in twelve port increments through Ports on Demand"
+      },
+      {
+        "section": "性能",
+        "name": "Performance",
+        "value": "8.5 Gbit/sec line speed, full duplex; 4.25 Gbit/sec line speed, full duplex; 2.125 Gbit/sec line speed, full duplex; 1.063 Gbit/sec line speed, full duplex; auto-sensing of 8, 4, 2, and 1 Gbit/sec port speeds"
+      },
+      {
+        "section": "性能",
+        "name": "Aggregate bandwidth",
+        "value": "128 Gbit/sec end to end, full-duplex"
+      },
+      {
+        "section": "性能",
+        "name": "Fabric latency",
+        "value": "700 ns with no contention, cut-through routing at 8 Gbit/sec"
+      },
+      {
+        "section": "性能",
+        "name": "Maximum frame size",
+        "value": "2112-byte payload"
+      },
+      {
+        "section": "端口",
+        "name": "Port types",
+        "value": "FL_Port, F_Port, M_Port (Mirror Port), and E_Port"
+      },
+      {
+        "section": "扩展",
+        "name": "Scalability",
+        "value": "Full fabric architecture with 239 switches max."
+      },
+      {
+        "section": "外形",
+        "name": "Size",
+        "value": "Width: 272.75 mm; Height: 32.48 mm; Depth: 307.24 mm"
+      },
+      {
+        "section": "外形",
+        "name": "System Weight",
+        "value": "4.65 Pounds – without media"
+      },
+      {
+        "section": "电源",
+        "name": "DC Input",
+        "value": "12V and 3.3V from chassis"
+      },
+      {
+        "section": "电源",
+        "name": "Power consumption",
+        "value": "About 32 Watts normally, 39 Watts maximum measured"
+      },
+      {
+        "section": "环境",
+        "name": "Temperature",
+        "value": "Operating: 0°C to 40°C(32°F to 104°F)"
+      }
+    ],
+    "summary": "戴尔刊登的 Brocade M5424 数据表写 24 个光纤口、端到端 128 Gbit/sec，8 Gbit/sec 时延 700 ns。",
+    "basis": "pdftotext 自 i.dell.com 上的 Brocade M5424 for M1000E-Series Blade Enclosures Specifications。末页写规格由 Brocade 提供、戴尔未独立验证。端口、线速、带宽、时延、尺寸、重量和功耗都在该规格表。库内型号 M5424 与 Brocade M5424 的型号段一致。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://i.dell.com/sites/csdocuments/Shared-Content_data-Sheets_Documents/en/brocade-m5424-data-sheet.pdf",
+      "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-m805_reference-guide_en-us.pdf",
+      "https://www.dell.com/support/manuals/en-us/poweredge-m1000e/m1000eownersmanual/brocade-m5424-fc8-io-module"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-03217",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "PowerEdge",
+    "model": "M6220",
+    "disposition": "待核",
+    "official_model": "PowerConnect M6220",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://i.dell.com/sites/csdocuments/Shared-Content_data-Sheets_Documents/ar/dz/ESG-Dell-PowerConnect-M6220-Spec-Sheet.pdf",
+    "pdf_url": "https://i.dell.com/sites/csdocuments/Shared-Content_data-Sheets_Documents/ar/dz/ESG-Dell-PowerConnect-M6220-Spec-Sheet.pdf",
+    "fields": [
+      {
+        "section": "端口",
+        "name": "Port attributes",
+        "value": "20 (16 internal, 4 external) 10/100/1000BASE-T auto-sensing Gigabit Ethernet switching ports"
+      },
+      {
+        "section": "端口",
+        "name": "上联",
+        "value": "Up to 2, dual port SR or LR 10 Gbps uplink modules (optional)"
+      },
+      {
+        "section": "端口",
+        "name": "堆叠",
+        "value": "48 Gbps stacking module (optional)"
+      },
+      {
+        "section": "性能",
+        "name": "Switch Fabric Capacity",
+        "value": "128 Gb/s"
+      },
+      {
+        "section": "性能",
+        "name": "Forwarding Rate",
+        "value": "95 Mpps"
+      },
+      {
+        "section": "性能",
+        "name": "MAC",
+        "value": "Up to 8,000 MAC Addresses"
+      },
+      {
+        "section": "内存",
+        "name": "CPU SDRAM",
+        "value": "256 MB of CPU SDRAM"
+      },
+      {
+        "section": "内存",
+        "name": "Flash",
+        "value": "32 MB of Flash Memory"
+      },
+      {
+        "section": "VLAN",
+        "name": "VLAN",
+        "value": "up to 1,024 VLANs supported"
+      },
+      {
+        "section": "外形",
+        "name": "Chassis",
+        "value": "267 x 258 x 31mm (WxDxH)"
+      },
+      {
+        "section": "外形",
+        "name": "英制尺寸",
+        "value": "10.5” x 10.2” x 1.2”"
+      },
+      {
+        "section": "外形",
+        "name": "重量",
+        "value": "Approximate weight: 2.7kg, 5.8lbs"
+      }
+    ],
+    "summary": "戴尔 PowerConnect M6220 规格表写 20 个千兆口，其中 16 个内置、4 个外置，交换容量 128 Gb/s。",
+    "basis": "pdftotext 自 i.dell.com 的 ESG-Dell-PowerConnect-M6220-Spec-Sheet.pdf。正文标题 Dell PowerConnect M6220，页脚 © 2011 Dell Inc.，文档号 SS735_Dell_PowerConnect_M6220_013111。端口、交换容量、转发率、MAC、内存和机箱尺寸都在 Feature 表的 M6220 列。同一文档没有 M6348 或 M8024 的规格列。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://i.dell.com/sites/csdocuments/Shared-Content_data-Sheets_Documents/ar/dz/ESG-Dell-PowerConnect-M6220-Spec-Sheet.pdf",
+      "https://i.dell.com/sites/csdocuments/Business_solutions_engineering-Docs_Documents/en/poweredge-m-series-blades.pdf",
+      "https://dl.dell.com/manuals/common/powerconnect-m6220_user's%20guide_en-us.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-00624",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "PowerProtect Data Domain",
+    "model": "DD510",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有读到 DD510 的规格表或规格 PDF。",
+    "basis": "检索 Data Domain DD510。IT168 2008 年新闻转述 3U、3.75TB 物理容量和 290GB/小时，个人博客也写了吞吐。这些不是授权经销商规格表，也不是可核对的规格 PDF，没有写入字段。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://storage.it168.com/a2008/0815/200/000000200861.shtml",
+      "https://colovirt.wordpress.com/2008/10/23/data-domain/",
+      "https://i.dell.com/sites/csdocuments/Shared-Content_data-Sheets_Documents/en/dell-emc-dd670-specsheet.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-00633",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "PowerProtect Data Domain",
+    "model": "DD660",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有读到 DD660 自己的规格 PDF。",
+    "basis": "检索 Data Domain DD660。大学站点准备清单和 EOL 目录出现型号名，戴尔现行规格表是 DD670、DD6900，不是 DD660。没有下载到点名 DD660 的规格表，不把清单里和其他型号同一行的尺寸写进来。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://studylib.net/doc/9525859/univofflorida-pec_si..---university-of-florida",
+      "https://relutech.com/eol-eosl/emc?order=desc&page=9&sort=eosl",
+      "https://i.dell.com/sites/csdocuments/Shared-Content_data-Sheets_Documents/en/dell-emc-dd670-specsheet.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-00636",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "PowerProtect Data Domain",
+    "model": "DD690",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有下载到 DD690 安装指南或规格表的 PDF。",
+    "basis": "检索 Data Domain DD690。Scribd 上有安装指南摘录，大学站点准备清单有功耗行。两处都没有用 curl 加 pdftotext 打开原 PDF。戴尔支持页上的 DD6900 是另一代型号，没有把 DD6900 的处理器和容量写进来。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.scribd.com/document/138172767/DD690-Install-and-Setup-Guide-pdf",
+      "https://www.dell.com/support/manuals/en-us/dd-os-8-8/dd_p_8.8_spec_guide/dd6900-system-features",
+      "https://relutech.com/eol-eosl/emc?order=desc&page=9&sort=eosl"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-00642",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "PowerProtect Data Domain",
+    "model": "DD880A",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "读到的数据表和新闻写的是 DD880，没有 DD880A。",
+    "basis": "varinsights 的 DD880 数据表和 Computerworld 2010 年报道写的是 Data Domain DD880。EMC Backup and Recovery 产品概览表列出 DD140、DD610、DD630、DD670、DD860、DD890，没有 DD880A。末尾 A 没有被证明是同一型号的订货码后缀，不改成 DD880。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.varinsights.com/doc/dd880-deduplication-storage-for-the-core-0001",
+      "https://www.computerworld.com/article/1517604/emc-doubles-de-duplication-array-capacity-speed.html",
+      "https://jtekds.com/app/uploads/2016/11/h7035-brs-product-overview-ds.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  }
+]
