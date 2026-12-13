@@ -1,0 +1,1059 @@
+[
+  {
+    "standard_id": "STO-03058",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "星辰天合/XSKY",
+    "series": "XINFINI 8000",
+    "model": "XINFINI 8120",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网只发布星飞 XINFINI 8000/9000 系列和 XINFINI 9000 一体机规格，没有型号 XINFINI 8120。",
+    "basis": "检索 XINFINI 8120、XINFINI8120。产品总览写「星飞（XINFINI）8000/9000 系列分布式全闪存储」，规格页产品型号只有 XINFINI 9000，机箱 2U、裸容量 30TB~350TB，表内没有 8120。2021 年新闻称「分布式全闪存 XINFINI 星飞 8000」，也没有 8120/8150/8160 分型号。英特尔方案简介只写 XINFINI 系列和一套测试配置，没有该型号。中关村在线没有对应产品页。没有把 9000 的规格写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.xsky.com/products/",
+      "https://www.xsky.com/products/x9000",
+      "https://www.xsky.com/products/xinfini",
+      "https://www.xsky.com/about/news/info/id/365.html",
+      "https://www.xsky.com/about/news/info/id/824.html",
+      "https://www.intel.cn/content/dam/www/central-libraries/cn/zh/documents/2023-11/23-cmf198-xsky-s-next-generation-all-flash-distributed-storage-system-xinfini-accelerate-data-compressiondecompression-to-improve-storage-performance-with-intel-qat-solution-brief.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-03059",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "星辰天合/XSKY",
+    "series": "XINFINI 8000",
+    "model": "XINFINI 8150",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网只发布星飞 XINFINI 8000 系列名称和 XINFINI 9000 一体机规格，没有型号 XINFINI 8150。",
+    "basis": "精确检索 XINFINI 8150、XINFINI8150 没有规格页。产品总览写星飞 8000/9000 系列。2021 年新闻只写「XINFINI 星飞 8000」，规格页产品型号只有 XINFINI 9000。没有把 9000 的盘位和容量写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.xsky.com/products/",
+      "https://www.xsky.com/products/xinfini",
+      "https://www.xsky.com/about/news/info/id/365.html",
+      "https://www.xsky.com/products/x9000"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-03060",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "星辰天合/XSKY",
+    "series": "XINFINI 8000",
+    "model": "XINFINI 8160",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网只发布星飞 XINFINI 8000 系列名称和 XINFINI 9000 一体机规格，没有型号 XINFINI 8160。",
+    "basis": "精确检索 XINFINI 8160、XINFINI8160 没有规格页。产品总览写星飞 8000/9000 系列。2021 年新闻只写「XINFINI 星飞 8000」，规格页产品型号只有 XINFINI 9000。没有把 9000 的盘位和容量写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.xsky.com/products/",
+      "https://www.xsky.com/products/xinfini",
+      "https://www.xsky.com/about/news/info/id/365.html",
+      "https://www.xsky.com/products/x9000"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-03061",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "星辰天合/XSKY",
+    "series": "XINFINI 9000",
+    "model": "XINFINI 9220",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网规格表的产品型号是 XINFINI 9000，没有 XINFINI 9220 这一列。",
+    "basis": "精确检索 XINFINI 9220、XINFINI9220 没有命中。x9000 规格表产品型号为 XINFINI 9000，机箱 2U、裸容量 30TB~350TB，表内没有 9220/9250/9260。发布会新闻只写星飞 9000 一体机。没有把 9000 的通用规格记成 9220。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.xsky.com/products/x9000",
+      "https://www.xsky.com/products/xinfini",
+      "https://www.xsky.com/about/news/info/id/824.html",
+      "https://www.xsky.com/about/news/info/id/958.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-03062",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "星辰天合/XSKY",
+    "series": "XINFINI 9000",
+    "model": "XINFINI 9250",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网规格表的产品型号是 XINFINI 9000，没有 XINFINI 9250 这一列。",
+    "basis": "精确检索 XINFINI 9250、XINFINI9250 没有命中。x9000 规格表产品型号为 XINFINI 9000，没有 9250 列。发布会和白皮书概述只写星飞软件和星飞 XINFINI 9000 一体机。没有把 9000 的通用规格记成 9250。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.xsky.com/products/x9000",
+      "https://www.xsky.com/products/xinfini",
+      "https://www.xsky.com/about/news/info/id/824.html",
+      "https://www.xsky.com/about/news/info/id/958.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-03063",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "星辰天合/XSKY",
+    "series": "XINFINI 9000",
+    "model": "XINFINI 9260",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网规格表的产品型号是 XINFINI 9000，没有 XINFINI 9260 这一列。",
+    "basis": "精确检索 XINFINI 9260、XINFINI9260 没有命中。x9000 规格表产品型号为 XINFINI 9000，没有 9260 列。英特尔方案简介的测试配置也没有该型号。没有把 9000 的通用规格记成 9260。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.xsky.com/products/x9000",
+      "https://www.xsky.com/products/xinfini",
+      "https://www.xsky.com/about/news/info/id/824.html",
+      "https://www.xsky.com/about/news/info/id/958.html",
+      "https://www.intel.cn/content/dam/www/central-libraries/cn/zh/documents/2023-11/23-cmf198-xsky-s-next-generation-all-flash-distributed-storage-system-xinfini-accelerate-data-compressiondecompression-to-improve-storage-performance-with-intel-qat-solution-brief.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "alias": "",
+    "delete_proof": "",
+    "confidence": "低",
+    "standard_id": "STO-03174",
+    "manufacturer": "星辰天合/XSKY",
+    "series": "XR",
+    "model": "XSKY XR3100-H（RG4900G3",
+    "disposition": "待核",
+    "summary": "官网案例里的一体机是 XR3100-L，没有 XR3100-H（RG4900G3 这一整机型号。",
+    "basis": "检索 XR3100-H、RG4900G3。xsky.com 太原中支案例写硬件采用 XR3100-L 系列一体机，没有 XR3100-H。库内型号带未闭合括号，后半段接近新华三 UniServer R4900 G3 的写法。产品总览没有 XR 系列规格表。没有把 XR3100-L 或 R4900 G3 服务器的规格写入。",
+    "searched_urls": [
+      "https://www.xsky.com/cases/financial/taiyuan",
+      "https://www.xsky.com/products",
+      "http://roadshow.h3c.com/18/pdf/H3C%20UniServer%20R4900%20G3.pdf"
+    ],
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "alias": "",
+    "delete_proof": "",
+    "confidence": "低",
+    "standard_id": "STO-03065",
+    "manufacturer": "星辰天合/XSKY",
+    "series": "XSCALER",
+    "model": "XSCALER 5100",
+    "disposition": "仍未找到",
+    "summary": "官网在售的是 XSCALER 3000G2、5000G2 和 XSCALER 5000，没有型号 XSCALER 5100 的规格表。",
+    "basis": "检索 XSCALER 5100。x3000 规格表型号列为 XSCALER 3000G2 与 XSCALER 5000G2。x5000 页的产品型号是标准配置一、标准配置二、标准配置三，没有 5100。清华大学采购中标公告货物型号里出现 XSKY XSCALER 5100，公告没有控制器、盘位或接口。5100 与 5000 数字不同，不改名，也不抄 5000G2 的 4U 和 720TB。",
+    "searched_urls": [
+      "https://www.xsky.com/products/x3000",
+      "https://www.xsky.com/products/x5000",
+      "https://m.dav01.com/bid/2023/05/b882993.html"
+    ],
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-03066",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "星辰天合/XSKY",
+    "series": "XSCALER EXPRES 2000",
+    "model": "XE2020",
+    "disposition": "待核",
+    "official_model": "XE2020",
+    "source_kind": "三方",
+    "source_name": "云巴巴",
+    "page_url": "https://www.yun88.com/product/932.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "定位",
+        "name": "产品定位",
+        "value": "高性价比的软件定义存储一体机"
+      },
+      {
+        "section": "硬件",
+        "name": "单节点硬件配置",
+        "value": "· 1 颗英特尔®至强®8核/2.10GHz 处理器 · 32GB DDR4-2666 内存 · 1 块英特尔®S4610 480GB SSD · 1 块英特尔®10Gb 双端口光口网卡"
+      },
+      {
+        "section": "协议",
+        "name": "协议支持",
+        "value": "· 默认支持 iSCSI / NFS / CIFS / FTP · 可选 FC"
+      }
+    ],
+    "summary": "云巴巴规格表 XE2020 列是单路 8 核 2.10GHz、32GB 内存、1 块 480GB SSD 和双口 10Gb 网卡。",
+    "basis": "云巴巴页产品型号列写 XE2020。该列产品定位为高性价比的软件定义存储一体机；单节点硬件配置为 1 颗英特尔至强 8核/2.10GHz、32GB DDR4-2666、1 块英特尔 S4610 480GB SSD、1 块英特尔 10Gb 双端口光口网卡；协议为默认 iSCSI / NFS / CIFS / FTP，可选 FC。NAS 加速功能包这一列为空。官网现售页型号是 XE2120 G2、XE2126 G2、XE2130 G2、XE3150 G2、XE3160 G2、XE3180 G2，没有这三款。云巴巴表头列为 XE2020、XE2030、XE2050。单节点存储容、存储系统、服务与支持三行只写在 XE2030 单元格，XE2020 与 XE2050 单元格为空，未跨列抄写。存储在线新闻只写定位。未写价格。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.yun88.com/product/932.html",
+      "https://www.xsky.com/products/xe2100-3100",
+      "https://www.dostor.com/p/59818.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 3,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-03067",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "星辰天合/XSKY",
+    "series": "XSCALER EXPRES 2000",
+    "model": "XE2030",
+    "disposition": "待核",
+    "official_model": "XE2030",
+    "source_kind": "三方",
+    "source_name": "云巴巴",
+    "page_url": "https://www.yun88.com/product/932.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "定位",
+        "name": "产品定位",
+        "value": "全业务适配的软件定义存储一体机"
+      },
+      {
+        "section": "硬件",
+        "name": "单节点硬件配置",
+        "value": "· 2 颗英特尔®至强®8核/1.8GHz 处理器 · 64GB DDR4-2400/2666 内存 · 1 块英特尔®S4610 480GB SSD · 1 块英特尔®10Gb 双端口光口网卡"
+      },
+      {
+        "section": "协议",
+        "name": "协议支持",
+        "value": "· 默认支持 RBD / iSCSI / NFS / CIFS / FTP · 可选 FC"
+      },
+      {
+        "section": "软件",
+        "name": "NAS 加速功能包",
+        "value": "· 可选 XSCALER fCache 主流 NAS 加速包"
+      },
+      {
+        "section": "磁盘",
+        "name": "单节点存储容",
+        "value": "可选 5 块 4TB / 8TB / 10TB 3.5” 7.2K SATA"
+      },
+      {
+        "section": "软件",
+        "name": "存储系统",
+        "value": "XScalerOS™"
+      },
+      {
+        "section": "服务",
+        "name": "服务与支持",
+        "value": "默认软硬件1年金牌服务，可选升级至3年或5年白金服务"
+      }
+    ],
+    "summary": "云巴巴规格表有 XE2030 列：双路 8 核 1.8GHz、64GB 内存，协议含 RBD，可选主流 NAS 加速包。",
+    "basis": "云巴巴页产品型号列写 XE2030。该列定位为全业务适配的软件定义存储一体机；硬件为 2 颗英特尔至强 8核/1.8GHz、64GB DDR4-2400/2666、1 块 S4610 480GB SSD、1 块 10Gb 双端口光口网卡；协议默认 RBD / iSCSI / NFS / CIFS / FTP，可选 FC；NAS 加速功能包为可选 XSCALER fCache 主流 NAS 加速包。单节点存储容、存储系统、服务与支持三行的文字只出现在 XE2030 这一格。未抄 XE2050 的第二块 SSD 和高性能加速包。官网现售页型号是 XE2120 G2、XE2126 G2、XE2130 G2、XE3150 G2、XE3160 G2、XE3180 G2，没有这三款。云巴巴表头列为 XE2020、XE2030、XE2050。单节点存储容、存储系统、服务与支持三行只写在 XE2030 单元格，XE2020 与 XE2050 单元格为空，未跨列抄写。存储在线新闻只写定位。未写价格。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.yun88.com/product/932.html",
+      "https://www.xsky.com/products/xe2100-3100",
+      "https://www.dostor.com/p/59818.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 7,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "STO-03068",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "星辰天合/XSKY",
+    "series": "XSCALER EXPRES 2000",
+    "model": "XE2050",
+    "disposition": "待核",
+    "official_model": "XE2050",
+    "source_kind": "三方",
+    "source_name": "云巴巴",
+    "page_url": "https://www.yun88.com/product/932.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "定位",
+        "name": "产品定位",
+        "value": "高性能的软件定义存储一体机"
+      },
+      {
+        "section": "硬件",
+        "name": "单节点硬件配置",
+        "value": "· 2 颗英特尔®至强®8核/2.1GHz 处理器 · 128GB DDR4-2400/2666 内存 · 2 块英特尔® S4610 480GB SSD · 1 块英特尔®10Gb 双端口光口网卡"
+      },
+      {
+        "section": "协议",
+        "name": "协议支持",
+        "value": "· 默认支持 RBD / iSCSI / NFS / CIFS / FTP · 可选 FC"
+      },
+      {
+        "section": "软件",
+        "name": "NAS 加速功能包",
+        "value": "· 可选 XSCALER fCache 主流 NAS 加速包 · 可选 XSCALER fCache 高性能 NAS 加速包"
+      }
+    ],
+    "summary": "云巴巴规格表 XE2050 列是双路 8 核 2.1GHz、128GB 内存、2 块 480GB SSD，并可选高性能 NAS 加速包。",
+    "basis": "云巴巴页产品型号列写 XE2050。该列定位为高性能的软件定义存储一体机；硬件为 2 颗英特尔至强 8核/2.1GHz、128GB DDR4-2400/2666、2 块英特尔 S4610 480GB SSD、1 块 10Gb 双端口光口网卡；协议默认 RBD / iSCSI / NFS / CIFS / FTP，可选 FC；NAS 加速功能包同时列出主流和高性能两个可选项。容量、存储系统和服务三行在 XE2050 格为空，未从 XE2030 格抄入。官网现售页型号是 XE2120 G2、XE2126 G2、XE2130 G2、XE3150 G2、XE3160 G2、XE3180 G2，没有这三款。云巴巴表头列为 XE2020、XE2030、XE2050。单节点存储容、存储系统、服务与支持三行只写在 XE2030 单元格，XE2020 与 XE2050 单元格为空，未跨列抄写。存储在线新闻只写定位。未写价格。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.yun88.com/product/932.html",
+      "https://www.xsky.com/products/xe2100-3100",
+      "https://www.dostor.com/p/59818.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 4,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "alias": "",
+    "delete_proof": "",
+    "confidence": "低",
+    "standard_id": "STO-03079",
+    "manufacturer": "星震蓝光/starshine",
+    "series": "DA",
+    "model": "BD1750",
+    "disposition": "仍未找到",
+    "summary": "星震同源官网机架式光盘库型号是 BD200U、BD210S、BD240S 等，没有 BD1750。",
+    "basis": "检索 BD1750、DA BD1750。31415.com 产品列表和 bd.dasos.cn 机架式表列出 BD200U、BD210S、MO220S、MO230S、BD240S，桌面式为 BT100、BT110S、OT110S 等。没有 BD1750，也没有 DA 系列。未把 BD200SD 的 200 片、40TB 写入。",
+    "searched_urls": [
+      "https://www.31415.com/product-info/252.html",
+      "https://31415.com/product_list.html",
+      "http://bd.dasos.cn/"
+    ],
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "STO-02593",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "普安/Infortrend",
+    "series": "ESDS",
+    "model": "A16F-R2431",
+    "disposition": "待核",
+    "official_model": "EonStor A16F-R2431",
+    "source_kind": "官网",
+    "source_name": "Infortrend",
+    "page_url": "https://www.infortrend.com/global/products/models/ES%20A16F-R2431",
+    "pdf_url": "https://www.infortrend.com/doc/datasheet/EonStor/ES_A16F-R2431_PRN_PDS_V1.3.pdf",
+    "fields": [
+      {
+        "section": "控制器",
+        "name": "RAID engine",
+        "value": "ASIC400 RAID engine"
+      },
+      {
+        "section": "缓存",
+        "name": "Default DDR cache memory",
+        "value": "512MB"
+      },
+      {
+        "section": "缓存",
+        "name": "Up to cache",
+        "value": "Up to 2GB DDR cache memory per controller"
+      },
+      {
+        "section": "主机接口",
+        "name": "FC-4G host channels per controller",
+        "value": "2"
+      },
+      {
+        "section": "主机接口",
+        "name": "SFP ports to optical fiber",
+        "value": "8"
+      },
+      {
+        "section": "主机接口",
+        "name": "Data single channel bandwidth",
+        "value": "400MBps"
+      },
+      {
+        "section": "磁盘",
+        "name": "Number of disk trays",
+        "value": "16"
+      },
+      {
+        "section": "磁盘",
+        "name": "Drive Interface",
+        "value": "SATA-II disk drive"
+      },
+      {
+        "section": "RAID",
+        "name": "RAID levels",
+        "value": "0, 1(0+1), 3, 5, 6, 10, 30, 50, 60"
+      },
+      {
+        "section": "冗余",
+        "name": "BBU",
+        "value": "2"
+      },
+      {
+        "section": "电源",
+        "name": "AC Input",
+        "value": "100 ~ 240VAC with 530W PFC (auto-switching)"
+      },
+      {
+        "section": "外形",
+        "name": "Chassis without handles",
+        "value": "445(W) x 130(H) x 488.2(D) mm (17.5 x 5.1 x 19.2 inches)"
+      }
+    ],
+    "summary": "Infortrend 彩页标题是 EonStor A16F-R2431，3U 16 盘双控 FC-4G 到 SATA-II 阵列。",
+    "basis": "官网遗留产品页标题为 ES A16F-R2431，并指向彩页 ES_A16F-R2431_PRN_PDS_V1.3.pdf。pdftotext 页眉为 EonStor A16F-R2431，规格表写 PowerPC RISC CPU、ASIC400、默认缓存 512MB、每控制器 2 个 FC-4G 通道、8 个 SFP、单通道 400MBps、16 个 SATA-II 盘托、RAID 0/1(0+1)/3/5/6/10/30/50/60、BBU 2、交流 100~240VAC 530W PFC、无机箱把手 445×130×488.2 mm。亮点另写每控制器缓存最高 2GB。库内型号少了 EonStor/ES 产品族前缀。页面标明 discontinued，规格仍在该型号自己的彩页上。同页 G2430 的单控数字未抄。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.infortrend.com/global/products/models/ES%20A16F-R2431",
+      "https://www.infortrend.com/doc/datasheet/EonStor/ES_A16F-R2431_PRN_PDS_V1.3.pdf"
+    ],
+    "alias": "A16F-R2431; ES A16F-R2431",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-02594",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "普安/Infortrend",
+    "series": "ESDS",
+    "model": "B24F-R2842",
+    "disposition": "待核",
+    "official_model": "ESDS B24F-R2842",
+    "source_kind": "官网",
+    "source_name": "Infortrend",
+    "page_url": "https://www.infortrend.com/global/products/models/ESDS%20B24F-R2842",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "主机接口",
+        "name": "Host Ports",
+        "value": "1GbE (RJ-45) x 4; 8Gb/s FC x 8"
+      },
+      {
+        "section": "控制器",
+        "name": "Controller",
+        "value": "Dual redundant"
+      },
+      {
+        "section": "缓存",
+        "name": "Cache Memory",
+        "value": "Default 2GB, up to 8GB"
+      },
+      {
+        "section": "磁盘",
+        "name": "Drive Connectivity",
+        "value": "6Gb/s SAS connectivity"
+      },
+      {
+        "section": "磁盘",
+        "name": "Supported Drives",
+        "value": "2.5\" SAS and SATA SSD; 2.5\" 10,000 RPM and 15,000 RPM SAS HDD; 2.5\" 7,200 RPM SATA HDD"
+      },
+      {
+        "section": "磁盘",
+        "name": "Max. Drive Number",
+        "value": "144 (via expansion enclosures)"
+      },
+      {
+        "section": "外形",
+        "name": "Rack Support",
+        "value": "2U, 19-inch rackmount"
+      },
+      {
+        "section": "RAID",
+        "name": "RAID levels supported",
+        "value": "RAID 0, 1, 3, 5, 6, 10, 30, 50, 60"
+      },
+      {
+        "section": "电源",
+        "name": "Power supplies",
+        "value": "redundant and hot-swappable 530W x 2 (80 PLUS Bronze)"
+      },
+      {
+        "section": "电源",
+        "name": "AC voltage",
+        "value": "100VAC @10A to 240VAC @5A"
+      },
+      {
+        "section": "外形",
+        "name": "Dimensions (W x H x D)",
+        "value": "446 x 88 x 514 mm (without chassis ears and protrusions)"
+      },
+      {
+        "section": "外形",
+        "name": "Weight",
+        "value": "17.32kg/ 38.18lbs (without HDDs)"
+      }
+    ],
+    "summary": "官网遗留产品页标题是 ESDS B24F-R2842，2U 24 盘双控，8Gb FC 与 1Gb iSCSI 混合主机口。",
+    "basis": "全球英文产品页标题为 ESDS B24F-R2842 (Legacy product)。规格区写 Host Ports 为 1GbE (RJ-45) x 4 与 8Gb/s FC x 8，Controller Dual redundant，Cache Memory Default 2GB, up to 8GB，6Gb/s SAS，2.5 英寸 SAS/SATA SSD 与 10K/15K SAS、7.2K SATA，最大 144 盘（经扩展柜），2U 机架，RAID 0/1/3/5/6/10/30/50/60，电源 redundant and hot-swappable 530W x 2 (80 PLUS Bronze)，AC 100VAC @10A to 240VAC @5A，尺寸 446 x 88 x 514 mm，重量 17.32kg/38.18lbs（without HDDs）。库内型号少了 ESDS 前缀。页面写 discontinued，规格仍在该型号页。订货区为 Couldn't find ordering Information。未找到该型号独立 PDF。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.infortrend.com/global/products/models/ESDS%20B24F-R2842"
+    ],
+    "alias": "B24F-R2842",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "STO-02595",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "普安/Infortrend",
+    "series": "ESDS",
+    "model": "S12F-R1440",
+    "disposition": "待核",
+    "official_model": "ESDS S12F-R1440",
+    "source_kind": "官网",
+    "source_name": "Infortrend",
+    "page_url": "https://www.infortrend.com/global/products/models/ESDS%20S12F-R1440",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "主机接口",
+        "name": "Host Ports",
+        "value": "4Gb/s FC x 4"
+      },
+      {
+        "section": "控制器",
+        "name": "Controller",
+        "value": "Dual redundant"
+      },
+      {
+        "section": "缓存",
+        "name": "Cache Memory",
+        "value": "Default 2GB, up to 8GB"
+      },
+      {
+        "section": "磁盘",
+        "name": "Drive Connectivity",
+        "value": "3Gb/s SAS connectivity"
+      },
+      {
+        "section": "磁盘",
+        "name": "Max. Drive Number",
+        "value": "Per system: 12; Via expansion enclosures: 84"
+      },
+      {
+        "section": "外形",
+        "name": "Rack Support",
+        "value": "2U, 19-inch rackmount"
+      },
+      {
+        "section": "RAID",
+        "name": "RAID levels supported",
+        "value": "RAID 0, 1, 3, 5, 6, 10, 30, 50, 60"
+      },
+      {
+        "section": "电源",
+        "name": "Power supplies",
+        "value": "redundant and hot-swappable 530W x 2 (80 PLUS Bronze)"
+      },
+      {
+        "section": "电源",
+        "name": "AC voltage",
+        "value": "100VAC @10A to 240VAC @5A"
+      },
+      {
+        "section": "电源",
+        "name": "Frequency",
+        "value": "47-63 Hz"
+      },
+      {
+        "section": "外形",
+        "name": "Dimensions (W x H x D)",
+        "value": "440 x 90 x 500 mm (without chassis ears and protrusions)"
+      },
+      {
+        "section": "外形",
+        "name": "Weight",
+        "value": "18.10kg/ 39.90lbs (without HDDs)"
+      }
+    ],
+    "summary": "官网遗留产品页标题是 ESDS S12F-R1440，2U 双控 4Gb FC，单系统 12 盘、扩展最多 84 盘。",
+    "basis": "全球英文产品页标题为 ESDS S12F-R1440 (Legacy product)。规格区写 Host Ports 4Gb/s FC x 4，Controller Dual redundant，Cache Memory Default 2GB, up to 8GB，Drive Connectivity 3Gb/s SAS，Max. Drive Number Per system: 12、Via expansion enclosures: 84，2U 机架，RAID 0/1/3/5/6/10/30/50/60，电源 530W x 2 (80 PLUS Bronze)，AC 100VAC @10A to 240VAC @5A，频率 47-63 Hz，尺寸 440 x 90 x 500 mm，重量 18.10kg/39.90lbs（without HDDs）。Supported Drives 里 2.5 英寸一行带删除标记，未抄。库内型号少了 ESDS 前缀。页面写 discontinued。未找到该型号独立 PDF。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.infortrend.com/global/products/models/ESDS%20S12F-R1440"
+    ],
+    "alias": "S12F-R1440",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "alias": "",
+    "delete_proof": "",
+    "confidence": "低",
+    "standard_id": "STO-02596",
+    "manufacturer": "普安/Infortrend",
+    "series": "JBOB",
+    "model": "JBOB",
+    "disposition": "仍未找到",
+    "summary": "Infortrend 扩展柜产品线名称是 JBOD，具体型号是 JB 300、JB 400、JB 3000、JB 4000，没有型号 JBOB。",
+    "basis": "检索 JBOB Infortrend。中文官网扩展柜页标题为 JBOD，列出的型号是 JB 4000U、JB 4000、JB 3000、JB 400、JB 300。没有字符串 JBOB。少一个字母不能改成某一个扩展柜，盘位规格也没有写入。",
+    "searched_urls": [
+      "https://www.infortrend.com.cn/cn/products/jb",
+      "https://www.infortrend.com/global/products/models/ESDS%20S12F-R1440"
+    ],
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "alias": "",
+    "delete_proof": "",
+    "confidence": "低",
+    "standard_id": "STO-03093",
+    "manufacturer": "智云创新/zhi yun chuang xin",
+    "series": "HS",
+    "model": "HS9020",
+    "disposition": "仍未找到",
+    "summary": "智云创新官网列出的是 HS100 到 HS8000 等系列，没有型号 HS9020。",
+    "basis": "检索 HS9020。icloudinno.com 产品导航有 HS108、HS100、HS300、HS400、HS600、HS1000、HS2000、HS4000、HS5000、HS6000、HS7000、HS8000 和 MK7000。没有 HS9020。HS8000 全闪页没有该型号的盘位或接口，未抄。",
+    "searched_urls": [
+      "http://icloudinno.com/",
+      "http://www.icloudinno.com/show-product-78.html"
+    ],
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "alias": "",
+    "delete_proof": "",
+    "confidence": "低",
+    "standard_id": "STO-02836",
+    "manufacturer": "曙光/Sugon",
+    "series": "DS200",
+    "model": "DS200",
+    "disposition": "待核",
+    "summary": "中关村在线有多款 DS200 子型号，没有单独名叫 DS200 的规格页。",
+    "basis": "检索 DS200 曙光磁盘阵列。detail.zol.com.cn 有曙光 DS200-N10（2×FC+2×ISCSI 与 4×ISCSI）、DS200-DI10、DS200-SI10，接口和处理器各不相同。sugon.com 当前存储列表是 DS600、DS800、ParaStor 等，没有型号 DS200。不能把其中一款的 16 盘或接口写成 DS200。",
+    "searched_urls": [
+      "https://detail.zol.com.cn/raid/index287506.shtml",
+      "https://detail.zol.com.cn/raid/index211730.shtml",
+      "http://detail.zol.com.cn/raid/index211741.shtml",
+      "https://www.sugon.com/product/lists?category_id=69"
+    ],
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "alias": "",
+    "delete_proof": "",
+    "confidence": "低",
+    "standard_id": "STO-02837",
+    "manufacturer": "曙光/Sugon",
+    "series": "DS200",
+    "model": "DS200-G20",
+    "disposition": "仍未找到",
+    "summary": "公开产品页有 DS200-N10、DS200-C20 和 DS600-G20，没有 DS200-G20。",
+    "basis": "检索 DS200-G20、DS200G20。中关村在线 DS200 子型号是 N10、DI10、SI10。经销商页有 DS200-C20。Faveira 转载的规格是 DS600-G20。G20 与 C20、N10 不是同一代写法。没有把 DS600-G20 的 112 盘或 DS200-C20 的单控配置写入。",
+    "searched_urls": [
+      "https://detail.zol.com.cn/288/287507/param.shtml",
+      "http://sugon.aiqifu.cn/cunchu/jichu/_DS200-C20.html",
+      "https://faveira.com/doc/ZVynNCUGEsd",
+      "https://www.sugon.com/product/lists?category_id=69"
+    ],
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "alias": "",
+    "delete_proof": "",
+    "confidence": "低",
+    "standard_id": "STO-02841",
+    "manufacturer": "曙光/Sugon",
+    "series": "DS600",
+    "model": "DS6310FE",
+    "disposition": "仍未找到",
+    "summary": "曙光官网 DS600 系列页没有型号 DS6310FE，也没有可核对的规格表。",
+    "basis": "检索 DS6310FE。sugon.com DS600 系列页只写系列参数，最大 8 控制器、缓存 32GB-512GB、最大 832 盘，没有 DS6310FE 这一列。ChinaUnix 博客提到该型号并带售价，博客不作为规格来源，售价未写入。中关村在线没有该型号页。",
+    "searched_urls": [
+      "https://www.sugon.com/product/storage/product_detail?id=302",
+      "http://www.chinaunix.net/uid-8546015-id-2027150.html",
+      "https://www.sugon.com/product/lists?category_id=69"
+    ],
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "alias": "",
+    "delete_proof": "",
+    "confidence": "低",
+    "standard_id": "STO-03303",
+    "manufacturer": "曙光/Sugon",
+    "series": "DS800",
+    "model": "DS800-J-2U25",
+    "disposition": "仍未找到",
+    "summary": "曙光官网 DS800 系列页没有扩展柜型号 DS800-J-2U25。",
+    "basis": "检索 DS800-J-2U25、DS800J2U25。sugon.com DS800 系列规格是整机系列参数，最大 24 控制器、缓存 64GB-3TB、最大 19200 盘，没有 DS800-J-2U25。51CTO 转载把 DS800-G25 扩展柜写成 2U25 与 3U16 两种形态，页面没有 DS800-J-2U25 这个型号，未采用，也未抄盘位数。",
+    "searched_urls": [
+      "https://www.sugon.com/product/292.html",
+      "https://blog.51cto.com/u_16099306/13927836"
+    ],
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "alias": "",
+    "delete_proof": "",
+    "confidence": "低",
+    "standard_id": "STO-03304",
+    "manufacturer": "曙光/Sugon",
+    "series": "DS800",
+    "model": "DS800-J-3U16",
+    "disposition": "仍未找到",
+    "summary": "曙光官网 DS800 系列页没有扩展柜型号 DS800-J-3U16。",
+    "basis": "检索 DS800-J-3U16、DS800J3U16。sugon.com DS800 系列页没有该型号。转载文只把扩展柜形态写成 3U16，没有型号 DS800-J-3U16，未把接口或盘位写入。",
+    "searched_urls": [
+      "https://www.sugon.com/product/292.html",
+      "https://blog.51cto.com/u_16099306/13927836"
+    ],
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "alias": "",
+    "delete_proof": "",
+    "confidence": "低",
+    "standard_id": "STO-02848",
+    "manufacturer": "曙光/Sugon",
+    "series": "DS8300",
+    "model": "DS8348FF",
+    "disposition": "待核",
+    "summary": "2006 年报道把 DS8348FF 称为 DS8340 系列高端版，没有该型号单独的规格列。",
+    "basis": "检索 DS8348FF。PChome 2006-10-26 文章写 DS8340 系列包括基本版 DS8340FF、增强版 DS8342FF、高端版 DS8348FF。文中 4Gb/s 接口和 2GB Cache 写在 DS8340F / DS8340 系列上，没有 DS8348FF 自己的列。深圳虚拟大学园设备清单的主要技术指标含采购配置 16×1T，不是规格表。sugon.com 当前没有该型号。未抄系列接口数。",
+    "searched_urls": [
+      "http://article.pchome.net/content-129881.html",
+      "https://www.szvup.com/Html/fhq/yqsb/jsjjqptsb1/4555.html",
+      "https://www.sugon.com/product/lists?category_id=69"
+    ],
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "alias": "",
+    "delete_proof": "",
+    "confidence": "低",
+    "standard_id": "STO-02856",
+    "manufacturer": "曙光/Sugon",
+    "series": "OStor-G",
+    "model": "Ostor-G20",
+    "disposition": "待核",
+    "summary": "采购公告里出现的是 OStor-G20-436，没有型号 Ostor-G20 的规格表。",
+    "basis": "检索 Ostor-G20、OStor-G20。选型库转述航空物探遥感中心采购为 6 台 OStor-G20-436，每节点 2×E5-2620V4、64GB、36×6TB SATA。尾缀 436 与库内 Ostor-G20 不是空格或连字符差别。乐讯经销商规格页列出的是 OStor-K30-212/424/436，没有 Ostor-G20。sugon.com 当前存储列表有 ParaStor300，没有该型号。未把 36 盘采购配置写入。",
+    "searched_urls": [
+      "https://www.xuanxingku.com/p/sugon-ostor.html",
+      "https://www.lexun.ltd/index.php?c=show&id=70",
+      "https://www.sugon.com/product/lists?category_id=69"
+    ],
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "library": "存储",
+    "device_category": "存储",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "alias": "",
+    "delete_proof": "",
+    "confidence": "低",
+    "standard_id": "STO-02857",
+    "manufacturer": "曙光/Sugon",
+    "series": "OStor-G",
+    "model": "P200-oStor",
+    "disposition": "待核",
+    "summary": "曙光资料把 ParaStor 200 的数据控制器称为 oStor，没有型号 P200-oStor。",
+    "basis": "检索 P200-oStor、P200oStor。海润万众转述的曙光方案写 ParaStor 200 并行存储系统含索引控制器 oPara、数据控制器 oStor、管理控制器 MGR 和客户端 oApp。oStor 是组件角色，不是型号 P200-oStor。文中单节点 150MB/s 写、360MB/s 读属于方案描述，未写入。没有找到该字符串的规格表。",
+    "searched_urls": [
+      "http://www.crapid.com/news/28.html",
+      "https://www.sugon.com/product/lists?category_id=69"
+    ],
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_存储_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  }
+]
