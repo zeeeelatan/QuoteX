@@ -1,0 +1,1767 @@
+[
+  {
+    "standard_id": "STO-03136",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "色卡司/THECUS",
+    "series": "W",
+    "model": "thecus W5810",
+    "disposition": "待核",
+    "official_model": "W5810",
+    "source_kind": "三方",
+    "source_name": "Geizhals",
+    "page_url": "",
+    "pdf_url": "https://gzhls.at/blob/ldb/4/3/4/a/03168ba12df3e642aa843e74f4478167ef91.pdf",
+    "fields": [
+      {
+        "section": "Hardware Platform",
+        "name": "Processor",
+        "value": "Intel® Celeron™J1900 (Quad-Core SoC)"
+      },
+      {
+        "section": "Hardware Platform",
+        "name": "System Memory",
+        "value": "4GB DDR3 SDRAM"
+      },
+      {
+        "section": "Hardware Platform",
+        "name": "Embedded Boot Drive",
+        "value": "60GB SSD"
+      },
+      {
+        "section": "Hardware Platform",
+        "name": "Drive Bays",
+        "value": "5"
+      },
+      {
+        "section": "Hardware Platform",
+        "name": "Form Factors Supported",
+        "value": "2.5” / 3.5”"
+      },
+      {
+        "section": "Hardware Platform",
+        "name": "External eSATA Ports",
+        "value": "-"
+      },
+      {
+        "section": "Hardware Platform",
+        "name": "LAN Ports (Gigabit)",
+        "value": "2"
+      },
+      {
+        "section": "Hardware Platform",
+        "name": "USB 3.0/USB 2.0 Ports",
+        "value": "3/2"
+      },
+      {
+        "section": "Hardware Platform",
+        "name": "Multimedia Ports",
+        "value": "HDMI/Line Output"
+      },
+      {
+        "section": "Hardware Platform",
+        "name": "Dimensions (mm) (HxWxD)",
+        "value": "230 x 190 x 240"
+      },
+      {
+        "section": "Hardware Platform",
+        "name": "Weight (kg)",
+        "value": "5.09"
+      },
+      {
+        "section": "Software",
+        "name": "Software Functions",
+        "value": "Windows Storage Server 2012 R2 Essentials"
+      }
+    ],
+    "summary": "Geizhals 转载的 Thecus 2015 彩页有独立 W5810 列；库内型号前面多了厂商名 thecus。",
+    "basis": "彩页页眉列为 W5810、W5000/W5000+、W4000/W4000+、W2000/W2000+，版权行写 Copyright © 2015 Thecus Technology Corp.，并给出 Official Website wss.thecus.com。只抄 W5810 这一列：Intel Celeron J1900、4GB DDR3 SDRAM、60GB SSD、5 盘位、2 个千兆口、USB 3.0/2.0 为 3/2、尺寸 230 x 190 x 240 mm、重量 5.09 kg。同页 W5000 的 500GB SSHD、W4000 的 4 盘位和 W2000 的 2 盘位没有写入。Software Functions 一行在表下通栏写 Windows Storage Server 2012 R2 Essentials，不是某一兄弟列。官网内存兼容表 https://www.thecus.com/download/compatibility/memory/Thecus_NAS_Memory_list_2017-07-26.pdf 把 N(W)5810 series 与 N4810、N4820 写在一起，只说 2 SO-DIMM、total 8GB max，没有 W5810 单列硬件表，8GB 没有写入。库内型号是 thecus W5810，彩页列名是 W5810，多出来的是厂商名，不改名。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://gzhls.at/blob/ldb/4/3/4/a/03168ba12df3e642aa843e74f4478167ef91.pdf",
+      "https://www.thecus.com/download/compatibility/memory/Thecus_NAS_Memory_list_2017-07-26.pdf",
+      "https://www.thecus.com/download/dm/eng/N5810PRO_DM.pdf",
+      "https://archisite.co.jp/products/thecus/nas-w5810/",
+      "https://www.comx.co.za/W5810-specifications-143059.htm"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00209",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "艾美加/Aimeijia",
+    "series": "StorCenter",
+    "model": "StorCenter px4-300d(12TB)",
+    "disposition": "待核",
+    "official_model": "StorCenter px4-300d Network Storage, 12TB",
+    "source_kind": "三方",
+    "source_name": "Sears",
+    "page_url": "",
+    "pdf_url": "https://i.sears.com/s/d/pdf/mp-tc/null/prod_ec_758903601",
+    "fields": [
+      {
+        "section": "Ordering Information",
+        "name": "Capacity",
+        "value": "12TB"
+      },
+      {
+        "section": "Ordering Information",
+        "name": "Configuration",
+        "value": "4 x 3TB HDD"
+      },
+      {
+        "section": "Ordering Information",
+        "name": "Model Name",
+        "value": "StorCenter px4-300d Network Storage, 12TB"
+      },
+      {
+        "section": "Ordering Information",
+        "name": "SKU",
+        "value": "35975"
+      },
+      {
+        "section": "Specifications",
+        "name": "Form factor",
+        "value": "Desktop form factor"
+      },
+      {
+        "section": "Specifications",
+        "name": "Processor",
+        "value": "Intel Atom Dual Core CPU at 1.8GHz with 2GB RAM"
+      },
+      {
+        "section": "Specifications",
+        "name": "Drives",
+        "value": "4 x 3.5” Hot swap SATA-II Server Class hard disk drives"
+      },
+      {
+        "section": "Specifications",
+        "name": "RAID Levels",
+        "value": "RAID 0, 1, 10, 5, and 5+hot spare"
+      },
+      {
+        "section": "Specifications",
+        "name": "Ethernet",
+        "value": "2 x RJ45 10/100/1000Mbps (GbE) Ethernet ports"
+      },
+      {
+        "section": "Specifications",
+        "name": "USB",
+        "value": "1 x USB 3.0 and 2 x USB 2.0 ports"
+      },
+      {
+        "section": "Specifications",
+        "name": "iSCSI LUNs",
+        "value": "up to 256 LUNs"
+      },
+      {
+        "section": "Weight and Dimensions",
+        "name": "Unit",
+        "value": "257mm x 176mm x 222mm；Weight 14.47 lbs (6.56 kg) with 4 x HDDs"
+      }
+    ],
+    "summary": "Iomega 规格书订货表有 12TB 这一行，正式写法是 StorCenter px4-300d Network Storage, 12TB。",
+    "basis": "pdftotext 解析 Sears 上的 Iomega Product Release Information。Ordering Information 这一行是 Capacity 12TB、Configuration 4 x 3TB HDD、Model Name StorCenter px4-300d Network Storage, 12TB、SKU 35975、UPC 742709359750。同页 0TB/SKU 35098、2TB/35963、4TB/35967、8TB/35971 没有写入。Specifications 写 Desktop form factor、Intel Atom Dual Core CPU at 1.8GHz with 2GB RAM、4 x 3.5” Hot swap SATA-II Server Class hard disk drives、RAID 0, 1, 10, 5, and 5+hot spare、2 x RJ45 10/100/1000Mbps、1 x USB 3.0 and 2 x USB 2.0 ports、iSCSI LUNs - up to 256 LUNs。外形 257mm x 176mm x 222mm，4 块盘重量 14.47 lbs (6.56 kg) with 4 x HDDs；0 盘的 3.95 kg 和 2 盘的 5.26 kg 没有写入。库内是 StorCenter px4-300d(12TB)，规格书型号名多了 Network Storage，容量用逗号而不是括号，不改名。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://i.sears.com/s/d/pdf/mp-tc/null/prod_ec_758903601",
+      "https://cdn2.guidessimo.com/view/477/477350-storcenter_px4300d.pdf",
+      "https://download.lenovo.com/lenovoemc/na/en/app/answers/detail/a_id/26380.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-03085",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "英方/info2soft",
+    "series": "IQN",
+    "model": "IQNY5V2",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "英方官网产品页和公开资料里没有 IQNY5V2。",
+    "basis": "检索 IQNY5V2。英方 i2Box、i2Box 备份一体机、i2Box 容灾一体机页面没有这个型号。旧版一体机 PDF 的规格表只有 i2BOXA 和 i2BOXB，没有 IQNY5V2，那两列的盘位和缓存没有写入。公开网页里 IQN 是 iSCSI Qualified Name 这个术语，不是这个型号。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.info2soft.cn/products/i2box",
+      "https://www.info2soft.cn/products/i2box-backup",
+      "https://www.info2soft.com/pdf/web/other/i2box-1.pdf",
+      "https://www.info2soft.cn/i2box"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-03084",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "英方/info2soft",
+    "series": "i2BoxD",
+    "model": "i2BoxD-SMB",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "英方阿里云店铺点了 i2BoxD-SMB 这个名字，但没有硬件规格表。",
+    "basis": "英方官网 i2Box 页面只写 1U、2U、4U 机型，没有 i2BoxD-SMB。旧 PDF 规格表是 i2BOXA、i2BOXB，盘位和缓存没有写入。上海英方软件在阿里云的店铺有商品名“英方实时备份一体机i2BoxD-SMB”，说明只有一句支持物理机、虚拟机和云计算平台，没有控制器、盘位或容量表，价格没有写入。经销商页面上的 i2BoxD-B、i2BoxD-C 是别的后缀，规格没有写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.info2soft.cn/products/i2box-backup",
+      "https://www.info2soft.com/pdf/web/other/i2box-1.pdf",
+      "https://market.aliyun.com/store/524611/list.html",
+      "https://www.gzmcrown.com/a/prolist/yingfang/list_160_2.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-03132",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "英特尔/Intel",
+    "series": "True Scale",
+    "model": "True Scale Fabric Switch 12200-18",
+    "disposition": "待核",
+    "official_model": "12200-18",
+    "source_kind": "官网",
+    "source_name": "Intel",
+    "page_url": "",
+    "pdf_url": "https://cdrdv2-public.intel.com/806362/PCN112841-00.pdf",
+    "fields": [
+      {
+        "section": "Product code",
+        "name": "Former Product Code",
+        "value": "12200-18"
+      },
+      {
+        "section": "Product code",
+        "name": "Product Description",
+        "value": "Intel® True Scale Fabric Edge Switch 1220018"
+      },
+      {
+        "section": "Regulatory label",
+        "name": "Ports",
+        "value": "18 Port"
+      },
+      {
+        "section": "Regulatory label",
+        "name": "Interface",
+        "value": "QDR InfiniBand Switch"
+      },
+      {
+        "section": "Regulatory label",
+        "name": "Regulatory Model Number",
+        "value": "12200-18"
+      },
+      {
+        "section": "Regulatory label",
+        "name": "Electrical Rating",
+        "value": "100-240VAC, 1.3A, 50/60Hz"
+      }
+    ],
+    "summary": "Intel PCN 把旧订货码 12200-18 标成 True Scale Fabric Edge Switch 1220018，铭牌写 18 Port QDR。",
+    "basis": "PCN 112841-00 正文表：Former Product Code 12200-18，Product Description Intel® True Scale Fabric Edge Switch 1220018。第 8 页 1220018 铭牌，QLogic 一侧写 18 Port、QDR InfiniBand Switch、Regulatory Model Number 12200-18、Electrical Rating 100-240VAC, 1.3A, 50/60Hz；Intel 一侧同样是 18 Port、Regulatory Model Numbers 12200-18、同样的电气额定值。36 口 12200 产品简介上的 36 口和 2.88Tbps 没有写入。库内是 True Scale Fabric Switch 12200-18，官方描述多了 Edge，新代码写成 1220018，不改名。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://cdrdv2-public.intel.com/806362/PCN112841-00.pdf",
+      "https://www.intel.com/content/dam/support/us/en/documents/network-and-i-o/fabric-products/TrueScale12000Switch_HWInstallGuide_G91928_04.pdf",
+      "https://xonstorage.z8.web.core.windows.net/pdf/intel_12200bs23mm_sup21manufacturerlinknew.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01330",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "豪威/PROWARE",
+    "series": "Fibre",
+    "model": "EP-2124S1/D1-FGSC",
+    "disposition": "完全匹配",
+    "official_model": "EP-2124S1/D1-FGSC",
+    "source_kind": "官网",
+    "source_name": "豪威存储",
+    "page_url": "http://www.proware.net.cn/product/product_ep-2124s1d1-fgsc.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品规格",
+        "name": "RAID控制器",
+        "value": "16G FC – 12Gb SAS"
+      },
+      {
+        "section": "产品规格",
+        "name": "控制器",
+        "value": "单控/双控"
+      },
+      {
+        "section": "产品规格",
+        "name": "主机连接接口",
+        "value": "每控制器标配：2口RJ45 万兆iSCSI接口 / 每控制器可选配2口或者4口 FC-AL (16G FC) / 每控制器可选配2口或者4口10Gb RJ45/SFP+"
+      },
+      {
+        "section": "产品规格",
+        "name": "硬盘连接接口",
+        "value": "12Gb SAS, 6Gb SATA HDD/SSD"
+      },
+      {
+        "section": "产品规格",
+        "name": "SAS扩充接口",
+        "value": "一个 / 二个 12Gb SAS (SFF-8644)"
+      },
+      {
+        "section": "产品规格",
+        "name": "串接硬盘数量",
+        "value": "最多可串600颗"
+      },
+      {
+        "section": "产品规格",
+        "name": "RAID处理器",
+        "value": "Intel 双核存储处理器"
+      },
+      {
+        "section": "产品规格",
+        "name": "内存",
+        "value": "4GB DDR4 ECC DIMM ，可扩至32GB (per controller)"
+      },
+      {
+        "section": "机箱",
+        "name": "外观",
+        "value": "19吋机架式2U高度"
+      },
+      {
+        "section": "机箱",
+        "name": "热抽取硬盘槽",
+        "value": "12"
+      },
+      {
+        "section": "机箱",
+        "name": "尺寸",
+        "value": "515(L) x 438 (W) x 88(H) mm"
+      },
+      {
+        "section": "机箱",
+        "name": "重量(不含硬盘)",
+        "value": "16.5 / 19 公斤"
+      }
+    ],
+    "summary": "豪威存储官网产品页规格表只有 EP-2124S1/D1-FGSC 一列，库内型号与表头相同。",
+    "basis": "豪威存储 proware.net.cn 分类页 Fibre 表把 EP-2124S1/D1-FGSC 放在 2U 12BAYS、16/32Gb FC – 12Gb SAS 这一格，并链到独立产品页。产品页标题是 EPICa Series EP-2124S1D1-FGSC，副标题 2U 12-Bay，规格表表头是 EP-2124S1/D1-FGSC。手机版和桌面版两份表一致：RAID控制器 16G FC – 12Gb SAS、单控/双控、Intel 双核存储处理器、内存 4GB DDR4 ECC 可扩至 32GB、2U、12 盘、尺寸 515(L) x 438(W) x 88(H) mm、不含硬盘 16.5 / 19 公斤。同页没有 S3、S5 的列。台湾站 legacy 清单把 2124 只列成 iSCSI，当前中文官网产品页有这一列，不按 legacy 清单删。页上 datasheet 链接 ep-2124s1d1-fgsc_scsc_cn.pdf 返回 404，规格按产品页表格抄。",
+    "confidence": "高",
+    "searched_urls": [
+      "http://www.proware.net.cn/product/product_ep-2124s1d1-fgsc.html",
+      "http://www.proware.net.cn/product/product_by_category_raid.html",
+      "https://www.proware.com.tw/en/product/product_by_category_raid.html",
+      "https://www.unifosa.com.tw/en/product/product_legacy_product_raid.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01331",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "豪威/PROWARE",
+    "series": "Fibre",
+    "model": "EP-2124S3/D3-FGSC",
+    "disposition": "完全匹配",
+    "official_model": "EP-2124S3/D3-FGSC",
+    "source_kind": "官网",
+    "source_name": "豪威存储",
+    "page_url": "http://www.proware.net.cn/product/product_ep-2124s3d3-fgsc.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品规格",
+        "name": "RAID控制器",
+        "value": "16G FC – 12Gb SAS"
+      },
+      {
+        "section": "产品规格",
+        "name": "控制器",
+        "value": "单控/双控"
+      },
+      {
+        "section": "产品规格",
+        "name": "主机连接接口",
+        "value": "每控制器标配：2口RJ45 万兆iSCSI接口 / 每控制器可选配2口或者4口 FC-AL (16G FC) / 每控制器可选配2口或者4口10Gb RJ45/SFP+"
+      },
+      {
+        "section": "产品规格",
+        "name": "硬盘连接接口",
+        "value": "12Gb SAS, 6Gb SATA HDD/SSD"
+      },
+      {
+        "section": "产品规格",
+        "name": "SAS扩充接口",
+        "value": "一个 / 二个 12Gb SAS (SFF-8644)"
+      },
+      {
+        "section": "产品规格",
+        "name": "串接硬盘数量",
+        "value": "最多可串600颗"
+      },
+      {
+        "section": "产品规格",
+        "name": "RAID处理器",
+        "value": "Intel 四核存储处理器"
+      },
+      {
+        "section": "产品规格",
+        "name": "内存",
+        "value": "4GB DDR4 ECC DIMM ，可扩至128GB (per controller)"
+      },
+      {
+        "section": "机箱",
+        "name": "外观",
+        "value": "19吋机架式2U高度"
+      },
+      {
+        "section": "机箱",
+        "name": "热抽取硬盘槽",
+        "value": "12"
+      },
+      {
+        "section": "机箱",
+        "name": "尺寸",
+        "value": "515(L) x 438 (W) x 88(H) mm"
+      },
+      {
+        "section": "机箱",
+        "name": "重量(不含硬盘)",
+        "value": "16.5 / 19 公斤"
+      }
+    ],
+    "summary": "豪威存储产品页规格表表头是 EP-2124S3/D3-FGSC，处理器和内存上限与 S1 档不同。",
+    "basis": "产品页标题 EPICa Series EP-2124S3D3-FGSC，副标题 2U 12-Bay，规格表表头 EP-2124S3/D3-FGSC。两份规格表一致：Intel 四核存储处理器，内存 4GB DDR4 ECC 可扩至 128GB，2U、12 盘、尺寸 515(L) x 438(W) x 88(H) mm、不含硬盘 16.5 / 19 公斤。S1 的双核和 32GB、S5 两份表互相矛盾的内存上限没有写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "http://www.proware.net.cn/product/product_ep-2124s3d3-fgsc.html",
+      "http://www.proware.net.cn/product/product_by_category_raid.html",
+      "https://www.proware.com.tw/en/product/product_by_category_raid.html",
+      "https://www.unifosa.com.tw/en/product/product_legacy_product_raid.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01332",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "豪威/PROWARE",
+    "series": "Fibre",
+    "model": "EP-2124S5/D5-FGSC",
+    "disposition": "完全匹配",
+    "official_model": "EP-2124S5/D5-FGSC",
+    "source_kind": "官网",
+    "source_name": "豪威存储",
+    "page_url": "http://www.proware.net.cn/product/product_ep-2124s5d5-fgsc.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品规格",
+        "name": "RAID控制器",
+        "value": "16G FC – 12Gb SAS"
+      },
+      {
+        "section": "产品规格",
+        "name": "控制器",
+        "value": "单控/双控"
+      },
+      {
+        "section": "产品规格",
+        "name": "主机连接接口",
+        "value": "每控制器标配：2口RJ45 万兆iSCSI接口 / 每控制器可选配2口或者4口 FC-AL (16G FC) / 每控制器可选配2口或者4口10Gb RJ45/SFP+"
+      },
+      {
+        "section": "产品规格",
+        "name": "硬盘连接接口",
+        "value": "12Gb SAS, 6Gb SATA HDD/SSD"
+      },
+      {
+        "section": "产品规格",
+        "name": "SAS扩充接口",
+        "value": "一个 / 二个 12Gb SAS (SFF-8644)"
+      },
+      {
+        "section": "产品规格",
+        "name": "串接硬盘数量",
+        "value": "最多可串600颗"
+      },
+      {
+        "section": "机箱",
+        "name": "外观",
+        "value": "19吋机架式2U高度"
+      },
+      {
+        "section": "机箱",
+        "name": "热抽取硬盘槽",
+        "value": "12"
+      },
+      {
+        "section": "机箱",
+        "name": "尺寸",
+        "value": "515(L) x 438 (W) x 88(H) mm"
+      },
+      {
+        "section": "机箱",
+        "name": "重量(不含硬盘)",
+        "value": "16.5 / 19 公斤"
+      },
+      {
+        "section": "产品规格",
+        "name": "管理埠",
+        "value": "1 x RJ11串行端口; 1 x RJ45以太网络端口"
+      },
+      {
+        "section": "机箱",
+        "name": "风扇",
+        "value": "4"
+      }
+    ],
+    "summary": "豪威存储产品页表头是 EP-2124S5/D5-FGSC，但同一页两份规格表的处理器和内存上限不一致。",
+    "basis": "产品页标题 EPICa Series EP-2124S5D5-FGSC，副标题 2U 12-Bay，规格表表头 EP-2124S5/D5-FGSC。同一页手机版和桌面版两份规格表，内存一格分别写成可扩至256GB和可扩至128GB，处理器一句分别是「可选八核处理器」和「可选八核处理」。这两格不一致，没有写入。 两份表都写 2U、12 盘、尺寸 515(L) x 438(W) x 88(H) mm、不含硬盘 16.5 / 19 公斤、RAID控制器 16G FC – 12Gb SAS。S1 的双核 32GB 和 S3 的四核 128GB 没有拿来填这台。",
+    "confidence": "中",
+    "searched_urls": [
+      "http://www.proware.net.cn/product/product_ep-2124s5d5-fgsc.html",
+      "http://www.proware.net.cn/product/product_by_category_raid.html",
+      "https://www.proware.com.tw/en/product/product_by_category_raid.html",
+      "https://www.unifosa.com.tw/en/product/product_legacy_product_raid.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01336",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "豪威/PROWARE",
+    "series": "Fibre",
+    "model": "EP-2264S1/D1-FGSC",
+    "disposition": "完全匹配",
+    "official_model": "EP-2264S1/D1-FGSC",
+    "source_kind": "官网",
+    "source_name": "豪威存储",
+    "page_url": "http://www.proware.net.cn/product/product_ep-2264s1d1-fgsc.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品规格",
+        "name": "RAID控制器",
+        "value": "16G FC – 12Gb SAS"
+      },
+      {
+        "section": "产品规格",
+        "name": "控制器",
+        "value": "单控/双控"
+      },
+      {
+        "section": "产品规格",
+        "name": "主机连接接口",
+        "value": "每控制器标配：2口RJ45 万兆iSCSI接口 / 每控制器可选配2口或者4口 FC-AL (16G FC) / 每控制器可选配2口或者4口10Gb RJ45/SFP+"
+      },
+      {
+        "section": "产品规格",
+        "name": "硬盘连接接口",
+        "value": "12Gb SAS, 6Gb SATA HDD/SSD"
+      },
+      {
+        "section": "产品规格",
+        "name": "SAS扩充接口",
+        "value": "一个 / 二个 12Gb SAS (SFF-8644)"
+      },
+      {
+        "section": "产品规格",
+        "name": "串接硬盘数量",
+        "value": "最多可串600颗"
+      },
+      {
+        "section": "产品规格",
+        "name": "RAID处理器",
+        "value": "Intel 双核存储处理器"
+      },
+      {
+        "section": "产品规格",
+        "name": "内存",
+        "value": "4GB DDR4 ECC DIMM ，可扩至32GB (per controller)"
+      },
+      {
+        "section": "机箱",
+        "name": "外观",
+        "value": "19吋机架式2U高度"
+      },
+      {
+        "section": "机箱",
+        "name": "热抽取硬盘槽",
+        "value": "26*2.5寸"
+      },
+      {
+        "section": "机箱",
+        "name": "重量(不含硬盘)",
+        "value": "16.5 / 19 公斤"
+      },
+      {
+        "section": "产品规格",
+        "name": "管理埠",
+        "value": "1 x RJ11串行端口; 1 x RJ45以太网络端口"
+      }
+    ],
+    "summary": "豪威存储产品页把 EP-2264S1/D1-FGSC 写成 2U 26 盘，分类表却把它放在 2U 24 盘那一行。",
+    "basis": "分类页 Fibre 表的 2U 24BAYS 格子里同时列出 EP-2243S2/D2-FGSC 和 EP-2264S1/D1-FGSC。本型号产品页副标题是 2U 26-Bay，摘要写可装 26 颗 2.5 寸硬盘，两份规格表的热抽取硬盘槽都是 26*2.5寸，处理器都是 Intel 双核存储处理器，内存都是 4GB 可扩至 32GB。深度两份表不一致：一份 515(L) x 438(W) x 88(H) mm，另一份 491(L) x 438(W) x 88(H) mm，尺寸没有写入。EP-2243 的 24 盘没有写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "http://www.proware.net.cn/product/product_ep-2264s1d1-fgsc.html",
+      "http://www.proware.net.cn/product/product_by_category_raid.html",
+      "https://www.proware.com.tw/en/product/product_by_category_raid.html",
+      "https://www.unifosa.com.tw/en/product/product_legacy_product_raid.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01337",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "豪威/PROWARE",
+    "series": "Fibre",
+    "model": "EP-2264S3/D3-FGSC",
+    "disposition": "完全匹配",
+    "official_model": "EP-2264S3/D3-FGSC",
+    "source_kind": "官网",
+    "source_name": "豪威存储",
+    "page_url": "http://www.proware.net.cn/product/product_ep-2264s3d3-fgsc.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品规格",
+        "name": "RAID控制器",
+        "value": "16G FC – 12Gb SAS"
+      },
+      {
+        "section": "产品规格",
+        "name": "控制器",
+        "value": "单控/双控"
+      },
+      {
+        "section": "产品规格",
+        "name": "主机连接接口",
+        "value": "每控制器标配：2口RJ45 万兆iSCSI接口 / 每控制器可选配2口或者4口 FC-AL (16G FC) / 每控制器可选配2口或者4口10Gb RJ45/SFP+"
+      },
+      {
+        "section": "产品规格",
+        "name": "硬盘连接接口",
+        "value": "12Gb SAS, 6Gb SATA HDD/SSD"
+      },
+      {
+        "section": "产品规格",
+        "name": "SAS扩充接口",
+        "value": "一个 / 二个 12Gb SAS (SFF-8644)"
+      },
+      {
+        "section": "产品规格",
+        "name": "串接硬盘数量",
+        "value": "最多可串600颗"
+      },
+      {
+        "section": "产品规格",
+        "name": "RAID处理器",
+        "value": "Intel 四核存储处理器"
+      },
+      {
+        "section": "产品规格",
+        "name": "内存",
+        "value": "4GB DDR4 ECC DIMM ，可扩至128GB (per controller)"
+      },
+      {
+        "section": "机箱",
+        "name": "外观",
+        "value": "19吋机架式2U高度"
+      },
+      {
+        "section": "机箱",
+        "name": "热抽取硬盘槽",
+        "value": "26*2.5寸"
+      },
+      {
+        "section": "机箱",
+        "name": "尺寸",
+        "value": "515(L) x 438 (W) x 88(H) mm"
+      },
+      {
+        "section": "机箱",
+        "name": "重量(不含硬盘)",
+        "value": "16.5 / 19 公斤"
+      }
+    ],
+    "summary": "豪威存储规格表把 EP-2264S3/D3-FGSC 写成 26 个 2.5 寸盘位，页头副标题却写成 2U 12-Bay。",
+    "basis": "产品页标题 EPICa Series EP-2264S3D3-FGSC。页头副标题写 2U 12-Bay，摘要和两份规格表都写 26 颗 2.5 寸：热抽取硬盘槽 26*2.5寸，外观 19吋机架式2U高度，尺寸两份表都是 515(L) x 438(W) x 88(H) mm。处理器 Intel 四核存储处理器，内存 4GB 可扩至 128GB，不含硬盘 16.5 / 19 公斤。盘位数按规格表抄。S1 的 32GB 和 S5 两份表互相矛盾的内存上限没有写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "http://www.proware.net.cn/product/product_ep-2264s3d3-fgsc.html",
+      "http://www.proware.net.cn/product/product_by_category_raid.html",
+      "https://www.proware.com.tw/en/product/product_by_category_raid.html",
+      "https://www.unifosa.com.tw/en/product/product_legacy_product_raid.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01338",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "豪威/PROWARE",
+    "series": "Fibre",
+    "model": "EP-2264S5/D5-FGSC",
+    "disposition": "完全匹配",
+    "official_model": "EP-2264S5/D5-FGSC",
+    "source_kind": "官网",
+    "source_name": "豪威存储",
+    "page_url": "http://www.proware.net.cn/product/product_ep-2264s5d5-fgsc.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品规格",
+        "name": "RAID控制器",
+        "value": "16G FC – 12Gb SAS"
+      },
+      {
+        "section": "产品规格",
+        "name": "控制器",
+        "value": "单控/双控"
+      },
+      {
+        "section": "产品规格",
+        "name": "主机连接接口",
+        "value": "每控制器标配：2口RJ45 万兆iSCSI接口 / 每控制器可选配2口或者4口 FC-AL (16G FC) / 每控制器可选配2口或者4口10Gb RJ45/SFP+"
+      },
+      {
+        "section": "产品规格",
+        "name": "硬盘连接接口",
+        "value": "12Gb SAS, 6Gb SATA HDD/SSD"
+      },
+      {
+        "section": "产品规格",
+        "name": "SAS扩充接口",
+        "value": "一个 / 二个 12Gb SAS (SFF-8644)"
+      },
+      {
+        "section": "产品规格",
+        "name": "串接硬盘数量",
+        "value": "最多可串600颗"
+      },
+      {
+        "section": "产品规格",
+        "name": "RAID处理器",
+        "value": "Intel 四核存储处理器,可选八核处理"
+      },
+      {
+        "section": "机箱",
+        "name": "外观",
+        "value": "19吋机架式2U高度"
+      },
+      {
+        "section": "机箱",
+        "name": "热抽取硬盘槽",
+        "value": "26*2.5寸"
+      },
+      {
+        "section": "机箱",
+        "name": "尺寸",
+        "value": "515(L) x 438 (W) x 88(H) mm"
+      },
+      {
+        "section": "机箱",
+        "name": "重量(不含硬盘)",
+        "value": "16.5 / 19 公斤"
+      },
+      {
+        "section": "产品规格",
+        "name": "管理埠",
+        "value": "1 x RJ11串行端口; 1 x RJ45以太网络端口"
+      }
+    ],
+    "summary": "豪威存储产品页表头是 EP-2264S5/D5-FGSC，两份规格表的内存上限一个写 256GB、一个写 128GB。",
+    "basis": "产品页标题 EPICa Series EP-2264S5D5-FGSC，副标题 2U 26-Bay，规格表表头 EP-2264S5/D5-FGSC。两份表的处理器都写成「Intel 四核存储处理器,可选八核处理」，句末没有「器」。内存一格手机版是可扩至 256GB，桌面版是可扩至 128GB，没有写入。两份表都写热抽取硬盘槽 26*2.5寸、尺寸 515(L) x 438(W) x 88(H) mm、不含硬盘 16.5 / 19 公斤。",
+    "confidence": "中",
+    "searched_urls": [
+      "http://www.proware.net.cn/product/product_ep-2264s5d5-fgsc.html",
+      "http://www.proware.net.cn/product/product_by_category_raid.html",
+      "https://www.proware.com.tw/en/product/product_by_category_raid.html",
+      "https://www.unifosa.com.tw/en/product/product_legacy_product_raid.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01341",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "豪威/PROWARE",
+    "series": "Fibre",
+    "model": "EP-3164S1/D1-FGSC",
+    "disposition": "完全匹配",
+    "official_model": "EP-3164S1/D1-FGSC",
+    "source_kind": "官网",
+    "source_name": "豪威存储",
+    "page_url": "http://www.proware.net.cn/product/product_ep-3164s1d1-fgsc.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品规格",
+        "name": "RAID控制器",
+        "value": "16G FC – 12Gb SAS"
+      },
+      {
+        "section": "产品规格",
+        "name": "控制器",
+        "value": "单控/双控"
+      },
+      {
+        "section": "产品规格",
+        "name": "主机连接接口",
+        "value": "每控制器标配：2口RJ45 万兆iSCSI接口 / 每控制器可选配2口或者4口 FC-AL (16G FC) / 每控制器可选配2口或者4口10Gb RJ45/SFP+"
+      },
+      {
+        "section": "产品规格",
+        "name": "硬盘连接接口",
+        "value": "12Gb SAS, 6Gb SATA HDD/SSD"
+      },
+      {
+        "section": "产品规格",
+        "name": "SAS扩充接口",
+        "value": "一个 / 二个 12Gb SAS (SFF-8644)"
+      },
+      {
+        "section": "产品规格",
+        "name": "串接硬盘数量",
+        "value": "最多可串600颗"
+      },
+      {
+        "section": "产品规格",
+        "name": "RAID处理器",
+        "value": "Intel 双核存储处理器"
+      },
+      {
+        "section": "产品规格",
+        "name": "内存",
+        "value": "4GB DDR4 ECC DIMM ，可扩至32GB (per controller)"
+      },
+      {
+        "section": "机箱",
+        "name": "外观",
+        "value": "19吋机架式3U高度"
+      },
+      {
+        "section": "机箱",
+        "name": "热抽取硬盘槽",
+        "value": "16"
+      },
+      {
+        "section": "机箱",
+        "name": "尺寸",
+        "value": "515(L) x 438 (W) x 131(H) mm"
+      },
+      {
+        "section": "机箱",
+        "name": "重量(不含硬盘)",
+        "value": "22 / 24 公斤"
+      }
+    ],
+    "summary": "豪威存储产品页规格表只有 EP-3164S1/D1-FGSC 一列，写成 3U 16 盘、双核、内存可扩至 32GB。",
+    "basis": "产品页标题 EPICa Series EP-3164S1D1-FGSC，副标题 3U 16-Bay，规格表表头 EP-3164S1/D1-FGSC。两份规格表一致：Intel 双核存储处理器，内存 4GB DDR4 ECC 可扩至 32GB，16 盘，尺寸 515(L) x 438(W) x 131(H) mm，不含硬盘 22 / 24 公斤。分类页同格的 EP-3163S2/D2-FGSC 没有写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "http://www.proware.net.cn/product/product_ep-3164s1d1-fgsc.html",
+      "http://www.proware.net.cn/product/product_by_category_raid.html",
+      "https://www.proware.com.tw/en/product/product_by_category_raid.html",
+      "https://www.unifosa.com.tw/en/product/product_legacy_product_raid.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01342",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "豪威/PROWARE",
+    "series": "Fibre",
+    "model": "EP-3164S3/D3-FGSC",
+    "disposition": "完全匹配",
+    "official_model": "EP-3164S3/D3-FGSC",
+    "source_kind": "官网",
+    "source_name": "豪威存储",
+    "page_url": "http://www.proware.net.cn/product/product_ep-3164s3d3-fgsc.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品规格",
+        "name": "RAID控制器",
+        "value": "16G FC – 12Gb SAS"
+      },
+      {
+        "section": "产品规格",
+        "name": "控制器",
+        "value": "单控/双控"
+      },
+      {
+        "section": "产品规格",
+        "name": "主机连接接口",
+        "value": "每控制器标配：2口RJ45 万兆iSCSI接口 / 每控制器可选配2口或者4口 FC-AL (16G FC) / 每控制器可选配2口或者4口10Gb RJ45/SFP+"
+      },
+      {
+        "section": "产品规格",
+        "name": "硬盘连接接口",
+        "value": "12Gb SAS, 6Gb SATA HDD/SSD"
+      },
+      {
+        "section": "产品规格",
+        "name": "SAS扩充接口",
+        "value": "一个 / 二个 12Gb SAS (SFF-8644)"
+      },
+      {
+        "section": "产品规格",
+        "name": "串接硬盘数量",
+        "value": "最多可串600颗"
+      },
+      {
+        "section": "产品规格",
+        "name": "RAID处理器",
+        "value": "Intel 四核存储处理器"
+      },
+      {
+        "section": "产品规格",
+        "name": "内存",
+        "value": "4GB DDR4 ECC DIMM ，可扩至128GB (per controller)"
+      },
+      {
+        "section": "机箱",
+        "name": "外观",
+        "value": "19吋机架式3U高度"
+      },
+      {
+        "section": "机箱",
+        "name": "热抽取硬盘槽",
+        "value": "16"
+      },
+      {
+        "section": "机箱",
+        "name": "尺寸",
+        "value": "515(L) x 438 (W) x 131(H) mm"
+      },
+      {
+        "section": "机箱",
+        "name": "重量(不含硬盘)",
+        "value": "22 / 24 公斤"
+      }
+    ],
+    "summary": "豪威存储产品页规格表表头是 EP-3164S3/D3-FGSC，内存上限写到 128GB，高于同系列 S1。",
+    "basis": "产品页标题 EPICa Series EP-3164S3D3-FGSC，副标题 3U 16-Bay，规格表表头 EP-3164S3/D3-FGSC。两份规格表一致：Intel 四核存储处理器，内存 4GB 可扩至 128GB，16 盘，尺寸 515(L) x 438(W) x 131(H) mm，不含硬盘 22 / 24 公斤。S1 的 32GB 和 S5 两份表不一致的内存上限没有写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "http://www.proware.net.cn/product/product_ep-3164s3d3-fgsc.html",
+      "http://www.proware.net.cn/product/product_by_category_raid.html",
+      "https://www.proware.com.tw/en/product/product_by_category_raid.html",
+      "https://www.unifosa.com.tw/en/product/product_legacy_product_raid.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01343",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "豪威/PROWARE",
+    "series": "Fibre",
+    "model": "EP-3164S5/D5-FGSC",
+    "disposition": "完全匹配",
+    "official_model": "EP-3164S5/D5-FGSC",
+    "source_kind": "官网",
+    "source_name": "豪威存储",
+    "page_url": "http://www.proware.net.cn/product/product_ep-3164s5d5-fgsc.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品规格",
+        "name": "RAID控制器",
+        "value": "16G FC – 12Gb SAS"
+      },
+      {
+        "section": "产品规格",
+        "name": "控制器",
+        "value": "单控/双控"
+      },
+      {
+        "section": "产品规格",
+        "name": "主机连接接口",
+        "value": "每控制器标配：2口RJ45 万兆iSCSI接口 / 每控制器可选配2口或者4口 FC-AL (16G FC) / 每控制器可选配2口或者4口10Gb RJ45/SFP+"
+      },
+      {
+        "section": "产品规格",
+        "name": "硬盘连接接口",
+        "value": "12Gb SAS, 6Gb SATA HDD/SSD"
+      },
+      {
+        "section": "产品规格",
+        "name": "SAS扩充接口",
+        "value": "一个 / 二个 12Gb SAS (SFF-8644)"
+      },
+      {
+        "section": "产品规格",
+        "name": "串接硬盘数量",
+        "value": "最多可串600颗"
+      },
+      {
+        "section": "机箱",
+        "name": "外观",
+        "value": "19吋机架式3U高度"
+      },
+      {
+        "section": "机箱",
+        "name": "热抽取硬盘槽",
+        "value": "16"
+      },
+      {
+        "section": "机箱",
+        "name": "尺寸",
+        "value": "515(L) x 438 (W) x 131(H) mm"
+      },
+      {
+        "section": "机箱",
+        "name": "重量(不含硬盘)",
+        "value": "22 / 24 公斤"
+      },
+      {
+        "section": "产品规格",
+        "name": "管理埠",
+        "value": "1 x RJ11串行端口; 1 x RJ45以太网络端口"
+      },
+      {
+        "section": "机箱",
+        "name": "风扇",
+        "value": "4"
+      }
+    ],
+    "summary": "豪威存储产品页表头是 EP-3164S5/D5-FGSC，两份规格表的处理器写法和内存上限不一致。",
+    "basis": "产品页标题 EPICa Series EP-3164S5D5-FGSC，副标题 3U 16-Bay，规格表表头 EP-3164S5/D5-FGSC。同一页手机版和桌面版两份规格表，内存一格分别写成可扩至256GB和可扩至128GB，处理器一句分别是「可选八核处理器」和「可选八核处理」。这两格不一致，没有写入。 两份表都写 3U、16 盘、尺寸 515(L) x 438(W) x 131(H) mm、不含硬盘 22 / 24 公斤。",
+    "confidence": "中",
+    "searched_urls": [
+      "http://www.proware.net.cn/product/product_ep-3164s5d5-fgsc.html",
+      "http://www.proware.net.cn/product/product_by_category_raid.html",
+      "https://www.proware.com.tw/en/product/product_by_category_raid.html",
+      "https://www.unifosa.com.tw/en/product/product_legacy_product_raid.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01344",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "豪威/PROWARE",
+    "series": "Fibre",
+    "model": "EP-4244S1/D1-FGSC",
+    "disposition": "完全匹配",
+    "official_model": "EP-4244S1/D1-FGSC",
+    "source_kind": "官网",
+    "source_name": "豪威存储",
+    "page_url": "http://www.proware.net.cn/product/product_ep-4244s1d1-fgsc.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品规格",
+        "name": "RAID控制器",
+        "value": "16G FC – 12Gb SAS"
+      },
+      {
+        "section": "产品规格",
+        "name": "控制器",
+        "value": "单控/双控"
+      },
+      {
+        "section": "产品规格",
+        "name": "主机连接接口",
+        "value": "每控制器标配：2口RJ45 万兆iSCSI接口 / 每控制器可选配2口或者4口 FC-AL (16G FC) / 每控制器可选配2口或者4口10Gb RJ45/SFP+"
+      },
+      {
+        "section": "产品规格",
+        "name": "硬盘连接接口",
+        "value": "12Gb SAS, 6Gb SATA HDD/SSD"
+      },
+      {
+        "section": "产品规格",
+        "name": "SAS扩充接口",
+        "value": "一个 / 二个 12Gb SAS (SFF-8644)"
+      },
+      {
+        "section": "产品规格",
+        "name": "串接硬盘数量",
+        "value": "最多可串600颗"
+      },
+      {
+        "section": "产品规格",
+        "name": "RAID处理器",
+        "value": "Intel 双核存储处理器"
+      },
+      {
+        "section": "产品规格",
+        "name": "内存",
+        "value": "4GB DDR4 ECC DIMM ，可扩至32GB (per controller)"
+      },
+      {
+        "section": "机箱",
+        "name": "外观",
+        "value": "19吋机架式4U高度"
+      },
+      {
+        "section": "机箱",
+        "name": "热抽取硬盘槽",
+        "value": "24"
+      },
+      {
+        "section": "机箱",
+        "name": "尺寸",
+        "value": "515(L) x 438 (W) x 171(H) mm"
+      },
+      {
+        "section": "机箱",
+        "name": "重量(不含硬盘)",
+        "value": "28.2 / 32.5 公斤"
+      }
+    ],
+    "summary": "豪威存储产品页规格表只有 EP-4244S1/D1-FGSC 一列，写成 4U 24 盘、双核、内存可扩至 32GB。",
+    "basis": "产品页标题 EPICa Series EP-4244S1D1-FGSC，副标题 4U 24-Bay，规格表表头 EP-4244S1/D1-FGSC。两份规格表一致：Intel 双核存储处理器，内存 4GB 可扩至 32GB，24 盘，尺寸 515(L) x 438(W) x 171(H) mm，不含硬盘 28.2 / 32.5 公斤。S3、S5 的处理器和内存没有写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "http://www.proware.net.cn/product/product_ep-4244s1d1-fgsc.html",
+      "http://www.proware.net.cn/product/product_by_category_raid.html",
+      "https://www.proware.com.tw/en/product/product_by_category_raid.html",
+      "https://www.unifosa.com.tw/en/product/product_legacy_product_raid.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01345",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "豪威/PROWARE",
+    "series": "Fibre",
+    "model": "EP-4244S3/D3-FGSC",
+    "disposition": "完全匹配",
+    "official_model": "EP-4244S3/D3-FGSC",
+    "source_kind": "官网",
+    "source_name": "豪威存储",
+    "page_url": "http://www.proware.net.cn/product/product_ep-4244s3d3-fgsc.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品规格",
+        "name": "RAID控制器",
+        "value": "16G FC – 12Gb SAS"
+      },
+      {
+        "section": "产品规格",
+        "name": "控制器",
+        "value": "单控/双控"
+      },
+      {
+        "section": "产品规格",
+        "name": "主机连接接口",
+        "value": "每控制器标配：2口RJ45 万兆iSCSI接口 / 每控制器可选配2口或者4口 FC-AL (16G FC) / 每控制器可选配2口或者4口10Gb RJ45/SFP+"
+      },
+      {
+        "section": "产品规格",
+        "name": "硬盘连接接口",
+        "value": "12Gb SAS, 6Gb SATA HDD/SSD"
+      },
+      {
+        "section": "产品规格",
+        "name": "SAS扩充接口",
+        "value": "一个 / 二个 12Gb SAS (SFF-8644)"
+      },
+      {
+        "section": "产品规格",
+        "name": "串接硬盘数量",
+        "value": "最多可串600颗"
+      },
+      {
+        "section": "产品规格",
+        "name": "RAID处理器",
+        "value": "Intel 四核存储处理器"
+      },
+      {
+        "section": "产品规格",
+        "name": "内存",
+        "value": "4GB DDR4 ECC DIMM ，可扩至128GB (per controller)"
+      },
+      {
+        "section": "机箱",
+        "name": "外观",
+        "value": "19吋机架式4U高度"
+      },
+      {
+        "section": "机箱",
+        "name": "热抽取硬盘槽",
+        "value": "24"
+      },
+      {
+        "section": "机箱",
+        "name": "尺寸",
+        "value": "515(L) x 438 (W) x 171(H) mm"
+      },
+      {
+        "section": "机箱",
+        "name": "重量(不含硬盘)",
+        "value": "28.2 / 32.5 公斤"
+      }
+    ],
+    "summary": "豪威存储产品页规格表表头是 EP-4244S3/D3-FGSC；手机版重量多了一个「斤」字。",
+    "basis": "产品页标题 EPICa Series EP-4244S3D3-FGSC，副标题 4U 24-Bay，规格表表头 EP-4244S3/D3-FGSC。两份表的处理器都是 Intel 四核存储处理器，内存都是 4GB 可扩至 128GB，24 盘，尺寸都是 515(L) x 438(W) x 171(H) mm。重量数字都是 28.2 / 32.5，桌面版单位写「公斤」，手机版写成「公斤斤」。重量按桌面版「28.2 / 32.5 公斤」抄。S1 的 32GB 和 S5 互相矛盾的内存上限没有写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "http://www.proware.net.cn/product/product_ep-4244s3d3-fgsc.html",
+      "http://www.proware.net.cn/product/product_by_category_raid.html",
+      "https://www.proware.com.tw/en/product/product_by_category_raid.html",
+      "https://www.unifosa.com.tw/en/product/product_legacy_product_raid.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-01346",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "豪威/PROWARE",
+    "series": "Fibre",
+    "model": "EP-4244S5/D5-FGSC",
+    "disposition": "完全匹配",
+    "official_model": "EP-4244S5/D5-FGSC",
+    "source_kind": "官网",
+    "source_name": "豪威存储",
+    "page_url": "http://www.proware.net.cn/product/product_ep-4244s5d5-fgsc.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品规格",
+        "name": "RAID控制器",
+        "value": "16G FC – 12Gb SAS"
+      },
+      {
+        "section": "产品规格",
+        "name": "控制器",
+        "value": "单控/双控"
+      },
+      {
+        "section": "产品规格",
+        "name": "主机连接接口",
+        "value": "每控制器标配：2口RJ45 万兆iSCSI接口 / 每控制器可选配2口或者4口 FC-AL (16G FC) / 每控制器可选配2口或者4口10Gb RJ45/SFP+"
+      },
+      {
+        "section": "产品规格",
+        "name": "硬盘连接接口",
+        "value": "12Gb SAS, 6Gb SATA HDD/SSD"
+      },
+      {
+        "section": "产品规格",
+        "name": "SAS扩充接口",
+        "value": "一个 / 二个 12Gb SAS (SFF-8644)"
+      },
+      {
+        "section": "产品规格",
+        "name": "串接硬盘数量",
+        "value": "最多可串600颗"
+      },
+      {
+        "section": "机箱",
+        "name": "外观",
+        "value": "19吋机架式4U高度"
+      },
+      {
+        "section": "机箱",
+        "name": "热抽取硬盘槽",
+        "value": "24"
+      },
+      {
+        "section": "机箱",
+        "name": "尺寸",
+        "value": "515(L) x 438 (W) x 171(H) mm"
+      },
+      {
+        "section": "产品规格",
+        "name": "管理埠",
+        "value": "1 x RJ11串行端口; 1 x RJ45以太网络端口"
+      },
+      {
+        "section": "机箱",
+        "name": "风扇",
+        "value": "4"
+      },
+      {
+        "section": "机箱",
+        "name": "热抽取电源供应器",
+        "value": "770W x 2 (80 PLUS 铂金认证)"
+      }
+    ],
+    "summary": "豪威存储产品页表头是 EP-4244S5/D5-FGSC，处理器、内存和重量单位在两份规格表里不一致。",
+    "basis": "产品页标题 EPICa Series EP-4244S5D5-FGSC，副标题 4U 24-Bay，规格表表头 EP-4244S5/D5-FGSC。同一页手机版和桌面版两份规格表，内存一格分别写成可扩至256GB和可扩至128GB，处理器一句分别是「可选八核处理器」和「可选八核处理」。这两格不一致，没有写入。 重量一份写 28.2 / 32.5 公斤，另一份写成 28.2 / 32.5 公斤斤，重量没有写入。两份表都写 4U、24 盘、尺寸 515(L) x 438(W) x 171(H) mm。",
+    "confidence": "中",
+    "searched_urls": [
+      "http://www.proware.net.cn/product/product_ep-4244s5d5-fgsc.html",
+      "http://www.proware.net.cn/product/product_by_category_raid.html",
+      "https://www.proware.com.tw/en/product/product_by_category_raid.html",
+      "https://www.unifosa.com.tw/en/product/product_legacy_product_raid.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00379",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "超云/SuperCloud",
+    "series": "CS",
+    "model": "CS13000",
+    "disposition": "完全匹配",
+    "official_model": "CS13000",
+    "source_kind": "官网",
+    "source_name": "超云",
+    "page_url": "https://www.chinasupercloud.com/product/detail?productid=c7232b94-cb2e-415d-a860-115e28cb36e5",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "技术规格",
+        "name": "产品名称",
+        "value": "并行分布式集群存储CS13000"
+      },
+      {
+        "section": "技术规格",
+        "name": "节点规格",
+        "value": "4U24bay；4U36bay"
+      },
+      {
+        "section": "技术规格",
+        "name": "节点类型",
+        "value": "统一节点"
+      },
+      {
+        "section": "技术规格",
+        "name": "存储处理器",
+        "value": "多核64位处理器"
+      },
+      {
+        "section": "技术规格",
+        "name": "高速缓存",
+        "value": "标配64GB ，最大1TB"
+      },
+      {
+        "section": "技术规格",
+        "name": "主机接口类型",
+        "value": "可选配：1Gb、10Gb、InfiniBand"
+      },
+      {
+        "section": "技术规格",
+        "name": "磁盘接口",
+        "value": "SATA/SAS/SSD"
+      },
+      {
+        "section": "技术规格",
+        "name": "支持数据容量",
+        "value": "≥2EB（集群最大可支持12000个节点；一个集群最大支持128个恢复组，每个恢复组纠删码模式下最大支持32个节点）"
+      },
+      {
+        "section": "技术规格",
+        "name": "数据可靠性",
+        "value": "2、3副本、纠删码N+1到N+3；"
+      },
+      {
+        "section": "技术规格",
+        "name": "支持协议",
+        "value": "NFS、CIFS、FTP、Swift、linux客户端 兼容POSIX标准接口"
+      },
+      {
+        "section": "技术规格",
+        "name": "物理尺寸",
+        "value": "A24/A36：长 679mm 宽 483mm 高 174mm"
+      },
+      {
+        "section": "技术规格",
+        "name": "电气参数",
+        "value": "100V AC～120V AC或 200V AC～240V AC"
+      }
+    ],
+    "summary": "超云官网产品页标题是分布式存储 CS13000，技术规格表产品名称是并行分布式集群存储CS13000。",
+    "basis": "浏览器打开超云产品页，二级标题为分布式存储 CS13000。技术规格表产品名称单元格是并行分布式集群存储CS13000。节点规格分两列 4U24bay 与 4U36bay，其余行是同一产品的共用值：统一节点、多核64位处理器、标配64GB，最大1TB、主机接口可选 1Gb、10Gb、InfiniBand、磁盘 SATA/SAS/SSD、容量 ≥2EB。核心能力正文里的单集群 ≥4096 个节点与规格表 12000 个节点不是同一句，4096 没有写入。华安云转载表写标配 32GB，与官网 64GB 不一致，没有采用。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.chinasupercloud.com/product/detail?productid=c7232b94-cb2e-415d-a860-115e28cb36e5",
+      "https://www.chinasupercloud.com/product/search",
+      "http://huaanyun.cn/service/cun/jqc/139.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00380",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "超云/SuperCloud",
+    "series": "CS",
+    "model": "CS13000 CC C86",
+    "disposition": "完全匹配",
+    "official_model": "CS13000 CC C86",
+    "source_kind": "官网",
+    "source_name": "超云",
+    "page_url": "https://www.chinasupercloud.com/product/detail?productid=85e81224-71e3-432b-a60d-9774712e0c21",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "技术规格",
+        "name": "节点规格",
+        "value": "2U12bay、2U24bay；4U24bay、4U36bay、4U60bay"
+      },
+      {
+        "section": "技术规格",
+        "name": "节点类型",
+        "value": "统一节点"
+      },
+      {
+        "section": "技术规格",
+        "name": "存储处理器",
+        "value": "多核64位处理器"
+      },
+      {
+        "section": "技术规格",
+        "name": "高速缓存",
+        "value": "标配128GB ，最大2TB"
+      },
+      {
+        "section": "技术规格",
+        "name": "主机接口类型",
+        "value": "可选配：1Gb、10Gb、25GB、40GB、100GB 等"
+      },
+      {
+        "section": "技术规格",
+        "name": "磁盘接口",
+        "value": "SATA HDD、SAS HDD 、SATA SSD 、SAS SSD 、NVME SSD"
+      },
+      {
+        "section": "技术规格",
+        "name": "文件存储类型",
+        "value": "块存储、文件存储、对象存储、大数据"
+      },
+      {
+        "section": "技术规格",
+        "name": "数据可靠性",
+        "value": "2-8 个副本，N+M 纠删码（N、M 最多支持 10）；"
+      },
+      {
+        "section": "技术规格",
+        "name": "支持协议",
+        "value": "NFS、CIFS、iSCSI、FC、S3、FTP、Swift、RBD、WebDAV、HDFS、CSI 兼容POSIX标准接口"
+      },
+      {
+        "section": "技术规格",
+        "name": "底层系统",
+        "value": "Centos、麒麟 KylinOS、统信 UOS"
+      },
+      {
+        "section": "技术规格",
+        "name": "物理尺寸",
+        "value": "A24/A36：长 679mm 宽 483mm 高 174mm"
+      },
+      {
+        "section": "产品概述",
+        "name": "型号写法",
+        "value": "CS13000 CC/C86"
+      }
+    ],
+    "summary": "超云该产品页二级标题就是 CS13000 CC C86，概述里写成 CS13000 CC/C86。",
+    "basis": "浏览器打开的产品页二级标题是 CS13000 CC C86，概述写 CS13000 CC/C86。技术规格表在这一页上，缓存是标配128GB、最大2TB，节点含 2U12bay、2U24bay 和 4U24bay、4U36bay、4U60bay。表内产品名称单元格仍写分布式集群存储CS13000，没有再写 CC C86，所以置信度取中。CS13000 基础型号页的标配64GB和 4U24/4U36 两列没有写入这一条。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.chinasupercloud.com/product/detail?productid=85e81224-71e3-432b-a60d-9774712e0c21",
+      "https://www.chinasupercloud.com/product/search",
+      "https://www.chinasupercloud.com/product/detail?productid=c7232b94-cb2e-415d-a860-115e28cb36e5"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00381",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "超云/SuperCloud",
+    "series": "NS",
+    "model": "NS5000V G3",
+    "disposition": "完全匹配",
+    "official_model": "NS5000V G3",
+    "source_kind": "官网",
+    "source_name": "超云",
+    "page_url": "https://www.chinasupercloud.com/product/detail?productid=4adc1437-c14d-4bbb-9cbb-4c7eee2c4362",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品特性",
+        "name": "控制器",
+        "value": "最新一代 Active-Active 高性能双活控制器"
+      },
+      {
+        "section": "产品特性",
+        "name": "高速缓存与磁盘",
+        "value": "双控可扩展 4TB 高速缓存及数千块磁盘"
+      },
+      {
+        "section": "产品特性",
+        "name": "存储模式",
+        "value": "同时支持全闪存及混合闪存两种存储模式"
+      },
+      {
+        "section": "核心能力",
+        "name": "架构",
+        "value": "无NAS机头架构"
+      },
+      {
+        "section": "核心能力",
+        "name": "处理器",
+        "value": "每控制器2颗12核2.3GHz处理器"
+      },
+      {
+        "section": "核心能力",
+        "name": "协议",
+        "value": "FC-SAN（FCP）、NAS（NFS\\CIFS）、IP-SAN（iSCSI）、FTP协议、S3协议"
+      },
+      {
+        "section": "核心能力",
+        "name": "冗余",
+        "value": "SAN控制器及NAS控制器都可以为冗余配置（皆为多控）"
+      }
+    ],
+    "summary": "超云产品页标题是集中式存储 NS5000V G3，正文写了双控缓存和每控制器处理器。",
+    "basis": "浏览器打开的产品页二级标题是集中式存储 NS5000V G3。产品特性写双控可扩展 4TB 高速缓存及数千块磁盘，同时支持全闪存及混合闪存。核心能力写无NAS机头架构，每控制器2颗12核2.3GHz处理器，协议为 FC-SAN（FCP）、NAS（NFS\\CIFS）、IP-SAN（iSCSI）、FTP、S3。这一页没有单独的技术规格表。NS5000V G3 CC 页的 4096 个快照和 16PB 单卷没有写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.chinasupercloud.com/product/detail?productid=4adc1437-c14d-4bbb-9cbb-4c7eee2c4362",
+      "https://www.chinasupercloud.com/product/search"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00382",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "超云/SuperCloud",
+    "series": "NS",
+    "model": "NS5000V G3 CC",
+    "disposition": "完全匹配",
+    "official_model": "NS5000V G3 CC",
+    "source_kind": "官网",
+    "source_name": "超云",
+    "page_url": "https://www.chinasupercloud.com/product/detail?productid=5f00fc26-7eba-49cc-91ec-6a70e9143ffb",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品特性",
+        "name": "控制器",
+        "value": "最新一代 Active-Active 双活信创控制器"
+      },
+      {
+        "section": "产品特性",
+        "name": "存储模式",
+        "value": "同时支持全闪存及混合闪存两种存储模式"
+      },
+      {
+        "section": "核心能力",
+        "name": "架构",
+        "value": "无NAS机头架构"
+      },
+      {
+        "section": "技术规格",
+        "name": "快照",
+        "value": "支持≥ 4096 个快照， 创建 4096 个快照用时小于 16 分钟"
+      },
+      {
+        "section": "技术规格",
+        "name": "单卷最大容量",
+        "value": "≥ 16 PB"
+      },
+      {
+        "section": "技术规格",
+        "name": "单存储池最大容量",
+        "value": "≥ 1 EB"
+      },
+      {
+        "section": "技术规格",
+        "name": "单存储池卷数",
+        "value": "单个存储池最大支持≥ 1024 个卷， 创建 1024 个卷用时小于 5 分钟"
+      },
+      {
+        "section": "技术规格",
+        "name": "在线数据压缩",
+        "value": "在线数据压缩（ 块级） ，可同时用于 SAN及 NAS， 并支持至少 10 种压缩算法"
+      },
+      {
+        "section": "产品概述",
+        "name": "协议",
+        "value": "SAN 数据块级、NAS 文件级、以及 S3 对象级别的多协议访问，支持 FC及 IP 异构组网"
+      }
+    ],
+    "summary": "超云产品页二级标题就是 NS5000V G3 CC，技术规格写了快照数和单卷容量。",
+    "basis": "浏览器打开的产品页二级标题是 NS5000V G3 CC。技术规格写支持≥ 4096 个快照、单卷最大容量≥ 16 PB、单存储池最大容量≥ 1 EB、单个存储池最大支持≥ 1024 个卷。产品特性写 Active-Active 双活信创控制器，全闪存及混合闪存。核心能力有一处写成 NS500V G3 CC，少了一个 0，该句的协议列表没有单独当字段。NS5000V G3 页的每控制器 2 颗 12 核 2.3GHz 和 4TB 缓存没有写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.chinasupercloud.com/product/detail?productid=5f00fc26-7eba-49cc-91ec-6a70e9143ffb",
+      "https://www.chinasupercloud.com/product/search",
+      "https://www.chinasupercloud.com/product/detail?productid=4adc1437-c14d-4bbb-9cbb-4c7eee2c4362"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00383",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "超云/SuperCloud",
+    "series": "NS",
+    "model": "NS5000V G3 Lite",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "超云站内搜索 NS5000V 只有 G3 和 G3 CC，没有 G3 Lite。",
+    "basis": "浏览器在超云产品搜索框检索 NS5000V，结果只有集中式存储 NS5000V G3 和 NS5000V G3 CC。没有 NS5000V G3 Lite。G3 页的 4TB 缓存和每控制器 2 颗 12 核没有写入。中关村在线超云专区也没有这个型号。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.chinasupercloud.com/product/search",
+      "https://www.chinasupercloud.com/product/detail?productid=4adc1437-c14d-4bbb-9cbb-4c7eee2c4362",
+      "https://www.chinasupercloud.com/product/detail?productid=5f00fc26-7eba-49cc-91ec-6a70e9143ffb",
+      "https://server.zol.com.cn/manu_70739.shtml"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-00384",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "超云/SuperCloud",
+    "series": "SS",
+    "model": "SS4000-R24",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "超云站内搜索 SS4000 没有产品卡片。",
+    "basis": "浏览器在超云产品搜索框检索 SS4000，结果区没有型号卡片。检索 SS4000-R24 也没有官网规格页或中关村在线参数页。没有把其他超云存储的盘位写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.chinasupercloud.com/product/search",
+      "https://server.zol.com.cn/manu_70739.shtml"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02507",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "迈络思/Mellanox",
+    "series": "Grid",
+    "model": "Grid4036",
+    "disposition": "待核",
+    "official_model": "Grid Director 4036",
+    "source_kind": "官网",
+    "source_name": "NVIDIA",
+    "page_url": "",
+    "pdf_url": "https://network.nvidia.com/pdf/whitepapers/WT-PPR-hyperscale-WEB-Final.pdf",
+    "fields": [
+      {
+        "section": "Voltaire Grid Director 4036",
+        "name": "描述",
+        "value": "high performance, low latency and fully non-blocking switch"
+      },
+      {
+        "section": "Voltaire Grid Director 4036",
+        "name": "用途",
+        "value": "edge or leaf switch"
+      },
+      {
+        "section": "Voltaire Grid Director 4036",
+        "name": "带宽",
+        "value": "full bisectional bandwidth of 2.88 Tb/s"
+      },
+      {
+        "section": "Voltaire Grid Director 4036",
+        "name": "端口",
+        "value": "36 40 Gb/s ports in a 1U chassis"
+      },
+      {
+        "section": "Voltaire Grid Director 4036",
+        "name": "可用性",
+        "value": "built-in high availability"
+      }
+    ],
+    "summary": "NVIDIA 上的 Voltaire 白皮书单独写了 Grid Director 4036：36 个 40 Gb/s 口、2.88 Tb/s、1U。",
+    "basis": "pdftotext 提取 network.nvidia.com 白皮书。Grid Director 4036 这一段写 high performance, low latency and fully non-blocking，full bisectional bandwidth of 2.88 Tb/s，36 40 Gb/s ports in a 1U chassis，built-in high availability。同页 Grid Director 4700 的 51.8 Tb/s 和 324 口没有写入。库内型号是 Grid4036，官方名称多了 Director，不改名。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://network.nvidia.com/pdf/whitepapers/WT-PPR-hyperscale-WEB-Final.pdf",
+      "https://network.nvidia.com/related-docs/eol/EOL_MLNX-15-5305_Grid_Director_4036E.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "STO-02511",
+    "library": "存储",
+    "device_category": "存储",
+    "manufacturer": "迈络思/Mellanox",
+    "series": "InfiniBand",
+    "model": "IS5022",
+    "disposition": "完全匹配",
+    "official_model": "IS5022",
+    "source_kind": "官网",
+    "source_name": "NVIDIA",
+    "page_url": "https://www.nvidia.com/en-us/networking/dismantling-procedures/",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Dismantling Guides",
+        "name": "说明",
+        "value": "8 Port InfiniScale® IV Unmanaged 40Gb/s InfiniBand Switch System"
+      },
+      {
+        "section": "Dismantling Guides",
+        "name": "Model No.",
+        "value": "IS5022"
+      }
+    ],
+    "summary": "NVIDIA 拆机指南表把 Model No. 标成 IS5022，对应 8 口 InfiniScale IV 非网管 40Gb/s 交换机。",
+    "basis": "NVIDIA 拆机程序页表格：Dismantling Guides 一列写 8 Port InfiniScale® IV Unmanaged 40Gb/s InfiniBand Switch System，Model No. 一列写 IS5022。相邻行是 IS5023、IS5024 的 18 或 36 口，没有写入。固件页 OPN MIS5022Q 的 8 QSFP、1 Power Supply 描述没有并进这一条，因为该行没有写 IS5022 这四个字。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.nvidia.com/en-us/networking/dismantling-procedures/",
+      "https://network.nvidia.com/support/firmware/is4/",
+      "https://network.nvidia.com/pdf/eol/EOL_MLNX-15-5709_EOL%20Notification%20for%20InfiniScale%20IV%201U%20QDR%20switch%20systems%20and%20SX1400%20quad-core%20CPU%20Ethernet%20switch.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  }
+]
