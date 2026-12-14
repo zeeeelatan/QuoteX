@@ -1,0 +1,641 @@
+[
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "红帽/Red Hat",
+    "series": "CentOS",
+    "model": "CentOS 3.5",
+    "pdf_url": "",
+    "delete_proof": "",
+    "standard_id": "SW-00424",
+    "disposition": "完全匹配",
+    "official_model": "CentOS 3.5",
+    "source_kind": "官网",
+    "source_name": "CentOS",
+    "page_url": "https://lists.centos.org/pipermail/centos-announce/2005-June/011885.html",
+    "fields": [
+      {
+        "section": "CentOS-announce",
+        "name": "default version",
+        "value": "CentOS 3.5 is now the default version of CentOS 3.x for all architectures."
+      },
+      {
+        "section": "CentOS-announce",
+        "name": "yum update",
+        "value": "Once all mirrors have synced users running yum update will automatically be updated to version 3.5."
+      },
+      {
+        "section": "CentOS-announce",
+        "name": "upstream",
+        "value": "This is equivalent to Redhat Enterprise Linux Version 3 Update 5 with some extra updates rolled in. The number of extra updates depend on the architecture, with x86_64 being the latest produced and thus most up to date."
+      },
+      {
+        "section": "CentOS-announce",
+        "name": "server iso",
+        "value": "The single CD server iso is still at release 3.4 and work is being undertaken to produce the 3.5 version in the next several days."
+      },
+      {
+        "section": "CentOS-announce i386",
+        "name": "i386 release",
+        "value": "CentOS 3.5 for i386 has now been released and is available on all mirrors and via bitorrent."
+      },
+      {
+        "section": "CentOS-announce i386",
+        "name": "becomes default",
+        "value": "3.4 will be removed from the mirrors and 3.5 will become the default in 48 hours if no problems are reported."
+      }
+    ],
+    "summary": "CentOS 3.5 被定为 CentOS 3.x 全架构默认版本，对应上游 Red Hat Enterprise Linux 3 Update 5，并按架构卷入额外更新。i386 安装镜像已可从镜像站和 BitTorrent 取得；公告写明单 CD Server ISO 当时仍停在 3.4。",
+    "basis": "2005-06-16 centos-announce 正文写 “CentOS 3.5 is now the default version of CentOS 3.x for all architectures.”，与库内型号在忽略大小写后相同。i386 先行公告同样写出 CentOS 3.5 for i386。3.5 树内 RELEASE-NOTES-en.html 的标题是 CentOS 3 Release Notes，正文只写 CentOS-3，没有 3.5 这一列，所以不把那份系列说明抄进本型号。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://lists.centos.org/pipermail/centos-announce/2005-June/011885.html",
+      "https://lists.centos.org/pipermail/centos-announce/2005-June/011810.html",
+      "https://vault.centos.org/3.5/",
+      "https://vault.centos.org/3.5/os/i386/RELEASE-NOTES-en.html"
+    ],
+    "alias": ""
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "红帽/Red Hat",
+    "series": "CentOS",
+    "model": "CentOS 3.6",
+    "pdf_url": "",
+    "delete_proof": "",
+    "standard_id": "SW-00425",
+    "disposition": "完全匹配",
+    "official_model": "CentOS 3.6",
+    "source_kind": "官网",
+    "source_name": "CentOS",
+    "page_url": "https://lists.centos.org/pipermail/centos-announce/2005-November/012349.html",
+    "fields": [
+      {
+        "section": "CentOS-announce",
+        "name": "release",
+        "value": "The CentOS development team are please to announce the release of CentOS 3.6 for all supported architectures."
+      },
+      {
+        "section": "CentOS-announce",
+        "name": "availability",
+        "value": "It is available on all mirrors and via bitorrent."
+      },
+      {
+        "section": "CentOS-announce",
+        "name": "upstream",
+        "value": "This release corresponds to the upstream vendor U6 release together with updates through October 11th (depending on architecture)."
+      },
+      {
+        "section": "CentOS-announce",
+        "name": "yum.conf",
+        "value": "Please download and test, or set your yum.conf to point to 3.6 rather than $releasever (eg http://mirror.centos.org/centos/3.6/..) to test updating and add any problems to bugs.centos.org"
+      },
+      {
+        "section": "CentOS-announce",
+        "name": "becomes default",
+        "value": "3.5 will be removed from the mirrors and 3.6 will become the default in 48 hours if no problems are reported."
+      }
+    ],
+    "summary": "CentOS 3.6 面向全部已支持架构发布，对应上游 U6，并包含截至 2005-10-11 的更新（视架构而定）。镜像站和 BitTorrent 均可取得；若无问题，48 小时后取代 3.5 成为默认版本。",
+    "basis": "2005-11-01 centos-announce 首句写出 “CentOS 3.6”，与库内型号在忽略大小写后相同。3.6 树内 RELEASE-NOTES-en.html 仍是 CentOS 3 系列说明，没有 3.6 列，未抄入。公告原文 “are please” 按页面保留。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://lists.centos.org/pipermail/centos-announce/2005-November/012349.html",
+      "https://vault.centos.org/3.6/",
+      "https://vault.centos.org/3.6/os/i386/RELEASE-NOTES-en.html"
+    ],
+    "alias": ""
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "红帽/Red Hat",
+    "series": "CentOS",
+    "model": "CentOS 3.7",
+    "pdf_url": "",
+    "delete_proof": "",
+    "standard_id": "SW-00426",
+    "disposition": "完全匹配",
+    "official_model": "CentOS 3.7",
+    "source_kind": "官网",
+    "source_name": "CentOS",
+    "page_url": "https://lists.centos.org/pipermail/centos-announce/2006-April/012807.html",
+    "fields": [
+      {
+        "section": "CentOS-announce",
+        "name": "release",
+        "value": "The CentOS development team are please to announce the release of CentOS 3.7 for all supported architectures."
+      },
+      {
+        "section": "CentOS-announce",
+        "name": "availability",
+        "value": "It is available on all mirrors and via bitorrent."
+      },
+      {
+        "section": "CentOS-announce",
+        "name": "upstream",
+        "value": "This release corresponds to the upstream vendor U7 release together with updates through April 3rd (depending on architecture)."
+      }
+    ],
+    "summary": "CentOS 3.7 面向全部已支持架构发布，对应上游 U7，并包含截至 2006-04-03 的更新（视架构而定），可从镜像站和 BitTorrent 取得。",
+    "basis": "2006-04-10 centos-announce 首句写出 “CentOS 3.7”，与库内型号在忽略大小写后相同。这份公告只有上述三句产品说明，没有更细的分架构表。3.7 树的 Readme.txt 是仓库目录说明，RELEASE-NOTES-en.html 标题是 CentOS 3 Release Notes，两处都没有 CentOS 3.7 这一列，未抄入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://lists.centos.org/pipermail/centos-announce/2006-April/012807.html",
+      "https://vault.centos.org/3.7/",
+      "https://vault.centos.org/3.7/Readme.txt",
+      "https://vault.centos.org/3.7/os/i386/RELEASE-NOTES-en.html"
+    ],
+    "alias": ""
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "红帽/Red Hat",
+    "series": "CentOS",
+    "model": "CentOS 3.8",
+    "pdf_url": "",
+    "delete_proof": "",
+    "standard_id": "SW-00427",
+    "disposition": "完全匹配",
+    "official_model": "CentOS 3.8",
+    "source_kind": "官网",
+    "source_name": "CentOS",
+    "page_url": "https://lists.centos.org/pipermail/centos-announce/2006-August/013178.html",
+    "fields": [
+      {
+        "section": "CentOS-announce",
+        "name": "release",
+        "value": "The CentOS development team is please to announce the release of CentOS 3.8 for i386 and x86_64."
+      },
+      {
+        "section": "CentOS-announce",
+        "name": "availability",
+        "value": "CentOS 3.8 is available on all mirrors and via bittorrent."
+      },
+      {
+        "section": "CentOS-announce",
+        "name": "upstream",
+        "value": "This release corresponds to the upstream vendor U8 release together with updates through August 11th (depending on architecture)."
+      },
+      {
+        "section": "CentOS-announce",
+        "name": "serverCD",
+        "value": "The serverCD version (1 cdrom) is available for i386 and x86_64."
+      },
+      {
+        "section": "CentOS-announce",
+        "name": "other architectures",
+        "value": "The work for the other arches is still in progress."
+      },
+      {
+        "section": "CentOS-announce",
+        "name": "vault",
+        "value": "All the previously released CentOS-3 versions are available at:\n\nhttp://vault.centos.org"
+      },
+      {
+        "section": "CentOS-announce",
+        "name": "ISOs",
+        "value": "ISOs available from here:\n\nhttp://isoredirect.centos.org/centos/3/isos/"
+      },
+      {
+        "section": "CentOS-announce",
+        "name": "rescue mode",
+        "value": "There was an upstream bug that prevented using the DVD, CD-1, or ServerCD in rescue mode.  Tru Huynh found and fixed this issue on the CentOS ISOs, though they are still broken on the upstream ISOs"
+      }
+    ],
+    "summary": "CentOS 3.8 先发布 i386 与 x86_64，对应上游 U8 及截至 2006-08-11 的更新，并提供单光盘 ServerCD。CentOS 安装镜像已修正上游 DVD、CD-1 和 ServerCD 无法进入救援模式的问题；其它架构当时仍在制作。",
+    "basis": "2006-08-25 centos-announce 写出 “CentOS 3.8”，与库内型号在忽略大小写后相同。公告后部的 MD5 清单是镜像校验，不是产品规格，未逐条抄入。3.8 树的 RELEASE-NOTES-en.html 仍是 CentOS 3 系列说明，没有 3.8 列，未抄入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://lists.centos.org/pipermail/centos-announce/2006-August/013178.html",
+      "https://vault.centos.org/3.8/",
+      "https://vault.centos.org/3.8/os/i386/RELEASE-NOTES-en.html"
+    ],
+    "alias": ""
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "红帽/Red Hat",
+    "series": "CentOS",
+    "model": "CentOS 3.9",
+    "pdf_url": "",
+    "delete_proof": "",
+    "standard_id": "SW-00428",
+    "disposition": "完全匹配",
+    "official_model": "CentOS 3.9",
+    "source_kind": "官网",
+    "source_name": "CentOS",
+    "page_url": "https://lists.centos.org/pipermail/centos-announce/2007-July/014084.html",
+    "fields": [
+      {
+        "section": "CentOS-announce",
+        "name": "release",
+        "value": "The CentOS development team is please to announce the release of CentOS 3.9 for i386 and x86_64."
+      },
+      {
+        "section": "CentOS-announce",
+        "name": "maintenance phase",
+        "value": "This is the final minor release for CentOS-3. With this release CentOS-3 has entered its maintenance phase during which time only fixes for critical functional and security issues will be provided."
+      },
+      {
+        "section": "CentOS-announce",
+        "name": "availability",
+        "value": "CentOS 3.9 is available on all mirrors and via bittorrent."
+      },
+      {
+        "section": "CentOS-announce",
+        "name": "upstream",
+        "value": "This release corresponds to the upstream vendor U9 release together with updates through July 3rd 2007 (depending on architecture)."
+      },
+      {
+        "section": "CentOS-announce",
+        "name": "serverCD",
+        "value": "The serverCD version (1 cdrom) is available for i386 and x86_64."
+      },
+      {
+        "section": "CentOS-announce",
+        "name": "other architectures",
+        "value": "The work for the other arches is still in progress."
+      },
+      {
+        "section": "CentOS-announce",
+        "name": "vault",
+        "value": "All the previously released CentOS-3 versions are available at:\n\nhttp://vault.centos.org"
+      }
+    ],
+    "summary": "CentOS 3.9 是 CentOS-3 的最后一个次版本，发布时进入维护阶段，只提供关键功能与安全修复。本公告覆盖 i386 与 x86_64，对应上游 U9 及截至 2007-07-03 的更新，并提供单光盘 ServerCD。",
+    "basis": "2007-07-26 centos-announce 写出 “CentOS 3.9”，与库内型号在忽略大小写后相同。维护阶段那一句的主语是 CentOS-3，但句子写明这是由 3.9 这次发布进入的阶段，因此记在本型号下。公告中的 MD5 清单未抄。3.9 树的 RELEASE-NOTES-en.html 没有 3.9 列，未抄入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://lists.centos.org/pipermail/centos-announce/2007-July/014084.html",
+      "https://vault.centos.org/3.9/",
+      "https://vault.centos.org/3.9/os/i386/RELEASE-NOTES-en.html"
+    ],
+    "alias": ""
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "红帽/Red Hat",
+    "series": "CentOS",
+    "model": "CentOS 4",
+    "pdf_url": "",
+    "delete_proof": "",
+    "standard_id": "SW-00429",
+    "disposition": "完全匹配",
+    "official_model": "CentOS 4",
+    "source_kind": "官网",
+    "source_name": "CentOS",
+    "page_url": "https://wiki.centos.org/HowTos(2f)EOL.html",
+    "fields": [
+      {
+        "section": "HowTos/EOL",
+        "name": "support time",
+        "value": "The support time for CentOS 3 ended on 2010-10-30; for CentOS 4 on 2012-02-29. This is called an EOL -- End of Life -- for support of a version."
+      },
+      {
+        "section": "HowTos/EOL",
+        "name": "no more updates",
+        "value": "As of 2010/10/01, there is no scheduled public release of the sources used to build the 3 level updates by the upstream of the src.rpm composing their Extended Life Support product offering; a similar notice also exists as to the sources used to build the 4 level product updates. As such, there will no more updates from the CentOS project for CentOS 3 or CentOS 4."
+      },
+      {
+        "section": "CentOS 4 Release Notes",
+        "name": "updates",
+        "value": "CentOS 4 offers both yum and up2date to do updates of the operating system. You can use either or both of these to manage your updates."
+      },
+      {
+        "section": "CentOS 4 Release Notes",
+        "name": "RPM-GPG-KEY",
+        "value": "Prior to using yum, you must import the RPM-GPG-KEY for CentOS-4 like this\nrpm --import /usr/share/doc/centos-release-4/RPM-GPG-KEY"
+      },
+      {
+        "section": "CentOS 4 Release Notes",
+        "name": "upstream sources",
+        "value": "The CentOS project redistributes these original works (in their unmodified form) as a reference for CentOS-4. CentOS-4 is built from publicly available, open source SRPMs."
+      },
+      {
+        "section": "Release Notes index",
+        "name": "CentOS 4",
+        "value": "1. CentOS 4"
+      }
+    ],
+    "summary": "CentOS 4 是 CentOS 项目的大版本名称。官网说明它同时提供 yum 和 up2date，由公开 SRPM 构建；支持于 2012-02-29 结束，此后项目不再为 CentOS 4 提供更新。",
+    "basis": "发行说明标题是 “CentOS 4 Release Notes”，EOL 页写 “for CentOS 4 on 2012-02-29”，与库内型号在忽略大小写后相同。正文里的 CentOS-4 是同一产品的连字符写法，记入 alias，不改库内型号。4.0 安装树的 .discinfo 写的是 CentOS 4.0，点版本 4.0、4.1、4.2、4.3 另有各自行，本行不抄那些点版本的架构表或软件包差异。发行说明索引只把 CentOS 4 用作大版本标题，其下的 4.7、4.8、4.9 说明不写入本行。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://wiki.centos.org/HowTos(2f)EOL.html",
+      "https://vault.centos.org/4.0/os/i386/RELEASE-NOTES-en.html",
+      "https://wiki.centos.org/Manuals(2f)ReleaseNotes.html",
+      "https://vault.centos.org/4.0/os/i386/.discinfo"
+    ],
+    "alias": "CentOS-4"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "红帽/Red Hat",
+    "series": "CentOS",
+    "model": "CentOS 4.0",
+    "pdf_url": "",
+    "delete_proof": "",
+    "standard_id": "SW-00430",
+    "disposition": "完全匹配",
+    "official_model": "CentOS 4.0",
+    "source_kind": "官网",
+    "source_name": "CentOS",
+    "page_url": "https://vault.centos.org/4.0/os/i386/.discinfo",
+    "fields": [
+      {
+        "section": ".discinfo i386",
+        "name": "release",
+        "value": "CentOS 4.0"
+      },
+      {
+        "section": ".discinfo i386",
+        "name": "arch",
+        "value": "i386"
+      },
+      {
+        "section": ".discinfo i386",
+        "name": "discs",
+        "value": "1,2,3"
+      },
+      {
+        "section": ".discinfo x86_64",
+        "name": "release | arch | discs",
+        "value": "CentOS 4.0\nx86_64\n1,2,3"
+      },
+      {
+        "section": ".discinfo ia64",
+        "name": "release | arch | discs",
+        "value": "CentOS 4.0\nia64\n1,2,3"
+      },
+      {
+        "section": "MD5SUM-CDS i386",
+        "name": "CD images",
+        "value": "4b5aca2258e3453c37c010fdb8103c6c  CentOS-4.0-i386-bin1of4.iso\n489f551c34da51223b17147a2abee264  CentOS-4.0-i386-bin2of4.iso\nbfd87dd69f46c22fe14d75cb404b136f  CentOS-4.0-i386-bin3of4.iso\n157953381fbabf8226496d0b85e0da3d  CentOS-4.0-i386-bin4of4.iso"
+      },
+      {
+        "section": "MD5SUM-DVD i386",
+        "name": "DVD image",
+        "value": "243d0d726a61681cee52f9aaf22b771f  CentOS-4.0-i386-bin.DVD.iso"
+      },
+      {
+        "section": "Index of /4.0/isos/x86_64",
+        "name": "CD images",
+        "value": "CentOS-4.0-x86_64-bin1of4.iso\nCentOS-4.0-x86_64-bin2of4.iso\nCentOS-4.0-x86_64-bin3of4.iso\nCentOS-4.0-x86_64-bin4of4.iso"
+      }
+    ],
+    "summary": "安装树 .discinfo 把该发行版写成 CentOS 4.0，i386、x86_64、ia64 三棵树的光盘标记都是 1,2,3。i386 对外发布 4 张安装 CD 和 1 张 DVD，x86_64 对外发布 4 张安装 CD。",
+    "basis": "https://vault.centos.org/4.0/os/i386/.discinfo 第二行原文是 CentOS 4.0，x86_64 与 ia64 的 .discinfo 同样是 CentOS 4.0，与库内型号在忽略大小写和首尾空白后相同。同一目录的 RELEASE-NOTES-en.html 标题是 CentOS 4 Release Notes，正文没有 4.0，那份说明记在 CentOS 4 那一行，不写入本型号。/4.0/os/ 下还有 s390、s390x、ppc 目录，但这三处没有读到写着 CentOS 4.0 的 .discinfo，不把它们记成已确认架构。镜像文件名中的 CentOS-4.0 是文件名写法，库内型号已与 .discinfo 一致，不改名。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://vault.centos.org/4.0/os/i386/.discinfo",
+      "https://vault.centos.org/4.0/os/x86_64/.discinfo",
+      "https://vault.centos.org/4.0/os/ia64/.discinfo",
+      "https://vault.centos.org/4.0/os/",
+      "https://vault.centos.org/4.0/isos/i386/",
+      "https://vault.centos.org/4.0/isos/i386/MD5SUM-CDS",
+      "https://vault.centos.org/4.0/isos/i386/MD5SUM-DVD",
+      "https://vault.centos.org/4.0/isos/x86_64/",
+      "https://vault.centos.org/4.0/os/i386/RELEASE-NOTES-en.html"
+    ],
+    "alias": ""
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "红帽/Red Hat",
+    "series": "CentOS",
+    "model": "CentOS 4.1",
+    "pdf_url": "",
+    "delete_proof": "",
+    "standard_id": "SW-00431",
+    "disposition": "完全匹配",
+    "official_model": "CentOS 4.1",
+    "source_kind": "官网",
+    "source_name": "CentOS",
+    "page_url": "https://lists.centos.org/pipermail/centos-announce/2005-June/011891.html",
+    "fields": [
+      {
+        "section": "CentOS-announce",
+        "name": "release",
+        "value": "CentOS 4.1 is now released for all the current CentOS 4 arches (i386, x86_64, ia64).  CentOS 4.1 has now been set to be the default version for CentOS 4."
+      },
+      {
+        "section": "CentOS-announce",
+        "name": "mirror sync",
+        "value": "These changes are currently syncing the the Mirrors and it may take up to 24 hours for some external public mirrors to get synced.  The mirrors at http://mirror.centos.org/ should be updated within a couple hours."
+      },
+      {
+        "section": "CentOS-announce",
+        "name": "upgrade",
+        "value": "When all the syncs are complete, you will be upgraded automatically from version 4.0 to version 4.1 they next time you run:\n\nyum upgrade"
+      },
+      {
+        "section": "CentOS-announce i386",
+        "name": "respin",
+        "value": "CentOS 4.1 i386 is now available on the mirrors.  CentOS 4.1 is just a re-spun ISO containing all updates through June, 10th 2005, (include all those released in EL4 Update 1).  If you already have CentOS 4.0, downloading the new ISOs is not required to update to CentOS 4.1."
+      },
+      {
+        "section": "CentOS-announce i386",
+        "name": "i386 ISOs",
+        "value": "The ISOs can be downloaded via Bittorrent from this directory:\n\nhttp://mirror.centos.org/centos/4.1/isos/i386/"
+      },
+      {
+        "section": "CentOS-announce x86_64",
+        "name": "x86_64 ISOs",
+        "value": "The ISOs can be downloaded via Bittorrent from this directory:\n\nhttp://mirror.centos.org/centos/4.1/isos/x86_64/"
+      },
+      {
+        "section": "CentOS-announce i386",
+        "name": "manual upgrade",
+        "value": "You can upgrade CentOS 4.0 to 4.1 manually now by changing the file /etc/yum.repos.d/CentOS-Base.repo file and replacing $releasever with 4.1 on all the repos and running \"yum upgrade\"."
+      }
+    ],
+    "summary": "CentOS 4.1 覆盖当时的 CentOS 4 架构 i386、x86_64 和 ia64，并被设为 CentOS 4 的默认版本。它是卷入截至 2005-06-10 更新（含 EL4 Update 1）的重制 ISO；已安装 4.0 的系统用 yum upgrade 即可升到 4.1。",
+    "basis": "2005-06-17 centos-announce 写出 “CentOS 4.1”，与库内型号在忽略大小写后相同。i386 与 x86_64 分架构公告也使用 CentOS 4.1，并另有 CentOS-4.1 这种连字符写法，记入 alias，不改名。4.1 树的 .discinfo 写的是 “CentOS-4 i386”，RELEASE-NOTES-en.html 正文没有 CentOS 4.1 或 CentOS-4.1 字样，只出现软件包名 centos-release-4-1.2，因此不把那份说明的软件包清单抄进本型号。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://lists.centos.org/pipermail/centos-announce/2005-June/011891.html",
+      "https://lists.centos.org/pipermail/centos-announce/2005-June/011812.html",
+      "https://lists.centos.org/pipermail/centos-announce/2005-June/011889.html",
+      "https://lists.centos.org/pipermail/centos-announce/2005-June/000309.html",
+      "https://vault.centos.org/4.1/os/i386/RELEASE-NOTES-en.html",
+      "https://vault.centos.org/4.1/os/i386/.discinfo"
+    ],
+    "alias": "CentOS-4.1"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "红帽/Red Hat",
+    "series": "CentOS",
+    "model": "CentOS 4.2",
+    "pdf_url": "",
+    "delete_proof": "",
+    "standard_id": "SW-00432",
+    "disposition": "写法偏差改名",
+    "official_model": "CentOS-4.2",
+    "source_kind": "官网",
+    "source_name": "CentOS",
+    "page_url": "https://lists.centos.org/pipermail/centos-announce/2005-October/012286.html",
+    "fields": [
+      {
+        "section": "CentOS-announce",
+        "name": "release",
+        "value": "The CentOS development team is pleased to announce the availability of CentOS-4.2 in the following architectures:"
+      },
+      {
+        "section": "CentOS-announce",
+        "name": "i386",
+        "value": "i386 - This distribution supports AMD (K6, K7, Thunderbird, Athlon, Athlon XP, Sempron), Pentium (Classic, Pro, II, III, 4, Celeron, M, Xeon), VIA (C3, Eden, Luke, C7) processors."
+      },
+      {
+        "section": "CentOS-announce",
+        "name": "x86_64",
+        "value": "x86_64 - This distribution supports AMD (Athlon 64, Opteron) and Intel Pentium (Xeon EM64T) processors."
+      },
+      {
+        "section": "CentOS-announce",
+        "name": "ia64",
+        "value": "ia64 - This distribution supports Intel Itanium2 processors."
+      },
+      {
+        "section": "CentOS-announce",
+        "name": "s390",
+        "value": "s390 - This distribution supports IBM S/390 processors."
+      },
+      {
+        "section": "CentOS-announce",
+        "name": "s390x",
+        "value": "s390x - This distribution supports IBM Z-Series servers."
+      },
+      {
+        "section": "CentOS-announce",
+        "name": "alpha",
+        "value": "alpha - This distribution supports the DEC Alpha processor."
+      },
+      {
+        "section": "CentOS-announce",
+        "name": "upgrade",
+        "value": "Current CentOS 4 users may upgrade by using up2date or yum and the normal upgrade process using the following commands:\n\nyum upgrade\n\nor\n\nup2date -u"
+      },
+      {
+        "section": "CentOS-announce",
+        "name": "yum",
+        "value": "Upgraded yum.  Yum has been upgraded to version 2.4.x, which adds a sqlite database backend for local metadata storage.  This allows yum updates to be much faster than they were previously.  The following packages are added or upgraded to facilitate the new yum:  createrepo, centos-yumconf, sqlite, sqlite-devel, python-elementtree, python-sqlite, python-urlgrabber, yum."
+      },
+      {
+        "section": "CentOS-announce",
+        "name": "SystemTap",
+        "value": "CentOS-4.2 contains a technology preview release of SystemTap.  SystemTap is a dynamic system profiling framework. SystemTap is only included as a preview, and should not be used in production at this time."
+      },
+      {
+        "section": "CentOS-announce",
+        "name": "x86_64 upgrade issue",
+        "value": "There is a known issue upstream when upgrading x86_64 servers.  The issue seems to be related to the new audit and kernel packages when performing an upgrade.  If you first install the new kernel and audit packages, then reboot and upgrade the rest of the packages, it seems to minimize this problem."
+      }
+    ],
+    "summary": "官方公告把该版本写成 CentOS-4.2，覆盖 i386、x86_64、ia64、s390、s390x 和 alpha，并按架构列出处理器。yum 升到 2.4.x 并改用 sqlite 元数据；SystemTap 只作为技术预览，不用于生产。已安装的 CentOS 4 可用 yum upgrade 或 up2date -u 升级。",
+    "basis": "2005-10-13 centos-announce 的产品名是 CentOS-4.2。与库内 CentOS 4.2 的差别只是空格和连字符，是同一产品，按写法偏差改为公告上的写法，原型号记入 alias。4.2 树里现在的 RELEASE-NOTES-en.html 标题已是 CentOS 4.3 Release Notes，文件时间是 2006-03-19，不是 4.2 自己的说明，未抄。该树 .discinfo 写的是 CentOS-4 i386，没有 4.2 列，也未抄。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://lists.centos.org/pipermail/centos-announce/2005-October/012286.html",
+      "https://vault.centos.org/4.2/os/i386/RELEASE-NOTES-en.html",
+      "https://vault.centos.org/4.2/os/i386/.discinfo",
+      "https://vault.centos.org/4.2/os/i386/"
+    ],
+    "alias": "CentOS 4.2"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "红帽/Red Hat",
+    "series": "CentOS",
+    "model": "CentOS 4.3",
+    "pdf_url": "",
+    "delete_proof": "",
+    "standard_id": "SW-00433",
+    "disposition": "完全匹配",
+    "official_model": "CentOS 4.3",
+    "source_kind": "官网",
+    "source_name": "CentOS",
+    "page_url": "https://vault.centos.org/4.3/os/i386/RELEASE-NOTES-en.html",
+    "fields": [
+      {
+        "section": "CentOS 4.3 Release Notes",
+        "name": "updates",
+        "value": "CentOS 4 offers both yum and up2date to do updates of the operating system. You can use either or both of these to manage your updates. Yum is recommend because of the new update system, see the note concerning it below."
+      },
+      {
+        "section": "CentOS 4.3 Release Notes",
+        "name": "anaconda",
+        "value": "Path of the Distribution changed from RedHat to CentOS on the install CDs."
+      },
+      {
+        "section": "CentOS 4.3 Release Notes",
+        "name": "centos-release",
+        "value": "File name changed from redhat-release in the upstream product."
+      },
+      {
+        "section": "CentOS 4.3 Release Notes",
+        "name": "packages added for yum",
+        "value": "The following packages are added to CentOS and are not in the upstream product to allow the use of yum for updates:\ncreaterepo\ncentos-yumconf\nsqlite\nsqlite-devel\npython-elementtree\npython-sqlite\npython-urlgrabber\nyum"
+      },
+      {
+        "section": "CentOS 4.3 Release Notes",
+        "name": "New Update System",
+        "value": "A new update system for CentOS has been released that issues geographically based, fresh mirrors and provides for mirror failover."
+      },
+      {
+        "section": "CentOS 4.3 Release Notes",
+        "name": "ypserver",
+        "value": "ypserver on the install discs was modified to fix a problem that rendered it non-functional, see bug #1253 at bugs.centos.org."
+      },
+      {
+        "section": "CentOS-announce",
+        "name": "release",
+        "value": "The CentOS development team is pleased to announce the availability of CentOS-4.3 in the following architectures:"
+      },
+      {
+        "section": "CentOS-announce",
+        "name": "i386",
+        "value": "i386 - This distribution supports AMD (K6, K7, Thunderbird, Athlon, Athlon XP, Sempron), Pentium (Classic, Pro, II, III, 4, Celeron, M, Xeon), VIA (C3, Eden, Luke, C7) processors."
+      },
+      {
+        "section": "CentOS-announce",
+        "name": "x86_64",
+        "value": "x86_64 - This distribution supports AMD 64 (Athlon 64, Opteron) and Intel Pentium (Xeon EM64T) processors."
+      },
+      {
+        "section": "CentOS-announce",
+        "name": "ia64",
+        "value": "ia64 - This distribution supports Intel Itanium2 processors."
+      },
+      {
+        "section": "CentOS-announce",
+        "name": "other architectures",
+        "value": "CentOS -4.3 for s390, s390x, alpha, ppc, sparc is in progress and will be announced later"
+      },
+      {
+        "section": "CentOS-announce",
+        "name": "yum only",
+        "value": "The new update system uses yum only.  Up2date will work for updates, but does not provide any of the new functionality, therefore yum is the recommended way for you to do CentOS updates."
+      }
+    ],
+    "summary": "发行说明标题为 CentOS 4.3 Release Notes。新更新系统按地理位置选择镜像并支持故障转移，推荐 yum；安装光盘上的 ypserver 已打补丁。公告先发布 i386、x86_64 和 ia64，s390、s390x、alpha、ppc、sparc 当时仍在制作。",
+    "basis": "4.3 安装树 RELEASE-NOTES-en.html 的标题是 “CentOS 4.3 Release Notes”，与库内型号在忽略大小写后相同，因此不改名。2006-03-21 公告把同一产品写成 CentOS-4.3，这是连字符写法，记入 alias。公告里 “CentOS -4.3” 的空格按原文保留。4.2 树中同名文件的标题也是 CentOS 4.3 Release Notes，内容与本页相同，只挂到 4.3，不回写到 4.2。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://vault.centos.org/4.3/os/i386/RELEASE-NOTES-en.html",
+      "https://lists.centos.org/pipermail/centos-announce/2006-March/012763.html",
+      "https://vault.centos.org/4.2/os/i386/RELEASE-NOTES-en.html",
+      "https://vault.centos.org/4.3/os/i386/"
+    ],
+    "alias": "CentOS-4.3"
+  }
+]
