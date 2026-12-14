@@ -1,0 +1,753 @@
+[
+  {
+    "standard_id": "SW-00434",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "红帽/Red Hat",
+    "series": "CentOS",
+    "model": "CentOS 4.4",
+    "disposition": "完全匹配",
+    "official_model": "CentOS 4.4",
+    "source_kind": "官网",
+    "source_name": "CentOS",
+    "page_url": "https://vault.centos.org/4.4/os/i386/RELEASE-NOTES-en.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "CentOS 4.4 Release Notes",
+        "name": "标题",
+        "value": "CentOS 4.4 Release Notes"
+      },
+      {
+        "section": "centos-announce 2006-08-30",
+        "name": "发布范围",
+        "value": "The CentOS development team is pleased to announce the release of CentOS 4.4 for i386 and x86_64."
+      },
+      {
+        "section": "centos-announce 2006-08-30",
+        "name": "上游对应",
+        "value": "This release corresponds to the upstream vendor U4 release together with updates through August 26th, 2006."
+      },
+      {
+        "section": "Introduction",
+        "name": "更新工具",
+        "value": "CentOS 4 offers both yum and up2date to do updates of the operating system. You can use either or both of these to manage your updates."
+      },
+      {
+        "section": "Note",
+        "name": "内核",
+        "value": "The kernel version is the same as the upstream ISO for 3rd pary driver compatibility; however, there is a security update to kernel-2.6.9-42.0.2.EL. We highly recommend updating the kernel as soon as possible after installing CentOS-4.4."
+      },
+      {
+        "section": "Major changes",
+        "name": "本轮主要变化",
+        "value": "Major changes this upgrade cycle include replacing etherreal with wireshark, replacing mozilla with seamonkey, upgrading firefox and thunderbird from the 1.x series to the 1.5 series, and upgrading OpenOffice.org from the 1.1.2 to the 1.1.5 series. See the U4 notes in the /NOTES directory for more details."
+      },
+      {
+        "section": "Note",
+        "name": "较上游 ISO 更新的软件包",
+        "value": "The following packages are newer on the CentOS-4.4 ISO than the upstream ISO due to security updates released after the upstream ISO:\nfirefox-1.5.0.5-0.el4.1.centos4\nwireshark-0.99.2-EL4.1\nwireshark-gnome-0.99.2-EL4.1"
+      },
+      {
+        "section": "centos-release",
+        "name": "发行文件名",
+        "value": "File name changed from redhat-release in the upstream product."
+      },
+      {
+        "section": "redhat-release and rpmdb-redhat",
+        "name": "替换包",
+        "value": "These packages are replaced by centos-release and rpmdb-CentOS."
+      },
+      {
+        "section": "up2date",
+        "name": "更新网络",
+        "value": "Modified to not use the RHN and to instead use the CentOS Mirror Network."
+      },
+      {
+        "section": "firefox",
+        "name": "证书",
+        "value": "In addition to numerous shortcut changes, added the CACert.org certificate as a trusted Certificate Authority. See CentOS.org for details."
+      },
+      {
+        "section": "Note",
+        "name": "为使用 yum 而加入的软件包",
+        "value": "The following packages are added to CentOS and are not in the upstream product to allow the use of yum for updates:\ncreaterepo\ncentos-yumconf\nsqlite\nsqlite-devel\npython-elementtree\npython-sqlite\npython-urlgrabber\nyum"
+      }
+    ],
+    "summary": "CentOS 4.4 发行说明标题与库内型号相同。该点版本对应上游 U4，并带至 2006-08-26 的更新；安装介质上的内核安全更新为 kernel-2.6.9-42.0.2.EL，本轮把 Mozilla 换成 Seamonkey、Ethereal 换成 Wireshark。",
+    "basis": "vault 上 CentOS 4.4 安装树的 RELEASE-NOTES-en.html 标题是 “CentOS 4.4 Release Notes”，忽略大小写后与库内型号相同。正文另写 “installing CentOS-4.4”，连字符写法写入 alias。架构、上游 U4 和更新日期抄自 centos-announce 2006-08-30 的发行公告，该公告指向这份发行说明。发行说明里的拼写 “etherreal”“3rd pary” 按原文保留。公告里的 LiveCD 一句没有写入，以免超过字段上限。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://vault.centos.org/4.4/os/i386/RELEASE-NOTES-en.html",
+      "https://lists.centos.org/pipermail/centos-announce/2006-August/013185.html",
+      "https://vault.centos.org/4.4/",
+      "https://wiki.centos.org/Manuals(2f)ReleaseNotes(2f)CentOS4(2e)4.html"
+    ],
+    "alias": "CentOS-4.4",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00435",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "红帽/Red Hat",
+    "series": "CentOS",
+    "model": "CentOS 4.5",
+    "disposition": "完全匹配",
+    "official_model": "CentOS 4.5",
+    "source_kind": "官网",
+    "source_name": "CentOS",
+    "page_url": "https://vault.centos.org/4.5/os/i386/RELEASE-NOTES-en.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "CentOS 4.5 Release Notes",
+        "name": "标题",
+        "value": "CentOS 4.5 Release Notes"
+      },
+      {
+        "section": "centos-announce 2007-05-17",
+        "name": "发布范围",
+        "value": "The CentOS development team is pleased to announce the release of CentOS 4.5 for i386, x86_64 and ia64."
+      },
+      {
+        "section": "centos-announce 2007-05-17",
+        "name": "上游对应",
+        "value": "This release corresponds to the upstream vendor U5 release. Also released in the updates repository for CentOS-4.5 are all updates through May 16th, 2007."
+      },
+      {
+        "section": "Introduction",
+        "name": "更新工具",
+        "value": "CentOS 4 offers both yum and up2date to do updates of the operating system. You can use either or both of these to manage your updates."
+      },
+      {
+        "section": "Major changes",
+        "name": "本轮主要变化",
+        "value": "Major changes this upgrade cycle include providing a DomU Xen kernel. See the U5 notes in the /NOTES directory for more details."
+      },
+      {
+        "section": "centos-announce 2007-05-17",
+        "name": "Xen",
+        "value": "CentOS-4.5 contains a Xen kernel that is now supported as a paravirtualized (PV) Guest, but it cannot be used as a dom0. There are issues with erratic mouse movements in PV Guests that will be corrected in future updates. You can install CentOS-4.5 PV Guests onto CentOS-5 machines, using the CentOS-5 Xen kernel as Dom0 and the CentOS-4.5 PV Guest as DomU."
+      },
+      {
+        "section": "centos-announce 2007-05-17",
+        "name": "OpenOffice.org 2.0",
+        "value": "There is a technology preview of OpenOffice-2.0 included in the updates directory. You can install this OOo2 preview alongside the current OOo-1.1.5 version, or you may install the OOo2 preview alone."
+      },
+      {
+        "section": "centos-release",
+        "name": "发行文件名",
+        "value": "File name changed from redhat-release in the upstream product."
+      },
+      {
+        "section": "redhat-release and rpmdb-redhat",
+        "name": "替换包",
+        "value": "These packages are replaced by centos-release and rpmdb-CentOS."
+      },
+      {
+        "section": "up2date",
+        "name": "更新网络",
+        "value": "Modified to not use the RHN and to instead use the CentOS Mirror Network."
+      },
+      {
+        "section": "Note",
+        "name": "为使用 yum 而加入的软件包",
+        "value": "The following packages are added to CentOS and are not in the upstream product to allow the use of yum for updates:\ncreaterepo\ncentos-yumconf\nsqlite\nsqlite-devel\npython-elementtree\npython-sqlite\npython-urlgrabber\nyum"
+      },
+      {
+        "section": "For more Information",
+        "name": "来源",
+        "value": "CentOS-4 is built from publicly available, open source SRPMs."
+      }
+    ],
+    "summary": "CentOS 4.5 发行说明标题与库内型号相同。公告写明面向 i386、x86_64 和 ia64，对应上游 U5，更新收到 2007-05-16。本轮提供 DomU Xen 内核，可作为半虚拟化客户机，不能作为 dom0。",
+    "basis": "vault 4.5 安装树的 RELEASE-NOTES-en.html 标题是 “CentOS 4.5 Release Notes”。发行说明只写 “providing a DomU Xen kernel”，半虚拟化客户机与不能做 dom0 的限制在 centos-announce 2007-05-17 的公告里，公告指向这份发行说明。OpenOffice.org 2.0 在公告中写的是技术预览，不写成标配。wiki 上 CentOS 4.5 发行说明路径返回 404，没有改用 4.4 或 4.6 的条目。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://vault.centos.org/4.5/os/i386/RELEASE-NOTES-en.html",
+      "https://lists.centos.org/pipermail/centos-announce/2007-May/013778.html",
+      "https://vault.centos.org/4.5/os/i386/",
+      "https://wiki.centos.org/Manuals(2f)ReleaseNotes(2f)CentOS4(2e)5.html"
+    ],
+    "alias": "CentOS-4.5",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00436",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "红帽/Red Hat",
+    "series": "CentOS",
+    "model": "CentOS 4.6",
+    "disposition": "完全匹配",
+    "official_model": "CentOS 4.6",
+    "source_kind": "官网",
+    "source_name": "CentOS",
+    "page_url": "https://vault.centos.org/4.6/os/i386/RELEASE-NOTES-en.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "CentOS 4.6 Release Notes",
+        "name": "标题",
+        "value": "CentOS 4.6 Release Notes"
+      },
+      {
+        "section": "centos-announce 2007-12-16",
+        "name": "发布范围",
+        "value": "The CentOS development team is pleased to announce the release of CentOS 4.6 for i386, x86_64, s390, s390x and ia64."
+      },
+      {
+        "section": "centos-announce 2007-12-16",
+        "name": "上游对应",
+        "value": "This release corresponds to the upstream vendor U6 release. Also released in the updates repository for CentOS-4.6 are all updates through December 15th, 2007."
+      },
+      {
+        "section": "CentOS 4.6 Release Notes",
+        "name": "yum-metadata-parser",
+        "value": "CentOS has added the yum-metadata-parser in version 4.6 to help speed up yum updates."
+      },
+      {
+        "section": "centos-announce 2007-12-16",
+        "name": "yum-metadata-parser 说明",
+        "value": "A new yum included in CentOS-4.6 requires the installation of yum-metadata-parser. The yum-metadata-parser package contains a metadata parser for yum written in C. It speeds up the metadata parsing phase of yum considerably and does not change yum behavior in any other way."
+      },
+      {
+        "section": "centos-announce 2007-12-16",
+        "name": "samba",
+        "value": "samba has been updated to version 3.0.25b. This addresses several critical issues affecting interoperability with Windows 2003™ and Windows Vista™ (resolved in recent upstream releases)."
+      },
+      {
+        "section": "centos-announce 2007-12-16",
+        "name": "autofs5",
+        "value": "autofs5 is included in this release as a Technology Preview. This new version of autofs resolves several long-standing interoperability issues in multi-vendor environments."
+      },
+      {
+        "section": "centos-announce 2007-12-16",
+        "name": "OpenOffice.org 2.0",
+        "value": "There is a technology preview of OpenOffice-2.0 included in the updates directory. You can install this OOo2 preview alongside the current OOo-1.1.5 version, or you may install the OOo2 preview alone."
+      },
+      {
+        "section": "centos-release",
+        "name": "发行文件名",
+        "value": "File name changed from redhat-release in the upstream product."
+      },
+      {
+        "section": "redhat-release and rpmdb-redhat",
+        "name": "替换包",
+        "value": "These packages are replaced by centos-release and rpmdb-CentOS."
+      },
+      {
+        "section": "up2date",
+        "name": "更新网络",
+        "value": "Modified to not use the RHN and to instead use the CentOS Mirror Network."
+      },
+      {
+        "section": "Note",
+        "name": "为使用 yum 而加入的软件包",
+        "value": "The following packages are added to CentOS and are not in the upstream product to allow the use of yum for updates:\ncreaterepo\nsqlite\nsqlite-devel\npython-elementtree\npython-sqlite\npython-urlgrabber\nyum\nyum-metadata-parser"
+      }
+    ],
+    "summary": "CentOS 4.6 发行说明标题与库内型号相同。公告覆盖 i386、x86_64、s390、s390x 和 ia64，对应上游 U6，更新收到 2007-12-15。4.6 加入 yum-metadata-parser，samba 为 3.0.25b，autofs5 是技术预览。",
+    "basis": "vault 4.6 的 RELEASE-NOTES-en.html 标题是 “CentOS 4.6 Release Notes”，并写明 “CentOS has added the yum-metadata-parser in version 4.6”。架构、上游 U6、samba 和 autofs5 抄自 centos-announce 2007-12-16，该公告给出的发行说明地址就是这份文件。wiki 路径 CentOS4.6 返回 404。OpenOffice.org 2.0 按公告原文记为技术预览。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://vault.centos.org/4.6/os/i386/RELEASE-NOTES-en.html",
+      "https://lists.centos.org/pipermail/centos-announce/2007-December/014511.html",
+      "https://vault.centos.org/4.6/",
+      "https://wiki.centos.org/Manuals(2f)ReleaseNotes(2f)CentOS4(2e)6.html"
+    ],
+    "alias": "CentOS-4.6",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00437",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "红帽/Red Hat",
+    "series": "CentOS",
+    "model": "CentOS 4.7",
+    "disposition": "完全匹配",
+    "official_model": "CentOS 4.7",
+    "source_kind": "官网",
+    "source_name": "CentOS",
+    "page_url": "https://wiki.centos.org/Manuals(2f)ReleaseNotes(2f)CentOS4(2e)7.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "2. Introduction",
+        "name": "本版本",
+        "value": "Welcome to the CentOS 4.7 release. CentOS is an Enterprise-class Linux Distribution derived from sources freely provided to the public by our Upstream OS Provider (UOP)."
+      },
+      {
+        "section": "2. Introduction",
+        "name": "兼容性",
+        "value": "CentOS conforms fully with the upstream vendors redistribution policy and aims to be 100% binary compatible. (CentOS mainly changes packages to remove upstream vendor branding and artwork.) CentOS is a Free Operating System."
+      },
+      {
+        "section": "2. Introduction",
+        "name": "更新序号",
+        "value": "CentOS 4.7 is the seventh update to the CentOS 4 distribution series. It contains bugfixes, updates and new functionality."
+      },
+      {
+        "section": "centos-announce 2008-09-13",
+        "name": "发布范围与上游",
+        "value": "The CentOS development team is pleased to announce the release of CentOS 4.7 for i386 and x86_64.\nThis release corresponds to the upstream vendor U7 release. Also released in the updates repository for CentOS-4.7 are all updates through September 12th, 2008."
+      },
+      {
+        "section": "centos-announce 2008-09-13",
+        "name": "口令散列",
+        "value": "Password hashing using the SHA-256 and SHA-512 hash functions is now supported."
+      },
+      {
+        "section": "centos-announce 2008-09-13",
+        "name": "半虚拟化驱动",
+        "value": "This update implements the use of paravirtualized block device and network drivers, which improve the performance of fully-virtualized guests."
+      },
+      {
+        "section": "centos-announce 2008-09-13",
+        "name": "Firefox",
+        "value": "Firefox is now rebased to version 3.0.x."
+      },
+      {
+        "section": "5.2. Packages Updated by UOP",
+        "name": "kernel",
+        "value": "kernel-2.6.9-78.EL"
+      },
+      {
+        "section": "5.2. Packages Updated by UOP",
+        "name": "firefox",
+        "value": "firefox-3.0.1-1.el4"
+      },
+      {
+        "section": "3. Known Issues",
+        "name": "i586 内核",
+        "value": "The released kernel (kernel-2.6.9-78.EL.i586.rpm) and the first update (kernel-2.6.9-78.0.1.EL.i586) for the i586 arch do not work (bug 3130). However, the corresponding versions of the centosplus kernel should not have this issue."
+      },
+      {
+        "section": "4. Resolved Issues",
+        "name": "高负载内核问题",
+        "value": "Kernel version 2.6.9-78.EL (and older kernel version 2.6.9-67.0.20.EL) have a known bug that causes the kernel to OOPS under heavy load (bug 3007). There is a kernel in the updates repository (version 2.6.9-78.0.1.EL) that fixes this issue."
+      },
+      {
+        "section": "4. Resolved Issues",
+        "name": "安装升级选项",
+        "value": "Previous CentOS 4 versions did not offer an upgrade option in the installer if an older version of CentOS already existed on the installation machine. This issue has been corrected in CentOS-4.7 and an upgrade should now be offered if available."
+      }
+    ],
+    "summary": "CentOS 4.7 是 CentOS 4 的第七次更新，发行说明标题与库内型号相同。公告面向 i386 和 x86_64，对应上游 U7，更新收到 2008-09-12。内核为 kernel-2.6.9-78.EL，Firefox 为 3.0.1，并支持 SHA-256 与 SHA-512 口令散列。",
+    "basis": "wiki 发行说明标题是 “CentOS 4.7 Release Notes”。未编码路径现在返回 404，编码路径返回正文，公告给出的地址就是这份说明。架构、上游 U7、SHA-256/SHA-512 和半虚拟化驱动抄自 centos-announce 2008-09-13。内核版本和 firefox-3.0.1-1.el4 抄自说明里 “Packages Updated by UOP in version 4.7” 的本版本软件包行，没有改用 4.6 或 4.8 的版本号。vault 上 4.7 的 RELEASE-NOTES-en.html 页头仍残留 “CentOS 4.6 Release Notes”，字段不以那份残留页头为准。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://wiki.centos.org/Manuals(2f)ReleaseNotes(2f)CentOS4(2e)7.html",
+      "https://lists.centos.org/pipermail/centos-announce/2008-September/015241.html",
+      "https://vault.centos.org/4.7/os/i386/RELEASE-NOTES-en.html",
+      "https://wiki.centos.org/Manuals/ReleaseNotes/CentOS4.7"
+    ],
+    "alias": "CentOS-4.7",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00438",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "红帽/Red Hat",
+    "series": "CentOS",
+    "model": "CentOS 4.8",
+    "disposition": "完全匹配",
+    "official_model": "CentOS 4.8",
+    "source_kind": "官网",
+    "source_name": "CentOS",
+    "page_url": "https://wiki.centos.org/Manuals(2f)ReleaseNotes(2f)CentOS4(2e)8.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "2. Introduction",
+        "name": "本版本",
+        "value": "Welcome to the CentOS 4.8 release. CentOS is an Enterprise-class Linux Distribution derived from sources freely provided to the public by our Upstream OS Provider (UOP)."
+      },
+      {
+        "section": "2. Introduction",
+        "name": "兼容性",
+        "value": "CentOS conforms fully with the upstream vendors redistribution policy and aims to be 100% binary compatible. (CentOS mainly changes packages to remove upstream vendor branding and artwork.) CentOS is a Free Operating System."
+      },
+      {
+        "section": "2. Introduction",
+        "name": "更新序号",
+        "value": "CentOS 4.8 is the eighth update to the CentOS 4 distribution series. It contains bugfixes, updates and new functionality."
+      },
+      {
+        "section": "centos-announce 2009-08-21",
+        "name": "发布范围与上游",
+        "value": "The CentOS development team is pleased to announce the release of CentOS 4.8 for i386 and x86_64.\nThis release corresponds to the upstream vendor U8 release. Also released in the updates repository for CentOS-4.8 are all updates through August 20th, 2009."
+      },
+      {
+        "section": "3. Known Issues",
+        "name": "硬件支持",
+        "value": "This is expected to be the last normally scheduled Point Release during the Deployment Life Cycle Phase for CentOS 4. There is one final Point Release (CentOS-4.9) expected at the beginning of the Maintenance Life Cycle Phase for CentOS 4. What this means is that the 4.8 release is expected to be the last major update which adds new hardware support."
+      },
+      {
+        "section": "3. Known Issues",
+        "name": "3c59x",
+        "value": "An upstream bug #497499 with the 3c59x Ethernet driver has been encountered during testing. The specific hardware tested was \"3Com Corporation 3c556B CardBus [Tornado]\". No workaround is known for this bug."
+      },
+      {
+        "section": "3. Known Issues",
+        "name": "i586",
+        "value": "CentOS adds i586 support to CentOS 4 that is not available upstream. There are issues with the i586 support on the CentOS 4.8 install media."
+      },
+      {
+        "section": "3. Known Issues",
+        "name": "Xen 模块",
+        "value": "kmod-xenpv and modversions are no longer required for Xen kernels used on CentOS. If you have kmod-xenpv and modversions installed, they must manually be removed with rpm -e before installing the newest module-init-tools and the newest CentOS-4.8 kernel."
+      },
+      {
+        "section": "Packages Updated by UOP",
+        "name": "kernel",
+        "value": "kernel-2.6.9-89.EL"
+      },
+      {
+        "section": "Packages Updated by UOP",
+        "name": "kernel-xenU",
+        "value": "kernel-xenU-2.6.9-89.EL"
+      },
+      {
+        "section": "Packages Updated by UOP",
+        "name": "firefox",
+        "value": "firefox-3.0.7-3.el4"
+      },
+      {
+        "section": "3. Known Issues",
+        "name": "安装光盘",
+        "value": "There is a requirement to swap in CD-1 during the install phase of CD-4 during some installs when the comps RPM is required to be installed. This is because to get a minimal install with only one CD, the comps RPM has been moved to CD-1."
+      }
+    ],
+    "summary": "CentOS 4.8 是 CentOS 4 的第八次更新，发行说明标题与库内型号相同。公告面向 i386 和 x86_64，对应上游 U8，更新收到 2009-08-20。内核为 kernel-2.6.9-89.EL。说明把 4.8 写成预期中最后一次加入新硬件支持的主要更新。",
+    "basis": "wiki 发行说明标题是 “CentOS 4.8 Release Notes”。未编码路径返回 404，编码路径有正文。架构和上游 U8 抄自 centos-announce 2009-08-21，公告指向这份说明。kernel-2.6.9-89.EL、kernel-xenU-2.6.9-89.EL 和 firefox-3.0.7-3.el4 来自说明中相对 4.7 更新的软件包列表里属于 4.8 的行。已知问题里提到的 CentOS-4.9 只作为后续点版本预期，没有把 4.9 的内核或软件包写入本条。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://wiki.centos.org/Manuals(2f)ReleaseNotes(2f)CentOS4(2e)8.html",
+      "https://lists.centos.org/pipermail/centos-announce/2009-August/016106.html",
+      "https://vault.centos.org/4.8/os/i386/RELEASE-NOTES-en.html",
+      "https://wiki.centos.org/Manuals/ReleaseNotes/CentOS4.8"
+    ],
+    "alias": "CentOS-4.8",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00439",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "红帽/Red Hat",
+    "series": "CentOS",
+    "model": "CentOS 4.9",
+    "disposition": "完全匹配",
+    "official_model": "CentOS 4.9",
+    "source_kind": "官网",
+    "source_name": "CentOS",
+    "page_url": "https://wiki.centos.org/Manuals(2f)ReleaseNotes(2f)CentOS4(2e)9.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "CentOS 4.9 Release Notes",
+        "name": "生命周期提示",
+        "value": "Note: This Version of CentOS is past its End Of Life (EOL). Please use a newer version of CentOS than CentOS-4"
+      },
+      {
+        "section": "2. Introduction",
+        "name": "更新序号与支持截止",
+        "value": "CentOS 4.9 is the ninth update to the CentOS 4 distribution series. It contains bugfixes, updates and new functionality. This is the last expected set of changes to add new functionality to the CentOS 4. We will continue to provide security updates and bug fixes for CentOS 4 until its End-of-Life scheduled for February 29, 2012."
+      },
+      {
+        "section": "2. Introduction",
+        "name": "兼容性",
+        "value": "CentOS conforms fully with the upstream vendors redistribution policy and aims to be 100% binary compatible. (CentOS mainly changes packages to remove upstream vendor branding and artwork.) CentOS is a Free Operating System."
+      },
+      {
+        "section": "3. Known Issues",
+        "name": "安装介质",
+        "value": "The upstream provider did not respin media for the 4.9 release and therefore the CentOS project will also not respin our install media. Installs moving forward will be off the 4.8 media and an upgrade will move you from version 4.8 to version 4.9. We do this to maintain compatibility with 3rd party kernel drivers which are designed to be installed as part of the installation process."
+      },
+      {
+        "section": "centos-announce 2011-03-02",
+        "name": "发布范围",
+        "value": "The CentOS development team is pleased to announce the release of CentOS 4.9 for i386 and x86_64.\nThis release corresponds to the upstream vendor 4.9 release.\nAlso released in the updates repository for CentOS-4.9 are all updates through March 1st, 2011."
+      },
+      {
+        "section": "4.1. Packages Upgraded",
+        "name": "kernel",
+        "value": "kernel-2.6.9-100.EL"
+      },
+      {
+        "section": "4.1. Packages Upgraded",
+        "name": "centos-release",
+        "value": "centos-release-4-9"
+      },
+      {
+        "section": "3. Known Issues",
+        "name": "i586",
+        "value": "CentOS adds i586 support to CentOS 4 that is not available upstream. There are issues with the i586 support on the CentOS 4.8 install media. If you are using CentOS 4 on an i586 machine, you should be able to use a modified installer from i586.centos.org."
+      },
+      {
+        "section": "centos-announce 2011-03-02",
+        "name": "微码",
+        "value": "In the CentOS-4.9 release the kernel-utils package has been updated with the 2010-09-14 version of Intel's microcode."
+      },
+      {
+        "section": "centos-announce 2011-03-02",
+        "name": "OProfile",
+        "value": "OProfile in CentOS 4.9 now supports Intel Xeon (formerly codenamed Nehalem) processor performance events."
+      },
+      {
+        "section": "centos-announce 2011-03-02",
+        "name": "KornShell",
+        "value": "The KornShell (ksh) package in CentOS 4.9 has been upgraded to the upstream release version ksh93t+."
+      },
+      {
+        "section": "centos-announce 2011-03-02",
+        "name": "Firefox",
+        "value": "CentOS-4.9 features version 3.6.13 of the Mozilla Firefox open source web browser."
+      }
+    ],
+    "summary": "CentOS 4.9 是 CentOS 4 的第九次、也是预期中最后一次加入新功能的更新。安装介质不重新制作，从 4.8 介质安装后再升级到 4.9。内核为 kernel-2.6.9-100.EL，安全更新维持到 2012-02-29。",
+    "basis": "wiki 发行说明标题是 “CentOS 4.9 Release Notes”。vault 4.9 的 RELEASE-NOTES-en.html 页头是 “CentOS 4.6 Release Notes” 和 “CentOS 4.8 Release Notes”，正文没有 CentOS 4.9 标题，不把那份文件挂到本型号。内核和 centos-release-4-9 来自 4.9 说明里 “Packages Upgraded” 列表。微码、OProfile、ksh 和 Firefox 3.6.13 抄自 centos-announce 2011-03-02，公告指向这份 wiki。说明的已知问题仍写 “Currently only the CentOS 5.x series is in the Full Support Phase”，这是当时点版本说明里的原句，没有当作现行支持状态写入字段。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://wiki.centos.org/Manuals(2f)ReleaseNotes(2f)CentOS4(2e)9.html",
+      "https://lists.centos.org/pipermail/centos-announce/2011-March/017255.html",
+      "https://vault.centos.org/4.9/os/i386/RELEASE-NOTES-en.html",
+      "https://vault.centos.org/4.9/os/x86_64/NOTES/RELEASE-NOTES-en"
+    ],
+    "alias": "CentOS-4.9",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00532",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "红帽/Red Hat",
+    "series": "Enterprise Linux",
+    "model": "Enterprise Linux for IBM System z",
+    "disposition": "写法偏差改名",
+    "official_model": "Red Hat Enterprise Linux for IBM System z",
+    "source_kind": "官网",
+    "source_name": "红帽",
+    "page_url": "https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/5/html/installation_guide/s1-s390-steps-hardware",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "16.2. Additional Hardware Preparation for System z",
+        "name": "网络设备",
+        "value": "Red Hat Enterprise Linux for IBM System z supports QDIO-enabled (Queued Direct I/O) and LCS (LAN channel station) devices."
+      },
+      {
+        "section": "16.2. Additional Hardware Preparation for System z",
+        "name": "不再支持的网络",
+        "value": "The CTC (channel-to-channel) and IUCV (inter-user communication vehicle) are deprecated and are not supported in Red Hat Enterprise Linux."
+      },
+      {
+        "section": "16.2. Additional Hardware Preparation for System z",
+        "name": "安装磁盘",
+        "value": "For the purposes of this installation, it is recommended that at least 4 GB of disk space (such as two 2 GB DASD, direct access storage device, partitions or equivalent IBM System z SCSI LUNs) be allocated for the installation process."
+      },
+      {
+        "section": "16.2. Additional Hardware Preparation for System z",
+        "name": "DASD 分配",
+        "value": "All DASD disk allocations should be completed prior to the installation process."
+      },
+      {
+        "section": "16.2. Additional Hardware Preparation for System z",
+        "name": "安装后磁盘",
+        "value": "After the installation, more DASD or SCSI (for IBM System z only) disk partitions may be added or deleted as necessary."
+      }
+    ],
+    "summary": "红帽企业 Linux 5 安装指南把该产品写成 Red Hat Enterprise Linux for IBM System z，支持 QDIO 和 LCS 网络设备。安装过程建议至少分配 4 GB 磁盘，可用 DASD 或 System z SCSI LUN。CTC 与 IUCV 在该页写明已弃用且不受支持。",
+    "basis": "库内型号比该节原文少厂商前缀 Red Hat，其余在忽略大小写后相同，官网型号记为 Red Hat Enterprise Linux for IBM System z，原型号写入 alias。字段只抄 RHEL 5 安装指南 16.2 节里点名该产品的句子和同一节的安装磁盘建议。RHEL 6.9 安装指南写的是 “Red Hat Enterprise Linux 6.9 for IBM System z”，磁盘写成服务器安装至少 2 GB、安装全部软件包 5 GB，内存建议 1 GB，与 5 的 4 GB 不是同一列，没有并进本条。RHEL 9/10 安装章写的是 64-bit IBM Z（RHEL 9 为 IBM z14 或 LinuxONE II 及以后，RHEL 10 为 IBM z15 或 LinuxONE III 及以后），正文没有 “for IBM System z” 这个产品名，那些机器代际没有写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/5/html/installation_guide/s1-s390-steps-hardware",
+      "https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/6/html/installation_guide/installation_procedure_overview-s390",
+      "https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/6/pdf/installation_guide/Red_Hat_Enterprise_Linux-6-Installation_Guide-en-US.pdf",
+      "https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/interactively_installing_rhel_over_the_network/preparing-a-rhel-installation-on-64-bit-ibm-z_rhel-installer",
+      "https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/10/html/automatically_installing_rhel/preparing-a-rhel-installation-on-64-bit-ibm-z"
+    ],
+    "alias": "Enterprise Linux for IBM System z",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00533",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "红帽/Red Hat",
+    "series": "Enterprise Linux",
+    "model": "Enterprise Linux for SAP Applications",
+    "disposition": "写法偏差改名",
+    "official_model": "RHEL for SAP Applications",
+    "source_kind": "官网",
+    "source_name": "红帽",
+    "page_url": "https://docs.redhat.com/en/documentation/red_hat_enterprise_linux_for_sap_solutions/10/discover-assembly_differences_between_rhel_for_sap_applications_and_rhel_for_sap_solutions",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Differences between RHEL for SAP Applications and RHEL for SAP Solutions",
+        "name": "订阅定位",
+        "value": "Red Hat Enterprise Linux for SAP Solutions subscription contains more features and capabilities than our lightweight RHEL for SAP Applications subscription."
+      },
+      {
+        "section": "Feature comparison",
+        "name": "Software packages for SAP NetWeaver",
+        "value": "Repository rhel-10-SAP-NetWeaver (check the SAP-specific technical components table for a list of components)\nRHEL for SAP Applications: X"
+      },
+      {
+        "section": "Feature comparison",
+        "name": "Software packages for SAP HANA",
+        "value": "Repository rhel-10-SAP-Solutions (check the SAP-specific technical components table for a list of components)\nRHEL for SAP Applications:"
+      },
+      {
+        "section": "Feature comparison",
+        "name": "RHEL High-Availability Add-On",
+        "value": "RHEL for SAP Applications:"
+      },
+      {
+        "section": "Feature comparison",
+        "name": "RHEL System Roles for SAP",
+        "value": "RHEL for SAP Applications:"
+      },
+      {
+        "section": "Feature comparison",
+        "name": "Extended Update Support (EUS)",
+        "value": "RHEL for SAP Applications: Only in Premium"
+      },
+      {
+        "section": "Feature comparison",
+        "name": "Update Services for SAP Solutions (E4S)",
+        "value": "RHEL for SAP Applications:"
+      },
+      {
+        "section": "Feature comparison",
+        "name": "Red Hat Satellite",
+        "value": "RHEL for SAP Applications:"
+      },
+      {
+        "section": "Feature comparison",
+        "name": "Insights",
+        "value": "RHEL for SAP Applications: X"
+      },
+      {
+        "section": "RHEL SAP NetWeaver repository packages",
+        "name": "同时提供给两个订阅的软件包",
+        "value": "The SAP-specific software packages are available with both the RHEL for SAP Applications and the RHEL for SAP Solutions subscriptions.\ncompat-sap-c++: Provides additional runtime compatibility libraries required by newer SAP NetWeaver releases. These libraries are installed independently of the standard runtime libraries provided by RHEL and are or will be available in the SAP NetWeaver repository as needed.\ntuned-profiles-sap: Provides the sap-netweaver tuned profile to tune RHEL for running SAP NetWeaver-based applications.\nresource-agents-sap: Provides Pacemaker cluster resource agents (SAPDatabase and SAPInstance) to set up high availability for SAP NetWeaver environments.\nvhostmd/vm-dump-metrics: A monitoring daemon and client required by SAP for KVM support.\nsap-cluster-connector: Provides the components to enable the SAP HA interface to allow SAP application server instances managed by the RHEL HA Add-On to be also managed by SAP management tools such as SAP LaMa."
+      }
+    ],
+    "summary": "红帽在 RHEL for SAP Solutions 10 文档里把该订阅写成 RHEL for SAP Applications，并称为较轻量的订阅。对照表中它包含 SAP NetWeaver 软件包和 Insights；EUS 只在 Premium 中提供。SAP HANA 软件包、高可用附加组件、SAP 系统角色、E4S 和 Satellite 在该列没有标记。",
+    "basis": "对照表列名是 “RHEL for SAP Applications”。库内型号是 Enterprise Linux for SAP Applications，差别是红帽自己的缩写 RHEL（Red Hat Enterprise Linux），不是另一个产品名，官网型号按该列写法。表是 RHEL for SAP Solutions 10 文档里的当前订阅对照，库内型号没有大版本号，所以置信度记中，没有把 RHEL 8 或 9 的仓库 ID 补进来。空白单元格按该列原文留空，不把相邻列 “RHEL for SAP Solutions” 的 X 抄到本型号。NetWeaver 仓库软件包列表写明这些包同时提供给 RHEL for SAP Applications 和 RHEL for SAP Solutions。句 “All future solutions for SAP applications are planned to be added to the RHEL for SAP Solutions repository.” 指的是 Solutions 仓库，没有记成 Applications 的功能。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://docs.redhat.com/en/documentation/red_hat_enterprise_linux_for_sap_solutions/10/discover-assembly_differences_between_rhel_for_sap_applications_and_rhel_for_sap_solutions",
+      "https://docs.redhat.com/en/documentation/red_hat_enterprise_linux_for_sap_solutions/10/discover-con_overview_of_the_rhel_for_sap_applications_repository",
+      "https://docs.redhat.com/en/documentation/red_hat_enterprise_linux_for_sap_solutions/10/discover-con_sap_related_software_packages_and_repositories",
+      "https://docs.redhat.com/en/documentation/red_hat_enterprise_linux_for_sap_solutions/10/install-asmb_overview",
+      "https://developers.redhat.com/products/rhel/download"
+    ],
+    "alias": "Enterprise Linux for SAP Applications",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00534",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "红帽/Red Hat",
+    "series": "Enterprise Linux",
+    "model": "Enterprise Linux for SAP HANA",
+    "disposition": "写法偏差改名",
+    "official_model": "Red Hat Enterprise Linux for SAP HANA",
+    "source_kind": "官网",
+    "source_name": "红帽",
+    "page_url": "https://access.redhat.com/solutions/749513",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Environment",
+        "name": "产品名",
+        "value": "Red Hat Enterprise Linux for SAP HANA"
+      },
+      {
+        "section": "Resolution",
+        "name": "发布",
+        "value": "On June 2 2014, Red Hat announced the availability of a new Red Hat Enterprise Linux variant: Red Hat Enterprise Linux for SAP HANA."
+      },
+      {
+        "section": "Resolution",
+        "name": "来由",
+        "value": "This new product is the result of tight collaboration between Red Hat and SAP engineering and support teams."
+      },
+      {
+        "section": "Resolution",
+        "name": "用途",
+        "value": "It offers SAP HANA customers the ability now to run the powerful in-memory HANA database on the market-leading enterprise Linux platform."
+      },
+      {
+        "section": "Resolution",
+        "name": "订阅",
+        "value": "\"RHEL for SAP HANA\" requires a specific RHEL subscription (Standard for non-production, Premium for production) which includes base RHEL plus the additional RHEL for SAP HANA channel."
+      },
+      {
+        "section": "Resolution",
+        "name": "渠道",
+        "value": "\"RHEL for SAP HANA\" subscription provides access to the following channel A. RHEL for SAP HANA B. Scalable filesystem Add-on."
+      },
+      {
+        "section": "Press release 2014-06-02",
+        "name": "交付",
+        "value": "Red Hat Enterprise Linux for SAP HANA is designed for easy deployment and simplified integration, and will be available via SAP-certified hardware appliances from partners."
+      },
+      {
+        "section": "Press release 2014-06-02",
+        "name": "生产用途",
+        "value": "Red Hat Enterprise Linux is now available and qualified for production use of SAP HANA and supported by partners' SAP-certified hardware solutions."
+      }
+    ],
+    "summary": "红帽客户门户解答把该产品写成 Red Hat Enterprise Linux for SAP HANA，2014-06-02 发布，用于在企业 Linux 上运行内存数据库 SAP HANA。订阅分非生产 Standard 和生产 Premium，包含基础 RHEL、RHEL for SAP HANA 渠道和可扩展文件系统附加组件。",
+    "basis": "解决方案 749513 的环境行和正文都写 Red Hat Enterprise Linux for SAP HANA，并在同一页使用缩写 “RHEL for SAP HANA”。库内型号少了 Red Hat 前缀，按该页全称改名，原型号和缩写写入 alias。抓取到的页面更新行是 Updated on May 27, 2016。新闻稿同日发布，只补了认证硬件设备交付这一句。RHEL for SAP Solutions 10 对照表把 SAP HANA 软件包标在 RHEL for SAP Solutions 列，RHEL for SAP Applications 列为空；那是另一个订阅名，没有改到 SAP Solutions，也没有把高可用附加组件或 E4S 写入本条。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://access.redhat.com/solutions/749513",
+      "https://www.redhat.com/en/about/press-releases/red-hat-deepens-collaboration-sap-sap%C2%AE-data-management-portfolio-launches-red-hat-enterprise-linux-sap-hana%C2%AE",
+      "https://docs.redhat.com/en/documentation/red_hat_enterprise_linux_for_sap_solutions/10/discover-assembly_differences_between_rhel_for_sap_applications_and_rhel_for_sap_solutions",
+      "https://docs.redhat.com/en/documentation/red_hat_enterprise_linux_for_sap_solutions/10"
+    ],
+    "alias": "Enterprise Linux for SAP HANA; RHEL for SAP HANA",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00535",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "红帽/Red Hat",
+    "series": "Enterprise Linux",
+    "model": "Enterprise Linux for Scientific Computing",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "红帽勘误和订阅排障页出现 Red Hat Enterprise Linux for Scientific Computing 6.2 与 7，但这些页面没有该产品的规格表。现行订阅指南写的是 Red Hat Enterprise Linux for HPC，名称不同，规格没有写入。",
+    "basis": "access.redhat.com/errata/RHEA-2018:0700 的受影响产品有 “Red Hat Enterprise Linux for Scientific Computing 7 x86_64”，软件包是 redhat-release-computenode-7.5-8.el7，正文把变更说明指到 Red Hat Enterprise Linux 7.5 Release Notes，那是 RHEL 7.5 的发行说明，不是本产品自己的规格列，没有抄入。RHBA-2024:3499 与 RHBA-2024:4113 仍列出 Red Hat Enterprise Linux for Scientific Computing 7 和 redhat-release-computenode 7.9，同样是发行文件勘误。解决方案 451673 只记录 subscription-manager 显示 “Red Hat Enterprise Linux for Scientific Computing 6.2” 以及计算节点授权注册失败，不是规格页。2025-11 的 Red Hat Enterprise Linux subscription guide 写 Head node 用 Red Hat Enterprise Linux for HPC Head、Compute node 用 Red Hat Enterprise Linux for HPC Compute，正文没有 Scientific Computing。HPC 与 Scientific Computing 不是大小写、空格或同一代际的写法差，不改名，也不把 Open MPI、头节点和计算节点的订阅说明写入。勘误已经列出这个产品名，不构成“型号不存在”，不记删除候选。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://access.redhat.com/errata/RHEA-2018:0700",
+      "https://access.redhat.com/errata/RHBA-2024:3499",
+      "https://access.redhat.com/errata/RHBA-2024:4113",
+      "https://access.redhat.com/errata/RHEA-2015:0524",
+      "https://access.redhat.com/solutions/451673",
+      "https://access.redhat.com/solutions/7089779",
+      "https://access.redhat.com/kb/4354751",
+      "https://www.redhat.com/rhdc/managed-files/li-red-hat-enterprise-linux-subscription-guide-2562450pr-202511-en.pdf",
+      "https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux/high-performance-computing"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  }
+]

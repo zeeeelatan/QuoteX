@@ -1,0 +1,82 @@
+[
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00434",
+    "manufacturer": "红帽/Red Hat",
+    "series": "CentOS",
+    "model": "CentOS 4.4"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00435",
+    "manufacturer": "红帽/Red Hat",
+    "series": "CentOS",
+    "model": "CentOS 4.5"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00436",
+    "manufacturer": "红帽/Red Hat",
+    "series": "CentOS",
+    "model": "CentOS 4.6"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00437",
+    "manufacturer": "红帽/Red Hat",
+    "series": "CentOS",
+    "model": "CentOS 4.7"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00438",
+    "manufacturer": "红帽/Red Hat",
+    "series": "CentOS",
+    "model": "CentOS 4.8"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00439",
+    "manufacturer": "红帽/Red Hat",
+    "series": "CentOS",
+    "model": "CentOS 4.9"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00532",
+    "manufacturer": "红帽/Red Hat",
+    "series": "Enterprise Linux",
+    "model": "Enterprise Linux for IBM System z"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00533",
+    "manufacturer": "红帽/Red Hat",
+    "series": "Enterprise Linux",
+    "model": "Enterprise Linux for SAP Applications"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00534",
+    "manufacturer": "红帽/Red Hat",
+    "series": "Enterprise Linux",
+    "model": "Enterprise Linux for SAP HANA"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00535",
+    "manufacturer": "红帽/Red Hat",
+    "series": "Enterprise Linux",
+    "model": "Enterprise Linux for Scientific Computing"
+  }
+]
