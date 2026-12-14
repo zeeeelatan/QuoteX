@@ -1,0 +1,572 @@
+[
+  {
+    "standard_id": "SW-00702",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "苹果/Apple",
+    "series": "iOS",
+    "model": "iOS",
+    "disposition": "完全匹配",
+    "official_model": "iOS",
+    "source_kind": "官网",
+    "source_name": "Apple",
+    "page_url": "https://developer.apple.com/ios/",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Develop for iOS",
+        "name": "operating system",
+        "value": "Create great apps and games for the world’s most advanced mobile operating system."
+      },
+      {
+        "section": "iPhone 17 - Tech Specs",
+        "name": "Operating System",
+        "value": "iOS\niOS is the world’s most personal and secure mobile operating system, packed with powerful features and designed to protect your privacy."
+      },
+      {
+        "section": "Apple security releases",
+        "name": "latest version",
+        "value": "The latest version of iOS and iPadOS is 27.2.1. Learn how to update the software on your iPhone or iPad."
+      },
+      {
+        "section": "Apple security releases",
+        "name": "downgrade",
+        "value": "Note that after a software update is installed for iOS, iPadOS, tvOS, watchOS, and visionOS, it cannot be downgraded to the previous version."
+      },
+      {
+        "section": "Boot process for iPad and iPhone devices",
+        "name": "chain of trust",
+        "value": "Each step of the startup process contains components that are cryptographically signed by Apple to enable integrity checking so that boot proceeds only after verifying the chain of trust. These components include the bootloaders, the kernel, kernel extensions (kext), and cellular baseband firmware. This secure boot chain is designed to verify that the lowest levels of software aren’t tampered with."
+      },
+      {
+        "section": "Boot process for iPad and iPhone devices",
+        "name": "iOS kernel",
+        "value": "When an iPad and iPhone device is turned on, its Application Processor immediately executes code from read-only memory referred to as Boot ROM. This immutable code, known as the hardware root of trust, is laid down during chip fabrication and is implicitly trusted. The Boot ROM code contains the Apple Root certificate authority (CA) public key—used to verify that the iBoot bootloader is signed by Apple before allowing it to load. This is the first step in the chain of trust, in which each step checks that the next is signed by Apple. When the iBoot finishes its tasks, it verifies and runs the iOS or iPadOS kernel."
+      },
+      {
+        "section": "Operating system integrity",
+        "name": "supported platforms",
+        "value": "These protections are available on devices with supported Apple-designed SoCs, including iOS, iPadOS, macOS on a Mac with Apple silicon, tvOS, visionOS, and watchOS."
+      },
+      {
+        "section": "Page Protection Layer",
+        "name": "PPL",
+        "value": "Page Protection Layer (PPL) in iOS, iPadOS, visionOS, and watchOS is designed to prevent user space code from being modified after code signature verification is complete."
+      },
+      {
+        "section": "Find the software version on your iPhone, iPad, or iPod touch",
+        "name": "iOS Version",
+        "value": "Find the software version next to iOS Version or iPadOS Version."
+      }
+    ],
+    "summary": "苹果把未带版本号的 iOS 写成 iPhone 的移动操作系统。开发者页称它是最先进的移动操作系统；安全发布页写明当前最新版本是 27.2.1，且安装后不能降级。启动链由 Boot ROM 验到 iOS 内核。",
+    "basis": "库内型号 iOS 与开发者页标题 “Develop for iOS”、iPhone 17 技术规格 “Operating System” 下的 “iOS” 在忽略大小写后相同。只抄产品定义、当前最新版本、不可降级和平台安全里点名 iOS 的句子。developer.apple.com/ios/ 后文的 Apple Intelligence、Liquid Glass 以及 apple.com/os/ios/ 上的 iOS 27 功能清单没有写入这一条。芯片对照表按 SoC 分列，没有整表抄成全部 iOS 的配置。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://developer.apple.com/ios/",
+      "https://www.apple.com/os/ios/",
+      "https://support.apple.com/en-us/125089",
+      "https://support.apple.com/en-us/100100",
+      "https://support.apple.com/guide/security/boot-process-for-ipad-and-iphone-devices-secb3000f149/web",
+      "https://support.apple.com/guide/security/operating-system-integrity-sec8b776536b/web",
+      "https://support.apple.com/en-us/109065"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00703",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "苹果/Apple",
+    "series": "iOS",
+    "model": "iOS 1",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "苹果页面没有名为 iOS 1 的产品。2007 年 iPhone 发布稿只写 pioneering new software；安全更新表写的是 iPhone v1.0、iPhone 1.0 和事后追溯的 iOS 1.0。",
+    "basis": "2007-01-09 发布稿 https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/ 介绍 iPhone 的电话、iPod 和上网功能，正文没有 iOS、iOS 1 或 iPhone OS。2007 年安全更新表有 “iPhone v1.0.1 Update – iPhone v1.0 – 31 July 2007” 和 “iPhone 1.1.2 and iPod touch 1.1.2 – iPhone 1.0 to 1.1.1”。2008–2009 年安全更新表把适用范围写成 “iOS 1.0” 或 “Phone OS 1.0”，没有单独一行叫 iOS 1。iOS 1 与 iPhone v1.0、iOS 1.0 的差别包含产品族用词和 “.0”，不在大小写、空格、连字符、Gen/V 写法或已列订货前后缀里。不改名，不把 1.0 或 1.1.x 的更新说明写成 iOS 1 的规格。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/",
+      "https://support.apple.com/en-gb/104190",
+      "https://support.apple.com/en-au/104189",
+      "https://support.apple.com/en-nz/102687",
+      "https://www.apple.com/newsroom/2008/01/15Apple-Enhances-Revolutionary-iPhone-with-Software-Update/"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00711",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "苹果/Apple",
+    "series": "iOS",
+    "model": "iOS 2",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "苹果当时把这一版写成 iPhone 2.0 software，安全更新表写 iPhone 2.0 和 iOS 2.2，没有名为 iOS 2 的规格行。",
+    "basis": "2008-03-06 预览稿标题是 “Apple Announces iPhone 2.0 Software Beta”，正文是 “iPhone 2.0 software”。2008-06-09 发布稿写 “iPhone 2.0 software will be available on July 11 as a free software update via iTunes 7.7 or later”。2008–2009 年安全更新表有 “iPhone 2.0 and iPod touch 2.0” 和 “iOS 2.2 and iOS for iPod touch 2.2”，没有 iOS 2。2 与 2.0、2.2 的数字不同，iPhone 2.0 software 与 iOS 2 也不是已列明的写法等价。不改名，不把 SDK、App Store 或 Exchange ActiveSync 的说明写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.apple.com/newsroom/2008/03/06Apple-Announces-iPhone-2-0-Software-Beta/",
+      "https://www.apple.com/newsroom/2008/06/09Apple-Introduces-the-New-iPhone-3G/",
+      "https://support.apple.com/en-au/104189",
+      "https://developer.apple.com/ios/"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00712",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "苹果/Apple",
+    "series": "iOS",
+    "model": "iOS 3",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "苹果当时的名称是 iPhone OS 3.0。安全更新表事后使用 iOS 3.0、iOS 3.0.1、iOS 3.1，没有名为 iOS 3 的一行。",
+    "basis": "2009-03-17 预览稿和 2009-06-08 iPhone 3GS 发布稿都写 “iPhone OS 3.0”，并列出 Cut, Copy and Paste、MMS、Spotlight Search、Voice Memo。安全更新表写 “iOS 3.0 Software Update — iOS 1.0 to 2.2.1” 和 “iOS 3.0.1 — iOS 1.0 to 3.0”。库内 iOS 3 与 iPhone OS 3.0、iOS 3.0 的差别同时包含产品族用词和 “.0”，不在允许改名的写法里。代际数字不能从 3.0 收成 3 后改型号。不写规格。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.apple.com/newsroom/2009/03/17Apple-Previews-Developer-Beta-of-iPhone-OS-3-0/",
+      "https://www.apple.com/newsroom/2009/06/08Apple-Announces-the-New-iPhone-3GS-The-Fastest-Most-Powerful-iPhone-Yet/",
+      "https://support.apple.com/en-au/104189",
+      "https://developer.apple.com/ios/"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00713",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "苹果/Apple",
+    "series": "iOS",
+    "model": "iOS 4",
+    "disposition": "完全匹配",
+    "official_model": "iOS 4",
+    "source_kind": "官网",
+    "source_name": "Apple",
+    "page_url": "https://www.apple.com/newsroom/2010/06/07Apple-Presents-iPhone-4/",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Apple Presents iPhone 4",
+        "name": "iOS 4",
+        "value": "iPhone 4 comes with iOS 4, the newest version of the world’s most advanced mobile operating system, which includes over 100 new features and 1500 new APIs for developers."
+      },
+      {
+        "section": "Apple Presents iPhone 4",
+        "name": "features",
+        "value": "iOS 4 features Multitasking, Folders, enhanced Mail, deeper Enterprise support and Apple’s new iAd mobile advertising platform."
+      },
+      {
+        "section": "Apple Presents iPhone 4",
+        "name": "Multitasking and Folders",
+        "value": "With Multitasking, users can now instantly switch between any of their apps while preserving battery life. With Folders, users can easily organize their apps into collections by simply dragging one app on top of another. A folder is automatically created and named based on the category of apps selected. Users can change the name of any folder at any time."
+      },
+      {
+        "section": "Apple Presents iPhone 4",
+        "name": "lock and home screens",
+        "value": "In addition, users can now customize their lock and home screens with an array of supplied wallpapers or with any of the photos on their phone."
+      },
+      {
+        "section": "Pricing & Availability",
+        "name": "software update",
+        "value": "iOS 4 software will be available on June 21 as a free software update via iTunes® 9.2 or later for iPhone and iPod touch customers."
+      },
+      {
+        "section": "Pricing & Availability",
+        "name": "compatible products",
+        "value": "iOS 4 is compatible with iPhone 3G, iPhone 3GS, iPhone 4, second and third generation iPod touch (late 2009 models with 32GB or 64GB). Some features may not be available on all products. For example, Multitasking requires iPhone 3GS, iPhone 4 or third generation iPod touch (late 2009 models with 32GB or 64GB)."
+      },
+      {
+        "section": "Apple Previews iPhone OS 4",
+        "name": "multitasking services",
+        "value": "iPhone OS 4’s new multitasking offers users a new way to quickly move between apps, and provides developers seven new multitasking services to easily add multitasking features to their apps. These services include background audio, so apps like Pandora can play music in the background, and VoIP, so VoIP apps can receive a VoIP call even when the iPhone is asleep or the user is running other apps."
+      },
+      {
+        "section": "Apple Previews iPhone OS 4",
+        "name": "Folders",
+        "value": "Using folders, users can now organize and access over 2,000 apps on their iPhone."
+      },
+      {
+        "section": "Apple Previews iPhone OS 4",
+        "name": "Unified Inbox",
+        "value": "iPhone OS 4 delivers the best mail experience on a mobile phone with its new Unified Inbox, allowing users to see messages from all their email accounts displayed together in a single inbox."
+      },
+      {
+        "section": "Apple Previews iPhone OS 4",
+        "name": "Data Protection",
+        "value": "The new Data Protection feature uses a user’s passcode as an encryption key to protect mail messages and attachments stored on the iPhone."
+      }
+    ],
+    "summary": "2010-06-07 发布稿把该版本写成 iOS 4，包含多任务、文件夹、增强邮件、企业支持和 iAd。6 月 21 日通过 iTunes 9.2 免费更新，多任务需要 iPhone 3GS、iPhone 4 或 2009 年晚些时候的第三代 iPod touch。",
+    "basis": "库内型号 iOS 4 与 2010-06-07 发布稿原文 “comes with iOS 4” 相同。同年 4 月 8 日预览稿称 iPhone OS 4，功能名与 6 月稿的 Multitasking、Folders、Mail、Enterprise 一致，所以预览稿里这几项的原文补在对应功能下，另一写法写入 alias。没有把 iPhone 4 的 Retina 显示屏、500 万像素相机或机身厚度写入这一条。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.apple.com/newsroom/2010/06/07Apple-Presents-iPhone-4/",
+      "https://www.apple.com/newsroom/2010/04/08Apple-Previews-iPhone-OS-4/",
+      "https://developer.apple.com/ios/",
+      "https://support.apple.com/en-us/100100"
+    ],
+    "alias": "iPhone OS 4",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00719",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "苹果/Apple",
+    "series": "iPadOS",
+    "model": "iPadOS 13",
+    "disposition": "完全匹配",
+    "official_model": "iPadOS 13",
+    "source_kind": "官网",
+    "source_name": "Apple",
+    "page_url": "https://support.apple.com/en-us/docs/ipad/pp531",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "iPadOS 13 Manuals and Downloads",
+        "name": "Year introduced",
+        "value": "2019"
+      },
+      {
+        "section": "iPadOS certification background",
+        "name": "rebrand",
+        "value": "In 2019, the operating system for iPad devices was rebranded as iPadOS. Prior to iPadOS 13.1, the operating system for iPad devices was named iOS."
+      },
+      {
+        "section": "FIPS 140-2 certifications and previous versions",
+        "name": "iPadOS 13",
+        "value": "2019 in iPadOS 13 (corecrypto modules v10.0)-FIPS 140-2"
+      },
+      {
+        "section": "Previous versions",
+        "name": "Common Criteria",
+        "value": "Operating system: iPadOS 13 Certification date: 2020-11-06 | Scheme ID: 11036 | Title: Apple iOS 13 on iPhone and Apple iPadOS 13 on iPad Mobile Devices Protection Profiles: Mobile Device Fundamentals, VPN Client module, WLAN Clients EP, MDM Agent EP"
+      },
+      {
+        "section": "Apple security updates (2018 to 2019)",
+        "name": "iOS 13.1 and iPadOS 13.1",
+        "value": "iPhone 6s and later, iPad Air 2 and later, iPad mini 4 and later, and iPod touch 7th generation | 24 Sep 2019"
+      }
+    ],
+    "summary": "支持手册把该版本写成 iPadOS 13，引入年份是 2019。认证页写明 2019 年 iPad 的系统改称 iPadOS，iPadOS 13.1 之前仍叫 iOS。安全更新表最早的对应行是 2019-09-24 的 iPadOS 13.1。",
+    "basis": "手册页标题就是 iPadOS 13，并有 Year introduced: 2019。认证页有独立的 “Operating system: iPadOS 13” 行。2019-06-03 新闻稿只写 iPadOS，并写它受益于 iOS 13 的更新，正文没有 “iPadOS 13”，主屏幕、分屏和 Apple Pencil 的功能清单没有写入。安全更新表没有单独的 iPadOS 13 行，最早一行是 iPadOS 13.1，设备范围和日期按该行原文抄，不并入 13.2 或 13.3。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://support.apple.com/en-us/docs/ipad/pp531",
+      "https://support.apple.com/en-us/docs/ipad",
+      "https://support.apple.com/guide/certifications/ipados-security-certifications-apc38ef52880f/web",
+      "https://support.apple.com/en-us/103179",
+      "https://www.apple.com/newsroom/2019/06/the-new-ipados-powers-unique-experiences-designed-for-ipad/",
+      "https://www.apple.com/newsroom/2019/06/apple-previews-ios-13/"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00720",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "苹果/Apple",
+    "series": "iPadOS",
+    "model": "iPadOS 14",
+    "disposition": "完全匹配",
+    "official_model": "iPadOS 14",
+    "source_kind": "官网",
+    "source_name": "Apple",
+    "page_url": "https://support.apple.com/en-us/108057",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "About iPadOS 14 Updates",
+        "name": "iPadOS 14",
+        "value": "iPadOS 14 introduces new Apple Pencil features and redesigned apps that take advantage of iPad's large Multi-Touch display. Compact designs for Siri, search and phone calls help you to stay focused on the task at hand. Intelligent new features like Shape recognition and Smart Selection make note-taking even better. Scribble lets you handwrite into any text field with Apple Pencil and automatically converts your writing into text. And a new Depth API in ARKit 4 allows developers to create even more realistic AR experiences."
+      },
+      {
+        "section": "About iPadOS 14 Updates",
+        "name": "availability",
+        "value": "Some features may not be available for all regions or on all Apple devices."
+      },
+      {
+        "section": "iPadOS 14",
+        "name": "Redesigned Experience",
+        "value": "Small, medium and large widget sizes allow you to pick the amount of information to display\nWidget stacks make the most of your Home Screen space and the Smart Stack uses on-device intelligence to surface the right widget at the right time\nApp sidebars have a new look that deliver more of the app’s functionality in the main window\nNew app Toolbars, Pop-Overs and Pull-Down menus make it easier to get to all of the controls for an app"
+      },
+      {
+        "section": "iPadOS 14",
+        "name": "Compact Design",
+        "value": "Siri has a compact design that allows you to refer to information onscreen and seamlessly launch into your next task\nCompact Search has a simpler design that works on the Home Screen or over any app\nIncoming Phone and FaceTime calls appear as a banner at the top of the screen"
+      },
+      {
+        "section": "iPadOS 14",
+        "name": "Scribble",
+        "value": "Write in any text field with Apple Pencil and your writing automatically converts to typed text\nScratch to delete a word or space\nCircle a word to select it for editing\nPress and hold between words to add space for additional writing\nShortcut Palette offers commonly used actions for the app you are using\nEnglish, Simplified Chinese and Traditional Chinese are supported as well as mixed Chinese and English"
+      },
+      {
+        "section": "iPadOS 14",
+        "name": "Note-taking with Apple Pencil",
+        "value": "Smart selection makes it easy to select text, distinguishing handwriting from drawings\nCopy and paste as text converts your handwritten notes into typed text for use in other documents\nMake space is a new gesture to create more room for handwritten notes\nData detectors allow you to take action on phone numbers, email addresses and other handwritten information\nShape recognition enables drawing perfect lines, arcs and other shapes"
+      },
+      {
+        "section": "iPadOS 14",
+        "name": "App Clips",
+        "value": "An App Clip is a small part of an app that developers can create and that is discoverable at the moment you need it, and focused on a specific task\nSmall by design, App Clips are usable in a few seconds\nDiscover app clips at the right moment through scanning QR codes, from Messages, Maps, and Safari"
+      },
+      {
+        "section": "iPadOS 14",
+        "name": "Privacy",
+        "value": "A recording indicator is displayed whenever an app has access to the microphone or camera\nApproximate location can now be shared with an app, rather than sharing your precise location\nLimited Photos library access gives you the option to share only selected photos with an app whenever an app asks for access"
+      },
+      {
+        "section": "iPadOS 14",
+        "name": "Safari",
+        "value": "Improved performance with an even faster JavaScript engine\nA Privacy Report shows cross-site trackers that are being blocked by Intelligent Tracking Prevention\nPassword monitoring securely screens your saved passwords for any that may have been involved in a data breach\nWeb page translation (beta) translates entire web pages in English, Spanish, Simplified Chinese, French, German, Russian or Brazilian Portuguese"
+      },
+      {
+        "section": "FIPS 140-3 certifications",
+        "name": "Operating system release date",
+        "value": "Operating system release date: 2020 | Title: Apple Corecrypto Module v11.1 Operating system: iPadOS 14 Environment: ARM, User, Software Type: Software Overall Security Level: 1"
+      }
+    ],
+    "summary": "支持页把该版本写成 iPadOS 14，加入 Scribble、小组件堆栈、紧凑的 Siri 与搜索，以及 App Clip。认证表把 iPadOS 14 的操作系统发布日期写成 2020。",
+    "basis": "About 页标题和 “## iPadOS 14” 一节与库内型号相同。上面的功能条只抄这一节，不抄 14.1 到 14.8.1 各点版本的修正。认证表有多行 iPadOS 14，这里只留用户态 corecrypto 模块那一行的发布年份和模块名。页面没有给出整机兼容清单，没有用 “iPadOS 14 or later” 的单项功能要求代替。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://support.apple.com/en-us/108057",
+      "https://support.apple.com/guide/certifications/ipados-security-certifications-apc38ef52880f/web",
+      "https://support.apple.com/en-us/docs/ipad",
+      "https://support.apple.com/en-gb/103262"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00721",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "苹果/Apple",
+    "series": "iPadOS",
+    "model": "iPadOS 15",
+    "disposition": "完全匹配",
+    "official_model": "iPadOS 15",
+    "source_kind": "官网",
+    "source_name": "Apple",
+    "page_url": "https://support.apple.com/en-us/108049",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "About iPadOS 15 Updates",
+        "name": "iPadOS 15",
+        "value": "iPadOS 15 makes multitasking easier to discover, easier to use, and more powerful. Widgets can now be placed among apps on your Home Screen and App Library makes it possible to get to all of your apps right from the dock. Quick Note gives you a fast and easy way take notes over any app or screen. New translation features and the Translate app for iPad help you better understand the world around you. FaceTime calls sound and feel more natural with Audio and video enhancements, including spatial audio and Portrait mode. Focus helps you reduce distractions by filtering out notifications based on what you are currently doing."
+      },
+      {
+        "section": "iPadOS 15",
+        "name": "Multitasking",
+        "value": "The multitasking menu at the top of apps lets you enter Split View, Slide Over, or go full screen\nA multiwindow shelf appears within apps giving you quick access to all the open windows\nApp Switcher now includes Slide Over apps and allows you to create Split View spaces by dragging one app over another\nKeyboard shortcuts enable you to create a Split View or Slide Over using an external keyboard"
+      },
+      {
+        "section": "iPadOS 15",
+        "name": "Widgets",
+        "value": "Widgets can be placed among apps on your Home Screen\nExtra large widget size designed just for iPad\nNew widgets include Find My, Contacts, App Store, Game Center, and Mail"
+      },
+      {
+        "section": "iPadOS 15",
+        "name": "App Library",
+        "value": "App Library automatically organizes the apps on your iPad into an easy-to-navigate view\nApp Library is available from an icon in the dock\nHome Screen pages can be reordered or hidden to fit your needs"
+      },
+      {
+        "section": "iPadOS 15",
+        "name": "Quick Note & Notes",
+        "value": "Quick Note lets you take a note from anywhere in iPadOS by swiping your finger or Apple Pencil\nLinks from an app or web page can be added to your Quick Note to create context\nTags let you easily categorize and organize your notes"
+      },
+      {
+        "section": "iPadOS 15",
+        "name": "Focus",
+        "value": "Focus lets you automatically filter notifications based on what you’re currently doing, such as fitness, sleep, gaming, reading, driving, work, or personal time\nFocus uses on-device intelligence during set up to suggest apps and people you want to allow notifications from in a Focus"
+      },
+      {
+        "section": "iPadOS 15",
+        "name": "Live Text",
+        "value": "Live Text makes text interactive in all your photos so you can copy and paste, look up, and translate in Photos, Screenshot, Quick Look, Safari, and live previews with Camera (iPad with A12 Bionic and later)\nData detectors for Live Text recognize phone numbers, emails, dates, street addresses, and more in photos so you can take action on them"
+      },
+      {
+        "section": "iPadOS 15",
+        "name": "Privacy",
+        "value": "Mail Privacy Protection protects your privacy by preventing email senders from learning about your Mail activity, your IP address or whether you've opened their email\nSafari Intelligent Tracking Prevention now also prevents trackers from profiling you using your IP address"
+      },
+      {
+        "section": "iOS 15 and iPadOS 15",
+        "name": "Released",
+        "value": "Released September 20, 2021"
+      },
+      {
+        "section": "iOS 15 and iPadOS 15",
+        "name": "Available for",
+        "value": "iPhone 6s and later, iPad Pro (all models), iPad Air 2 and later, iPad 5th generation and later, iPad mini 4 and later, and iPod touch (7th generation)"
+      }
+    ],
+    "summary": "支持页把该版本写成 iPadOS 15，主屏幕可放小组件，Dock 可进 App Library，并有 Quick Note、Focus 和实况文本。安全内容页写发布日是 2021-09-20，适用于全部 iPad Pro、iPad Air 2 及更新机型、第五代及更新 iPad、iPad mini 4 及更新机型。",
+    "basis": "About 页有独立的 “## iPadOS 15” 功能节，与库内型号相同。功能只抄这一节，不抄 15.0.1 到 15.8.8。安全内容页标题是 “iOS 15 and iPadOS 15”，发布日抄该节首行。Available for 抄该节第一条 Accessory Manager 的设备范围；Neural Engine 和 Face ID 条目写的是更窄的机型，没有并进来。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://support.apple.com/en-us/108049",
+      "https://support.apple.com/en-us/103235",
+      "https://support.apple.com/en-us/docs/ipad/pp220",
+      "https://support.apple.com/guide/certifications/ipados-security-certifications-apc38ef52880f/web"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00722",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "苹果/Apple",
+    "series": "iPadOS",
+    "model": "iPadOS 16",
+    "disposition": "完全匹配",
+    "official_model": "iPadOS 16",
+    "source_kind": "官网",
+    "source_name": "Apple",
+    "page_url": "https://support.apple.com/en-us/108050",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "About iPadOS 16 Updates",
+        "name": "iPadOS 16",
+        "value": "iPadOS 16 takes the versatility of iPad even further with powerful new productivity and collaboration features. iCloud Shared Photo Library makes it easy to keep your family photos up to date. Messages adds the ability to edit or undo a sent message and new ways to start and manage collaborations. Mail has new inbox and compose tools, and Safari adds Shared Tab Groups and next-generation security with passkeys. Stage Manager introduces an entirely new way to multitask on iPad allowing you to work with multiple overlapping windows and easily switch between them."
+      },
+      {
+        "section": "About iPadOS 16 Updates",
+        "name": "security content",
+        "value": "For information on the security content of Apple software updates, please visit this website: https://support.apple.com/100100"
+      },
+      {
+        "section": "iOS 16 and iPadOS 16 are compatible with these devices",
+        "name": "iPad",
+        "value": "iPad Pro 12.9-inch (6th generation)\niPad Pro 11-inch (4th generation)\niPad Pro 12.9-inch (5th generation)\niPad Pro 11-inch (3rd generation)\niPad Pro 12.9-inch (4th generation)\niPad Pro 11-inch (2nd generation)\niPad Pro 12.9-inch (3rd generation)\niPad Pro 11-inch (1st generation)\niPad Pro 12.9-inch (2nd generation)\niPad Pro 12.9-inch (1st generation)\niPad Pro 10.5-inch\niPad Pro 9.7-inch\niPad (10th generation)\niPad (9th generation)\niPad (8th generation)\niPad (7th generation)\niPad (6th generation)\niPad (5th generation)\niPad mini (6th generation)\niPad mini (5th generation)\niPad Air (5th generation)\niPad Air (4th generation)\niPad Air (3rd generation)"
+      },
+      {
+        "section": "FIPS 140-3 certifications",
+        "name": "Operating system release date",
+        "value": "Operating system release date: 2022 | Title: Apple Corecrypto Module v13 Operating system: iPadOS 16 Environment: ARM, User, Software Type: Software Overall Security Level: 1"
+      },
+      {
+        "section": "iPadOS 16.1",
+        "name": "Stage Manager devices",
+        "value": "A new way to multitask on iPad Pro 12.9-inch (3rd generation and later), iPad Pro 11-inch (1st generation and later) and iPad Air (5th generation)"
+      },
+      {
+        "section": "iPadOS 16.1",
+        "name": "more features",
+        "value": "This release includes even more features and improvements. For more information, please visit this website: https://www.apple.com/ipados/ipados-16/features/"
+      }
+    ],
+    "summary": "支持页把该版本写成 iPadOS 16，包含 iCloud 共享图库、信息编辑与撤回、邮件工具、Safari 共享标签组与通行密钥，以及台前调度。兼容页列出可使用 iPadOS 16 的 iPad；台前调度在 16.1 一节里限定为部分 iPad Pro 和第五代 iPad Air。",
+    "basis": "页首段落直接写 iOS 名称为 iPadOS 16，与库内型号相同。版本目录从 iPadOS 16.1 起，没有单独的 iPadOS 16.0 功能节，所以 15 分钟编辑、2 分钟撤回、最多 4 个 App 等细项留在 16.1 节，没有整节抄入。只额外保留 16.1 里台前调度的机型句，以及指向 ipados-16 功能页的那一句。兼容设备只抄 iPad 一节，不抄同页的 iPhone 清单。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://support.apple.com/en-us/108050",
+      "https://support.apple.com/en-us/103267",
+      "https://support.apple.com/guide/certifications/ipados-security-certifications-apc38ef52880f/web",
+      "https://www.apple.com/ipados/ipados-16/features/"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00742",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "苹果/Apple",
+    "series": "macOS",
+    "model": "macOS",
+    "disposition": "完全匹配",
+    "official_model": "macOS",
+    "source_kind": "官网",
+    "source_name": "Apple",
+    "page_url": "https://support.apple.com/en-us/109033",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Find out which macOS your Mac is using",
+        "name": "macOS",
+        "value": "Learn which Mac operating system (macOS) is installed on your Mac, and whether it's the latest (newest, most recent) version."
+      },
+      {
+        "section": "Which macOS is installed?",
+        "name": "About This Mac",
+        "value": "From the Apple menu  in the upper-left corner of your screen, choose About This Mac. The window that opens might differ from this example, but it always includes the name and version number of the macOS that your Mac is currently using. If you need the build number as well, click the version number to see it."
+      },
+      {
+        "section": "Which macOS is the latest?",
+        "name": "table",
+        "value": "These are the latest versions of each Mac operating system, starting with the most recent."
+      },
+      {
+        "section": "Which macOS is the latest?",
+        "name": "Mac operating system | Latest version",
+        "value": "macOS 27 Golden Gate | 27.2.1\nmacOS Tahoe 26 | 26.7.3\nmacOS Sequoia 15 | 15.8.3\nmacOS Sonoma 14 | 14.8.9\nmacOS Ventura 13 | 13.7.8\nmacOS Monterey 12 | 12.7.6\nmacOS Big Sur 11 | 11.7.11\nmacOS Catalina 10.15 | 10.15.8\nmacOS Mojave 10.14 | 10.14.6\nmacOS High Sierra 10.13 | 10.13.6\nmacOS Sierra 10.12 | 10.12.6"
+      },
+      {
+        "section": "Which macOS is the latest?",
+        "name": "earlier Mac operating system names",
+        "value": "OS X El Capitan 10.11 | 10.11.6\nOS X Yosemite 10.10 | 10.10.5\nOS X Mavericks 10.9 | 10.9.5\nOS X Mountain Lion 10.8 | 10.8.5\nOS X Lion 10.7 | 10.7.5\nMac OS X Snow Leopard 10.6 | 10.6.8\nMac OS X Leopard 10.5 | 10.5.8\nMac OS X Tiger 10.4 | 10.4.11\nMac OS X Panther 10.3 | 10.3.9\nMac OS X Jaguar 10.2 | 10.2.8\nMac OS X Puma 10.1 | 10.1.5\nMac OS X Cheetah 10 | 10.0.4"
+      },
+      {
+        "section": "Apple security releases",
+        "name": "latest version",
+        "value": "The latest version of macOS is 27.2.1. Learn how to update the software on your Mac and how to allow important background updates."
+      },
+      {
+        "section": "Develop for macOS",
+        "name": "macOS",
+        "value": "Build great apps and games for macOS that take full advantage of the powerful capabilities of Mac."
+      },
+      {
+        "section": "Upgrade to a later macOS",
+        "name": "install",
+        "value": "If a later version of macOS is compatible with your Mac, you can use Software Update or other methods to download and install it."
+      },
+      {
+        "section": "Page Protection Layer",
+        "name": "macOS",
+        "value": "This protection isn’t offered in macOS because PPL is only applicable on systems where all executed code needs to be signed."
+      }
+    ],
+    "summary": "苹果支持页把 Mac 的操作系统写成 macOS，About This Mac 会显示名称和版本号。版本表从 macOS 27 Golden Gate 27.2.1 列到 macOS Sierra，更早的行仍用 OS X 或 Mac OS X。安全发布页写明当前最新版本是 27.2.1。",
+    "basis": "库内型号 macOS 与支持页 “Mac operating system (macOS)” 以及开发者页 “Develop for macOS” 相同。版本表按页面原行分成两组：名称里写 macOS 的行，以及 OS X、Mac OS X 的更早行，没有把 El Capitan 到 Cheetah 改写成 macOS。developer.apple.com/macos/ 后文的 Liquid Glass、macOS 27 和 Apple Intelligence 没有写入。各代兼容机型页是分版本的，没有收成这一条的机型清单。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://support.apple.com/en-us/109033",
+      "https://developer.apple.com/macos/",
+      "https://support.apple.com/en-us/100100",
+      "https://support.apple.com/macos",
+      "https://support.apple.com/guide/security/operating-system-integrity-sec8b776536b/web",
+      "https://www.apple.com/macos/continuity/"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  }
+]

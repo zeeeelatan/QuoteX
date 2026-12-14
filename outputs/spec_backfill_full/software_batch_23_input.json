@@ -1,0 +1,82 @@
+[
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00702",
+    "manufacturer": "苹果/Apple",
+    "series": "iOS",
+    "model": "iOS"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00703",
+    "manufacturer": "苹果/Apple",
+    "series": "iOS",
+    "model": "iOS 1"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00711",
+    "manufacturer": "苹果/Apple",
+    "series": "iOS",
+    "model": "iOS 2"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00712",
+    "manufacturer": "苹果/Apple",
+    "series": "iOS",
+    "model": "iOS 3"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00713",
+    "manufacturer": "苹果/Apple",
+    "series": "iOS",
+    "model": "iOS 4"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00719",
+    "manufacturer": "苹果/Apple",
+    "series": "iPadOS",
+    "model": "iPadOS 13"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00720",
+    "manufacturer": "苹果/Apple",
+    "series": "iPadOS",
+    "model": "iPadOS 14"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00721",
+    "manufacturer": "苹果/Apple",
+    "series": "iPadOS",
+    "model": "iPadOS 15"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00722",
+    "manufacturer": "苹果/Apple",
+    "series": "iPadOS",
+    "model": "iPadOS 16"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00742",
+    "manufacturer": "苹果/Apple",
+    "series": "macOS",
+    "model": "macOS"
+  }
+]
