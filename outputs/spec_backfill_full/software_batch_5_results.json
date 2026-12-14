@@ -1,0 +1,595 @@
+[
+  {
+    "standard_id": "SW-00907",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "乌班图/Ubuntu",
+    "series": "Ubuntu",
+    "model": "Ubuntu",
+    "disposition": "完全匹配",
+    "official_model": "Ubuntu",
+    "source_kind": "官网",
+    "source_name": "Ubuntu",
+    "page_url": "https://ubuntu.com/about",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "The story of Ubuntu",
+        "name": "Ubuntu distribution",
+        "value": "The Ubuntu distribution represents the best of what the world's software community has shared with the world."
+      },
+      {
+        "section": "Where did it all begin?",
+        "name": "Linux desktop",
+        "value": "That's when Mark Shuttleworth gathered a small team of Debian developers who together founded Canonical and set out to create an easy-to-use Linux desktop called Ubuntu."
+      },
+      {
+        "section": "Ubuntu releases",
+        "name": "release cadence",
+        "value": "Ubuntu was the first operating system to commit to scheduled releases on a predictable cadence, every six months, starting in October 2004."
+      },
+      {
+        "section": "Ubuntu releases",
+        "name": "LTS",
+        "value": "In 2006 we decided that every fourth release, made every two years, would receive long-term support for large-scale deployments. This is the origin of the term LTS for stable, maintained releases."
+      },
+      {
+        "section": "Governance",
+        "name": "publisher",
+        "value": "Canonical is the publisher of Ubuntu."
+      },
+      {
+        "section": "LTS releases",
+        "name": "standard security maintenance",
+        "value": "LTS are released every two years and receive 5 years of standard security maintenance."
+      },
+      {
+        "section": "LTS releases",
+        "name": "Main repository",
+        "value": "These versions are security maintained for 5 years with CVE patches for packages in the Main repository."
+      },
+      {
+        "section": "Interim releases",
+        "name": "support window",
+        "value": "They provide cutting-edge features and hardware support every six months, but with only 9 months of updates."
+      },
+      {
+        "section": "Ubuntu Pro",
+        "name": "coverage",
+        "value": "Ubuntu Pro is Canonical's enhanced security and support subscription for Ubuntu systems. It includes up to 15 years of security coverage (ESM and Legacy add-on), Kernel Livepatch, Landscape, FIPS 140-3 certified packages, and CIS hardening, and optional enterprise-grade support."
+      },
+      {
+        "section": "Ubuntu package categories",
+        "name": "categories",
+        "value": "Ubuntu packages are grouped into four main categories: 'Main' and 'Restricted' (the base system), and 'Universe' and 'Multiverse' (community and extra packages). 'Main' and 'Universe' are open source, while 'Restricted' and 'Multiverse' contain some non-open source software."
+      },
+      {
+        "section": "26.04 LTS",
+        "name": "Supported architectures",
+        "value": "amd64, armhf, arm64, s390x, riscv64, ppc64el-p9"
+      },
+      {
+        "section": "Ubuntu releases",
+        "name": "26.04 LTS (Resolute Raccoon)",
+        "value": "Released Apr 2026 | End of Standard Support May 2031 | End of Ubuntu Pro Support May 2036 | End of Legacy add-on coverage May 2041"
+      }
+    ],
+    "summary": "Ubuntu 官网把该产品写成由 Canonical 发行的 Linux 桌面与开源软件平台。每六个月一个版本，LTS 每两年一次并有五年标准安全维护；Ubuntu Pro 最长可到十五年。当前 26.04 LTS 的支持架构是 amd64、armhf、arm64、s390x、riscv64、ppc64el-p9。",
+    "basis": "库内型号 Ubuntu 与 About 页产品名相同。发行节奏、LTS 来历和出版方抄自 About 页；五年标准维护、九个月临时版本、Ubuntu Pro、软件包分类和 26.04 LTS 架构抄自 release-cycle 页。26.04 的日期行抄自 About 页发行表，架构只标在 26.04 LTS 这一行，没有写成全部历史版本的架构。开源项目官网文档按官网计。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://ubuntu.com/about",
+      "https://ubuntu.com/about/release-cycle",
+      "https://ubuntu.com/project/docs/release-team/ubuntu-releases/",
+      "https://documentation.ubuntu.com/security/security-updates/"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00917",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "力登/Raritan",
+    "series": "CC-SG",
+    "model": "Command Center-E1",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "力登现行数据表写的是 CC-E1 Hardware Appliance，订货行是 CC-E1-128/256/512，说明文字是 CommandCenter Secure Gateway E1 Appliance。库内 Command Center-E1 没有出现，而且新旧两份数据表的 E1 硬件规格互相冲突。",
+    "basis": "现行数据表 https://raritan.com/assets/ram/resources/data_sheets/raritan-cc-sg-datasheet.pdf 写 “CC-E1 Hardware Appliance”，规格列标题是 E1：1U、双 300W、Intel i7-12700E、8 GB、2 x 128 GB SSD。订货说明是 “CommandCenter Secure Gateway E1 Appliance & License for 128 nodes”。旧数据表 http://assets.raritan.com/resources/data_sheets/raritan-ds-command-center-secure-gateway.pdf 也标 CC-E1，但 E1 列是 2U、双 520W、Intel Core i7-860、8 GB、2 x 300 GB SATA。两代都叫 CC-E1，不能选定一列。库内 Command Center-E1 与 CC-E1、CommandCenter Secure Gateway E1 的差别不是大小写、空格、连字符或已列明的产品族前缀，不改名，也不把任一列写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://raritan.com/assets/ram/resources/data_sheets/raritan-cc-sg-datasheet.pdf",
+      "https://www.raritan.com/ap/assets/uploads/Resources/Data-Sheets/CCSG/AP-SecureGateway_Datasheet_final.pdf",
+      "http://assets.raritan.com/resources/data_sheets/raritan-ds-command-center-secure-gateway.pdf",
+      "http://support.raritan.com/commandcenter-secure-gateway/version-4.3.0/release-notes/cc-sg-4-3-release-notes.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00916",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "力登/Raritan",
+    "series": "CC-SG",
+    "model": "Command Center-G1",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "力登文档里的硬件型号是 CC-G1、CC-SG G1 和 CC-SG-G1。2007 年 6 月停产。快速安装页没有硬件规格表，正文也没有 Command Center-G1。",
+    "basis": "G1 快速安装指南原文是 “CommandCenter Secure Gateway (CC-SG) G1 unit”，只有接线步骤，没有处理器、内存或尺寸表。CC-SG 4.3.0 发行说明写 “Raritan discontinued the CC-G1 model in June of 2007”，诊断控制台型号字段写 “CC-SG-G1”，并写明 4.0 及以后不支持 CC-G1。库内 Command Center-G1 与 CC-G1、CC-SG-G1、CC-SG G1 不是大小写、空格或连字符差别，不改名。经销页 kvm-switches-online.com 的型号是 CC-G1，且标题写成 Dominion CommandCenter，不采用。发行说明不是完整型号清单，不能据此记删除候选。",
+    "confidence": "中",
+    "searched_urls": [
+      "http://support.raritan.com/commandcenter-secure-gateway/version-3.1.0/quick-setup-guides/qsg-ccg1-0b-e.pdf",
+      "http://support.raritan.com/commandcenter-secure-gateway/version-4.3.0/release-notes/cc-sg-4-3-release-notes.pdf",
+      "http://support.raritan.com/commandcenter-secure-gateway/version-3.2.1/deployment-guide/commandcenter-secure-gateway-v3-2-1-deployment-guide.pdf",
+      "https://www.raritan.com/support/product/commandcenter-secure-gateway/commandcenter-secure-gateway-version-3.1.0",
+      "https://www.kvm-switches-online.com/cc-g1.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00580",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "华为/HUAWEI",
+    "series": "Agile Controller",
+    "model": "Agile Controller-Campus",
+    "disposition": "完全匹配",
+    "official_model": "Agile Controller-Campus",
+    "source_kind": "官网",
+    "source_name": "华为",
+    "page_url": "https://e.huawei.com/ua/products/network-analysis/imaster-nce-campus",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Agile Controller-Campus",
+        "name": "产品定义",
+        "value": "The Agile Controller-Campus is Huawei’s next-generation controller for campus and branch networks. Used in multiple innovative solutions, such as automatic network deployment, policy automation, and SD-WAN, the Agile Controller-Campus reduces Operating Expenses (OPEX) and Operations and Maintenance (O&M) costs of enterprises, accelerates service cloudification and digital transformation, and makes network management more agile and network O&M more intelligent."
+      },
+      {
+        "section": "Agile Controller-Campus",
+        "name": "应用场景",
+        "value": "The Agile Controller-Campus supports various application scenarios, such as CloudCampus, SD-WAN, and user access management."
+      },
+      {
+        "section": "Plug-and-Play",
+        "name": "开局与发放",
+        "value": "Plug-and-play device, and network provisioning within minutes; End-to-end automated Virtual Extensible Local Area Network (VXLAN) network deployment, service isolation, and one network for multiple purposes; Local Area Network & Wide Area Network (LAN) & (WAN) convergence, unified management, unified monitoring, and End to End (E2E) service assurance"
+      },
+      {
+        "section": "Consistent Network Experience",
+        "name": "接入体验",
+        "value": "Access authentication of massive terminals, allowing users to access the network anytime, anywhere with a consistent network experience; Intelligent terminal identification, automatic policy matching, and plug-and-play terminals; Hierarchical Quality of Service (HQoS) based on users and service priorities"
+      },
+      {
+        "section": "Intelligent O&M",
+        "name": "智能运维",
+        "value": "Based on the network digital map, unified display of users, terminals, applications, and networks; A full picture of users' network experience journey,network exception locating within seconds; One-size-fits-all assurance for VIP users and audio and video services, real-time experience awareness and optimization within seconds"
+      },
+      {
+        "section": "Specifications",
+        "name": "Reliable, Flexible Architecture",
+        "value": "Centralized, distributed, and hierarchical deployment modes for different application scenarios Comprehensive high availability solutions to ensure continuity"
+      },
+      {
+        "section": "Specifications",
+        "name": "User Group Management",
+        "value": "Manage up to 20 sub-group layers Multiple role management for single users"
+      },
+      {
+        "section": "Specifications",
+        "name": "Guest Management",
+        "value": "Connect with registered or unregistered accounts Connect by scanning QR codes Connect using social media such as Facebook and Twitter"
+      },
+      {
+        "section": "Specifications",
+        "name": "Guest Policy Management",
+        "value": "Multiple approval modes including non-approval, administrator, email link, and QR code Notifies guests of account and password changes via email, SMS messaging, and the Web Set account validity periods Configure password policies for characters Set guest access permissions"
+      },
+      {
+        "section": "Specifications",
+        "name": "Openness and Interoperability",
+        "value": "Interconnects social media to simplify guest access and promote secondary marketing North and southbound interfaces open up valuable information for developing applications"
+      },
+      {
+        "section": "Specifications",
+        "name": "Portal Page Management",
+        "value": "Multiple language pages, including simplified and traditional Chinese, English, German, Spanish, Portuguese, and French Pushing portal pages based on different conditions, including terminal location, device type, access SSID, and time"
+      },
+      {
+        "section": "Specifications",
+        "name": "Networking",
+        "value": "Centralized networking for less than 10,000 terminals Distributed networking for large-scale branch networks Hierarchical networking for large-scale scenarios requiring hierarchical management"
+      }
+    ],
+    "summary": "华为企业网产品页把 Agile Controller-Campus 写成园区和分支网络控制器，场景包括 CloudCampus、SD-WAN 和用户接入管理。规格表写集中、分布式、分级部署，用户组最多 20 层，集中组网少于 10,000 终端。",
+    "basis": "页面标题和正文产品名都是 Agile Controller-Campus，与库内型号相同。规格只抄该页 Specifications 表和点名本产品的段落。URL 路径是 imaster-nce-campus，但本页没有把产品写成 iMaster NCE-Campus，也没有引用 iMaster NCE-Campus 安装指南里的网元和在线用户容量。页首一句 “Simplifies management of virtualized networks and VMs” 与后文园区控制器描述不一致，没有写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://e.huawei.com/ua/products/network-analysis/imaster-nce-campus",
+      "https://support.huawei.com/enterprise/zh/sdn-controller/agile-controller-campus-pid-21085964",
+      "https://support.huawei.com/enterprise/zh/data-communication/agile-controller-campus-pid-22318457",
+      "https://carrier.huawei.com/cn/products/fixed-network/nce/agile-controller-campus"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00581",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "华为/HUAWEI",
+    "series": "Agile Controller",
+    "model": "Agile Controller-DCN",
+    "disposition": "完全匹配",
+    "official_model": "Agile Controller-DCN",
+    "source_kind": "官网",
+    "source_name": "华为",
+    "page_url": "https://carrier.huawei.com/en/products/fixed-network/sub-solution-data-communication/CloudFabric",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Products",
+        "name": "Agile Controller-DCN",
+        "value": "The Agile Controller-DCN is Huawei's next-generation data center controller and is a core component of the CloudFabric solution."
+      },
+      {
+        "section": "产品信息",
+        "name": "Agile Controller-DCN",
+        "value": "Agile Controller-DCN控制器是华为推出的新一代数据中心控制器，是华为CloudFabric云数据中心网解决方案的核心组成部件。"
+      }
+    ],
+    "summary": "华为 CloudFabric 产品页把 Agile Controller-DCN 写成新一代数据中心控制器，是该云数据中心网络方案的核心部件。公开产品段只有这一句定义。",
+    "basis": "英文和中文 CloudFabric 页的产品信息标题都是 Agile Controller-DCN，与库内型号相同，只抄这两句。同页 “客户价值” 里的拖拽编排、分钟级上线和 50,000 台服务器写的是方案或 Agile Controller，没有写 Agile Controller-DCN，不写入。iMaster NCE-Fabric 的产品描述和容量表是后继产品，不写入。support 文档索引页正文没有渲染出来，其中的多媒体标题也没有当成规格。device.report 上的 2018 产品册是三方转载，官网已有定义，不把其中的集群和 OpenStack 句子补进本条。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://carrier.huawei.com/en/products/fixed-network/sub-solution-data-communication/CloudFabric",
+      "https://carrier.huawei.com/cn/products/fixed-network/sub-solution-data-communication/cloudfabric",
+      "https://carrier.huawei.com/en/products/fixed-network/b2b/agile-controller-dcn",
+      "https://support.huawei.com/enterprise/en/network-management-control-analysis/agile-controller-dcn-pid-21481886",
+      "https://support.huawei.com/enterprise/zh/network-management-control-analysis/agile-controller-dcn-pid-21481886",
+      "https://e.huawei.com/br/products/network-analysis/imaster-nce-fabric"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00582",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "华为/HUAWEI",
+    "series": "Agile Controller",
+    "model": "Agile Controller-WAN",
+    "disposition": "完全匹配",
+    "official_model": "Agile Controller-WAN",
+    "source_kind": "官网",
+    "source_name": "华为",
+    "page_url": "https://e.huawei.com/kz/products/network-analysis/imaster-nce-ip",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Agile Controller для WAN",
+        "name": "产品概述",
+        "value": "Agile Controller для глобальных сетей, как ключевой компонент решения IP WAN, позволяет облачным решениям WAN повысить ценность сети. Данное решение обладает мощными и гибкими возможностями управления, которые позволяют быстро развертывать и предоставлять VPN-сервисы в глобальных сетях. Agile Controller позволяет автоматизировать мониторинг, планирование и настройку сетевого трафика на основе заданных ограничений, гарантируя оптимальное использование сетевых ресурсов. Данное решение, на базе которого можно дифференцировать гарантии соблюдения уровня обслуживания, обеспечивает полный контроль сетевых ресурсов, а также визуализацию функций эксплуатации и технической поддержки. Открытая архитектура Agile Controller поддерживает основные сетевые сервисы и стандартизированные северные интерфейсы, обеспечивая простоту взаимодействия с различными компонентами. Agile Controller-WAN также предоставляет клиентам возможности ROADS."
+      },
+      {
+        "section": "Configuration Verification",
+        "name": "仿真",
+        "value": "Operating on a simulation platform, this feature takes the original configurations and configuration changes as inputs to simulate routing protocols and traffic and evaluate risks. By doing so, it prevents incorrect configurations from infiltrating the live network."
+      },
+      {
+        "section": "Configuration Verification",
+        "name": "协议覆盖",
+        "value": "It covers 90% of network protocols and ensures 0 configuration error on the network."
+      },
+      {
+        "section": "Configuration Verification",
+        "name": "仿真结果",
+        "value": "Route simulation results include routing blackholes, routing loops, and sudden surge/drop of routes. Traffic simulation results include traffic interruption, packet loss, and sudden surge/drop of traffic."
+      },
+      {
+        "section": "Спецификация",
+        "name": "Емкость сервисов L3VPN/VLL",
+        "value": "128K"
+      },
+      {
+        "section": "Спецификация",
+        "name": "Время на предоставление одного сервиса L3VPN/VLL",
+        "value": "10 с"
+      },
+      {
+        "section": "Спецификация",
+        "name": "Скорость предоставления одновременно нескольких сервисов L3VPN/VLL",
+        "value": "5 сервисов в секунду"
+      },
+      {
+        "section": "Спецификация",
+        "name": "Емкость оптимизации туннеля SR-TE",
+        "value": "64K"
+      },
+      {
+        "section": "Спецификация",
+        "name": "Емкость оптимизации туннеля RSVP-TE",
+        "value": "64K"
+      },
+      {
+        "section": "Спецификация",
+        "name": "Время на повторную оптимизацию крупной сети",
+        "value": "8 минут (2000 устройств и 128K TE LSP)"
+      },
+      {
+        "section": "Спецификация",
+        "name": "Время на повторную оптимизацию средней сети",
+        "value": "2 минут (500 устройств и 32K TE LSP)"
+      },
+      {
+        "section": "Спецификация",
+        "name": "Высокая доступность",
+        "value": "Объединение в кластеры и географическое резервирование Проверка целостности данных сервисов"
+      }
+    ],
+    "summary": "华为企业网页面标题是 Agile Controller для WAN，正文写明 Agile Controller-WAN。规格表给出 L3VPN/VLL 容量 128K、单业务发放 10 秒，SR-TE 与 RSVP-TE 优化容量各 64K，并支持集群和异地容灾。",
+    "basis": "正文有原文 “Agile Controller-WAN”，与库内型号相同。规格表和 Configuration Verification 都在这一页，按原文抄俄文容量行和英文仿真段。URL 路径是 imaster-nce-ip，页面没有改称 iMaster NCE-IP，iMaster NCE-WAN 控制器介绍没有写入。support 上 Agile Controller-WAN 产品文档页显示 No Data。金华威产品页是经销页，官网已有规格，不补进本条。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://e.huawei.com/kz/products/network-analysis/imaster-nce-ip",
+      "https://support.huawei.cn/enterprise/zh/nce/agile-controller-wan-pid-21917623",
+      "https://support.huawei.com/enterprise/zh/doc/EDOC1100210989",
+      "http://www.kinghighway.com/productinfo.aspx?cateid=138&productid=207"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00583",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "华为/HUAWEI",
+    "series": "AppAnalysis",
+    "model": "AppAnalysis-Plugin",
+    "disposition": "完全匹配",
+    "official_model": "AppAnalysis-Plugin",
+    "source_kind": "官网",
+    "source_name": "华为",
+    "page_url": "https://support.huawei.com/enterprise/zh/doc/EDOC1100292550/844cf2f1",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "通过EasyGet工具下载软件",
+        "name": "源IP补丁",
+        "value": "“源IP补丁”为可选软件包，需要根据如下说明判断是否选择申请“源IP补丁”软件包。"
+      },
+      {
+        "section": "通过EasyGet工具下载软件",
+        "name": "软件包",
+        "value": "请根据产品是否已安装“源IP补丁”（请参考 如何查看是否已安装源IP补丁）选择申请和下载“AppAnalysis-Plugin_V300R022C00SPC100_ESSolution_***.zip”和“AppAnalysis-Plugin_V300R022C00SPC100_linux-***.zip”软件包。"
+      },
+      {
+        "section": "表2-6 待下载的升级软件包",
+        "name": "x86",
+        "value": "AppAnalysis-Plugin_V300R022C00SPC100_ESSolution_x86-64.zip\nAppAnalysis-Plugin_V300R022C00SPC100_linux-x86-64.zip\n（可选）如果升级前版本安装过源IP补丁，需要下载这些软件包，查看是否已安装过源IP补丁请参考如何查看是否已安装源IP补丁。"
+      },
+      {
+        "section": "表2-6 待下载的升级软件包",
+        "name": "aarch64",
+        "value": "AppAnalysis-Plugin_V300R022C00SPC100_ESSolution_aarch64.zip\nAppAnalysis-Plugin_V300R022C00SPC100_linux-aarch64.zip\n（可选）如果升级前版本安装过源IP补丁，需要下载这些软件包，查看是否已安装过源IP补丁请参考如何查看是否已安装源IP补丁。"
+      },
+      {
+        "section": "如何查看是否已安装源IP补丁",
+        "name": "服务名",
+        "value": "使用系统管理员账号登录 iMaster NCE-WAN管理面（端口号18102）。在首页主菜单中选择“维护 > 运维管理 > 全景监控 > 服务监控”，选择“服务”页签，搜索“SDWANAppAnalysis”，如果搜索到该服务就说明已安装源IP补丁。"
+      }
+    ],
+    "summary": "华为升级指导把 AppAnalysis-Plugin 写成可选的源IP补丁。V300R022C00SPC100 有 x86 和 aarch64 的 ESSolution 与 linux 包。管理面服务监控里能搜到 SDWANAppAnalysis，就表示已安装该补丁。",
+    "basis": "软件包名以 AppAnalysis-Plugin 开头，与库内型号相同，版本和架构后缀是这一升级路径的包名，不改型号。公开文字只说明它是源IP补丁以及如何判断已安装，没有单独的产品描述或容量表，所以只抄 EDOC1100292550 里点名该包的句子。该段写的是从 iMaster NCE-WAN 升到 iMaster NCE-Campus V300R022C00SPC100，没有把 NCE-Campus 的网元容量抄过来。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://support.huawei.com/enterprise/zh/doc/EDOC1100292550/844cf2f1",
+      "https://support.huawei.com/enterprise/zh/doc/EDOC1100292550/60e757ec",
+      "https://support.huawei.com/enterprise/productsupport?idAbsPath=7919749&pid=7919749"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00584",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "华为/HUAWEI",
+    "series": "EasyOps",
+    "model": "EasyOps",
+    "disposition": "完全匹配",
+    "official_model": "EasyOps",
+    "source_kind": "官网",
+    "source_name": "华为",
+    "page_url": "https://support.huawei.com/enterprise/zh/doc/EDOC1100292550/844cf2f1",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "导入健康检查补丁包",
+        "name": "软件包",
+        "value": "下载健康检查补丁EasyOps软件包（健康检查补丁包）。"
+      },
+      {
+        "section": "导入健康检查补丁包",
+        "name": "企业网配套",
+        "value": "企业网用户：查看《 EasyOps热补丁版本配套关系》中“NCE-Campus”列表，单击NCE升级前源版本为“V300R021C00”和下载路径为“support-e”的链接，下载健康检查补丁EasyOps软件包（健康检查补丁包）。"
+      },
+      {
+        "section": "导入健康检查补丁包",
+        "name": "运营商配套",
+        "value": "运营商用户：查看《 EasyOps热补丁版本配套关系》中“NCE-Campus”列表，单击NCE升级前源版本为“V300R021C00”和下载路径为“support”的链接，下载健康检查补丁EasyOps软件包（健康检查补丁包）。"
+      },
+      {
+        "section": "导入健康检查补丁包",
+        "name": "巡检包",
+        "value": "点击选择文件按钮，选择 11.a软件包解压缩文件中的healthcheck_c.zip文件，点击“上传”上传巡检包。"
+      },
+      {
+        "section": "导入健康检查补丁包",
+        "name": "检查项",
+        "value": "分别在“NCE运行环境检查”和“NCE系统健康检查”中单击“执行检查”。当任务状态均显示“已完成”时，单击“查看检查结果”根据NCE系统健康检查的结果进行排查问题。"
+      }
+    ],
+    "summary": "华为升级指导把 EasyOps 写成健康检查补丁包。企业网和运营商分别按《EasyOps热补丁版本配套关系》里 NCE-Campus、源版本 V300R021C00 的链接下载。包内巡检文件是 healthcheck_c.zip，导入后执行 NCE 运行环境检查和 NCE 系统健康检查。",
+    "basis": "升级步骤里的产品名就是 EasyOps，与库内型号相同。抄的是该补丁包的用途、配套表入口、包内 healthcheck_c.zip 和两项检查名称。EasyOps 支持页只列出 V100R022C10HP0008、HP0009 的发行说明标题，正文没有打开，那些标题没有写入。NCE 控制器本身的容量没有写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://support.huawei.com/enterprise/zh/doc/EDOC1100292550/844cf2f1",
+      "https://support.huawei.com/enterprise/br/optical-network-management-control-analysis/easyops-pid-251720297",
+      "https://support.huawei.com/enterprise/zh/category/optical-network-management-control-analysis-pid-1669604533442?submodel=doc"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00585",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "华为/HUAWEI",
+    "series": "EasySuite",
+    "model": "EasySuite",
+    "disposition": "完全匹配",
+    "official_model": "EasySuite",
+    "source_kind": "官网",
+    "source_name": "华为",
+    "page_url": "https://support.huawei.com/enterprise/en/doc/EDOC1100356264",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Installation and Commissioning Process",
+        "name": "定义",
+        "value": "EasySuite: It is a green web-based engineering tool provided by Huawei. It covers complex engineering scenarios such as planning, installation, and migration."
+      },
+      {
+        "section": "Table 1-2 Software package list",
+        "name": "并发安装升级",
+        "value": "EasySuite allows multiple software installation and upgrade tasks to be executed concurrently on multiple iMaster NCE-Campus servers, simplifying software installation and upgrade."
+      },
+      {
+        "section": "Table 1-1 Installation and commissioning process",
+        "name": "一键安装",
+        "value": "Huawei engineers use EasySuite to install the OS, database and iMaster NCE-Campus in one-click mode. The installation takes less than 2 hours."
+      },
+      {
+        "section": "Table 1-1 Installation and commissioning process",
+        "name": "安装时长口径",
+        "value": "The installation duration refers to the actual time for installation, excluding the time spent in installation planning and material preparation as well as the time during which installation is suspended."
+      },
+      {
+        "section": "Table 1-5 Configuration requirements for the PC where EasySuite resides",
+        "name": "CPU",
+        "value": "Octa-core, 2.6 GHz or above"
+      },
+      {
+        "section": "Table 1-5 Configuration requirements for the PC where EasySuite resides",
+        "name": "Available memory",
+        "value": "8 GB or above"
+      },
+      {
+        "section": "Table 1-5 Configuration requirements for the PC where EasySuite resides",
+        "name": "Disk space",
+        "value": "After the software package is downloaded, the available local disk size must be 1.5 times larger than the size of the software package. You are advised to reserve at least 150 GB available disk space."
+      },
+      {
+        "section": "Table 1-5 Configuration requirements for the PC where EasySuite resides",
+        "name": "Supported OS",
+        "value": "Recommended: Windows 10 (32-bit or 64-bit)\nCompatible: Windows Server 2012 R2 (64-bit); Windows Server 2016 (64-bit); Windows 11 (64-bit)\nIn a one-click deployment scenario, EasySuite can be used only on the 64-bit OS."
+      },
+      {
+        "section": "Table 1-5 Configuration requirements for the PC where EasySuite resides",
+        "name": "Browser",
+        "value": "Google Chrome 85 or later (32-bit or 64-bit) excluding Google Chrome 102\nFirefox 80 or later (32-bit or 64-bit)\nFirefox 78 ESR or later (32-bit or 64-bit)\nMicrosoft Edge 89 or later (64-bit) excluding Microsoft Edge 102"
+      },
+      {
+        "section": "Table 1-5 Configuration requirements for the PC where EasySuite resides",
+        "name": "Port",
+        "value": "21/22/67/69/623/19090-19098"
+      },
+      {
+        "section": "Table 1-5 Configuration requirements for the PC where EasySuite resides",
+        "name": "Network",
+        "value": "Network delay < 20 ms between the PC and the iMaster NCE-Campus server\nPacket loss rate < 0.1% between the PC and the iMaster NCE-Campus server\nBandwidth ≥ 100 Mbit/s between the PC and the iMaster NCE-Campus server"
+      },
+      {
+        "section": "Logging In to EasySuite (Windows OS)",
+        "name": "登录",
+        "value": "By default, if no operation is performed within 10 minutes after you log in to EasySuite, EasySuite automatically logs out.\nThe system automatically starts the browser and switches to the EasySuite login page (https://localhost:19090)."
+      }
+    ],
+    "summary": "华为安装指南把 EasySuite 写成绿色 Web 工程工具，覆盖规划、安装和迁移，可在多台 iMaster NCE-Campus 服务器上并发安装和升级。运行它的 PC 要求 8 核 2.6 GHz、8 GB 内存、建议至少 150 GB 磁盘，登录页是 https://localhost:19090，10 分钟无操作退出。",
+    "basis": "iMaster NCE-Campus V300R023C00 最小集群安装指南的任务说明和 Table 1-5 标题就是 “the PC where EasySuite resides”，型号与库内 EasySuite 相同。不足 2 小时那句原文限定的是用 EasySuite 一键安装 OS、数据库和 iMaster NCE-Campus，没有改写成 EasySuite 自身的上限。EasySuiteSolution-Campus 的模板包行没有写入本条。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://support.huawei.com/enterprise/en/doc/EDOC1100356264",
+      "https://support.huawei.com/enterprise/en/network-management-control-analysis/easysuite-pid-22379926/software",
+      "https://info.support.huawei.com/hedex/api/pages/EDOC1100331202/FEM1012J/08/resources/en-us_topic_0000001204798779.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00586",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "华为/HUAWEI",
+    "series": "EasySuiteSolution-Campus",
+    "model": "EasySuiteSolution-Campus",
+    "disposition": "完全匹配",
+    "official_model": "EasySuiteSolution-Campus",
+    "source_kind": "官网",
+    "source_name": "华为",
+    "page_url": "https://support.huawei.com/enterprise/en/doc/EDOC1100356264",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Table 1-2 Software package list",
+        "name": "Function",
+        "value": "EasySuite installation template package."
+      },
+      {
+        "section": "Table 1-2 Software package list",
+        "name": "Name",
+        "value": "EasySuiteSolution-Campus_{version}_x86-64.zip\nEasySuiteSolution-Campus_{version}_x86-64.zip.cms\nEasySuiteSolution-Campus_{version}_x86-64.zip.crl"
+      },
+      {
+        "section": "Table 1-2 Software package list",
+        "name": "How to Obtain",
+        "value": "For enterprise users, visit https://support.huawei.com/enterprise/en/network-management-control-analysis/easysuitesolution-campus-pid-259974927/software and select the EasySuiteSolution-Campus V300R023C00SPC800 version."
+      },
+      {
+        "section": "Logging In to EasySuite (Windows OS)",
+        "name": "放置位置",
+        "value": "Copy the EasySuiteSolution-Campus_{version}_x86-64.zip software package and the corresponding .cms and .crl signature files to the folder where the start.bat script is stored in the decompression directory of EasySuite. The folder cannot contain any other ESSolution software packages applicable to other scenarios."
+      },
+      {
+        "section": "Downloading Software Packages Using EasyGet",
+        "name": "EasyGet",
+        "value": "Select the cms/crl check box, and then select EasySuiteSolution, EasySuite, Server_Install and iMaster NCE-Campus."
+      }
+    ],
+    "summary": "华为安装指南把 EasySuiteSolution-Campus 写成 EasySuite 安装模板包。本指南对应版本是 V300R023C00SPC800，包名为 EasySuiteSolution-Campus_{version}_x86-64.zip，并带 .cms 和 .crl。该目录不能再放其他场景的 ESSolution 包。",
+    "basis": "Table 1-2 第 5 行的包名是 EasySuiteSolution-Campus_{version}_x86-64.zip，功能列原文是 “EasySuite installation template package.”，与库内型号相同。V300R023C00SPC800 是这份最小集群安装指南要求选择的版本，不是该模板包的唯一版本。EasySuite 工具自身的 PC 配置表没有写入本行。同一表里的 iMaster NCE-Campus 部件包也没有写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://support.huawei.com/enterprise/en/doc/EDOC1100356264",
+      "https://support.huawei.com/enterprise/en/network-management-control-analysis/easysuitesolution-campus-pid-259974927/software",
+      "https://support.huawei.com/enterprise/es/doc/EDOC1100356263",
+      "https://info.support.huawei.com/hedex/api/pages/EDOC1100331202/FEM1012J/06/resources/en-us_topic_0000001401711030.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  }
+]

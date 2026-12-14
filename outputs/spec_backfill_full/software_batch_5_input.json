@@ -1,0 +1,82 @@
+[
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00907",
+    "manufacturer": "乌班图/Ubuntu",
+    "series": "Ubuntu",
+    "model": "Ubuntu"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00917",
+    "manufacturer": "力登/Raritan",
+    "series": "CC-SG",
+    "model": "Command Center-E1"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00916",
+    "manufacturer": "力登/Raritan",
+    "series": "CC-SG",
+    "model": "Command Center-G1"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00580",
+    "manufacturer": "华为/HUAWEI",
+    "series": "Agile Controller",
+    "model": "Agile Controller-Campus"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00581",
+    "manufacturer": "华为/HUAWEI",
+    "series": "Agile Controller",
+    "model": "Agile Controller-DCN"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00582",
+    "manufacturer": "华为/HUAWEI",
+    "series": "Agile Controller",
+    "model": "Agile Controller-WAN"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00583",
+    "manufacturer": "华为/HUAWEI",
+    "series": "AppAnalysis",
+    "model": "AppAnalysis-Plugin"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00584",
+    "manufacturer": "华为/HUAWEI",
+    "series": "EasyOps",
+    "model": "EasyOps"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00585",
+    "manufacturer": "华为/HUAWEI",
+    "series": "EasySuite",
+    "model": "EasySuite"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00586",
+    "manufacturer": "华为/HUAWEI",
+    "series": "EasySuiteSolution-Campus",
+    "model": "EasySuiteSolution-Campus"
+  }
+]
