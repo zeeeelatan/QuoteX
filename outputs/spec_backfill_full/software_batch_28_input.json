@@ -1,0 +1,82 @@
+[
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00309",
+    "manufacturer": "阿帕奇软件基金会/Apache",
+    "series": "Kafka",
+    "model": "Kafka"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00310",
+    "manufacturer": "阿帕奇软件基金会/Apache",
+    "series": "Tomcat",
+    "model": "Tomcat"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00311",
+    "manufacturer": "阿帕奇软件基金会/Apache",
+    "series": "ZooKeeper",
+    "model": "ZooKeeper"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00303",
+    "manufacturer": "阿里云/aliyun",
+    "series": "云数据库",
+    "model": "RDS"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00302",
+    "manufacturer": "阿里斯塔/Arista",
+    "series": "Arista EOS",
+    "model": "Arista EOS"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00327",
+    "manufacturer": "飞塔/Fortinet",
+    "series": "FortiOS",
+    "model": "FortiOS"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00326",
+    "manufacturer": "飞康/FreeStor",
+    "series": "CDP",
+    "model": "CDP BPUNIX-S"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00760",
+    "manufacturer": "麒麟软件/Kylinsoft",
+    "series": "V10",
+    "model": "服务器操作系统V10 SP3"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00761",
+    "manufacturer": "麒麟软件/Kylinsoft",
+    "series": "V10",
+    "model": "桌面操作系统V10 SP1"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00763",
+    "manufacturer": "麒麟软件/Kylinsoft",
+    "series": "银河麒麟",
+    "model": "银河麒麟 4.0"
+  }
+]

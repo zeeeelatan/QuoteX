@@ -1,0 +1,756 @@
+[
+  {
+    "standard_id": "SW-00309",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "阿帕奇软件基金会/Apache",
+    "series": "Kafka",
+    "model": "Kafka",
+    "disposition": "完全匹配",
+    "official_model": "Kafka",
+    "source_kind": "官网",
+    "source_name": "Apache Software Foundation",
+    "page_url": "https://kafka.apache.org/intro/",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Apache Kafka",
+        "name": "definition",
+        "value": "Apache Kafka is an open-source distributed event streaming platform used by thousands of companies for high-performance data pipelines, streaming analytics, data integration, and mission-critical applications."
+      },
+      {
+        "section": "Core capabilities",
+        "name": "High Throughput",
+        "value": "Deliver messages at network limited throughput using a cluster of machines with latencies as low as 2ms."
+      },
+      {
+        "section": "Core capabilities",
+        "name": "Scalable",
+        "value": "Scale production clusters up to a thousand brokers, trillions of messages per day, petabytes of data, hundreds of thousands of partitions. Elastically expand and contract storage and processing."
+      },
+      {
+        "section": "Core capabilities",
+        "name": "Permanent Storage",
+        "value": "Store streams of data safely in a distributed, durable, fault-tolerant cluster."
+      },
+      {
+        "section": "Core capabilities",
+        "name": "Built-in Stream Processing",
+        "value": "Process streams of events with joins, aggregations, filters, transformations, and more, using event-time and exactly-once processing."
+      },
+      {
+        "section": "Introduction",
+        "name": "three capabilities",
+        "value": "Kafka combines three key capabilities so you can implement your use cases for event streaming end-to-end with a single battle-tested solution:\n1. To publish (write) and subscribe to (read) streams of events, including continuous import/export of your data from other systems.\n2. To store streams of events durably and reliably for as long as you want.\n3. To process streams of events as they occur or retrospectively."
+      },
+      {
+        "section": "Introduction",
+        "name": "deployment",
+        "value": "Kafka can be deployed on bare-metal hardware, virtual machines, and containers, and on-premises as well as in the cloud."
+      },
+      {
+        "section": "How does Kafka work in a nutshell?",
+        "name": "protocol",
+        "value": "Kafka is a distributed system consisting of servers and clients that communicate via a high-performance TCP network protocol."
+      },
+      {
+        "section": "How does Kafka work in a nutshell?",
+        "name": "brokers",
+        "value": "Kafka is run as a cluster of one or more servers that can span multiple datacenters or cloud regions. Some of these servers form the storage layer, called the brokers."
+      },
+      {
+        "section": "How does Kafka work in a nutshell?",
+        "name": "clients",
+        "value": "clients are available for Java and Scala including the higher-level Kafka Streams library, for Go, Python, C/C++, and many other programming languages as well as REST APIs."
+      },
+      {
+        "section": "Main Concepts and Terminology",
+        "name": "replication factor",
+        "value": "A common production setting is a replication factor of 3, i.e., there will always be three copies of your data."
+      },
+      {
+        "section": "Kafka APIs",
+        "name": "five core APIs",
+        "value": "In addition to command line tooling for management and administration tasks, Kafka has five core APIs for Java and Scala:\nThe Admin API to manage and inspect topics, brokers, and other Kafka objects.\nThe Producer API to publish (write) a stream of events to one or more Kafka topics.\nThe Consumer API to subscribe to (read) one or more topics and to process the stream of events produced to them.\nThe Kafka Streams API to implement stream processing applications and microservices.\nThe Kafka Connect API to build and run reusable data import/export connectors that consume (read) or produce (write) streams of events from and to external systems and applications so they can integrate with Kafka."
+      }
+    ],
+    "summary": "Apache Kafka 官网把该产品称为 Apache Kafka，商标行同时列出 Kafka。首页写吞吐延迟可低至 2ms，生产集群可到一千个 broker。介绍页写发布订阅、持久存储和流处理三项能力，常见副本因子为 3，Java 与 Scala 有五组核心 API。",
+    "basis": "库内型号 Kafka 与首页商标声明 “Apache Kafka, Kafka, and the Kafka logo” 中的 Kafka 在忽略大小写后相同，全称 Apache Kafka 不改库内型号。定量能力抄自 https://kafka.apache.org/ 的 Core capabilities。部署、TCP、broker、客户端语言、副本因子和五组 API 抄自 https://kafka.apache.org/intro/ 。4.4 文档目录只是当前文档版本，没有把某一发行版的配置默认值写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://kafka.apache.org/",
+      "https://kafka.apache.org/intro/",
+      "https://kafka.apache.org/44/getting-started/introduction/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "Kafka",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 44991,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00310",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "阿帕奇软件基金会/Apache",
+    "series": "Tomcat",
+    "model": "Tomcat",
+    "disposition": "完全匹配",
+    "official_model": "Tomcat",
+    "source_kind": "官网",
+    "source_name": "Apache Software Foundation",
+    "page_url": "https://tomcat.apache.org/whichversion.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Apache Tomcat",
+        "name": "definition",
+        "value": "The Apache Tomcat ® software is an open source implementation of the Jakarta Servlet, Jakarta Pages, Jakarta Expression Language, Jakarta WebSocket, Jakarta Annotations and Jakarta Authentication specifications. These specifications are part of the Jakarta EE platform."
+      },
+      {
+        "section": "Apache Tomcat",
+        "name": "Jakarta EE and Java EE",
+        "value": "The Jakarta EE platform is the evolution of the Java EE platform. Tomcat 10 and later implement specifications developed as part of Jakarta EE. Tomcat 9 and earlier implement specifications developed as part of Java EE."
+      },
+      {
+        "section": "Apache Tomcat",
+        "name": "license",
+        "value": "The Apache Tomcat software is developed in an open and participatory environment and released under the Apache License version 2."
+      },
+      {
+        "section": "Currently Supported Versions",
+        "name": "Servlet Spec | Pages Spec | JDSOL Spec | EL Spec | WebSocket Spec | Authentication Spec (JASPIC) | Annotation Spec | Apache Tomcat Version | Latest Released Version | Supported Java Versions",
+        "value": "6.1 | 4.0 | 2.0 | 6.0 | 2.2 | 3.1 | 3.0 | 11.0.x | 11.0.30 | 17 and later\n6.0 | 3.1 | 2.0 | 5.0 | 2.1 | 3.0 | 2.1 | 10.1.x | 10.1.63 | 11 and later\n4.0 | 2.3 | 1.0 | 3.0 | 1.1 | 1.1 | 1.3 | 9.0.x | 9.0.125 | 8 and later"
+      },
+      {
+        "section": "Apache Tomcat Versions",
+        "name": "Java support",
+        "value": "Each version of Tomcat is supported for any stable Java release that meets the requirements of the final column in the table above."
+      },
+      {
+        "section": "Apache Tomcat 11.0.x (Stable)",
+        "name": "specifications",
+        "value": "Apache Tomcat 11.0.x is the current focus of development. It builds on Tomcat 10.1.x and implements the Servlet 6.1, JSP 4.0, EL 6.0, WebSocket 2.2 and Authentication 3.1 specifications (the versions required by Jakarta EE 11 platform)."
+      },
+      {
+        "section": "Apache Tomcat 10.1.x (Stable)",
+        "name": "specifications",
+        "value": "Apache Tomcat 10.1.x builds on Tomcat 10.0.x and implements the Servlet 6.0, JSP 3.1, EL 5.0, WebSocket 2.1 and Authentication 3.0 specifications (the versions required by Jakarta EE 10 platform)."
+      },
+      {
+        "section": "Apache Tomcat 9.x (Stable)",
+        "name": "end of support",
+        "value": "End of support for Tomcat 9.0.x is expected no earlier than 31 March 2027."
+      },
+      {
+        "section": "Tomcat 11.0.30 Released",
+        "name": "package names",
+        "value": "Users of Tomcat 10 onwards should be aware that, as a result of the move from Java EE to Jakarta EE as part of the transfer of Java EE to the Eclipse Foundation, the primary package for all implemented APIs has changed from `javax.*` to `jakarta.*`."
+      }
+    ],
+    "summary": "Apache Tomcat 官网把该软件定义为 Jakarta Servlet、Pages、Expression Language、WebSocket、Annotations 和 Authentication 的开源实现。当前支持 11.0.x、10.1.x 和 9.0.x，最新发布分别是 11.0.30、10.1.63 和 9.0.125。11.0.x 要求 Java 17 及以后，9.0.x 的支持结束不早于 2027-03-31。",
+    "basis": "库内型号 Tomcat 与欢迎页、版本页正文中的 Tomcat 在忽略大小写后相同，注册名 Apache Tomcat 不改库内型号。在支持版本表按该页表头原文抄三行，第三列表头是 JDSOL Spec，没有改成 JSP。11.0.x 与 10.1.x 的规范句、9.0.x 的支持结束日抄自 whichversion 页。javax 到 jakarta 的包名变化抄自首页 11.0.30 发布说明。已停产的 10.0、8.5 及更早行没有写入。首页另写 “End of support for Tomcat 9.0.x has been announced as 31 March 2027.”，与版本页 “expected no earlier than” 用词不同，未并入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://tomcat.apache.org/",
+      "https://tomcat.apache.org/whichversion.html",
+      "https://tomcat.apache.org/download-11.cgi"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "Tomcat",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 9,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 44992,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00311",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "阿帕奇软件基金会/Apache",
+    "series": "ZooKeeper",
+    "model": "ZooKeeper",
+    "disposition": "完全匹配",
+    "official_model": "ZooKeeper",
+    "source_kind": "官网",
+    "source_name": "Apache Software Foundation",
+    "page_url": "https://zookeeper.apache.org/doc/current/",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "ZooKeeper: A Distributed Coordination Service for Distributed Applications",
+        "name": "definition",
+        "value": "ZooKeeper is a distributed, open-source coordination service for distributed applications. It exposes a simple set of primitives that distributed applications can build upon to implement higher level services for synchronization, configuration maintenance, and groups and naming."
+      },
+      {
+        "section": "ZooKeeper: A Distributed Coordination Service for Distributed Applications",
+        "name": "language",
+        "value": "It runs in Java and has bindings for both Java and C."
+      },
+      {
+        "section": "Design Goals",
+        "name": "znodes",
+        "value": "The namespace consists of data registers - called znodes, in ZooKeeper parlance - and these are similar to files and directories. Unlike a typical file system, which is designed for storage, ZooKeeper data is kept in-memory, which means ZooKeeper can achieve high throughput and low latency numbers."
+      },
+      {
+        "section": "Design Goals",
+        "name": "replicated",
+        "value": "ZooKeeper is replicated. Like the distributed processes it coordinates, ZooKeeper itself is intended to be replicated over a set of hosts called an ensemble. As long as a majority of the servers are available, the ZooKeeper service will be available."
+      },
+      {
+        "section": "Design Goals",
+        "name": "client connection",
+        "value": "Clients connect to a single ZooKeeper server. The client maintains a TCP connection through which it sends requests, gets responses, gets watch events, and sends heart beats."
+      },
+      {
+        "section": "Design Goals",
+        "name": "ordered",
+        "value": "ZooKeeper is ordered. ZooKeeper stamps each update with a number that reflects the order of all ZooKeeper transactions."
+      },
+      {
+        "section": "Design Goals",
+        "name": "read-dominant",
+        "value": "ZooKeeper is fast. It is especially fast in \"read-dominant\" workloads. ZooKeeper applications run on thousands of machines, and it performs best where reads are more common than writes, at ratios of around 10:1."
+      },
+      {
+        "section": "Nodes and ephemeral nodes",
+        "name": "data size",
+        "value": "ZooKeeper was designed to store coordination data: status information, configuration, location information, etc., so the data stored at each node is usually small, in the byte to kilobyte range."
+      },
+      {
+        "section": "Nodes and ephemeral nodes",
+        "name": "ephemeral nodes",
+        "value": "ZooKeeper also has the notion of ephemeral nodes. These znodes exists as long as the session that created the znode is active. When the session ends the znode is deleted."
+      },
+      {
+        "section": "Guarantees",
+        "name": "guarantees",
+        "value": "Sequential Consistency - Updates from a client will be applied in the order that they were sent.\nAtomicity - Updates either succeed or fail. No partial results.\nSingle System Image - A client will see the same view of the service regardless of the server that it connects to.\nReliability - Once an update has been applied, it will persist from that time forward until a client overwrites the update.\nTimeliness - The clients view of the system is guaranteed to be up-to-date within a certain time bound."
+      },
+      {
+        "section": "Simple API",
+        "name": "operations",
+        "value": "create : creates a node at a location in the tree\ndelete : deletes a node\nexists : tests if a node exists at a location\nget data : reads the data from a node\nset data : writes data to a node\nget children : retrieves a list of children of a node\nsync : waits for data to be propagated"
+      },
+      {
+        "section": "Implementation",
+        "name": "leader and followers",
+        "value": "As part of the agreement protocol all write requests from clients are forwarded to a single server, called the leader. The rest of the ZooKeeper servers, called followers, receive message proposals from the leader and agree upon message delivery."
+      }
+    ],
+    "summary": "ZooKeeper 3.10.0 概述把该产品写成分布式开源协调服务，用 Java 运行，并提供 Java 与 C 绑定。数据放在内存 znode 里，通常为字节到千字节；副本集过半服务器可用则服务可用。读多写少约 10:1 时性能最好，写请求转给 leader。",
+    "basis": "库内型号 ZooKeeper 与概述正文 “ZooKeeper is a distributed, open-source coordination service” 在忽略大小写后相同。当前文档 URL https://zookeeper.apache.org/doc/current/ 打开后标题是 3.10.0 Overview，正文描述的是 ZooKeeper 产品，没有按小版本分列。首页 “sub-millisecond latency” 和 “tens of thousands of requests per second”、概述里 ZooKeeper 3.2 的吞吐测试，以及 “New in 3.6.0” 的永久递归 watch，都没有写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://zookeeper.apache.org/",
+      "https://zookeeper.apache.org/doc/current/",
+      "https://zookeeper.apache.org/doc/r3.10.0/developer/programmers-guide/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "ZooKeeper",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 44993,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00303",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "阿里云/aliyun",
+    "series": "云数据库",
+    "model": "RDS",
+    "disposition": "完全匹配",
+    "official_model": "RDS",
+    "source_kind": "官网",
+    "source_name": "阿里云",
+    "page_url": "https://help.aliyun.com/zh/rds/product-overview/what-is-apsaradb-rds",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "云数据库RDS简介",
+        "name": "定义",
+        "value": "阿里云关系型数据库 RDS（Relational Database Service）是一种安全稳定可靠、高性价比、可弹性伸缩的在线数据库服务。"
+      },
+      {
+        "section": "云数据库RDS简介",
+        "name": "引擎",
+        "value": "RDS支持 MySQL、SQL Server、PostgreSQL和 MariaDB引擎，并且提供了容灾、备份、恢复、监控、迁移等方面的全套解决方案，帮助您解决数据库运维的烦恼。"
+      },
+      {
+        "section": "安全稳定可靠",
+        "name": "高可用性",
+        "value": "高可用性：支持主备容灾架构、自动故障切换、跨可用区容灾，最高可保障 99.99%可用性。"
+      },
+      {
+        "section": "安全稳定可靠",
+        "name": "备份恢复",
+        "value": "备份恢复：提供自动备份，支持异地备份、按时间点恢复等。"
+      },
+      {
+        "section": "安全稳定可靠",
+        "name": "高安全性",
+        "value": "高安全性：支持网络隔离、静态数据加密、传输数据加密、访问权限控制等多项安全能力。"
+      },
+      {
+        "section": "解决运维烦恼",
+        "name": "弹性伸缩",
+        "value": "弹性伸缩：扩缩容操作简单灵活，通常仅约 30秒闪断或无闪断。Serverless实例扩缩容为自动、秒级、无闪断。"
+      },
+      {
+        "section": "有效降低成本",
+        "name": "Serverless",
+        "value": "自动扩缩容，计费粒度精确到 1秒，最高节省成本 70%。"
+      },
+      {
+        "section": "如何使用 RDS",
+        "name": "管理方式",
+        "value": "控制台：提供图形化的 Web界面，操作方便。\nCLI：控制台上所有的操作都可以通过 CLI实现。\nSDK：控制台上所有的操作都可以通过 SDK实现。\nAPI：控制台上所有的操作都可以通过 API实现。"
+      },
+      {
+        "section": "自研增强特性",
+        "name": "AliSQL",
+        "value": "AliSQL提供了类似于 MySQL企业版的诸多功能。例如， Binlog in Redo在事务提交时同步 Binlog至 Redo Log，以减少磁盘操作和提升性能； Statement Queue确保执行计划的稳定性； Inventory Hint快速提交/回滚事务以提高业务吞吐能力； Thread Pool优化了并发控制机制，保证了数据库在高并发环境下的高性能； Faster DDL提升了在线 DDL的并发处理性能。"
+      }
+    ],
+    "summary": "阿里云帮助中心把云数据库 RDS 定义为可弹性伸缩的在线关系型数据库，引擎为 MySQL、SQL Server、PostgreSQL 和 MariaDB。高可用写明主备、自动故障切换和跨可用区，最高 99.99% 可用性。扩缩容通常约 30 秒闪断，Serverless 为秒级且计费粒度 1 秒。",
+    "basis": "帮助中心标题是「什么是云数据库RDS」，正文产品名是「阿里云关系型数据库 RDS（Relational Database Service）」。库内型号 RDS 与该缩写在忽略大小写后相同，系列名「云数据库」不写进型号。字段只抄这一页。产品页 https://www.aliyun.com/product/rds 另写「最高99.997%SLA」和「集群版RPO=0」，与帮助中心的 99.99% 不是同一句，没有并入。定价页的套餐规格没有写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://help.aliyun.com/zh/rds/product-overview/what-is-apsaradb-rds",
+      "https://www.aliyun.com/product/rds",
+      "https://www.aliyun.com/product/rds/pricing"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "RDS",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 9,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 44994,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00302",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "阿里斯塔/Arista",
+    "series": "Arista EOS",
+    "model": "Arista EOS",
+    "disposition": "待核",
+    "official_model": "Arista EOS",
+    "source_kind": "官网",
+    "source_name": "Arista",
+    "page_url": "https://www.arista.com/en/products/eos",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Arista EOS",
+        "name": "definition",
+        "value": "Arista Extensible Operating System (EOS ®) is the core of Arista cloud networking solutions for next-generation data centers and cloud networks."
+      },
+      {
+        "section": "Arista EOS",
+        "name": "scale",
+        "value": "Cloud architectures built with Arista EOS scale to hundreds of thousands of compute and storage nodes with management and provisioning capabilities that work at scale."
+      },
+      {
+        "section": "Arista EOS",
+        "name": "image",
+        "value": "Arista EOS is a fully programmable and highly modular, Linux-based network operation system, using familiar industry standard CLI and runs a single binary software image across the Arista switching family."
+      },
+      {
+        "section": "Arista EOS",
+        "name": "architecture",
+        "value": "Architected for resiliency and programmability, EOS has a unique multi-process state sharing architecture that separates state information and packet forwarding from protocol processing and application logic."
+      },
+      {
+        "section": "Cloud Scale Architecture",
+        "name": "node scale",
+        "value": "Scale to your needs, from 100 to 100,000+ compute and storage nodes"
+      },
+      {
+        "section": "Open and Programmable",
+        "name": "APIs",
+        "value": "eAPI JSON based RPC, providing a REST-like interface using native CLI commands\nOpenConfig, Go, Python and Ruby based object models\nNative Go and Python on box scripting\nDevelop native high performance applications using EOS SDK\nNative Linux APIs and scripting"
+      },
+      {
+        "section": "High Availability",
+        "name": "live patching",
+        "value": "Live patching and upgrade of individual processes within EOS during normal switch operation"
+      },
+      {
+        "section": "High Availability",
+        "name": "self-healing",
+        "value": "Self-healing resiliency for minimum downtime with fault containment to a single module and process restart without the need to rebuild state information"
+      },
+      {
+        "section": "Flexible Consumption Models",
+        "name": "packaging",
+        "value": "Packaged as bundled EOS on Arista switches, Containerized EOS (cEOS), or virtualized EOS (vEOS) for any production or simulation use case and for flexible platform support, including 3rd party hardware"
+      }
+    ],
+    "summary": "Arista 产品页标题为 Arista EOS，全称 Arista Extensible Operating System。页面写它是基于 Linux 的模块化网络操作系统，全系交换机使用同一二进制镜像，状态与转发、协议处理分离。规模写到十万级以上计算和存储节点，也可做成 cEOS 或 vEOS。",
+    "basis": "库内型号 Arista EOS 与产品页标题 Arista EOS 在忽略大小写后相同。定义、镜像、架构、节点规模、API、热补丁和交付形态抄自该页 EOS 正文。同页后部的 CloudEOS、EOS+ 和 SONiC 是并列产品或开放网络选项，没有写入。许可页写基础功能随 Arista 产品捆绑，没有型号列，未并入。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.arista.com/en/products/eos",
+      "https://www.arista.com/en/support/product-documentation/eos-feature-licensing",
+      "https://www.arista.com/assets/data/pdf/user-manual/EOS-User-Manual.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 9,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "SW-00327",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "飞塔/Fortinet",
+    "series": "FortiOS",
+    "model": "FortiOS",
+    "disposition": "完全匹配",
+    "official_model": "FortiOS",
+    "source_kind": "官网",
+    "source_name": "Fortinet",
+    "page_url": "https://www.fortinet.com/products/fortigate/fortios",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "FortiOS Operating System",
+        "name": "definition",
+        "value": "FortiOS is Fortinet’s natively AI-powered and quantum-safe operating system, serving as the foundational engine of the Fortinet Security Fabric platform."
+      },
+      {
+        "section": "The Power of One Operating System",
+        "name": "scope",
+        "value": "This unified architecture harnesses the power of AI to drive consistent security policies, seamless user experiences, and real-time visibility across all environments, including on-premises, multi-cloud, hybrid, and converged IT/OT environments."
+      },
+      {
+        "section": "Features and Benefits",
+        "name": "Quantum Safe",
+        "value": "FortiOS future-proofs sensitive data security with NIST-approved, quantum-safe encryption"
+      },
+      {
+        "section": "Features and Benefits",
+        "name": "Native AI",
+        "value": "Built-in AI/ML, GenAI, agentic AI deliver automation, NOC/SOC assistance, and real-time threat protection"
+      },
+      {
+        "section": "Versions",
+        "name": "Version No.",
+        "value": "FortiOS 7.6\nFortiOS 7.4\nFortiOS 7.2\nFortiOS 7.0\nFortiOS 6.4"
+      },
+      {
+        "section": "Key FortiOS Enhancements",
+        "name": "FortiOS 8.0 quantum safe",
+        "value": "Enhanced support for NIST-approved algorithms, comprehensive crypto-agility, and SSL deep inspection are included in FortiOS 8.0. This is reinforced by FIPS 204/205-compliant hybrid key exchange protecting critical access paths with quantum-resilient security for management access and agentless VPNs for end-to-end cryptography."
+      },
+      {
+        "section": "Key FortiOS Enhancements",
+        "name": "Advanced AI/ML IPS",
+        "value": "An advanced on-box AI/ML IPS engine—available across all FortiGate models—uncovers hidden command-and-control activity by detecting attackers exploiting DNS to disguise their traffic."
+      },
+      {
+        "section": "Key FortiOS Enhancements",
+        "name": "Data Lake",
+        "value": "FortiOS 8.0 consolidates network, endpoint, and identity telemetry into a unified XDR dashboard, using embedded AI agents to automate triage and root-cause analysis."
+      }
+    ],
+    "summary": "Fortinet 产品页把 FortiOS 写成 Security Fabric 的操作系统，覆盖本地、多云、混合和 IT/OT。特性写 NIST 批准的抗量子加密，以及内置 AI/ML、GenAI 和 agentic AI。版本表列出 7.6、7.4、7.2、7.0 和 6.4；增强小节另写 FortiOS 8.0。",
+    "basis": "库内型号 FortiOS 与页面产品名 FortiOS 在忽略大小写后相同。定义、覆盖范围、Quantum Safe、Native AI 和 Versions 表抄自 https://www.fortinet.com/products/fortigate/fortios 。该页标题和增强小节写 FortiOS 8.0，Versions 表没有 8.0 一行，因此 8.0 的两句按原文单独成字段，不把型号改成 FortiOS 8.0。FortiOS 7.0 数据表和无线控制器数据表是分册，没有写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.fortinet.com/products/fortigate/fortios",
+      "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/FortiOS.pdf",
+      "https://www.fortinet.com/content/dam/fortinet/assets/solution-guides/sb-fortios.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "FortiOS",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 8,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 44995,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00326",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "飞康/FreeStor",
+    "series": "CDP",
+    "model": "CDP BPUNIX-S",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "飞康官网认证矩阵和支持手册写的是 FalconStor Continuous Data Protector（CDP），正文没有 CDP BPUNIX-S。博客价格表上的相近订货号没有规格，不能当作本行规格。",
+    "basis": "https://www.falconstor.com/support/certification-matrix/falconstor-cdp-nss-and-storguard-fss/ 列出 CDP/NSS 的服务器和客户端操作系统，含 IBM AIX、HP-UX 和 Oracle Solaris，没有 CDP BPUNIX-S、BPUNIX-S 或 CDPBPUNIX。2022 年支持手册把产品写成 FalconStor Continuous Data Protector（CDP），并写镜像、快照和广域复制，同样没有这个订货字符串。StorageMojo 2010 年价格清单出现 FS-CDPBPUNIX-S，说明为 Client Package for Backup Server – Solaris, HP-UX, AIX；该页是博客价格表，不是官网、授权经销商规格或第三方产品库，不写入。iThome 对 FalconStor CDP Gateway for Unix 的评测没有这个字符串。没有一份列全订货号并声明不存在该型号的官方清单，也不把空格写法当成订货码粘连，不记删除候选。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.falconstor.com/support/certification-matrix/falconstor-cdp-nss-and-storguard-fss/",
+      "https://www.falconstor.com/wp-content/uploads/2020/07/FalconStor_Support_Handbook.pdf",
+      "https://www.falconstor.com/support/certification-matrix/",
+      "https://storagemojo.com/archive/storagemojos-pricing-guide/falconstor-price-list/",
+      "https://www.ithome.com.tw/review/58337"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "SW-00760",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "麒麟软件/Kylinsoft",
+    "series": "V10",
+    "model": "服务器操作系统V10 SP3",
+    "disposition": "待核",
+    "official_model": "银河麒麟高级服务器操作系统 V10 SP3",
+    "source_kind": "官网",
+    "source_name": "麒麟软件",
+    "page_url": "https://www.kylinos.cn/productPc/server/serverMain/",
+    "pdf_url": "https://www.kylinos.cn/upload/1/kycms/20250617/1934912227485257728.pdf",
+    "fields": [
+      {
+        "section": "银河麒麟高级服务器操作系统 V10 SP3",
+        "name": "定义",
+        "value": "银河麒麟高级服务器操作系统 V10 SP3 是针对企业级关键业务，适应虛拟化、云计算、大数据、工业互联网时代对主机系统可靠性、安全性、性能、扩展性和实时性的需求，具备自主平台优化、云能力增强、可管理性强、高安全可用性、生态广泛的新一代服务器操作系统。"
+      },
+      {
+        "section": "产品高安全",
+        "name": "内生安全体系",
+        "value": "内生安全体系，支持可信计算、国密算法，通过CGL5.0、公安部等保四级等各类安全认证"
+      },
+      {
+        "section": "3. 技术参数",
+        "name": "产品名称",
+        "value": "银河麒麟高级服务器操作系统 V10"
+      },
+      {
+        "section": "3. 技术参数",
+        "name": "支持架构",
+        "value": "ARM、X86、龙芯"
+      },
+      {
+        "section": "3. 技术参数",
+        "name": "支持处理器型号",
+        "value": "飞腾：FT-2000+/64、腾云 S2500、腾云 S5000C\n鲲鹏：920、920 V200\n海光：海光 1 号、海光 2 号、海光 C86-3G、海光 C86-4G\n兆芯：开胜 ZX-C+、开胜 KH-20000、开胜 KH-30000、开胜 KH-40000 系列\n龙芯：龙芯 3B5000、龙芯 3C5000L、龙芯 3C5000、龙芯 3D5000\nIntel/AMD 等服务器平台"
+      },
+      {
+        "section": "3. 技术参数",
+        "name": "支持固件类型",
+        "value": "BIOS/UEFI"
+      },
+      {
+        "section": "3. 技术参数",
+        "name": "内核版本",
+        "value": "4.19.90"
+      },
+      {
+        "section": "1 概述",
+        "name": "内核主版本",
+        "value": "V10 的内核主版本（4.19）在整个产品生命周期内保持不变，并融入包括 openEuler 社区在内的开源社区新版本的各类新特性，以保证操作系统技术领先。"
+      },
+      {
+        "section": "3. 技术参数",
+        "name": "Glibc 版本",
+        "value": "2.28-98"
+      },
+      {
+        "section": "3. 技术参数",
+        "name": "GCC 版本",
+        "value": "7.3.0-2020033101"
+      },
+      {
+        "section": "3. 技术参数",
+        "name": "虚拟化",
+        "value": "KVM/qemu/libvirt"
+      },
+      {
+        "section": "3. 技术参数",
+        "name": "授权方式",
+        "value": "在线、离线、KMS 机制"
+      }
+    ],
+    "summary": "麒麟软件产品页把该系统写成银河麒麟高级服务器操作系统 V10 SP3，并通过 CGL5.0 和公安部等保四级。V10 SP3 2403 发布说明的技术参数写架构为 ARM、X86、龙芯，内核 4.19.90，Glibc 2.28-98，虚拟化为 KVM/qemu/libvirt，授权为在线、离线和 KMS。",
+    "basis": "产品页标题是「银河麒麟高级服务器操作系统」和「V10 SP3」。库内「服务器操作系统V10 SP3」少了产品名「银河麒麟高级」，高级是该页产品名称的一部分，不是交易增强版；交易增强版在另一页，没有写入。官网型号记为银河麒麟高级服务器操作系统 V10 SP3，原型号写入 alias。技术参数表用 pdftotext -layout 读自《银河麒麟高级服务器操作系统 V10 SP3 2403 发布说明》。该说明第 1 节写的是从 V10 SP3 到 V10 SP3 2403 的更新，第 3 节是这次发布的参数，不是更早 SP3 的单独一列。版式把「KH-40000」「3D5000」拆到行末，字段按同一型号接回。内核主版本 4.19 的生命周期句抄自同月《银河麒麟高级服务器操作系统 V10》技术白皮书概述，没有把白皮书后文只属于 2403 的特性清单并进参数表。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.kylinos.cn/productPc/server/serverMain/",
+      "https://www.kylinos.cn/upload/1/kycms/20250617/1934912227485257728.pdf",
+      "https://www.kylinos.cn/upload/1/kycms/20250617/1934912227602698240.pdf",
+      "https://www.kylinos.cn/productPc/server/serverMain/additional"
+    ],
+    "alias": "服务器操作系统V10 SP3; 银河麒麟高级服务器操作系统 V10 SP3 2403",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "SW-00761",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "麒麟软件/Kylinsoft",
+    "series": "V10",
+    "model": "桌面操作系统V10 SP1",
+    "disposition": "待核",
+    "official_model": "银河麒麟桌面操作系统 V10 SP1",
+    "source_kind": "官网",
+    "source_name": "麒麟软件",
+    "page_url": "https://www.kylinos.cn/productPc/desktop/desktopMain/",
+    "pdf_url": "https://www.kylinos.cn/upload/1/kycms/20250617/1934877937389113344.pdf",
+    "fields": [
+      {
+        "section": "2 产品特色",
+        "name": "定义",
+        "value": "银河麒麟桌面操作系统 V10 （以下简称银河麒麟桌面 V10）是一款适配国产软硬件平台并深入优化和创新的简单易用、稳定高效、安全稳定的新一代图形化桌面操作系统产品；实现了同源支持飞腾、龙芯、申威、兆芯、海光、鲲鹏、Kirin等国产处理器平台和 Intel、AMD 等国际主流处理器平台。"
+      },
+      {
+        "section": "3.1 产品介绍",
+        "name": "外设",
+        "value": "银河麒麟桌面 V10 提供了更好的硬件兼容性，支持更多有线和无线网卡、新型号显卡以及 20 多万款外设，包括打印机、扫描仪、投影仪、摄像头、4K 高清屏、触摸屏等各类外部设备和特种设备。"
+      },
+      {
+        "section": "表 3.1 银河麒麟桌面操作系统 V10 重要技术指标列表",
+        "name": "内核版本",
+        "value": "4.19（Kirin 990）；\n5.10（Intel、AMD、Kirin 9000C）；\n5.15（Intel、AMD）；\n5.4（其他平台）。"
+      },
+      {
+        "section": "表 3.1 银河麒麟桌面操作系统 V10 重要技术指标列表",
+        "name": "系统运行环境",
+        "value": "glibc_2.28（龙芯 3A5000、龙芯 3A6000），glibc_2.31（其他平台）；\nqt5_5.15.13（Kirin 990、Kirin 9006C、Kirin 9000C、Pangu M90），qt5_5.12.12（其他平台）；\npython_3.8.2（Intel、AMD、Kirin 990、Kirin 9006C、Kirin 9000C、Pangu M900），python_3.8.10（其他平台）；\nperl_5.30.0。"
+      },
+      {
+        "section": "表 3.1 银河麒麟桌面操作系统 V10 重要技术指标列表",
+        "name": "Java 版本",
+        "value": "openjdk_8u402、openjdk_11.0.21"
+      },
+      {
+        "section": "表 3.1 银河麒麟桌面操作系统 V10 重要技术指标列表",
+        "name": "支持的文件系统",
+        "value": "ext3/4、fat、ntfs、btrfs、xfs、udf、gfs2、ufs、ceph、hfs"
+      },
+      {
+        "section": "表 3.2 银河麒麟桌面操作系统最低配置要求",
+        "name": "处理器",
+        "value": "ARM64：飞腾 FT-2000/4、飞腾 D2000、飞腾 D3000、鲲鹏 920、Kirin 990、Kirin 9006C、Kirin 9000C、Pangu M900；\nLoogarch64：龙芯 3A5000、龙芯 3A6000 系列；\nX86_64：兆芯开先系列（ZX-C、ZX-C+、KX-5000、KX-6000 系列、KX-6000G、KX-7000 系列）、兆芯开胜 KH-40000 系列、海光 2 号、海光 C86-3G、海光 C86-4G、Intel/AMD 主流在售 CPU"
+      },
+      {
+        "section": "表 3.2 银河麒麟桌面操作系统最低配置要求",
+        "name": "内存",
+        "value": "4GB"
+      },
+      {
+        "section": "表 3.2 银河麒麟桌面操作系统最低配置要求",
+        "name": "存储",
+        "value": "建议 50GB 或更大的存储设备；\n其他：如需下载 AI 子系统及本地模型，需要预留 6G 以上存储空间。"
+      },
+      {
+        "section": "表 3.2 银河麒麟桌面操作系统最低配置要求",
+        "name": "系统固件",
+        "value": "UEFI 安全启动、Legacy BIOS"
+      },
+      {
+        "section": "表 3.3 银河麒麟桌面操作系统推荐的配置要求",
+        "name": "内存",
+        "value": "16GB"
+      },
+      {
+        "section": "表 3.3 银河麒麟桌面操作系统推荐的配置要求",
+        "name": "显示器",
+        "value": "分辨率 1920*1080 以上的显示屏；\n支持 4K 分辨率以上的显示屏。"
+      }
+    ],
+    "summary": "麒麟软件产品页把该系统写成银河麒麟桌面操作系统 V10 SP1。2025 年 4 月白皮书注明文中 V10 均指 SP1，同源支持飞腾、龙芯、申威、兆芯、海光、鲲鹏、Kirin 以及 Intel、AMD。内核按平台分为 4.19、5.10、5.15 和 5.4，最低内存 4GB，推荐内存 16GB。",
+    "basis": "产品页正文写「银河麒麟桌面操作系统 V10 SP1」。库内「桌面操作系统V10 SP1」少了产品名「银河麒麟」，空格差别按来源写法补上，官网型号记为银河麒麟桌面操作系统 V10 SP1，原型号写入 alias。页眉当前构建是 V10 SP1 2503，不把 2503 写进型号。规格用 pdftotext -layout 读《银河麒麟桌面操作系统 V10》产品白皮书；封面脚注原文是「本文档所有银河麒麟桌面操作系统 V10 版本指代 SP1 版本」。最低配置表里的架构写法是 Loogarch64，按原文保留。产品页上的 AI 快捷键和 Kylin SDK V2.5 没有写入白皮书这几张表。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.kylinos.cn/productPc/desktop/desktopMain/",
+      "https://www.kylinos.cn/upload/1/kycms/20250617/1934877937389113344.pdf",
+      "https://kylinos.cn/support/document/76.html",
+      "https://iso.kylinos.cn/web_pungi/download/cdn/N1kIGe0WnfAMilFVURgrC75szThH6QKc/"
+    ],
+    "alias": "桌面操作系统V10 SP1",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "SW-00763",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "麒麟软件/Kylinsoft",
+    "series": "银河麒麟",
+    "model": "银河麒麟 4.0",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "麒麟官网新闻写的是 Kylin-4.0.2-sp3 桌面版和银河麒麟操作系统 V4 桌面版。库内「银河麒麟 4.0」没有自己的规格表，4.0.2 的内核和处理器没有写入。",
+    "basis": "https://kylinos.cn/about/news/68.html 发布的型号是 Kylin-4.0.2-sp3 桌面版，并列出 4.0.2、4.0.2-sp1、4.0.2-sp2、4.0.2-sp3 的软件源。同页另写「银河麒麟操作系统V4桌面版」。库内「银河麒麟 4.0」与 4.0.2 的版本号不同，不是空格、连字符或产品族前缀差别，不改名。该新闻里的内核 4.4.131、飞腾 FT-2000/4 和安卓兼容 2.0 没有写入。产品中心当前主线是 V10 和 V11，试用下载页没有 4.0 的规格表。没有一份列全历史型号并声明不存在「银河麒麟 4.0」的官方清单，不记删除候选。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://kylinos.cn/about/news/68.html",
+      "https://www.kylinos.cn/productPc/",
+      "https://www.kylinos.cn/support/trial/download/",
+      "https://product.kylinos.cn/produ",
+      "https://kylinos.cn/about/news/857.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  }
+]
