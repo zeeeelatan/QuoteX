@@ -90,5 +90,8 @@
     "archived": 9,
     "written": 212,
     "db_batch_count": 212
-  }
+  },
+  "software_applied_batches": [
+    1
+  ]
 }

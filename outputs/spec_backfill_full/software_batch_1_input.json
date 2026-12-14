@@ -1,0 +1,82 @@
+[
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00080",
+    "manufacturer": "Debian/Debian",
+    "series": "Debian",
+    "model": "Debian"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00081",
+    "manufacturer": "Debian/Debian",
+    "series": "Debian",
+    "model": "Debian 0.01"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00082",
+    "manufacturer": "Debian/Debian",
+    "series": "Debian",
+    "model": "Debian 0.91"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00083",
+    "manufacturer": "Debian/Debian",
+    "series": "Debian",
+    "model": "Debian 0.93R6"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00102",
+    "manufacturer": "Elastic/Elastic",
+    "series": "Elasticsearch",
+    "model": "Elasticsearch"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00103",
+    "manufacturer": "FreeBSD/FreeBSD",
+    "series": "FreeBSD",
+    "model": "FreeBSD"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00182",
+    "manufacturer": "FreeRTOS/FreeRTOS",
+    "series": "FreeRTOS",
+    "model": "FreeRTOS"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00183",
+    "manufacturer": "HashiCorp/HashiCorp",
+    "series": "Consul",
+    "model": "Consul"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00184",
+    "manufacturer": "Hbase/Hbase",
+    "series": "Hbase",
+    "model": "Hbase"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00185",
+    "manufacturer": "Hive/Hive",
+    "series": "Hive",
+    "model": "Hive"
+  }
+]

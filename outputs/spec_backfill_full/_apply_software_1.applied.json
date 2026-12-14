@@ -1,0 +1,825 @@
+[
+  {
+    "standard_id": "SW-00080",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "Debian/Debian",
+    "series": "Debian",
+    "model": "Debian",
+    "disposition": "完全匹配",
+    "official_model": "Debian",
+    "source_kind": "官网",
+    "source_name": "Debian",
+    "page_url": "https://www.debian.org/intro/about",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "About Debian",
+        "name": "WHAT is Debian?",
+        "value": "The Debian Project is an association of individuals who have made common cause to create a free operating system. This operating system that we have created is called Debian."
+      },
+      {
+        "section": "About Debian",
+        "name": "kernel",
+        "value": "Debian systems currently use the Linux kernel or the FreeBSD kernel."
+      },
+      {
+        "section": "About Debian",
+        "name": "packages",
+        "value": "Debian comes with over 70000 packages (precompiled software that is bundled up in a nice format for easy installation on your machine), a package manager (APT), and other utilities that make it possible to manage thousands of packages on thousands of computers as easily as installing a single application."
+      },
+      {
+        "section": "Social Contract",
+        "name": "Debian will remain 100% free",
+        "value": "We promise that the Debian system and all its components will be free according to these guidelines. We will never make the system require the use of a non-free component."
+      },
+      {
+        "section": "The Debian Free Software Guidelines (DFSG)",
+        "name": "Example Licenses",
+        "value": "The GPL, BSD, and Artistic licenses are examples of licenses that we consider free."
+      },
+      {
+        "section": "About Debian",
+        "name": "What hardware is supported?",
+        "value": "Debian will run on almost all personal computers, including most older models. Each new release of Debian generally supports a larger number of computer architectures."
+      },
+      {
+        "section": "Ports",
+        "name": "List of official ports",
+        "value": "These ports are the officially supported architectures by the Debian project, and either part of an official release or to be part of an upcoming one."
+      },
+      {
+        "section": "Ports",
+        "name": "Port | Architecture | Status",
+        "value": "amd64 | 64-bit PC (amd64) | released\narm64 | 64-bit ARM (AArch64) | released\narmhf | Hard Float ABI ARM | released\ni386 | 32-bit PC (i386) | released (partial)\nloong64 | LoongArch (64-bit little endian) | testing\nppc64el | POWER7+, POWER8 | released\nriscv64 | RISC-V (64-bit little endian) | released\ns390x | System z | released"
+      },
+      {
+        "section": "Debian Releases",
+        "name": "active maintenance",
+        "value": "Debian always has at least three releases in active maintenance: stable, testing and unstable."
+      },
+      {
+        "section": "Debian Releases",
+        "name": "stable",
+        "value": "The current stable distribution of Debian is version 13, codenamed trixie. It was initially released as version 13.0 on August 9th, 2025 and its latest update, version 13.8, was released on November 21st, 2026."
+      },
+      {
+        "section": "Debian Releases",
+        "name": "Release life cycle",
+        "value": "The Debian release life cycle encompasses five years: the first three years of full support followed by two years of Long Term Support (LTS)."
+      },
+      {
+        "section": "Debian Releases",
+        "name": "Integrity of the data in the releases",
+        "value": "Data integrity is granted by a digitally signed `Release` file."
+      }
+    ],
+    "summary": "Debian 官网 About 页将本产品称为 Debian，使用 Linux 或 FreeBSD 内核，带 APT 与超过 70000 个软件包。发行页写明当前稳定版为 13（trixie），支持周期五年。",
+    "basis": "库内型号 Debian 与 About 页原文 “This operating system that we have created is called Debian.” 在忽略大小写后相同。规格分别抄自 About、社会契约、Ports 官方移植表和 Releases 页，没有把某一历史版本的参数当成全产品的唯一配置。Ports 表只抄官方移植的 Port、Architecture、Status 三列；i386 的状态原文是 released (partial)，loong64 是 testing。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.debian.org/intro/about",
+      "https://www.debian.org/social_contract",
+      "https://www.debian.org/ports/",
+      "https://www.debian.org/releases/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "Debian",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 44935,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00081",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "Debian/Debian",
+    "series": "Debian",
+    "model": "Debian 0.01",
+    "disposition": "系列级参数",
+    "official_model": "Debian 0.01",
+    "source_kind": "官网",
+    "source_name": "Debian",
+    "page_url": "https://www.debian.org/doc/manuals/project-history/releases.en.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Chapter 3. Debian Releases",
+        "name": "Debian 0.01 through 0.90",
+        "value": "Debian 0.01 through 0.90 (August-December 1993)"
+      },
+      {
+        "section": "4.1. The 0.x Releases",
+        "name": "Debian 0.01 through Debian 0.90",
+        "value": "Debian 0.01 through Debian 0.90 were released between August and December of 1993."
+      }
+    ],
+    "summary": "Debian 项目史把 Debian 0.01 与 0.90 写在同一组，发布时间是 1993 年 8 月到 12 月。没有该版本单独的规格列。",
+    "basis": "发行索引 https://www.debian.org/releases/ 的历史版本表从 0.91 起行，没有 Debian 0.01 单独一行。项目史第 3 章只有标题 “Debian 0.01 through 0.90 (August-December 1993)”，详细史第 4.1 节把 0.01 到 0.90 写成一次发布区间。型号出现在这组里，但没有该型号自己的列，只抄这组共用的发布时间，不把 0.91 的软件包系统或 0.93R6 的硬件要求写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.debian.org/doc/manuals/project-history/releases.en.html",
+      "https://www.debian.org/doc/manuals/project-history/detailed.en.html",
+      "https://www.debian.org/releases/",
+      "https://www.debian.org/intro/about"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "Debian 0.01",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 2,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 44936,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00082",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "Debian/Debian",
+    "series": "Debian",
+    "model": "Debian 0.91",
+    "disposition": "完全匹配",
+    "official_model": "Debian 0.91",
+    "source_kind": "官网",
+    "source_name": "Debian",
+    "page_url": "https://www.debian.org/doc/manuals/project-history/releases.en.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Chapter 3. Debian Releases",
+        "name": "Debian 0.91",
+        "value": "Debian 0.91 (January 1994)"
+      },
+      {
+        "section": "Chapter 3. Debian Releases",
+        "name": "package system",
+        "value": "This release had a simple package system which could install and uninstall packages."
+      },
+      {
+        "section": "Chapter 3. Debian Releases",
+        "name": "project size",
+        "value": "The project had grown to several dozen people at this point."
+      },
+      {
+        "section": "4.1. The 0.x Releases",
+        "name": "Ian Murdock",
+        "value": "Debian 0.91 was released in January 1994. It had a primitive package system that allowed users to manipulate packages but that did little else (it certainly didn't have dependencies or anything like that)."
+      },
+      {
+        "section": "4.1. The 0.x Releases",
+        "name": "release process",
+        "value": "0.91 was the last release done in this way."
+      },
+      {
+        "section": "Debian Releases",
+        "name": "Version | Code Name | Release Date",
+        "value": "0.91 | — | ~1994-01-01"
+      }
+    ],
+    "summary": "Debian 项目史单独写了 Debian 0.91：1994 年 1 月，有可安装和卸载软件包的简单软件包系统，但没有依赖关系。发行索引日期为约 1994-01-01，无代号。",
+    "basis": "项目史第 3 章标题即 “Debian 0.91”，与库内型号在忽略大小写后相同，该段是这一版自己的说明，不是相邻版本的列。详细史引用 Ian Murdock 的话，写明没有 dependencies，并且 0.91 是他本人收尾的最后一版。发行索引同一行代号为 —，日期写作 ~1994-01-01，按原文保留约号。未找到该版本单独的 CPU、磁盘或内存要求，没有引用 Debian 0.93R6 目录里的 README。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.debian.org/doc/manuals/project-history/releases.en.html",
+      "https://www.debian.org/doc/manuals/project-history/detailed.en.html",
+      "https://www.debian.org/releases/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "Debian 0.91",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 6,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 44937,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00083",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "Debian/Debian",
+    "series": "Debian",
+    "model": "Debian 0.93R6",
+    "disposition": "完全匹配",
+    "official_model": "Debian 0.93R6",
+    "source_kind": "官网",
+    "source_name": "Debian",
+    "page_url": "https://www.debian.org/doc/manuals/project-history/releases.en.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Chapter 3. Debian Releases",
+        "name": "Debian 0.93R6",
+        "value": "Debian 0.93R6 (November 1995): dselect appears. This was the last Debian release using the a.out binary format; there were about 60 developers."
+      },
+      {
+        "section": "4.1. The 0.x Releases",
+        "name": "Debian 0.93 Release 6",
+        "value": "Debian 0.93 Release 6 happened in November 1995 and was the last a.out release. There were about sixty developers maintaining packages in 0.93R6. If I remember correctly, dselect first appeared in 0.93R6."
+      },
+      {
+        "section": "Debian Releases",
+        "name": "Version | Code Name | Release Date",
+        "value": "0.93R6 | — | 1995-10-26"
+      },
+      {
+        "section": "README.DEBIAN",
+        "name": "What Is Debian GNU/Linux?",
+        "value": "Debian GNU/Linux is a complete and powerful Unix-compatible operating system for IBM PC and compatible machines with an 80386 or faster processor. In effect, it is a preliminary release of the GNU operating system, integrating the available parts of GNU with the Linux kernel."
+      },
+      {
+        "section": "README.DEBIAN",
+        "name": "Computer Requirements (CPU and Architecture)",
+        "value": "In general, Debian GNU/Linux will run on most IBM PC and compatible machines with ISA, EISA, VLB, or PCI architecture and an 80386, 80486, or Pentium processor. This includes both desktop and laptop systems."
+      },
+      {
+        "section": "README.DEBIAN",
+        "name": "Computer Requirements (CPU and Architecture)",
+        "value": "Linux will not run on machines with IBM's proprietary Micro Channel Architecture (MCA)--most notably, this means that Debian GNU/Linux will not run on the IBM PS/2."
+      },
+      {
+        "section": "README.DEBIAN",
+        "name": "Disk Space Requirements",
+        "value": "A minimal installation of Debian GNU/Linux requires slightly over ten megabytes of disk space. A typical installation without the X Window System requires approximately forty megabytes of disk space, and a typical installation with the X Window System requires approximately sixty megabytes of disk space."
+      },
+      {
+        "section": "README.DEBIAN",
+        "name": "RAM Requirements",
+        "value": "Debian GNU/Linux requires at least four megabytes of RAM during installation and normal system use, and eight megabytes of RAM when running the X Window System."
+      }
+    ],
+    "summary": "Debian 0.93R6 是项目史中的最后一版 a.out 发行，出现 dselect，约 60 名开发者。该版本归档目录中的 README 要求 80386 或更快的 PC，最小安装略多于 10MB 磁盘、至少 4MB 内存。",
+    "basis": "项目史第 3 章写出 “Debian 0.93R6”，详细史称为 “Debian 0.93 Release 6” 和 “0.93R6”，与库内型号是同一版。发行索引日期是 1995-10-26，两份项目史叙述写 November 1995，两处都按原文保留，没有折成一个日期。硬件要求只取 archive.debian.org 上 /debian/dists/Debian-0.93R6/README.DEBIAN；该文件正文写的产品名是 Debian GNU/Linux，版本由目录名 Debian-0.93R6 与项目史、发行索引对应。详细史里 “If I remember correctly” 是原文，dselect 首次出现以第 3 章的肯定句和这句回忆并列。没有把 0.91 或 1.1 的包数量写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.debian.org/doc/manuals/project-history/releases.en.html",
+      "https://www.debian.org/doc/manuals/project-history/detailed.en.html",
+      "https://www.debian.org/releases/",
+      "http://archive.debian.org/debian/dists/Debian-0.93R6/",
+      "http://archive.debian.org/debian/dists/Debian-0.93R6/README.DEBIAN"
+    ],
+    "alias": "Debian 0.93 Release 6; Debian GNU/Linux",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "Debian 0.93R6",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 8,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 44938,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00102",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "Elastic/Elastic",
+    "series": "Elasticsearch",
+    "model": "Elasticsearch",
+    "disposition": "完全匹配",
+    "official_model": "Elasticsearch",
+    "source_kind": "官网",
+    "source_name": "Elastic",
+    "page_url": "https://www.elastic.co/elasticsearch",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Elasticsearch",
+        "name": "product",
+        "value": "Elasticsearch is an open source, distributed search and analytics engine built for speed, scale, and AI applications."
+      },
+      {
+        "section": "Elasticsearch",
+        "name": "Lightning-fast search performance",
+        "value": "Millisecond-latency search, powered by Lucene."
+      },
+      {
+        "section": "Elasticsearch",
+        "name": "deployment",
+        "value": "From a laptop to a hundred-node cluster, Elasticsearch works the same everywhere. On-premises, in the cloud, or across clouds — we'll be there."
+      },
+      {
+        "section": "Install Elasticsearch",
+        "name": "Elasticsearch install packages",
+        "value": "Linux and MacOS `tar.gz` archives: The `tar.gz` archives are available for installation on any Linux distribution and MacOS.\nWindows `.zip` archive: The `zip` archive is suitable for installation on Windows.\n`deb`: The `deb` package is suitable for Debian, Ubuntu, and other Debian-based systems.\n`rpm`: The `rpm` package is suitable for installation on Red Hat, Centos, SLES, OpenSuSE and other RPM-based systems.\nYou can also run Elasticsearch inside a docker container image."
+      },
+      {
+        "section": "Install Elasticsearch",
+        "name": "Version compatibility",
+        "value": "When installing the Elastic Stack, you must use the same version across the entire stack."
+      },
+      {
+        "section": "Install Elasticsearch",
+        "name": "Required ports",
+        "value": "9200 and onwards | HTTP (REST) | REST API for Elasticsearch. This is the primary interface used for access to the cluster from external sources, including Kibana and Logstash. | Elasticsearch `http.port`\n9300 and onwards | TCP | Transport API. Used for intra-cluster communications and client access via the transport API (Java client). | Elasticsearch `transport.port`"
+      },
+      {
+        "section": "Install Elasticsearch",
+        "name": "Java (JVM) Version",
+        "value": "Elasticsearch is built using Java, and includes a bundled version of OpenJDK within each distribution. We strongly recommend using the bundled JVM in all installations of Elasticsearch."
+      },
+      {
+        "section": "Install Elasticsearch",
+        "name": "Use dedicated hosts",
+        "value": "In production, we recommend you run Elasticsearch on a dedicated host or as a primary service."
+      },
+      {
+        "section": "FAQ on Software Licensing",
+        "name": "default distribution",
+        "value": "Our default distribution continues to be open source under the Elastic License 2.0, as it has been for nearly the last three years."
+      },
+      {
+        "section": "FAQ on Software Licensing",
+        "name": "Can you summarize the 2024 changes?",
+        "value": "With this change, this source code will be available under SSPL 1.0, AGPLv3, and the Elastic License v2, giving users the choice of which license to apply when accessing and using the source code."
+      },
+      {
+        "section": "FAQ on Software Licensing",
+        "name": "client libraries",
+        "value": "Our client libraries continue to be licensed under Apache 2.0."
+      },
+      {
+        "section": "Elasticsearch",
+        "name": "language clients",
+        "value": "Clients for Java, Python, GO, and much more — plus raw API access when you want it."
+      }
+    ],
+    "summary": "Elastic 产品页的名称就是 Elasticsearch，分布式搜索与分析引擎，检索基于 Lucene。自管安装支持 Linux、macOS、Windows 与 Docker，默认发行版为 Elastic License 2.0，源码可选 SSPL 1.0、AGPLv3 与 Elastic License v2。",
+    "basis": "产品页标题与正文型号均为 Elasticsearch，与库内型号一致。安装形态、端口和 JVM 抄自自管安装文档；同一页的 5601 行写明是 Kibana server.port，未写入。许可抄自 Elastic 许可 FAQ：默认发行版用 “Our default distribution continues to be open source under the Elastic License 2.0”，源码三重许可用 “Can you summarize the 2024 changes?” 的回答。同一 FAQ 后文仍有 “soon AGPLv3” 字样，与变更记录 “August 29, 2024: Large update to the FAQ to reflect the introduction of AGPL as a source code licensing option.” 不一致，字段采用 2024 变更摘要，不采用 soon 那句。安装文档里的 “Elasticsearch 9.6.0” 是版本对齐举例，不是本型号的版本声明，未写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.elastic.co/elasticsearch",
+      "https://www.elastic.co/docs/deploy-manage/deploy/self-managed/installing-elasticsearch",
+      "https://www.elastic.co/pricing/faq/licensing"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "Elasticsearch",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 44939,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00103",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "FreeBSD/FreeBSD",
+    "series": "FreeBSD",
+    "model": "FreeBSD",
+    "disposition": "完全匹配",
+    "official_model": "FreeBSD",
+    "source_kind": "官网",
+    "source_name": "The FreeBSD Project",
+    "page_url": "https://www.freebsd.org/",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Frequently Asked Questions for FreeBSD",
+        "name": "1.1. What is FreeBSD?",
+        "value": "FreeBSD is a versatile and open-source UNIX®-like operating system known for its exceptional stability, security, and performance. Developed by a dedicated community of volunteers, it’s based on the Berkeley Software Distribution (BSD) UNIX operating system."
+      },
+      {
+        "section": "Frequently Asked Questions for FreeBSD",
+        "name": "1.7. Does the FreeBSD license have any restrictions?",
+        "value": "FreeBSD is distributed under the BSD License, which is known for its permissive nature.\nThe license means you are free to modify, distribute, and even sell FreeBSD without being required to release your modifications as open source."
+      },
+      {
+        "section": "Frequently Asked Questions for FreeBSD",
+        "name": "1.12. Is FreeBSD a Linux® distribution?",
+        "value": "No, FreeBSD is not a Linux distribution. Linux uses the Linux kernel, whereas FreeBSD uses the FreeBSD kernel, which is based on the Berkeley Software Distribution (BSD) UNIX operating system."
+      },
+      {
+        "section": "Platforms",
+        "name": "Platform Name | TARGET_ARCH | 15.x Support Tier",
+        "value": "64-bit x86 | amd64 | Tier 1\n32-bit x86 | i386 | Unsupported\n64-bit ARMv8 | aarch64 | Tier 1\n32-bit ARMv6 | armv6 | Unsupported\n32-bit ARMv7 | armv7 | Tier 2\n32-bit PowerPC | powerpc | Unsupported\n32-bit PowerPC with SPE | powerpcspe | Unsupported\n64-bit PowerPC big-endian | powerpc64 | Tier 2\n64-bit PowerPC little-endian | powerpc64le | Tier 2\n64-bit RISC-V | riscv64 | Tier 2"
+      },
+      {
+        "section": "Frequently Asked Questions for FreeBSD",
+        "name": "3.2. How much RAM does FreeBSD support?",
+        "value": "FreeBSD as an operating system generally supports as much physical memory (RAM) as the platform it is running on does. Keep in mind that different platforms have different limits for memory. For example, `amd64` platforms support up to 4TB of physical memory."
+      },
+      {
+        "section": "Frequently Asked Questions for FreeBSD",
+        "name": "3.3. How many processors does FreeBSD support?",
+        "value": "On amd64 and arm64 systems, FreeBSD can efficiently harness the power of up to 1024 processors. For powerpc-based systems, FreeBSD supports up to 256 processors, while on risc-v systems, it can effectively utilize up to 16 processors."
+      },
+      {
+        "section": "Chapter 2. Installing FreeBSD",
+        "name": "2.1. Synopsis",
+        "value": "FreeBSD supports different architectures including amd64, ARM®, RISC-V®, and PowerPC®."
+      },
+      {
+        "section": "Frequently Asked Questions for FreeBSD",
+        "name": "1.13. Is it possible to run Linux programs on FreeBSD?",
+        "value": "Yes, FreeBSD provides a compatibility layer known as linuxulator (linux(4)), allowing many Linux programs to function on FreeBSD."
+      },
+      {
+        "section": "Frequently Asked Questions for FreeBSD",
+        "name": "1.10. How can I install software in FreeBSD?",
+        "value": "One of the most common methods involves using the built-in pkg(8) package manager, which simplifies the process by fetching and installing pre-built binary packages. Another approach is to compile and install software from source code using the ports(7) collection."
+      },
+      {
+        "section": "The FreeBSD Project",
+        "name": "Native ZFS",
+        "value": "OpenZFS combines the roles of a filesystem and volume manager into a single, reliable storage platform. In FreeBSD, it is fully integrated into the operating system."
+      },
+      {
+        "section": "The FreeBSD Project",
+        "name": "Virtualization",
+        "value": "bhyve is FreeBSD’s modern hypervisor, with support for virtio, PCI passthrough, and fast NVMe emulation."
+      },
+      {
+        "section": "The FreeBSD Project",
+        "name": "Jails",
+        "value": "FreeBSD jails provide isolation for services and applications. Each jail can run with its own filesystem, networking, and configuration."
+      }
+    ],
+    "summary": "FreeBSD 项目文档把本产品定义为基于 BSD 的开源 UNIX-like 操作系统，使用 BSD 许可证和 FreeBSD 内核。15.x 的 Tier 1 架构是 amd64 与 aarch64；amd64 内存举例为最高 4TB，amd64 与 arm64 最多 1024 个处理器。",
+    "basis": "库内型号 FreeBSD 与项目主页、FAQ 标题中的产品名一致。架构层级抄自 Platforms 页 Supported Platforms 表的 Platform Name、TARGET_ARCH 和 15.x Support Tier 三列，未把 Unsupported Platforms 表里已停止支持的 alpha、ia64 等写成当前支持。内存与处理器句保留 FAQ 原文中的 “For example” 和分架构上限。现行手册 2.2 只写 “The hardware requirements to install FreeBSD vary by architecture and version.”，没有统一的内存和磁盘下限，因此未写入具体安装下限。主页下载区显示 Download FreeBSD 15.1，同页新闻有 2026-11-28 的 FreeBSD 15.2-RC1 Available，未把 15.2 写成已发布版本。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.freebsd.org/",
+      "https://www.freebsd.org/platforms/",
+      "https://docs.freebsd.org/en/books/faq/",
+      "https://docs.freebsd.org/en/books/handbook/bsdinstall/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "FreeBSD",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 44940,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00182",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "FreeRTOS/FreeRTOS",
+    "series": "FreeRTOS",
+    "model": "FreeRTOS",
+    "disposition": "完全匹配",
+    "official_model": "FreeRTOS",
+    "source_kind": "官网",
+    "source_name": "FreeRTOS",
+    "page_url": "https://www.freertos.org/",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "FreeRTOS",
+        "name": "tagline",
+        "value": "Real-time operating system for microcontrollers and small microprocessors"
+      },
+      {
+        "section": "FreeRTOS",
+        "name": "overview",
+        "value": "FreeRTOS is a market-leading embedded system RTOS supporting 40+ processor architectures with a small memory footprint, fast execution times, and cutting-edge RTOS features and libraries including Symmetric Multiprocessing (SMP), a thread-safe TCP stack with IPv6 support, and seamless integration with cloud services. It’s open-source and actively supported and maintained."
+      },
+      {
+        "section": "Why use FreeRTOS",
+        "name": "license",
+        "value": "Distributed freely under the MIT open source license, FreeRTOS includes a kernel and a growing set of libraries suitable for use across all industry sectors."
+      },
+      {
+        "section": "Why use FreeRTOS",
+        "name": "Support for 40+ architectures",
+        "value": "One code base for 40+ MCU architectures and 15+ toolchains, including the latest RISC-V and ARMv8-M (Arm Cortex-M33) microcontrollers"
+      },
+      {
+        "section": "Why use FreeRTOS",
+        "name": "Open source",
+        "value": "Open source for 20 years, FreeRTOS can be used for any purpose under its MIT license. Our strategic partner also provides commercial licenses, and safety certification."
+      },
+      {
+        "section": "Why use FreeRTOS",
+        "name": "Long term support",
+        "value": "FreeRTOS offers feature stability with long term support (LTS) releases. FreeRTOS LTS libraries come with security updates and critical bug fixes for two years. Maintained by AWS for the benefit of the FreeRTOS community."
+      },
+      {
+        "section": "FreeRTOS",
+        "name": "FreeRTOS CMSIS Packs updated for 202604.00-LTS",
+        "value": "FreeRTOS now provides its latest Long Term Support (202604.00-LTS) libraries as CMSIS Packs. Embedded teams building on Arm Cortex-M microcontrollers can now manage FreeRTOS dependencies directly through their IDE's built-in pack manager, eliminating manual source integration."
+      }
+    ],
+    "summary": "FreeRTOS 官网把该产品定义为面向微控制器和小型微处理器的实时操作系统，MIT 许可，一套代码支持 40 余种 MCU 架构和 15 余种工具链。LTS 库提供两年安全更新，页面给出的最新 LTS 为 202604.00-LTS。",
+    "basis": "页面产品名为 FreeRTOS，商标符号不影响型号字符串，与库内型号在忽略大小写后相同。字段均抄自 https://www.freertos.org/ 正文。曾打开记忆用量 FAQ 路径，返回 404，页面只写 small memory footprint，没有可抄的 ROM/RAM 数字，未从论坛帖补数字。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.freertos.org/",
+      "https://www.freertos.org/Why-FreeRTOS/FAQs/Memory-usage-boot-times-and-context-switch-times"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "FreeRTOS",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 7,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 44941,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00183",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "HashiCorp/HashiCorp",
+    "series": "Consul",
+    "model": "Consul",
+    "disposition": "完全匹配",
+    "official_model": "Consul",
+    "source_kind": "官网",
+    "source_name": "HashiCorp",
+    "page_url": "https://developer.hashicorp.com/consul/docs",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Consul Documentation",
+        "name": "overview",
+        "value": "Consul is a networking tool that provides comprehensive service discovery and service mesh solutions. It solves networking and security challenges when operating microservices and cloud infrastructure in multi-cloud and hybrid cloud environments at any scale."
+      },
+      {
+        "section": "Consul Documentation",
+        "name": "Supported runtimes and platforms",
+        "value": "Consul on local and virtual machines\nConsul on Kubernetes\nConsul on Nomad\nConsul on RedHat OpenShift\nConsul on Docker\nConsul on AWS ECS\nConsul on AWS Lambda"
+      },
+      {
+        "section": "Server resource requirements reference",
+        "name": "Hardware requirements",
+        "value": "CPU: 8-16 core\nMemory: 32-64 GB RAM\nDisk Capacity: 200+ GB\nDisk IO: 7500+ IOPS\nDisk Throughput: 250+ MB/s\nAvg Round-Trip-Time: Lower than 50ms\n99% Round-Trip-Time: Lower than 100ms"
+      },
+      {
+        "section": "Server resource requirements reference",
+        "name": "Introduction",
+        "value": "Servers are generally I/O bound for writes because the underlying Raft log store performs a sync to disk every time an entry is appended. Servers are generally CPU bound for reads since reads work from a fully in-memory data store that is optimized for concurrent access."
+      },
+      {
+        "section": "Server resource requirements reference",
+        "name": "testing and development",
+        "value": "While Consul may run on smaller hardware configurations for testing and development purposes, we recommend these minimum specifications to ensure optimal performance and reliability in production environments and avoid having to upgrade hardware during a capacity outage."
+      },
+      {
+        "section": "Server resource requirements reference",
+        "name": "Memory Requirements",
+        "value": "When planning for memory requirements, you should typically allocate enough RAM for your server agents to contain between 2 to 4 times the working set size."
+      },
+      {
+        "section": "Server resource requirements reference",
+        "name": "Read/Write Tuning",
+        "value": "The limit on a key's value size is `512KB`."
+      },
+      {
+        "section": "Server resource requirements reference",
+        "name": "recommendations",
+        "value": "Consul will make use of multiple cores, and at least 2 cores are recommended."
+      },
+      {
+        "section": "LICENSE",
+        "name": "Licensed Work",
+        "value": "Consul Version 1.17.0 or later. The Licensed Work is (c) 2024 IBM Corp."
+      },
+      {
+        "section": "LICENSE",
+        "name": "Additional Use Grant",
+        "value": "You may make production use of the Licensed Work, provided Your use does not include offering the Licensed Work to third parties on a hosted or embedded basis in order to compete with IBM Corp's paid version(s) of the Licensed Work."
+      },
+      {
+        "section": "LICENSE",
+        "name": "Business Source License 1.1",
+        "value": "Business Source License 1.1"
+      },
+      {
+        "section": "LICENSE",
+        "name": "Change Date | Change License",
+        "value": "Change Date: Four years from the date the Licensed Work is published.\nChange License: MPL 2.0"
+      }
+    ],
+    "summary": "HashiCorp 文档中的产品名是 Consul，提供服务发现和服务网格。生产环境 Consul server 最低配置为 8–16 核、32–64 GB 内存、200 GB 以上磁盘。官方仓库 LICENSE 写明 Consul 1.17.0 及以后适用 Business Source License 1.1，变更许可为 MPL 2.0。",
+    "basis": "文档标题与正文产品名均为 Consul，与库内型号一致。硬件表标题是 “The minimum hardware requirements for Consul servers in production clusters”，抄的是 server 生产最低配置；同一页写明测试和开发可以用更小配置，并且另有 “at least 2 cores are recommended.”。许可抄自 hashicorp/consul 仓库 main 分支 LICENSE，Licensed Work 原文为 Consul Version 1.17.0 or later，Licensor 为 International Business Machines Corporation (IBM)。2023-08-10 的 HashiCorp 博客只写全部 HashiCorp 产品的后续版本从 MPL 2.0 改为 BSL 1.1，没有点名 Consul，未把该句写入字段。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://developer.hashicorp.com/consul/docs",
+      "https://developer.hashicorp.com/consul/docs/reference/architecture/server",
+      "https://github.com/hashicorp/consul/blob/main/LICENSE",
+      "https://www.hashicorp.com/en/blog/hashicorp-adopts-business-source-license"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "Consul",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 44942,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00184",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "Hbase/Hbase",
+    "series": "Hbase",
+    "model": "Hbase",
+    "disposition": "完全匹配",
+    "official_model": "HBase",
+    "source_kind": "官网",
+    "source_name": "Apache HBase",
+    "page_url": "https://hbase.apache.org/",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Apache HBase – Project Dependencies",
+        "name": "Apache HBase",
+        "value": "Apache HBase® is the Hadoop database. Use it when you need random, realtime read/write access to your Big Data. This project's goal is the hosting of very large tables -- billions of rows X millions of columns -- atop clusters of commodity hardware."
+      },
+      {
+        "section": "Apache HBase",
+        "name": "Built on Hadoop",
+        "value": "Bigtable-like capabilities on top of Hadoop and HDFS with automatic failover and sharding."
+      },
+      {
+        "section": "Apache HBase",
+        "name": "Flexible APIs",
+        "value": "Java client, REST and Thrift gateways, server-side filters, Bloom filters, and more."
+      },
+      {
+        "section": "Apache HBase – Project Dependencies",
+        "name": "Project Licenses",
+        "value": "Project Licenses: Apache License, Version 2.0\nApache License, Version 2.0: Apache HBase"
+      },
+      {
+        "section": "Basic Prerequisites",
+        "name": "Java",
+        "value": "HBase runs on the Java Virtual Machine, thus all HBase deployments require a JVM runtime."
+      },
+      {
+        "section": "Basic Prerequisites",
+        "name": "Java",
+        "value": "HBase recommends downstream users rely only on JDK releases that are marked as Long-Term Supported (LTS), either from the OpenJDK project or vendors."
+      },
+      {
+        "section": "Basic Prerequisites",
+        "name": "Java",
+        "value": "At this time, all testing performed by the Apache HBase project runs on the HotSpot variant of the JVM."
+      },
+      {
+        "section": "Basic Prerequisites",
+        "name": "Java support by release line",
+        "value": "HBase Version | JDK 6 | JDK 7 | JDK 8 | JDK 11 | JDK 17 | JDK 21\nHBase 3.1 | ❌ | ❌ | ❌ | ❌ | ✅ | ✅\nHBase 3.0 | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ (3.0.1+)\nHBase 2.7 | ❌ | ❌ | ✅ | ✅ | ✅ | ✅\nHBase 2.6 | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ (2.6.8+)"
+      },
+      {
+        "section": "Basic Prerequisites",
+        "name": "Hadoop",
+        "value": "Today, Hadoop 3.x is recommended as the last Hadoop 2.x release 2.10.2 was released years ago, and there is no release for Hadoop 2.x for a very long time, although the Hadoop community does not officially EOL Hadoop 2.x yet."
+      },
+      {
+        "section": "Basic Prerequisites",
+        "name": "ZooKeeper Requirements",
+        "value": "An Apache ZooKeeper quorum is required. The exact version depends on your version of HBase, though the minimum ZooKeeper version is 3.4.x due to the `useMulti` feature made default in 1.0.0 (see HBASE-16598)."
+      },
+      {
+        "section": "Basic Prerequisites",
+        "name": "Java",
+        "value": "You must set `JAVA_HOME` on each node of your cluster."
+      },
+      {
+        "section": "Basic Prerequisites",
+        "name": "Windows",
+        "value": "Running production systems on Windows machines is not recommended."
+      }
+    ],
+    "summary": "Apache HBase 官网称其为 Hadoop 数据库，在商用集群上提供随机、实时读写，目标是十亿行乘百万列的大表。许可为 Apache License 2.0；运行需要 JVM，并需要 ZooKeeper 仲裁，最低 3.4.x。",
+    "basis": "官网产品名写作 HBase 与 Apache HBase。库内型号 Hbase 与 HBase 仅大小写不同，按完全匹配处理，不改名；Apache 是项目前缀，写入 alias。Java 支持表只抄了表头和前四行（HBase 3.1、3.0、2.7、2.6），同页还有更老发行线，未改单元格符号。Hadoop 版本矩阵按 HBase 小版本分行，这里只抄页面上的总述 “Today, Hadoop 3.x is recommended”，没有把某一小版本的 ✅ 行写成全部 HBase 的要求。依赖页的构件版本 4.0.0-alpha-1-SNAPSHOT 是 POM 坐标，不是已发布版本声明，未写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://hbase.apache.org/",
+      "https://hbase.apache.org/docs/configuration/basic-prerequisites/",
+      "https://hbase.apache.org/dependencies.html",
+      "https://hbase.apache.org/docs/getting-started/"
+    ],
+    "alias": "Apache HBase",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "Hbase",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 44943,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00185",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "Hive/Hive",
+    "series": "Hive",
+    "model": "Hive",
+    "disposition": "完全匹配",
+    "official_model": "Hive",
+    "source_kind": "官网",
+    "source_name": "Apache Hive",
+    "page_url": "https://hive.apache.org/",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Apache Hive",
+        "name": "What is Apache Hive?",
+        "value": "The Apache Hive™ is a distributed, fault-tolerant data warehouse system that enables analytics at a massive scale and facilitates reading, writing, and managing petabytes of data residing in distributed storage using SQL."
+      },
+      {
+        "section": "Apache Hive",
+        "name": "NEW RELEASE",
+        "value": "Apache Hive 4.2.1 is now available!"
+      },
+      {
+        "section": "Downloads",
+        "name": "Support Lifecycle Policy",
+        "value": "All release lines, except 4.2.x, are End of Life (EOL) and will no longer receive updates, fixes, and security patches."
+      },
+      {
+        "section": "Downloads",
+        "name": "23 November 2025: release 4.2.0 available",
+        "value": "Apache Hive 4.2.x introduces support for JDK 21 and requires it as the minimum supported Java version."
+      },
+      {
+        "section": "Downloads",
+        "name": "24 August 2026: release 4.2.1 available",
+        "value": "This release works with Hadoop 3.4.1, Tez 0.10.5."
+      },
+      {
+        "section": "Downloads",
+        "name": "2 October 2024: release 4.0.1 available",
+        "value": "As from Hive 4.x, we encourage all users to move the workload to Tez to benefit from performance gain and support."
+      },
+      {
+        "section": "Apache Hive",
+        "name": "HiveServer2 (HS2)",
+        "value": "HS2 supports multi-client concurrency and authentication with better support for open API clients like JDBC and ODBC, enabling seamless integration with business intelligence tools and applications."
+      },
+      {
+        "section": "Apache Hive",
+        "name": "Hive Metastore Server (HMS)",
+        "value": "The central repository of metadata for Hive tables and partitions, providing clients including Hive, Impala, and Spark access through the metastore service API."
+      },
+      {
+        "section": "Apache Hive",
+        "name": "ACID Transactions",
+        "value": "Full ACID support for ORC tables and insert-only support for all other formats, ensuring data consistency and reliability in concurrent environments."
+      },
+      {
+        "section": "Apache Hive",
+        "name": "Enterprise Security",
+        "value": "Comprehensive security features including Kerberos authentication, fine-grained access control, and audit logging."
+      },
+      {
+        "section": "Apache Hive",
+        "name": "Cloud-Native Ready",
+        "value": "Native support for S3, Azure Data Lake, Google Cloud Storage, and other cloud storage systems."
+      },
+      {
+        "section": "LICENSE",
+        "name": "Apache License",
+        "value": "Apache License\nVersion 2.0, January 2017\nhttp://www.apache.org/licenses/"
+      }
+    ],
+    "summary": "Apache Hive 官网把该产品描述为分布式容错数据仓库，用 SQL 管理分布式存储上的数据。当前发布为 4.2.1，也是下载页上唯一未 EOL 的发行线；4.2.x 最低 Java 为 JDK 21，4.2.1 配合 Hadoop 3.4.1 与 Tez 0.10.5。",
+    "basis": "主页产品名为 Apache Hive，正文也使用 Hive、HiveServer2、Hive Metastore。库内型号 Hive 与去掉基金会前缀后的产品名一致，按完全匹配，不改名，Apache Hive 写入 alias。Java、Hadoop、Tez 和 EOL 只抄下载页对 4.2.x / 4.2.1 的原文。GettingStarted 仍写 “Java 1.7” 和 “Hadoop 2.x (preferred)”，与下载页对唯一未 EOL 发行线的要求冲突，未采用。许可抄自官网所指源码仓库发行分支 rel/release-4.2.1 的 LICENSE 文件头，该文件首部日期印作 January 2017，按原文保留。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://hive.apache.org/",
+      "https://hive.apache.org/general/downloads/",
+      "https://hive.apache.org/development/gettingstarted-latest/",
+      "https://hive.apache.org/development/versioncontrol/",
+      "https://github.com/apache/hive/blob/rel/release-4.2.1/LICENSE"
+    ],
+    "alias": "Apache Hive",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "Hive",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 44944,
+    "miss_reason": ""
+  }
+]
