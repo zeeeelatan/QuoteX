@@ -1,0 +1,82 @@
+[
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00912",
+    "manufacturer": "深圳共济/GONGJI",
+    "series": "CM-DESK",
+    "model": "共济CM-DESK机房卫士"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00312",
+    "manufacturer": "爱数/EISOO",
+    "series": "AnyBackup",
+    "model": "AnyBackup CDM 7.0"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00617",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "MySQL",
+    "model": "MySQL"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00618",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "MySQL",
+    "model": "MySQL 3.0"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00628",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Oracle",
+    "model": "OGG"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00629",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Oracle",
+    "model": "Oracle 1"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00635",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Oracle",
+    "model": "Oracle 2"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00637",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Oracle",
+    "model": "Oracle 23ai"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00638",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Oracle",
+    "model": "Oracle 3"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00639",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Oracle",
+    "model": "Oracle 4"
+  }
+]

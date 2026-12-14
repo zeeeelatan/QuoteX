@@ -1,0 +1,633 @@
+[
+  {
+    "standard_id": "SW-00912",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "深圳共济/GONGJI",
+    "series": "CM-DESK",
+    "model": "共济CM-DESK机房卫士",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "共济现官网产品是动环监控、DCIM、DCOM 等。动环监控页没有 CM-DESK，也没有机房卫士，不能把这页的参数写到本行。",
+    "basis": "深圳市共济科技股份有限公司官网首页产品描述列出 DCIM、动环监控、电力监控、蓄电池监测、数字孪生 3D 可视化、一体化机柜及 AI 节能管理平台，没有 CM-DESK 或机房卫士。动环监控页 https://www.xbrother.com/product/monitoring 正文有「组态」，没有「CM-DESK」「机房卫士」「机房管家」。DCIM、DCOM 页同样没有这两个名字。人人文库、范文网有用户上传的培训稿和《CM-Desk信息流组态监控平台》操作手册，不是授权经销商或产品库，不写入。现行动环监控与库内型号不能确认是同一个产品，不改名，不抄参数。也没有官方完整型号清单证明该字符串不存在，不记删除候选。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.xbrother.com/",
+      "https://www.xbrother.com/product/monitoring",
+      "https://www.xbrother.com/product/dcim",
+      "https://www.xbrother.com/product/dcom",
+      "https://www.renrendoc.com/paper/239632091.html",
+      "https://www.renrendoc.com/paper/239303156.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "SW-00312",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "爱数/EISOO",
+    "series": "AnyBackup",
+    "model": "AnyBackup CDM 7.0",
+    "disposition": "待核",
+    "official_model": "AnyBackup CDM 7.0",
+    "source_kind": "官网",
+    "source_name": "爱数",
+    "page_url": "https://www.aishu.cn/cn/news-detail/1862",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品发布",
+        "name": "产品定位",
+        "value": "爱数推出了一位产品家族新成员 AnyBackup CDM 7.0：企业级副本数据管理，可帮助解决数字化转型时代下的诸多难题。"
+      },
+      {
+        "section": "产品发布",
+        "name": "适用目标",
+        "value": "AnyBackup CDM 7.0不仅可基于SLA目标，实现核心业务系统，多分支机构的数据保护，且最大限度利用存储资源，节约存储成本，同时还可帮助用户挖掘数据价值，实现副本数据的开发/测试、查询/分析。"
+      },
+      {
+        "section": "产品发布",
+        "name": "工作负载与恢复",
+        "value": "AnyBackup CDM 7.0广泛支持Windows、Linux等操作系统平台上的主流文件系统、VMware、Oracle、SQL Server、SAP HANA、Exchange等工作负载的保护。通过永久增量备份实现数据的快速备份，再通过数据虚拟化技术，实现分钟级的数据恢复，满足更高的SLA要求。"
+      },
+      {
+        "section": "产品发布",
+        "name": "资源池",
+        "value": "AnyBackup CDM 7.0内部设置了三大资源池，即快照池、重删池、云存储池，彼此之间可以进行数据共享。用户可根据自身需求，选择将数据存储于任一存储池中。"
+      },
+      {
+        "section": "产品发布",
+        "name": "分级存储",
+        "value": "一般来说，重删池内存储的数据都是经过全局重删的，可最大限度减少冗余数据，减少存储资源占用，节约存储成本。同时，还可按照数据冷、热程度，将经常使用的数据存储于快照池中，而长期不用的数据，则可存储和归档到云资源池中，实现数据的分级存储和管理。"
+      },
+      {
+        "section": "副本数据管理",
+        "name": "CDM 能力",
+        "value": "AnyBackup CDM 7.0将自己在备份容灾领域积累的经验和自研的副本数据存储系统有效的结合，能保证应用数据的一致性，实现基于策略的自动化、容灾和提供给应用程序开发人员的自动化工具，并且支持异构的存储，实现真正意义上的 CDM。"
+      },
+      {
+        "section": "副本数据管理",
+        "name": "数据访问接口",
+        "value": "ESSS按照标准的数据访问协议对外开放的数据访问接口，当前支持 iSCSI、 FC、 NFS。"
+      },
+      {
+        "section": "副本数据管理",
+        "name": "物理存储",
+        "value": "AnyBackup CDM 7.0副本数据实际的存储位置。广泛支持 DAS（包括 SSD， HDD）、 SAN（包括 IP-SAN， FC-SAN）、对象存储等。"
+      },
+      {
+        "section": "副本数据管理",
+        "name": "应用一致性",
+        "value": "AnyBackup CDM 7.0利用应用原生备份接口获取具有一致性保障的应用数据，如针对Oracle，利用Oracle RMAN来保障备份数据库数据的一致性；针对VMware虚拟化，利用VMware Snapshot技术来保障备份虚拟机数据的一致性；对于Windows平台的应用及虚拟化，如SQL Server、Exchange、Hyper-V，利用VSS来保证应用数据的一致性"
+      },
+      {
+        "section": "副本数据管理",
+        "name": "虚克隆",
+        "value": "虚克隆是AnyBackup CDM 7.0提供有别于即时挂载的副本数据访问方式。虚克隆基于指定时间点的备份数据集（快照时间点）生成克隆卷，通过指定的SAN协议（如iSCSI-SAN或FC-SAN）映射LUN到目标主机，在目标主机上可直接访问备份数据集。虚克隆操作会生成一份全新的备份数据副本，并且与原时间点备份数据集完全独立。"
+      },
+      {
+        "section": "群集架构",
+        "name": "集群构成",
+        "value": "因而，AnyBackup CDM 7.0采用集群式架构。AnyBackup 7.0集群的构成 由数据库集群、索引集群、数据集群组成。数据库采用三主模型，任意时刻，各节点上的数据库都是一致的，再通过数据库集群IP（浮动IP），保证数据库的高可用和一致性。"
+      },
+      {
+        "section": "预下线公告",
+        "name": "停止新购",
+        "value": "爱数 AnyBackup CDM 7（FX18000除外）产品将于 2022 年 6 月 30 日正式停止新购，同时我们也提供了对应的新产品进行替代。停止新购后，爱数不再销售对应产品的整机，但配件、软件的增购仍在有效期内。"
+      }
+    ],
+    "summary": "爱数官网把 AnyBackup CDM 7.0 称为企业级副本数据管理，支持永久增量、分钟级恢复，以及快照池、重删池、云存储池。2022 年 6 月 30 日停止新购，FX18000 除外。",
+    "basis": "新闻标题和正文都写 AnyBackup CDM 7.0，与库内型号在忽略大小写和首尾空白后相同。架构说明抄自官网博客中点名 AnyBackup CDM 7.0 的段落：ESSS 接口、存储位置、RMAN/Snapshot/VSS 和应用一致性、虚克隆。群集文首句写明 AnyBackup CDM 7.0 采用集群式架构，随后的三集群和三主模型按该文抄入。预下线公告写的是 AnyBackup CDM 7，没有小数位，依据里注明它覆盖这一 7.0 产品，并保留 FX18000 除外。FX18000 的机箱、CPU 和内存是一体机配置，不写入本软件行。即时挂载段有一处只写 AnyBackup CDM 7，未单独摘成字段。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.aishu.cn/cn/news-detail/1862",
+      "https://www.aishu.cn/cn/blog/108",
+      "https://www.aishu.cn/cn/blog/81",
+      "https://www.aishu.cn/cn/offline-detail/19",
+      "https://www.aishu.cn/cn/blog/109"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "SW-00617",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "MySQL",
+    "model": "MySQL",
+    "disposition": "待核",
+    "official_model": "MySQL",
+    "source_kind": "官网",
+    "source_name": "MySQL",
+    "page_url": "https://dev.mysql.com/doc/refman/8.4/en/what-is-mysql.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "1.2.1 What is MySQL?",
+        "name": "What is MySQL?",
+        "value": "MySQL, the most popular Open Source SQL database management system, is developed, distributed, and supported by Oracle Corporation."
+      },
+      {
+        "section": "1.2.1 What is MySQL?",
+        "name": "database management system",
+        "value": "MySQL is a database management system. A database is a structured collection of data. To add, access, and process data stored in a computer database, you need a database management system such as MySQL Server."
+      },
+      {
+        "section": "1.2.1 What is MySQL?",
+        "name": "relational",
+        "value": "MySQL databases are relational. A relational database stores data in separate tables rather than putting all the data in one big storeroom. The logical model, with objects such as databases, tables, views, rows, and columns, offers a flexible programming environment."
+      },
+      {
+        "section": "1.2.1 What is MySQL?",
+        "name": "SQL",
+        "value": "The SQL part of “MySQL” stands for “Structured Query Language”. SQL is the most common standardized language used to access databases."
+      },
+      {
+        "section": "1.2.1 What is MySQL?",
+        "name": "Open Source",
+        "value": "MySQL software is Open Source. Open Source means that it is possible for anyone to use and modify the software. Anybody can download the MySQL software from the Internet and use it without paying anything. The MySQL software uses the GPL (GNU General Public License), http://www.fsf.org/licenses/, to define what you may and may not do with the software in different situations."
+      },
+      {
+        "section": "1.2.1 What is MySQL?",
+        "name": "client/server or embedded",
+        "value": "MySQL Server works in client/server or embedded systems. The MySQL Database Software is a client/server system that consists of a multithreaded SQL server that supports different back ends, several different client programs and libraries, administrative tools, and a wide range of application programming interfaces (APIs). We also provide MySQL Server as an embedded multithreaded library that you can link into your application to get a smaller, faster, easier-to-manage standalone product."
+      },
+      {
+        "section": "1.2.2 The Main Features of MySQL",
+        "name": "scope",
+        "value": "This section describes some of the important characteristics of the MySQL Database Software. In most respects, the roadmap applies to all versions of MySQL."
+      },
+      {
+        "section": "Internals and Portability",
+        "name": "implementation",
+        "value": "Written in C and C++. Works on many different platforms. Provides transactional and nontransactional storage engines. Designed to be fully multithreaded using kernel threads, to easily use multiple CPUs if they are available."
+      },
+      {
+        "section": "Data Types",
+        "name": "data types",
+        "value": "Many data types: signed/unsigned integers 1, 2, 3, 4, and 8 bytes long, FLOAT, DOUBLE, CHAR, VARCHAR, BINARY, VARBINARY, TEXT, BLOB, DATE, TIME, DATETIME, TIMESTAMP, YEAR, SET, ENUM, and OpenGIS spatial types."
+      },
+      {
+        "section": "Scalability and Limits",
+        "name": "scale",
+        "value": "Support for large databases. We use MySQL Server with databases that contain 50 million records. We also know of users who use MySQL Server with 200,000 tables and about 5,000,000,000 rows."
+      },
+      {
+        "section": "Scalability and Limits",
+        "name": "indexes",
+        "value": "Support for up to 64 indexes per table. Each index may consist of 1 to 16 columns or parts of columns. The maximum index width for InnoDB tables is either 767 bytes or 3072 bytes. The maximum index width for MyISAM tables is 1000 bytes."
+      },
+      {
+        "section": "Connectivity",
+        "name": "protocols",
+        "value": "Clients can connect using TCP/IP sockets on any platform. On Windows systems, clients can connect using named pipes if the server is started with the named_pipe system variable enabled. Windows servers also support shared-memory connections if started with the shared_memory system variable enabled. On Unix systems, clients can connect using Unix domain socket files."
+      }
+    ],
+    "summary": "MySQL 参考手册把本产品称为 MySQL，由 Oracle 开发和支持，是开源 SQL 关系数据库，可作客户端/服务器或嵌入式库。特性页写明这份路线在多数方面适用于全部版本。",
+    "basis": "库内型号 MySQL 与 8.4 参考手册 1.2.1 标题 “What is MySQL?” 及正文产品名在忽略大小写后相同。这是没有版本号的产品行，字段取自概述和 “The Main Features of MySQL”。该节原文写 “In most respects, the roadmap applies to all versions of MySQL.”，所以没有把 8.4 或 26.10 的 “What Is New” 单独功能当成全产品唯一配置。索引宽度句保留 InnoDB 767 或 3072 字节、MyISAM 1000 字节的原文，不合并成一个数。HeatWave 在概述里是另一项云服务，不写入本行。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "高",
+    "searched_urls": [
+      "https://dev.mysql.com/doc/refman/8.4/en/what-is-mysql.html",
+      "https://dev.mysql.com/doc/refman/8.4/en/features.html",
+      "https://dev.mysql.com/doc/refman/8.0/en/history.html",
+      "https://dev.mysql.com/doc/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "SW-00618",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "MySQL",
+    "model": "MySQL 3.0",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "MySQL 文档档案没有名为 MySQL 3.0 的服务器发行说明。能对上的 3.x 材料是 3.23 手册和二进制日志，Enterprise Monitor 3.0 是另一个产品。",
+    "basis": "文档档案 https://dev.mysql.com/doc/index-archive.html 的 Reference Manual 最早一组版本写成 “3.23, 4.0, 4.1”，Release Notes 档案从 MySQL 5.0 起。同一页的 MySQL Enterprise Monitor 3.0 产品名是 MySQL Enterprise Monitor，不是 MySQL 3.0。WL#9219 写二进制日志 v1 用于 MySQL 3.23，v3 用于 4.0.2 至 4.1，没有 MySQL 3.0。协议常量注释里最早的 version_added 是 3.21。8.0 手册 History of MySQL 不列版本号。这些页面都不是 MySQL 3.0 的规格表，3.23 与 3.0 代际数字不同，不抄。档案没有完整列出并从首版排除 3.0 的句子，不记删除候选。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://dev.mysql.com/doc/index-archive.html",
+      "https://dev.mysql.com/doc/refman/8.0/en/history.html",
+      "https://dev.mysql.com/doc/refman/8.4/en/what-is-mysql.html",
+      "https://dev.mysql.com/worklog/task/?id=9219",
+      "https://dev.mysql.com/doc/dev/mysql-server/latest/classic__protocol__constants_8h_source.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "SW-00628",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Oracle",
+    "model": "OGG",
+    "disposition": "系列级参数",
+    "official_model": "OGG",
+    "source_kind": "官网",
+    "source_name": "Oracle",
+    "page_url": "https://docs.oracle.com/en/database/goldengate/core/26/coredoc/overview-oracle-goldengate.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "About Oracle GoldenGate",
+        "name": "product family",
+        "value": "The Oracle GoldenGate (OGG) product family delivers real-time trusted information."
+      },
+      {
+        "section": "About Oracle GoldenGate",
+        "name": "capture",
+        "value": "Oracle GoldenGate interacts with the database transaction logs to continuously capture changed data (both DML and DDL) with minimal impact to the source database. This is why Oracle GoldenGate log-based replication is preferred over batch or periodically scheduled data captures."
+      },
+      {
+        "section": "About Oracle GoldenGate",
+        "name": "integration styles",
+        "value": "Real-time changed data capture (CDC) with transactional integrity\nImprove scalability and availability of mission critical databases\nHigh-speed ingest into big data targets\nReal-time continuous integration (CTL)\nBulk ETL/ELT with Data Transforms in OCI GoldenGate\nReal-time streaming analytics for data-in-motion"
+      },
+      {
+        "section": "Why Do You Need Oracle GoldenGate?",
+        "name": "role",
+        "value": "Oracle GoldenGate is Oracle’s solution to replicate and integrate data."
+      },
+      {
+        "section": "Why Do You Need Oracle GoldenGate?",
+        "name": "architecture",
+        "value": "Oracle GoldenGate’s modular architecture provides flexibility in how data is extracted, transformed, and replicated across heterogeneous systems. This architecture allows for the configuration of various components, including Extract, Replicat, and Collector processes, as well as trail files, to tailor data movement to specific needs."
+      },
+      {
+        "section": "Why Do You Need Oracle GoldenGate?",
+        "name": "functions",
+        "value": "Data movement in real-time, reducing latency. Only committed transactions are moved, to leverage consistency and improved performance. REST-based microservices to handle different types of data replication environments. High performance with minimal overhead on the underlying databases and infrastructure."
+      },
+      {
+        "section": "Real-time Access to Real-time Information",
+        "name": "databases",
+        "value": "Oracle GoldenGate software provides database high availability enabling business continuity for Oracle, MySQL, PostgreSQL, YugabyteDB, EDB Postgres Advanced Server, SQL Server, HPE NonStop, Db2 for i, LUW and z/OS."
+      },
+      {
+        "section": "Real-time Access to Real-time Information",
+        "name": "MAA",
+        "value": "Oracle GoldenGate enables the highest service level, the Platinum Tier, of the Oracle Maximum Availability Architecture (MAA)."
+      },
+      {
+        "section": "Real-time Access to Real-time Information",
+        "name": "deployment",
+        "value": "Oracle GoldenGate is built as a microservices/REST-based application. The modular architecture provides the flexibility for cooperative and distributed deployments across enterprise systems, on-premises and in the cloud."
+      },
+      {
+        "section": "Topologies for Oracle GoldenGate",
+        "name": "topologies",
+        "value": "Oracle GoldenGate can be configured in different topologies, ranging from simple unidirectional topology to more complex peer-to-peer. Supported topologies depend on the underlying database requirements and its supported configurations."
+      },
+      {
+        "section": "Real-time Data Integration Across the Enterprise and Cloud",
+        "name": "delivery",
+        "value": "Oracle GoldenGate captures and delivers real-time changed data to on-premises or cloud-based data warehouses, lakes and object stores, reporting systems, and other online transaction processing (OLTP) databases with minimal source system impact."
+      },
+      {
+        "section": "Oracle GoldenGate Product Family",
+        "name": "family",
+        "value": "There are a wide range of products in the Oracle GoldenGate product family."
+      }
+    ],
+    "summary": "Oracle 文档把 OGG 写成 Oracle GoldenGate 产品族的简称，做日志级实时复制，捕获已提交事务的 DML 和 DDL。页面没有单独的 OGG 型号列。",
+    "basis": "概述首句原文是 “The Oracle GoldenGate (OGG) product family”。库内型号 OGG 出现在这个括号里，但页面标题和产品名是 Oracle GoldenGate，不是把 OGG 单独列成一款订货型号。简称展开到全称不属于大小写、空格、连字符、代际写法或订货前后缀，不改名。字段只抄产品族通用能力。没有抄 “Now, with Oracle GoldenGate 26ai” 那句，也没有抄 Free、Veridata、for HP NonStop 等子产品段落。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://docs.oracle.com/en/database/goldengate/core/26/coredoc/overview-oracle-goldengate.html",
+      "https://docs.oracle.com/en/database/goldengate/index.html",
+      "https://docs.oracle.com/en/database/goldengate/core/26/index.html"
+    ],
+    "alias": "Oracle GoldenGate",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "OGG",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 44977,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00629",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Oracle",
+    "model": "Oracle 1",
+    "disposition": "待核",
+    "official_model": "Oracle Version 1",
+    "source_kind": "官网",
+    "source_name": "Oracle",
+    "page_url": "https://www.oracle.com/us/corporate/profit/p27anniv-timeline-151918.pdf",
+    "pdf_url": "https://www.oracle.com/us/corporate/profit/p27anniv-timeline-151918.pdf",
+    "fields": [
+      {
+        "section": "Milestones",
+        "name": "1978",
+        "value": "1978 Oracle Version 1, written in assembly language, runs on PDP-11 under RSX, in 128K of memory."
+      },
+      {
+        "section": "Milestones",
+        "name": "implementation",
+        "value": "Implementation separates Oracle code and user code."
+      },
+      {
+        "section": "Milestones",
+        "name": "release",
+        "value": "Oracle V1 is never officially released."
+      }
+    ],
+    "summary": "Oracle 三十周年年表把 Oracle Version 1 写在 1978 年：汇编语言，运行在 PDP-11 的 RSX 上，内存 128K。Oracle V1 从未正式发布。",
+    "basis": "库内型号 Oracle 1 与年表 “Oracle Version 1”“Oracle V1” 是同一代的 Version / V 写法，官方型号取 Oracle Version 1，原型号和 Oracle V1 写入 alias。年表在 oracle.com 的 PDF 里，pdftotext 后里程碑左栏连续读作上述三句，没有把右侧股票证书说明混进来。Database Concepts 19c 的 Brief History 从 1979 年的 Oracle V2 写起，没有 Version 1 的另一套参数，不补进 19c 后文。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.oracle.com/us/corporate/profit/p27anniv-timeline-151918.pdf",
+      "https://docs.oracle.com/en/database/oracle/oracle-database/19/cncpt/introduction-to-oracle-database.html",
+      "https://www.oracle.com/database/50-years-relational-database/"
+    ],
+    "alias": "Oracle 1; Oracle V1",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 3,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "SW-00635",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Oracle",
+    "model": "Oracle 2",
+    "disposition": "待核",
+    "official_model": "Oracle V2 (Version 2)",
+    "source_kind": "官网",
+    "source_name": "Oracle",
+    "page_url": "https://docs.oracle.com/en/database/oracle/oracle-database/19/cncpt/introduction-to-oracle-database.html",
+    "pdf_url": "https://www.oracle.com/us/corporate/profit/p27anniv-timeline-151918.pdf",
+    "fields": [
+      {
+        "section": "Brief History of Oracle Database",
+        "name": "First commercially available RDBMS",
+        "value": "In 1979, RSI introduced Oracle V2 (Version 2) as the first commercially available SQL-based RDBMS, a landmark event in the history of relational databases."
+      },
+      {
+        "section": "Milestones",
+        "name": "1979",
+        "value": "1979 Oracle Version 2, the first commercial SQL relational database management system, is released."
+      },
+      {
+        "section": "Milestones",
+        "name": "company name",
+        "value": "The company changes its name to Relational Software Inc. (RSI)."
+      }
+    ],
+    "summary": "Oracle Database Concepts 把 1979 年发布的 Oracle V2 (Version 2) 写成第一款商用 SQL 关系数据库。年表同时写公司在这一年改名为 Relational Software Inc.。",
+    "basis": "库内 Oracle 2 与 Concepts 19c 的 “Oracle V2 (Version 2)” 只差 Version / V 这种同一代写法。官方型号采用该页写法。年表 PDF 对同一年的句子是 “Oracle Version 2”，写入 alias，不另算一款产品。Bruce Scott 关于前三个版本的合述、以及 Ken Jacobs 关于跨硬件 DBMS 的泛述，没有单独指向 Version 2，不写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://docs.oracle.com/en/database/oracle/oracle-database/19/cncpt/introduction-to-oracle-database.html",
+      "https://www.oracle.com/us/corporate/profit/p27anniv-timeline-151918.pdf"
+    ],
+    "alias": "Oracle 2; Oracle Version 2",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 3,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "SW-00637",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Oracle",
+    "model": "Oracle 23ai",
+    "disposition": "待核",
+    "official_model": "Oracle 23ai",
+    "source_kind": "官网",
+    "source_name": "Oracle",
+    "page_url": "https://blogs.oracle.com/database/oracle-23ai-now-generally-available",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "General Availability",
+        "name": "announcement",
+        "value": "We are pleased to announce the general availability of Oracle Database 23ai. Over the last four years, Oracle Database Development has worked hard to deliver the next long-term support release of the Oracle Database, with a focus on AI and developer productivity."
+      },
+      {
+        "section": "General Availability",
+        "name": "name",
+        "value": "Given the focus on AI in this release of the database, we decided to change the database’s name from Oracle Database 23c to Oracle Database 23ai."
+      },
+      {
+        "section": "Game-Changing Innovations",
+        "name": "focus areas",
+        "value": "Oracle Database 23ai has focused on three key areas.\nAI for Data\nDev for Data\nMission Critical for Data"
+      },
+      {
+        "section": "AI for Data",
+        "name": "AI Vector Search",
+        "value": "In Oracle Database 23ai, we are introducing AI Vector Search, a powerful new technology that enables you to leverage a new generation of AI models to generate and store vectors. These vectors, sometimes referred to as embeddings, are multi-dimensional representations of documents, images, videos, sound, etc."
+      },
+      {
+        "section": "AI for Data",
+        "name": "vector SQL",
+        "value": "To enable this functionality, we’ve added a new data type, new vector indexes, and extensions to the SQL language to make it incredibly simple to query vectors alongside your existing business data by leveraging Oracle Database 23ai’s advanced analytical capabilities."
+      },
+      {
+        "section": "Secure encoding of data",
+        "name": "ONNX",
+        "value": "Oracle Database 23ai allows you to load your own trusted AI models directly into the database through its support of the ONNX standard. This enables Oracle Database 23ai to encode objects as they are inserted into the database."
+      },
+      {
+        "section": "Dev for Data",
+        "name": "JSON Relational Duality",
+        "value": "Oracle 23ai introduces a number of key technologies to reduce the complexity for developers. Perhaps the most innovative and important of them is the introduction of JSON Relational Duality."
+      },
+      {
+        "section": "SQL just got a little easier",
+        "name": "SQL datatypes",
+        "value": "Examples of just a few of the SQL improvements we’ve made include the addition of two new datatypes “Boolean” and “Vector”, we added “Data Use Case Domains” to allow you to enrich the meaning of datatypes used in table definitions, the removal of the need for “from dual” in simple SQL statements to improve readability, making it easier to aggregate over the “interval” datatype, the introduction of table value constructors to make it easy to specify multiple rows in insert select or merge statements."
+      },
+      {
+        "section": "Property Graphs modeling complex relationships",
+        "name": "property graph",
+        "value": "Oracle Database 23ai stands as the pioneering commercial database to embrace this newfound standard. The property graph Property Graph is available in all editions of Oracle Database 23ai."
+      },
+      {
+        "section": "Shard better, faster, simpler",
+        "name": "Raft",
+        "value": "In Oracle Database 23ai our Globally Distributed Database technology introduces support for Raft replication. This is a consensus-based protocol that facilitates the automatic configuration of replication across all shards. The new Raft protocol also enables sub-second failover to ensure continued business continuity."
+      },
+      {
+        "section": "Making SQL execution safer",
+        "name": "SQL Firewall",
+        "value": "In Oracle Database 23ai, to prevent the execution of unauthorised SQL, be they via SQL-Injection attacks or simply by unauthorised staff, we are introducing SQL Firewall. SQL Firewall allows you to train the Database on what SQL is permitted to be executed."
+      },
+      {
+        "section": "Platform Rollout",
+        "name": "availability",
+        "value": "Oracle Database 23ai is now available on Oracle Exadata Cloud@Customer, OCI Exadata Database Service and OCI Base Database Service. It is also available in the Oracle Database@Azure, Oracle Database@Google Cloud, and Oracle Database@AWS. For on-premises deployments, Oracle Database 23ai is available on Oracle Exadata and Oracle Database Appliance (ODA)."
+      }
+    ],
+    "summary": "Oracle 发布说明里的 Oracle 23ai 即 Oracle Database 23ai，由 Oracle Database 23c 更名而来，是侧重 AI 的长期支持版。文中写出 AI Vector Search、JSON Relational Duality、Raft 复制和 SQL Firewall。",
+    "basis": "同一篇 GA 说明的正式名称是 Oracle Database 23ai，Dev for Data 节原文另写 “Oracle 23ai introduces a number of key technologies”。库内型号与这句里的 Oracle 23ai 在忽略大小写后相同，按完全匹配保留，不把 Database 插回型号。字段只取点名 23ai 或 Oracle 23ai 的句子。True Cache 那节原文仍写 Oracle Database 23c，不摘入。FAQ 写 Oracle AI Database 26ai 在 2025 年 10 月的 Release Update 后取代 23ai，那是后续版本，不写入本行。文档站上 26ai New Features Guide 的介绍句已改成 26ai，不用它覆盖 23ai。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "高",
+    "searched_urls": [
+      "https://blogs.oracle.com/database/oracle-23ai-now-generally-available",
+      "https://docs.oracle.com/en/solutions/implement-rag-oci/index.html",
+      "https://www.oracle.com/database/faq/",
+      "https://docs.oracle.com/en/database/oracle/oracle-database/26/nfcoa/introduction.html"
+    ],
+    "alias": "Oracle Database 23ai; Oracle Database 23c",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "SW-00638",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Oracle",
+    "model": "Oracle 3",
+    "disposition": "待核",
+    "official_model": "Oracle Version 3",
+    "source_kind": "官网",
+    "source_name": "Oracle",
+    "page_url": "https://docs.oracle.com/en/database/oracle/oracle-database/19/cncpt/introduction-to-oracle-database.html",
+    "pdf_url": "https://www.oracle.com/us/corporate/profit/p27anniv-timeline-151918.pdf",
+    "fields": [
+      {
+        "section": "Brief History of Oracle Database",
+        "name": "Portable version of Oracle Database",
+        "value": "Oracle Version 3, released in 1983, was the first relational database to run on mainframes, minicomputers, and personal computers."
+      },
+      {
+        "section": "Brief History of Oracle Database",
+        "name": "implementation",
+        "value": "The database was written in C, enabling the database to be ported to multiple platforms."
+      },
+      {
+        "section": "Milestones",
+        "name": "1983",
+        "value": "1983 Oracle Version 3, built on the C programming language, is the first RDBMS to run on mainframes, minicomputers, and PCs—giving customers the ability to use the software in almost any enterprise computing environment."
+      },
+      {
+        "section": "1980s",
+        "name": "Ken Jacobs",
+        "value": "Version 3 of Oracle was the portable Oracle. It was written in C, ran on hundreds of operating systems and hardware platforms, and it really allowed us to expand our marketplace dramatically."
+      }
+    ],
+    "summary": "Oracle Database Concepts 写 Oracle Version 3 于 1983 年发布，用 C 写成，是第一款能跑在大型机、小型机和个人电脑上的关系数据库。年表引用 Ken Jacobs，称它是可移植的 Oracle。",
+    "basis": "库内 Oracle 3 与 Concepts 19c、年表 PDF 的 “Oracle Version 3” 是同一代的 Version 写法。Ken Jacobs 的引语原文是 “Version 3 of Oracle”，一并记入 alias。两处都有该版本自己的句子，没有把 Version 4 的多版本读一致或 Version 5 的客户端/服务器写进来。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://docs.oracle.com/en/database/oracle/oracle-database/19/cncpt/introduction-to-oracle-database.html",
+      "https://www.oracle.com/us/corporate/profit/p27anniv-timeline-151918.pdf"
+    ],
+    "alias": "Oracle 3; Version 3 of Oracle",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 4,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "SW-00639",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Oracle",
+    "model": "Oracle 4",
+    "disposition": "待核",
+    "official_model": "Version 4",
+    "source_kind": "官网",
+    "source_name": "Oracle",
+    "page_url": "https://docs.oracle.com/en/database/oracle/oracle-database/19/cncpt/introduction-to-oracle-database.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Brief History of Oracle Database",
+        "name": "concurrency control",
+        "value": "Version 4 introduced multiversion read consistency."
+      }
+    ],
+    "summary": "Oracle Database Concepts 在版本沿革里单写 Version 4 引入了多版本读一致性。同一段后面的 Version 5、Version 6 没有抄入。",
+    "basis": "Brief History 里这一版自己的句子是 “Version 4 introduced multiversion read consistency.”。库内型号 Oracle 4 与页面 “Version 4” 的差别是同一代的 Version 写法，系列是 Oracle，官方型号记 Version 4，原型号写入 alias。同一小节标题 “Enhancements to concurrency control, data distribution, and scalability” 同时覆盖 Version 4、5、6，标题不写入。紧随的 Version 5 客户端/服务器和 Version 6 的磁盘 I/O、行锁、PL/SQL 不写入。三十周年年表的 1980 年代里程碑从 1983 年 Oracle Version 3 跳到 1985 年 Oracle Version 5，没有 Version 4 的年份或另一列，所以 pdf_url 留空。材料不够三种删除证明，不记删除候选。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://docs.oracle.com/en/database/oracle/oracle-database/19/cncpt/introduction-to-oracle-database.html",
+      "https://www.oracle.com/us/corporate/profit/p27anniv-timeline-151918.pdf",
+      "https://www.oracle.com/database/50-years-relational-database/"
+    ],
+    "alias": "Oracle 4",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 1,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  }
+]
