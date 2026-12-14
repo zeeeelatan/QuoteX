@@ -1,0 +1,2030 @@
+[
+  {
+    "standard_id": "FAC-03534",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "Smart UPS On-Line",
+    "model": "APC 5K UPS SURT500 0XLICH",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "没有与库内字符串相同的产品页；相近订货号 SURT5000XLICH 不能确认是同一产品。",
+    "basis": "中国区没有 APC 5K UPS SURT500 0XLICH 的产品页。SURT5000XLICH 有独立参数表，但库内字符串在 500 与 0 之间插入空格，并带有 5K UPS 描述，紧凑串不同，不能改名，也不写入该规格。没有命名不符、官方完整型号清单排除或两段订货码粘连这三种证明，不列为删除候选。",
+    "confidence": "",
+    "searched_urls": [
+      "https://www.se.com/cn/zh/product/APC%205K%20UPS%20SURT500%200XLICH/",
+      "https://www.schneider-electric.cn/zh/product/SURT5000XLICH/apcsmartups-rt5000va230v适用于中国/",
+      "https://www.schneider-electric.cn/zh/product/download-pdf/SURT5000XLICH?filename=Schneider+Electric_SmartUPS-OnLine_SURT5000XLICH.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_动环_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "FAC-03535",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "Smart UPS On-Line",
+    "model": "APC  SURT10000UXICH",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网订货号是 SURT10000UXICH，库内多了 APC 前缀，不能按写法偏差改名。",
+    "basis": "产品页和参数表的 SKU 是 SURT10000UXICH。库内型号在前面多了品牌字样 APC 和空格。APC 不是已登记的订货码前缀或 ProLiant/SecPath/Quidway 这类产品族前缀，紧凑串对不上，不能改名，也不把 SURT10000UXICH 的规格写入这一行。",
+    "confidence": "",
+    "searched_urls": [
+      "https://www.schneider-electric.cn/zh/product/SURT10000UXICH/apcsmartups-rt10000va230v不带电池适用于中国/",
+      "https://www.schneider-electric.cn/zh/product/download-pdf/SURT10000UXICH?filename=Schneider+Electric_SmartUPS-OnLine_SURT10000UXICH.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_动环_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "FAC-03552",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "Smart UPS On-Line",
+    "model": "SRC 6KVA",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "SRC 6KVA 不是订货号，同容量有两款独立型号，不能确定是哪一款。",
+    "basis": "库内型号是容量简称。官网没有 SRC 6KVA 产品页，地址落到全部产品。同容量存在 SRC6000UXICH 与 SRC6000XLICH 两份独立参数表，电池与标题并不相同，不能改名，也不能把其中一列写进来。",
+    "confidence": "",
+    "searched_urls": [
+      "https://www.se.com/cn/zh/product/SRC%206KVA/",
+      "https://www.schneider-electric.cn/zh/all-products/",
+      "https://www.schneider-electric.cn/zh/product/SRC6000UXICH/apc公司的smartups-rc6000va230v适用于中国-不带电池/",
+      "https://www.schneider-electric.cn/zh/product/SRC6000XLICH/apcsmartups-rc6000va230v适用于中国/",
+      "https://download.se.com/files?p_Doc_Ref=SPD_ABRE-7TZS9J_EN&p_File_Name=ABRE-7TZS9J_R0_EN.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_动环_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "FAC-03550",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "Smart UPS On-Line",
+    "model": "SRC10000UXICH",
+    "disposition": "待核",
+    "official_model": "SRC10000UXICH",
+    "source_kind": "官网",
+    "source_name": "施耐德电气中国区",
+    "page_url": "https://www.schneider-electric.cn/zh/product/SRC10000UXICH/apcsmartups-rc10000va230v适用于中国-不带电池/",
+    "pdf_url": "https://www.schneider-electric.cn/zh/product/download-pdf/SRC10000UXICH?filename=Schneider+Electric_SmartUPS-OnLine_SRC10000UXICH.pdf",
+    "fields": [
+      {
+        "section": "主要信息",
+        "name": "Rated power in VA",
+        "value": "10000 VA"
+      },
+      {
+        "section": "主要信息",
+        "name": "Rated power in W",
+        "value": "8000 W"
+      },
+      {
+        "section": "主要信息",
+        "name": "UPS topology",
+        "value": "在线"
+      },
+      {
+        "section": "主要信息",
+        "name": "Main input voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Output voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Other input voltage",
+        "value": "220 V 240 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Other output voltage",
+        "value": "220 V 240 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Input connection",
+        "value": "1 硬线 3-电线 （1PH+N+G）"
+      },
+      {
+        "section": "主要信息",
+        "name": "Output connection",
+        "value": "硬线 3-wire (H N + E) for 1 zone(s)"
+      },
+      {
+        "section": "电池与运行时间",
+        "name": "Battery type",
+        "value": "外部电池系统"
+      },
+      {
+        "section": "电池与运行时间",
+        "name": "Included battery module",
+        "value": "0"
+      },
+      {
+        "section": "电池与运行时间",
+        "name": "Extendable runtime",
+        "value": "1"
+      }
+    ],
+    "summary": "中国区产品参数表确认 SRC10000UXICH，额定 10000 VA / 8000 W。",
+    "basis": "施耐德电气中国区产品参数表首页 SKU 为 SRC10000UXICH，与库内型号在忽略大小写和首尾空白后相同。字段只摘该型号这份参数表，没有抄同系列其他型号。系列安装手册按容量合并，没有这一订货号自己的电气列，未采用手册数字。参数表有一行 Efficiency at full load 印成 160...280 V，与电压窗口串列，未写入；效率只取同页标为 Efficiency 的那一行（若该行存在）。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.schneider-electric.cn/zh/product/SRC10000UXICH/apcsmartups-rc10000va230v适用于中国-不带电池/",
+      "https://www.schneider-electric.cn/zh/product/download-pdf/SRC10000UXICH?filename=Schneider+Electric_SmartUPS-OnLine_SRC10000UXICH.pdf",
+      "https://download.se.com/files?p_Doc_Ref=SPD_SCON-8DGMEJ_EN&p_File_Name=SCON-8DGMEJ_R4_EN.pdf",
+      "https://download.se.com/files?p_Doc_Ref=SPD_SCON-7HYS47_EN&p_File_Name=SCON-7HYS47_R4_EN.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "FAC-03551",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "Smart UPS On-Line",
+    "model": "SRC10000XLICH",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "中国区没有 SRC10000XLICH 的产品页或参数表。",
+    "basis": "产品页与变体 SRC10000XLI、SRC10KXLICH 都落到全部产品，参数表下载返回 404。5/6/8/10 kVA 安装手册只出现 SRC10000 容量组和分开书写的 XLICH 后缀，正文没有连续的 SRC10000XLICH。SRC10000UXICH 是另一订货号，不抄它的列。页面不存在不作为删除证明。",
+    "confidence": "",
+    "searched_urls": [
+      "https://www.se.com/cn/zh/product/SRC10000XLICH/",
+      "https://www.se.com/cn/zh/product/SRC10000XLI/",
+      "https://www.se.com/cn/zh/product/SRC10KXLICH/",
+      "https://www.schneider-electric.cn/zh/product/download-pdf/SRC10000XLICH?filename=Schneider+Electric_SmartUPS-OnLine_SRC10000XLICH.pdf",
+      "https://download.se.com/files?p_Doc_Ref=SPD_ABRE-7TZS9J_EN&p_File_Name=ABRE-7TZS9J_R0_EN.pdf",
+      "https://www.schneider-electric.cn/zh/product/SRC10000UXICH/apcsmartups-rc10000va230v适用于中国-不带电池/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_动环_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "FAC-03536",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "Smart UPS On-Line",
+    "model": "SRC1000ICH",
+    "disposition": "待核",
+    "official_model": "SRC1000ICH",
+    "source_kind": "官网",
+    "source_name": "施耐德电气中国区",
+    "page_url": "https://www.schneider-electric.cn/zh/product/SRC1000ICH/apcsmartups-rc1000va230v适用于中国/",
+    "pdf_url": "https://www.schneider-electric.cn/zh/product/download-pdf/SRC1000ICH?filename=Schneider+Electric_SmartUPS-OnLine_SRC1000ICH.pdf",
+    "fields": [
+      {
+        "section": "主要信息",
+        "name": "Rated power in VA",
+        "value": "1000 VA"
+      },
+      {
+        "section": "主要信息",
+        "name": "Rated power in W",
+        "value": "800 W"
+      },
+      {
+        "section": "主要信息",
+        "name": "UPS topology",
+        "value": "双转换联机"
+      },
+      {
+        "section": "主要信息",
+        "name": "Main input voltage",
+        "value": "220 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Output voltage",
+        "value": "220 V 230 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Other input voltage",
+        "value": "230 V 240 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Other output voltage",
+        "value": "240 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Input connection",
+        "value": "IEC 60320 C20"
+      },
+      {
+        "section": "主要信息",
+        "name": "Output connection",
+        "value": "4 Chinese"
+      },
+      {
+        "section": "主要信息",
+        "name": "Load power factor",
+        "value": "0.8"
+      },
+      {
+        "section": "主要信息",
+        "name": "Efficiency",
+        "value": "88 % (全负荷) 82 % (half load)"
+      },
+      {
+        "section": "电池与运行时间",
+        "name": "Battery type",
+        "value": "铅酸电池"
+      }
+    ],
+    "summary": "中国区产品参数表确认 SRC1000ICH，额定 1000 VA / 800 W。",
+    "basis": "施耐德电气中国区产品参数表首页 SKU 为 SRC1000ICH，与库内型号在忽略大小写和首尾空白后相同。字段只摘该型号这份参数表，没有抄同系列其他型号。系列安装手册按容量合并，没有这一订货号自己的电气列，未采用手册数字。参数表有一行 Efficiency at full load 印成 160...280 V，与电压窗口串列，未写入；效率只取同页标为 Efficiency 的那一行（若该行存在）。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.schneider-electric.cn/zh/product/SRC1000ICH/apcsmartups-rc1000va230v适用于中国/",
+      "https://www.schneider-electric.cn/zh/product/download-pdf/SRC1000ICH?filename=Schneider+Electric_SmartUPS-OnLine_SRC1000ICH.pdf",
+      "https://download.se.com/files?p_Doc_Ref=SPD_SCON-8DGMEJ_EN&p_File_Name=SCON-8DGMEJ_R4_EN.pdf",
+      "https://download.se.com/files?p_Doc_Ref=SPD_SCON-7HYS47_EN&p_File_Name=SCON-7HYS47_R4_EN.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "FAC-03537",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "Smart UPS On-Line",
+    "model": "SRC1000UXICH",
+    "disposition": "待核",
+    "official_model": "SRC1000UXICH",
+    "source_kind": "官网",
+    "source_name": "施耐德电气中国区",
+    "page_url": "https://www.schneider-electric.cn/zh/product/SRC1000UXICH/apcsmartups-rc1000va230v不带电池适用于中国/",
+    "pdf_url": "https://www.schneider-electric.cn/zh/product/download-pdf/SRC1000UXICH?filename=Schneider+Electric_SmartUPS-OnLine_SRC1000UXICH.pdf",
+    "fields": [
+      {
+        "section": "主要信息",
+        "name": "额定功率 [VA]",
+        "value": "1000 VA"
+      },
+      {
+        "section": "主要信息",
+        "name": "额定功率 [W]",
+        "value": "700 W"
+      },
+      {
+        "section": "主要信息",
+        "name": "Main Input Voltage",
+        "value": "220 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Main Output Voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Other Input Voltage",
+        "value": "230 V 240 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Other Output Voltage",
+        "value": "220 V 240 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "output connection type",
+        "value": "4 chinese outlet"
+      },
+      {
+        "section": "主要信息",
+        "name": "输出连接器类型",
+        "value": "硬线 3-wire (H N + E) for 1 zone(s)"
+      },
+      {
+        "section": "主要信息",
+        "name": "电池类型",
+        "value": "外部电池系统"
+      },
+      {
+        "section": "电池与运行时间",
+        "name": "预装电池",
+        "value": "0"
+      },
+      {
+        "section": "主要信息",
+        "name": "机架单元数",
+        "value": "4U"
+      },
+      {
+        "section": "主要信息",
+        "name": "电缆长度",
+        "value": "2.4 m"
+      }
+    ],
+    "summary": "中国区产品参数表确认 SRC1000UXICH，额定 1000 VA / 700 W。",
+    "basis": "施耐德电气中国区产品参数表首页 SKU 为 SRC1000UXICH，与库内型号在忽略大小写和首尾空白后相同。字段只摘该型号这份参数表，没有抄同系列其他型号。系列安装手册按容量合并，没有这一订货号自己的电气列，未采用手册数字。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.schneider-electric.cn/zh/product/SRC1000UXICH/apcsmartups-rc1000va230v不带电池适用于中国/",
+      "https://www.schneider-electric.cn/zh/product/download-pdf/SRC1000UXICH?filename=Schneider+Electric_SmartUPS-OnLine_SRC1000UXICH.pdf",
+      "https://download.se.com/files?p_Doc_Ref=SPD_SCON-8DGMEJ_EN&p_File_Name=SCON-8DGMEJ_R4_EN.pdf",
+      "https://download.se.com/files?p_Doc_Ref=SPD_SCON-7HYS47_EN&p_File_Name=SCON-7HYS47_R4_EN.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "FAC-03538",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "Smart UPS On-Line",
+    "model": "SRC1000UXICH2",
+    "disposition": "待核",
+    "official_model": "SRC1000UXICH2",
+    "source_kind": "官网",
+    "source_name": "施耐德电气中国区",
+    "page_url": "https://www.schneider-electric.cn/zh/product/SRC1000UXICH2/apcsmartups-rc1000va230v不带电池适用于中国/",
+    "pdf_url": "https://www.schneider-electric.cn/zh/product/download-pdf/SRC1000UXICH2?filename=Schneider+Electric_SmartUPS-OnLine_SRC1000UXICH2.pdf",
+    "fields": [
+      {
+        "section": "主要信息",
+        "name": "Rated power in VA",
+        "value": "1000 VA"
+      },
+      {
+        "section": "主要信息",
+        "name": "Rated power in W",
+        "value": "800 W"
+      },
+      {
+        "section": "主要信息",
+        "name": "UPS topology",
+        "value": "双转换联机"
+      },
+      {
+        "section": "主要信息",
+        "name": "Main input voltage",
+        "value": "220 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Output voltage",
+        "value": "220 V 230 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Other input voltage",
+        "value": "230 V 240 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Other output voltage",
+        "value": "240 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Input connection",
+        "value": "IEC 60320 C20"
+      },
+      {
+        "section": "主要信息",
+        "name": "Output connection",
+        "value": "4 Chinese"
+      },
+      {
+        "section": "主要信息",
+        "name": "Load power factor",
+        "value": "0.8"
+      },
+      {
+        "section": "主要信息",
+        "name": "Efficiency",
+        "value": "88 % (全负荷) 82 % (half load)"
+      },
+      {
+        "section": "电池与运行时间",
+        "name": "Battery type",
+        "value": "外部电池系统"
+      }
+    ],
+    "summary": "中国区产品参数表确认 SRC1000UXICH2，额定 1000 VA / 800 W。",
+    "basis": "施耐德电气中国区产品参数表首页 SKU 为 SRC1000UXICH2，与库内型号在忽略大小写和首尾空白后相同。字段只摘该型号这份参数表，没有抄同系列其他型号。系列安装手册按容量合并，没有这一订货号自己的电气列，未采用手册数字。参数表有一行 Efficiency at full load 印成 160...280 V，与电压窗口串列，未写入；效率只取同页标为 Efficiency 的那一行（若该行存在）。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.schneider-electric.cn/zh/product/SRC1000UXICH2/apcsmartups-rc1000va230v不带电池适用于中国/",
+      "https://www.schneider-electric.cn/zh/product/download-pdf/SRC1000UXICH2?filename=Schneider+Electric_SmartUPS-OnLine_SRC1000UXICH2.pdf",
+      "https://download.se.com/files?p_Doc_Ref=SPD_SCON-8DGMEJ_EN&p_File_Name=SCON-8DGMEJ_R4_EN.pdf",
+      "https://download.se.com/files?p_Doc_Ref=SPD_SCON-7HYS47_EN&p_File_Name=SCON-7HYS47_R4_EN.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "FAC-03539",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "Smart UPS On-Line",
+    "model": "SRC1000XLICH",
+    "disposition": "待核",
+    "official_model": "SRC1000XLICH",
+    "source_kind": "官网",
+    "source_name": "施耐德电气中国区",
+    "page_url": "https://www.schneider-electric.cn/zh/product/SRC1000XLICH/apcsmartups-rc1000va230v适用于中国/",
+    "pdf_url": "https://www.schneider-electric.cn/zh/product/download-pdf/SRC1000XLICH?filename=Schneider+Electric_SmartUPS-OnLine_SRC1000XLICH.pdf",
+    "fields": [
+      {
+        "section": "主要信息",
+        "name": "额定功率 [VA]",
+        "value": "1000 VA"
+      },
+      {
+        "section": "主要信息",
+        "name": "额定功率 [W]",
+        "value": "700 W"
+      },
+      {
+        "section": "主要信息",
+        "name": "Main Input Voltage",
+        "value": "220 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Main Output Voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Other Input Voltage",
+        "value": "230 V 240 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Other Output Voltage",
+        "value": "220 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "output connection type",
+        "value": "4 chinese outlet"
+      },
+      {
+        "section": "主要信息",
+        "name": "输出连接器类型",
+        "value": "硬线 3-wire (H N + E) for 1 zone(s)"
+      },
+      {
+        "section": "主要信息",
+        "name": "电池类型",
+        "value": "铅酸电池"
+      },
+      {
+        "section": "电池与运行时间",
+        "name": "预装电池",
+        "value": "1"
+      },
+      {
+        "section": "主要信息",
+        "name": "机架单元数",
+        "value": "4U"
+      },
+      {
+        "section": "主要信息",
+        "name": "Input Connection Type",
+        "value": "IEC 60320 C20"
+      }
+    ],
+    "summary": "中国区产品参数表确认 SRC1000XLICH，额定 1000 VA / 700 W。",
+    "basis": "施耐德电气中国区产品参数表首页 SKU 为 SRC1000XLICH，与库内型号在忽略大小写和首尾空白后相同。字段只摘该型号这份参数表，没有抄同系列其他型号。系列安装手册按容量合并，没有这一订货号自己的电气列，未采用手册数字。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.schneider-electric.cn/zh/product/SRC1000XLICH/apcsmartups-rc1000va230v适用于中国/",
+      "https://www.schneider-electric.cn/zh/product/download-pdf/SRC1000XLICH?filename=Schneider+Electric_SmartUPS-OnLine_SRC1000XLICH.pdf",
+      "https://download.se.com/files?p_Doc_Ref=SPD_SCON-8DGMEJ_EN&p_File_Name=SCON-8DGMEJ_R4_EN.pdf",
+      "https://download.se.com/files?p_Doc_Ref=SPD_SCON-7HYS47_EN&p_File_Name=SCON-7HYS47_R4_EN.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "FAC-03540",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "Smart UPS On-Line",
+    "model": "SRC2000UXICH",
+    "disposition": "待核",
+    "official_model": "SRC2000UXICH",
+    "source_kind": "官网",
+    "source_name": "施耐德电气中国区",
+    "page_url": "https://www.schneider-electric.cn/zh/product/SRC2000UXICH/apcsmartups-rc2000va230v不带电池适用于中国/",
+    "pdf_url": "https://www.schneider-electric.cn/zh/product/download-pdf/SRC2000UXICH?filename=Schneider+Electric_SmartUPS-OnLine_SRC2000UXICH.pdf",
+    "fields": [
+      {
+        "section": "主要信息",
+        "name": "额定功率 [VA]",
+        "value": "2000 VA"
+      },
+      {
+        "section": "主要信息",
+        "name": "额定功率 [W]",
+        "value": "1400 W"
+      },
+      {
+        "section": "主要信息",
+        "name": "Main Input Voltage",
+        "value": "220 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Main Output Voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Other Input Voltage",
+        "value": "230 V 240 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Other Output Voltage",
+        "value": "220 V 240 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "output connection type",
+        "value": "4 chinese outlet"
+      },
+      {
+        "section": "主要信息",
+        "name": "输出连接器类型",
+        "value": "硬线 3-wire (H N + E) for 1 zone(s)"
+      },
+      {
+        "section": "主要信息",
+        "name": "电池类型",
+        "value": "外部电池系统"
+      },
+      {
+        "section": "电池与运行时间",
+        "name": "预装电池",
+        "value": "0"
+      },
+      {
+        "section": "主要信息",
+        "name": "机架单元数",
+        "value": "4U"
+      },
+      {
+        "section": "主要信息",
+        "name": "电缆长度",
+        "value": "2.4 m"
+      }
+    ],
+    "summary": "中国区产品参数表确认 SRC2000UXICH，额定 2000 VA / 1400 W。",
+    "basis": "施耐德电气中国区产品参数表首页 SKU 为 SRC2000UXICH，与库内型号在忽略大小写和首尾空白后相同。字段只摘该型号这份参数表，没有抄同系列其他型号。系列安装手册按容量合并，没有这一订货号自己的电气列，未采用手册数字。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.schneider-electric.cn/zh/product/SRC2000UXICH/apcsmartups-rc2000va230v不带电池适用于中国/",
+      "https://www.schneider-electric.cn/zh/product/download-pdf/SRC2000UXICH?filename=Schneider+Electric_SmartUPS-OnLine_SRC2000UXICH.pdf",
+      "https://download.se.com/files?p_Doc_Ref=SPD_SCON-7HYS47_EN&p_File_Name=SCON-7HYS47_R4_EN.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "FAC-03541",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "Smart UPS On-Line",
+    "model": "SRC2000XLICH",
+    "disposition": "待核",
+    "official_model": "SRC2000XLICH",
+    "source_kind": "官网",
+    "source_name": "施耐德电气中国区",
+    "page_url": "https://www.schneider-electric.cn/zh/product/SRC2000XLICH/apcsmartups-rc2000va230v适用于中国/",
+    "pdf_url": "https://www.schneider-electric.cn/zh/product/download-pdf/SRC2000XLICH?filename=Schneider+Electric_SmartUPS-OnLine_SRC2000XLICH.pdf",
+    "fields": [
+      {
+        "section": "主要信息",
+        "name": "额定功率 [VA]",
+        "value": "2000 VA"
+      },
+      {
+        "section": "主要信息",
+        "name": "额定功率 [W]",
+        "value": "1400 W"
+      },
+      {
+        "section": "主要信息",
+        "name": "Main Input Voltage",
+        "value": "220 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Main Output Voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Other Input Voltage",
+        "value": "230 V 240 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Other Output Voltage",
+        "value": "220 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "output connection type",
+        "value": "4 chinese outlet"
+      },
+      {
+        "section": "主要信息",
+        "name": "输出连接器类型",
+        "value": "硬线 3-wire (H N + E) for 1 zone(s)"
+      },
+      {
+        "section": "主要信息",
+        "name": "电池类型",
+        "value": "铅酸电池"
+      },
+      {
+        "section": "电池与运行时间",
+        "name": "预装电池",
+        "value": "1"
+      },
+      {
+        "section": "主要信息",
+        "name": "机架单元数",
+        "value": "4U"
+      },
+      {
+        "section": "主要信息",
+        "name": "Input Connection Type",
+        "value": "IEC 60320 C20"
+      }
+    ],
+    "summary": "中国区产品参数表确认 SRC2000XLICH，额定 2000 VA / 1400 W。",
+    "basis": "施耐德电气中国区产品参数表首页 SKU 为 SRC2000XLICH，与库内型号在忽略大小写和首尾空白后相同。字段只摘该型号这份参数表，没有抄同系列其他型号。系列安装手册按容量合并，没有这一订货号自己的电气列，未采用手册数字。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.schneider-electric.cn/zh/product/SRC2000XLICH/apcsmartups-rc2000va230v适用于中国/",
+      "https://www.schneider-electric.cn/zh/product/download-pdf/SRC2000XLICH?filename=Schneider+Electric_SmartUPS-OnLine_SRC2000XLICH.pdf",
+      "https://download.se.com/files?p_Doc_Ref=SPD_SCON-7HYS47_EN&p_File_Name=SCON-7HYS47_R4_EN.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "FAC-03542",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "Smart UPS On-Line",
+    "model": "SRC3000UXICH",
+    "disposition": "待核",
+    "official_model": "SRC3000UXICH",
+    "source_kind": "官网",
+    "source_name": "施耐德电气中国区",
+    "page_url": "https://www.schneider-electric.cn/zh/product/SRC3000UXICH/apcsmartups-rc3000va230v不带电池适用于中国/",
+    "pdf_url": "https://www.schneider-electric.cn/zh/product/download-pdf/SRC3000UXICH?filename=Schneider+Electric_SmartUPS-OnLine_SRC3000UXICH.pdf",
+    "fields": [
+      {
+        "section": "主要信息",
+        "name": "Rated power in VA",
+        "value": "3000 VA"
+      },
+      {
+        "section": "主要信息",
+        "name": "Rated power in W",
+        "value": "2100 W"
+      },
+      {
+        "section": "主要信息",
+        "name": "UPS topology",
+        "value": "在线"
+      },
+      {
+        "section": "主要信息",
+        "name": "Main input voltage",
+        "value": "220 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Output voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Other input voltage",
+        "value": "230 V 240 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Input connection",
+        "value": "1 硬线 3-电线 （1PH+N+G）"
+      },
+      {
+        "section": "主要信息",
+        "name": "Output connection",
+        "value": "4 GB 2099.1 Chinese"
+      },
+      {
+        "section": "主要信息",
+        "name": "Efficiency",
+        "value": "89 % (全负荷)"
+      },
+      {
+        "section": "电池与运行时间",
+        "name": "Battery type",
+        "value": "外部电池系统"
+      },
+      {
+        "section": "电池与运行时间",
+        "name": "Included battery module",
+        "value": "0"
+      },
+      {
+        "section": "主要信息",
+        "name": "Output connection",
+        "value": "硬线 3-wire (H N + E) for 1 zone(s)"
+      }
+    ],
+    "summary": "中国区产品参数表确认 SRC3000UXICH，额定 3000 VA / 2100 W。",
+    "basis": "施耐德电气中国区产品参数表首页 SKU 为 SRC3000UXICH，与库内型号在忽略大小写和首尾空白后相同。字段只摘该型号这份参数表，没有抄同系列其他型号。系列安装手册按容量合并，没有这一订货号自己的电气列，未采用手册数字。参数表有一行 Efficiency at full load 印成 160...280 V，与电压窗口串列，未写入；效率只取同页标为 Efficiency 的那一行（若该行存在）。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.schneider-electric.cn/zh/product/SRC3000UXICH/apcsmartups-rc3000va230v不带电池适用于中国/",
+      "https://www.schneider-electric.cn/zh/product/download-pdf/SRC3000UXICH?filename=Schneider+Electric_SmartUPS-OnLine_SRC3000UXICH.pdf",
+      "https://download.se.com/files?p_Doc_Ref=SPD_SCON-7HYS47_EN&p_File_Name=SCON-7HYS47_R4_EN.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "FAC-03543",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "Smart UPS On-Line",
+    "model": "SRC3000XLICH",
+    "disposition": "待核",
+    "official_model": "SRC3000XLICH",
+    "source_kind": "官网",
+    "source_name": "施耐德电气中国区",
+    "page_url": "https://www.schneider-electric.cn/zh/product/SRC3000XLICH/apcsmartups-rc3000va230v适用于中国/",
+    "pdf_url": "https://www.schneider-electric.cn/zh/product/download-pdf/SRC3000XLICH?filename=Schneider+Electric_SmartUPS-OnLine_SRC3000XLICH.pdf",
+    "fields": [
+      {
+        "section": "主要信息",
+        "name": "Rated power in VA",
+        "value": "3000 VA"
+      },
+      {
+        "section": "主要信息",
+        "name": "Rated power in W",
+        "value": "2100 W"
+      },
+      {
+        "section": "主要信息",
+        "name": "UPS topology",
+        "value": "在线"
+      },
+      {
+        "section": "主要信息",
+        "name": "Main input voltage",
+        "value": "220 V 交流 1 相"
+      },
+      {
+        "section": "主要信息",
+        "name": "Output voltage",
+        "value": "230 V 1 相"
+      },
+      {
+        "section": "主要信息",
+        "name": "Other input voltage",
+        "value": "230 V 240 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Input connection",
+        "value": "IEC 60320 C20"
+      },
+      {
+        "section": "主要信息",
+        "name": "Output connection",
+        "value": "4 GB 2099 Chinese"
+      },
+      {
+        "section": "主要信息",
+        "name": "Efficiency",
+        "value": "89 % (全负荷)"
+      },
+      {
+        "section": "补充信息",
+        "name": "Battery type",
+        "value": "铅酸 internal"
+      },
+      {
+        "section": "电池与运行时间",
+        "name": "Included battery module",
+        "value": "1"
+      },
+      {
+        "section": "主要信息",
+        "name": "Output connection",
+        "value": "硬线 3-wire (H N + E) for 1 zone(s)"
+      }
+    ],
+    "summary": "中国区产品参数表确认 SRC3000XLICH，额定 3000 VA / 2100 W。",
+    "basis": "施耐德电气中国区产品参数表首页 SKU 为 SRC3000XLICH，与库内型号在忽略大小写和首尾空白后相同。字段只摘该型号这份参数表，没有抄同系列其他型号。系列安装手册按容量合并，没有这一订货号自己的电气列，未采用手册数字。参数表有一行 Efficiency at full load 印成 160...280 V，与电压窗口串列，未写入；效率只取同页标为 Efficiency 的那一行（若该行存在）。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.schneider-electric.cn/zh/product/SRC3000XLICH/apcsmartups-rc3000va230v适用于中国/",
+      "https://www.schneider-electric.cn/zh/product/download-pdf/SRC3000XLICH?filename=Schneider+Electric_SmartUPS-OnLine_SRC3000XLICH.pdf",
+      "https://download.se.com/files?p_Doc_Ref=SPD_SCON-7HYS47_EN&p_File_Name=SCON-7HYS47_R4_EN.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "FAC-03544",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "Smart UPS On-Line",
+    "model": "SRC5000UXICH",
+    "disposition": "待核",
+    "official_model": "SRC5000UXICH",
+    "source_kind": "官网",
+    "source_name": "施耐德电气中国区",
+    "page_url": "https://www.schneider-electric.cn/zh/product/SRC5000UXICH/apcsmartups-rc5000va230v适用于中国-不带电池/",
+    "pdf_url": "https://www.schneider-electric.cn/zh/product/download-pdf/SRC5000UXICH?filename=Schneider+Electric_SmartUPS-OnLine_SRC5000UXICH.pdf",
+    "fields": [
+      {
+        "section": "主要信息",
+        "name": "Rated power in VA",
+        "value": "5000 VA"
+      },
+      {
+        "section": "主要信息",
+        "name": "Rated power in W",
+        "value": "3500 W"
+      },
+      {
+        "section": "主要信息",
+        "name": "UPS topology",
+        "value": "双转换联机"
+      },
+      {
+        "section": "主要信息",
+        "name": "Main input voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Output voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Other input voltage",
+        "value": "220 V 240 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Other output voltage",
+        "value": "220 V 240 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Input connection",
+        "value": "1 硬线 3-电线 （1PH+N+G）"
+      },
+      {
+        "section": "主要信息",
+        "name": "Output connection",
+        "value": "硬线 3-wire (H N + E) for 1 zone(s)"
+      },
+      {
+        "section": "主要信息",
+        "name": "Efficiency",
+        "value": "90 % (全负荷)"
+      },
+      {
+        "section": "电池与运行时间",
+        "name": "Battery type",
+        "value": "外部电池系统"
+      },
+      {
+        "section": "电池与运行时间",
+        "name": "Included battery module",
+        "value": "0"
+      }
+    ],
+    "summary": "中国区产品参数表确认 SRC5000UXICH，额定 5000 VA / 3500 W。",
+    "basis": "施耐德电气中国区产品参数表首页 SKU 为 SRC5000UXICH，与库内型号在忽略大小写和首尾空白后相同。字段只摘该型号这份参数表，没有抄同系列其他型号。系列安装手册按容量合并，没有这一订货号自己的电气列，未采用手册数字。参数表有一行 Efficiency at full load 印成 160...280 V，与电压窗口串列，未写入；效率只取同页标为 Efficiency 的那一行（若该行存在）。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.schneider-electric.cn/zh/product/SRC5000UXICH/apcsmartups-rc5000va230v适用于中国-不带电池/",
+      "https://www.schneider-electric.cn/zh/product/download-pdf/SRC5000UXICH?filename=Schneider+Electric_SmartUPS-OnLine_SRC5000UXICH.pdf",
+      "https://download.se.com/files?p_Doc_Ref=SPD_ABRE-7TZS9J_EN&p_File_Name=ABRE-7TZS9J_R0_EN.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "FAC-03545",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "Smart UPS On-Line",
+    "model": "SRC5000XLICH",
+    "disposition": "待核",
+    "official_model": "SRC5000XLICH",
+    "source_kind": "官网",
+    "source_name": "施耐德电气中国区",
+    "page_url": "https://www.schneider-electric.cn/zh/product/SRC5000XLICH/apcsmartups-rc5000va230v适用于中国/",
+    "pdf_url": "https://www.schneider-electric.cn/zh/product/download-pdf/SRC5000XLICH?filename=Schneider+Electric_SmartUPS-OnLine_SRC5000XLICH.pdf",
+    "fields": [
+      {
+        "section": "主要信息",
+        "name": "额定功率 [VA]",
+        "value": "5000 VA"
+      },
+      {
+        "section": "主要信息",
+        "name": "额定功率 [W]",
+        "value": "3500 W"
+      },
+      {
+        "section": "主要信息",
+        "name": "Main Input Voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Main Output Voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Other Input Voltage",
+        "value": "220 V 240 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Other Output Voltage",
+        "value": "220 V 240 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "输出连接器类型",
+        "value": "硬线 3-wire (H N + E) for 1 zone(s)"
+      },
+      {
+        "section": "主要信息",
+        "name": "电池类型",
+        "value": "VRLA"
+      },
+      {
+        "section": "电池与运行时间",
+        "name": "预装电池",
+        "value": "0"
+      },
+      {
+        "section": "主要信息",
+        "name": "机架单元数",
+        "value": "4U"
+      },
+      {
+        "section": "主要信息",
+        "name": "附带设备",
+        "value": "软件光盘 架式安装支架 用户手册"
+      },
+      {
+        "section": "电池与运行时间",
+        "name": "空电池槽",
+        "value": "1"
+      }
+    ],
+    "summary": "中国区产品参数表确认 SRC5000XLICH，额定 5000 VA / 3500 W。",
+    "basis": "施耐德电气中国区产品参数表首页 SKU 为 SRC5000XLICH，与库内型号在忽略大小写和首尾空白后相同。字段只摘该型号这份参数表，没有抄同系列其他型号。系列安装手册按容量合并，没有这一订货号自己的电气列，未采用手册数字。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.schneider-electric.cn/zh/product/SRC5000XLICH/apcsmartups-rc5000va230v适用于中国/",
+      "https://www.schneider-electric.cn/zh/product/download-pdf/SRC5000XLICH?filename=Schneider+Electric_SmartUPS-OnLine_SRC5000XLICH.pdf",
+      "https://download.se.com/files?p_Doc_Ref=SPD_ABRE-7TZS9J_EN&p_File_Name=ABRE-7TZS9J_R0_EN.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "FAC-03546",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "Smart UPS On-Line",
+    "model": "SRC6000UXICH",
+    "disposition": "待核",
+    "official_model": "SRC6000UXICH",
+    "source_kind": "官网",
+    "source_name": "施耐德电气中国区",
+    "page_url": "https://www.schneider-electric.cn/zh/product/SRC6000UXICH/apc公司的smartups-rc6000va230v适用于中国-不带电池/",
+    "pdf_url": "https://www.schneider-electric.cn/zh/product/download-pdf/SRC6000UXICH?filename=Schneider+Electric_SmartUPS-OnLine_SRC6000UXICH.pdf",
+    "fields": [
+      {
+        "section": "主要信息",
+        "name": "Rated power in VA",
+        "value": "6000 VA"
+      },
+      {
+        "section": "主要信息",
+        "name": "Rated power in W",
+        "value": "4800 W"
+      },
+      {
+        "section": "主要信息",
+        "name": "UPS topology",
+        "value": "双转换联机"
+      },
+      {
+        "section": "主要信息",
+        "name": "Main input voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Output voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Other input voltage",
+        "value": "220 V 240 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Other output voltage",
+        "value": "220 V 240 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Input connection",
+        "value": "1 硬线 3-电线 （1PH+N+G）"
+      },
+      {
+        "section": "主要信息",
+        "name": "Output connection",
+        "value": "硬线 3-wire (H N + E) for 1 zone(s)"
+      },
+      {
+        "section": "电池与运行时间",
+        "name": "Battery type",
+        "value": "外部电池系统"
+      },
+      {
+        "section": "电池与运行时间",
+        "name": "Included battery module",
+        "value": "0"
+      },
+      {
+        "section": "电池与运行时间",
+        "name": "Extendable runtime",
+        "value": "1"
+      }
+    ],
+    "summary": "中国区产品参数表确认 SRC6000UXICH，额定 6000 VA / 4800 W。",
+    "basis": "施耐德电气中国区产品参数表首页 SKU 为 SRC6000UXICH，与库内型号在忽略大小写和首尾空白后相同。字段只摘该型号这份参数表，没有抄同系列其他型号。系列安装手册按容量合并，没有这一订货号自己的电气列，未采用手册数字。参数表有一行 Efficiency at full load 印成 160...280 V，与电压窗口串列，未写入；效率只取同页标为 Efficiency 的那一行（若该行存在）。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.schneider-electric.cn/zh/product/SRC6000UXICH/apc公司的smartups-rc6000va230v适用于中国-不带电池/",
+      "https://www.schneider-electric.cn/zh/product/download-pdf/SRC6000UXICH?filename=Schneider+Electric_SmartUPS-OnLine_SRC6000UXICH.pdf",
+      "https://download.se.com/files?p_Doc_Ref=SPD_ABRE-7TZS9J_EN&p_File_Name=ABRE-7TZS9J_R0_EN.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "FAC-03547",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "Smart UPS On-Line",
+    "model": "SRC6000XLICH",
+    "disposition": "待核",
+    "official_model": "SRC6000XLICH",
+    "source_kind": "官网",
+    "source_name": "施耐德电气中国区",
+    "page_url": "https://www.schneider-electric.cn/zh/product/SRC6000XLICH/apcsmartups-rc6000va230v适用于中国/",
+    "pdf_url": "https://www.schneider-electric.cn/zh/product/download-pdf/SRC6000XLICH?filename=Schneider+Electric_SmartUPS-OnLine_SRC6000XLICH.pdf",
+    "fields": [
+      {
+        "section": "主要信息",
+        "name": "额定功率 [VA]",
+        "value": "6000 VA"
+      },
+      {
+        "section": "主要信息",
+        "name": "额定功率 [W]",
+        "value": "4800 W"
+      },
+      {
+        "section": "主要信息",
+        "name": "Main Input Voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Main Output Voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Other Input Voltage",
+        "value": "220 V 240 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Other Output Voltage",
+        "value": "220 V 240 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "输出连接器类型",
+        "value": "硬线 3-wire (H N + E) for 1 zone(s)"
+      },
+      {
+        "section": "主要信息",
+        "name": "电池类型",
+        "value": "VRLA"
+      },
+      {
+        "section": "电池与运行时间",
+        "name": "预装电池",
+        "value": "0"
+      },
+      {
+        "section": "主要信息",
+        "name": "机架单元数",
+        "value": "4U"
+      },
+      {
+        "section": "主要信息",
+        "name": "附带设备",
+        "value": "软件光盘 架式安装支架 用户手册"
+      },
+      {
+        "section": "电池与运行时间",
+        "name": "空电池槽",
+        "value": "1"
+      }
+    ],
+    "summary": "中国区产品参数表确认 SRC6000XLICH，额定 6000 VA / 4800 W。",
+    "basis": "施耐德电气中国区产品参数表首页 SKU 为 SRC6000XLICH，与库内型号在忽略大小写和首尾空白后相同。字段只摘该型号这份参数表，没有抄同系列其他型号。系列安装手册按容量合并，没有这一订货号自己的电气列，未采用手册数字。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.schneider-electric.cn/zh/product/SRC6000XLICH/apcsmartups-rc6000va230v适用于中国/",
+      "https://www.schneider-electric.cn/zh/product/download-pdf/SRC6000XLICH?filename=Schneider+Electric_SmartUPS-OnLine_SRC6000XLICH.pdf",
+      "https://download.se.com/files?p_Doc_Ref=SPD_ABRE-7TZS9J_EN&p_File_Name=ABRE-7TZS9J_R0_EN.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "FAC-03548",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "Smart UPS On-Line",
+    "model": "SRC8000UXICH",
+    "disposition": "待核",
+    "official_model": "SRC8000UXICH",
+    "source_kind": "官网",
+    "source_name": "施耐德电气中国区",
+    "page_url": "https://www.schneider-electric.cn/zh/product/SRC8000UXICH/apcsmartups-rc8000va230v适用于中国-不带电池/",
+    "pdf_url": "https://www.schneider-electric.cn/zh/product/download-pdf/SRC8000UXICH?filename=Schneider+Electric_SmartUPS-OnLine_SRC8000UXICH.pdf",
+    "fields": [
+      {
+        "section": "主要信息",
+        "name": "Rated power in VA",
+        "value": "8000 VA"
+      },
+      {
+        "section": "主要信息",
+        "name": "Rated power in W",
+        "value": "6400 W"
+      },
+      {
+        "section": "主要信息",
+        "name": "UPS topology",
+        "value": "在线"
+      },
+      {
+        "section": "主要信息",
+        "name": "Main input voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Output voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Other input voltage",
+        "value": "220 V 240 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Other output voltage",
+        "value": "220 V 240 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Input connection",
+        "value": "1 硬线 3-电线 （1PH+N+G）"
+      },
+      {
+        "section": "主要信息",
+        "name": "Output connection",
+        "value": "硬线 3-wire (H N + E) for 1 zone(s)"
+      },
+      {
+        "section": "主要信息",
+        "name": "Efficiency",
+        "value": "90 % (全负荷)"
+      },
+      {
+        "section": "电池与运行时间",
+        "name": "Battery type",
+        "value": "外部电池系统"
+      },
+      {
+        "section": "电池与运行时间",
+        "name": "Included battery module",
+        "value": "0"
+      }
+    ],
+    "summary": "中国区产品参数表确认 SRC8000UXICH，额定 8000 VA / 6400 W。",
+    "basis": "施耐德电气中国区产品参数表首页 SKU 为 SRC8000UXICH，与库内型号在忽略大小写和首尾空白后相同。字段只摘该型号这份参数表，没有抄同系列其他型号。系列安装手册按容量合并，没有这一订货号自己的电气列，未采用手册数字。参数表有一行 Efficiency at full load 印成 160...280 V，与电压窗口串列，未写入；效率只取同页标为 Efficiency 的那一行（若该行存在）。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.schneider-electric.cn/zh/product/SRC8000UXICH/apcsmartups-rc8000va230v适用于中国-不带电池/",
+      "https://www.schneider-electric.cn/zh/product/download-pdf/SRC8000UXICH?filename=Schneider+Electric_SmartUPS-OnLine_SRC8000UXICH.pdf",
+      "https://download.se.com/files?p_Doc_Ref=SPD_ABRE-7TZS9J_EN&p_File_Name=ABRE-7TZS9J_R0_EN.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "FAC-03549",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "Smart UPS On-Line",
+    "model": "SRC8000XLICH",
+    "disposition": "待核",
+    "official_model": "SRC8000XLICH",
+    "source_kind": "官网",
+    "source_name": "施耐德电气中国区",
+    "page_url": "https://www.schneider-electric.cn/zh/product/SRC8000XLICH/apcsmartups-rc8000va230v适用于中国/",
+    "pdf_url": "https://www.schneider-electric.cn/zh/product/download-pdf/SRC8000XLICH?filename=Schneider+Electric_SmartUPS-OnLine_SRC8000XLICH.pdf",
+    "fields": [
+      {
+        "section": "主要信息",
+        "name": "额定功率 [VA]",
+        "value": "8000 VA"
+      },
+      {
+        "section": "主要信息",
+        "name": "额定功率 [W]",
+        "value": "6400 W"
+      },
+      {
+        "section": "主要信息",
+        "name": "Main Input Voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Main Output Voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Other Input Voltage",
+        "value": "220 V 240 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Other Output Voltage",
+        "value": "220 V 240 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "输出连接器类型",
+        "value": "硬线 3-wire (H N + E) for 1 zone(s)"
+      },
+      {
+        "section": "主要信息",
+        "name": "电池类型",
+        "value": "外部电池系统"
+      },
+      {
+        "section": "电池与运行时间",
+        "name": "预装电池",
+        "value": "0"
+      },
+      {
+        "section": "主要信息",
+        "name": "机架单元数",
+        "value": "6U"
+      },
+      {
+        "section": "主要信息",
+        "name": "附带设备",
+        "value": "软件光盘 架式安装支架 用户手册"
+      },
+      {
+        "section": "电池与运行时间",
+        "name": "空电池槽",
+        "value": "1"
+      }
+    ],
+    "summary": "中国区产品参数表确认 SRC8000XLICH，额定 8000 VA / 6400 W。",
+    "basis": "施耐德电气中国区产品参数表首页 SKU 为 SRC8000XLICH，与库内型号在忽略大小写和首尾空白后相同。字段只摘该型号这份参数表，没有抄同系列其他型号。系列安装手册按容量合并，没有这一订货号自己的电气列，未采用手册数字。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.schneider-electric.cn/zh/product/SRC8000XLICH/apcsmartups-rc8000va230v适用于中国/",
+      "https://www.schneider-electric.cn/zh/product/download-pdf/SRC8000XLICH?filename=Schneider+Electric_SmartUPS-OnLine_SRC8000XLICH.pdf",
+      "https://download.se.com/files?p_Doc_Ref=SPD_ABRE-7TZS9J_EN&p_File_Name=ABRE-7TZS9J_R0_EN.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "FAC-03586",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "Smart UPS On-Line",
+    "model": "SURT10000RMXLICH",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "中国区没有 SURT10000RMXLICH 的产品页或参数表。",
+    "basis": "产品页及变体 SURT10000RMXLI、SURT10000RMXLI-CH、SURT10000RMXLIX、SURT10KRMXLICH、SURT10000RMXLT 都落到全部产品，参数表下载 404。没有该型号自己的规格表。SURT10000XLICH 是另一订货号，不抄。页面不存在不作为删除证明。",
+    "confidence": "",
+    "searched_urls": [
+      "https://www.se.com/cn/zh/product/SURT10000RMXLICH/",
+      "https://www.se.com/cn/zh/product/SURT10000RMXLI/",
+      "https://www.se.com/cn/zh/product/SURT10000RMXLI-CH/",
+      "https://www.se.com/cn/zh/product/SURT10000RMXLIX/",
+      "https://www.se.com/cn/zh/product/SURT10KRMXLICH/",
+      "https://www.se.com/cn/zh/product/SURT10000RMXLT/",
+      "https://www.schneider-electric.cn/zh/product/download-pdf/SURT10000RMXLICH?filename=Schneider+Electric_SmartUPS-OnLine_SURT10000RMXLICH.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_动环_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "FAC-03584",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "Smart UPS On-Line",
+    "model": "SURT10000UXICH",
+    "disposition": "待核",
+    "official_model": "SURT10000UXICH",
+    "source_kind": "官网",
+    "source_name": "施耐德电气中国区",
+    "page_url": "https://www.schneider-electric.cn/zh/product/SURT10000UXICH/apcsmartups-rt10000va230v不带电池适用于中国/",
+    "pdf_url": "https://www.schneider-electric.cn/zh/product/download-pdf/SURT10000UXICH?filename=Schneider+Electric_SmartUPS-OnLine_SURT10000UXICH.pdf",
+    "fields": [
+      {
+        "section": "主要信息",
+        "name": "Rated power in VA",
+        "value": "10000 VA"
+      },
+      {
+        "section": "主要信息",
+        "name": "Rated power in W",
+        "value": "8000 W"
+      },
+      {
+        "section": "主要信息",
+        "name": "UPS topology",
+        "value": "双转换联机"
+      },
+      {
+        "section": "主要信息",
+        "name": "Main input voltage",
+        "value": "230 V 交流 1 相"
+      },
+      {
+        "section": "主要信息",
+        "name": "Output voltage",
+        "value": "230 V 1 相"
+      },
+      {
+        "section": "主要信息",
+        "name": "Other input voltage",
+        "value": "220 V 240 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Input connection",
+        "value": "1 硬线 3-电线 （1PH+N+G） 1 硬线 5-电线 (3PH + N + G)"
+      },
+      {
+        "section": "主要信息",
+        "name": "Output connection",
+        "value": "4 IEC 60320 4 IEC Jumpers"
+      },
+      {
+        "section": "主要信息",
+        "name": "Efficiency",
+        "value": "92 % (全负荷)"
+      },
+      {
+        "section": "补充信息",
+        "name": "Battery type",
+        "value": "铅酸 external sold separately"
+      },
+      {
+        "section": "电池与运行时间",
+        "name": "Included battery module",
+        "value": "0"
+      },
+      {
+        "section": "主要信息",
+        "name": "Output connection",
+        "value": "硬线 3-wire (H N + E) for 1 zone(s)"
+      }
+    ],
+    "summary": "中国区产品参数表确认 SURT10000UXICH，额定 10000 VA / 8000 W。",
+    "basis": "施耐德电气中国区产品参数表首页 SKU 为 SURT10000UXICH，与库内型号在忽略大小写和首尾空白后相同。字段只摘该型号这份参数表，没有抄同系列其他型号。系列安装手册按容量合并，没有这一订货号自己的电气列，未采用手册数字。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.schneider-electric.cn/zh/product/SURT10000UXICH/apcsmartups-rt10000va230v不带电池适用于中国/",
+      "https://www.schneider-electric.cn/zh/product/download-pdf/SURT10000UXICH?filename=Schneider+Electric_SmartUPS-OnLine_SURT10000UXICH.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "FAC-03583",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "Smart UPS On-Line",
+    "model": "SURT10000XLI",
+    "disposition": "待核",
+    "official_model": "SURT10000XLI",
+    "source_kind": "官网",
+    "source_name": "施耐德电气中国区",
+    "page_url": "https://www.schneider-electric.cn/zh/product/SURT10000XLI/apcsmartups-rt-10000va-230v/",
+    "pdf_url": "https://www.schneider-electric.cn/zh/product/download-pdf/SURT10000XLI?filename=Schneider+Electric_SmartUPS-OnLine_SURT10000XLI.pdf",
+    "fields": [
+      {
+        "section": "主要信息",
+        "name": "Rated power in VA",
+        "value": "10000 VA"
+      },
+      {
+        "section": "主要信息",
+        "name": "Rated power in W",
+        "value": "8000 W"
+      },
+      {
+        "section": "主要信息",
+        "name": "UPS topology",
+        "value": "在线"
+      },
+      {
+        "section": "主要信息",
+        "name": "Main input voltage",
+        "value": "230 V 交流 1 相 400 V 交流 3 相"
+      },
+      {
+        "section": "主要信息",
+        "name": "Output voltage",
+        "value": "230 V 1 相"
+      },
+      {
+        "section": "主要信息",
+        "name": "Other input voltage",
+        "value": "220 V 240 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Input connection",
+        "value": "1 硬线 3-电线 （1PH+N+G） 1 硬线 5-电线 (3PH + N + G)"
+      },
+      {
+        "section": "主要信息",
+        "name": "Output connection",
+        "value": "4 IEC 60320 6 IEC Jumpers"
+      },
+      {
+        "section": "补充信息",
+        "name": "Battery type",
+        "value": "铅酸 internal included"
+      },
+      {
+        "section": "电池与运行时间",
+        "name": "Included battery module",
+        "value": "4"
+      },
+      {
+        "section": "电池与运行时间",
+        "name": "Extendable runtime",
+        "value": "1"
+      },
+      {
+        "section": "主要信息",
+        "name": "Output connection",
+        "value": "硬线 3-wire (H N + E) for 1 zone(s)"
+      }
+    ],
+    "summary": "中国区产品参数表确认 SURT10000XLI，额定 10000 VA / 8000 W。",
+    "basis": "施耐德电气中国区产品参数表首页 SKU 为 SURT10000XLI，与库内型号在忽略大小写和首尾空白后相同。字段只摘该型号这份参数表，没有抄同系列其他型号。系列安装手册按容量合并，没有这一订货号自己的电气列，未采用手册数字。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.schneider-electric.cn/zh/product/SURT10000XLI/apcsmartups-rt-10000va-230v/",
+      "https://www.schneider-electric.cn/zh/product/download-pdf/SURT10000XLI?filename=Schneider+Electric_SmartUPS-OnLine_SURT10000XLI.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "FAC-03585",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "Smart UPS On-Line",
+    "model": "SURT10000XLICH",
+    "disposition": "待核",
+    "official_model": "SURT10000XLICH",
+    "source_kind": "官网",
+    "source_name": "施耐德电气中国区",
+    "page_url": "https://www.schneider-electric.cn/zh/product/SURT10000XLICH/apcsmartups-rt10000va230v适用于中国/",
+    "pdf_url": "https://www.schneider-electric.cn/zh/product/download-pdf/SURT10000XLICH?filename=Schneider+Electric_SmartUPS-OnLine_SURT10000XLICH.pdf",
+    "fields": [
+      {
+        "section": "主要信息",
+        "name": "Rated power in VA",
+        "value": "10000 VA"
+      },
+      {
+        "section": "主要信息",
+        "name": "Rated power in W",
+        "value": "8000 W"
+      },
+      {
+        "section": "主要信息",
+        "name": "UPS topology",
+        "value": "在线"
+      },
+      {
+        "section": "主要信息",
+        "name": "Main input voltage",
+        "value": "230 V 交流 1 相"
+      },
+      {
+        "section": "主要信息",
+        "name": "Output voltage",
+        "value": "230 V 1 相"
+      },
+      {
+        "section": "主要信息",
+        "name": "Other input voltage",
+        "value": "220 V 240 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Input connection",
+        "value": "1 硬线 3-电线 （1PH+N+G） 1 硬线 5-电线 (3PH + N + G)"
+      },
+      {
+        "section": "主要信息",
+        "name": "Output connection",
+        "value": "4 IEC 60320 4 IEC Jumpers"
+      },
+      {
+        "section": "主要信息",
+        "name": "Efficiency",
+        "value": "92 % (全负荷)"
+      },
+      {
+        "section": "补充信息",
+        "name": "Battery type",
+        "value": "铅酸 external sold separately"
+      },
+      {
+        "section": "电池与运行时间",
+        "name": "Included battery module",
+        "value": "4"
+      },
+      {
+        "section": "主要信息",
+        "name": "Output connection",
+        "value": "硬线 3-wire (H N + E) for 1 zone(s)"
+      }
+    ],
+    "summary": "中国区产品参数表确认 SURT10000XLICH，额定 10000 VA / 8000 W。",
+    "basis": "施耐德电气中国区产品参数表首页 SKU 为 SURT10000XLICH，与库内型号在忽略大小写和首尾空白后相同。字段只摘该型号这份参数表，没有抄同系列其他型号。系列安装手册按容量合并，没有这一订货号自己的电气列，未采用手册数字。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.schneider-electric.cn/zh/product/SURT10000XLICH/apcsmartups-rt10000va230v适用于中国/",
+      "https://www.schneider-electric.cn/zh/product/download-pdf/SURT10000XLICH?filename=Schneider+Electric_SmartUPS-OnLine_SURT10000XLICH.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "FAC-03562",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "Smart UPS On-Line",
+    "model": "SURT1000UXICH",
+    "disposition": "待核",
+    "official_model": "SURT1000UXICH",
+    "source_kind": "官网",
+    "source_name": "施耐德电气中国区",
+    "page_url": "https://www.schneider-electric.cn/zh/product/SURT1000UXICH/apcsmartups-rt1000va230v不带电池适用于中国/",
+    "pdf_url": "https://www.schneider-electric.cn/zh/product/download-pdf/SURT1000UXICH?filename=Schneider+Electric_SmartUPS-OnLine_SURT1000UXICH.pdf",
+    "fields": [
+      {
+        "section": "主要信息",
+        "name": "Rated power in VA",
+        "value": "1000 VA"
+      },
+      {
+        "section": "主要信息",
+        "name": "Rated power in W",
+        "value": "700 W"
+      },
+      {
+        "section": "主要信息",
+        "name": "UPS topology",
+        "value": "在线"
+      },
+      {
+        "section": "主要信息",
+        "name": "Main input voltage",
+        "value": "230 V 交流 1 相"
+      },
+      {
+        "section": "主要信息",
+        "name": "Output voltage",
+        "value": "230 V 1 相"
+      },
+      {
+        "section": "主要信息",
+        "name": "Other input voltage",
+        "value": "220 V 240 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Other output voltage",
+        "value": "220 V 240 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Input connection",
+        "value": "IEC 60320 C14"
+      },
+      {
+        "section": "主要信息",
+        "name": "Output connection",
+        "value": "6 IEC 60320 1 IEC Jumpers"
+      },
+      {
+        "section": "主要信息",
+        "name": "Efficiency",
+        "value": "88 % (全负荷)"
+      },
+      {
+        "section": "补充信息",
+        "name": "Battery type",
+        "value": "铅酸 external sold separately"
+      },
+      {
+        "section": "电池与运行时间",
+        "name": "Included battery module",
+        "value": "0"
+      }
+    ],
+    "summary": "中国区产品参数表确认 SURT1000UXICH，额定 1000 VA / 700 W。",
+    "basis": "施耐德电气中国区产品参数表首页 SKU 为 SURT1000UXICH，与库内型号在忽略大小写和首尾空白后相同。字段只摘该型号这份参数表，没有抄同系列其他型号。系列安装手册按容量合并，没有这一订货号自己的电气列，未采用手册数字。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.schneider-electric.cn/zh/product/SURT1000UXICH/apcsmartups-rt1000va230v不带电池适用于中国/",
+      "https://www.schneider-electric.cn/zh/product/download-pdf/SURT1000UXICH?filename=Schneider+Electric_SmartUPS-OnLine_SURT1000UXICH.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "FAC-03563",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "Smart UPS On-Line",
+    "model": "SURT1000XLICH",
+    "disposition": "待核",
+    "official_model": "SURT1000XLICH",
+    "source_kind": "官网",
+    "source_name": "施耐德电气中国区",
+    "page_url": "https://www.schneider-electric.cn/zh/product/SURT1000XLICH/apcsmartups-rt1000va230v适用于中国/",
+    "pdf_url": "https://www.schneider-electric.cn/zh/product/download-pdf/SURT1000XLICH?filename=Schneider+Electric_SmartUPS-OnLine_SURT1000XLICH.pdf",
+    "fields": [
+      {
+        "section": "主要信息",
+        "name": "Rated power in VA",
+        "value": "1000 VA"
+      },
+      {
+        "section": "主要信息",
+        "name": "Rated power in W",
+        "value": "700 W"
+      },
+      {
+        "section": "主要信息",
+        "name": "UPS topology",
+        "value": "在线"
+      },
+      {
+        "section": "主要信息",
+        "name": "Main input voltage",
+        "value": "230 V 交流 1 相"
+      },
+      {
+        "section": "主要信息",
+        "name": "Output voltage",
+        "value": "230 V 1 相"
+      },
+      {
+        "section": "主要信息",
+        "name": "Other input voltage",
+        "value": "220 V 240 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Other output voltage",
+        "value": "220 V 240 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Input connection",
+        "value": "IEC 60320 C14"
+      },
+      {
+        "section": "主要信息",
+        "name": "Output connection",
+        "value": "6 IEC 60320 1 IEC Jumpers"
+      },
+      {
+        "section": "主要信息",
+        "name": "Efficiency",
+        "value": "88 % (全负荷)"
+      },
+      {
+        "section": "补充信息",
+        "name": "Battery type",
+        "value": "铅酸 internal included"
+      },
+      {
+        "section": "电池与运行时间",
+        "name": "Included battery module",
+        "value": "0"
+      }
+    ],
+    "summary": "中国区产品参数表确认 SURT1000XLICH，额定 1000 VA / 700 W。",
+    "basis": "施耐德电气中国区产品参数表首页 SKU 为 SURT1000XLICH，与库内型号在忽略大小写和首尾空白后相同。字段只摘该型号这份参数表，没有抄同系列其他型号。系列安装手册按容量合并，没有这一订货号自己的电气列，未采用手册数字。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.schneider-electric.cn/zh/product/SURT1000XLICH/apcsmartups-rt1000va230v适用于中国/",
+      "https://www.schneider-electric.cn/zh/product/download-pdf/SURT1000XLICH?filename=Schneider+Electric_SmartUPS-OnLine_SURT1000XLICH.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  }
+]

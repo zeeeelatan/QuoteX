@@ -1,0 +1,206 @@
+{
+  "manufacturer": "施耐德/Schneider",
+  "series": "Smart UPS On-Line",
+  "items": [
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03534",
+      "manufacturer": "施耐德/Schneider",
+      "series": "Smart UPS On-Line",
+      "model": "APC 5K UPS SURT500 0XLICH"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03535",
+      "manufacturer": "施耐德/Schneider",
+      "series": "Smart UPS On-Line",
+      "model": "APC  SURT10000UXICH"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03552",
+      "manufacturer": "施耐德/Schneider",
+      "series": "Smart UPS On-Line",
+      "model": "SRC 6KVA"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03550",
+      "manufacturer": "施耐德/Schneider",
+      "series": "Smart UPS On-Line",
+      "model": "SRC10000UXICH"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03551",
+      "manufacturer": "施耐德/Schneider",
+      "series": "Smart UPS On-Line",
+      "model": "SRC10000XLICH"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03536",
+      "manufacturer": "施耐德/Schneider",
+      "series": "Smart UPS On-Line",
+      "model": "SRC1000ICH"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03537",
+      "manufacturer": "施耐德/Schneider",
+      "series": "Smart UPS On-Line",
+      "model": "SRC1000UXICH"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03538",
+      "manufacturer": "施耐德/Schneider",
+      "series": "Smart UPS On-Line",
+      "model": "SRC1000UXICH2"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03539",
+      "manufacturer": "施耐德/Schneider",
+      "series": "Smart UPS On-Line",
+      "model": "SRC1000XLICH"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03540",
+      "manufacturer": "施耐德/Schneider",
+      "series": "Smart UPS On-Line",
+      "model": "SRC2000UXICH"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03541",
+      "manufacturer": "施耐德/Schneider",
+      "series": "Smart UPS On-Line",
+      "model": "SRC2000XLICH"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03542",
+      "manufacturer": "施耐德/Schneider",
+      "series": "Smart UPS On-Line",
+      "model": "SRC3000UXICH"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03543",
+      "manufacturer": "施耐德/Schneider",
+      "series": "Smart UPS On-Line",
+      "model": "SRC3000XLICH"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03544",
+      "manufacturer": "施耐德/Schneider",
+      "series": "Smart UPS On-Line",
+      "model": "SRC5000UXICH"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03545",
+      "manufacturer": "施耐德/Schneider",
+      "series": "Smart UPS On-Line",
+      "model": "SRC5000XLICH"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03546",
+      "manufacturer": "施耐德/Schneider",
+      "series": "Smart UPS On-Line",
+      "model": "SRC6000UXICH"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03547",
+      "manufacturer": "施耐德/Schneider",
+      "series": "Smart UPS On-Line",
+      "model": "SRC6000XLICH"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03548",
+      "manufacturer": "施耐德/Schneider",
+      "series": "Smart UPS On-Line",
+      "model": "SRC8000UXICH"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03549",
+      "manufacturer": "施耐德/Schneider",
+      "series": "Smart UPS On-Line",
+      "model": "SRC8000XLICH"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03586",
+      "manufacturer": "施耐德/Schneider",
+      "series": "Smart UPS On-Line",
+      "model": "SURT10000RMXLICH"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03584",
+      "manufacturer": "施耐德/Schneider",
+      "series": "Smart UPS On-Line",
+      "model": "SURT10000UXICH"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03583",
+      "manufacturer": "施耐德/Schneider",
+      "series": "Smart UPS On-Line",
+      "model": "SURT10000XLI"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03585",
+      "manufacturer": "施耐德/Schneider",
+      "series": "Smart UPS On-Line",
+      "model": "SURT10000XLICH"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03562",
+      "manufacturer": "施耐德/Schneider",
+      "series": "Smart UPS On-Line",
+      "model": "SURT1000UXICH"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03563",
+      "manufacturer": "施耐德/Schneider",
+      "series": "Smart UPS On-Line",
+      "model": "SURT1000XLICH"
+    }
+  ]
+}
