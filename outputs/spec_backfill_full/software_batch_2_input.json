@@ -1,0 +1,82 @@
+[
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00186",
+    "manufacturer": "Kuberneters/Kuberneters",
+    "series": "Kuberneters",
+    "model": "K8S"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00187",
+    "manufacturer": "Kuberneters/Kuberneters",
+    "series": "Kuberneters",
+    "model": "Kuberneters"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00188",
+    "manufacturer": "Linux Mint/Linux Mint",
+    "series": "Linux Mint",
+    "model": "Linux Mint"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00918",
+    "manufacturer": "MariaDB/MariaDB",
+    "series": "MariaDB",
+    "model": "MariaDB"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00189",
+    "manufacturer": "Memcached/Memcached",
+    "series": "Memcached",
+    "model": "Memcached"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00190",
+    "manufacturer": "Micrium/Micrium",
+    "series": "Micrium",
+    "model": "Micrium"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00191",
+    "manufacturer": "Micrium/Micrium",
+    "series": "uC/OS",
+    "model": "uC/OS"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00192",
+    "manufacturer": "MikroTik/MikroTik",
+    "series": "RouterOS",
+    "model": "RouterOS"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00193",
+    "manufacturer": "NetApp/NetApp",
+    "series": "MCC",
+    "model": "Metro Cluster存储双活软件"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00194",
+    "manufacturer": "NetBSD/NetBSD",
+    "series": "NetBSD",
+    "model": "NetBSD"
+  }
+]

@@ -1,0 +1,722 @@
+[
+  {
+    "standard_id": "SW-00186",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "Kuberneters/Kuberneters",
+    "series": "Kuberneters",
+    "model": "K8S",
+    "disposition": "完全匹配",
+    "official_model": "K8s",
+    "source_kind": "官网",
+    "source_name": "Kubernetes",
+    "page_url": "https://kubernetes.io/",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "概述",
+        "name": "Kubernetes, also known as K8s",
+        "value": "Kubernetes, also known as K8s, is an open source system for automating deployment, scaling, and management of containerized applications."
+      },
+      {
+        "section": "概述",
+        "name": "logical units",
+        "value": "It groups containers that make up an application into logical units for easy management and discovery."
+      },
+      {
+        "section": "Run K8s anywhere",
+        "name": "on-premises, hybrid, or public cloud infrastructure",
+        "value": "Kubernetes is open source giving you the freedom to take advantage of on-premises, hybrid, or public cloud infrastructure, letting you effortlessly move workloads to where it matters to you."
+      },
+      {
+        "section": "Kubernetes Features",
+        "name": "Automated rollouts and rollbacks",
+        "value": "Kubernetes progressively rolls out changes to your application or its configuration, while monitoring application health to ensure it doesn't kill all your instances at the same time. If something goes wrong, Kubernetes will rollback the change for you."
+      },
+      {
+        "section": "Kubernetes Features",
+        "name": "Service discovery and load balancing",
+        "value": "Kubernetes gives Pods their own IP addresses and a single DNS name for a set of Pods, and can load-balance across them."
+      },
+      {
+        "section": "Kubernetes Features",
+        "name": "Storage orchestration",
+        "value": "Automatically mount the storage system of your choice, whether from local storage, a public cloud provider, or a network storage system such as iSCSI or NFS."
+      },
+      {
+        "section": "Kubernetes Features",
+        "name": "Secret and configuration management",
+        "value": "Deploy and update Secrets and application configuration without rebuilding your image and without exposing Secrets in your stack configuration."
+      },
+      {
+        "section": "Kubernetes Features",
+        "name": "Self-healing",
+        "value": "Kubernetes restarts containers that crash, replaces entire Pods where needed, reattaches storage in response to wider failures, and can integrate with node autoscalers to self-heal even at the node level."
+      },
+      {
+        "section": "Kubernetes Features",
+        "name": "Horizontal scaling",
+        "value": "Scale your application up and down with a simple command, with a UI, or automatically based on CPU usage."
+      },
+      {
+        "section": "Kubernetes Features",
+        "name": "Vertical scaling",
+        "value": "Automatically adjust resource requests and limits based on actual usage patterns."
+      },
+      {
+        "section": "Kubernetes Features",
+        "name": "IPv4/IPv6 dual-stack",
+        "value": "Allocation of IPv4 and IPv6 addresses to Pods and Services"
+      },
+      {
+        "section": "Kubernetes Features",
+        "name": "Designed for extensibility",
+        "value": "Add features to your Kubernetes cluster without changing upstream source code."
+      }
+    ],
+    "summary": "kubernetes.io 首页把该产品写成 Kubernetes, also known as K8s，开源容器编排系统，由 CNCF 毕业项目维护。库内 K8S 与简称 K8s 只差大小写。",
+    "basis": "首页首句原文为 “Kubernetes, also known as K8s, is an open source system for automating deployment, scaling, and management of containerized applications.” 忽略大小写后库内 K8S 与官网简称 K8s 相同，记完全匹配。全称 Kubernetes 写入 alias，不把库内型号改成全称。特性句抄自同一页 Kubernetes Features，未另取发行说明里的版本号。页脚写 We are a CNCF graduated project，已超过 12 条，未写入。开源项目官网文档按官网计。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://kubernetes.io/",
+      "https://kubernetes.io/docs/concepts/overview/",
+      "https://raw.githubusercontent.com/kubernetes/kubernetes/master/README.md"
+    ],
+    "alias": "Kubernetes",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00187",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "Kuberneters/Kuberneters",
+    "series": "Kuberneters",
+    "model": "Kuberneters",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网产品名是 Kubernetes，简称 K8s。库内 Kuberneters 多了一个字母 r，正文里没有这个字符串。",
+    "basis": "kubernetes.io 首页首句是 “Kubernetes, also known as K8s”。官方仓库 README 标题是 “Kubernetes (K8s)”。Kuberneters 与 Kubernetes、K8s 都不是大小写、空格、连字符或全半角差别，写法距离不够，不改名。两处正文都没有 Kuberneters，不把 Kubernetes 的特性写入本行。同批 SW-00186 的型号是简称 K8S。这不是命名规律之外的订货码拼接，也不把拼写多字母当成删除证明。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://kubernetes.io/",
+      "https://kubernetes.io/docs/concepts/overview/",
+      "https://raw.githubusercontent.com/kubernetes/kubernetes/master/README.md"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00188",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "Linux Mint/Linux Mint",
+    "series": "Linux Mint",
+    "model": "Linux Mint",
+    "disposition": "完全匹配",
+    "official_model": "Linux Mint",
+    "source_kind": "官网",
+    "source_name": "Linux Mint",
+    "page_url": "https://linuxmint.com/faq.php",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "FAQ",
+        "name": "What is Linux Mint?",
+        "value": "Linux Mint is a free Linux-based operating system designed for use on desktop and laptop computers."
+      },
+      {
+        "section": "FAQ",
+        "name": "Is Linux Mint suitable for individuals?",
+        "value": "Yes, definitely. Linux Mint is designed to be comfortable and easy to use but also powerful and configurable."
+      },
+      {
+        "section": "FAQ",
+        "name": "Is Linux Mint suitable for companies?",
+        "value": "Yes. Linux Mint provides Long-Term Support (LTS) releases which are supported for a duration of 5 years."
+      },
+      {
+        "section": "What are the system requirements to run Linux Mint?",
+        "name": "2GB RAM",
+        "value": "2GB RAM (4GB recommended for a comfortable usage)."
+      },
+      {
+        "section": "What are the system requirements to run Linux Mint?",
+        "name": "20GB of disk space",
+        "value": "20GB of disk space (100GB recommended)."
+      },
+      {
+        "section": "What are the system requirements to run Linux Mint?",
+        "name": "1024×768 resolution",
+        "value": "1024×768 resolution (on lower resolutions, press ALT to drag windows with the mouse if they don’t fit in the screen)."
+      },
+      {
+        "section": "Licensing",
+        "name": "Does Linux Mint include proprietary drivers?",
+        "value": "No. Proprietary drivers such as the ATI or Nvidia drivers are easy to install but not installed by default."
+      },
+      {
+        "section": "Choose the right edition",
+        "name": "Cinnamon, MATE or Xfce?",
+        "value": "Linux Mint comes in 3 different flavours, each featuring a different desktop environment.\nCinnamon\nThe most modern, innovative and full-featured desktop\nMATE\nA more traditional, and faster desktop\nXfce\nThe most lightweight desktop"
+      },
+      {
+        "section": "32-bit or 64-bit?",
+        "name": "From version 20 onward",
+        "value": "From version 20 onward, only 64-bit is available. The 32-bit ISO images on prior versions are provided for compatibility with older computers."
+      },
+      {
+        "section": "Why choose Linux Mint?",
+        "name": "based on Debian and Ubuntu",
+        "value": "Linux Mint stands on the shoulder of giants, it is based on Debian and Ubuntu."
+      },
+      {
+        "section": "Why choose Linux Mint?",
+        "name": "Free and Open Source",
+        "value": "It is completely free of cost and almost all of its components are Open Source."
+      },
+      {
+        "section": "copyright",
+        "name": "Linux Mint is copyrighted since 2006",
+        "value": "Linux Mint is copyrighted since 2006 and trademarked through the Linux Mark Institute."
+      }
+    ],
+    "summary": "Linux Mint 官网 FAQ 把本型号写成 Linux Mint，桌面和笔记本电脑用的自由 Linux 操作系统。系统要求是 2GB 内存、20GB 磁盘、1024×768。LTS 支持 5 年。",
+    "basis": "FAQ 问句 “What is Linux Mint?” 的回答与库内型号一致，记完全匹配。内存、磁盘和分辨率三条抄自同一页 “What are the system requirements to run Linux Mint?”。专有驱动回答抄自 “Does Linux Mint include proprietary drivers?”。桌面版本和 “From version 20 onward, only 64-bit is available” 补自官网安装指南 Choose the right edition（linuxmint-installation-guide.readthedocs.io，页脚 Copyright 2017, Linux Mint）。基于 Debian 和 Ubuntu、免费与开源、2006 年起版权，补自 linuxmint.com 首页与页脚。库内没有版本号，22.3 Zena 发布说明里的内核 6.14 没有写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://linuxmint.com/faq.php",
+      "https://linuxmint.com/",
+      "https://linuxmint.com/download.php",
+      "https://linuxmint.com/rel_zena.php",
+      "https://linuxmint-installation-guide.readthedocs.io/en/latest/choose.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00918",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "MariaDB/MariaDB",
+    "series": "MariaDB",
+    "model": "MariaDB",
+    "disposition": "完全匹配",
+    "official_model": "MariaDB",
+    "source_kind": "官网",
+    "source_name": "MariaDB",
+    "page_url": "https://mariadb.com/docs/server/clients-and-utilities/server-client-software/about-mariadb-software",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "About MariaDB Software",
+        "name": "MariaDB",
+        "value": "MariaDB is an open-source, multi-threaded, relational database management system, released under the GNU Public License (GPL)."
+      },
+      {
+        "section": "About MariaDB Software",
+        "name": "lead developer",
+        "value": "MariaDB's lead developer is Michael \"Monty\" Widenius, who is one of the founders of MySQL AB."
+      },
+      {
+        "section": "Features",
+        "name": "scalable",
+        "value": "MariaDB is remarkably scalable, and is able to handle tens of thousands of tables and billions of rows of data."
+      },
+      {
+        "section": "Features",
+        "name": "security",
+        "value": "Another feature that sets it apart from its predecessors is a particular focus on security."
+      },
+      {
+        "section": "Features",
+        "name": "built-in functions",
+        "value": "MariaDB’s built-in functions include ones for manipulating and formatting text, business and statistical calculations, recording chronological information, as well as specialty features such ones related to GPS mapping."
+      },
+      {
+        "section": "Usage",
+        "name": "threads",
+        "value": "Thanks to the fact that we use threads, we can handle much higher loads than other database systems."
+      },
+      {
+        "section": "Usage",
+        "name": "new release each month",
+        "value": "Because we're continuously improving the software, we're able to provide a new release each month and a new version every year."
+      },
+      {
+        "section": "Usage",
+        "name": "stand-alone applications",
+        "value": "In addition to web usage, MariaDB can be used for stand-alone applications ranging from enterprise transactional and analytical systems down to mobile devices, embedded with other software."
+      },
+      {
+        "section": "Usage",
+        "name": "cloud or on premise",
+        "value": "MariaDB works in the cloud or on premise."
+      },
+      {
+        "section": "Security",
+        "name": "encryption",
+        "value": "With encryption that we've introduced in recent versions of MariaDB, you can be assured that your databases is secure — by default."
+      }
+    ],
+    "summary": "MariaDB 官方文档把本型号写成 MariaDB，开源多线程关系数据库，以 GNU Public License (GPL) 发行，可处理数万张表和数十亿行。",
+    "basis": "文档页标题为 About MariaDB Software，首段产品名是 MariaDB，与库内型号一致，记完全匹配。字段都抄自这一页。文档站点同时使用 MariaDB Server 作为产品线名称，多出来的 Server 不是空格或连字符差别，不改名，写入 alias。mariadb.org 首页在采集日写着 MariaDB Server 13.1 Is Now Stable，那是当前版本行，库内型号没有版本号，没有写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://mariadb.com/docs/server/clients-and-utilities/server-client-software/about-mariadb-software",
+      "https://mariadb.com/kb/en/about-mariadb/",
+      "https://mariadb.com/docs/server",
+      "https://mariadb.org/"
+    ],
+    "alias": "MariaDB Server",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00189",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "Memcached/Memcached",
+    "series": "Memcached",
+    "model": "Memcached",
+    "disposition": "完全匹配",
+    "official_model": "Memcached",
+    "source_kind": "官网",
+    "source_name": "Memcached",
+    "page_url": "https://www.memcached.org/",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "What is Memcached?",
+        "name": "Free & open source",
+        "value": "Free & open source, high-performance, distributed memory object caching system, generic in nature, but intended for use in speeding up dynamic web applications by alleviating database load."
+      },
+      {
+        "section": "What is Memcached?",
+        "name": "in-memory key-value store",
+        "value": "Memcached is an in-memory key-value store for small chunks of arbitrary data (strings, objects) from results of database calls, API calls, or page rendering."
+      },
+      {
+        "section": "What is Memcached?",
+        "name": "simple yet powerful",
+        "value": "Memcached is simple yet powerful. Its simple design promotes quick deployment, ease of development, and solves many problems facing large data caches."
+      },
+      {
+        "section": "What is Memcached?",
+        "name": "API",
+        "value": "Its API is available for most popular languages."
+      },
+      {
+        "section": "Download Memcached",
+        "name": "latest stable release",
+        "value": "The latest stable memcached release is v1.6.47 release notes (2026-12-12)"
+      },
+      {
+        "section": "About Memcached",
+        "name": "short-term memory",
+        "value": "You can think of it as a short-term memory for your applications."
+      },
+      {
+        "section": "What it Does",
+        "name": "virtual pool of memory",
+        "value": "With memcached, you can see that all of the servers are looking into the same virtual pool of memory."
+      },
+      {
+        "section": "What it Does",
+        "name": "dedicated machines",
+        "value": "Many memcached users have dedicated machines that are built to only be memcached servers."
+      },
+      {
+        "section": "Origin",
+        "name": "Brad Fitzpatrick",
+        "value": "Memcached was originally developed by Brad Fitzpatrick for LiveJournal in 2003."
+      },
+      {
+        "section": "LICENSE",
+        "name": "Copyright",
+        "value": "Copyright (c) 2003, Danga Interactive, Inc."
+      },
+      {
+        "section": "LICENSE",
+        "name": "Redistribution",
+        "value": "Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:"
+      }
+    ],
+    "summary": "memcached.org 把本型号写成 Memcached，分布式内存对象缓存。页面给出的最新稳定版是 v1.6.47（2026-12-12）。官方仓库 LICENSE 为 Danga Interactive 2003 年版权。",
+    "basis": "首页标题与 “What is Memcached?” 的产品名是 Memcached，忽略大小写与站点上的 memcached 相同，记完全匹配。产品说明抄自 memcached.org 首页和 About 页。许可两行补自官方仓库 LICENSE（raw.githubusercontent.com/memcached/memcached/master/LICENSE），该文件没有另起 “BSD” 字样，只抄版权行和再发行首句。About 页里 64MB 与 3.2GB 是两台和五十台服务器的示意图，不是产品上限，没有写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.memcached.org/",
+      "https://memcached.org/about",
+      "https://raw.githubusercontent.com/memcached/memcached/master/README.md",
+      "https://raw.githubusercontent.com/memcached/memcached/master/LICENSE"
+    ],
+    "alias": "memcached",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00190",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "Micrium/Micrium",
+    "series": "Micrium",
+    "model": "Micrium",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "Weston Embedded 把 Micrium 写成 µC/OS 的前身品牌，现售产品是 Cesium RTOS，内核和协议栈各自有型号。没有一列规格的型号就叫 Micrium。",
+    "basis": "https://www.weston-embedded.com/micrium 概述原文是 “Cesium RTOS represents an evolutionary leap from its predecessor, Micrium µC/OS RTOS”。Cesium RTOS 与库内 Micrium 不是写法等价，不改名，也不把 Cesium 的介绍写入。内核页标题是 “Real-Time Kernels: µC/OS-II and µC/OS-III”，规格按两列分开。软件总览另有 µC/TCP-IP、µC/USB-Device、µC/USB-Host、µC/CAN、µC/Modbus、µC/FS。这些都不是型号 Micrium。www.silabs.com 的 Micrium OS 页面返回 403，没有写入。同批 SW-00191 才是 uC/OS。不软删除：站点确有 Micrium 产品线，只是对不上单独一款叫 Micrium 的型号。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.weston-embedded.com/micrium",
+      "https://www.weston-embedded.com/micrium/17-micrium/58-micrium-kernels",
+      "https://www.weston-embedded.com/micrium-software",
+      "https://www.silabs.com/developers/micrium-os",
+      "https://micrium.atlassian.net/wiki/spaces/osiiidoc/pages/131377/uC-OS+uC-OS-II+and+uC-OS-III+Features+Comparison"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00191",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "Micrium/Micrium",
+    "series": "uC/OS",
+    "model": "uC/OS",
+    "disposition": "待核",
+    "official_model": "µC/OS",
+    "source_kind": "官网",
+    "source_name": "Micrium",
+    "page_url": "https://micrium.atlassian.net/wiki/spaces/osiiidoc/pages/131377/uC-OS+uC-OS-II+and+uC-OS-III+Features+Comparison",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Table - 1-1 µC/OS, µC/OS-II and µC/OS-III Features Comparison Chart",
+        "name": "Year introduced",
+        "value": "1992"
+      },
+      {
+        "section": "Table - 1-1 µC/OS, µC/OS-II and µC/OS-III Features Comparison Chart",
+        "name": "Source code available",
+        "value": "Yes"
+      },
+      {
+        "section": "Table - 1-1 µC/OS, µC/OS-II and µC/OS-III Features Comparison Chart",
+        "name": "Preemptive Multitasking",
+        "value": "Yes"
+      },
+      {
+        "section": "Table - 1-1 µC/OS, µC/OS-II and µC/OS-III Features Comparison Chart",
+        "name": "Maximum number of tasks",
+        "value": "64"
+      },
+      {
+        "section": "Table - 1-1 µC/OS, µC/OS-II and µC/OS-III Features Comparison Chart",
+        "name": "Number of tasks at each priority level",
+        "value": "1"
+      },
+      {
+        "section": "Table - 1-1 µC/OS, µC/OS-II and µC/OS-III Features Comparison Chart",
+        "name": "Round Robin Scheduling",
+        "value": "No"
+      },
+      {
+        "section": "Table - 1-1 µC/OS, µC/OS-II and µC/OS-III Features Comparison Chart",
+        "name": "Semaphores",
+        "value": "Yes"
+      },
+      {
+        "section": "Table - 1-1 µC/OS, µC/OS-II and µC/OS-III Features Comparison Chart",
+        "name": "Message Mailboxes",
+        "value": "Yes"
+      },
+      {
+        "section": "Table - 1-1 µC/OS, µC/OS-II and µC/OS-III Features Comparison Chart",
+        "name": "Message Queues",
+        "value": "Yes"
+      },
+      {
+        "section": "Table - 1-1 µC/OS, µC/OS-II and µC/OS-III Features Comparison Chart",
+        "name": "Code Footprint",
+        "value": "3K to 8K"
+      },
+      {
+        "section": "Table - 1-1 µC/OS, µC/OS-II and µC/OS-III Features Comparison Chart",
+        "name": "Data Footprint",
+        "value": "1K+"
+      },
+      {
+        "section": "Table - 1-1 µC/OS, µC/OS-II and µC/OS-III Features Comparison Chart",
+        "name": "Number of services",
+        "value": "~20"
+      }
+    ],
+    "summary": "Micrium 官方对照表把无版本后缀的内核写成 µC/OS，1992 年引入，最多 64 个任务，代码占用 3K to 8K。µC/OS-II 是 255 个任务，µC/OS-III 不限任务数，两列没有写入。",
+    "basis": "页面标题写作 uC-OS，表头是 µC/OS。库内 uC/OS 与表头 µC/OS 的差别是拉丁字母 u 和微符号 µ，写法距离不把它们当成同一种写法，不改名，判定待核。标题里的 uC-OS 只是连字符和斜杠的差别，但规格数字所在列的表头是 µC/OS，不把型号改成 uC-OS。表题写 “the evolution of µC/OS”，三列年份分别是 1992、1998、2009。本行只抄 µC/OS 列。µC/OS-II 的 255 个任务、6K to 26K，以及 µC/OS-III 的 Unlimited、6K to 24K 没有写入。ROMable Yes 与 Deadlock prevention Yes 已超过 12 条，未写入。文档站是 micrium.atlassian.net，按 Micrium 官网文档计。页眉更新日期为 Jan 12, 2021。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://micrium.atlassian.net/wiki/spaces/osiiidoc/pages/131377/uC-OS+uC-OS-II+and+uC-OS-III+Features+Comparison",
+      "https://www.weston-embedded.com/micrium/17-micrium/58-micrium-kernels",
+      "https://www.weston-embedded.com/micrium-software",
+      "https://micrium.atlassian.net/wiki/spaces/osiiidoc/pages/132367"
+    ],
+    "alias": "uC-OS",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00192",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "MikroTik/MikroTik",
+    "series": "RouterOS",
+    "model": "RouterOS",
+    "disposition": "完全匹配",
+    "official_model": "RouterOS",
+    "source_kind": "官网",
+    "source_name": "MikroTik",
+    "page_url": "https://mikrotik.com/software",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "RouterOS",
+        "name": "stand-alone operating system",
+        "value": "RouterOS is a stand-alone operating system based on Linux kernel."
+      },
+      {
+        "section": "RouterOS",
+        "name": "MikroTik hardware",
+        "value": "It powers MikroTik hardware devices."
+      },
+      {
+        "section": "RouterOS",
+        "name": "installed on a PC",
+        "value": "It can also be installed on a PC and will turn it into a router with all the necessary features - routing, firewall, bandwidth management, wireless access point, backhaul link, hotspot gateway, VPN server and more."
+      },
+      {
+        "section": "RouterOS",
+        "name": "IPsec hardware acceleration",
+        "value": "IPsec hardware acceleration"
+      },
+      {
+        "section": "RouterOS",
+        "name": "VLANs",
+        "value": "VLANs"
+      },
+      {
+        "section": "RouterOS",
+        "name": "API & TR-069",
+        "value": "API & TR-069 support for custom remote management and monitoring option"
+      },
+      {
+        "section": "Custom RouterOS on x86 machine",
+        "name": "24 hours without a license",
+        "value": "Your new router will run for 24 hours without a license (turn it off to stop the timer). During this time you can try all the features of RouterOS."
+      },
+      {
+        "section": "Purchasing a license",
+        "name": "license key",
+        "value": "To use RouterOS after the free trial, a license key is required."
+      },
+      {
+        "section": "Cloud",
+        "name": "CHR",
+        "value": "CHR, short for Cloud Hosted Router, is a new approach specifically made for Virtual Machines both locally and in the cloud."
+      },
+      {
+        "section": "Cloud",
+        "name": "installation image",
+        "value": "CHR is a special installation image, which is available for free on our download page, or directly in the Amazon AWS marketplace."
+      },
+      {
+        "section": "Documentation",
+        "name": "latest stable RouterOS version",
+        "value": "Documentation applies for the latest stable RouterOS version."
+      }
+    ],
+    "summary": "MikroTik 官网软件页把本型号写成 RouterOS，基于 Linux 内核的独立操作系统，用于 MikroTik 硬件，也可装在 PC 上。试用 24 小时后需要许可证。",
+    "basis": "页面路径与标题都是 RouterOS，与库内型号一致，记完全匹配。字段抄自 https://mikrotik.com/software 正文。CHR 是该页列出的虚拟机安装镜像，按页面原文单独成行，没有把它写成全部 RouterOS 的唯一形态。许可证级别对照表所在的帮助链接跳到手册首页，没有按级别拆开的表，级别差异没有写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://mikrotik.com/software",
+      "https://help.mikrotik.com/docs/spaces/ROS/pages/328149/RouterOS+license+keys",
+      "https://manual.mikrotik.com/"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00193",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "NetApp/NetApp",
+    "series": "MCC",
+    "model": "Metro Cluster存储双活软件",
+    "disposition": "待核",
+    "official_model": "MetroCluster",
+    "source_kind": "官网",
+    "source_name": "NetApp",
+    "page_url": "https://docs.netapp.com/us-en/ontap-metrocluster/",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "MetroCluster Documentation",
+        "name": "synchronous replication",
+        "value": "NetApp MetroCluster configurations combine array-based clustering with synchronous replication to deliver continuous availability, immediately duplicating all of your mission-critical data on a transaction-by-transaction basis."
+      },
+      {
+        "section": "MetroCluster Documentation",
+        "name": "ONTAP storage software",
+        "value": "MetroCluster configurations enhance the built-in high availability and nondisruptive operations of NetApp hardware and ONTAP storage software, providing an additional layer of protection for the entire storage and host environment."
+      },
+      {
+        "section": "Get started",
+        "name": "Install",
+        "value": "Install MetroCluster IP\nInstall Fabric-attached MetroCluster\nInstall Stretch MetroCluster\nInstall Mediator (MetroCluster IP only)"
+      },
+      {
+        "section": "Learn about MetroCluster data protection and disaster recovery",
+        "name": "mirroring",
+        "value": "MetroCluster uses mirroring to protect the data in a cluster."
+      },
+      {
+        "section": "Learn about MetroCluster data protection and disaster recovery",
+        "name": "single MetroCluster command",
+        "value": "It provides disaster recovery through a single MetroCluster command that activates a secondary on the survivor site to serve the mirrored data originally owned by a primary site affected by disaster."
+      },
+      {
+        "section": "How MetroCluster configurations provide data and configuration replication",
+        "name": "synchronous replication of data and configuration",
+        "value": "MetroCluster configurations use a variety of ONTAP features to provide synchronous replication of data and configuration between the two MetroCluster sites."
+      },
+      {
+        "section": "Configuration protection with the configuration replication service",
+        "name": "configuration replication service (CRS)",
+        "value": "The ONTAP configuration replication service (CRS) protects the MetroCluster configuration by automatically replicating the information to the DR partner."
+      },
+      {
+        "section": "Configuration protection with the configuration replication service",
+        "name": "synchronously replicates",
+        "value": "The CRS synchronously replicates local node configuration to the DR partner in the partner cluster. This replication is carried out over the cluster peering network."
+      },
+      {
+        "section": "Configuration protection with the configuration replication service",
+        "name": "information replicated",
+        "value": "The information replicated includes the cluster configuration and the SVM configuration."
+      },
+      {
+        "section": "Replication of SVMs during MetroCluster operations",
+        "name": "switchover",
+        "value": "If a switchover occurs, the source SVM is brought down and the destination SVM, located on the surviving cluster, becomes active."
+      },
+      {
+        "section": "Replication of SVMs during MetroCluster operations",
+        "name": "suffix “-mc”",
+        "value": "Destination SVMs in the MetroCluster configuration have the suffix “-mc” automatically appended to their name to help identify them."
+      }
+    ],
+    "summary": "NetApp 文档把该软件写成 MetroCluster，用同步复制做持续可用，并列出 MetroCluster IP、Fabric-attached 和 Stretch 三种安装。库内名称多了空格和中文“存储双活软件”，不改名。",
+    "basis": "docs.netapp.com 的 ONTAP MetroCluster 文档首页产品名是 NetApp MetroCluster。库内 “Metro Cluster存储双活软件” 除空格外还多了中文“存储双活软件”，不是连字符或订货后缀差别，不改名，判定待核。概述和安装条目抄自文档首页。镜像、单条切换命令、CRS 与 SVM 后缀 “-mc” 补自同一文档站 “Learn about MetroCluster data protection and disaster recovery”。四节点、八节点章节里的 “Each cluster includes two nodes” 只描述那两种配置，双节点 MetroCluster 另有安装入口，没有写入。Tiebreaker 在首页是单独的 Install Tiebreaker，没有写入本软件行。www.netapp.com 产品页返回 403。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://docs.netapp.com/us-en/ontap-metrocluster/",
+      "https://docs.netapp.com/us-en/ontap-metrocluster/manage/concept_understanding_mcc_data_protection_and_disaster_recovery.html",
+      "https://www.netapp.com/data-management/ontap-data-management-software/metrocluster/",
+      "https://docs.netapp.com/us-en/ontap/concepts/high-availability-pairs-concept.html"
+    ],
+    "alias": "NetApp MetroCluster",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00194",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "NetBSD/NetBSD",
+    "series": "NetBSD",
+    "model": "NetBSD",
+    "disposition": "完全匹配",
+    "official_model": "NetBSD",
+    "source_kind": "官网",
+    "source_name": "The NetBSD Project",
+    "page_url": "https://www.netbsd.org/",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "The NetBSD Project",
+        "name": "What is NetBSD",
+        "value": "NetBSD is a free, fast, secure, and highly portable Unix-like Open Source operating system."
+      },
+      {
+        "section": "The NetBSD Project",
+        "name": "platforms",
+        "value": "It is available for a wide range of platforms, from large-scale servers and powerful desktop systems to handheld and embedded devices."
+      },
+      {
+        "section": "Get NetBSD",
+        "name": "NetBSD 11.1",
+        "value": "NetBSD 11.1, released on November 2, 2026."
+      },
+      {
+        "section": "Get NetBSD",
+        "name": "CPU",
+        "value": "amd64\n64-bit x86-family machines with AMD or Intel CPUs\narm\nARM systems like Raspberry Pi, PINE64, ODROID, \"ServerReady\" machines\ni386\n32-bit x86-family generic machines\nmips\nMIPS systems like EdgeRouter, Loongson, Malta\npowerpc\nPowerPC systems like Nintendo Wii, DHT Walnut, RouterBOARD\nsparc64\nSun UltraSPARC\nothers\nAmiga, Alpha, Apple PowerPC/68K, Dreamcast, SPARC32, VAX, more architectures"
+      },
+      {
+        "section": "What is NetBSD?",
+        "name": "originally released",
+        "value": "NetBSD was originally released in 1993."
+      },
+      {
+        "section": "What is NetBSD?",
+        "name": "4.4BSD Lite2",
+        "value": "The NetBSD code was originally derived from 4.4BSD Lite2 from the University of California, Berkeley."
+      },
+      {
+        "section": "What is NetBSD?",
+        "name": "Releases",
+        "value": "Releases are cut periodically from stable branches after a period of testing and are supported for several years."
+      },
+      {
+        "section": "Why use NetBSD?",
+        "name": "PaX MPROTECT",
+        "value": "Security and memory hardening features - including PaX MPROTECT (W^X) enforced globally by default with an option to exclude binaries, among others."
+      },
+      {
+        "section": "Why use NetBSD?",
+        "name": "NPF",
+        "value": "NetBSD includes its own native firewall, NPF, and has been used successfully on security-critical networking devices."
+      },
+      {
+        "section": "Why use NetBSD?",
+        "name": "Modern storage capabilities",
+        "value": "Modern storage capabilities - including the ZFS file system, RAIDframe software RAID system, and cgd disk encryption."
+      },
+      {
+        "section": "Why use NetBSD?",
+        "name": "Virtualization support",
+        "value": "Virtualization support - including the well-established enterprise solution in Xen, and the native NetBSD kernel module and library making up the NVMM hypervisor, which provides hardware acceleration for QEMU in a clean and secure way."
+      },
+      {
+        "section": "The NetBSD Project's goals",
+        "name": "freely available and redistributable",
+        "value": "The NetBSD Project provides a freely available and redistributable system that professionals, hobbyists, and researchers can use in whatever manner they wish."
+      }
+    ],
+    "summary": "NetBSD 官网把本型号写成 NetBSD，自由、可移植的 Unix-like 开源操作系统。首页当前版本是 NetBSD 11.1，2026 年 11 月 2 日发布。关于页写明 1993 年首发，源自 4.4BSD Lite2。",
+    "basis": "首页与关于页的产品名都是 NetBSD，与库内型号一致，记完全匹配。定义、11.1 发布日期和 CPU 架构表抄自 https://www.netbsd.org/ 。1993 年、4.4BSD Lite2、发行支持年限、PaX、NPF、ZFS/RAIDframe/cgd、Xen/NVMM 和可再发行目标补自 https://www.netbsd.org/about/ 的 What is NetBSD?、Why use NetBSD? 与 The NetBSD Project's goals。pkgsrc 与 veriexec 已超过 12 条，未写入。库内没有版本号，10.2 与 9.5 的新闻条目没有写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.netbsd.org/",
+      "https://www.netbsd.org/about/"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  }
+]

@@ -92,6 +92,7 @@
     "db_batch_count": 212
   },
   "software_applied_batches": [
-    1
+    1,
+    2
   ]
 }
