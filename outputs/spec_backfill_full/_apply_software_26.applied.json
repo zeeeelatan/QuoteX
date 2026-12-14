@@ -1,0 +1,603 @@
+[
+  {
+    "standard_id": "SW-00314",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "达梦/Dameng",
+    "series": "DM",
+    "model": "DM1",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "官网",
+    "source_name": "武汉达梦数据库股份有限公司",
+    "page_url": "http://dataclouds.cninfo.com.cn/sjother/ipo_data/zjh_publish/a093209e950511eeb68cfa163ebe0297.pdf",
+    "pdf_url": "http://dataclouds.cninfo.com.cn/sjother/ipo_data/zjh_publish/a093209e950511eeb68cfa163ebe0297.pdf",
+    "fields": [],
+    "summary": "达梦科创板上市申请文件把数据库产品写成 8 代：CRDS、DM2、DM3、DM4、DM5、DM6、DM7、DM8，没有 DM1。招股说明书和官网历程也从 CRDS、DM2 写起。",
+    "basis": "上市保荐书写明“公司 8 代数据库产品（含公司成立前的前代产品）迭代时间线”，表内只有 CRDS（1988）、DM2（1996）、DM3（2001）、DM4（2004）、DM5（2005）、DM6（2008）、DM7（2011）、DM8（2018）。2024-06-06 招股说明书全文没有 DM1，设立出资和产品演变从原型 CRDS、研究所研制的 DM2 写起。官网发展历程 1980—1990 只写 CRDS，1997 年条目写的是 DM2。技术社区里的 DM1 是实例名或库名，不是产品型号，问答帖不作为规格。这是厂商在上市申请文件里列全的代际清单，清单中没有 DM1，不属于把两段订货码粘在一起。不把 DM2 或 CRDS 的参数写入本行。 没有证明型号不存在的材料，改为仍未找到，不软删除。",
+    "confidence": "中",
+    "searched_urls": [
+      "http://dataclouds.cninfo.com.cn/sjother/ipo_data/zjh_publish/a093209e950511eeb68cfa163ebe0297.pdf",
+      "http://static.cninfo.com.cn/finalpage/2024-06-06/1220272659.PDF",
+      "https://www.dameng.com/about/index.html",
+      "https://www.dameng.com/content/details188_2406.html",
+      "https://www.dameng.com/content/details188_2407.html",
+      "https://eco.dameng.com/info/products/dm8"
+    ],
+    "alias": "",
+    "delete_proof": "官方型号清单完整列出且没有该型号：上市保荐书“8 代数据库产品”时间线为 CRDS、DM2、DM3、DM4、DM5、DM6、DM7、DM8，没有 DM1。招股说明书 http://static.cninfo.com.cn/finalpage/2024-06-06/1220272659.PDF 与官网 https://www.dameng.com/content/details188_2406.html 、https://www.dameng.com/content/details188_2407.html 同样不出现 DM1。",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "SW-00315",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "达梦/Dameng",
+    "series": "DM",
+    "model": "DM2",
+    "disposition": "待核",
+    "official_model": "DM2",
+    "source_kind": "官网",
+    "source_name": "武汉达梦数据库股份有限公司",
+    "page_url": "http://static.cninfo.com.cn/finalpage/2024-06-06/1220272659.PDF",
+    "pdf_url": "http://static.cninfo.com.cn/finalpage/2024-06-06/1220272659.PDF",
+    "fields": [
+      {
+        "section": "设立出资",
+        "name": "无形资产",
+        "value": "分布式多媒体数据库管理系统 DM2.0（以下简称“DM2”）"
+      },
+      {
+        "section": "产品演变",
+        "name": "研制基础",
+        "value": "在原华中理工大学达梦数据库与多媒体研究所研制的 DM2 基础上，公司推出了通用关系型达梦数据库管理 DM3"
+      },
+      {
+        "section": "软件著作权",
+        "name": "软件名称",
+        "value": "分布式多媒体数据库管理系统[简称：达梦Ⅱ]DM2.0"
+      },
+      {
+        "section": "重要奖项",
+        "name": "国家重点新产品",
+        "value": "分布式多媒体数据库管理系统 DM2"
+      }
+    ],
+    "summary": "招股说明书把 DM2 写成研究所研制的分布式多媒体数据库管理系统 DM2.0，简称达梦Ⅱ，后来作为公司设立时的无形资产出资。",
+    "basis": "库内型号 DM2 与招股说明书“以下简称“DM2””在忽略大小写后相同。字段只抄点名 DM2 或 DM2.0 的句子和著作权、奖项名称。2000—2008 年那段“安全技术、跨平台分布式技术、SMP”是这一阶段多个版本共用的话，没有按型号分列，不写入 DM2。官网 1997 年条目写“中国电力财务公司华中分公司使用DM2”，用来核对是同一产品，部署客户不另抄成规格。上市保荐书的推出年份 1996 与著作权首次发表年份同一方向，本条字段不改用保荐书替换招股说明书原文。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "中",
+    "searched_urls": [
+      "http://static.cninfo.com.cn/finalpage/2024-06-06/1220272659.PDF",
+      "http://dataclouds.cninfo.com.cn/sjother/ipo_data/zjh_publish/a093209e950511eeb68cfa163ebe0297.pdf",
+      "https://www.dameng.com/content/details188_2407.html",
+      "https://www.dameng.com/about/index.html"
+    ],
+    "alias": "分布式多媒体数据库管理系统 DM2.0; 达梦Ⅱ",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 4,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "SW-00316",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "达梦/Dameng",
+    "series": "DM",
+    "model": "DM3",
+    "disposition": "待核",
+    "official_model": "DM3",
+    "source_kind": "官网",
+    "source_name": "武汉达梦数据库股份有限公司",
+    "page_url": "http://static.cninfo.com.cn/finalpage/2024-06-06/1220272659.PDF",
+    "pdf_url": "http://static.cninfo.com.cn/finalpage/2024-06-06/1220272659.PDF",
+    "fields": [
+      {
+        "section": "产品演变",
+        "name": "推出",
+        "value": "2002 年，在原华中理工大学达梦数据库与多媒体研究所研制的 DM2 基础上，公司推出了通用关系型达梦数据库管理 DM3，并在中国电子财务有限公司得到应用。"
+      },
+      {
+        "section": "软件著作权",
+        "name": "软件名称",
+        "value": "DM3[简称：达梦数据库] V1.0"
+      },
+      {
+        "section": "重要奖项",
+        "name": "国家重点新产品",
+        "value": "达梦安全数据库管理系统 3-DM3"
+      }
+    ],
+    "summary": "招股说明书写 2002 年在 DM2 基础上推出通用关系型数据库 DM3，并在中国电子财务有限公司应用。著作权名是 DM3 V1.0，简称达梦数据库。",
+    "basis": "库内型号 DM3 与正文“达梦数据库管理 DM3”、著作权“DM3[简称：达梦数据库] V1.0”相同。奖项栏的“达梦安全数据库管理系统 3-DM3”是同一代的正式写法，放进 alias，不把型号改成这个长名。2000—2008 年共用的 SMP、多 CPU 并发那段没有 DM3 单独一列，不写入。官网 2000—2010 历程页没有 DM3 这一条。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "中",
+    "searched_urls": [
+      "http://static.cninfo.com.cn/finalpage/2024-06-06/1220272659.PDF",
+      "http://dataclouds.cninfo.com.cn/sjother/ipo_data/zjh_publish/a093209e950511eeb68cfa163ebe0297.pdf",
+      "https://www.dameng.com/content/details188_2408.html",
+      "https://www.dameng.com/about/index.html"
+    ],
+    "alias": "达梦安全数据库管理系统 3-DM3; 达梦数据库",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 3,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "SW-00317",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "达梦/Dameng",
+    "series": "DM",
+    "model": "DM4",
+    "disposition": "待核",
+    "official_model": "DM4",
+    "source_kind": "官网",
+    "source_name": "武汉达梦数据库股份有限公司",
+    "page_url": "http://static.cninfo.com.cn/finalpage/2024-06-06/1220272659.PDF",
+    "pdf_url": "http://static.cninfo.com.cn/finalpage/2024-06-06/1220272659.PDF",
+    "fields": [
+      {
+        "section": "产品演变",
+        "name": "发布",
+        "value": "2004 年达梦数据发布新一代企业级商用大型通用数据库DM4。"
+      },
+      {
+        "section": "产品演变",
+        "name": "鉴定意见",
+        "value": "2005 年 4 月，信息产业部组织的产品鉴定会对 DM4 产品的鉴定意见是“在总体设计和关键技术上处于国内领先地位，达到国际先进水平，在国民经济和社会发展的多个领域具有广泛的应用前景”。"
+      },
+      {
+        "section": "软件著作权",
+        "name": "软件名称",
+        "value": "达梦数据库管理系统 DM4[简称：DM4] V4.0"
+      },
+      {
+        "section": "重要奖项",
+        "name": "国家重点新产品",
+        "value": "通用数据库管理系统 DM4"
+      }
+    ],
+    "summary": "招股说明书把 DM4 写成 2004 年发布的新一代企业级商用大型通用数据库。2005 年 4 月信息产业部鉴定意见写总体设计和关键技术国内领先、国际先进。",
+    "basis": "库内型号 DM4 与“大型通用数据库DM4”、著作权简称 DM4 相同。官网历程 2004 年条目是“达梦数据库管理系统DM4通过信息产业部鉴定”，鉴定结论与招股说明书同一句，字段按招股说明书全文抄。上市保荐书还有 DM4 重写存储、并发、事务、查询优化和 SMP 的段落，本条不把另一份文件的句子补进招股说明书字段。阶段共用的电子政务示范句不写入。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "中",
+    "searched_urls": [
+      "http://static.cninfo.com.cn/finalpage/2024-06-06/1220272659.PDF",
+      "https://www.dameng.com/content/details188_2408.html",
+      "http://dataclouds.cninfo.com.cn/sjother/ipo_data/zjh_publish/a093209e950511eeb68cfa163ebe0297.pdf"
+    ],
+    "alias": "达梦数据库管理系统DM4",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 4,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "SW-00318",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "达梦/Dameng",
+    "series": "DM",
+    "model": "DM5",
+    "disposition": "待核",
+    "official_model": "DM5",
+    "source_kind": "官网",
+    "source_name": "武汉达梦数据库股份有限公司",
+    "page_url": "http://dataclouds.cninfo.com.cn/sjother/ipo_data/zjh_publish/a093209e950511eeb68cfa163ebe0297.pdf",
+    "pdf_url": "http://dataclouds.cninfo.com.cn/sjother/ipo_data/zjh_publish/a093209e950511eeb68cfa163ebe0297.pdf",
+    "fields": [
+      {
+        "section": "产品迭代",
+        "name": "推出",
+        "value": "2005 年，在 DM4 基础上新增研发了数据泵流水线的处理技术、查询计划重用、新增数据复制和外部链接等特性后，公司推出大型通用数据库管理系统 DM5。"
+      },
+      {
+        "section": "产品迭代",
+        "name": "安全评测",
+        "value": "DM5 在 2006 年通过公安部评测，成为达到安全等级保护第三级的软件产品。"
+      }
+    ],
+    "summary": "上市保荐书把 DM5 写成 2005 年在 DM4 上增加数据泵流水线、查询计划重用、数据复制和外部链接后推出的大型通用数据库，2006 年通过公安部安全等级保护第三级评测。",
+    "basis": "库内型号 DM5 与保荐书迭代专节“大型通用数据库管理系统 DM5”相同。该节按代分开写，这一段只讲 DM5，没有把 DM4 的存储和事务模块或 DM6 的企业级增强抄过来。表头“DM5 | 年 2005”是同一份时间线里 DM5 自己的行。招股说明书另有“2005年和2007年，公司分别推出了DM5和DM5.6”，DM5.6 是后一个小版本，代际数字不同，不把型号改成 DM5.6，也不把 SDM5.8 的奖项名当成 DM5 的改名。官网历程页没有 DM5 专条。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "中",
+    "searched_urls": [
+      "http://dataclouds.cninfo.com.cn/sjother/ipo_data/zjh_publish/a093209e950511eeb68cfa163ebe0297.pdf",
+      "http://static.cninfo.com.cn/finalpage/2024-06-06/1220272659.PDF",
+      "https://www.dameng.com/content/details188_2408.html",
+      "https://www.dameng.com/about/index.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 2,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "SW-00319",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "达梦/Dameng",
+    "series": "DM",
+    "model": "DM6",
+    "disposition": "待核",
+    "official_model": "DM6",
+    "source_kind": "官网",
+    "source_name": "武汉达梦数据库股份有限公司",
+    "page_url": "http://dataclouds.cninfo.com.cn/sjother/ipo_data/zjh_publish/a093209e950511eeb68cfa163ebe0297.pdf",
+    "pdf_url": "http://dataclouds.cninfo.com.cn/sjother/ipo_data/zjh_publish/a093209e950511eeb68cfa163ebe0297.pdf",
+    "fields": [
+      {
+        "section": "产品迭代",
+        "name": "推出",
+        "value": "2008 年，为了提升达梦数据库管理系统的企业级特性，公司推出 DM6。"
+      },
+      {
+        "section": "产品迭代",
+        "name": "该版本增强",
+        "value": "该版本除具备一般 DBMS 具有的基本功能外，还特别在通用性、安全性、可靠性、高性能、扩展性、易用性、特色功能等数据库特性方面进行了增强。"
+      }
+    ],
+    "summary": "上市保荐书把 DM6 写成 2008 年推出的一代，在通用性、安全性、可靠性、高性能、扩展性、易用性和特色功能上做了增强。",
+    "basis": "库内型号 DM6 与“公司推出 DM6”相同，“该版本”接在 DM6 这句后面，是这一代自己的说明。招股说明书把 DM6、DM7 放在同一句“在 DM4 的基础上进行精研与改进”，接着用“其中 DM7”写安全四级和金融电信适用，那些话属于 DM7，不写入 DM6。著作权“达梦数据库管理系统[简称：DM] V6.0”和奖项“达梦数据库管理系统 DM V6.0”用来核对是同一代，V6.0 只是版号写法，不据此改型号。官网历程页没有 DM6 专条。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "中",
+    "searched_urls": [
+      "http://dataclouds.cninfo.com.cn/sjother/ipo_data/zjh_publish/a093209e950511eeb68cfa163ebe0297.pdf",
+      "http://static.cninfo.com.cn/finalpage/2024-06-06/1220272659.PDF",
+      "https://www.dameng.com/content/details188_2409.html",
+      "https://www.dameng.com/about/index.html"
+    ],
+    "alias": "达梦数据库管理系统 V6.0",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 2,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "SW-00320",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "达梦/Dameng",
+    "series": "DM",
+    "model": "DM7",
+    "disposition": "待核",
+    "official_model": "DM7",
+    "source_kind": "官网",
+    "source_name": "武汉达梦数据库股份有限公司",
+    "page_url": "http://static.cninfo.com.cn/finalpage/2024-06-06/1220272659.PDF",
+    "pdf_url": "http://static.cninfo.com.cn/finalpage/2024-06-06/1220272659.PDF",
+    "fields": [
+      {
+        "section": "产品演变",
+        "name": "产品定位",
+        "value": "其中 DM7 产品是达梦数据在总结 DM 系列产品研发与应用经验的基础之上设计的新一代数据库产品，实现了在通用性、安全性、可靠性、高性能、扩展性等数据库特性方面的重要改进，能够满足大、中型企业以及金融、电信等行业核心业务系统的需要，是较为理想的企业级数据管理和分析平台。"
+      },
+      {
+        "section": "产品演变",
+        "name": "安全认证",
+        "value": "2012 年，DM7 通过公安部公共信息网络安全监察局的安全四级认证。"
+      },
+      {
+        "section": "软件著作权",
+        "name": "软件名称",
+        "value": "达梦数据库管理系统[简称：DM]V7.0"
+      },
+      {
+        "section": "重要奖项",
+        "name": "国家重点新产品",
+        "value": "达梦安全数据库管理系统 V7.0"
+      }
+    ],
+    "summary": "招股说明书把 DM7 写成在通用性、安全性、可靠性、高性能和扩展性上做了重要改进的新一代数据库，面向大中型企业和金融、电信核心系统。2012 年通过公安部安全四级认证。",
+    "basis": "库内型号 DM7 与“其中 DM7 产品”相同。安全四级这句的主语是 DM7，不把同页 DM8 的行列融合 2.0 或 DMDSC 写进来。官网 2012 年条目是“新一代达梦数据库管理系统DM7发布，在性能、稳定性方面实现了质的飞跃”，与招股说明书指向同一产品，字段按招股说明书抄。上市保荐书写 DM7 提供 MPP 和列式存储，那是另一份文件的句子，不补进本条。DM7.6 著作权是后续小版本，不改名为 DM7.6。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "中",
+    "searched_urls": [
+      "http://static.cninfo.com.cn/finalpage/2024-06-06/1220272659.PDF",
+      "https://www.dameng.com/content/details188_2409.html",
+      "http://dataclouds.cninfo.com.cn/sjother/ipo_data/zjh_publish/a093209e950511eeb68cfa163ebe0297.pdf",
+      "https://www.dameng.com/DM8.html",
+      "https://eco.dameng.com/info/products/dm8"
+    ],
+    "alias": "达梦数据库管理系统DM7; 达梦数据库管理系统 V7.0",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 4,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "SW-00321",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "达梦/Dameng",
+    "series": "DM",
+    "model": "DM8",
+    "disposition": "完全匹配",
+    "official_model": "DM8",
+    "source_kind": "官网",
+    "source_name": "达梦数据库",
+    "page_url": "https://eco.dameng.com/info/products/dm8",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品特性",
+        "name": "100% 自主研发",
+        "value": "国内唯一完全自主研发的数据库。40 年研究沉淀，不采用任何开源内核，完全掌握核心技术。技术路线稳定可控，无知识产权风险。"
+      },
+      {
+        "section": "产品特性",
+        "name": "大型通用",
+        "value": "全面适配各种软硬件体系，支持主流 SQL 标准和通用编程语言、接口、开发框架。在高并发、大数据量的应用中优势明显。"
+      },
+      {
+        "section": "产品特性",
+        "name": "高性能",
+        "value": "采用基于代价计算的优化器和独立的虚拟机执行器，通过批量数据向量化执行和 MVCC 多版本并发控制等技术提升性能，实现双路 CPU 单节点 TPMC 达到百万级。"
+      },
+      {
+        "section": "产品特性",
+        "name": "支持 HTAP 混合型业务",
+        "value": "行列融合存储技术，支持混合负载，一套系统上同时支撑 OLAP 和 OLTP 业务场景，在此基础上，具备 HTAP 混合型业务处理能力。"
+      },
+      {
+        "section": "产品特性",
+        "name": "最高安全等级",
+        "value": "最早通过国家安全四级 EAL4+ 认证，支持国密算法以及第三方加密设备，是国内最高安全等级的数据库。"
+      },
+      {
+        "section": "产品特性",
+        "name": "灵活部署",
+        "value": "同一内核，同一语法和接口，可按照用户业务需求配置为不同集群模式，支持集中式、分布式架构，降低迁移、使用、运维成本。"
+      },
+      {
+        "section": "产品特性",
+        "name": "平滑迁移",
+        "value": "提供迁移评估和自动迁移工具，使数据库迁移更加便捷；支持柔性替换，降低系统迁移风险。"
+      },
+      {
+        "section": "产品特性",
+        "name": "易用性",
+        "value": "针对中国技术人员使用习惯，配置一站式“驾驶舱”工具集，支持数据库统一运维管理、 SQL 调试分析和监控告警。"
+      },
+      {
+        "section": "产品架构",
+        "name": "双存储引擎",
+        "value": "DM8 采用了独特的双存储引擎架构，行存储引擎和列存储引擎可相互配合、协同工作。同时实现了计算层和存储层的分离，同一内核既支持共享存储式集群，也支持分布式事务集群。"
+      }
+    ],
+    "summary": "达梦产品页把这一代称为达梦数据库管理系统 DM8。同一内核支持集中式和分布式，行列融合存储同时支撑 OLTP、OLAP 和 HTAP，页面写双路 CPU 单节点 TPMC 达到百万级。",
+    "basis": "页面标题是“达梦数据库管理系统 DM8”，架构段以“DM8 采用了”起句。库内型号 DM8 与这个产品名在忽略大小写后相同，不把标题里的“达梦数据库管理系统”当成需要改名的另一型号。产品特性 8 条和架构段都在该产品页上。页顶 DM9 横幅是另一代产品，国家电网等客户案例不是本型号规格，都没有写入。www.dameng.com/DM8.html 当前返回“页面不存在”。英文技术白皮书不另补进这页已经写明的字段。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://eco.dameng.com/info/products/dm8",
+      "https://www.dameng.com/DM8.html",
+      "https://www.dameng.com/content/details188_2409.html",
+      "https://en.dameng.com/upload/file/20251205/DM8%20Technical%20White%20Paper.pdf",
+      "http://static.cninfo.com.cn/finalpage/2024-06-06/1220272659.PDF"
+    ],
+    "alias": "达梦数据库管理系统 DM8",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "DM8",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 9,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 45034,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00694",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "迈普/MAIPU",
+    "series": "Maipu",
+    "model": "4G综合业务管理平台",
+    "disposition": "待核",
+    "official_model": "4G综合业务管理平台",
+    "source_kind": "官网",
+    "source_name": "迈普",
+    "page_url": "https://www.maipu.com.cn/Goods/Details/335",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "概述",
+        "name": "产品定位",
+        "value": "迈普4G综合业务管理平台（简称E4G）是迈普通信技术股份有限公司结合3G/4G接入在企业网市场的应用和管理维护经验，自主研发的新一代综合业务管理平台。它提供了设备定位、设备管理、设备监控、资产管理、报表审计等功能，用以解决大量基于3G/4G接入的路由器或终端的管理和运维问题，是迈普公司3G/4G整网解决方案的核心组件。"
+      },
+      {
+        "section": "概述",
+        "name": "运行环境",
+        "value": "E4G采用迈普定制的Linux系统，并集成高性能数据库，可满足海量设备的并发接入和监管。"
+      },
+      {
+        "section": "产品特征",
+        "name": "电子围栏",
+        "value": "针对3G/4G路由器设定一个固定的区域范围，一旦设备的位置发生了偏移并且超出了规定的范围区间将进行告警提示，对重要设备的位置可进行安全锁定。"
+      },
+      {
+        "section": "产品特征",
+        "name": "零配置开局",
+        "value": "支持3G/4G路由器的零配置短信开局，减少用户部署的工作量。"
+      },
+      {
+        "section": "产品特征",
+        "name": "设备挂失",
+        "value": "对丢失或被盗的设备可进行网络和短信挂失，保障关键数据零泄露。"
+      },
+      {
+        "section": "产品特征",
+        "name": "SIM卡流量统计",
+        "value": "支持对SIM卡的流量进行计费统计，并可对流量进行短信校准，精确匹配运营商的数据，让管理员实时掌握流量使用的真实情况。"
+      },
+      {
+        "section": "产品特征",
+        "name": "业务监控",
+        "value": "对路由表项、IPSEC、VPDN等隧道以基于业务的方式进行实时监控和呈现，方便管理员的日常业务运维。"
+      },
+      {
+        "section": "产品特征",
+        "name": "状态告警",
+        "value": "对3G/4G路由器的流量状态、内存、CPU、链路状态、链路延时等进行监控，并可通过邮件或短信的方式发送告警信息，让管理员对下端设备的运行状态了如指掌。"
+      },
+      {
+        "section": "产品规格",
+        "name": "地图和定位",
+        "value": "地图和定位（支持路由器和windows/Android移动终端）"
+      },
+      {
+        "section": "产品规格",
+        "name": "外派移动业务管理",
+        "value": "设备位置锁定（电子围栏）"
+      },
+      {
+        "section": "产品规格",
+        "name": "审计功能",
+        "value": "生成详细报表包括（流量、信号强度、短信、设备在线时长、设备上下线等）"
+      },
+      {
+        "section": "订购信息",
+        "name": "Maipu E4G",
+        "value": "迈普4G综合业务管理平台软件(Maipu E4G、迈普4G综合业务管理平台，包含200个用户接入授权)"
+      }
+    ],
+    "summary": "迈普产品页标题就是 4G综合业务管理平台，简称 E4G。主软件订货型号 Maipu E4G 含 200 个用户接入授权，功能覆盖定位、短信开局、电子围栏、挂失和流量报表。",
+    "basis": "页内标题“4G综合业务管理平台”与库内型号相同。订购表主软件行的型号是 Maipu E4G，描述写明这就是迈普4G综合业务管理平台软件，差别是订货名和简称，原型号不改，Maipu E4G 与 E4G 写入 alias。E4G-L-100 至 E4G-L-1000、E4G-MA-1Y 是用户数和地图数据更新授权，不写成这套主软件的标配规模。路由器页面里“配合迈普4G综合业务管理平台软件”只说明配套关系，规格以本产品页为准。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.maipu.com.cn/Goods/Details/335",
+      "https://www.maipu.com.cn/Goods/Search",
+      "https://www.maipu.cn/Goods/Details/134"
+    ],
+    "alias": "Maipu E4G; E4G",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "SW-00696",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "迈普/MAIPU",
+    "series": "Maipu",
+    "model": "网络准入系统企业版",
+    "disposition": "待核",
+    "official_model": "网络准入系统企业版",
+    "source_kind": "官网",
+    "source_name": "迈普",
+    "page_url": "https://www.maipu.com.cn/Goods/Details/225",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "概述",
+        "name": "产品定位",
+        "value": "迈普网络准入系统企业版，提供用户身份认证、用户流量分析、WiFi线上营销、业务数据分析等功能，适用于WLAN、4G、有线网络等多种用户接入场景和用户流量分析场景，为企业提供用户认证、WiFi营销、流量分析的一体化解决方案。"
+      },
+      {
+        "section": "概述",
+        "name": "认证技术",
+        "value": "网络准入系统支持当前主流的认证技术，包括TACACS+认证、PPP认证、802.1X认证、Web认证等，并支持4G接入场景下的SIM卡IMSI信息绑定、WLAN场景下的SSID绑定、以及IP地址下发等特色认证绑定功能。"
+      },
+      {
+        "section": "产品特征",
+        "name": "无感知认证",
+        "value": "支持用户无感知认证，即用户首次认证后，系统自动记录用户上网设备信息，用户后续接入无需再次认证，自动接入并开通网络访问权限。"
+      },
+      {
+        "section": "产品特征",
+        "name": "企业安全接入",
+        "value": "平台支持802.1x企业客户接入，完全兼容Radius协议（RFC2138，RFC2139，RFC2865，RFC2866），支持多厂商的网络访问服务设备。"
+      },
+      {
+        "section": "产品特征",
+        "name": "认证方式",
+        "value": "支持MAC认证、PAP认证、CHAP认证、EAP-MD5认证、EAP-PEAP认证、EAP-TLS认证、EAP-TTLS认证等多种认证方式。"
+      },
+      {
+        "section": "产品特征",
+        "name": "智能绑定",
+        "value": "支持对4G用户进行L2TP拨入认证，对设备SIM卡的IMSI信息或者手机号码绑定。"
+      },
+      {
+        "section": "产品特征",
+        "name": "认证授权",
+        "value": "支持基于用户配置不同的授权信息，支持对用户所属VLAN、QoS、ACL属性下发。"
+      },
+      {
+        "section": "产品特征",
+        "name": "TACACS+授权",
+        "value": "支持基于TACACS+的用户设备操作命令授权、用户Shell属性授权、用户设备操作命令审计。"
+      },
+      {
+        "section": "产品规格",
+        "name": "手机短信认证",
+        "value": "支持来宾用户通过输入手机号码，系统发送动态密码，用户通过输入手机号码、动态密码进行认证"
+      },
+      {
+        "section": "产品规格",
+        "name": "用户免认证",
+        "value": "支持来宾用户免认证登录，无需认证就可访问互联网资源"
+      },
+      {
+        "section": "订购信息",
+        "name": "Maipu AAS(V4)",
+        "value": "提供用户身份认证、流量分析功能，支持 TACACS+、PPP、802.1X、Web 认证等，适用于 4G/5G、WLAN、其它用户流量回溯场景)"
+      },
+      {
+        "section": "订购信息",
+        "name": "配置类型",
+        "value": "必配"
+      }
+    ],
+    "summary": "迈普产品页标题就是网络准入系统企业版。主机订货型号 Maipu AAS(V4) 为必配，支持 TACACS+、PPP、802.1X、Web 认证，以及 802.1x、MAC 绑定和 VLAN/QoS/ACL 授权。",
+    "basis": "页内标题“网络准入系统企业版”与库内型号相同。订购表主机行是 Maipu AAS(V4)，描述落在本页，写入 alias，不把型号改成 AAS。AAS-WMS、AAS-DAS、AAS-SMS 等行标的是选配模块，不写成企业版主机的标配。同站“网络准入系统增强版（AAS-WIE）”是另一页，增强版的营销和审计表没有写入。订购描述末尾的半角右括号按页面原文保留。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.maipu.com.cn/Goods/Details/225",
+      "https://www.maipu.com.cn/Goods/Search",
+      "https://www.maipu.com.cn/Goods/Details/254"
+    ],
+    "alias": "迈普网络准入系统企业版; Maipu AAS(V4)",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00314",
+    "manufacturer": "达梦/Dameng",
+    "series": "DM",
+    "model": "DM1"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00315",
+    "manufacturer": "达梦/Dameng",
+    "series": "DM",
+    "model": "DM2"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00316",
+    "manufacturer": "达梦/Dameng",
+    "series": "DM",
+    "model": "DM3"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00317",
+    "manufacturer": "达梦/Dameng",
+    "series": "DM",
+    "model": "DM4"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00318",
+    "manufacturer": "达梦/Dameng",
+    "series": "DM",
+    "model": "DM5"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00319",
+    "manufacturer": "达梦/Dameng",
+    "series": "DM",
+    "model": "DM6"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00320",
+    "manufacturer": "达梦/Dameng",
+    "series": "DM",
+    "model": "DM7"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00321",
+    "manufacturer": "达梦/Dameng",
+    "series": "DM",
+    "model": "DM8"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00694",
+    "manufacturer": "迈普/MAIPU",
+    "series": "Maipu",
+    "model": "4G综合业务管理平台"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00696",
+    "manufacturer": "迈普/MAIPU",
+    "series": "Maipu",
+    "model": "网络准入系统企业版"
+  }
+]
