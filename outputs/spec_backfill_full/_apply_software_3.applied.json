@@ -1,0 +1,759 @@
+[
+  {
+    "standard_id": "SW-00195",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "Nginx/Nginx",
+    "series": "Nginx",
+    "model": "Nginx",
+    "disposition": "完全匹配",
+    "official_model": "nginx",
+    "source_kind": "官网",
+    "source_name": "nginx.org",
+    "page_url": "https://nginx.org/",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "首页",
+        "name": "产品",
+        "value": "nginx (\"engine x\") is an HTTP web server, reverse proxy, content cache, load balancer, TCP/UDP proxy server, and mail proxy server."
+      },
+      {
+        "section": "首页",
+        "name": "许可证",
+        "value": "Originally written by Igor Sysoev and distributed under the 2-clause BSD License."
+      },
+      {
+        "section": "首页",
+        "name": "商业支持",
+        "value": "Enterprise distributions, commercial support and training are available from F5, Inc."
+      },
+      {
+        "section": "首页",
+        "name": "2026-12-09",
+        "value": "nginx-1.30.9 stable and nginx-1.31.11 mainline versions have been released"
+      },
+      {
+        "section": "README",
+        "name": "发行分支",
+        "value": "NGINX binaries are built and distributed in two versions: stable and mainline. Stable binaries are built from stable branches and only contain critical fixes backported from the mainline version. Mainline binaries are built from the master branch and contain the latest features and bugfixes."
+      },
+      {
+        "section": "README",
+        "name": "进程",
+        "value": "A \"master\" process that maintains worker processes, as well as, reads and evaluates configuration files. One or more \"worker\" processes that process data (eg. HTTP requests)."
+      },
+      {
+        "section": "README",
+        "name": "worker 数量",
+        "value": "The number of worker processes is defined in the configuration file and may be fixed for a given configuration or automatically adjusted to the number of available CPU cores."
+      },
+      {
+        "section": "README",
+        "name": "模块",
+        "value": "NGINX is comprised of individual modules, each extending core functionality by providing additional, configurable features. NGINX modules can be built and distributed as static or dynamic modules."
+      },
+      {
+        "section": "README",
+        "name": "动态模块",
+        "value": "NGINX version 1.9.11 added support for Dynamic Modules. Unlike Static modules, dynamically built modules can be downloaded, installed, and configured after the core NGINX binaries have been built."
+      },
+      {
+        "section": "README",
+        "name": "Windows",
+        "value": "Note that the current implementation of NGINX for Windows is at the Proof-of-Concept stage and should only be used for development and testing purposes."
+      },
+      {
+        "section": "Installing nginx",
+        "name": "安装",
+        "value": "For Linux, nginx packages from nginx.org can be used. On FreeBSD, nginx can be installed either from the packages or through the ports system."
+      }
+    ],
+    "summary": "nginx.org 把该软件写成 nginx，HTTP 服务器、反向代理、内容缓存、负载均衡、TCP/UDP 代理和邮件代理，2-clause BSD。首页 2026-12-09 列出 stable 1.30.9 与 mainline 1.31.11。",
+    "basis": "忽略大小写后，库内 Nginx 与首页产品名 nginx 相同。仓库 README 另写作 NGINX，记入 alias，不改库内型号。规格取自 nginx.org 首页、官方仓库 README 和 https://nginx.org/en/docs/install.html。首页 2026-12-09 条目只保留版本号原句，漏洞编号列表没有写入。NGINX Plus 的商业功能页没有写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://nginx.org/",
+      "https://nginx.org/LICENSE",
+      "https://nginx.org/en/download.html",
+      "https://nginx.org/en/docs/install.html",
+      "https://github.com/nginx/nginx/blob/master/README.md",
+      "https://raw.githubusercontent.com/nginx/nginx/master/README.md"
+    ],
+    "alias": "NGINX",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "Nginx",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 11,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 44950,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00196",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "OpenBSD/OpenBSD",
+    "series": "OpenBSD",
+    "model": "OpenBSD",
+    "disposition": "完全匹配",
+    "official_model": "OpenBSD",
+    "source_kind": "官网",
+    "source_name": "OpenBSD Project",
+    "page_url": "https://www.openbsd.org/",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "首页",
+        "name": "安全记录",
+        "value": "Only two remote holes in the default install, in a heck of a long time!"
+      },
+      {
+        "section": "首页",
+        "name": "产品",
+        "value": "The OpenBSD project produces a FREE, multi-platform 4.4BSD-based UNIX-like operating system. Our efforts emphasize portability, standardization, correctness, proactive security and integrated cryptography."
+      },
+      {
+        "section": "首页",
+        "name": "OpenSSH",
+        "value": "As an example of the effect OpenBSD has, the popular OpenSSH software comes from OpenBSD."
+      },
+      {
+        "section": "首页",
+        "name": "当前发行",
+        "value": "The current release is OpenBSD 8.0, released Oct 20, 2026. This is the 61st release."
+      },
+      {
+        "section": "首页",
+        "name": "开发",
+        "value": "OpenBSD is developed entirely by volunteers."
+      },
+      {
+        "section": "Project Goals",
+        "name": "发布节奏",
+        "value": "Make a release approximately every six months."
+      },
+      {
+        "section": "Project Goals",
+        "name": "许可证",
+        "value": "ISC or Berkeley style licences are preferred, the GPL is not acceptable when adding new code, NDAs are never acceptable."
+      },
+      {
+        "section": "Project Goals",
+        "name": "标准",
+        "value": "Track and implement standards (ANSI, POSIX, parts of X/Open, etc.)"
+      },
+      {
+        "section": "Project Goals",
+        "name": "密码学出口",
+        "value": "OpenBSD is developed and released from Canada and due to Canadian law it is legal to export crypto to the world (as researched by a Canadian individual and as documented in the Export Control list of Canada)."
+      },
+      {
+        "section": "Platforms",
+        "name": "官方支持定义",
+        "value": "Official support means that the release install media is known to work, that the architecture can self-compile itself, and that most of the basic tools exist on the architecture."
+      },
+      {
+        "section": "Platforms",
+        "name": "Supported platforms",
+        "value": "alpha\namd64\narm64\narmv7\nhppa\ni386\nlandisk\nluna88k\nmacppc\nocteon\npowerpc64\nriscv64\nsparc64"
+      },
+      {
+        "section": "Project Goals",
+        "name": "可移植性",
+        "value": "Work towards a very machine independent source tree. Support as many different systems and hardware as feasible."
+      }
+    ],
+    "summary": "OpenBSD 官网首页把该系统写成 FREE、多平台、4.4BSD-based UNIX-like 操作系统。当前发行是 OpenBSD 8.0，2026-10-20 发布，第 61 个发行版。平台页列出 14 个官方支持架构。",
+    "basis": "库内型号与 www.openbsd.org 产品名 OpenBSD 一致。这一行没有版本号，规格取首页、goals.html 和 plat.html 对该产品的现行说明。OpenBSD 1.2、OpenBSD 2.0 的历史发行说明没有写入本行。plat.html 的 Discontinued ports 没有写入 Supported platforms。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.openbsd.org/",
+      "https://www.openbsd.org/goals.html",
+      "https://www.openbsd.org/plat.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "OpenBSD",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 44951,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00197",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "OpenBSD/OpenBSD",
+    "series": "OpenBSD",
+    "model": "OpenBSD 1.2",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "OpenBSD 官网没有 OpenBSD 1.2 的发行说明或规格页。源码日历只记 1996-07-01 曾通过 FTP 发布，没有平台表或安装说明。",
+    "basis": "https://www.openbsd.org/plus12.html、https://www.openbsd.org/12.html、https://ftp.openbsd.org/pub/OpenBSD/1.2/ 均由 OpenBSD httpd 返回 404。现行镜像的发行目录从 2.0 起才有（https://ftp.eu.openbsd.org/pub/OpenBSD/2.0/）。官方源码日历 usr.bin/calendar/calendars/calendar.openbsd 有一行 “Jul 01 OpenBSD 1.2 released on ftp, 1996”，只有发布日，没有规格表。man.openbsd.org 的 intro(9)、pci(4)、encrypt(1) 在 HISTORY 里写 appeared in OpenBSD 1.2 或 first appeared in OpenBSD 1.2，是单条接口的历史，不是该版本的规格页，不写入。百科页不采用。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.openbsd.org/plus12.html",
+      "https://www.openbsd.org/12.html",
+      "https://ftp.openbsd.org/pub/OpenBSD/1.2/",
+      "https://ftp.eu.openbsd.org/pub/OpenBSD/2.0/",
+      "https://raw.githubusercontent.com/openbsd/src/master/usr.bin/calendar/calendars/calendar.openbsd",
+      "https://man.openbsd.org/intro.9",
+      "https://man.openbsd.org/pci.4",
+      "https://man.openbsd.org/encrypt.1",
+      "https://www.openbsd.org/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "SW-00198",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "OpenBSD/OpenBSD",
+    "series": "OpenBSD",
+    "model": "OpenBSD 2.0",
+    "disposition": "完全匹配",
+    "official_model": "OpenBSD 2.0",
+    "source_kind": "官网",
+    "source_name": "OpenBSD Project",
+    "page_url": "https://www.openbsd.org/plus20.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "INSTALL",
+        "name": "系统",
+        "value": "OpenBSD is a Berkeley Networking Release 2 (Net/2) and 4.4BSD-Lite-derived Operating System. It is a fully functional UN*X-like system which runs on many architectures and is being ported to more."
+      },
+      {
+        "section": "INSTALL",
+        "name": "本版移植",
+        "value": "Continuing the multi-platform tradition, OpenBSD has added ports to mvme68k and arc machines."
+      },
+      {
+        "section": "INSTALL",
+        "name": "安全审计",
+        "value": "Security of the system as a whole has been significantly improved. Source code for all critical system components has been checked for remote-access, local-access, denial-of-service, data destruction, or information-gathering problems."
+      },
+      {
+        "section": "INSTALL",
+        "name": "二进制仿真",
+        "value": "OpenBSD 2.0 has significantly enhanced the binary emulation subsystem (which includes iBCS2, Linux, OSF/1, SunOS, SVR4, Solaris and Ultrix compatibility) and several kernel subsystems have been generalized to support this more readily."
+      },
+      {
+        "section": "INSTALL",
+        "name": "密码学",
+        "value": "Cryptography components are part of OpenBSD. OpenBSD is from Canada, and export of these pieces (such as kerberosIV) to the world is not restricted."
+      },
+      {
+        "section": "INSTALL",
+        "name": "用户工具",
+        "value": "Many new user programs have been added in OpenBSD 2.0, as well, bringing it closer to our goal of supplying a complete UN*X-like environment. Tools like perl and ksh are standard, as are numerous other useful tools."
+      },
+      {
+        "section": "发行目录 /pub/OpenBSD/2.0/",
+        "name": "目录",
+        "value": "amiga/\narc/\ni386/\nmac68k/\nmvme68k/\nsparc/\nsrc/"
+      },
+      {
+        "section": "2.0 Changelog",
+        "name": "sudo",
+        "value": "Added sudo (which is maintained by one of our developers)"
+      },
+      {
+        "section": "2.0 Changelog",
+        "name": "ext2fs",
+        "value": "Working Linux ext2fs."
+      },
+      {
+        "section": "2.0 Changelog",
+        "name": "分区",
+        "value": "16 partitions working on sparc and i386 (yipee!)"
+      },
+      {
+        "section": "2.0 Changelog",
+        "name": "SYN",
+        "value": "deal with the SYN bomb problem (denial of service attack) as well known."
+      },
+      {
+        "section": "2.0 Changelog",
+        "name": "权限位",
+        "value": "POSIX & C2 requirement; lose setuid/setgid bits if owner/group changed by chown(). This can be turned off with sysctl."
+      }
+    ],
+    "summary": "OpenBSD 2.0 变更页和 i386 安装说明都写明 OpenBSD 2.0。安装说明给出 Net/2 与 4.4BSD-Lite 血统、新增 mvme68k 与 arc 移植，以及 iBCS2、Linux、OSF/1、SunOS、SVR4、Solaris、Ultrix 二进制仿真。发行目录有 amiga、arc、i386、mac68k、mvme68k、sparc。",
+    "basis": "www.openbsd.org/plus20.html 标题是 OpenBSD 2.0 Changelog，并写明 Changes made between birth and OpenBSD 2.0。安装说明正文点名 OpenBSD 2.0，文件名是 OpenBSD/i386 2.0，i386 专属的 PCI 网卡和 SCSI 芯片列表没有写入。发行目录取自官方镜像 https://ftp.eu.openbsd.org/pub/OpenBSD/2.0/ 的目录名。变更页是从项目诞生到 2.0 的机器无关变更，不是 2.1 及以后版本的列。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.openbsd.org/plus20.html",
+      "https://ftp.eu.openbsd.org/pub/OpenBSD/2.0/",
+      "https://ftp.eu.openbsd.org/pub/OpenBSD/2.0/i386/INSTALL.i386",
+      "https://ftp.eu.openbsd.org/pub/OpenBSD/2.0/amiga/INSTALL.amiga",
+      "https://www.openbsd.org/21.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "OpenBSD 2.0",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 44952,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00253",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "OpenWrt/OpenWrt",
+    "series": "OpenWrt",
+    "model": "OpenWrt",
+    "disposition": "待核",
+    "official_model": "OpenWrt",
+    "source_kind": "官网",
+    "source_name": "OpenWrt Project",
+    "page_url": "https://github.com/openwrt/openwrt/blob/main/README.md",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "README",
+        "name": "产品",
+        "value": "OpenWrt Project is a Linux operating system targeting embedded devices."
+      },
+      {
+        "section": "README",
+        "name": "文件系统与包管理",
+        "value": "Instead of trying to create a single, static firmware, OpenWrt provides a fully writable filesystem with package management."
+      },
+      {
+        "section": "README",
+        "name": "包管理器",
+        "value": "All packages are installed via the OpenWrt package manager called `opkg`."
+      },
+      {
+        "section": "README",
+        "name": "固件",
+        "value": "Built firmware images are available for many architectures and come with a package selection to be used as WiFi home router."
+      },
+      {
+        "section": "README",
+        "name": "构建主机",
+        "value": "To build your own firmware you need a GNU/Linux, BSD or macOS system (case sensitive filesystem required). Cygwin is unsupported because of the lack of a case sensitive file system."
+      },
+      {
+        "section": "README",
+        "name": "Web 界面",
+        "value": "LuCI Web Interface: Modern and modular interface to control the device via a web browser."
+      },
+      {
+        "section": "README",
+        "name": "许可证",
+        "value": "OpenWrt is licensed under GPL-2.0"
+      },
+      {
+        "section": "Downloads",
+        "name": "当前稳定版",
+        "value": "The current stable OpenWrt 25.12 release is linked below."
+      },
+      {
+        "section": "Downloads",
+        "name": "最新点版本",
+        "value": "OpenWrt 25.12.6 Released: 2026-10-18"
+      },
+      {
+        "section": "Downloads",
+        "name": "旧稳定版",
+        "value": "The OpenWrt 24.10 release is considered outdated but will still receive limited security and bug fixes for some time. OpenWrt 24.10.8 Released: 2026-07-24"
+      }
+    ],
+    "summary": "OpenWrt 官方仓库 README 把该项目写成面向嵌入式设备的 Linux 操作系统，可写文件系统，包管理器 opkg，许可证 GPL-2.0。下载站当前稳定版是 OpenWrt 25.12，点版本 25.12.6 于 2026-10-18 发布。",
+    "basis": "库内型号与 README 标题和正文中的 OpenWrt 一致。openwrt.org 首页对本次抓取返回 Anubis 校验页，读不到产品正文，因此产品说明取官方源码仓库 README，版本行取 downloads.openwrt.org。这一行没有小版本号，下载站历史代号目录（LEDE、Chaos Calmer 等）没有逐条写入。git.openwrt.org 的 README 直链返回 502，同一 README 以 GitHub 上的官方仓库为准。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "高",
+    "searched_urls": [
+      "https://github.com/openwrt/openwrt/blob/main/README.md",
+      "https://raw.githubusercontent.com/openwrt/openwrt/main/README.md",
+      "https://downloads.openwrt.org/",
+      "https://openwrt.org/",
+      "https://git.openwrt.org/openwrt/openwrt/plain/README.md"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 10,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "SW-00252",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "Openstack/Openstack",
+    "series": "Openstack",
+    "model": "Openstack",
+    "disposition": "完全匹配",
+    "official_model": "OpenStack",
+    "source_kind": "官网",
+    "source_name": "OpenStack",
+    "page_url": "https://www.openstack.org/software/",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Software",
+        "name": "定义",
+        "value": "OpenStack is a cloud operating system that controls large pools of compute, storage, and networking resources throughout a datacenter, all managed and provisioned through APIs with common authentication mechanisms."
+      },
+      {
+        "section": "Software",
+        "name": "访问方式",
+        "value": "Dashboards are also available, giving administrators control while empowering their users to provision resources through a web interface. There are OpenStack CLI tools and SDKs giving operators the flexibility to create OpenStack cloud applications in the language of their choice. Supported languages include Go, Python, Ruby, and Java."
+      },
+      {
+        "section": "Software",
+        "name": "扩展能力",
+        "value": "Beyond standard infrastructure-as-a-service functionality, additional components provide orchestration, fault management and service management amongst other services to provide operators flexibility to customize their infrastructure and ensure high availability of user applications."
+      },
+      {
+        "section": "Software",
+        "name": "框架",
+        "value": "OpenStack’s modular framework allows you to identify and deploy components depending on your needs."
+      },
+      {
+        "section": "Components",
+        "name": "组件数量",
+        "value": "26 components"
+      },
+      {
+        "section": "Components",
+        "name": "Compute",
+        "value": "Nova Compute Service; Zun Containers Service"
+      },
+      {
+        "section": "Components",
+        "name": "Storage",
+        "value": "Swift Object store; Storlets Computable object storage; Cinder Block Storage; Manila Shared filesystems"
+      },
+      {
+        "section": "Components",
+        "name": "Networking",
+        "value": "Neutron Networking; Octavia Load balancer; Designate DNS service"
+      },
+      {
+        "section": "Components",
+        "name": "Shared Services",
+        "value": "Keystone Identity service; Placement Placement service; Glance Image service; Barbican Key management"
+      },
+      {
+        "section": "Glossary",
+        "name": "许可证",
+        "value": "All OpenStack core projects are provided under the terms of the Apache License 2.0 license."
+      },
+      {
+        "section": "Releases",
+        "name": "发布周期",
+        "value": "OpenStack is developed and released around 6-month cycles. After the initial release, additional stable point releases will be released in each release series."
+      },
+      {
+        "section": "Releases",
+        "name": "2026.2 Hibiscus",
+        "value": "Maintained; Initial Release Date 2026-09-30; End Of Life estimated 2028-04-26"
+      }
+    ],
+    "summary": "OpenStack 官网软件页把它写成云操作系统，通过 API 管理数据中心的计算、存储和网络。核心项目使用 Apache License 2.0。组件页列出 26 个组件。发行页写明约每 6 个月一个版本，2026.2 Hibiscus 于 2026-09-30 首发并处于 Maintained。",
+    "basis": "忽略大小写后，库内 Openstack 与官网产品名 OpenStack 相同，不改名。定义取 https://www.openstack.org/software/，组件取组件页，许可证取官方术语表，发布周期和 Hibiscus 行取 releases.openstack.org。组件页还有 Hardware Lifecycle、Orchestration、Workload Provisioning、Application Lifecycle、Web frontends 等分组，本条已满 12 项，没有全部展开。历史版本 Austin 至 2025.1 的状态表没有写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.openstack.org/software/",
+      "https://www.openstack.org/software/project-navigator/openstack-components/",
+      "https://docs.openstack.org/glossary/common/glossary.html",
+      "https://releases.openstack.org/",
+      "https://governance.openstack.org/tc/reference/licensing.html",
+      "https://docs.openstack.org/install-guide/get-started-logical-architecture.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "Openstack",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 44953,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00254",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "Palo Alto Networks/Palo Alto Networks",
+    "series": "Palo Alto PAN-OS",
+    "model": "Palo Alto PAN-OS",
+    "disposition": "待核",
+    "official_model": "PAN-OS",
+    "source_kind": "官网",
+    "source_name": "Palo Alto Networks",
+    "page_url": "https://docs.paloaltonetworks.com/pan-os",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "PAN-OS 文档",
+        "name": "定义",
+        "value": "PAN-OS® is the software that runs all Palo Alto Networks® next-generation firewalls."
+      },
+      {
+        "section": "PAN-OS 文档",
+        "name": "内置识别",
+        "value": "By leveraging the key technologies that are built into PAN-OS natively—App-ID, Content-ID, Device-ID, and User-ID—you can have complete visibility and control of the applications in use across all users and devices in all locations all the time."
+      },
+      {
+        "section": "PAN-OS 文档",
+        "name": "威胁防护",
+        "value": "And, because inline ML and the application and threat signatures automatically reprogram your firewall with the latest intelligence, you can be assured that all traffic you allow is free of known and unknown threats."
+      },
+      {
+        "section": "PAN-OS Software",
+        "name": "App-ID",
+        "value": "PAN-OS ® includes App-ID ™, our patented traffic classification technology. It automatically discovers and controls new applications — even those that try to evade detection by masquerading as legitimate traffic, hopping ports or sneaking through firewalls under encryption."
+      },
+      {
+        "section": "PAN-OS Software",
+        "name": "Device-ID",
+        "value": "Device-ID™, a feature of PAN-OS, provides policy rules for devices regardless of changes to IP address or location."
+      },
+      {
+        "section": "PAN-OS Software",
+        "name": "Content-ID",
+        "value": "Content-ID provides comprehensive threat protection in a single scan of network traffic, optimizing your NGFW performance."
+      },
+      {
+        "section": "PAN-OS Software",
+        "name": "身份",
+        "value": "Cloud Identity Engine also helps aggregate and synchronize user information across identity providers, allowing consistent authentication and authorization of users, regardless of location and where user identity stores reside."
+      },
+      {
+        "section": "PAN-OS Software",
+        "name": "VPN",
+        "value": "Safeguard your data with PAN-OS post-Quantum VPNs that are based on open standards."
+      },
+      {
+        "section": "PAN-OS 文档",
+        "name": "当前版本入口",
+        "value": "Get Started with PAN-OS 12.2 Ceres!"
+      },
+      {
+        "section": "PAN-OS 文档",
+        "name": "API",
+        "value": "Harness the PAN-OS and Panorama XML API to power your integration and automation needs."
+      },
+      {
+        "section": "PAN-OS Upgrade Guide",
+        "name": "文档仍列出的版本",
+        "value": "Version 11.1 & Later; Version 11.0 (EoL); Version 10.2; Version 10.1 (EoL)"
+      },
+      {
+        "section": "PAN-OS 文档",
+        "name": "遥测",
+        "value": "PAN-OS can collect data about the health and configuration of your next-generation firewalls, as well as metrics related to threat prevention."
+      }
+    ],
+    "summary": "Palo Alto 文档把该软件写成 PAN-OS，运行于全部 Palo Alto Networks 下一代防火墙，内置 App-ID、Content-ID、Device-ID 和 User-ID。文档首页当前入口是 PAN-OS 12.2 Ceres。",
+    "basis": "docs.paloaltonetworks.com/pan-os 标题与首句产品名是 PAN-OS，注册商标写法是 PAN-OS®。库内 Palo Alto PAN-OS 多出的 Palo Alto 是厂商名，不是版本号或另一条产品线。官网型号记为 PAN-OS，原型号写入 alias。规格只取对该软件本身的说明。防火墙硬件规格书里的 PA 系列吞吐、会话数和接口没有写入。页面上的 Forrester、Gartner 评分和 ROI 数字没有写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://docs.paloaltonetworks.com/pan-os",
+      "https://www.paloaltonetworks.com/network-security/pan-os",
+      "https://www.paloaltonetworks.com/resources/datasheets/firewall-feature-overview-datasheet",
+      "https://www.paloaltonetworks.com/resources/datasheets/product-summary-specsheet"
+    ],
+    "alias": "Palo Alto PAN-OS; PAN-OS®",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "SW-00255",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "QNX/QNX",
+    "series": "QNX",
+    "model": "QNX",
+    "disposition": "系列级参数",
+    "official_model": "QNX Neutrino RTOS",
+    "source_kind": "官网",
+    "source_name": "QNX Software Systems",
+    "page_url": "https://www.qnx.com/products/intl/neutrino_rtos/",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "概述",
+        "name": "沿革",
+        "value": "Since 1980, manufacturers have relied on QNX® RTOS technology to power their mission-critical applications — everything from medical instruments and Internet routers to telematics devices, 9-1-1 call centers, process control applications, and air traffic control systems."
+      },
+      {
+        "section": "概述",
+        "name": "定位",
+        "value": "Time-tested and field-proven, the QNX Neutrino RTOS sets the industry standard for reliability, fault tolerance, and scalability."
+      },
+      {
+        "section": "概述",
+        "name": "微内核",
+        "value": "It's a true microkernel operating system. Under QNX Neutrino, every driver, application, protocol stack, and file system runs outside the kernel, in the safety of memory-protected user space."
+      },
+      {
+        "section": "概述",
+        "name": "故障隔离",
+        "value": "As a result, virtually any component can fail — and be automatically restarted — without affecting other components or the kernel."
+      },
+      {
+        "section": "High availability solution",
+        "name": "高可用",
+        "value": "Process watchdog for application monitoring and recovery, self healing inter-process communications, and restartable device drivers and operating system services"
+      },
+      {
+        "section": "Technology overview",
+        "name": "网络",
+        "value": "Essential networking technologies including IPv4, IPv6, IPSec, FTP, HTTP, SSH, Telnet and more"
+      },
+      {
+        "section": "Technology overview",
+        "name": "图形",
+        "value": "Advanced graphics with high performance direct-to-driver architecture 2D and 3D acceleration"
+      },
+      {
+        "section": "Technology overview",
+        "name": "Photon microGUI",
+        "value": "Photon microGUI — a full featured embedded graphical user interface"
+      },
+      {
+        "section": "Technology overview",
+        "name": "文件系统",
+        "value": "Integrated file systems for flash devices and rotating media"
+      },
+      {
+        "section": "System visibility",
+        "name": "开发环境",
+        "value": "Supported by QNX Momentics, the Eclipse based integrated development environment"
+      },
+      {
+        "section": "Scalability",
+        "name": "扩展",
+        "value": "Scale large or small using only the desired components\nTake advantage of built-in multiprocessing capabilities harness the power of multi-core processors\nSimplify the design of fault-tolerant clusters with built-in transparent distributed processing"
+      },
+      {
+        "section": "Portability",
+        "name": "处理器",
+        "value": "Maximize application portability with extensive support for the POSIX standard, which allows quick migration from Linux, Unix, and other open source programs\nTarget the best hardware platform for an embedded system and get up and running quickly with runtime support and BSPs for popular chipsets, including MIPS, PowerPC, SH-4, ARM, StrongArm, XScale, and x86"
+      }
+    ],
+    "summary": "QNX 官网概述页把现行实时系统写成 QNX Neutrino RTOS，微内核，驱动、应用、协议栈和文件系统跑在内核以外的内存保护空间。网络含 IPv4、IPv6、IPSec，并列出 POSIX 与多核。",
+    "basis": "库内型号是产品族名 QNX，没有 Neutrino、版本号或 Safety 后缀。qnx.com 该页标题是 QNX Neutrino RTOS Overview，正文同时使用 QNX® RTOS technology 与 the QNX Neutrino RTOS。页面没有把 QNX 4、Neutrino 和 QNX OS for Safety 分成型号列。下列是这一概述页的通用技术描述，所以记系列级参数。Neutrino 不是大小写、连字符或订货前缀差异，不把库内型号改成 QNX Neutrino RTOS。QNX Neutrino 7.1 用户指南里的 RAM 与 CPU 上限、QNX OS for Safety 和 QNX Hypervisor 的认证项没有写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.qnx.com/products/intl/neutrino_rtos/",
+      "https://qnx.com/developers/docs/7.1/com.qnx.doc.neutrino.user_guide/topic/limits_PlatformSpecific.html",
+      "https://www.qnx.com/download/feature.html?programid=8117"
+    ],
+    "alias": "QNX RTOS",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "QNX",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 44954,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00258",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "RT Linux/RT Link",
+    "series": "RT Linux",
+    "model": "RT Linux",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "厂商字段把 RT Linux 和 RT Link 写在一起，查到的 RTLinux、Linux 实时补丁和 RT-Link 不是同一个产品，本行不写规格。",
+    "basis": "库内厂商是 RT Linux/RT Link，型号是 RT Linux。Wind River 2007-02-20 新闻写的是 FSMLabs 的 RTLinux，硬实时内核与 Linux 并存，正文没有 RT Link（https://www.windriver.com/news/press/news-4261）。IEP 的 RT-Link 是 RTOS-UH 的 ROM 镜像链接器，不是操作系统（https://www.iep.de/en/download/PR/Rtlink.pdf）。RT-Thread 文档里的 RT-Link 是点对点链路协议。这几页都不能确认库内这一行是哪一个产品，不改名，不把 RTLinux 或 RT-Link 的参数写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.windriver.com/news/press/news-4261",
+      "http://www.ee.nmt.edu/~rison/ee352_spr12/Getting_Started_with_RTLinux.pdf",
+      "https://www.iep.de/en/download/PR/Rtlink.pdf",
+      "https://rtos-uh.eu/doce.htm",
+      "https://docs.aic-eec.com/recommended_by_aic/rt-thread-university-program/components/network-components/rt-link"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "SW-00259",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "RTOS/TMS320",
+    "series": "RTOS/TMS320",
+    "model": "RTOS/TMS320",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "TI 公开的实时内核叫 DSP/BIOS、SYS/BIOS 和 TI-RTOS，没有名为 RTOS/TMS320 的软件型号。相近页面不能确认是同一产品，本行不写规格。",
+    "basis": "库内厂商、系列和型号都是 RTOS/TMS320。TI 下载页把 SYS/BIOS 6.x 写成支持 MSP430、C28x、C64x+、C674x 和部分 Arm 的实时操作系统，DSP/BIOS 5.x 写成面向 DSP 的抢占式实时操作系统（https://software-dl.ti.com/dsps/dsps_public_sw/sdo_sb/targetcontent/bios/index.html）。TI-RTOS Kernel 用户指南写 SYS/BIOS 即 TI-RTOS Kernel，6.30 之前叫 DSP/BIOS。这些页面的产品名都不是 RTOS/TMS320。斜杠两侧是类别 RTOS 和芯片族 TMS320，不是两段订货码，也没有一份官方型号清单写明“没有这个型号”，不记删除候选。不把 DSP/BIOS 或 TI-RTOS 的规格写入本行。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://software-dl.ti.com/dsps/dsps_public_sw/sdo_sb/targetcontent/bios/index.html",
+      "https://software-dl.ti.com/dsps/dsps_public_sw/sdo_sb/targetcontent/dspbios/5_42_02_10/exports/docs/Bios_5_42_02_10_release_notes.html",
+      "https://software-dl.ti.com/dsps/dsps_public_sw/sdo_sb/targetcontent/sysbios/6_83_00_18/exports/bios_6_83_00_18/docs/Bios_User_Guide.pdf",
+      "https://software-dl.ti.com/dsps/dsps_public_sw/sdo_sb/targetcontent/bios/sysbios/6_21_02_19/exports/docs/docs/Bios_User_Guide.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  }
+]

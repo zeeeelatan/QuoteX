@@ -1,0 +1,82 @@
+[
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00195",
+    "manufacturer": "Nginx/Nginx",
+    "series": "Nginx",
+    "model": "Nginx"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00196",
+    "manufacturer": "OpenBSD/OpenBSD",
+    "series": "OpenBSD",
+    "model": "OpenBSD"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00197",
+    "manufacturer": "OpenBSD/OpenBSD",
+    "series": "OpenBSD",
+    "model": "OpenBSD 1.2"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00198",
+    "manufacturer": "OpenBSD/OpenBSD",
+    "series": "OpenBSD",
+    "model": "OpenBSD 2.0"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00253",
+    "manufacturer": "OpenWrt/OpenWrt",
+    "series": "OpenWrt",
+    "model": "OpenWrt"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00252",
+    "manufacturer": "Openstack/Openstack",
+    "series": "Openstack",
+    "model": "Openstack"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00254",
+    "manufacturer": "Palo Alto Networks/Palo Alto Networks",
+    "series": "Palo Alto PAN-OS",
+    "model": "Palo Alto PAN-OS"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00255",
+    "manufacturer": "QNX/QNX",
+    "series": "QNX",
+    "model": "QNX"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00258",
+    "manufacturer": "RT Linux/RT Link",
+    "series": "RT Linux",
+    "model": "RT Linux"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00259",
+    "manufacturer": "RTOS/TMS320",
+    "series": "RTOS/TMS320",
+    "model": "RTOS/TMS320"
+  }
+]
