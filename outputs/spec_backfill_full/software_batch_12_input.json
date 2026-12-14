@@ -1,0 +1,82 @@
+[
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00840",
+    "manufacturer": "微软/Micorosoft",
+    "series": "Windows",
+    "model": "Windows 98 Second"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00841",
+    "manufacturer": "微软/Micorosoft",
+    "series": "Windows",
+    "model": "Windows Me"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00842",
+    "manufacturer": "微软/Micorosoft",
+    "series": "Windows",
+    "model": "Windows RT"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00862",
+    "manufacturer": "微软/Micorosoft",
+    "series": "Windows Server",
+    "model": "Windows Server"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00788",
+    "manufacturer": "思杰/citrix",
+    "series": "Citrix",
+    "model": "Citrix"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00923",
+    "manufacturer": "思杰/citrix",
+    "series": "Virtual Apps and Desktops",
+    "model": "XenDesktop"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00771",
+    "manufacturer": "思爱普/SAP",
+    "series": "Sybase",
+    "model": "SAP ASE 16.0"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00772",
+    "manufacturer": "思爱普/SAP",
+    "series": "Sybase",
+    "model": "SAP ASE 16.0 SP01"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00773",
+    "manufacturer": "思爱普/SAP",
+    "series": "Sybase",
+    "model": "SAP ASE 16.0 SP02"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00774",
+    "manufacturer": "思爱普/SAP",
+    "series": "Sybase",
+    "model": "SAP ASE 16.0 SP03"
+  }
+]

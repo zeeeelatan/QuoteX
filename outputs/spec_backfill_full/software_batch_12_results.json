@@ -1,0 +1,691 @@
+[
+  {
+    "standard_id": "SW-00840",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "微软/Micorosoft",
+    "series": "Windows",
+    "model": "Windows 98 Second",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "微软 Source 把这款消费操作系统写成 Windows 98 Second Edition。库内少了 Edition，正文没有把 Windows 98 Second 单独列为型号，本行不写规格。",
+    "basis": "1999-06-10 的 Source 稿标题和正文产品名是 Microsoft Windows 98 Second Edition，也写作 Windows 98 Second Edition。1999-05-05 的 RTM 稿同样使用 Windows 98 Second Edition。库内 Windows 98 Second 与官网型号相比多出来的差别是单词 Edition，不是大小写、空格、连字符、全半角，也不是同一代的 Gen/V 写法、订货码前后缀或 ProLiant 这类产品族前缀，不改名。两篇稿的正文都没有把 Windows 98 Second 当作独立型号。learn.microsoft.com 的 windows-98 与 windows-98-second-edition 生命周期地址返回 404，support.microsoft.com/kb/182751 也返回 404。.NET Framework 技术参考把 Microsoft Windows 98 Second Edition 列成可安装 .NET 的操作系统，硬件表是 .NET 客户端的 Pentium 90 MHz 与 32 MB，不是这款操作系统自己的规格，不写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://news.microsoft.com/source/1999/06/10/microsoft-announces-immediate-availability-of-windows-98-second-edition/",
+      "https://news.microsoft.com/source/1999/05/05/microsoft-windows-98-second-edition-released-to-manufacturing/",
+      "https://learn.microsoft.com/en-us/lifecycle/products/windows-98",
+      "https://learn.microsoft.com/en-us/lifecycle/products/windows-98-second-edition",
+      "https://support.microsoft.com/kb/182751",
+      "https://learn.microsoft.com/en-us/previous-versions/dotnet/articles/ms994349(v=msdn.10)"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00841",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "微软/Micorosoft",
+    "series": "Windows",
+    "model": "Windows Me",
+    "disposition": "完全匹配",
+    "official_model": "Windows Me",
+    "source_kind": "官网",
+    "source_name": "Microsoft",
+    "page_url": "https://news.microsoft.com/source/2000/09/14/microsoft-announces-immediate-availability-of-windows-millennium-edition-windows-me/",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Source 2000-09-14",
+        "name": "产品名",
+        "value": "Microsoft Corp. today announced the immediate availability of Microsoft® Windows® Millennium Edition (Windows Me), the new operating system for home PC users."
+      },
+      {
+        "section": "Source 2000-09-14",
+        "name": "功能范围",
+        "value": "Windows Me delivers exciting technology advancements in the areas of PC health, digital media, home networking and the online experience."
+      },
+      {
+        "section": "Source 2000-09-14",
+        "name": "销售形态",
+        "value": "It is available for retail as a full version as well as an upgrade for users of Windows 95, Windows 98 and Windows 98 Second Edition. PC manufacturers are also offering the Windows Me operating system preinstalled on new consumer PCs."
+      },
+      {
+        "section": "Source 2000-09-14",
+        "name": "定位",
+        "value": "Windows Me was designed specifically with the home user in mind, and advancements are in response to customer feedback."
+      },
+      {
+        "section": "What's New in Windows Me",
+        "name": "PC health",
+        "value": "Windows Me provides an easier, more intuitive and stable computing experience. New features include System Restore, which enables users to roll back their PC software configuration to a date or time when it was working properly; System File Protection, which prevents the accidental or unauthorized overwriting of critical system files; and AutoUpdate, which can automatically download important Microsoft updates without user intervention."
+      },
+      {
+        "section": "What's New in Windows Me",
+        "name": "Digital media",
+        "value": "Windows Me provides advancements in each of these areas with features such as Windows Image Acquisition (WIA), which helps users transfer digital images from digital cameras, scanners and other WIA-compliant devices; Windows Movie Maker, which provides users with the tools to digitally edit, save and share home videos; Windows Media™ Player 7, which offers one powerful, easy-to-use place where users can find, organize and play digital media; and DirectPlay® Voice Chat, which allows PC gamers to talk with one another across the Internet during gameplay."
+      },
+      {
+        "section": "What's New in Windows Me",
+        "name": "Home networking",
+        "value": "Windows Me further enables the “connected home” through the Home Networking Wizard, a feature that helps users quickly and easily find shared resources and connect them; improved Internet Connection Sharing technology; simplified USB networking; and the first implementation of Universal Plug and Play technology in a Microsoft product."
+      },
+      {
+        "section": "What's New in Windows Me",
+        "name": "Online experience",
+        "value": "Windows Me includes Microsoft Internet Explorer 5.5 technologies, which add print preview functionality, core reliability and performance enhancements to improve the home Internet experience."
+      },
+      {
+        "section": "Pricing and Availability",
+        "name": "语言",
+        "value": "Windows Me is available today in 14 languages and will be delivered in a total of 28 languages within 90 days — the fastest worldwide availability to date."
+      },
+      {
+        "section": "Pricing and Availability",
+        "name": "估计零售价",
+        "value": "The estimated retail price for Windows Me is $209 (U.S.) for the full version and $109 (U.S.) for a version upgrade from Windows 95. Between now and Jan. 15, 2001, users of Windows 98 and Windows 98 Second Edition can acquire the Windows Me Promotional Step-Up for $59.95, after which the $109 price prevails."
+      }
+    ],
+    "summary": "微软 2000-09-14 的 Source 稿把该系统写成 Windows Millennium Edition (Windows Me)，面向家庭 PC，包含 System Restore、System File Protection、Windows Movie Maker、Windows Media Player 7 和 Internet Explorer 5.5。",
+    "basis": "发布稿标题与正文括号里的简称就是 Windows Me，忽略大小写后与库内型号相同。全称 Windows Millennium Edition 写入 alias。规格抄自这篇可用性公告的产品定义和 What’s New 四段。生命周期页 windows-me、windows-millennium-edition 以及 KB 253695 均返回 404，公告里没有处理器、内存和磁盘的最低配置，这些数字没有从别处补入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://news.microsoft.com/source/2000/09/14/microsoft-announces-immediate-availability-of-windows-millennium-edition-windows-me/",
+      "https://news.microsoft.com/source/2000/06/19/microsoft-windows-millennium-edition-released-to-manufacturing/",
+      "https://learn.microsoft.com/en-us/lifecycle/products/windows-me",
+      "https://learn.microsoft.com/en-us/lifecycle/products/windows-millennium-edition",
+      "https://support.microsoft.com/kb/253695"
+    ],
+    "alias": "Windows Millennium Edition; Microsoft Windows Millennium Edition",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00842",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "微软/Micorosoft",
+    "series": "Windows",
+    "model": "Windows RT",
+    "disposition": "完全匹配",
+    "official_model": "Windows RT",
+    "source_kind": "官网",
+    "source_name": "Microsoft",
+    "page_url": "https://learn.microsoft.com/en-us/lifecycle/products/windows-rt",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Microsoft Lifecycle",
+        "name": "策略",
+        "value": "Windows RT follows the Fixed Lifecycle Policy."
+      },
+      {
+        "section": "Microsoft Lifecycle",
+        "name": "Editions",
+        "value": "This applies to the following editions: 8.1"
+      },
+      {
+        "section": "Microsoft Lifecycle",
+        "name": "时区",
+        "value": "Support dates are shown in the Pacific Time Zone (PT) - Redmond, WA, USA."
+      },
+      {
+        "section": "Support Dates",
+        "name": "Windows RT",
+        "value": "Listing: Windows RT | Start Date: 10/30/2012 8:00:00 AM | Mainstream End Date: 1/10/2018 6:59:59 AM | Extended End Date: 1/11/2023 6:59:59 AM"
+      },
+      {
+        "section": "Releases",
+        "name": "Windows RT 8.1",
+        "value": "Version: Windows RT 8.1 | Start Date: 11/13/2013 8:00:00 AM | End Date: 1/11/2023 6:59:59 AM"
+      },
+      {
+        "section": "Releases",
+        "name": "Windows RT",
+        "value": "Version: Windows RT | Start Date: 10/30/2012 8:00:00 AM | End Date: 1/13/2016 6:59:59 AM"
+      }
+    ],
+    "summary": "微软生命周期页的产品名是 Windows RT，固定生命周期。产品行的延长支持到 2023-01-11；发行表里单独一行 Windows RT 的结束日是 2016-01-13，Windows RT 8.1 到 2023-01-11。",
+    "basis": "生命周期页标题和 Listing 都是 Windows RT，忽略大小写后与库内型号相同。同一页 Editions 只写 8.1，Releases 表同时有 Windows RT 与 Windows RT 8.1 两行，两行日期都按原文分开抄，没有把 8.1 的结束日改写成原版 Windows RT 的唯一日期。support.microsoft.com 上旧的 Windows RT disclaimer 地址现已 301 到一篇不出现 Windows RT 的“不受支持的 Windows”说明，那篇的应用范围是 Windows XP 到 Windows 10，不写入。硬件认证页把 ARMv7 等条款同时标成 Windows 8 Client ARM (Windows RT) 和 Windows 8.1 Client ARM (Windows RT 8.1)，两款共用，不抄入本行。Surface RT 是硬件型号，其内存和屏幕没有写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://learn.microsoft.com/en-us/lifecycle/products/windows-rt",
+      "https://support.microsoft.com/en-us/windows/windows-rt-disclaimer-30b271f5-56f3-c858-bd8c-6348021e0b53",
+      "https://learn.microsoft.com/en-us/previous-versions/windows/hardware/cert-program/windows-hardware-certification-requirements-for-client-and-server-systems",
+      "https://support.microsoft.com/en-us/surface/models/surface-rt-specifications"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00862",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "微软/Micorosoft",
+    "series": "Windows Server",
+    "model": "Windows Server",
+    "disposition": "完全匹配",
+    "official_model": "Windows Server",
+    "source_kind": "官网",
+    "source_name": "Microsoft",
+    "page_url": "https://learn.microsoft.com/en-us/windows-server/get-started/overview",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "What is Windows Server?",
+        "name": "定义",
+        "value": "Windows Server is Microsoft's enterprise server platform that enables organizations to run and secure applications, services, and workloads across on-premises, hybrid, and cloud environments."
+      },
+      {
+        "section": "Why choose Windows Server?",
+        "name": "Mixed environments",
+        "value": "Unified management of Windows, Linux, and container workloads."
+      },
+      {
+        "section": "Why choose Windows Server?",
+        "name": "Enterprise integration",
+        "value": "Seamless integration with SQL Server, System Center, Exchange, SharePoint, Project, and existing Windows infrastructure."
+      },
+      {
+        "section": "Why choose Windows Server?",
+        "name": "Flexible licensing",
+        "value": "Choose between pay-as-you-go, perpetual, or subscription-based licensing."
+      },
+      {
+        "section": "Editions",
+        "name": "版本划分",
+        "value": "Windows Server offers two editions designed for different scales and virtualization needs:"
+      },
+      {
+        "section": "Editions",
+        "name": "Standard virtualization rights",
+        "value": "2 virtual machines plus one Hyper-V host per license"
+      },
+      {
+        "section": "Editions",
+        "name": "Datacenter virtualization rights",
+        "value": "Unlimited virtual machines plus one Hyper-V host per license"
+      },
+      {
+        "section": "Where can you deploy Windows Server?",
+        "name": "部署位置",
+        "value": "You can deploy Windows Server in the cloud, in your datacenter, or as a hybrid solution at the edge across different environments."
+      },
+      {
+        "section": "Installation options",
+        "name": "Server Core",
+        "value": "Minimal installation without graphical interface. Managed via PowerShell, SConfig, or remote tools. Offers smaller footprint, reduced attack surface, and better performance."
+      },
+      {
+        "section": "Installation options",
+        "name": "Server with Desktop Experience",
+        "value": "Full installation with standard Windows desktop and all GUI management tools. Provides familiar interface and local graphical management."
+      }
+    ],
+    "summary": "微软概述页把该产品称为 Windows Server，定义为企业服务器平台。概述中的两个版本是 Standard 与 Datacenter，虚拟机权利分别是每许可证 2 台和不受限；安装选项为 Server Core 与带桌面体验。",
+    "basis": "概述页标题是 What is Windows Server?，首句产品名就是 Windows Server，忽略大小写后与库内型号相同。页首提示另见 What's new in Windows Server 2025。240-TB RAM、2,048 virtual processors、Hotpatch、SMB over QUIC 写在新特性小节并指向 2025，没有写入。locks-and-limits 页要先选择发行版，打开后是 Windows Server 2025 的套接字、内存和容器上限，那些数字没有写入。版本权利按概述页当前对 Standard 与 Datacenter 的原文抄，页面没有按 2008、2012、2016、2019、2022、2025 分列。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://learn.microsoft.com/en-us/windows-server/get-started/overview",
+      "https://learn.microsoft.com/en-us/windows-server/get-started/editions-comparison",
+      "https://learn.microsoft.com/en-us/windows-server/get-started/locks-limits",
+      "https://www.microsoft.com/en-us/windows-server",
+      "https://www.microsoft.com/en-us/licensing/product-licensing/windows-server"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00788",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "思杰/citrix",
+    "series": "Citrix",
+    "model": "Citrix",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "Citrix 官网把 Citrix 用作公司和平台名。平台下的软件是 Citrix DaaS、Virtual Apps and Desktops、NetScaler、XenServer 等，没有名为 Citrix 的单一软件型号。",
+    "basis": "citrix.com 首页写 Trust Citrix 和 Citrix Platform Flex，导航列出 Citrix DaaS、Citrix Endpoint Management、Citrix NetScaler、Citrix XenServer、Citrix SecurAccess 等产品。订阅对照页写 These subscriptions combine the best capabilities of Citrix DaaS, Citrix Virtual Apps and Desktops, NetScaler, and Citrix Security。这些页面的型号都不是单独的 Citrix。同批 SW-00923 的型号是 XenDesktop，不把 2012 年 XenDesktop 彩页或现行 DaaS 功能矩阵写入本行，也不改名。没有看到一份官方型号清单声明不存在这个字符串，字符串本身也不是两段订货码粘连，不记删除候选。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.citrix.com/",
+      "https://www.citrix.com/platform/citrix-app-and-desktop-virtualization/feature-matrix",
+      "https://www.citrix.com/platform/citrix-app-and-desktop-virtualization",
+      "https://www.citrix.com/platform/netscaler",
+      "https://www.citrix.com/content/dam/citrix/en_us/documents/downloads/xendesktop/DataSheet_XenDesktop.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00923",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "思杰/citrix",
+    "series": "Virtual Apps and Desktops",
+    "model": "XenDesktop",
+    "disposition": "完全匹配",
+    "official_model": "XenDesktop",
+    "source_kind": "官网",
+    "source_name": "Citrix",
+    "page_url": "https://www.citrix.com/content/dam/citrix/en_us/documents/downloads/xendesktop/DataSheet_XenDesktop.pdf",
+    "pdf_url": "https://www.citrix.com/content/dam/citrix/en_us/documents/downloads/xendesktop/DataSheet_XenDesktop.pdf",
+    "fields": [
+      {
+        "section": "Citrix XenDesktop Datasheet",
+        "name": "定义",
+        "value": "Citrix® XenDesktop® transforms Windows desktops and apps into a cloud service available to any user, any device, anywhere."
+      },
+      {
+        "section": "Citrix XenDesktop Datasheet",
+        "name": "交付范围",
+        "value": "XenDesktop quickly and securely delivers any type of virtual desktop or Windows, web and SaaS application to any PC, Mac, tablet, smartphone, laptop or thin client—all with a high definition user experience."
+      },
+      {
+        "section": "Desktops",
+        "name": "Pooled VDI desktop",
+        "value": "Leverages a single OS image to create multiple thin-provisioned or streamed desktops. Optionally uses a Personal vDisk to maintain application, profile and data differences that are not part of the base image for a persistent “personal” desktop replacing the need for most dedicated desktops. Edition: All Editions"
+      },
+      {
+        "section": "Desktops",
+        "name": "Dedicated VDI desktop",
+        "value": "A single desktop virtual machine per user exists on a host in the datacenter allowing users to access their own individual desktop apps and data, and make customizations through any device. Edition: All Editions"
+      },
+      {
+        "section": "Desktops",
+        "name": "Hosted shared desktop",
+        "value": "Multiple user sessions sharing a single, locked-down Windows Server environment running in the datacenter and accessing a core set of apps. 6-10X more desktops per host as compared to VDI. Edition: Enterprise and Platinum"
+      },
+      {
+        "section": "Supports any device",
+        "name": "客户端",
+        "value": "Windows, Mac OS, Linux, Android, iOS, BlackBerry"
+      },
+      {
+        "section": "High-definition user experience",
+        "name": "Multimedia support",
+        "value": "Server or client-based rendering of multimedia content including Flash, Windows Media, and AVI multimedia playback over connections with as much as 300 ms of latency. Edition: All Editions"
+      },
+      {
+        "section": "High-definition user experience",
+        "name": "Multi stream protocol",
+        "value": "Traffic prioritization delivered by splitting virtual desktop traffic into 5 different streams—real time, interactive, background, bulk and RTP traffic. Edition: All Editions"
+      },
+      {
+        "section": "Security Features",
+        "name": "Traffic encryption",
+        "value": "Support for Transport Layer Security (TLS), Secure Socket Layer (SSL), and Advanced Encryption Standards (AES). Edition: All Editions"
+      },
+      {
+        "section": "Security Features",
+        "name": "Centralized data control",
+        "value": "Manage data flow so that only screen updates, mouse clicks and keystrokes—not data—traverse the network. Edition: All Editions"
+      },
+      {
+        "section": "Virtual Infrastructure",
+        "name": "Hypervisor",
+        "value": "XenServer Hypervisor (included): Create highly scalable, manageable and agile virtual infrastructures with Citrix XenServer, Enterprise Edition. VMware Sphere, Microsoft Hyper-V (supported): Support Microsoft and VMware platforms. Edition: All Editions"
+      },
+      {
+        "section": "Virtual Infrastructure",
+        "name": "SCVMM",
+        "value": "Manage virtual-machine infrastructure including XenServer. A cost-effective solution certified to scale to 2000 Hyper-V VMs per instance of SCVMM. Microsoft System Center Virtual Machine Manager (SCVMM) support–2007, 2012. Edition: All Editions"
+      }
+    ],
+    "summary": "Citrix 彩页产品名是 XenDesktop，把 Windows 桌面和应用做成可交付到 PC、Mac、平板、手机和瘦客户机的服务。桌面形态含池化 VDI、专用 VDI 和托管共享桌面，流量分成 5 条流，并写明可扩到每个 SCVMM 实例 2000 台 Hyper-V 虚拟机。",
+    "basis": "彩页页眉是 Citrix XenDesktop，开篇产品名是 Citrix® XenDesktop®，正文主语是 XenDesktop。忽略大小写后，库内型号与 XenDesktop 相同，厂商名前缀 Citrix 写入 alias。PDF 文末版权是 ©2012，正文没有 7.6、7.15 这类版本号。XenApp and XenDesktop 7.15 LTSR 的系统要求页是后一发行版，其中 Delivery Controller 5 GB RAM、评估环境 5 GB RAM 等数字没有写入。现行 Citrix Virtual Apps and Desktops 与 Citrix DaaS 是更名后的产品页，不把它们的要求抄到本行。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.citrix.com/content/dam/citrix/en_us/documents/downloads/xendesktop/DataSheet_XenDesktop.pdf",
+      "https://docs.citrix.com/en-us/xenapp-and-xendesktop/7-15-ltsr/system-requirements",
+      "https://docs.citrix.com/en-us/xenapp-and-xendesktop/7-15-ltsr/technical-overview.html",
+      "https://docs.citrix.com/en-us/citrix-virtual-apps-desktops/system-requirements",
+      "https://docs.citrix.com/en-us/citrix-daas/overview.html"
+    ],
+    "alias": "Citrix XenDesktop; Citrix® XenDesktop®",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00771",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "思爱普/SAP",
+    "series": "Sybase",
+    "model": "SAP ASE 16.0",
+    "disposition": "完全匹配",
+    "official_model": "SAP ASE 16.0",
+    "source_kind": "官网",
+    "source_name": "SAP",
+    "page_url": "https://help.sap.com/doc/8dae0437921f4fe8af4eaccad28b040e/16.0.2.0/en-US/SAP_ASE_Whats_New_en.pdf",
+    "pdf_url": "https://help.sap.com/doc/8dae0437921f4fe8af4eaccad28b040e/16.0.2.0/en-US/SAP_ASE_Whats_New_en.pdf",
+    "fields": [
+      {
+        "section": "Version 16.0",
+        "name": "版本",
+        "value": "SAP® Adaptive Server® Enterprise version 16.0 introduces new features and enhancements."
+      },
+      {
+        "section": "4.1 Increased Data Availability with Partition Locking",
+        "name": "分区锁",
+        "value": "The new partition-level locking feature increases data availability by providing locking to a finer granularity, which allows access to other partitions for concurrent DDL and DML statements."
+      },
+      {
+        "section": "4.2 CIS Support for HANA Server",
+        "name": "HANA",
+        "value": "SAP ASE version 16.0 adds the native ODBC interface to the Component Integration Services (CIS) so you can connect directly to a Hana server from SAP ASE."
+      },
+      {
+        "section": "4.3 Relaxed Query Limits",
+        "name": "查询限制",
+        "value": "SAP ASE 16.0 increases some column and table restrictions."
+      },
+      {
+        "section": "4.4 Query Plan Optimization with Star Joins",
+        "name": "use fact_table",
+        "value": "SAP ASE 16.0 introduces the use fact_table abstract plan hint, which specifies the central fact table in a star join query and triggers special query plan optimization strategies for the star join query."
+      },
+      {
+        "section": "4.6 Full-Text Auditing",
+        "name": "全文审计",
+        "value": "SAP ASE versions 16.0 and later support full-text DML auditing, printing parameter names and values with sensitive parameters masked for DML when you enable the DML auditing options (including <table_access> and <view_access>)."
+      },
+      {
+        "section": "4.10 Index Compression",
+        "name": "索引压缩",
+        "value": "Index compression supports: Index leaf page compression; Both DOL and APL index leaf page formats; Compression at the table, index, and local index partition levels."
+      },
+      {
+        "section": "4.12 Full Database Encryption",
+        "name": "整库加密",
+        "value": "SAP ASE version 16.0 introduces the ability to encrypt entire databases, providing protection for an entire database without affecting existing applications. Once you encrypt a database, all of its data, indexes, and transaction logs become encrypted. Earlier versions of SAP ASE allow only column encryption."
+      },
+      {
+        "section": "4.15 Multiple Triggers",
+        "name": "多触发器",
+        "value": "Create multiple triggers, as well as specify the order in which the triggers are fired after statement execution."
+      },
+      {
+        "section": "Windows Installation Guide 16.0.0.0 / Table 2",
+        "name": "Windows X64",
+        "value": "Windows 2008 R2 Service Pack 1 | Intel Xeon EM64T; AMD Opteron | TCP; Named pipes (not supported for LDAP server connections)\nWindows 2012"
+      },
+      {
+        "section": "Windows Installation Guide 16.0.0.0",
+        "name": "内存",
+        "value": "Minimum RAM for SAP ASE – 127MB\nMinimum RAM per additional user, with default stack size, packet size, and user log cache size – 83KB\nDefault user stack size – 73KB"
+      },
+      {
+        "section": "Windows Installation Guide 16.0.0.0 / Table 3",
+        "name": "磁盘",
+        "value": "SAP ASE typical installation | Windows 64 | 500MB\nDefault databases created during installation, with SAP ASE using a 4K page size | 306MB\nTotal | 656MB"
+      }
+    ],
+    "summary": "SAP What's New 的 Version 16.0 一节把该版本写成 SAP Adaptive Server Enterprise version 16.0，并在正文使用 SAP ASE 16.0。这一版加入分区锁、整库加密、索引压缩和到 HANA 的 ODBC。Windows 安装指南写明最低 127MB 内存，典型安装加 4K 页默认库共 656MB。",
+    "basis": "What's New（帮助门户版本 16.0.2.0，封面为 SAP Adaptive Server Enterprise 16.0 SP02）第 4 节标题是 Version 16.0，开篇为 SAP® Adaptive Server® Enterprise version 16.0，正文有 SAP ASE 16.0 与 SAP ASE version 16.0。忽略大小写后，库内型号与 SAP ASE 16.0 相同。只抄第 4 节。第 2 节 Version 16.0 SP02 和第 3 节 Version 16.0 SP01 没有写入。Windows 内存和磁盘取自封面为 SAP Adaptive Server Enterprise 16.0、文档日期 March 15 2015 的 16.0.0.0 安装指南 Table 2 与 Table 3，不把 SP02 指南里的 Windows 2012 R2 或 Linux 指南里每用户约 324KB 写进这一行。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://help.sap.com/doc/8dae0437921f4fe8af4eaccad28b040e/16.0.2.0/en-US/SAP_ASE_Whats_New_en.pdf",
+      "https://help.sap.com/doc/a0088adba21446d5a170d15ceedb6934/16.0.0.0/en-US/SAP_ASE_Installation_Guide_Windows_en.pdf",
+      "https://help.sap.com/doc/648ebc82a39147e88c7501740b053190/16.0.1.0/en-US/SAP_ASE_Installation_Guide_Linux_en.pdf",
+      "https://help.sap.com/doc/5f8c23557c0a4831bb191f0378647d41/16.0.3.0/en-US/SAP_ASE_Whats_New_en.pdf"
+    ],
+    "alias": "SAP Adaptive Server Enterprise 16.0; SAP® Adaptive Server® Enterprise version 16.0",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00772",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "思爱普/SAP",
+    "series": "Sybase",
+    "model": "SAP ASE 16.0 SP01",
+    "disposition": "完全匹配",
+    "official_model": "SAP ASE 16.0 SP01",
+    "source_kind": "官网",
+    "source_name": "SAP",
+    "page_url": "https://help.sap.com/doc/648ebc82a39147e88c7501740b053190/16.0.1.0/en-US/SAP_ASE_Installation_Guide_Linux_en.pdf",
+    "pdf_url": "https://help.sap.com/doc/648ebc82a39147e88c7501740b053190/16.0.1.0/en-US/SAP_ASE_Installation_Guide_Linux_en.pdf",
+    "fields": [
+      {
+        "section": "Version 16.0 SP01",
+        "name": "版本",
+        "value": "SAP Adaptive Server Enterprise version 16.0 SP01 introduces new features and enhancements"
+      },
+      {
+        "section": "Version 16.0 SP01",
+        "name": "Dynamic Histograms",
+        "value": "Dynamic histograms allow you to specify columns for which a new range cell is dynamically maintained at the end of an existing histogram. For DML operations on this column, the new range cell includes the maximum value and dynamically maintains a row count. The boundaries of the original cells of the histogram remain unchanged, but the weights of the original cells are proportionally decreased as the weight of the new cell is increased."
+      },
+      {
+        "section": "Version 16.0 SP01",
+        "name": "Mount and Unmount Encrypted Databases",
+        "value": "Mount and unmount encrypted databases the same as mounting unencrypted databases (the master key and database encryption keys stored in the master database must be the same). Earlier versions of SAP ASE did not allow you to mount or unmount encrypted databases."
+      },
+      {
+        "section": "Linux Installation Guide 16.0.1.0",
+        "name": "处理器",
+        "value": "SAP ASE supports Pentium and higher chip sets."
+      },
+      {
+        "section": "Linux Installation Guide 16.0.1.0 / Table 2",
+        "name": "Red Hat",
+        "value": "x86_64 processor (Intel Xeon with EM64T) | Red Hat Enterprise Linux Server release 6.1 (Santiago) | Recommended RAM 1GB | kernel-2.6.32-71.el6.x86_64; glibc-2.12-1.7.el6.x86_64; compat-glibc-2.5-46.2.x86_64"
+      },
+      {
+        "section": "Linux Installation Guide 16.0.1.0 / Table 2",
+        "name": "SuSE",
+        "value": "x86_64 processor (AMD Opteron or Intel Xeon with EM64T) | SuSE Linux Enterprise Server 11 (x86_64); version 11 patch level 0 | Recommended RAM 1GB | kernel-2.6.27.19-5.1; glibc-2.9-13.2"
+      },
+      {
+        "section": "Linux Installation Guide 16.0.1.0",
+        "name": "最低内存",
+        "value": "Minimum RAM required for SAP ASE, with default stack size, packet size, and user log cache size – 127 MB"
+      },
+      {
+        "section": "Linux Installation Guide 16.0.1.0",
+        "name": "每用户内存",
+        "value": "Minimum RAM per additional user – approximately 324KB"
+      },
+      {
+        "section": "Linux Installation Guide 16.0.1.0",
+        "name": "用户栈",
+        "value": "Default user stack size – 128KB"
+      },
+      {
+        "section": "Linux Installation Guide 16.0.1.0 / Table 3",
+        "name": "典型安装",
+        "value": "SAP ASE typical installation | Linux X64 Requirements 921MB | Linux X64 PSeries Requirements 1092MB"
+      },
+      {
+        "section": "Linux Installation Guide 16.0.1.0 / Table 3",
+        "name": "默认数据库",
+        "value": "Default databases created during installation | Linux X64 Requirements 306MB | Linux X64 PSeries Requirements 164MB"
+      },
+      {
+        "section": "Linux Installation Guide 16.0.1.0 / Table 3",
+        "name": "合计",
+        "value": "Total | Linux X64 Requirements 1071MB | Linux X64 PSeries Requirements 1256MB"
+      }
+    ],
+    "summary": "What's New 第 3 节把该服务包写成 SAP Adaptive Server Enterprise version 16.0 SP01，新增动态直方图，并允许挂载加密数据库。Linux 安装指南 16.0.1.0 写明最低 127 MB，每增加用户约 324KB，x64 典型安装合计 1071MB。",
+    "basis": "Linux 安装指南封面是 SAP Adaptive Server Enterprise 16.0 SP01，文档日期 December 11 2015，帮助门户版本 16.0.1.0。正文有 Upgrade to SAP ASE 16.0 SP01、Once you upgrade to SAP ASE 16.0 SP01，以及 SAP ASE 16.0 SP01 requires SySAM 2.3 or later。忽略大小写后，库内型号与 SAP ASE 16.0 SP01 相同。动态直方图和加密库挂载摘自 What's New 16.0.2.0 第 3 节，该节标题是 Version 16.0 SP01，开篇是 SAP Adaptive Server Enterprise version 16.0 SP01；这份 What's New 的封面是 16.0 SP02，正文没有紧凑写法 SAP ASE 16.0 SP01，所以不把第 2 节 SP02 和第 4 节 Version 16.0 写入。内存、操作系统和磁盘只抄这份 Linux 指南，不把 Windows 指南里每用户 83KB 并进来。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://help.sap.com/doc/648ebc82a39147e88c7501740b053190/16.0.1.0/en-US/SAP_ASE_Installation_Guide_Linux_en.pdf",
+      "https://help.sap.com/doc/8dae0437921f4fe8af4eaccad28b040e/16.0.2.0/en-US/SAP_ASE_Whats_New_en.pdf",
+      "https://help.sap.com/doc/a0088adba21446d5a170d15ceedb6934/16.0.0.0/en-US/SAP_ASE_Installation_Guide_Windows_en.pdf",
+      "https://help.sap.com/doc/dce35834c7364bf2b9a12055226d8105/16.0.2.5/en-US/SAP_ASE_Installation_Guide_Windows_en.pdf"
+    ],
+    "alias": "SAP Adaptive Server Enterprise 16.0 SP01; SAP Adaptive Server Enterprise version 16.0 SP01",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00773",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "思爱普/SAP",
+    "series": "Sybase",
+    "model": "SAP ASE 16.0 SP02",
+    "disposition": "完全匹配",
+    "official_model": "SAP ASE 16.0 SP02",
+    "source_kind": "官网",
+    "source_name": "SAP",
+    "page_url": "https://help.sap.com/doc/8dae0437921f4fe8af4eaccad28b040e/16.0.2.0/en-US/SAP_ASE_Whats_New_en.pdf",
+    "pdf_url": "https://help.sap.com/doc/8dae0437921f4fe8af4eaccad28b040e/16.0.2.0/en-US/SAP_ASE_Whats_New_en.pdf",
+    "fields": [
+      {
+        "section": "Version 16.0 SP02",
+        "name": "版本",
+        "value": "SAP ASE version 16.0 SP02, built on the foundation of the SAP ASE version 16.0, expands the capabilities of extreme online transaction processing (XOLTP) by focusing on performance, availability and ease of use, as well as further integration with SAP HANA and SAP Business Suite."
+      },
+      {
+        "section": "Version 16.0 SP02",
+        "name": "MemScale",
+        "value": "SAP ASE version 16.0 SP02 offers reduced latency and improved throughput through features such as in-memory computing and intelligent data placement. Transactions and queries run faster with support for hardware-based locking, compiled queries, lockless data cache, latch free indexes, and temperature-based data management. A majority of these features are available through the SAP ASE database MemScale option."
+      },
+      {
+        "section": "Version 16.0 SP02",
+        "name": "always-on",
+        "value": "Additionally, a new unified high-availability and disaster recovery (HA/DR) architecture enhances system availability by delivering continuity of service and zero data loss within one powerful and straightforward solution. These capabilities are delivered as part of SAP ASE database always-on option."
+      },
+      {
+        "section": "Version 16.0 SP02",
+        "name": "Workload Analyzer",
+        "value": "The SAP ASE workload analyzer option allows you to capture, analyze, and replay the production workload in a non-disruptive manner. You can capture a workload on your production system, replay it on a testing environment, and quickly analyze the impact configuration changes may have on application performance."
+      },
+      {
+        "section": "Version 16.0 SP02",
+        "name": "Database MemScale Option",
+        "value": "The Database MemScale option contains a set of features such as Latch-Free Indexes, Simplified Native Access Plan, and Transactional Memory. These features offer increased throughput and reduced latency for OLTP workloads and reporting queries."
+      },
+      {
+        "section": "Version 16.0 SP02",
+        "name": "Latch-Free Indexes",
+        "value": "Allows you to create indexes that do not require latches during traversals or scans, which can reduce contention."
+      },
+      {
+        "section": "Windows Installation Guide / Table 3",
+        "name": "Windows X64",
+        "value": "Windows 2008 R2 Service Pack 1 | Intel Xeon EM64T; AMD Opteron | TCP; Named pipes (not supported for LDAP server connections)\nWindows 2012 R2"
+      },
+      {
+        "section": "Windows Installation Guide",
+        "name": "内存",
+        "value": "Minimum RAM for SAP ASE – 127MB\nMinimum RAM per additional user, with default stack size, packet size, and user log cache size – 83KB\nDefault user stack size – 73KB"
+      },
+      {
+        "section": "Windows Installation Guide / Table 4",
+        "name": "磁盘",
+        "value": "SAP ASE typical installation | Windows 64 | 500MB\nDefault databases created during installation, with SAP ASE using a 4K page size | 306MB\nTotal | 656MB"
+      }
+    ],
+    "summary": "What's New 封面是 SAP Adaptive Server Enterprise 16.0 SP02。正文把该服务包写成 SAP ASE version 16.0 SP02，并出现 SAP ASE 16.0 SP02。这一版展开 XOLTP，MemScale 含无闩锁索引，另有 always-on 与工作负载捕获回放。Windows 指南的操作系统行是 Windows 2008 R2 SP1 和 Windows 2012 R2。",
+    "basis": "What's New 帮助门户版本 16.0.2.0，封面原文是 SAP Adaptive Server Enterprise 16.0 SP02，文档日期 2015-09-03。第 2 节开篇是 SAP ASE version 16.0 SP02。同一 PDF 另有 SAP ASE 16.0 SP02 and later。忽略大小写后，库内型号与 SAP ASE 16.0 SP02 相同。只抄第 2 节，不抄第 3 节 SP01 和第 4 节 Version 16.0。Windows 要求取自封面同为 SAP Adaptive Server Enterprise 16.0 SP02 的安装指南，帮助门户路径版本是 16.0.2.5，文档版本 1.3，日期 2016-12-20。系统要求节写 Before installing SAP ASE version 16.0 SP02，Table 3 的操作系统是 Windows 2008 R2 Service Pack 1 与 Windows 2012 R2，与 16.0 初版指南中的 Windows 2012 不同。补丁表里的 Windows 7 SP1 没有当成服务器操作系统写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://help.sap.com/doc/8dae0437921f4fe8af4eaccad28b040e/16.0.2.0/en-US/SAP_ASE_Whats_New_en.pdf",
+      "https://help.sap.com/doc/dce35834c7364bf2b9a12055226d8105/16.0.2.5/en-US/SAP_ASE_Installation_Guide_Windows_en.pdf",
+      "https://help.sap.com/doc/a0088adba21446d5a170d15ceedb6934/16.0.0.0/en-US/SAP_ASE_Installation_Guide_Windows_en.pdf",
+      "https://help.sap.com/doc/648ebc82a39147e88c7501740b053190/16.0.1.0/en-US/SAP_ASE_Installation_Guide_Linux_en.pdf"
+    ],
+    "alias": "SAP Adaptive Server Enterprise 16.0 SP02; SAP ASE version 16.0 SP02",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00774",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "思爱普/SAP",
+    "series": "Sybase",
+    "model": "SAP ASE 16.0 SP03",
+    "disposition": "完全匹配",
+    "official_model": "SAP ASE 16.0 SP03",
+    "source_kind": "官网",
+    "source_name": "SAP",
+    "page_url": "https://help.sap.com/doc/5f8c23557c0a4831bb191f0378647d41/16.0.3.0/en-US/SAP_ASE_Whats_New_en.pdf",
+    "pdf_url": "https://help.sap.com/doc/5f8c23557c0a4831bb191f0378647d41/16.0.3.0/en-US/SAP_ASE_Whats_New_en.pdf",
+    "fields": [
+      {
+        "section": "Version 16.0 SP03",
+        "name": "版本",
+        "value": "SAP ASE version 16.0 SP03 builds on the speed and scalability themes of ASE 16.0 SP02 by extending its OLTP performance capabilities."
+      },
+      {
+        "section": "Version 16.0 SP03",
+        "name": "In-memory row storage",
+        "value": "In-memory row storage (IMRS) stores transactionally active data, providing a high-performance storage repository for hot data (hot tables or hot partitions)."
+      },
+      {
+        "section": "Version 16.0 SP03",
+        "name": "MVCC",
+        "value": "Multi-Version Concurrency Control (MVCC) eliminates read and write conflicts."
+      },
+      {
+        "section": "Version 16.0 SP03",
+        "name": "Hash Cached BTree",
+        "value": "Hash Cached BTree (HCB) allows caching of frequently accessed unique index keys for faster access."
+      },
+      {
+        "section": "Version 16.0 SP03",
+        "name": "SAP HANA SQL",
+        "value": "The initial feature release of SAP HANA SQL schema and SQLscript support allows developers to develop in a common SAP SQL dialect and structure across SAP DBMS platforms."
+      },
+      {
+        "section": "Version 16.0 SP03",
+        "name": "Common Crypto Library",
+        "value": "Common Crypto Library (CCL) provides a standard and secure SSL implementation."
+      },
+      {
+        "section": "Version 16.0 SP03",
+        "name": "On Demand Encryption",
+        "value": "On Demand Encryption allows encryption of sensitive commands on demand, as well as the automatic encryption of passwords."
+      },
+      {
+        "section": "Version 16.0 SP03",
+        "name": "Granular Auditing",
+        "value": "Granular Auditing provides support for greater flexibility in limiting which logins or sessions are audited – particularly for previously global level audited events."
+      },
+      {
+        "section": "Windows Installation Guide 16.0.3.0",
+        "name": "内存",
+        "value": "Minimum RAM for SAP ASE – 127MB\nMinimum RAM per additional user, with default stack size, packet size, and user log cache size – 83KB\nDefault user stack size – 73KB"
+      },
+      {
+        "section": "Windows Installation Guide 16.0.3.0",
+        "name": "磁盘",
+        "value": "SAP ASE typical installation | Windows 64 | 500MB\nDefault databases created during installation, with SAP ASE using a 4K page size | 306MB\nTotal | 656MB"
+      },
+      {
+        "section": "Windows Installation Guide 16.0.3.0",
+        "name": "协议",
+        "value": "Supports TCP protocol and named pipes (not supported for LDAP server connections)."
+      },
+      {
+        "section": "Linux Installation Guide 16.0.3.0",
+        "name": "内存",
+        "value": "Minimum RAM required for SAP ASE, with default stack size, packet size, and user log cache size – 127 MB\nMinimum RAM per additional user – approximately 324KB\nDefault user stack size – 128KB\nSAP ASE supports Pentium and higher chip sets. Recommended RAM is 1GB."
+      }
+    ],
+    "summary": "What's New 封面是 SAP Adaptive Server Enterprise 16.0 SP03。该服务包在 SP02 上扩展 OLTP，关键特性是内存行存储、MVCC、Hash Cached BTree，以及 SAP HANA SQLScript、公共加密库和细粒度审计。Windows 与 Linux 的每用户内存不同，分别是 83KB 和约 324KB。",
+    "basis": "What's New 帮助门户版本 16.0.3.0，封面原文是 SAP Adaptive Server Enterprise 16.0 SP03，文档日期 2017-06-19。第 1 节开篇是 SAP ASE version 16.0 SP03，后文有 SAP ASE 16.0 SP03。忽略大小写后与库内型号相同。只抄第 1 节开头的本版特性，不抄同文件里的 Version 16.0 SP02、Version 16.0 SP01 和 Version 16.0。Windows 与 Linux 安装指南都是 16.0.3.0、同一文档日期，系统要求节都写 Before installing SAP ASE version 16.0 SP03。两套内存按平台分开抄。后一补丁级别文档里写明 16.0 SP03 PL14 或 PL15 的句子没有写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://help.sap.com/doc/5f8c23557c0a4831bb191f0378647d41/16.0.3.0/en-US/SAP_ASE_Whats_New_en.pdf",
+      "https://help.sap.com/doc/a616d249bc2b1014ae0381ded0dfe541/16.0.3.0/en-US/SAP_ASE_Installation_Guide_Windows_en.pdf",
+      "https://help.sap.com/doc/a6167530bc2b1014a88ec21bab8c671f/16.0.3.0/en-US/SAP_ASE_Installation_Guide_Linux_en.pdf",
+      "https://help.sap.com/doc/8dae0437921f4fe8af4eaccad28b040e/16.0.2.0/en-US/SAP_ASE_Whats_New_en.pdf"
+    ],
+    "alias": "SAP Adaptive Server Enterprise 16.0 SP03; SAP ASE version 16.0 SP03",
+    "delete_proof": ""
+  }
+]
