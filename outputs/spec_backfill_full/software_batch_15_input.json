@@ -1,0 +1,82 @@
+[
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00915",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "PowerPath",
+    "model": "PowerPath/VE"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00325",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Vplex",
+    "model": "Vplex存储双活软件"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00908",
+    "manufacturer": "新华三/H3C",
+    "series": "H3C UIS",
+    "model": "H3C UIS"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00909",
+    "manufacturer": "新华三/H3C",
+    "series": "IMC",
+    "model": "IMC综合管理平台"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00767",
+    "manufacturer": "日立/HDS",
+    "series": "GAD",
+    "model": "Global-Active Device存储双活软件"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00768",
+    "manufacturer": "日立/HDS",
+    "series": "HDLM",
+    "model": "HDLM"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00913",
+    "manufacturer": "海康威视/HIKVISION",
+    "series": "iVMS",
+    "model": "IVMS-8700"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00924",
+    "manufacturer": "海康威视/HIKVISION",
+    "series": "iVMS",
+    "model": "iVMS-4000A-S2/Pro"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00769",
+    "manufacturer": "深信服/SANGFOR",
+    "series": "AMP",
+    "model": "AMP-5200"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00770",
+    "manufacturer": "深信服/SANGFOR",
+    "series": "深信服超融合",
+    "model": "深信服超融合"
+  }
+]

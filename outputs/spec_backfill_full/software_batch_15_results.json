@@ -1,0 +1,652 @@
+[
+  {
+    "standard_id": "SW-00915",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "PowerPath",
+    "model": "PowerPath/VE",
+    "disposition": "完全匹配",
+    "official_model": "PowerPath/VE",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://www.dell.com/en-us/shop/software/lp/storage-powerpath-intelligent-multipathing-software",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品说明",
+        "name": "PowerPath/VE",
+        "value": "Use Dell PowerPath/VE to provide predictable application performance, higher reliability, and more resilience in your growing virtual data center."
+      },
+      {
+        "section": "产品说明",
+        "name": "与 PowerPath 一起部署",
+        "value": "You can deploy PowerPath/VE with Dell PowerPath for better and easier data path management across your virtual, physical, and cloud environments."
+      },
+      {
+        "section": "PowerPath/VE Intelligent Multipathing Software",
+        "name": "Required Disk Space",
+        "value": "Installation Directory 120 MB, Root file system 30 MB, /usr 12 MB, /var 1 MB"
+      },
+      {
+        "section": "PowerPath/VE Intelligent Multipathing Software",
+        "name": "Supported Platforms",
+        "value": "PowerMax, VMAX, PowerStore, Unity XT"
+      },
+      {
+        "section": "PowerPath/VE Intelligent Multipathing Software",
+        "name": "Supported Operating Systems",
+        "value": "VMware ESXi, Microsoft Hyper-V"
+      },
+      {
+        "section": "PowerPath/VE Intelligent Multipathing Software",
+        "name": "Visualization Support",
+        "value": "Microsoft Hyper-V, VMware View, VMware vSphere"
+      }
+    ],
+    "summary": "戴尔产品页把该软件写成 PowerPath/VE，对照表单独一列给出安装空间、存储平台、操作系统和虚拟化支持。操作系统列是 VMware ESXi 与 Microsoft Hyper-V。",
+    "basis": "产品页正文写 “Use Dell PowerPath/VE”，对照表列名是 “PowerPath/VE Intelligent Multipathing Software”。忽略大小写后与库内 PowerPath/VE 相同，规格取该列。相邻列 “PowerPath Intelligent Multipathing Software” 的操作系统是 Linux、Solaris、Microsoft Windows，没有写入。PowerPath Family 8.x Product Guide 写的是 8.x 家族功能，不按型号分列，没有把 Migration Enabler、NDU、NVMe over TCP 等家族条目抄进这一列。支持页标题是 PowerPath/VE for VMware，服务期只写了 8.2 的窗口，没有当成全部 PowerPath/VE 的唯一版本。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.dell.com/en-us/shop/software/lp/storage-powerpath-intelligent-multipathing-software",
+      "https://www.dell.com/support/product-details/en-us/product/powerpathve-for-vmware/overview",
+      "https://www.dell.com/support/manuals/en-us/powerpathve-for-vmware/pp_product_guide_8x/preface?guid=guid-94dc8b3c-9e39-4513-ab75-a1b4bec8004f&lang=en-us",
+      "https://www.dell.com/support/kbdoc/en-us/000022589/powerpath-ve-for-vmware-emc-powerpath-ve-for-vmware-vsphere-software-download-faqs"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00325",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Vplex",
+    "model": "Vplex存储双活软件",
+    "disposition": "待核",
+    "official_model": "VPLEX",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://www.dell.com/support/manuals/en-us/vplex-vs6/vplex_p_product_guide_62sp1/vplex-overview?guid=guid-d39e7876-74f8-48f1-b3fc-971064bda7a5&lang=en-us",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "VPLEX overview",
+        "name": "federates data",
+        "value": "Dell EMC VPLEX federates data that is located on heterogeneous storage arrays to create dynamic, distributed and highly available data centers."
+      },
+      {
+        "section": "VPLEX overview",
+        "name": "nondisruptive data movement",
+        "value": "Move data nondisruptively between Dell EMC and other third party storage arrays without any downtime for the host. VPLEX moves data transparently and the virtual volumes retain the same identities and the same access points to the host. There is no need to reconfigure the host."
+      },
+      {
+        "section": "VPLEX overview",
+        "name": "withstand failures",
+        "value": "With VPLEX, you can withstand failures of storage arrays, cluster components, an entire site failure, or loss of communication between sites (when two clusters are deployed) and still keep applications and data online and available."
+      },
+      {
+        "section": "VPLEX overview",
+        "name": "Mobility",
+        "value": "Mobility:VPLEX moves applications and data between different storage installations:\nWithin the same data center or across a campus (VPLEX Local)\nWithin a geographical region (VPLEX Metro)"
+      },
+      {
+        "section": "VPLEX overview",
+        "name": "virtual server platforms",
+        "value": "VPLEX is optimized for virtual server platforms (VMware ESX, Hyper-V, Oracle Virtual Machine, AIX VIOS)."
+      },
+      {
+        "section": "VPLEX overview",
+        "name": "engines",
+        "value": "A VPLEX cluster includes one, two, or four engines."
+      },
+      {
+        "section": "VPLEX overview",
+        "name": "AccessAnywhere",
+        "value": "In a Metro configuration, VPLEX AccessAnywhere provides cache-consistent active-active access to data across two VPLEX clusters."
+      },
+      {
+        "section": "VPLEX Metro",
+        "name": "RTT and distance",
+        "value": "VPLEX Metro consists of two VPLEX clusters connected by inter-cluster links with not more than 10ms Round Trip Time (RTT).\nMetro clusters can be placed up to 100 km apart, allowing them to be located at opposite ends of an equipment room, on different floors, or in different fire suppression zones; all of which might be the difference between riding through a local fault or fire without an outage."
+      }
+    ],
+    "summary": "产品指南把该产品族写成 Dell EMC VPLEX，并分成 VPLEX Local 与 VPLEX Metro。Metro 写明双集群、往返时延不超过 10ms、距离最长 100 km。库内名称多了中文“存储双活软件”，不改名。",
+    "basis": "GeoSynchrony 6.2 SP1 产品指南的概述页产品名是 Dell EMC VPLEX，同页把移动性分成 VPLEX Local 和 VPLEX Metro。库内 “Vplex存储双活软件” 在 VPLEX 之后多了中文“存储双活软件”，不是大小写、连字符或订货后缀差别，也不指向 Local 或 Metro 中的单独一款，不改名，判定待核。概述句和引擎数量抄自概述页。10ms 与 100 km 只出现在 VPLEX Metro 一节，字段名标明是该节原文，没有写成库内这一行的唯一配置。VS2、VS6 硬件平台和 RecoverPoint 组合章节没有写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.dell.com/support/manuals/en-us/vplex-vs6/vplex_p_product_guide_62sp1/vplex-overview?guid=guid-d39e7876-74f8-48f1-b3fc-971064bda7a5&lang=en-us",
+      "https://www.dell.com/support/manuals/en-us/vplex-vs6/vplex_p_product_guide_62sp1/vplex-metro?guid=guid-64424546-8b7c-4a82-bdac-221a36195383&lang=en-us",
+      "https://www.dell.com/support/product-details/en-us/product/vplex-series/resources/manuals",
+      "https://dellstoragevr.dell.com/vplex/"
+    ],
+    "alias": "Dell EMC VPLEX; VPLEX Local; VPLEX Metro",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00908",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "新华三/H3C",
+    "series": "H3C UIS",
+    "model": "H3C UIS",
+    "disposition": "系列级参数",
+    "official_model": "H3C UIS 超融合",
+    "source_kind": "官网",
+    "source_name": "新华三",
+    "page_url": "https://www.h3c.com/cn/Products_And_Solution/CloudComputing/Fusion-Architecture/Products/H3C_UIS_8.0/",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "H3C UIS 超融合",
+        "name": "产品定义",
+        "value": "H3C UIS 超融合是新华三集团自主研发的面向下一代企业和行业数据中心的软件定义基础设施解决方案。在通用服务器上无缝集成计算虚拟化、存储虚拟化、网络虚拟化、安全虚拟化、运维监控管理、容灾备份、云业务流程交付等软件技术。"
+      },
+      {
+        "section": "H3C UIS 超融合",
+        "name": "系统构成",
+        "value": "H3C UIS 超融合系统由超融合硬件服务器和超融合软件两部分构成，软硬件在实验室完成充分预优化与预验证，供应链预集成与预安装，并可根据客户对硬件的要求进行灵活配置，超融合一体机设备到达客户现场之后，开箱即用，开箱即云。"
+      },
+      {
+        "section": "灵活高效",
+        "name": "存储融合",
+        "value": "H3C UIS超融合采用统一分布式融合存储架构，单集群内可以同时提供块存储、文件存储、对象存储三种存储类型。"
+      },
+      {
+        "section": "虚拟机规格",
+        "name": "每虚拟机支持的最大vCPU数量",
+        "value": "480"
+      },
+      {
+        "section": "虚拟机规格",
+        "name": "每虚拟机支持的最大内存容量",
+        "value": "12TB"
+      },
+      {
+        "section": "虚拟机规格",
+        "name": "每虚拟机支持的最大虚拟磁盘容量",
+        "value": "512TB"
+      },
+      {
+        "section": "物理主机规格",
+        "name": "每主机最大物理CPU核数",
+        "value": "768"
+      },
+      {
+        "section": "物理主机规格",
+        "name": "每主机最大物理内存容量",
+        "value": "16TB"
+      },
+      {
+        "section": "物理主机规格",
+        "name": "每主机最大VM数量",
+        "value": "1024"
+      },
+      {
+        "section": "管理容量指标",
+        "name": "单管理节点支持的最大主机数量",
+        "value": "2000"
+      },
+      {
+        "section": "管理容量指标",
+        "name": "单管理节点可管理的最大VM数量",
+        "value": "51200"
+      },
+      {
+        "section": "管理容量指标",
+        "name": "单虚拟存储LUN支持的最大容量",
+        "value": "4PB"
+      }
+    ],
+    "summary": "新华三该页标题是 H3C UIS 超融合，路径为 UIS 8.0。规格表给出单虚拟机最大 480 个 vCPU、12TB 内存，单管理节点最多 2000 台主机、51200 台虚拟机。表内没有按一体机型号分列。",
+    "basis": "中文页标题是 “H3C UIS 超融合”，地址路径是 H3C_UIS_8.0；英文对应页标题是 H3C UIS 8.0 HCI Software。库内型号是 H3C UIS，没有 “超融合” 和版本号，页面也没有按 G5、G6、G7 一体机分列的规格表，判定系列级参数，不改名。上表数字抄自该页 “产品规格”，该表没有型号列。UIS 3000 G7、3050 G7 等一体机页上的处理器、盘位和电源没有写入。同一张表里的虚拟磁盘数量、快照数量、虚拟交换机端口数等其余行未逐条展开。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.h3c.com/cn/Products_And_Solution/CloudComputing/Fusion-Architecture/Products/H3C_UIS_8.0/",
+      "https://www.h3c.com/en/Products_and_Solutions/Cloud_AI/HCI/Products_With_Picture/UIS_8.0/UIS_8.0/",
+      "https://www.h3c.com/cn/Products_And_Solution/CloudComputing/Fusion-Architecture/Products/UIS/",
+      "https://www.h3c.com/cn/Products_And_Solution/CloudComputing/Fusion-Architecture/"
+    ],
+    "alias": "H3C UIS 超融合",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00909",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "新华三/H3C",
+    "series": "IMC",
+    "model": "IMC综合管理平台",
+    "disposition": "待核",
+    "official_model": "iMC",
+    "source_kind": "官网",
+    "source_name": "新华三",
+    "page_url": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Manage_And_Maintenance/Products/iMC/iMC/iMC-PLAT/",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "H3C iMC PLAT 网络管理平台",
+        "name": "产品定义",
+        "value": "H3C智能管理中心（intelligence Management Center，iMC）平台（以下简称iMC平台）为用户提供了实用、易用的网络管理功能，在网络资源的集中管理基础上，实现拓扑、故障、性能、配置、安全等管理功能。"
+      },
+      {
+        "section": "H3C iMC PLAT 网络管理平台",
+        "name": "分级管理",
+        "value": "对于设备数量较多、分布地域较广并且又相对较为集中的网络，iMC平台提供分级管理的功能，有利于对整个网络进行清晰分权管理和负载分担。"
+      },
+      {
+        "section": "全面的基础资源管理",
+        "name": "管理设备类型",
+        "value": "除了传统的路由器、交换机外，更能对网络中的无线、安全、语音、存储、监控、服务器、打印机、UPS等设备进行管理，实现设备资源的集中化管理。"
+      },
+      {
+        "section": "全面的基础资源管理",
+        "name": "多厂家设备",
+        "value": "除了对H3C的网络设备管理外，iMC平台还实现了对HP、3Com、华为、Cisco各厂家网络设备的分类和识别。"
+      },
+      {
+        "section": "全面的基础资源管理",
+        "name": "自动发现",
+        "value": "iMC平台不仅提供了快速自动发现方式，还提供了五种高级自动发现方式，包括路由方式、ARP方式、IPsec VPN方式、网段方式、PPP方式等。"
+      },
+      {
+        "section": "专业的网络分级分权管理",
+        "name": "上下级网管",
+        "value": "分级管理功能是将整个网管分为上、下级两层（或更多层），其中专业版iMC平台为上级网管，其他的iMC平台（专业版或标准版）为下级网管。"
+      },
+      {
+        "section": "支持IPv6网络管理",
+        "name": "IPv4/IPv6",
+        "value": "具备IPv4/IPv6双栈网络的管理能力"
+      },
+      {
+        "section": "IT资源深度管理的承载平台",
+        "name": "业务组件",
+        "value": "在此基础上用户可以增加H3C智能管理中心“NPD网络流量分析”、“MPLS VPN管理”“EAD终端准入控制”、“EPM EPON管理”等组件，同时基于SOA的软件架构也能方便集成用户原有管理系统。"
+      }
+    ],
+    "summary": "新华三产品页把平台写成 H3C智能管理中心（iMC）。页面说明它做拓扑、故障、性能、配置和安全管理，并区分专业版与标准版的上下级网管。库内名称是“IMC综合管理平台”，不改名。",
+    "basis": "产品页标题是 “H3C iMC PLAT 网络管理平台”。正文产品名是 “H3C智能管理中心（intelligence Management Center，iMC）平台”，没有出现 “IMC综合管理平台”。中文产品名不同，不是大小写或连字符差别，不改名，判定待核。字段抄自该页对 iMC平台 的原文。部署指导里按方案分开的设备规模（集中式本地数据库 50～500 台、远程数据库 200～10000 台、分布式 200～15000 台等）没有写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Manage_And_Maintenance/Products/iMC/iMC/iMC-PLAT/",
+      "https://www.h3c.com/cn/d_202503/2371932_30005_0.htm",
+      "https://www.h3c.com/cn/Service/Document_Software/Document_Center/SDN/Catalog/IMC/IMC_V7/Installation/Installation_Manual/H3C_7.3-21299/01/",
+      "https://www.h3c.com/en/Products_and_Solutions/InterConnect/Network_Management/Products/iMC/Network/Intelligent_Management_Center/"
+    ],
+    "alias": "H3C智能管理中心; iMC; H3C iMC PLAT",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00767",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "日立/HDS",
+    "series": "GAD",
+    "model": "Global-Active Device存储双活软件",
+    "disposition": "待核",
+    "official_model": "global-active device",
+    "source_kind": "官网",
+    "source_name": "Hitachi Vantara",
+    "page_url": "https://www.hitachivantara.com/en-us/pdf/datasheet/global-active-device-datasheet.pdf",
+    "pdf_url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/datasheet/global-active-device-datasheet.pdf",
+    "fields": [
+      {
+        "section": "Global-Active-Device: Continuous Operations",
+        "name": "SAN and NAS",
+        "value": "Hitachi Virtual Storage Platform One (VSP One) data platforms with Hitachi Storage Virtualization Operating System (SVOS) global-active device can simplify distributed storage system designs for continuous data operations across both SAN and NAS deployments."
+      },
+      {
+        "section": "Global-Active-Device: Continuous Operations",
+        "name": "RTO and RPO",
+        "value": "Achieve zero recovery time and recovery point objectives (RTO and RPO) by enabling synchronous data replication operations for up to 500 kilometers."
+      },
+      {
+        "section": "Automate High-Availability Data Operations",
+        "name": "active-active",
+        "value": "Global-active device automates read/write copies of the same data in two locations at the same time. Its active-active storage design implements cross-mirrored storage volumes between two VSP One storage systems, accepting read/write I/Os on both sides, which are continuously updated."
+      },
+      {
+        "section": "Automate High-Availability Data Operations",
+        "name": "intermix of VSP models",
+        "value": "Global-active device supports the intermix of VSP models. For example, a VSP 5000 series system could be replicated and synchronized to a VSP One Block High-End system."
+      },
+      {
+        "section": "Automate High-Availability Data Operations",
+        "name": "controller failure",
+        "value": "If a disk controller failure occurs on a system at one site, the storage controller at the other site will automatically take over and accept read/write I/Os to ensure nonstop data operations."
+      },
+      {
+        "section": "Global-Active-Device: Continuous Operations",
+        "name": "three data centers",
+        "value": "Global-active device can be configured for up to three data center environments. Used with Hitachi Universal Replicator for asynchronous replication, it enables seamless failover and fallback of production workloads while still maintaining a disaster recovery site."
+      },
+      {
+        "section": "Workload Mobility",
+        "name": "metro distances",
+        "value": "The concurrent data mirroring capabilities of global-active device makes data immediately available to servers at a secondary site (over metro distances up to 500km), enabling production workloads to be migrated and balanced without an application interruption."
+      },
+      {
+        "section": "Nondisruptive Data Migration",
+        "name": "single volume",
+        "value": "Global-active device enables synchronous remote copy pairs of data volumes where the pair volumes (primary and secondary) are seen by the application host servers as a single volume on a storage system."
+      }
+    ],
+    "summary": "日立彩页把该功能写成 global-active device，同步复制距离最长 500 公里，RTO 和 RPO 写为零，两端同时接受读写。库内名称多了中文“存储双活软件”，不改名。",
+    "basis": "彩页标题是 “Global-Active-Device: Continuous Operations”，正文产品名是 “global-active device”。库内 “Global-Active Device存储双活软件” 除连字符写法外还多了中文“存储双活软件”，不是订货后缀差别，不改名，判定待核。字段用 pdftotext -layout 从该彩页抄出，文件头为 %PDF-。VSP 5000 与 VSP One Block High-End 的句子原文带 “For example”，按举例保留，没有把它写成唯一支持组合。文档站 MK-99ADM003 的组件页是脚本壳，curl 读不到正文，仲裁盘和路径要求没有从那一页写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.hitachivantara.com/content/dam/hvac/pdfs/datasheet/global-active-device-datasheet.pdf",
+      "https://www.hitachivantara.com/en-us/pdf/datasheet/global-active-device-datasheet.pdf",
+      "https://docs.hitachivantara.com/r/en-us/mk-99adm003/latest/overview-of-global-active-device/global-active-device-components",
+      "https://www.hitachivantara.com/go/gad/"
+    ],
+    "alias": "Global-Active Device; Global-Active-Device",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00768",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "日立/HDS",
+    "series": "HDLM",
+    "model": "HDLM",
+    "disposition": "完全匹配",
+    "official_model": "HDLM",
+    "source_kind": "官网",
+    "source_name": "Hitachi Vantara",
+    "page_url": "https://docs.hitachivantara.com/r/en-us/mk-92dlm113/latest/overview-of-hdlm/what-is-hdlm",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Overview of HDLM",
+        "name": "HDLM",
+        "value": "HDLM is a software package that manages paths between a host and a storage system. HDLM is designed to distribute loads across multiple paths and will switch a given load to another path if there is a failure in the path that is currently being used, thus improving system reliability."
+      },
+      {
+        "section": "What is HDLM?",
+        "name": "access paths",
+        "value": "HDLM manages the access paths to these storage systems. HDLM provides the ability to distribute loads across multiple paths and switch to another path if there is a failure in the path that is currently being used, thus improving system availability and reliability.\nPath failures are detected by receiving failure notifications from the OS as a result of performing I/O or path health checks."
+      },
+      {
+        "section": "What is HDLM?",
+        "name": "host",
+        "value": "A server on which HDLM is installed is called a host."
+      },
+      {
+        "section": "HDLM features",
+        "name": "load balancing",
+        "value": "The ability to distribute a load across multiple paths. This is also known as load balancing. When a host is connected to a storage system via multiple paths, HDLM can distribute the load across all the paths."
+      },
+      {
+        "section": "HDLM features",
+        "name": "failover",
+        "value": "The ability to continue running operations between a host and storage system, even if there is a failure. This is also known as performing a failover."
+      },
+      {
+        "section": "HDLM features",
+        "name": "failback",
+        "value": "The ability to bring a path that has recovered from an error back online. This is also known as performing a failback. Failbacks can be performed manually or automatically."
+      },
+      {
+        "section": "HDLM features",
+        "name": "path health checking",
+        "value": "The ability to automatically check the status of any given path at regular intervals. This is also known as path health checking."
+      }
+    ],
+    "summary": "日立用户指南把该软件写成 HDLM，用于管理主机到存储的路径，并写明负载均衡、故障切换、故障恢复和路径健康检查。库内型号与这个简称相同。",
+    "basis": "Linux 用户指南（Hitachi Dynamic Link Manager (for Linux) User Guide，文内版本 8.8.8，MK-92DLM113-59）和文档站当前 “What is HDLM?” 页都把产品写成 HDLM。忽略大小写后与库内型号相同。上述概述句同时出现在该 Linux 指南和 Windows 用户指南的 Overview of HDLM。Windows 指南另有 HDLM GUI，没有写入。各操作系统指南里的存储系统支持表按 FC-SAN、IP-SAN 和操作系统分开，没有抄入这一条没有操作系统后缀的型号。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://docs.hitachivantara.com/r/en-us/mk-92dlm113/latest/overview-of-hdlm/what-is-hdlm",
+      "https://docs.hitachivantara.com/api/khub/documents/CUOeXEHdItQGJmj9qrWdGw/content",
+      "https://docs.hitachivantara.com/r/en-us/mk-92dlm129/latest/overview-of-hdlm/what-is-hdlm",
+      "https://docs.hitachivantara.com/r/en-us/mk-92dlm130/latest/overview-of-hdlm/what-is-hdlm"
+    ],
+    "alias": "Hitachi Dynamic Link Manager; Dynamic Link Manager",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00913",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "海康威视/HIKVISION",
+    "series": "iVMS",
+    "model": "IVMS-8700",
+    "disposition": "系列级参数",
+    "official_model": "iVMS-8700",
+    "source_kind": "官网",
+    "source_name": "海康威视",
+    "page_url": "https://www.hikvision.com/cn/support/ProductNotices/software-product-notices/20240529/",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "部分软件产品退市通知（iVMS-87系列）",
+        "name": "系列关系",
+        "value": "我司在2018年6月推出采用统一软件技术架构的iSecure Center 综合安防管理平台，该平台作为iVMS-5000/iVMS-8700系列软件产品的架构升级版，提供了更好的操作使用体验，更优的软硬件兼容能力。"
+      },
+      {
+        "section": "部分软件产品退市通知（iVMS-87系列）",
+        "name": "停止销售",
+        "value": "自2019年6月30日起，我司已正式停止销售iVMS-5000/iVMS-8700系列软件产品，停止销售之日起停止接受订单。"
+      },
+      {
+        "section": "部分软件产品退市通知（iVMS-87系列）",
+        "name": "停止升级服务",
+        "value": "自2024年12月31日起，我司正式停止iVMS-5000/iVMS-8700系列软件产品的全面支持服务。在该日期之后，我司不再提供相关产品软件程序的升级服务支持（不再针对该软件产品提供新的补丁）。对于已经发布的补丁仍可为您提供补丁下载服务支持。"
+      },
+      {
+        "section": "部分软件产品退市通知（iVMS-87系列）",
+        "name": "停止服务",
+        "value": "自2025年12月31日起，我司正式停止相关软件产品的支持服务。在该日期之后，我司不再提供该软件产品的全部售后服务和技术支持。合同另行约定的，以合同约定为准。"
+      },
+      {
+        "section": "附录：本次计划停服产品列表",
+        "name": "iVMS-8700 两行",
+        "value": "iVMS-8700综合安防管理平台：停销日期 2019-6-30，停止升级服务日期 2024-12-31，停止服务日期 2025-12-31，建议替代产品型号 iSecure Center 综合安防管理平台。iVMS-8700智能建筑综合管理平台：停销日期 2019-6-30，停止升级服务日期 2024-12-31，停止服务日期 2025-12-31，建议替代产品型号 iSecure Center 综合安防管理平台。"
+      }
+    ],
+    "summary": "海康威视停服通知把 iVMS-8700 写成系列名。附录里综合安防管理平台和智能建筑综合管理平台两行的停销、停升级和停服日期相同，替代产品都是 iSecure Center 综合安防管理平台。通知没有容量规格列。",
+    "basis": "停服通知附录没有单独一行 “iVMS-8700” 或 “IVMS-8700”。忽略大小写后，库内型号只与 “iVMS-8700综合安防管理平台” 和 “iVMS-8700智能建筑综合管理平台” 的共同前缀相同。两行的三个日期和替代型号一致，正文把停售和停服写在 “iVMS-8700系列软件产品” 上，没有该型号自己的容量列，判定系列级参数，不改成其中一行的全称。同表还有 “iVMS-8700E综合安防管理系统软件”，型号不同，没有并进这两行。安全通告里的受影响版本 V2.0.0-V2.9.2 是漏洞范围，不是产品规格表，没有写入。安装手册转载站和安防媒体页没有用作规格来源。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.hikvision.com/cn/support/ProductNotices/software-product-notices/20240529/",
+      "https://www.hikvision.com/cn/support/CybersecurityCenter/SecurityNotices/2023-03/",
+      "https://www.hikvision.com/cn/software-product/",
+      "https://www.hikvision.com/cn/19th-asian-games/isecure-center/"
+    ],
+    "alias": "iVMS-8700综合安防管理平台; iVMS-8700智能建筑综合管理平台",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00924",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "海康威视/HIKVISION",
+    "series": "iVMS",
+    "model": "iVMS-4000A-S2/Pro",
+    "disposition": "完全匹配",
+    "official_model": "iVMS-4000A-S2/Pro",
+    "source_kind": "官网",
+    "source_name": "海康威视",
+    "page_url": "https://dealer-static.hikvision.com/upload/file/doc/DOC000082949-iVMS-4000A-S2_Pro_220705.pdf",
+    "pdf_url": "https://dealer-static.hikvision.com/upload/file/doc/DOC000082949-iVMS-4000A-S2_Pro_220705.pdf",
+    "fields": [
+      {
+        "section": "产品简介",
+        "name": "产品简介",
+        "value": "海康互联综合平台一体机，是海康威视针对工厂、园区、小区等场景，自主研发的平台一体机设备；该设备定位SMBG中小项目标准化平台部署设备，预装并授权 【旗舰版】海康互联综合安防平台软件，支持海量（视频/非视频）设备接入与管理，支持数据可视化管理，支持Web (B/S)、客户端(C/S)等多种方式访问，支持通过海康互联APP实现一键上云。"
+      },
+      {
+        "section": "主机配置",
+        "name": "处理器",
+        "value": "Intel Gen10 i7-10700"
+      },
+      {
+        "section": "主机配置",
+        "name": "内存",
+        "value": "32GB DDR4内存（2*16GB）"
+      },
+      {
+        "section": "主机配置",
+        "name": "系统盘",
+        "value": "M.2 SSD 512GB"
+      },
+      {
+        "section": "主机配置",
+        "name": "数据盘",
+        "value": "出厂自带1T 3.5\" SATA数据盘"
+      },
+      {
+        "section": "主机配置",
+        "name": "操作系统",
+        "value": "WINDOWS 10"
+      },
+      {
+        "section": "系统管理",
+        "name": "管理路数",
+        "value": "最大支持1024路视频通道接入、2048路可视对讲室内机接入、1024路报警输入、1024路门禁点位管理、10000考勤人员数量、8路车辆通道管理、512路电视墙输出、2048路广播通道管理"
+      },
+      {
+        "section": "系统管理",
+        "name": "子系统",
+        "value": "视频监控、门禁管理、可视对讲、事件报警、人员管理、车辆管理、考勤管理、访客管理、梯控管理"
+      },
+      {
+        "section": "外部接口",
+        "name": "网络接口",
+        "value": "2个RJ45 10/100/1000Mbps 自适应以太网口"
+      },
+      {
+        "section": "硬盘管理",
+        "name": "盘位与单盘容量",
+        "value": "盘位 2个SATA接口；单盘最大容量 最大支持10TB；接口类型 支持2.5寸/3.5寸SATA硬盘"
+      },
+      {
+        "section": "一般规范",
+        "name": "电源与功耗",
+        "value": "电源 AC 100-240V；功耗（不含硬盘）≤ 125W"
+      },
+      {
+        "section": "一般规范",
+        "name": "环境与结构",
+        "value": "工作温度 5℃ ～35℃；尺寸 430mm（长）×44mm（高）×460mm（深）；重量（不含硬盘）≤ 15kg；机箱类型 标准1U机架式机箱"
+      }
+    ],
+    "summary": "海康威视彩页的规格表型号是 iVMS-4000A-S2/Pro。主机为 Intel Gen10 i7-10700、32GB 内存，预装旗舰版海康互联综合安防平台软件，最大 1024 路视频通道，1U 机箱。",
+    "basis": "彩页规格表 “型号” 行是 iVMS-4000A-S2/Pro，与库内型号一致。文件来自 hikvision.com 的经销商资料域，pdftotext 读出的正文含该型号，文件头为 %PDF-。订货型号行写的是 iVMS-4000A-S2/Pro(标配)，括号内是标配订货写法，规格表型号本身没有这个后缀，不改名。管理路数按规格表抄；功能特性里较短的 “1024路视频管理，8路车辆通道管理，1024路门禁管理，2048户可视对讲管理” 没有另列一行。视频输出、音频和 USB 行仍在同一张表上，未逐条展开。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://dealer-static.hikvision.com/upload/file/doc/DOC000082949-iVMS-4000A-S2_Pro_220705.pdf",
+      "https://www.hikvision.com/cn/products/video-recorder/all-in-one-device/",
+      "https://partners.hikvision.com/material-product/detail/599102865372790784"
+    ],
+    "alias": "iVMS-4000A-S2/Pro(标配)",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00769",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "深信服/SANGFOR",
+    "series": "AMP",
+    "model": "AMP-5200",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "深信服官网、支持站和已下载的集中管理资料里没有 AMP-5200。相近字符串是另一批型号，没有把它们的规格写进来。",
+    "basis": "检索 “AMP-5200” 加深信服、以及 site:sangfor.com.cn 和 site:sangfor.com，没有页面把 AMP-5200 写成深信服产品。集中管理平台彩页列出的是 SC-470、SC-570；2011 年集中管理软件培训手册的硬件示例是 M5100。英文站 IAG 彩页型号是 M5200-AC-I，NGAF 彩页型号是 M5200-F-I，SWG 型号表有 M5200。这些都不是 AMP-5200，规格没有写入。没有看到一份写明已列全型号、且明确没有 AMP-5200 的官方清单，也看不出两段订货码粘连，不记删除候选。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.sangfor.com.cn/",
+      "https://support.sangfor.com.cn/productDocument",
+      "https://download.sangfor.com.cn/f02230ea8ccf4297827d5539d0d5d24e.pdf",
+      "http://download.sangfor.com.cn/Uploads/File/ipsec/%E6%B7%B1%E4%BF%A1%E6%9C%8DIPSec%20VPN_%E9%9B%86%E4%B8%AD%E7%AE%A1%E7%90%86%E8%BD%AF%E4%BB%B6V5.0%E5%9F%B9%E8%AE%AD%E6%89%8B%E5%86%8C.pdf",
+      "https://www.sangfor.com/sites/default/files/2026-12/sangfor-iag-m5200-datasheet.pdf",
+      "https://www.sangfor.com/cybersecurity/sangfor-athena-foundation/secure-web-gateway-swg"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00770",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "深信服/SANGFOR",
+    "series": "深信服超融合",
+    "model": "深信服超融合",
+    "disposition": "系列级参数",
+    "official_model": "超融合基础设施HCI",
+    "source_kind": "官网",
+    "source_name": "深信服",
+    "page_url": "https://www.sangfor.com.cn/sangfor-cloud/hci",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品概述",
+        "name": "超融合软件组成",
+        "value": "超融合软件由计算虚拟化aSV、存储虚拟化aSAN、网络虚拟化aNET、安全虚拟化aSEC组成，以搭建在超融合平台之上的云管理平台承载多HCI集群的管理运维工作，提供可靠中心、安全中心、监控中心、纳管第三方资源等高级运维功能，具备稳定可靠、性能优异、安全有效、智能便捷的特点。"
+      },
+      {
+        "section": "产品概述",
+        "name": "底层架构",
+        "value": "同时，超融合软件原生适配的X86和ARM底层架构进一步提供向自主创新持续演进的能力，可为数字化转型的各类系统、平台以及数据中心建设提供先进的、软件定义的基础设施方案。"
+      },
+      {
+        "section": "核心优势",
+        "name": "SLO",
+        "value": "软件定义可靠性 可支撑SLO达99.975%"
+      },
+      {
+        "section": "核心优势",
+        "name": "集群可用性",
+        "value": "体系化的运营运维能力体系，全面领先业界，集群可用性99.995%"
+      },
+      {
+        "section": "核心优势",
+        "name": "过载保护",
+        "value": "过载保护，高压长稳运行，90%CPU，性能平稳输出，波动±5%"
+      },
+      {
+        "section": "核心优势",
+        "name": "CPU转化率",
+        "value": "以业务为中心的性能优化 CPU转化率可达97%以上"
+      },
+      {
+        "section": "产品组件",
+        "name": "服务器虚拟化aSV",
+        "value": "aSV是深信服拥有自主知识产权的计算虚拟化平台，也是整个超融合架构中的核心组件。"
+      },
+      {
+        "section": "产品组件",
+        "name": "存储虚拟化aSAN",
+        "value": "aSAN是一款自主开发的分布式存储系统，aSAN利用分布式技术“池化”集群存储卷内通用X86服务器中的本地硬盘，实现服务器存储资源的统一整合、管理及调度，最终向上层提供iSCSI/私有协议存储接口。"
+      },
+      {
+        "section": "产品组件",
+        "name": "云端智能大脑",
+        "value": "同时可监控多达700个指标，做到全局监控，IT状况一屏可知，同时提供自动向导化的智能运维建议。"
+      },
+      {
+        "section": "产品组件",
+        "name": "异地容灾aDR",
+        "value": "信服云平台采用“本地备份-异地容灾”方案，提供不同RPO（1秒到1周）的虚拟机级别的容灾功能。"
+      }
+    ],
+    "summary": "深信服产品页标题是超融合基础设施HCI。概述把软件写成 aSV、aSAN、aNET、aSEC 的组合，并给出 SLO 99.975% 和集群可用性 99.995%。页面没有名为“深信服超融合”的规格列。",
+    "basis": "页面标题是 “超融合基础设施SangforHCI”，正文标题是 “超融合基础设施HCI”，产品概述的主语是 “超融合软件”。场景文案出现 “依托深信服超融合”，不是单独的型号列。库内型号没有版本号，也没有对应某一款一体机，判定系列级参数，不改名。aServer-X5、aServer-Z4、aServer-GH4、aServer-GK 在 “产品推荐” 中分列，其处理器、内存和盘位没有写入。aNET、aSEC、aDesk、DMP 的展开说明未逐条抄入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.sangfor.com.cn/sangfor-cloud/hci",
+      "https://hci.sangfor.com.cn/",
+      "https://support.sangfor.com.cn/productDocument/read?category_id=315303&product_id=33&version_id=1100",
+      "https://www.sangfor.com.cn/xc-sangfor-cloud/xc-hci"
+    ],
+    "alias": "Sangfor HCI; 超融合基础设施SangforHCI",
+    "delete_proof": ""
+  }
+]
