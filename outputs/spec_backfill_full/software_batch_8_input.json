@@ -1,0 +1,82 @@
+[
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00602",
+    "manufacturer": "华为/HUAWEI",
+    "series": "iMaster",
+    "model": "iMaster NCE Server_Install"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00603",
+    "manufacturer": "华为/HUAWEI",
+    "series": "iMaster",
+    "model": "iMaster NCE-Campus"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00604",
+    "manufacturer": "华为/HUAWEI",
+    "series": "iMaster",
+    "model": "iMaster NCE-CampusInsight"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00605",
+    "manufacturer": "华为/HUAWEI",
+    "series": "iMaster",
+    "model": "iMaster NCE-Fabric"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00606",
+    "manufacturer": "华为/HUAWEI",
+    "series": "iMaster",
+    "model": "iMaster NCE-FabricInsight"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00607",
+    "manufacturer": "华为/HUAWEI",
+    "series": "iMaster",
+    "model": "iMaster NCE-IP"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00608",
+    "manufacturer": "华为/HUAWEI",
+    "series": "iMaster",
+    "model": "iMaster NCE-IP Lite"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00609",
+    "manufacturer": "华为/HUAWEI",
+    "series": "iMaster",
+    "model": "iMaster NCE-Super"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00610",
+    "manufacturer": "华为/HUAWEI",
+    "series": "iMaster",
+    "model": "iMaster NCE-WAN"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00614",
+    "manufacturer": "华为/HUAWEI",
+    "series": "openEuler",
+    "model": "openEuler"
+  }
+]

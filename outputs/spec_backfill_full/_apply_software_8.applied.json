@@ -1,0 +1,865 @@
+[
+  {
+    "standard_id": "SW-00602",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "华为/HUAWEI",
+    "series": "iMaster",
+    "model": "iMaster NCE Server_Install",
+    "disposition": "待核",
+    "official_model": "iMaster NCE Server_Install",
+    "source_kind": "官网",
+    "source_name": "华为",
+    "page_url": "https://info.support.huawei.com/hedex/api/pages/EDOC1100331202/FEM1012J/08/resources/en-us_topic_0000001204798779.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Downloading Product Software Packages (x86)",
+        "name": "Function",
+        "value": "EulerOS software package and the corresponding signature files, which are used to install EulerOS. (Physical Machine)"
+      },
+      {
+        "section": "Downloading Product Software Packages (x86)",
+        "name": "Name",
+        "value": "iMasterNCEServerInstall_{version}_EulerOS2.11-x86-64_dvd.iso\niMasterNCEServerInstall_{version}_EulerOS2.11-x86-64_dvd.iso.cms\niMasterNCEServerInstall_{version}_EulerOS2.11-x86-64_dvd.iso.crl"
+      },
+      {
+        "section": "Downloading Product Software Packages (x86)",
+        "name": "How to Obtain",
+        "value": "For enterprise users, visit https://support.huawei.com/enterprise/en/network-management-control-analysis/imaster-nce-server_install-pid-251636402/software and select the required version."
+      },
+      {
+        "section": "Downloading Product Software Packages (ARM)",
+        "name": "Function",
+        "value": "EulerOS image package, which is used to install EulerOS. (for ARM-based PMs)"
+      },
+      {
+        "section": "Downloading Product Software Packages (ARM)",
+        "name": "Software Package Name",
+        "value": "iMasterNCEServerInstall_{version}_EulerOS2.11-aarch64_dvd.iso\niMasterNCEServerInstall_{version}_EulerOS2.11-aarch64_dvd.iso.cms\niMasterNCEServerInstall_{version}_EulerOS2.11-aarch64_dvd.iso.crl"
+      },
+      {
+        "section": "Installing the OS",
+        "name": "Prerequisites",
+        "value": "The OS image package iMasterNCEServerInstall_{version}_EulerOS2.11-x86-64_dvd.iso has been obtained and decompressed."
+      },
+      {
+        "section": "Installing the OS",
+        "name": "Install EulerOS",
+        "value": "Use the up or down arrow key to select Install EulerOS Vxxx and press Enter to begin to install the EulerOS. The installation of the EulerOS is complete until the OS login window is displayed. The entire OS installation process lasts approximately 40 minutes."
+      },
+      {
+        "section": "Installing an OS (FusionCompute)",
+        "name": "package",
+        "value": "Copy the iMasterNCEServerInstall_{version}_EulerOS2.11-vhd-x86-64.zip software packages on the local PC, for example, D:\\oss."
+      },
+      {
+        "section": "Installing an OS (FusionCompute)",
+        "name": "decompress",
+        "value": "You need to decompress the iMasterNCEServerInstall_{version}_EulerOS2.11-vhd-x86-64.zip package to obtain OVF and VHD files."
+      }
+    ],
+    "summary": "华为支持站点把该产品称为 iMaster NCE Server_Install。iMaster NCE-Campus 安装文档把它写成物理机 EulerOS 安装镜像及签名文件，x86 与 ARM 各有 ISO，FusionCompute 场景另有 VHD 压缩包。安装操作系统的步骤写全过程大约 40 分钟。",
+    "basis": "库内型号与支持产品名 iMaster NCE Server_Install 在忽略大小写和首尾空白后相同。功能原文抄自文档 EDOC1100331202《Manually Downloading Software Packages (Integrated Package Mode)》软件包表第 4 行，该行的获取方式指向本产品软件下载页 pid-251636402。同一文档的 Installing the OS 写明镜像为 iMasterNCEServerInstall_{version}_EulerOS2.11-x86-64_dvd.iso，安装约 40 分钟；FusionCompute 主题写的是同版本号的 vhd zip。这些句子都点名本安装包，不是 Campus 控制器的网元容量。产品支持首页本次打开没有正文，版本发布日期未写入。另一份安装主题里出现过 EulerOS 2.12 镜像，未并入本条字段。 官网页面需要浏览器渲染，curl 未在正文中看到型号",
+    "confidence": "中",
+    "searched_urls": [
+      "https://info.support.huawei.com/hedex/api/pages/EDOC1100331202/FEM1012J/08/resources/en-us_topic_0000001204798779.html",
+      "https://info.support.huawei.com/hedex/api/pages/EDOC1100331202/FEM1012J/06/resources/en-us_topic_0000001161780122.html",
+      "https://info.support.huawei.com/hedex/api/pages/EDOC1100331202/FEM1012J/07/resources/en-us_topic_0000001497795397.html",
+      "https://support.huawei.com/enterprise/en/network-management-control-analysis/imaster-nce-server_install-pid-251636402/software",
+      "https://support.huawei.cn/enterprise/zh/nce/imaster-nce-server_install-pid-251636402"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 9,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "页面需要浏览器渲染，正文里没有看到型号"
+  },
+  {
+    "standard_id": "SW-00603",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "华为/HUAWEI",
+    "series": "iMaster",
+    "model": "iMaster NCE-Campus",
+    "disposition": "完全匹配",
+    "official_model": "iMaster NCE-Campus",
+    "source_kind": "官网",
+    "source_name": "华为",
+    "page_url": "https://e.huawei.com/en/products/network-analysis/imaster-nce-campus",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "iMaster NCE-Campus",
+        "name": "product",
+        "value": "iMaster NCE-Campus — Huawei's next-generation autonomous driving network management and control system for campus networks — integrates management, control, analysis, and Artificial Intelligence (AI) functions, providing full-lifecycle automation of campus networks."
+      },
+      {
+        "section": "Specifications",
+        "name": "Simplified Network Deployment",
+        "value": "Provides four PnP deployment modes: Deployment through app-based barcode scanning, deployment through DHCP, deployment through the registration query center, and deployment through email. The four modes are applicable to different network scenarios. With deployment mode diversity, CloudCampus @ iMaster NCE-Campus can implement GUI-based network planning and deployment, and can provision network services in minutes."
+      },
+      {
+        "section": "Specifications",
+        "name": "Automatic Virtual Network Service Provisioning",
+        "value": "Supports VXLAN-based automatic virtual network deployment, GUI-based fabric planning, configuration, provisioning, and E2E VXLAN-based automatic network deployment. This achieves service isolation and one network for multiple purposes. Supports service configuration visualization, topology-based virtual network configuration and monitoring, and real-time service provisioning status query. Automatically establishes VXLAN tunnels through BGP EVPN. Supports centralized and distributed VXLAN gateway solutions, providing flexible expansion and high efficiency."
+      },
+      {
+        "section": "Specifications",
+        "name": "SD-WAN Convergent Management",
+        "value": "Adopts Ethernet Virtual Private Network (EVPN) and cloud computing to implement automatic deployment of HQ-branch and branch-branch leased line services. This provides cloud-based leased line service management for enterprises, reducing enterprise OPEX, and accelerating service cloudification and digital transformation. Automatic deployment of HQ-branch and branch-branch lease line services: Automatic configuration of all services. These include service policies, value-added services (VASs), and dynamic VPN connections, simplifying branch network deployment. Application experience-prior: Agile supports comprehensive traffic steering considering bandwidth and link quality. O&M and network-wide application traffic visualization: Supports visualized management by application and link, network-wide status visualization, and real-time network status awareness, improving O&M efficiency."
+      },
+      {
+        "section": "Specifications",
+        "name": "Multi-tenant Management",
+        "value": "A cloud management model based on physical sharing and logical isolation. It supports multi-tenant management by user role and region, and provides flexible rights- and domain-based management for enterprise users. Adopts a three-level management model: The system administrator is responsible for platform-wide management and O&M. The MSP administrator can create tenants and provide construction and maintenance services for tenants. The tenant administrator is responsible for deployment and O&M of the local network. Alternatively, the tenant administrator can authorize an MSP to manage tenant networks. Supports rights- and domain-based management. In the three-level management model, administrators can be set by role and site to secure network management. Services are invisible between tenants. Data of different tenants are isolated in an E2E manner and distinguished by tenant IDs in the database. In addition, only the corresponding tenant administrator can access data of a tenant."
+      },
+      {
+        "section": "Specifications",
+        "name": "User Access Authentication",
+        "value": "Introduces new authentication protocol HTTP2.0, and can authenticate a large number of network devices and users using various access authentication modes. This includes 802.1X authentication, Portal authentication, SMS authentication, and social media authentication. It also provides multiple user access control policies, significantly improving network security. Users decoupled from IP addresses, allowing users to access the network anytime, anywhere, with consistent permissions."
+      },
+      {
+        "section": "Specifications",
+        "name": "Intelligent terminal identification",
+        "value": "Built-in terminal fingerprint library: Multiple intelligent identification methods are combined to accurately identify terminal types. Massive IoT terminals are connected intelligently, and policies are automatically matched and delivered, making IoT terminals plug-and-play."
+      },
+      {
+        "section": "Specifications",
+        "name": "Intelligent HQoS",
+        "value": "HQoS scheduling based on users and service priorities: Different policies are implemented for different users and applications, achieving more refined bandwidth policy control and effectively ensuring user access experience."
+      },
+      {
+        "section": "Specifications",
+        "name": "Network digital map",
+        "value": "Supports intuitively display network information at four dimensions (network, user, terminal, and application). Enables rapid demarcation and locating of user experience issues by time and space, intuitive display of the packet exchange process, and full-journey user experience tracing. Supports accurately identify applications, visualize LAN-WAN traffic from end to end, and intuitively display application traffic distribution and status, implementing experience measurement of key applications from the wireless air interface to the wired side. Supports implements key application assurance in three simple steps, AI-powered policy generation, and batch policy delivery on the entire network, quickly optimizing application experience."
+      },
+      {
+        "section": "Specifications",
+        "name": "Intelligent O&M",
+        "value": "Uses continuous terminal training algorithms to proactively identify issues, locate faults within minutes, and intelligently predict faults. As a result, 90% of potential network issues can be identified and feasible rectification suggestions are provided accordingly. Supports real-time evaluation of channel conflicts, predictive optimization, and comparison of gains before and after optimization, improving wireless network performance by over 50%."
+      },
+      {
+        "section": "Specifications",
+        "name": "Capability Openness",
+        "value": "Provides 170+ northbound RESTful APIs for user management, topology management, access authentication, service configuration, and performance monitoring. Leveraging such APIs, Huawei joins hands with 30+ partners to release 30+ industry applications for iMaster NCE-Campus."
+      }
+    ],
+    "summary": "华为企业官网产品页标题为 iMaster NCE-Campus，定位是园区网络自动驾驶管控系统，集成管理、控制、分析和 AI。规格表写了四种即插即用部署、VXLAN 自动开通、SD-WAN 汇聚管理、三级租户、接入认证、终端指纹、HQoS、网络数字地图，以及 170 个以上北向 RESTful API。",
+    "basis": "库内型号与产品页标题 iMaster NCE-Campus 在忽略大小写后相同。字段抄自该页 Specifications 表，保留表内原文，未把概览口号改写成规格。智能运维单元格写明可识别 90% 潜在问题、无线性能提升 over 50%，按该页原文保留。产品彩页另有架构说明，未用来覆盖本页规格表。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://e.huawei.com/en/products/network-analysis/imaster-nce-campus",
+      "https://e.huawei.com/marketingcloud/pep/asset/20000001/Material/db783b5d9270459eb2e3941994f3e4ca/M3T1A590N1190664314240610581/iMaster%20NCE-Campus%20Product%20Brochure.pdf",
+      "https://support.huawei.com/enterprise/en/nce/imaster-nce-campus-pid-250852420"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "iMaster NCE-Campus",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 11,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 44959,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00604",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "华为/HUAWEI",
+    "series": "iMaster",
+    "model": "iMaster NCE-CampusInsight",
+    "disposition": "完全匹配",
+    "official_model": "iMaster NCE-CampusInsight",
+    "source_kind": "官网",
+    "source_name": "华为",
+    "page_url": "https://e.huawei.com/en/products/network-analysis/campusinsight",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "iMaster NCE-CampusInsight",
+        "name": "product",
+        "value": "Huawei iMaster NCE-CampusInsight (CampusInsight for short), a Huawei campus network analyzer, changes the traditional monitoring mode that focuses on resource status. It collects network data in real time through Telemetry, identifies network behaviors and fault patterns based on big data analytics and intelligent algorithms."
+      },
+      {
+        "section": "Specifications",
+        "name": "value-added packages",
+        "value": "Intelligent Network Analysis Basic Package\nNetwork Optimization and Self-Healing value-added package\nNetwork Application Analysis value-added package\nNetwork Wireless Location value-added package\nEnergy Consumption Analysis value-added package\nNetwork Spatial Perception value-added package\nNetwork Operation Copilot value-added package\nWi-Fi Optimization Agent value-added package"
+      },
+      {
+        "section": "Specifications",
+        "name": "Multi-dimensional network status visualization and client experience awareness throughout the journey",
+        "value": "Allows administrators to view multi-dimensional data statistics based on different levels and regions. Allows administrators to view issues about network access, network congestion, device status, and error packets from the perspective of buildings. Traces the network access process of a client, including detailed protocol information at the association, authentication (supporting 802.1X, portal, and MAC address), and DHCP phases. The protocol information includes the interaction result and time used. If the interaction fails, the failure causes are also displayed."
+      },
+      {
+        "section": "Specifications",
+        "name": "Automatic identification and proactive prediction of network issues",
+        "value": "Supports automatic identification of common network issues based on big data analytics and ML algorithms: connectivity, air interface performance, roaming, device environment, device capacity, network performance, and network status issues. The issues include authentication failure, weak-signal coverage, dual band-capable clients prioritizing 2.4G, and network congestion. Supports learning and dynamic baseline drawing on network behavior to predict the change trend and detect exceptions through data comparison."
+      },
+      {
+        "section": "Specifications",
+        "name": "Intelligent demarcation and root cause analysis of network issues",
+        "value": "Issue distribution view allows administrators to view the number of issues on different devices and the number of affected clients. This helps administrators quickly focus on the affected devices and the time range when many issues occur. Issue impact analysis view allows administrators to filter impact factors from multiple dimensions and drill down layer by layer to quickly locate the issue root cause. Analyzes the root causes and provides rectification suggestions to assist quick issue closure."
+      },
+      {
+        "section": "Specifications",
+        "name": "Open northbound APIs, providing various data for intelligent analysis",
+        "value": "Supports different secondary development capabilities based on data characteristics. Three types of interfaces can open the raw data and analyzed data to third-party systems, including network O&M and IT service systems, thereby offering richer intelligent analysis data. (1) RESTful NBI: Opens resource data (device, interface, link, and board data), health data (health issue and health evaluation data) and terminal session data to external systems. (2) SNMP NBI: Reports alarm data to a third-party system through SNMP. (3) Kafka NBI: Consumes data collected by CampusInsight using telemetry through the consumer API provided by Kafka."
+      },
+      {
+        "section": "Specifications",
+        "name": "Intelligent radio calibration",
+        "value": "Real-time simulation feedback: CampusInsight evaluates wireless network channel conflicts based on the neighbor and radio information of devices on each floor and provides calibration suggestions. (Simulation feedback is not supported for regions for which no floor is planned.) Big data-powered predictive calibration and post-calibration gain display: CampusInsight identifies highly loaded APs and edge APs through AI algorithms based on historical big data, drives devices to perform differentiated radio calibration based on the big data analytics results, and intuitively displays all calibration records and calibration gains."
+      },
+      {
+        "section": "Application experience view",
+        "name": "Intelligent identification and awareness of applications",
+        "value": "Intelligently identify 6,000+ mainstream applications and proactively detect the application quality."
+      },
+      {
+        "section": "Specifications",
+        "name": "Application traffic analysis",
+        "value": "Accurately identifies more than 1000 mainstream applications through application identification, including Zoom, Microsoft Teams, DingTalk, and WeChat. Identifies administrator-defined applications. Constraints: Non-encrypted RTP and TCP applications are supported in IPv4 scenarios. Switches and ACs (excluding native ACs) of V200R020C10 and later versions are supported. In addition, this version supports only AC tunnel forwarding scenarios, and application identification or NetStream must be enabled on devices. For details about the specifications, refer to the CampusInsight specification query tool."
+      },
+      {
+        "section": "Specifications",
+        "name": "Application quality insights and poor-QoE analysis",
+        "value": "Uses exclusive eMDI technology and AI algorithms to detect the quality of mainstream applications in real-time and identify poor-QoE applications. Uses iPCA 2.0 to implement network quality measurement based on actual service flows and display the path of service flows in real-time, including the devices at both ends and the devices and ports through which each service flow passes. Constraints: Non-encrypted RTP and TCP applications are supported in IPv4 scenarios. Switches, ACs (excluding native ACs), and APs of V200R020C10 and later versions are supported, and eMDI and iPCA 2.0 must be enabled on devices."
+      },
+      {
+        "section": "Specifications",
+        "name": "RSSI-based wireless positioning",
+        "value": "Displays the client distribution heat map based on the specified time period. Allows users to view locations of all terminals with Wi-Fi enabled, location of a single user, and available paths within a specified period. Anonymizes terminal MAC addresses. Constraints: Only Wi-Fi RSSI-based network positioning is supported. Only indoor wireless positioning is supported. Positioning accuracy: < 10 m, 60% accuracy (independent radio scanning), 50% accuracy (non-independent radio scanning); Positioning delay: < 20s Wireless positioning data can be stored for a maximum of seven days."
+      },
+      {
+        "section": "Specifications",
+        "name": "Wi-Fi Optimization Agent",
+        "value": "Supports creating optimization targets for site areas, selecting optimization strategies, and setting monitoring thresholds. Displays created target tasks and details on task achievement. The overall service quality status is shown as the target status, with compliance conditions displayed separately across four dimensions: signal strength, downlink bandwidth, roaming success rate, and interference rate."
+      }
+    ],
+    "summary": "华为企业官网产品页标题为 iMaster NCE-CampusInsight，简称 CampusInsight，用 Telemetry 做园区网络分析。规格表列出基础分析包和七个增值包，北向有 RESTful、SNMP、Kafka。应用识别在概览写 6,000+，规格表写超过 1000 并带设备版本约束。无线定位精度原文为小于 10 米。",
+    "basis": "库内型号与页面标题 iMaster NCE-CampusInsight 在忽略大小写后相同，正文括号写 CampusInsight for short，未改库内型号。字段以 Specifications 表为准。概览区另有 “Intelligently identify 6,000+ mainstream applications”，与规格表 “more than 1000 mainstream applications” 不是同一段，两句都按所在小节原文保留。能耗分析和空间感知增值包在同一页有描述，因字段上限未写入。页面规格表标题处有一处粘连词，未当成字段名。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://e.huawei.com/en/products/network-analysis/campusinsight",
+      "https://e.huawei.com/en/products/network-analysis"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "iMaster NCE-CampusInsight",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 44960,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00605",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "华为/HUAWEI",
+    "series": "iMaster",
+    "model": "iMaster NCE-Fabric",
+    "disposition": "完全匹配",
+    "official_model": "iMaster NCE-Fabric",
+    "source_kind": "官网",
+    "source_name": "华为",
+    "page_url": "https://e.huawei.com/en/products/network-analysis/imaster-nce-fabric",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "iMaster NCE-Fabric",
+        "name": "product",
+        "value": "A core component of Huawei's CloudFabric Data Center Network Solution, iMaster NCE-Fabric — Huawei's network automation and intelligence platform — implements unified control and dynamic scheduling of multiple local data centers and public cloud network resources, enabling rapid deployment of enterprise cloud services."
+      },
+      {
+        "section": "iMaster NCE-Fabric",
+        "name": "\"1-3-5\" Troubleshooting",
+        "value": "By constructing a network knowledge graph using AI algorithms, troubleshooting is transformed into the \"1-3-5\" model: 1 minute to detect faults, 3 to locate them, and 5 to rectify."
+      },
+      {
+        "section": "Specifications",
+        "name": "Zero-Touch Provisioning",
+        "value": "Automatically identifies and manages network devices to implement automatic deployment of underlay networks."
+      },
+      {
+        "section": "Specifications",
+        "name": "Network Service Provisioning",
+        "value": "Supports interconnection with the mainstream cloud platform OpenStack or third-party applications from Layer 2 to Layer 7. The cloud platform or third-party applications invoke the standard interfaces to provision network services. Supports independent network service provisioning (including association with computing platforms) to implement automatic network deployment."
+      },
+      {
+        "section": "Specifications",
+        "name": "Fabric Management",
+        "value": "Uses the standard VXLAN protocol to implement automatic network deployment, including VXLAN protocol encapsulation. iMaster NCE-Fabric also supports VXLAN Layer 2 and Layer 3 interconnection and interconnection between VXLAN and traditional networks. Supports various VXLAN networking scenarios and management and control of software and hardware network devices. It also allows hybrid access of multiple types of terminals including physical servers, VMs, and bare metal servers in differing scenarios."
+      },
+      {
+        "section": "Specifications",
+        "name": "Service Function Chain",
+        "value": "Supports the IETF-based SFC model and adopts PBR or NSH as traffic diversion technologies, to guide the service traffic to different nodes for service processing. As a result, the topology-independent SFC function with graphical orchestration and automatic configuration can be implemented. Provides VAS services, including security policy, NAT, and IPSec VPN."
+      },
+      {
+        "section": "Specifications",
+        "name": "Network Security",
+        "value": "Supports microsegmentation and implements security isolation based on refined groups, including subnets, IP addresses, VM names, and host names. Supports role-based access control to implement isolation between multiple tenants and management of multiple user accounts and rights. Supports password-based local authentication and security authentication, including RADIUS and AD."
+      },
+      {
+        "section": "Specifications",
+        "name": "Reliability",
+        "value": "Adopts distributed cluster deployment. A single cluster supports a maximum of 128 member nodes. The service control node supports dynamic expansion without service interruption. Supports deployment of cluster members in the same Layer 2 network or across a Layer 3 network. This is on the condition that routes between cluster members are reachable. Supports active/standby mode to implement highly reliable remote disaster recovery."
+      },
+      {
+        "section": "Specifications",
+        "name": "Openness",
+        "value": "Based on ONOS and compatible with ODL architecture. Supports northbound interfaces including RESTful, RestConf, WebService, and Syslog from Layer 2 to Layer 7. Supports interconnection with the mainstream OpenStack platform (standard OpenStack, Red Hat, Mirantis, and UnitedStack) with Neutron plug in. Supports interconnection with physical and virtual network devices using southbound protocols, such as SNMP, NETCONF, OpenFlow (1.3/1.4), OVSDB, JSON-RPC, and sFlow. Supports interconnection with a computing resource management system, such as VMware vCenter and Microsoft System Center, for collaboration with network and computing resources."
+      },
+      {
+        "section": "Specifications",
+        "name": "Management Capacity and Performance",
+        "value": "Typical configuration: Three nodes\nPhysical network devices: 1800\nPhysical servers: 9000\nVMs: 180,000\nVM online rate: 200 per second\nTypical configuration: Five nodes\nPhysical network devices: 3000\nPhysical servers: 15,000\nVMs: 300,000\nVM online rate: 350 per second"
+      }
+    ],
+    "summary": "华为企业官网产品页标题为 iMaster NCE-Fabric，是 CloudFabric 数据中心网络方案里的自动化与智能平台。规格表写 VXLAN 织物管理、IETF SFC、微分段，单集群最多 128 个成员节点。典型三节点管理 1800 台物理网络设备、18 万台虚拟机；五节点为 3000 台设备和 30 万台虚拟机。",
+    "basis": "库内型号与页面标题 iMaster NCE-Fabric 在忽略大小写后相同。容量数字只抄该页 Management Capacity and Performance 单元格里三节点和五节点两行，没有把 FabricInsight 的故障分析指标写入。运维与故障定位单元格因字段上限未抄，可靠性单元格保留 128 个成员节点和主备容灾两句。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://e.huawei.com/en/products/network-analysis/imaster-nce-fabric"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "iMaster NCE-Fabric",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 10,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 44961,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00606",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "华为/HUAWEI",
+    "series": "iMaster",
+    "model": "iMaster NCE-FabricInsight",
+    "disposition": "完全匹配",
+    "official_model": "iMaster NCE-FabricInsight",
+    "source_kind": "官网",
+    "source_name": "华为",
+    "page_url": "https://e.huawei.com/en/products/network-analysis/fabricinsight",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Huawei iMaster NCE-FabricInsight",
+        "name": "product",
+        "value": "Huawei iMaster NCE-FabricInsight is an intelligent analysis platform designed for data center networks. It provides users with ubiquitous intelligent analysis and visualized display of network applications, eliminating the boundary between applications and networks."
+      },
+      {
+        "section": "Specifications",
+        "name": "Comprehensive network health evaluation",
+        "value": "Performs network-wide modeling based on the knowledge graph, provides 24/7 network quality assurance, visualizes network-wide resource status, and analyzes performance metrics such as traffic, bandwidth, and packet loss. Dynamically detects and proactively reports abnormal key metrics."
+      },
+      {
+        "section": "Specifications",
+        "name": "Telemetry-based network visualization in all scenarios",
+        "value": "Collects statistics on metrics such as devices, boards, queues, interfaces, and entries based on gRPC and displays the dynamic baseline range of each metric based on the machine learning algorithm. In this way, the time when the baseline exception occurs can be quickly located and problems can be proactively identified before services are interrupted."
+      },
+      {
+        "section": "Specifications",
+        "name": "\"1-3-5\" troubleshooting",
+        "value": "Leverages Telemetry to collect data on the management, forwarding, and data planes of the entire network in all scenarios, and detects exceptions within 1 minute. Uses the knowledge graph to automatically identify the root causes of faults and potential risks within 3 minutes and provides effective rectification suggestions. Cooperates with iMaster NCE-Fabric to recommend fault handling plans, enabling typical faults to be quickly rectified within 5 minutes."
+      },
+      {
+        "section": "Specifications",
+        "name": "Risk evaluation",
+        "value": "Performs inference and analysis on the reliability, consistency, performance load, capacity, and stability of data center networks based on systematic network modeling and provides network risk evaluation and predictive maintenance suggestions."
+      },
+      {
+        "section": "Specifications",
+        "name": "Intelligent analysis of network-wide logs",
+        "value": "Visualizes network-wide log events, including multi-dimensional trends, distribution statistics, and details from Layer 0 to Layer 6. Supports noise reduction and convergence of abnormal logs. Specifically, it has 200+ preset default aggregation and clearance rules, as well as user-defined rules, improving log analysis efficiency."
+      },
+      {
+        "section": "Specifications",
+        "name": "Emergent diagnosis",
+        "value": "FabricInsight performs full flow mirroring on key network nodes and ERSPAN packet mirroring on all network nodes to search for forwarding paths of actual service flows in the entire DC based on source and destination IP addresses. It also identifies the status of objects such as devices, interfaces, and links on the paths, implementing correlation analysis of applications and networks as well as one-click diagnosis of application connectivity and poor-quality faults."
+      },
+      {
+        "section": "Specifications",
+        "name": "Service assurance",
+        "value": "FabricInsight implements integrated application and network monitoring based on xFlow (intelligent full-flow analysis) and network monitoring capabilities. It monitors more than 140 performance metrics (70+ device-centric network metrics and 70+ flow-centric application metrics) in real time to proactively evaluate application experience and network quality of a single system."
+      },
+      {
+        "section": "Specifications",
+        "name": "Intelligent Q&A",
+        "value": "Provides natural language Q&A to quickly query O&M data of iMaster NCE-FabricInsight and other systems, implementing one-stop Q&A of cross-system O&M data."
+      },
+      {
+        "section": "Specifications",
+        "name": "Automatic fault handling",
+        "value": "Based on Huawei's extensive network O&M experience, CoTs in common fault scenarios are preset to implement automatic detection and analysis of typical network faults and recommendations for fault closure. In addition, the system can learn customers' fault handling experience and automatically generate fault handling CoTs through natural language, implementing automatic fault analysis and handling across systems."
+      },
+      {
+        "section": "Network health evaluation",
+        "name": "\"1-3-5\" troubleshooting",
+        "value": "Analysis of 90+ typical network faults and intelligent source tracing of massive logs"
+      },
+      {
+        "section": "Network health evaluation",
+        "name": "Risk evaluation",
+        "value": "Intelligent evaluation of 40+ network risks and proactive network O&M"
+      }
+    ],
+    "summary": "华为企业官网产品页标题为 iMaster NCE-FabricInsight，是数据中心网络智能分析平台。规格表写 Telemetry 全网采集、1 分钟发现异常、3 分钟定位、5 分钟协同 iMaster NCE-Fabric 修复典型故障。业务保障实时监测 140 项以上性能指标，日志有 200 条以上预置聚合规则。概览另写 90 类以上典型故障和 40 项以上网络风险。",
+    "basis": "库内型号与页面标题 iMaster NCE-FabricInsight 在忽略大小写后相同。1-3-5 的分钟数抄自规格表 “1-3-5” troubleshooting 行，概览区的 90+ 典型故障和 40+ 网络风险是另一段，分字段保留。IP 分析器和网络变更可视在同一张表里，因字段上限未写入。没有把 iMaster NCE-Fabric 的虚拟机容量抄到本型号。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://e.huawei.com/en/products/network-analysis/fabricinsight"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "iMaster NCE-FabricInsight",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 44962,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00607",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "华为/HUAWEI",
+    "series": "iMaster",
+    "model": "iMaster NCE-IP",
+    "disposition": "完全匹配",
+    "official_model": "iMaster NCE-IP",
+    "source_kind": "官网",
+    "source_name": "华为",
+    "page_url": "https://e.huawei.com/en/products/network-analysis/imaster-nce-ip",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "iMaster NCE-IP",
+        "name": "product",
+        "value": "Huawei iMaster NCE-IP is the industry's first platform for network automation and intelligence, integrating management, control, analysis, and Artificial Intelligence (AI) functions. As such, it effectively connects physical networks with business intentions."
+      },
+      {
+        "section": "iMaster NCE-IP",
+        "name": "northbound",
+        "value": "In the northbound direction, NCE-IP implements centralized management, control, and analysis of global networks, enabling cloud-based resources, lifecycle network automation, and intelligent, closed-loop operations, all driven by data analytics for commercial and service intentions."
+      },
+      {
+        "section": "iMaster NCE-IP",
+        "name": "southbound",
+        "value": "In the southbound direction, NCE-IP provides open network Application Programming Interfaces (APIs) for rapid integration with Information Technology (IT) systems."
+      },
+      {
+        "section": "Specifications",
+        "name": "Network Digital Map - Visualization capabilities",
+        "value": "Basic network management, inventory management, alarm management, NE management Six-layer network visualization, GIS map, infinite zoom Collection of network-wide traffic and quality data for intelligent big data analytics Navigation-like, seconds-level service path computation, flexible combination of 20+ factors, online preview, one-click deployment Presentation of device and network status from various dimensions such as overview, topology, map, and reports"
+      },
+      {
+        "section": "Specifications",
+        "name": "Automatic service deployment",
+        "value": "IP service provisioning, 360-degree visibility into IP services Visualized VPN service topology, paths, and status Connectivity checks for links, tunnels, and VPN services Service resource pool management, service template management Service-driven tunnel creation, service bandwidth on demand (BoD), tunnel provisioning, tunnel policy control"
+      },
+      {
+        "section": "Specifications",
+        "name": "Network slicing",
+        "value": "Slice lifecycle management Automatic slice deployment, on-demand slicing, service-driven slice creation Visualized slice O&M, one-click scaling, flexible bandwidth adjustment, efficient fault diagnosis"
+      },
+      {
+        "section": "Specifications",
+        "name": "VPN service assurance",
+        "value": "IFIT-enabled real-time awareness of service quality Quick identification of poor-quality services, automatic hop-by-hop IFIT detection, accurate restoration of service paths Quick issue resolution via accurate demarcation and correlation between service SLAs and network KPIs Optimal service quality guarantee through comprehensive service quality monitoring (network-wide, L2VPN, or L3VPN)"
+      },
+      {
+        "section": "Specifications",
+        "name": "Network optimization",
+        "value": "MPLS network optimization Global/Local path optimization for MPLS tunnels Support for RSVP-TE/SR-TE/SR-MPLS Policy/SRv6 Policy Efficient and accurate path computation based on constraints like delay, bandwidth, and packet loss rate; manual/automatic optimization"
+      },
+      {
+        "section": "Specifications",
+        "name": "Application optimization",
+        "value": "Application traffic profile Application path visualization Visibility into unknown applications and abnormal flows Application optimization, one-click rate limiting Data redundancy elimination, benefit analysis"
+      },
+      {
+        "section": "Specifications",
+        "name": "Configuration Verification",
+        "value": "Online high-precision simulation of configuration commands Real-time display of route and traffic simulation results"
+      },
+      {
+        "section": "Specifications",
+        "name": "Open APIs",
+        "value": "Service provisioning APIs, inventory management APIs, alarm management APIs, performance management APIs, network optimization APIs"
+      },
+      {
+        "section": "Specifications",
+        "name": "High availability",
+        "value": "Cluster, DR Service data consistency"
+      }
+    ],
+    "summary": "华为企业官网产品页标题为 iMaster NCE-IP，写明集成管理、控制、分析和 AI。规格表包含六层网络可视和 20 个以上因子的秒级算路、VPN 的 IFIT 逐跳检测、RSVP-TE/SR-TE/SR-MPLS Policy/SRv6 Policy 路径优化、配置命令在线仿真，以及集群和容灾。",
+    "basis": "库内型号与页面标题 iMaster NCE-IP 在忽略大小写后相同。字段抄自该产品页正文和 Specifications 表。概览里 “covers 90% of network protocols and ensures 0 configuration error” 没有进入规格表，未写入。iMaster NCE-IP Lite 的等效网元规模和 “does not offer open APIs” 属于另一份彩页，未并入本型号。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://e.huawei.com/en/products/network-analysis/imaster-nce-ip",
+      "https://e.huawei.com/marketingcloud/pep/asset/20000001/Material/e94677c715d044c1aaaf2230617e67aa/M3T1A590N1047087174415913187/HUAWEI%20iMaster%20NCE-IP%20V100R024C00%20Data%20Sheet%20_Enterprise_.pdf",
+      "https://support.huawei.com/enterprise/en/network-management-control-analysis/imaster-nce-ip-pid-250940033"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "iMaster NCE-IP",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 44963,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00608",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "华为/HUAWEI",
+    "series": "iMaster",
+    "model": "iMaster NCE-IP Lite",
+    "disposition": "待核",
+    "official_model": "iMaster NCE-IP Lite",
+    "source_kind": "官网",
+    "source_name": "华为",
+    "page_url": "https://e.huawei.com/en/documents/products/enterprise-network/f644db27f83f43e4baad5e3747d160a9",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Product Description",
+        "name": "iMaster NCE-IP Lite",
+        "value": "HUAWEI iMaster NCE-IP Lite is the network automation and intelligence management platform tailored for enterprises. It effectively bridges the gap between business intent and physical networks. Driven by business and service intent, NCE enables cloud resources, full-lifecycle network automation, and intelligent closed-loop management based on data analysis. To quickly integrate upper-layer IT systems, NCE provides open application programming interfaces (APIs)."
+      },
+      {
+        "section": "Architecture and Key Components",
+        "name": "NCE-IP Lite",
+        "value": "NCE-IP Lite is a key product within the NCE family, engineered for seamless extensibility to other modules. NCE-IP Lite inherits the management capabilities of U2000, including network deployment, service provisioning, O&M, and troubleshooting. Although it supports legacy network NBIs, it does not offer open APIs."
+      },
+      {
+        "section": "Architecture and Key Components",
+        "name": "SDN-oriented control",
+        "value": "NCE-IP Lite is equipped with SDN-oriented control capabilities. Through global multi-factor route computation, it delivers route optimization and related control configurations."
+      },
+      {
+        "section": "Architecture and Key Components",
+        "name": "real-time data collection",
+        "value": "NCE-IP Lite offers real-time data collection and status awareness for network traffic and performance, coupled with in-depth analysis and intelligent prediction. It utilizes big data analytics to proactively identify any faults and risks and generate timely warnings."
+      },
+      {
+        "section": "Software and Hardware Configuration Requirements",
+        "name": "NCE-IP Lite: < 1,000 equivalent NEs",
+        "value": "NCE-IP Lite: < 1,000 equivalent NEs\n512 GB server standard configuration\nTaiShan 200 (Model 2280)\nCPUs: 2 × Kunpeng 920 (2.6 GHz, 64 cores)\nRAM: 16 × 32 GB DDR4\nHard disks: 12 × 1920 GB SSD (compatible), 12 × 1200 GB SAS HDD or 10 × 1920 GB SSD"
+      },
+      {
+        "section": "Deployment Scenario",
+        "name": "Standard(physical machine) / Manager",
+        "value": "Standard(physical machine) (without local protection)\nThe Standard(physical machine) model is used to deploy basic Manager+Controller+Analyzer features and new valuable features.\n< 1,000 equivalent NEs\n512 GB server standard configuration\n1\nManager\nThe Manager model is used to deploy management features.\n< 1,000 equivalent NEs\n128 GB server\n1"
+      },
+      {
+        "section": "Software",
+        "name": "OS",
+        "value": "EulerOS V200R013（EulerOS 2.13）\nUsed on the TaiShan server in the on-premises scenario."
+      },
+      {
+        "section": "Software",
+        "name": "Database",
+        "value": "GaussDB T V3 (also called Gauss OLTP 1.10.0)\nUsed by the NCE-IP Lite to store manager data."
+      },
+      {
+        "section": "Key Features",
+        "name": "Automated Service Provisioning",
+        "value": "NCE automates service provisioning on IP networks through service abstraction and model-driven development. For mainstream services such as EVPN, L3VPN, and PWE3, NCE provides various configuration templates, greatly simplifying service configuration. Parameters can be bulk delivered and verified, and tunnels can be automatically created, greatly shortening time to market (TTM) and improving service provisioning efficiency."
+      },
+      {
+        "section": "Key Features",
+        "name": "Network Digital Map",
+        "value": "Network Digital Map operates like a transit map to offer holographic network visualization, agile service provisioning, automatic traffic optimization, intelligent incident analysis, risk forecast, and full-lifecycle intelligent O&M, thereby continuously guaranteeing service SLAs and improving service experience."
+      },
+      {
+        "section": "Key Features",
+        "name": "Network Slicing",
+        "value": "Network slicing uses FlexE or channelized interfaces to divide one physical network into multiple slices. These slices achieve hard bandwidth isolation and carry services independently. This solution meets customers' requirements for multiple functions on one network. The NCE Network Slicing app provides functions such as network slice planning, automatic deployment, visualized management, and one-click capacity expansion, implementing automatic management of network slices throughout the lifecycle."
+      },
+      {
+        "section": "Key Features",
+        "name": "VPN Service Assurance",
+        "value": "For VPN services on IP RANs and SPNs, VPN service assurance uses IFIT, TWAMP, and Y.1731 to implement proactive SLA visualization and proactive and fast fault demarcation and locating, ensuring good user experience."
+      }
+    ],
+    "summary": "华为企业文档页《HUAWEI iMaster V100R025C00 NCE-IP Lite Data Sheet》的幻灯片标题是 iMaster NCE-IP Lite。彩页写它继承 U2000 的部署、开通和排障，支持传统北向但 does not offer open APIs，同时具备 SDN 算路。网络规模写 NCE-IP Lite 小于 1000 等效网元，本地操作系统为 EulerOS V200R013（EulerOS 2.13），管理数据用 GaussDB T V3。",
+    "basis": "库内型号与彩页页眉 iMaster NCE-IP Lite 在忽略大小写后相同，V100R025C00 是该彩页版本，不并进型号。句子摘自该页所链 PPTX 的正文。同一份幻灯片里有一句把场景写成 iMaster NCE-IP（不带 Lite），规格表还有 “Open APIs of NCE-IP”“Basic network management with NCE-IP” 等行，这些行点名的是 NCE-IP，未写入。产品描述段写 NCE provides open APIs，架构段又写 NCE-IP Lite does not offer open APIs，两句都按原文保留、未互相改写。交换机配套型号表未写入。 官网页面需要浏览器渲染，curl 未在正文中看到型号",
+    "confidence": "中",
+    "searched_urls": [
+      "https://e.huawei.com/en/documents/products/enterprise-network/f644db27f83f43e4baad5e3747d160a9",
+      "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/f644db27f83f43e4baad5e3747d160a9/M3T1A590N1200846109247922373/HUAWEI%20iMaster%20V100R025C00%20NCE-IP%20Lite%20Data%20Sheet.pptx",
+      "https://support.huawei.com/enterprise/en/network-management-control-analysis/imaster-nce-ip-pid-250940033",
+      "https://e.huawei.com/en/products/network-analysis/imaster-nce-ip"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "页面需要浏览器渲染，正文里没有看到型号"
+  },
+  {
+    "standard_id": "SW-00609",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "华为/HUAWEI",
+    "series": "iMaster",
+    "model": "iMaster NCE-Super",
+    "disposition": "待核",
+    "official_model": "iMaster NCE-Super",
+    "source_kind": "官网",
+    "source_name": "华为",
+    "page_url": "https://carrier.huawei.com/en/products/fixed-network/nce/nce-super",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "iMaster NCE-Super",
+        "name": "product",
+        "value": "NCE (Super), a core component of Huawei's NCE network automation platform, implements hybrid network service automation and optimization across network layers, domains, and vendors, helping you design and deliver high-quality services more quickly and conveniently. It applies to a wide range of scenarios, including B2B private line, IP+optical synergy, and cloud-network synergy scenarios."
+      },
+      {
+        "section": "Key Features",
+        "name": "Open Intent API",
+        "value": "Shields network complexity, simplifies network parameters, and accelerates OSS or Orchestrator integration."
+      },
+      {
+        "section": "Key Features",
+        "name": "Model-driven Design",
+        "value": "Accelerates the development and deployment of new revenue-generating services by creating different basic models and assembling E2E service templates."
+      },
+      {
+        "section": "Key Features",
+        "name": "Multi-Domain and Multi-Layer Collaboration",
+        "value": "Optimizes service quality by avoiding human errors and repeated manual operations. The orchestration engine and SLA guarantee enable E2E automation and self-optimization of 2B private line services, while IP+optical synergy enables E2E multi-layer optimization and simulation."
+      },
+      {
+        "section": "Key Features",
+        "name": "Cloud-Network Synergy",
+        "value": "Multi-cloud pre-integration enables one-stop cloud-network interconnection."
+      },
+      {
+        "section": "Key Features",
+        "name": "No Vendor Lock-in",
+        "value": "NCE quickly integrates third-party controllers and NMSs by providing the MV integration framework and plug-ins."
+      }
+    ],
+    "summary": "华为运营商官网产品页标题为 iMaster NCE-Super。正文称 NCE (Super)，做跨层、跨域、跨厂商的混合网络业务自动化，场景包括 B2B 专线、IP+光协同和云网协同。特性写了意图 API、模型组装、跨域协同、多云预集成，以及用 MV 集成框架对接第三方控制器和网管。",
+    "basis": "库内型号与页面标题 iMaster NCE-Super 在忽略大小写后相同。正文第一句写作 NCE (Super)，是同一页对这个产品的称呼，不改库内型号。字段只抄该页有正文的五段特性。页上还有 Agile Private Line 和 IP+Optical Synergy 两个标题，标题下没有句子，未补写。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "高",
+    "searched_urls": [
+      "https://carrier.huawei.com/en/products/fixed-network/nce/nce-super",
+      "https://support.huawei.cn/enterprise/zh/category/nce-pid-1589184632037?submodel=bulletins"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 6,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "SW-00610",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "华为/HUAWEI",
+    "series": "iMaster",
+    "model": "iMaster NCE-WAN",
+    "disposition": "待核",
+    "official_model": "iMaster NCE-WAN",
+    "source_kind": "官网",
+    "source_name": "华为",
+    "page_url": "https://carrier.huawei.com/en/products/fixed-network/nce/imaster-nce-wan",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "iMaster NCE-WAN",
+        "name": "product",
+        "value": "iMaster NCE-WAN is an autonomous driving network management and control system for enterprise branch networks. It provides centralized management, fast service provisioning, application-based experience optimization, and visualized O&M capabilities to offer cloud-based private line management services for enterprises, reducing OPEX of enterprises and accelerating service cloudification and digital transformation."
+      },
+      {
+        "section": "Fast Service Provisioning",
+        "name": "WAN link access",
+        "value": "Provides multiple WAN link access modes and orchestration of 20+ networks to meet networking requirements of various industries, such as finance, carrier to business, and large enterprises, as well as provides multiple deployment modes to help customers deploy devices in minutes."
+      },
+      {
+        "section": "Fast Service Provisioning",
+        "name": "template-based service configuration",
+        "value": "Offers template-based service configuration and policy delivery, improving service deployment and O&M efficiency."
+      },
+      {
+        "section": "Fast Service Provisioning",
+        "name": "northbound RESTful APIs",
+        "value": "Uses northbound RESTful APIs to connect to the customer's orchestrator platform for unified service management."
+      },
+      {
+        "section": "Application-based Experience Optimization",
+        "name": "intelligent traffic steering",
+        "value": "Provides application-based intelligent traffic steering and applies multiple traffic steering policies based on dimensions such as bandwidth usage and link quality, improving link usage and application experience quality."
+      },
+      {
+        "section": "Application-based Experience Optimization",
+        "name": "FEC",
+        "value": "Leverages WAN optimization technologies, such as FEC, to ensure video quality and smooth video conferences even at a 20% packet loss rate on the underlay network."
+      },
+      {
+        "section": "Application-based Experience Optimization",
+        "name": "multi-POP",
+        "value": "Helps carriers build multi-POP networks and provides high-quality private lines, utilizing carriers' advantages and increasing customer loyalty."
+      },
+      {
+        "section": "Visualized O&M and Monitoring",
+        "name": "reports",
+        "value": "Provides an integrated O&M and monitoring GUI, extensive topologies, and 45+ types of reports, helping O&M personnel gain insights into networks and improving O&M efficiency and service experience."
+      },
+      {
+        "section": "Visualized O&M and Monitoring",
+        "name": "GIS map",
+        "value": "Monitors networks based on the GIS map, and gives real-time visibility into applications, links, sites, and networks."
+      },
+      {
+        "section": "Visualized O&M and Monitoring",
+        "name": "inspection and alarm",
+        "value": "Supports automated network inspection and email-based precise alarm notification, helping users learn about the live network status in a timely manner."
+      }
+    ],
+    "summary": "华为运营商官网产品页标题为 iMaster NCE-WAN，是企业分支网络的自动驾驶管控系统。页面写 20 张以上网络编排、北向 RESTful API、按带宽和链路质量的应用选路，以及 underlay 丢包 20% 时用 FEC 保障视频。运维部分写 45 类以上报表和基于 GIS 的应用、链路、站点和网络可视。",
+    "basis": "库内型号与页面标题 iMaster NCE-WAN 在忽略大小写后相同。字段按该页 Key Features 下三段的原文逐条抄写。SD-WAN 解决方案彩页里的管理面描述写的是 iMaster NCE，没有写成 iMaster NCE-WAN，未并入。支持站点检索摘要出现 “iMaster NCE-WAN is a new name for SD-WAN@AC-Campus”，该页正文本次未打开复核，未写入字段，也未改名。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "高",
+    "searched_urls": [
+      "https://carrier.huawei.com/en/products/fixed-network/nce/imaster-nce-wan",
+      "https://support.huawei.cn/enterprise/en/nce/imaster-nce-wan-pid-250875336",
+      "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/c39e035b25f14a1897536864b6b928b3/M3T1A590N1240374963040530711/Huawei%20SD-WAN%20Solution%20Datasheet_R25C00.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 10,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "SW-00614",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "华为/HUAWEI",
+    "series": "openEuler",
+    "model": "openEuler",
+    "disposition": "待核",
+    "official_model": "openEuler",
+    "source_kind": "官网",
+    "source_name": "openEuler",
+    "page_url": "https://www.openeuler.org/en/wiki/about/introduce/",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Introduction",
+        "name": "OpenAtom openEuler",
+        "value": "OpenAtom openEuler (openEuler for short) is an open source project incubated and operated by the OpenAtom International Foundation."
+      },
+      {
+        "section": "Introduction",
+        "name": "open source OS",
+        "value": "openEuler is an open source OS oriented to digital infrastructure that fits into any server, cloud computing, edge computing, and embedded deployment."
+      },
+      {
+        "section": "Introduction",
+        "name": "computing architectures",
+        "value": "This secure, stable, and easy-to-use open source OS is compatible with multiple computing architectures."
+      },
+      {
+        "section": "Introduction",
+        "name": "scenarios and architectures",
+        "value": "openEuler, an open source OS incubated by the OpenAtom International Foundation for digital infrastructure in server, cloud, edge, embedded scenarios, across Arm, x86, RISC-V, LoongArch, PowerPC, and SW-64 architectures."
+      },
+      {
+        "section": "Community Release Lifecycle Management (Overall)",
+        "name": "naming",
+        "value": "Community releases are named based on the release year and month. For example, openEuler 20.09 was released in September 2020."
+      },
+      {
+        "section": "Community Release Lifecycle Management (Overall)",
+        "name": "release types",
+        "value": "Community releases include Long Term Support (LTS) and innovation releases."
+      },
+      {
+        "section": "Community Release Lifecycle Management (Overall)",
+        "name": "LTS releases",
+        "value": "LTS releases (effective from August 2025): Released every 4 years with 4 years of community support. The latest openEuler 24.03 LTS was released in June 2024 (kernel 6.6). New LTS releases are launched in March of even-numbered years, followed by SP updates in December of even-numbered years, and June (optional) and December of odd-numbered years."
+      },
+      {
+        "section": "Community Release Lifecycle Management (Overall)",
+        "name": "Innovation releases",
+        "value": "Innovation releases (effective from August 2025): Released in September every year with 6 months of community support."
+      },
+      {
+        "section": "Community Release Lifecycle Management (LTS+SP)",
+        "name": "full lifecycle",
+        "value": "The full lifecycle of an LTS release is 6 years (4 years of full support and 2 years of maintenance support). Prior to the end of this lifecycle, a joint maintenance team may be assembled to request an optional 2-year extension. The end of the lifecycle of any release will be notified by email and public announcement 3 months in advance."
+      },
+      {
+        "section": "Community Release Lifecycle Management (LTS+SP)",
+        "name": "service pack",
+        "value": "In principle, the lifecycle for service pack (SP) updates within an LTS release is 9 months for minor SPs (released in June, optional) or 24 months for major SPs (released in December). Major SPs are recommended for large-scale use."
+      },
+      {
+        "section": "Community Release Lifecycle Management (LTS+SP)",
+        "name": "SP0 and SP7",
+        "value": "By default, the lifecycle of an initial LTS release (SP0) follows that of a major SP, but could end half a year to 1 year in advance based on a review of its usage in the community and community rules. SP7, as the final SP for an LTS release, concludes with the full lifecycle of the LTS release."
+      },
+      {
+        "section": "Community Release Lifecycle Management (LTS+SP)",
+        "name": "Full support",
+        "value": "Full support includes fixes for CVEs and bugs, support for new hardware, and some new features with backward compatibility within the LTS release. Maintenance or extended support is limited to fixes for critical or high-severity CVEs and bugs."
+      }
+    ],
+    "summary": "openEuler 社区介绍页把本产品称为 openEuler，全称 OpenAtom openEuler，由开放原子开源基金会孵化，面向服务器、云、边缘和嵌入式，架构写明 Arm、x86、RISC-V、LoongArch、PowerPC 和 SW-64。生命周期页写 LTS 与创新版两类：现行 LTS 为 2024 年 6 月发布的 openEuler 24.03 LTS，内核 6.6；LTS 全周期 6 年。",
+    "basis": "库内型号 openEuler 与介绍页括号中的简称 openEuler 在忽略大小写后相同，全称 OpenAtom openEuler 不改库内型号。开源社区官网文档按官网记。架构句抄自介绍页，版本节奏抄自 https://www.openeuler.org/en/other/lifecycle/ 。总述写 LTS “4 years of community support”，LTS+SP 节写全周期 “6 years (4 years of full support and 2 years of maintenance support)”，两句都在该页，未合并。技术白皮书未覆盖这两页。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.openeuler.org/en/wiki/about/introduce/",
+      "https://www.openeuler.org/en/other/lifecycle/",
+      "https://www.openeuler.org/zh/other/lifecycle/",
+      "https://docs.openeuler.org/en/docs/26.09/server/releasenotes/introduction.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  }
+]
