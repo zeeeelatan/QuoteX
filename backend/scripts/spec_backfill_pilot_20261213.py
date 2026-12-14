@@ -482,9 +482,14 @@ def apply_one(db: Session, item: dict, pdf_rel: str | None) -> None:
 
     spec = db.get(DeviceSpecProduct, device.spec_product_id) if device.spec_product_id else None
     if spec and spec.collection_result not in PLACEHOLDERS and (spec.page_url or "") and (spec.field_count or 0) > 0:
-        if item.get("source_kind") == "三方" and (spec.channel_type or "") != "三方":
+        existing_third = (spec.channel_type or "") == "三方"
+        incoming_official = (item.get("source_kind") or "") != "三方"
+        if existing_third and incoming_official:
+            item["upgraded_from_third"] = True
+        elif (item.get("source_kind") or "") == "三方" and not existing_third:
             raise RuntimeError(f"已有官网规格页 {spec.id}，三方不覆盖")
-        raise RuntimeError(f"已有规格页 {spec.id}，不覆盖")
+        else:
+            raise RuntimeError(f"已有规格页 {spec.id}，不覆盖")
     if spec is None:
         spec = DeviceSpecProduct(
             batch=BATCH,
