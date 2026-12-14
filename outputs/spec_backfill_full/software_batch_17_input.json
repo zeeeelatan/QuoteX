@@ -1,0 +1,82 @@
+[
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00640",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Oracle",
+    "model": "Oracle 7"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00641",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Oracle",
+    "model": "Oracle 8"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00644",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Oracle",
+    "model": "Oracle Data Guard"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00646",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Oracle",
+    "model": "Oracle RAC"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00647",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Oracle",
+    "model": "Oracle Real Application Clusters"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00648",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Oracle Linux",
+    "model": "Oracle Linux 4"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00649",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Oracle Linux",
+    "model": "Oracle Linux 5"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00650",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Oracle Linux",
+    "model": "Oracle Linux 5.1"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00651",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Oracle Linux",
+    "model": "Oracle Linux 5.10"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00652",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Oracle Linux",
+    "model": "Oracle Linux 5.11"
+  }
+]

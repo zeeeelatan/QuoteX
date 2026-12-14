@@ -1,0 +1,793 @@
+[
+  {
+    "standard_id": "SW-00640",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Oracle",
+    "model": "Oracle 7",
+    "disposition": "写法偏差改名",
+    "official_model": "Oracle7",
+    "source_kind": "官网",
+    "source_name": "Oracle",
+    "page_url": "https://docs.oracle.com/en/database/oracle/oracle-database/21/cncpt/introduction-to-oracle-database.html",
+    "pdf_url": "https://www.oracle.com/us/corporate/profit/p27anniv-timeline-151918.pdf",
+    "fields": [
+      {
+        "section": "Brief History of Oracle Database",
+        "name": "PL/SQL stored program units",
+        "value": "Oracle7, released in 1992, introduced PL/SQL stored procedures and triggers."
+      },
+      {
+        "section": "Milestones",
+        "name": "1992",
+        "value": "1992 Oracle7 wins industry acclaim and customer support as a database with groundbreaking functionality and several architectural changes."
+      },
+      {
+        "section": "ORACLE7: TECHNICAL SUPERIORITY, MARKET DOMINANCE",
+        "name": "release",
+        "value": "After four years of intense research and development and two years of customer testing, Oracle released Oracle7 and fundamentally changed everyone’s perceptions about what a database can accomplish."
+      },
+      {
+        "section": "ORACLE7: TECHNICAL SUPERIORITY, MARKET DOMINANCE",
+        "name": "features",
+        "value": "Oracle7 added a vast array of new performance features, administration enhancements, tools for application development, and security methods that extended the database from the data center directly into the lines of business."
+      },
+      {
+        "section": "ORACLE7: TECHNICAL SUPERIORITY, MARKET DOMINANCE",
+        "name": "programmability",
+        "value": "Oracle7 also included technical capabilities such as stored procedures, triggers, and declarative referential integrity that made the database programmable and able to enforce business rules."
+      },
+      {
+        "section": "ORACLE7: TECHNICAL SUPERIORITY, MARKET DOMINANCE",
+        "name": "Dirk Kabcenell",
+        "value": "According to Oracle Consulting Architect Dirk Kabcenell, “Oracle7 was the release where we really put it all together.”"
+      },
+      {
+        "section": "Introduction to the Oracle Server",
+        "name": "security evaluation",
+        "value": "Also, Oracle7 has been evaluated by the U.S. Government's National Computer Security Center (NCSC) as compliant with the Orange Book security criteria; the Oracle7 Server and Trusted Oracle7 comply with the C2 and B1 Orange Book levels, respectively, as well as with comparable European ITSEC security criteria."
+      }
+    ],
+    "summary": "Oracle Database Concepts 把 Oracle7 写为 1992 年发布，引入 PL/SQL 存储过程和触发器。三十周年年表写它具备存储过程、触发器和声明式引用完整性。Oracle7 Server 概念手册写明 Oracle7 通过了橙皮书安全评估，Oracle7 Server 对应 C2。",
+    "basis": "库内型号 Oracle 7 与 Concepts 21c、年表 PDF 和 Oracle7 Server 概念手册里的 Oracle7 只差一个空格。官方型号取页面写法 Oracle7，原型号写入 alias。年表里程碑栏里 groundbreaking 在 PDF 中被分栏断成 groundbreak- 与下一行的 ing，引文已接回；右侧关于赛船的旁注没有并入。1996 年那句写明是 Oracle7 Release 7.3 的 Universal Server，以及 Release 7.3 的 SQL92 符合性说明，都是 7.3 这一版自己的句子，没有写入本行。Oracle8 的对象关系与分区也没有写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://docs.oracle.com/en/database/oracle/oracle-database/21/cncpt/introduction-to-oracle-database.html",
+      "https://www.oracle.com/us/corporate/profit/p27anniv-timeline-151918.pdf",
+      "https://docs.oracle.com/cd/A57673_01/DOC/server/doc/SCN73/ch1.htm",
+      "https://docs.oracle.com/cd/A57673_01/DOC/server/doc/MIG73/apa.htm"
+    ],
+    "alias": "Oracle 7",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "Oracle7",
+    "alias_written": "Oracle 7",
+    "pdf_filename": "软件-甲骨文_SUN/p27anniv-timeline-151918.pdf",
+    "field_count": 7,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 44996,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00641",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Oracle",
+    "model": "Oracle 8",
+    "disposition": "写法偏差改名",
+    "official_model": "Oracle8",
+    "source_kind": "官网",
+    "source_name": "Oracle",
+    "page_url": "https://docs.oracle.com/en/database/oracle/oracle-database/21/cncpt/introduction-to-oracle-database.html",
+    "pdf_url": "https://www.oracle.com/us/corporate/profit/p27anniv-timeline-151918.pdf",
+    "fields": [
+      {
+        "section": "Brief History of Oracle Database",
+        "name": "release",
+        "value": "Oracle8 was released in 1997 as the object-relational database, supporting many new data types."
+      },
+      {
+        "section": "Brief History of Oracle Database",
+        "name": "partitioning",
+        "value": "Additionally, Oracle8 supported partitioning of large tables."
+      },
+      {
+        "section": "Milestones",
+        "name": "1998",
+        "value": "1998 With Oracle8 Database and Oracle Applications 10.7, Oracle is the first enterprise computing company to embrace the Java programming language."
+      },
+      {
+        "section": "Partitioned Tables and Indexes",
+        "name": "Partitioning Option",
+        "value": "The features described in this chapter are available only if you have purchased Oracle8 Enterprise Edition with the Partitioning Option. See Getting to Know Oracle8 and the Oracle8 Enterprise Edition for information about the features and options available with Oracle8 Enterprise Edition."
+      },
+      {
+        "section": "Introduction to Partitioning",
+        "name": "What Is Partitioning?",
+        "value": "Partitioning addresses the key problem of supporting very large tables and indexes by allowing you to decompose them into smaller and more manageable pieces called partitions."
+      },
+      {
+        "section": "Introduction to Partitioning",
+        "name": "scope",
+        "value": "Oracle only supports partitioning for tables and indexes; it does not support partitioning of clustered tables and their indexes, nor of snapshots."
+      },
+      {
+        "section": "Introduction to Partitioning",
+        "name": "logical attributes",
+        "value": "All partitions of a table or index have the same logical attributes, although their physical attributes can be different."
+      },
+      {
+        "section": "Partition Views",
+        "name": "compatibility",
+        "value": "Oracle8 supports partition views solely for backwards-compatibility with Oracle7 Release 7.3."
+      }
+    ],
+    "summary": "Concepts 写 Oracle8 于 1997 年发布，作为对象关系数据库，支持多种新数据类型和大表分区。8.0.5 概念手册写明分区功能要购买 Oracle8 Enterprise Edition 的 Partitioning Option。年表把 1998 年引入 Java 记在 Oracle8 Database。",
+    "basis": "库内 Oracle 8 与 Concepts 的 Oracle8 只差一个空格，官方型号取 Oracle8。年表另写 Oracle8 Database，放入 alias。分区章节出自 Oracle8 Server Concepts Release 8.0.5，开篇写明属于 Partitioning Option，按选件抄入，不写成所有 Oracle8 的标配。紧随的 Oracle8i Database（1999，互联网协议与服务器端 Java）是下一代写法，没有写入。Oracle8i Concepts 手册也没有拿来覆盖本行。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://docs.oracle.com/en/database/oracle/oracle-database/21/cncpt/introduction-to-oracle-database.html",
+      "https://www.oracle.com/us/corporate/profit/p27anniv-timeline-151918.pdf",
+      "https://docs.oracle.com/cd/A64702_01/doc/server.805/a58227/ch_pti.htm",
+      "https://docs.oracle.com/cd/A87860_01/doc/server.817/a76965/toc.htm"
+    ],
+    "alias": "Oracle 8; Oracle8 Database",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "Oracle8",
+    "alias_written": "Oracle 8; Oracle8 Database",
+    "pdf_filename": "软件-甲骨文_SUN/p27anniv-timeline-151918.pdf",
+    "field_count": 8,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 44997,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00644",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Oracle",
+    "model": "Oracle Data Guard",
+    "disposition": "完全匹配",
+    "official_model": "Oracle Data Guard",
+    "source_kind": "官网",
+    "source_name": "Oracle",
+    "page_url": "https://docs.oracle.com/en/database/oracle/oracle-database/26/sbydb/introduction-to-oracle-data-guard-concepts.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Introduction to Oracle Data Guard",
+        "name": "purpose",
+        "value": "Oracle Data Guard ensures high availability, data protection, and disaster recovery for enterprise data."
+      },
+      {
+        "section": "Introduction to Oracle Data Guard",
+        "name": "services",
+        "value": "Oracle Data Guard provides a comprehensive set of services that create, maintain, manage, and monitor one or more standby databases to enable production Oracle databases to survive disasters and data corruptions."
+      },
+      {
+        "section": "Introduction to Oracle Data Guard",
+        "name": "role switch",
+        "value": "Then, if the production database becomes unavailable because of a planned or an unplanned outage, Oracle Data Guard can switch any standby database to the production role, minimizing the downtime associated with the outage."
+      },
+      {
+        "section": "Oracle Data Guard Configurations",
+        "name": "members",
+        "value": "An Oracle Data Guard configuration can contain one primary database and up to thirty destinations."
+      },
+      {
+        "section": "Standby Databases",
+        "name": "definition",
+        "value": "A standby database is a transactionally consistent copy of the primary database."
+      },
+      {
+        "section": "Standby Databases",
+        "name": "count",
+        "value": "Using a backup copy of the primary database, you can create up to thirty standby databases and incorporate them into an Oracle Data Guard configuration."
+      },
+      {
+        "section": "Physical standby database",
+        "name": "copy",
+        "value": "Provides a physically identical copy of the primary database, with on-disk database structures that are identical to the primary database on a block-for-block basis."
+      },
+      {
+        "section": "Physical standby database",
+        "name": "read-only apply",
+        "value": "A physical standby database can receive and apply redo while it is open for read-only access."
+      },
+      {
+        "section": "Logical standby database",
+        "name": "logical copy",
+        "value": "Contains the same logical information as the production database, although the physical organization and structure of the data can be different."
+      },
+      {
+        "section": "Oracle Data Guard Protection Modes",
+        "name": "modes",
+        "value": "Oracle Data Guard provides three distinct modes of data protection."
+      },
+      {
+        "section": "Maximum Protection",
+        "name": "data loss",
+        "value": "This protection mode ensures that no data loss occurs if the primary database fails."
+      },
+      {
+        "section": "Maximum Performance",
+        "name": "default",
+        "value": "This is the default protection mode. It provides the highest level of data protection that is possible without affecting the performance of a primary database."
+      }
+    ],
+    "summary": "Oracle Data Guard 概念手册把该产品用于高可用、数据保护和灾难恢复。一套配置包含一个主库和最多三十个目的地，备库是事务一致的副本。保护模式有三种，默认是 Maximum Performance。",
+    "basis": "章节标题与正文首句都是 Oracle Data Guard，与库内型号在忽略大小写后相同。字段只取这一章里点名 Oracle Data Guard 或紧接其下的备库类型、数量和保护模式。Maximum Availability 的段落、Far Sync、Zero Data Loss Recovery Appliance，以及写明 Starting with Oracle Database Release 21c 和 Oracle Database 26ai 的 DG PDB 新功能，都是附加能力或某一数据库版本的增量，没有写入本行。Active Data Guard 另有许可说明，没有并进。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://docs.oracle.com/en/database/oracle/oracle-database/26/sbydb/introduction-to-oracle-data-guard-concepts.html",
+      "https://docs.oracle.com/en/database/oracle/oracle-database/26/dgbkr/oracle-data-guard-broker-concepts.html",
+      "https://docs.oracle.com/en/database/oracle/oracle-database/21/sbydb/getting-started-with-oracle-data-guard.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "Oracle Data Guard",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 44998,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00646",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Oracle",
+    "model": "Oracle RAC",
+    "disposition": "完全匹配",
+    "official_model": "Oracle RAC",
+    "source_kind": "官网",
+    "source_name": "Oracle",
+    "page_url": "https://docs.oracle.com/en/database/oracle/oracle-database/19/racad/introduction-to-oracle-rac.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Introduction to Oracle RAC",
+        "name": "name",
+        "value": "Provides an overview of Oracle Real Application Clusters (Oracle RAC) installation and administration, and various components and functions."
+      },
+      {
+        "section": "Overview of Oracle RAC",
+        "name": "instances",
+        "value": "Non-cluster Oracle databases have a one-to-one relationship between the Oracle database and the instance. Oracle RAC environments, however, have a one-to-many relationship between the database and instances."
+      },
+      {
+        "section": "Overview of Oracle RAC",
+        "name": "shared database",
+        "value": "An Oracle RAC database can have several instances, all of which access one database. All database instances must use the same interconnect, which can also be used by Oracle Clusterware."
+      },
+      {
+        "section": "Overview of Oracle RAC",
+        "name": "per instance",
+        "value": "Oracle RAC databases differ architecturally from non-cluster Oracle databases in that each Oracle RAC database instance also has:\nAt least one additional thread of redo for each instance\nAn instance-specific undo tablespace"
+      },
+      {
+        "section": "Overview of Oracle RAC",
+        "name": "servers",
+        "value": "In Oracle RAC, each Oracle instance must run on a separate server."
+      },
+      {
+        "section": "Overview of Oracle RAC",
+        "name": "single point of failure",
+        "value": "Having multiple instances access a single database prevents the server from being a single point of failure."
+      },
+      {
+        "section": "Overview of Oracle RAC",
+        "name": "Clusterware",
+        "value": "Oracle Clusterware is a required component for using Oracle RAC that provides the infrastructure necessary to run Oracle RAC."
+      },
+      {
+        "section": "Understanding Cluster-Aware Storage Solutions",
+        "name": "shared everything",
+        "value": "An Oracle RAC database is a shared everything database. All data files, control files, SPFILEs, and redo log files in Oracle RAC environments must reside on cluster-aware shared disks, so that all of the cluster database instances can access these storage components."
+      },
+      {
+        "section": "Oracle RAC and Network Connectivity",
+        "name": "public network",
+        "value": "All nodes in an Oracle RAC environment must connect to at least one Local Area Network (LAN) (commonly referred to as the public network) to enable users and applications to access the database."
+      },
+      {
+        "section": "Oracle RAC and Network Connectivity",
+        "name": "interconnect",
+        "value": "The interconnect network is a private network that connects all of the servers in the cluster. The interconnect network must use at least one switch and a Gigabit Ethernet adapter."
+      },
+      {
+        "section": "Oracle RAC and Network Connectivity",
+        "name": "crossover",
+        "value": "Oracle supports interfaces with higher bandwidth but does not support using crossover cables with the interconnect."
+      },
+      {
+        "section": "Oracle RAC and Network Connectivity",
+        "name": "protocol",
+        "value": "You can configure Oracle RAC to use either the User Datagram Protocol (UDP) or Reliable Data Socket (RDS) protocols for inter-instance communication on the interconnect."
+      }
+    ],
+    "summary": "19c 手册标题是 Introduction to Oracle RAC，并把全称写作 Oracle Real Application Clusters (Oracle RAC)。一个库可以有多个实例，每个实例单独占用一台服务器，并有自己的 redo 线程和 undo 表空间。数据文件放在集群共享盘上，互联至少使用一台交换机和千兆以太网。",
+    "basis": "页面标题与正文反复出现 Oracle RAC，与库内型号在忽略大小写后相同。全称写入 alias，不把型号改成全称。Oracle RAC One Node 是另一选项，自 Oracle Database 11g release 2 (11.2) 起提供，其在线迁移和单实例运行说明没有写入。存储选项里的 ASM、ACFS、OCFS2、GPFS 和 NFS 是可选存储架构，没有选其中一种写成标配。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://docs.oracle.com/en/database/oracle/oracle-database/19/racad/introduction-to-oracle-rac.html",
+      "https://docs.oracle.com/en/database/oracle/oracle-database/19/haovw/oracle-real-application-clusters-and-oracle-clusterware.html",
+      "https://docs.oracle.com/en/database/oracle/oracle-database/21/cncpt/introduction-to-oracle-database.html"
+    ],
+    "alias": "Oracle Real Application Clusters",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "Oracle RAC",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 44999,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00647",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Oracle",
+    "model": "Oracle Real Application Clusters",
+    "disposition": "完全匹配",
+    "official_model": "Oracle Real Application Clusters",
+    "source_kind": "官网",
+    "source_name": "Oracle",
+    "page_url": "https://docs.oracle.com/en/database/oracle/oracle-database/19/haovw/oracle-real-application-clusters-and-oracle-clusterware.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Oracle Real Application Clusters and Oracle Clusterware",
+        "name": "applications",
+        "value": "Oracle RAC and Oracle Clusterware enable Oracle Database to run any packaged or custom application across a set of clustered servers."
+      },
+      {
+        "section": "Oracle Real Application Clusters and Oracle Clusterware",
+        "name": "availability",
+        "value": "This capability provides the highest levels of availability and the most flexible scalability. If a clustered server fails, then Oracle Database continues running on the surviving servers. When more processing power is needed, you can add another server without interrupting access to data."
+      },
+      {
+        "section": "Oracle Real Application Clusters and Oracle Clusterware",
+        "name": "instances",
+        "value": "Oracle RAC enables multiple instances that are linked by an interconnect to share access to an Oracle database. In an Oracle RAC environment, Oracle Database runs on two or more systems in a cluster while concurrently accessing a single shared database."
+      },
+      {
+        "section": "Oracle Real Application Clusters and Oracle Clusterware",
+        "name": "span",
+        "value": "The result is a single database system that spans multiple hardware systems, enabling Oracle RAC to provide high availability and redundancy during failures in the cluster."
+      },
+      {
+        "section": "Oracle Real Application Clusters and Oracle Clusterware",
+        "name": "workloads",
+        "value": "Oracle RAC accommodates all system types, from read-only data warehouse systems to update-intensive online transaction processing (OLTP) systems."
+      },
+      {
+        "section": "Oracle Real Application Clusters and Oracle Clusterware",
+        "name": "requirement",
+        "value": "Oracle Clusterware is a requirement for using Oracle RAC. Oracle Clusterware is the only clusterware that you need for most platforms on which Oracle RAC operates."
+      },
+      {
+        "section": "Benefits of Using Oracle Real Application Clusters and Oracle Clusterware",
+        "name": "benefits",
+        "value": "Together, Oracle RAC and Oracle Clusterware provide all of the Oracle Clusterware benefits plus the following benefits."
+      },
+      {
+        "section": "Benefits of Using Oracle Real Application Clusters and Oracle Clusterware",
+        "name": "software stack",
+        "value": "Provides better integration and support of Oracle Database by using an all Oracle software stack compared to using third-party clusterware."
+      },
+      {
+        "section": "Benefits of Using Oracle Real Application Clusters and Oracle Clusterware",
+        "name": "load balancing",
+        "value": "Balance work requests using Oracle UCP runtime connection load balancing."
+      },
+      {
+        "section": "Introduction to Oracle RAC",
+        "name": "full name",
+        "value": "Provides an overview of Oracle Real Application Clusters (Oracle RAC) installation and administration, and various components and functions."
+      },
+      {
+        "section": "Brief History of Oracle Database",
+        "name": "introduction",
+        "value": "Oracle9i Database introduced Oracle RAC in 2001, enabling multiple instances to access a single database simultaneously."
+      }
+    ],
+    "summary": "高可用概述的章节名是 Oracle Real Application Clusters and Oracle Clusterware。多个实例通过互联同时访问一个库，可跑在两台或更多服务器上，覆盖只读数仓和更新密集的 OLTP。RAC 管理手册把全称展开为 Oracle Real Application Clusters (Oracle RAC)。Concepts 写该能力由 Oracle9i Database 在 2001 年引入。",
+    "basis": "高可用章节标题以 Oracle Real Application Clusters 起首，19c RAC 管理手册首句写出完整名称 Oracle Real Application Clusters (Oracle RAC)。库内型号与这个全称在忽略大小写后相同，简称写入 alias。同一章后部只讲 Oracle Clusterware 自身收益的条目没有写入。Oracle Real Application Clusters One Node 是另一个选项，没有写入本行。XML DB 与本产品同段出现在 Concepts 的 2001 年句子后半，没有写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://docs.oracle.com/en/database/oracle/oracle-database/19/haovw/oracle-real-application-clusters-and-oracle-clusterware.html",
+      "https://docs.oracle.com/en/database/oracle/oracle-database/19/racad/introduction-to-oracle-rac.html",
+      "https://docs.oracle.com/en/database/oracle/oracle-database/21/cncpt/introduction-to-oracle-database.html"
+    ],
+    "alias": "Oracle RAC",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "Oracle Real Application Clusters",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 11,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 45000,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00648",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Oracle Linux",
+    "model": "Oracle Linux 4",
+    "disposition": "完全匹配",
+    "official_model": "Oracle Linux 4",
+    "source_kind": "官网",
+    "source_name": "Oracle",
+    "page_url": "https://www.oracle.com/a/ocom/docs/elsp-lifetime-069338.pdf",
+    "pdf_url": "https://www.oracle.com/a/ocom/docs/elsp-lifetime-069338.pdf",
+    "fields": [
+      {
+        "section": "Oracle Linux Releases",
+        "name": "columns",
+        "value": "Release | GA Date | Premier Support Ends | Extended Support Ends | Sustaining Support Ends"
+      },
+      {
+        "section": "Oracle Linux Releases",
+        "name": "Oracle Linux 4",
+        "value": "Oracle Linux 4 | February 2005 | February 2013 | Not Available | Indefinite"
+      },
+      {
+        "section": "Oracle Linux Releases",
+        "name": "GA Date",
+        "value": "February 2005"
+      },
+      {
+        "section": "Oracle Linux Releases",
+        "name": "Premier Support Ends",
+        "value": "February 2013"
+      },
+      {
+        "section": "Oracle Linux Releases",
+        "name": "Extended Support Ends",
+        "value": "Not Available"
+      },
+      {
+        "section": "Oracle Linux Releases",
+        "name": "Sustaining Support Ends",
+        "value": "Indefinite"
+      }
+    ],
+    "summary": "Oracle 开源产品生命周期政策表为 Oracle Linux 4 单列一行：2005 年 2 月 GA，Premier Support 到 2013 年 2 月，没有 Extended Support，Sustaining Support 为无限期。",
+    "basis": "elsp-lifetime-069338.pdf 的 Oracle Linux Releases 表有 Oracle Linux 4 自己的一行，与库内型号在忽略大小写后相同。只抄这一行的 GA、Premier、Extended、Sustaining 四列。表中 Oracle Linux 3、5 及以后各行没有写入。星号脚注只挂在 Oracle Linux 6、7 和 Oracle VM 3，本行没有星号。oss.oracle.com/el4 的发行说明把同一大版本写成 Enterprise Linux 4，Update 5 至 Update 9 的内核修补列表属于各更新自己的说明，没有写入本行；Enterprise Linux 4 记入 alias。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.oracle.com/a/ocom/docs/elsp-lifetime-069338.pdf",
+      "https://www.oracle.com/a/ocom/docs/lifetime-support-policy-operating-system.pdf",
+      "https://oss.oracle.com/el4/docs/",
+      "https://oss.oracle.com/el4/docs/RELEASE-NOTES-U5-en.html"
+    ],
+    "alias": "Enterprise Linux 4",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "Oracle Linux 4",
+    "alias_written": "",
+    "pdf_filename": "软件-甲骨文_SUN/elsp-lifetime-069338.pdf",
+    "field_count": 6,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 45001,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00649",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Oracle Linux",
+    "model": "Oracle Linux 5",
+    "disposition": "完全匹配",
+    "official_model": "Oracle Linux 5",
+    "source_kind": "官网",
+    "source_name": "Oracle",
+    "page_url": "https://www.oracle.com/a/ocom/docs/elsp-lifetime-069338.pdf",
+    "pdf_url": "https://www.oracle.com/a/ocom/docs/elsp-lifetime-069338.pdf",
+    "fields": [
+      {
+        "section": "Oracle Linux Releases",
+        "name": "columns",
+        "value": "Release | GA Date | Premier Support Ends | Extended Support Ends | Sustaining Support Ends"
+      },
+      {
+        "section": "Oracle Linux Releases",
+        "name": "Oracle Linux 5",
+        "value": "Oracle Linux 5 | June 2007 | June 2017 | November 2020 | Indefinite"
+      },
+      {
+        "section": "Oracle Linux Releases",
+        "name": "GA Date",
+        "value": "June 2007"
+      },
+      {
+        "section": "Oracle Linux Releases",
+        "name": "Premier Support Ends",
+        "value": "June 2017"
+      },
+      {
+        "section": "Oracle Linux Releases",
+        "name": "Extended Support Ends",
+        "value": "November 2020"
+      },
+      {
+        "section": "Oracle Linux Releases",
+        "name": "Sustaining Support Ends",
+        "value": "Indefinite"
+      }
+    ],
+    "summary": "同一张生命周期表为 Oracle Linux 5 单列一行：2007 年 6 月 GA，Premier Support 到 2017 年 6 月，Extended Support 到 2020 年 11 月，Sustaining Support 为无限期。",
+    "basis": "elsp-lifetime-069338.pdf 中 Oracle Linux 5 是独立一行，与库内型号在忽略大小写后相同。只抄这一行。Oracle Linux 4 与 Oracle Linux 6 的日期没有写入。5.1、5.10、5.11 的内核版本在各自发行说明里，没有写入这个大版本行。GA 发行说明把初始介质写成 Enterprise Linux 5，记入 alias；该说明里的软件包增删没有写入本行。另一份操作系统生命周期 PDF 在 Oracle Linux 标题下把该行印成 Linux 5，月份缩写为 Jun 2017 与 Nov 2020，字段仍以写出全名 Oracle Linux 5 的 elsp PDF 为准。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.oracle.com/a/ocom/docs/elsp-lifetime-069338.pdf",
+      "https://www.oracle.com/a/ocom/docs/lifetime-support-policy-operating-system.pdf",
+      "https://oss.oracle.com/el5/docs/RELEASE-NOTES-GA-en.html",
+      "https://oss.oracle.com/el5/docs/"
+    ],
+    "alias": "Enterprise Linux 5",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "Oracle Linux 5",
+    "alias_written": "",
+    "pdf_filename": "软件-甲骨文_SUN/elsp-lifetime-069338.pdf",
+    "field_count": 6,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 45002,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00650",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Oracle Linux",
+    "model": "Oracle Linux 5.1",
+    "disposition": "待核",
+    "official_model": "Enterprise Linux 5.1",
+    "source_kind": "官网",
+    "source_name": "Oracle",
+    "page_url": "https://oss.oracle.com/el5/docs/RELEASE-NOTES-U1-en.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Enterprise Linux Release Notes",
+        "name": "release",
+        "value": "This document covers following topics regarding Enterprise Linux 5.1"
+      },
+      {
+        "section": "New Packages added",
+        "name": "additional packages",
+        "value": "Enterprise Linux has following additional packages\nocfs2\nocfs2-tools\noracleasm\noracleasm-support"
+      },
+      {
+        "section": "Kernel and Driver Updates",
+        "name": "kernel packages",
+        "value": "Enterprise Linux 5.1 ships two set of kernel packages. One with bug fixes added by Oracle and another one without any changes from upstream kernel. Default installation installs kernel whthout fixes added by Oracle."
+      },
+      {
+        "section": "Kernel and Driver Updates",
+        "name": "manual kernel",
+        "value": "rpm -ihv kernel-2.6.18-53.0.0.0.1.el5.x86_64.rpm"
+      },
+      {
+        "section": "Fixes/Additions from upstream distribution provider",
+        "name": "Ext3",
+        "value": "Enhancement for Ext3 ( file system capacity has been extended beyond 8TB to a maximum of 16TB)"
+      },
+      {
+        "section": "Fixes/Additions from upstream distribution provider",
+        "name": "hugetlb",
+        "value": "Added Shared page tables support for hugetlb memory."
+      },
+      {
+        "section": "Fixes/Additions from upstream distribution provider",
+        "name": "boot devices",
+        "value": "SAN disk device (Fibre Channel or iSCSI) is now supported as boot devices."
+      },
+      {
+        "section": "Fixes/Additions from upstream distribution provider",
+        "name": "nfsroot",
+        "value": "Support added for nfsroot in this release."
+      },
+      {
+        "section": "Fixes/Additions from upstream distribution provider",
+        "name": "iSCSI",
+        "value": "Installation / Boot for iSCSI software initiator (open-iscsi) supported in this release."
+      },
+      {
+        "section": "El-errata",
+        "name": "architectures",
+        "value": "Oracle is pleased to announce the general availability of Enterprise Linux Release 5 Update 1 for x86 (32 bit) and x86_64 (64 Bit) architectures."
+      }
+    ],
+    "summary": "oss.oracle.com 的 Release 5.1 发行说明把该更新写成 Enterprise Linux 5.1。默认安装不含 Oracle 内核修补的那套内核，手工安装示例为 kernel-2.6.18-53.0.0.0.1.el5。Ext3 容量上限写到 16TB，并支持 SAN 与 iSCSI 启动。errata 写明架构为 x86 32 位和 x86_64。",
+    "basis": "发行说明标题是 Enterprise Linux Release Notes (Release 5.1)，正文写 Enterprise Linux 5.1。同一站点 errata 写 Enterprise Linux Release 5 Update 1。同一目录从 Oracle Linux 5.7 起改称 Oracle Linux，5.10 发行说明同时使用 Oracle Linux 5.10 与 Oracle Linux 5 Update 10，因此 5.1 与 Update 1 是同一更新的两种版本写法。库内 Oracle Linux 5.1 与页面 Enterprise Linux 5.1 的差别是这一产品线当时的品牌用词，官方型号取发行说明上的 Enterprise Linux 5.1。原文保留 two set、whthout。5.10 与 5.11 的 UEK 版本号没有写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://oss.oracle.com/el5/docs/RELEASE-NOTES-U1-en.html",
+      "https://oss.oracle.com/pipermail/el-errata/2007-November/000414.html",
+      "https://oss.oracle.com/el5/docs/",
+      "https://oss.oracle.com/el5/docs/RELEASE-NOTES-U10-en.html",
+      "https://www.oracle.com/a/ocom/docs/elsp-lifetime-069338.pdf"
+    ],
+    "alias": "Oracle Linux 5.1; Enterprise Linux Release 5 Update 1",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 10,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "SW-00651",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Oracle Linux",
+    "model": "Oracle Linux 5.10",
+    "disposition": "完全匹配",
+    "official_model": "Oracle Linux 5.10",
+    "source_kind": "官网",
+    "source_name": "Oracle",
+    "page_url": "https://oss.oracle.com/el5/docs/RELEASE-NOTES-U10-en.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Oracle Linux 5.10 Release Notes",
+        "name": "updated",
+        "value": "Updated October 2013"
+      },
+      {
+        "section": "Introduction",
+        "name": "scope",
+        "value": "This document covers the following topics regarding Oracle Linux 5.10."
+      },
+      {
+        "section": "New Packages added in this release",
+        "name": "upstream packages",
+        "value": "The following packages were added upstream for this release (5.10) which were not in the previous update release (5.9)\ngcc-libraries\nmysql51\nmysql51-mysql\nmysql55\nmysql55-mysql\npython-dateutil\npython-kerberos\npython-lxml"
+      },
+      {
+        "section": "Kernel and Driver Updates",
+        "name": "UEK",
+        "value": "Unbreakable Enterprise kernel [kernel-uek-2.6.39-400.209.1.el5uek]\nInstalled and booted by default"
+      },
+      {
+        "section": "Kernel and Driver Updates",
+        "name": "Red Hat compatible Kernel",
+        "value": "Red Hat compatible Kernel [kernel-2.6.18-371.el5].\nInstalled by default"
+      },
+      {
+        "section": "Kernel and Driver Updates",
+        "name": "Red Hat compatible Kernel with bug fixes added by Oracle",
+        "value": "Red Hat compatible Kernel with bug fixes added by Oracle [kernel-2.6.18-371.0.0.0.1.el5]\nThis kernel is available on x86 and x86-64, can only be installed manually (see below for details)"
+      },
+      {
+        "section": "Kernel and Driver Updates",
+        "name": "default boot",
+        "value": "Note:Oracle Linux 5.10 includes both a 32 bit and a 64 bit Unbreakable Enterprise Kernel. Both Unbreakable Enterprise kernel and Red Hat compatible kernel are installed and the system boots with Unbreakable Enterprise kernel by default."
+      },
+      {
+        "section": "Driver Updates from the upstream distribution provider",
+        "name": "mptfusion",
+        "value": "The mptfusion driver has been updated to version 3.04.20, which adds the following device ID: SAS1068_820XELP"
+      }
+    ],
+    "summary": "Oracle Linux 5.10 发行说明更新于 2013 年 10 月。默认启动的内核是 kernel-uek-2.6.39-400.209.1.el5uek，同时安装 kernel-2.6.18-371.el5。相对 5.9 新增的上游包包括 gcc-libraries、mysql51、mysql55 和 python-lxml 等。",
+    "basis": "页面标题是 Oracle Linux 5.10 Release Notes，引言写 Oracle Linux 5.10，与库内型号在忽略大小写后相同。目录另有 Configuring Updates for Oracle Linux 5 Update 10，记入 alias。字段只取点名 5.10 或写明 this release (5.10) 的句子，以及该说明里本更新的三套内核。5.11 的 kernel-uek-2.6.39-400.215.10.el5uek 和 480GB 内存上限没有写入。Oracle 另加的固件包清单是长列表，没有整表抄入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://oss.oracle.com/el5/docs/RELEASE-NOTES-U10-en.html",
+      "https://oss.oracle.com/pipermail/el-errata/2013-October/003711.html",
+      "https://oss.oracle.com/el5/docs/"
+    ],
+    "alias": "Oracle Linux 5 Update 10",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "Oracle Linux 5.10",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 8,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 45003,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00652",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Oracle Linux",
+    "model": "Oracle Linux 5.11",
+    "disposition": "完全匹配",
+    "official_model": "Oracle Linux 5.11",
+    "source_kind": "官网",
+    "source_name": "Oracle",
+    "page_url": "https://oss.oracle.com/el5/docs/RELEASE-NOTES-U11-en.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Oracle Linux 5.11 Release Notes",
+        "name": "updated",
+        "value": "Updated September 2014"
+      },
+      {
+        "section": "Introduction",
+        "name": "scope",
+        "value": "This document covers the following topics regarding Oracle Linux 5.11."
+      },
+      {
+        "section": "New Packages added in this release",
+        "name": "new packages",
+        "value": "There were no new packages added to Oracle Linux 5.11"
+      },
+      {
+        "section": "Kernel and Driver Updates",
+        "name": "UEK",
+        "value": "Unbreakable Enterprise kernel [kernel-uek-2.6.39-400.215.10.el5uek]\nInstalled and booted by default"
+      },
+      {
+        "section": "Kernel and Driver Updates",
+        "name": "Red Hat compatible Kernel",
+        "value": "Red Hat compatible Kernel [kernel-2.6.18-398.el5].\nInstalled by default"
+      },
+      {
+        "section": "Kernel and Driver Updates",
+        "name": "Red Hat compatible Kernel with bug fixes added by Oracle",
+        "value": "Red Hat compatible Kernel with bug fixes added by Oracle [kernel-2.6.18-398.0.0.0.1.el5]\nThis kernel is available on x86 and x86-64, can only be installed manually (see below for details)"
+      },
+      {
+        "section": "Kernel and Driver Updates",
+        "name": "default boot",
+        "value": "Note:Oracle Linux 5.11 includes both a 32 bit and a 64 bit Unbreakable Enterprise Kernel. Both Unbreakable Enterprise kernel and Red Hat compatible kernel are installed and the system boots with Unbreakable Enterprise kernel by default."
+      },
+      {
+        "section": "New multipath settings requires changes to /etc/multipath.conf",
+        "name": "multipath",
+        "value": "Oracle Linux 5.11 includes a new version of device-mapper-multipath. This new version requires manual changes to the /etc/multipath.conf file. In the multipath.conf, the line with prio_callout needs to be replaced by the keyword prio, and a simple string, not an executable pathname, used for the parameter to prio."
+      },
+      {
+        "section": "Memory limited for Oracle Linux 5.11 Paravirtualized Guests",
+        "name": "memory",
+        "value": "Oracle Linux 5.11 paravirtualized guests running on Oracle VM with the Unbreakable Enterprise Kernel have a memory limit of 480GB. Setting the memory beyond this value may cause the paravirtualized network interfaces to fail."
+      }
+    ],
+    "summary": "Oracle Linux 5.11 发行说明更新于 2014 年 9 月，并写明本更新没有新增软件包。默认启动内核是 kernel-uek-2.6.39-400.215.10.el5uek。半虚拟客户机在 Oracle VM 上使用 UEK 时内存上限为 480GB，multipath.conf 要把 prio_callout 改成 prio。",
+    "basis": "页面标题是 Oracle Linux 5.11 Release Notes，引言和已知问题都写 Oracle Linux 5.11，与库内型号在忽略大小写后相同。目录中的 Configuring Updates for Oracle Linux 5 Update 11 记入 alias。内核版本、无新增软件包、multipath 和 480GB 都出自这一份说明里点名 5.11 的句子。5.10 的 kernel-uek-2.6.39-400.209.1.el5uek 以及相对 5.9 的新增包没有写入。mptfusion 3.04.20 在 5.10 与 5.11 两份说明里文字相同，本行没有再抄这一条。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://oss.oracle.com/el5/docs/RELEASE-NOTES-U11-en.html",
+      "https://oss.oracle.com/pipermail/el-errata/2014-September/004468.html",
+      "https://blogs.oracle.com/linux/oracle-linux-511-is-now-available",
+      "https://oss.oracle.com/el5/docs/"
+    ],
+    "alias": "Oracle Linux 5 Update 11",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "Oracle Linux 5.11",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 9,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 45004,
+    "miss_reason": ""
+  }
+]
