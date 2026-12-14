@@ -1,0 +1,82 @@
+[
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00692",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "WebLogic",
+    "model": "WebLogic"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00910",
+    "manufacturer": "瞻博网络/Juniper",
+    "series": "Juniper Junos",
+    "model": "Juniper Junos"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00925",
+    "manufacturer": "科华/KELONG",
+    "series": "KC",
+    "model": "KC522S"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00417",
+    "manufacturer": "红帽/Red Hat",
+    "series": "CentOS",
+    "model": "CentOS"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00418",
+    "manufacturer": "红帽/Red Hat",
+    "series": "CentOS",
+    "model": "CentOS 2"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00419",
+    "manufacturer": "红帽/Red Hat",
+    "series": "CentOS",
+    "model": "CentOS 2.1"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00420",
+    "manufacturer": "红帽/Red Hat",
+    "series": "CentOS",
+    "model": "CentOS 3"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00421",
+    "manufacturer": "红帽/Red Hat",
+    "series": "CentOS",
+    "model": "CentOS 3.1"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00422",
+    "manufacturer": "红帽/Red Hat",
+    "series": "CentOS",
+    "model": "CentOS 3.3"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00423",
+    "manufacturer": "红帽/Red Hat",
+    "series": "CentOS",
+    "model": "CentOS 3.4"
+  }
+]

@@ -1,0 +1,777 @@
+[
+  {
+    "standard_id": "SW-00692",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "WebLogic",
+    "model": "WebLogic",
+    "disposition": "系列级参数",
+    "official_model": "Oracle WebLogic Server",
+    "source_kind": "官网",
+    "source_name": "Oracle",
+    "page_url": "https://www.oracle.com/java/weblogic/",
+    "pdf_url": "https://www.oracle.com/a/tech/docs/weblogic-server-datasheet.pdf",
+    "fields": [
+      {
+        "section": "产品页",
+        "name": "Oracle WebLogic Server",
+        "value": "Oracle WebLogic Server is a unified and extensible platform for developing, deploying, and running enterprise applications in Java for on-premises and in the cloud."
+      },
+      {
+        "section": "产品页",
+        "name": "Jakarta EE",
+        "value": "WebLogic Server offers a robust, mature, and scalable implementation of Jakarta EE."
+      },
+      {
+        "section": "产品页",
+        "name": "Kubernetes",
+        "value": "Oracle WebLogic Server is fully supported on Kubernetes and enables users to migrate and efficiently build modern container apps with comprehensive Java services."
+      },
+      {
+        "section": "产品页",
+        "name": "可移植",
+        "value": "Oracle WebLogic Server supports running Java applications in any cloud environment, as well as on-premises, with full application portability across environments."
+      },
+      {
+        "section": "产品页",
+        "name": "WebLogic Kubernetes Toolkit",
+        "value": "The WebLogic Kubernetes Toolkit enables users to easily deploy their WebLogic Server domains and applications in Kubernetes."
+      },
+      {
+        "section": "产品页",
+        "name": "管理",
+        "value": "Rich management tooling and APIs automate operations, while autoscaling and auto-restarts of failed nodes ensure high availability."
+      },
+      {
+        "section": "Data Sheet",
+        "name": "概述",
+        "value": "Oracle WebLogic Server is the #1 Java application server, offering standards-based APIs and tools for developing and deploying mission critical applications. Applications can be deployed on-premises and in the cloud on physical machines, virtual machines, or in containers running in Kubernetes clusters."
+      },
+      {
+        "section": "Data Sheet",
+        "name": "集成与版本",
+        "value": "Oracle WebLogic Server is integrated with Oracle’s full product and service portfolio and is available in multiple editions."
+      },
+      {
+        "section": "Technical Information",
+        "name": "定位",
+        "value": "Oracle WebLogic Server is the industry-leading application server for building enterprise applications using Java EE standards, and deploying them on a reliable, scalable runtime with low cost of ownership."
+      },
+      {
+        "section": "Technical Information",
+        "name": "兼容与云原生",
+        "value": "Oracle WebLogic Server provides compatibility with prior versions, and supports new features for developer productivity, high availability, manageability and deployment to cloud native Kubernetes-based environments."
+      }
+    ],
+    "summary": "甲骨文产品页和 2025 年 9 月 Data Sheet 把该软件写成 Oracle WebLogic Server，也写作 WebLogic Server。它是 Java 企业应用服务器，可在本地、虚拟机、容器和 Kubernetes 上部署，并有多个 edition。",
+    "basis": "库内型号是 WebLogic，没有版本号，也没有 Standard、Enterprise 或 Suite。产品页标题和 Data Sheet 的产品名是 Oracle WebLogic Server，同页也写作 WebLogic Server。多出的 Oracle 与 Server 不是大小写、连字符或订货前缀差异，不改名。Data Sheet Version 1.1 在总述之后按 Standard Edition、Enterprise Edition、Suite 和 OCI 分列。下列只抄总述和对 Oracle WebLogic Server / WebLogic Server 本身的句子。Standard Edition 才写明的 Jakarta EE 8、Jakarta EE 9.1、Java SE 17 和 21，以及 Enterprise Edition 的集群和 Java Flight Recorder，没有写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.oracle.com/java/weblogic/",
+      "https://www.oracle.com/java/weblogic/editions/",
+      "https://www.oracle.com/middleware/technologies/weblogic.html",
+      "https://www.oracle.com/a/tech/docs/weblogic-server-datasheet.pdf"
+    ],
+    "alias": "WebLogic Server; Oracle WebLogic",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "WebLogic",
+    "alias_written": "",
+    "pdf_filename": "软件-甲骨文_SUN/weblogic-server-datasheet.pdf",
+    "field_count": 10,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 45035,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00910",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "瞻博网络/Juniper",
+    "series": "Juniper Junos",
+    "model": "Juniper Junos",
+    "disposition": "系列级参数",
+    "official_model": "Junos OS",
+    "source_kind": "官网",
+    "source_name": "Juniper Networks",
+    "page_url": "https://www.juniper.net/documentation/us/en/software/junos/junos-install-upgrade/topics/topic-map/junos-os-overview.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Junos OS Overview",
+        "name": "Junos OS",
+        "value": "Junos OS is the single operating system that powers Juniper’s broad portfolio of physical and virtual networking and security products."
+      },
+      {
+        "section": "Junos OS Overview",
+        "name": "定义",
+        "value": "The Junos® operating system (Junos OS) is the foundation of these high-performance networks."
+      },
+      {
+        "section": "Junos OS Overview",
+        "name": "FreeBSD",
+        "value": "Junos OS FreeBSD 10 or later on bare metal. This is Junos OS based on an upgraded FreeBSD kernel. Most Junos OS-based hardware platforms run Junos OS with upgraded FreeBSD."
+      },
+      {
+        "section": "One Operating System",
+        "name": "单一代码",
+        "value": "Junos OS is a single, cohesive operating system that is shared across all network devices and product lines."
+      },
+      {
+        "section": "One Modular Software Architecture",
+        "name": "模块",
+        "value": "Although individual modules of Junos OS communicate through well-defined interfaces, each module runs in its own protected memory space, preventing one module from disrupting another."
+      },
+      {
+        "section": "One Modular Software Architecture",
+        "name": "出厂预装",
+        "value": "The Junos OS is preinstalled on your Juniper Networks device when you receive it from the factory."
+      },
+      {
+        "section": "One Modular Software Architecture",
+        "name": "签名",
+        "value": "Junos OS will not execute any binary without a registered signature."
+      },
+      {
+        "section": "Routing Process Architecture",
+        "name": "控制与转发分离",
+        "value": "Because this architecture separates control operations such as routing updates and system management from packet forwarding, the router can deliver superior performance and highly reliable Internet operation."
+      },
+      {
+        "section": "Packet Forwarding Engine",
+        "name": "Packet Forwarding Engine",
+        "value": "The Packet Forwarding Engine uses application-specific integrated circuits (ASICs) to perform Layer 2 and Layer 3 packet switching, route lookups, and packet forwarding."
+      },
+      {
+        "section": "Routing Engine",
+        "name": "Routing Engine",
+        "value": "The Routing Engine controls the routing updates and the system management."
+      },
+      {
+        "section": "Routing Engine",
+        "name": "存储",
+        "value": "Configuration files, system images, and microcode are held and maintained in one primary and two secondary storage systems, permitting local or remote upgrades."
+      },
+      {
+        "section": "FIPS 140-2 Security Compliance",
+        "name": "Junos-FIPS 140-2",
+        "value": "For advanced network security, a special version of Junos OS, called Junos-FIPS 140-2, is available."
+      }
+    ],
+    "summary": "瞻博文档把该软件写成 Junos OS，即 Junos operating system。它是物理和虚拟路由、交换与安全产品上的同一套操作系统，模块跑在受保护内存里，并分成 Routing Engine 与 Packet Forwarding Engine。",
+    "basis": "库内型号是 Juniper Junos，没有版本号。概述页产品名是 Junos OS，并写作 The Junos® operating system (Junos OS)。去掉厂商名 Juniper 之后剩下 Junos，与 Junos OS 还差 OS，不是连字符或大小写差异，不改名。该页说明的是 Junos OS 本身，没有按版本分列，所以记系列级参数。同页把 Junos OS Evolved 列为另一种架构并指向另一份安装指南，Evolved 的说明没有写入。Junos-FIPS 140-2 只保留“特殊版本”这一句，该 Note 里的 10 到 20 字符密码规则没有写入。架构页日期是 2025-06-29，概述页日期是 2026-09-13。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.juniper.net/documentation/us/en/software/junos/junos-install-upgrade/topics/topic-map/junos-os-overview.html",
+      "https://www.juniper.net/documentation/us/en/software/junos/junos-overview/topics/concept/junos-software-architecture.html",
+      "https://www.juniper.net/us/en/products/network-operating-system/junos-os.html",
+      "https://www.juniper.net/gb/en/products/network-operating-system.html"
+    ],
+    "alias": "Juniper Junos; Junos operating system",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "Juniper Junos",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 45036,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00925",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "科华/KELONG",
+    "series": "KC",
+    "model": "KC522S",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "科华官网没有 KC522S 的产品页或规格表。政府采购成交公告把它写成动环监控系统，但没有技术参数。",
+    "basis": "查了 KC522S、KC522-S 和科华数据中心产品列表。https://www.kehua.com/search.html?keyword=KC522S 的页面只在搜索框回显 KC522S，没有产品结果。https://www.kehua.com/download.html 的数据中心资料目录没有这个型号。中国政府采购网 2025-09-04《牡丹江师范学院DP大模型数据中心(一期)建设项目(二次)中标（成交）结果公告》的货物表有一行：品目基础软件，采购标的动环监控系统，品牌 KELONG，规格型号 KC522S，数量 1.00(套)。该表没有接口、容量或软件功能。南安医院技术规范书列出 KC522B、KC522-BS-HY 和 KC522-DIS-*，正文没有 KC522S，这些型号的串口、网口和 B/S 功能没有抄入。成交公告能说明这个字符串被当作科华动环监控系统卖出过，但不是规格表，也不构成“完整型号清单里没有该型号”。不改名，不记删除候选。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.kehua.com/search.html?keyword=KC522S",
+      "https://www.kehua.com/download.html",
+      "https://www.kehua.com/data-center/",
+      "https://www.ccgp.gov.cn/cggg/dfgg/cjgg/202509/t20250904_25293013.htm",
+      "https://xcuni.com/static/kindeditor/attached/file/20220913/20220913064908_78629.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "SW-00417",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "红帽/Red Hat",
+    "series": "CentOS",
+    "model": "CentOS",
+    "disposition": "待核",
+    "official_model": "CentOS",
+    "source_kind": "官网",
+    "source_name": "The CentOS Project",
+    "page_url": "https://www.centos.org/about/",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "首页",
+        "name": "The CentOS Project",
+        "value": "Community-driven free software effort focused on delivering a robust open source ecosystem around a Linux platform."
+      },
+      {
+        "section": "About CentOS",
+        "name": "The CentOS Project",
+        "value": "The CentOS Project is a community-driven free software effort focused around providing a rich base platform for open source communities to build upon."
+      },
+      {
+        "section": "About CentOS",
+        "name": "上游",
+        "value": "We work with several upstream communities to help them layer and distribute their software more effectively on a platform they can rely on."
+      },
+      {
+        "section": "CentOS Stream",
+        "name": "CentOS Stream",
+        "value": "Continuously delivered distro that tracks just ahead of Red Hat Enterprise Linux (RHEL)."
+      },
+      {
+        "section": "CentOS Stream",
+        "name": "来源与周期",
+        "value": "CentOS Stream is derived from Fedora Linux. It has a new major version release every three years, and each release is maintained for five years, matching the full support phase of RHEL."
+      },
+      {
+        "section": "CentOS Stream",
+        "name": "维护方",
+        "value": "CentOS Stream development is open to all, but because CentOS Stream only has updates intended for RHEL, it is maintained by the RHEL team."
+      },
+      {
+        "section": "CentOS Stream",
+        "name": "用途",
+        "value": "CentOS Stream can serve as a production operating system, a development environment, or a preview of the next minor RHEL release."
+      },
+      {
+        "section": "CentOS Linux",
+        "name": "CentOS Linux",
+        "value": "Consistent, manageable platform that suits a wide variety of deployments. For some open source communities, it is a solid, predictable base to build upon."
+      },
+      {
+        "section": "CentOS Linux",
+        "name": "EOL",
+        "value": "CentOS Stream 8 end of builds is May 31, 2024. CentOS Linux 7 end of life is June 30, 2024."
+      },
+      {
+        "section": "CentOS Special Interest Groups",
+        "name": "SIG",
+        "value": "Produce variant editions and alternative images of CentOS. Develop and package software to be run on top of CentOS."
+      },
+      {
+        "section": "The CentOS Board",
+        "name": "董事会",
+        "value": "The CentOS Governing Board is made up of members of the CentOS Project, some whom have been around since the creation of the Project, as well as new members from the community and Red Hat."
+      }
+    ],
+    "summary": "CentOS 项目 About 页把本产品称为 CentOS。项目提供 Linux 基础平台；现行 CentOS Stream 紧跟 RHEL 之前，三年一个大版本、维护五年。CentOS Linux 页把它写成可预期的部署基础，并写明 Stream 8 与 Linux 7 的停止日期。",
+    "basis": "About 页标题是 About CentOS，首页与 About 正文使用 CentOS 和 The CentOS Project。忽略大小写后，库内型号 CentOS 与这些句子里的 CentOS 相同，记完全匹配。三年一版、维护五年的句子主语是 CentOS Stream，EOL 一句按原文同时写下 CentOS Stream 8 和 CentOS Linux 7。没有把 CentOS 2 或 CentOS 3 发行说明里的桌面、内核和内存上限写入这一行。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.centos.org/",
+      "https://www.centos.org/about/",
+      "https://www.centos.org/centos-linux/",
+      "https://wiki.centos.org/Download.html"
+    ],
+    "alias": "The CentOS Project",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 11,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "SW-00418",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "红帽/Red Hat",
+    "series": "CentOS",
+    "model": "CentOS 2",
+    "disposition": "待核",
+    "official_model": "CentOS-2",
+    "source_kind": "官网",
+    "source_name": "The CentOS Project",
+    "page_url": "https://vault.centos.org/2.1/final/i386/RELEASE-NOTES",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Release Notes",
+        "name": "标题",
+        "value": "CentOS-2 Enterprise Linux 2.1AS Release Notes"
+      },
+      {
+        "section": "DISTRIBUTION GENERAL NOTES",
+        "name": "商标",
+        "value": "CentOS-2 does not have any trademark restrictions."
+      },
+      {
+        "section": "DISTRIBUTION GENERAL NOTES",
+        "name": "GNOME",
+        "value": "GNOME 1.4 is included with this release and offers the Nautilus graphical shell and file manager. The Preferences folder is the GNOME control center."
+      },
+      {
+        "section": "DISTRIBUTION GENERAL NOTES",
+        "name": "XFree86",
+        "value": "XFree86 4.1.0 is included with this release and provides improved hardware support. 3D hardware acceleration for the ATI Radeon is included."
+      },
+      {
+        "section": "DISTRIBUTION GENERAL NOTES",
+        "name": "防火墙",
+        "value": "Firewall Configuration -- For added security, you can configure a firewall as part of your system installation. You can choose from two levels of security, as well as choosing which common system services should be allowed or disallowed by default."
+      },
+      {
+        "section": "DISTRIBUTION GENERAL NOTES",
+        "name": "xsltproc",
+        "value": "CentOS-2 includes the first release of the GNOME XSLT processor (xsltproc) using version 2 of the associated XML library."
+      },
+      {
+        "section": "DISTRIBUTION GENERAL NOTES",
+        "name": "数据库接口",
+        "value": "ODBC-support is available for php, postgresql 7.1.2 is included, and python and perl interfaces are provided with this release."
+      },
+      {
+        "section": "readme",
+        "name": "首次正式发行",
+        "value": "This is the first official release of Centos-2 (2.1AS)"
+      },
+      {
+        "section": "readme",
+        "name": "更新范围",
+        "value": "This build contains all the available updates to CentOS Enterprise Linux 2.1."
+      },
+      {
+        "section": "readme",
+        "name": "yum",
+        "value": "Yum is now included so you can update immediatly by running # yum update"
+      },
+      {
+        "section": "readme",
+        "name": "与 2.1AS 的差别",
+        "value": "This OS is much the same as the real 2.1AS except:\n- It does not use any restricted trademarks (if you see any let me know)\n- It does not include non-open source programs\n- It is called CentOS (in green)\n- The comps file is a bit hacked"
+      },
+      {
+        "section": "发行邮件",
+        "name": "CentOS-2 Final",
+        "value": "At long last I have uploaded CentOS-2 Final to the centos mirrors :)"
+      }
+    ],
+    "summary": "CentOS-2 发行说明标题写作 CentOS-2 Enterprise Linux 2.1AS。该版含 GNOME 1.4、XFree86 4.1.0 和 postgresql 7.1.2。readme 称这是 Centos-2 (2.1AS) 的首次正式发行，并已带上当时能拿到的 CentOS Enterprise Linux 2.1 更新。",
+    "basis": "发行说明标题与正文使用 CentOS-2。库内 CentOS 2 与 CentOS-2 只差连字符，记写法偏差改名，原型号写入 alias。文件放在 vault 的 2.1 树里。readme 写 “This is the first official release of Centos-2 (2.1AS)” 以及 “all the available updates to CentOS Enterprise Linux 2.1”。2004-05-14 邮件标题是 CentOS-2 Final。2 与 2.1 的数字不同，不把型号改成 CentOS 2.1 或 CentOS-2.1。组件句都来自这份 CentOS-2 说明，不取 CentOS-3 的 hugemem 或 64GB。yum 一句里的 immediatly 按原文保留。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "中",
+    "searched_urls": [
+      "https://vault.centos.org/2.1/final/i386/RELEASE-NOTES",
+      "https://vault.centos.org/2.1/final/readme.txt",
+      "https://lists.centos.org/pipermail/centos/2004-May/000153.html",
+      "https://wiki.centos.org/Download.html",
+      "https://lists.centos.org/hyperkitty/list/promo@lists.centos.org/message/RJVN7X3IJWF4PFNLXK2GLBBNDBYIYAA6/"
+    ],
+    "alias": "CentOS 2; Centos-2 (2.1AS)",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "SW-00419",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "红帽/Red Hat",
+    "series": "CentOS",
+    "model": "CentOS 2.1",
+    "disposition": "待核",
+    "official_model": "CentOS-2.1",
+    "source_kind": "官网",
+    "source_name": "The CentOS Project",
+    "page_url": "https://vault.centos.org/2.1/final/readme.txt",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "CentOS Board",
+        "name": "发行日",
+        "value": "We decided to base it on the release date of CentOS-2.1."
+      },
+      {
+        "section": "CentOS Board",
+        "name": "与 CentOS-3.1 的先后",
+        "value": "Technically, the CentOS-3.1 release date (19 March 2004) happened earlier than the CentOS-2.1 release date (14 May 2004) ... but since EL 2.1 was released before EL 3.0 (or 3.1) by Red Hat, we decided to go with the CentOS-2.1 release date."
+      },
+      {
+        "section": "Archived Versions",
+        "name": "CentOS Linux 2.1",
+        "value": "Release 2.1 | Based on RHEL Source (Version) 2.1 | Archived Tree http://vault.centos.org/2.1/"
+      },
+      {
+        "section": "readme",
+        "name": "首次正式发行",
+        "value": "This is the first official release of Centos-2 (2.1AS)"
+      },
+      {
+        "section": "readme",
+        "name": "更新范围",
+        "value": "This build contains all the available updates to CentOS Enterprise Linux 2.1."
+      },
+      {
+        "section": "Release Notes",
+        "name": "标题",
+        "value": "CentOS-2 Enterprise Linux 2.1AS Release Notes"
+      },
+      {
+        "section": "DISTRIBUTION GENERAL NOTES",
+        "name": "GNOME",
+        "value": "GNOME 1.4 is included with this release and offers the Nautilus graphical shell and file manager."
+      },
+      {
+        "section": "DISTRIBUTION GENERAL NOTES",
+        "name": "XFree86",
+        "value": "XFree86 4.1.0 is included with this release and provides improved hardware support. 3D hardware acceleration for the ATI Radeon is included."
+      },
+      {
+        "section": "DISTRIBUTION GENERAL NOTES",
+        "name": "数据库接口",
+        "value": "ODBC-support is available for php, postgresql 7.1.2 is included, and python and perl interfaces are provided with this release."
+      },
+      {
+        "section": "readme",
+        "name": "与上游的差别",
+        "value": "This OS is much the same as the real 2.1AS except:\n- It does not use any restricted trademarks\n- It does not include non-open source programs\n- It is called CentOS (in green)"
+      }
+    ],
+    "summary": "CentOS 董事会把 2004-05-14 的这次发行称为 CentOS-2.1。归档表的节标题是 CentOS Linux 2.1，对应 RHEL 源 2.1。该树的说明含 GNOME 1.4、XFree86 4.1.0 和 postgresql 7.1.2，readme 把它写成 Centos-2 (2.1AS)。",
+    "basis": "CentOS 董事会邮件原文是 “the release date of CentOS-2.1” 和 “the CentOS-2.1 release date (14 May 2004)”。库内 CentOS 2.1 与 CentOS-2.1 只差连字符，记写法偏差改名。wiki 归档表节标题是 CentOS Linux 2.1，多出来的 Linux 不是连字符或大小写差异，不把官网型号改成 CentOS Linux 2.1，该写法放入 alias。规格树是 vault.centos.org/2.1/。发行说明标题仍是 “CentOS-2 Enterprise Linux 2.1AS Release Notes”，readme 写 Centos-2 (2.1AS)。2 与 2.1 数字不同，不把 CentOS 2 那一行改到本型号上。组件句来自这棵 2.1 树，不取 CentOS-3 的参数。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "中",
+    "searched_urls": [
+      "https://lists.centos.org/hyperkitty/list/promo@lists.centos.org/message/RJVN7X3IJWF4PFNLXK2GLBBNDBYIYAA6/",
+      "https://wiki.centos.org/Download.html",
+      "https://vault.centos.org/2.1/final/readme.txt",
+      "https://vault.centos.org/2.1/final/i386/RELEASE-NOTES",
+      "https://vault.centos.org/2.1/"
+    ],
+    "alias": "CentOS 2.1; CentOS Linux 2.1; CentOS Enterprise Linux 2.1",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 10,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "SW-00420",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "红帽/Red Hat",
+    "series": "CentOS",
+    "model": "CentOS 3",
+    "disposition": "待核",
+    "official_model": "CentOS 3",
+    "source_kind": "官网",
+    "source_name": "The CentOS Project",
+    "page_url": "https://vault.centos.org/3.4/os/x86_64/RELEASE-NOTES-en.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "CentOS 3 Release Notes",
+        "name": "标题",
+        "value": "CentOS 3 Release Notes"
+      },
+      {
+        "section": "Installation-related notes",
+        "name": "hugemem",
+        "value": "CentOS 3 includes a new kernel known as the hugemem kernel. This kernel supports a 4GB per process user space (versus 3GB for the other kernels), and a 4GB direct kernel space. Using this kernel allows CentOS to run on systems with up to 64GB of main memory."
+      },
+      {
+        "section": "Installation-related notes",
+        "name": "超过 16GB",
+        "value": "The hugemem kernel is required in order to use all the memory in system configurations containing more than 16GB of memory."
+      },
+      {
+        "section": "Installation-related notes",
+        "name": "LVM",
+        "value": "CentOS 3 now includes support for Logical Volume Management (LVM). LVM is a means of allocating disk space into one or more logical volumes, which can then be used to implement easily-resizable file systems."
+      },
+      {
+        "section": "General notes",
+        "name": "PXE",
+        "value": "CentOS 3 supports booting over the network using the PXE (Pre-Boot Execution Environment) protocol."
+      },
+      {
+        "section": "General notes",
+        "name": "无盘",
+        "value": "Also available in CentOS 3 is support for diskless environments. A diskless server (similar to an installation server) makes kernels and image files available to diskless client systems. After booting, the diskless client systems mount a root file system via NFS, eliminating the need for locally-attached storage."
+      },
+      {
+        "section": "General notes",
+        "name": "NPTL",
+        "value": "CentOS 3 includes the Native POSIX Thread Library (NPTL), a new implementation of POSIX threads for Linux. This library provides performance improvements and increased scalability."
+      },
+      {
+        "section": "General notes",
+        "name": "httpd",
+        "value": "WebDAV functionality is now included with the httpd package."
+      }
+    ],
+    "summary": "CentOS 3 Release Notes 的标题就是 CentOS 3。它带 hugemem 内核，单进程用户空间 4GB，可在最多 64GB 内存的系统上运行，并包含 LVM、PXE 安装和 NPTL。",
+    "basis": "https://vault.centos.org/3.4/os/x86_64/RELEASE-NOTES-en.html 页首是 “CentOS 3 Release Notes”，正文写 “CentOS 3 includes a new kernel”。忽略大小写和首尾空白后，库内型号 CentOS 3 与这个标题相同，记完全匹配。同目录的 RELEASE-NOTES-U1、U2、U3 是后续更新说明，其中的 SATA、OpenOffice.org 1.1.0、Exec-shield 和 “released as CentOS 3.1 / 3.4” 没有写入。3.1 与 3.3 树里的纯文本标题写作 CentOS-3，放入 alias，不改名。hugemem 的 64GB 与 16GB 按该页原文保留，没有改成其他小版本的数字。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "高",
+    "searched_urls": [
+      "https://vault.centos.org/3.4/os/x86_64/RELEASE-NOTES-en.html",
+      "https://vault.centos.org/3.1/i386/RELEASE-NOTES-en",
+      "https://vault.centos.org/3.3/os/i386/RELEASE-NOTES-en",
+      "https://wiki.centos.org/Download.html"
+    ],
+    "alias": "CentOS-3",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 8,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "SW-00421",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "红帽/Red Hat",
+    "series": "CentOS",
+    "model": "CentOS 3.1",
+    "disposition": "待核",
+    "official_model": "CentOS 3.1",
+    "source_kind": "官网",
+    "source_name": "The CentOS Project",
+    "page_url": "https://vault.centos.org/3.4/os/x86_64/RELEASE-NOTES-U1-en",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "CentOS 3 - Update 1 Release Notes",
+        "name": "对应版本",
+        "value": "Note: Update 1 (with some updated packages) was released as CentOS 3.1"
+      },
+      {
+        "section": "Changes to the CentOS Installation Program (Anaconda)",
+        "name": "升级方式",
+        "value": "In order to upgrade an already-installed CentOS 3 system to Update 1, you must use yum to update those packages that have changed. The use of Anaconda to upgrade to Update 1 is not supported."
+      },
+      {
+        "section": "Changes to the CentOS Installation Program (Anaconda)",
+        "name": "全新安装",
+        "value": "Use Anaconda only to perform a fresh install of CentOS Update 1."
+      },
+      {
+        "section": "General Information",
+        "name": "SATA",
+        "value": "CentOS 3 Update 1 includes support for Serial ATA (SATA) devices via the Intel ICH5 Serial ATA controller. This controller is found in many systems, including most of the latest Dell, HP, and IBM workstations. In order to ensure proper detection and operation of all storage devices, the system BIOS should be configured for \"Enhanced mode\" or \"SATA-only mode.\""
+      },
+      {
+        "section": "Notes on Application Compatibility in CentOS 3 Update 1",
+        "name": "文件锁",
+        "value": "The kernel update in CentOS Update 1 introduces the correct behavior for programs using NPTL. There is no impact to programs that use LinuxThreads nor to programs that are not multi-threaded."
+      },
+      {
+        "section": "Changes to Drivers and Hardware Support",
+        "name": "IBM ServeRAID",
+        "value": "The scsi/ips driver has been updated from 6.00.26 to 6.10.52"
+      },
+      {
+        "section": "Changes to Drivers and Hardware Support",
+        "name": "LSI Logic RAID",
+        "value": "The scsi/megaraid driver has been updated from v1.18j to v1.18k\nThe scsi/megaraid2 driver has been updated from v2.00.5 to v2.00.9"
+      },
+      {
+        "section": "Changes to Drivers and Hardware Support",
+        "name": "Intel PRO/1000",
+        "value": "The e1000 driver has been updated from 5.1.11-k1 to 5.2.20-k1"
+      },
+      {
+        "section": "Changes to Drivers and Hardware Support",
+        "name": "Intel PRO/100",
+        "value": "The e100 driver has been updated from 2.3.13-k1-1 to 2.3.30-k1"
+      }
+    ],
+    "summary": "CentOS 3 Update 1 的发行说明写明这一更新以 CentOS 3.1 发布。它加入 Intel ICH5 的 SATA 支持，并更新 ips、megaraid 和 e1000 等驱动。已安装的 CentOS 3 要用 yum 升到 Update 1，Anaconda 只用于全新安装。",
+    "basis": "RELEASE-NOTES-U1-en 原文是 “Update 1 (with some updated packages) was released as CentOS 3.1”。忽略大小写后与库内型号相同，记完全匹配。字段只取这份 Update 1 说明里点名 Update 1、CentOS 3.1 或 CentOS Update 1 的句子，以及该节列出的驱动版本。初始 CentOS 3 发行说明里的 hugemem、64GB、LVM 和 NPTL 没有写入。CentOS 董事会邮件里的连字符写法 CentOS-3.1 放入 alias，不改名。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "高",
+    "searched_urls": [
+      "https://vault.centos.org/3.4/os/x86_64/RELEASE-NOTES-U1-en",
+      "https://vault.centos.org/3.1/i386/RELEASE-NOTES-en",
+      "https://wiki.centos.org/Download.html",
+      "https://lists.centos.org/hyperkitty/list/promo@lists.centos.org/message/RJVN7X3IJWF4PFNLXK2GLBBNDBYIYAA6/"
+    ],
+    "alias": "CentOS-3.1; CentOS 3 Update 1",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 9,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "SW-00422",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "红帽/Red Hat",
+    "series": "CentOS",
+    "model": "CentOS 3.3",
+    "disposition": "待核",
+    "official_model": "CentOS 3.3",
+    "source_kind": "官网",
+    "source_name": "The CentOS Project",
+    "page_url": "https://vault.centos.org/3.3/os/i386/RELEASE-NOTES-en",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Archived Versions",
+        "name": "CentOS Linux 3",
+        "value": "Release 3.3 | Based on RHEL Source (Version) 3.3 | Archived Tree http://vault.centos.org/3.3/"
+      },
+      {
+        "section": "CentOS-3 Release Notes",
+        "name": "标题",
+        "value": "CentOS-3 Release Notes"
+      },
+      {
+        "section": "Installation-Related Notes",
+        "name": "hugemem",
+        "value": "CentOS-3 includes a new kernel known as the hugemem kernel. This kernel supports a 4GB per process user space (versus 3GB for the other kernels), and a 4GB direct kernel space. Using this kernel allows CentOS-3 to run on systems with up to 64GB of main memory. The hugemem kernel is required in order to use all the memory in system configurations containing more than 16GB of memory."
+      },
+      {
+        "section": "Installation-Related Notes",
+        "name": "LVM",
+        "value": "CentOS-3 includes support for Logical Volume Management (LVM). LVM is a means of allocating disk space into one or more logical volumes, which can then be used to implement easily-resizable file systems."
+      },
+      {
+        "section": "General notes",
+        "name": "PXE",
+        "value": "CentOS-3 supports booting over the network using the PXE (Pre-Boot Execution Environment) protocol."
+      },
+      {
+        "section": "General notes",
+        "name": "NPTL",
+        "value": "CentOS-3 includes the Native POSIX Thread Library (NPTL), a new implementation of POSIX threads for Linux. This library provides performance improvements and increased scalability."
+      }
+    ],
+    "summary": "归档表在 CentOS Linux 3 下有 3.3 这一行，对应 RHEL 源 3.3。3.3 树里的发行说明标题仍是 CentOS-3 Release Notes，写了 hugemem（最多 64GB 内存）、LVM、PXE 和 NPTL，没有 3.3 单独的一列。",
+    "basis": "wiki《Archived Versions》在 CentOS Linux 3 下列出 Release 3.3、Based on RHEL Source (Version) 3.3，树为 http://vault.centos.org/3.3/。该树 os/i386/RELEASE-NOTES-en 的标题是 CentOS-3 Release Notes，全文检索没有 3.3，也没有 Update 编号。3.4 树里的 Update 2 说明标题是 CentOS AS 3 Update 2 Release Notes，没有写 released as CentOS 3.3，所以图形启动、NIS 的 netid.byname 和 OpenOffice.org 1.1.0 没有写入。下列句子来自 3.3 树里那份 CentOS-3 说明，是系列通用参数，没有 3.3 自己的列，记系列级参数。3.3 与 3.1、3.4 的数字不同，不改名。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "中",
+    "searched_urls": [
+      "https://wiki.centos.org/Download.html",
+      "https://vault.centos.org/3.3/",
+      "https://vault.centos.org/3.3/os/i386/RELEASE-NOTES-en",
+      "https://vault.centos.org/3.4/os/x86_64/RELEASE-NOTES-U2-en.html",
+      "https://lists.centos.org/pipermail/centos/2004-September/897474.html"
+    ],
+    "alias": "CentOS Linux 3.3; Centos-3.3",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 6,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "SW-00423",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "红帽/Red Hat",
+    "series": "CentOS",
+    "model": "CentOS 3.4",
+    "disposition": "待核",
+    "official_model": "CentOS 3.4",
+    "source_kind": "官网",
+    "source_name": "The CentOS Project",
+    "page_url": "https://vault.centos.org/3.4/os/i386/RELEASE-NOTES-U3-en",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "CentOS 3 Update 3 Release Notes",
+        "name": "对应版本",
+        "value": "Update 3 was relased as CentOS 3.4"
+      },
+      {
+        "section": "Changes to the CentOS Installation Program (Anaconda)",
+        "name": "升级方式",
+        "value": "In order to upgrade an already-installed CentOS 3 system to Update 3, you must use yum to update those packages that have changed. The use of Anaconda to upgrade to Update 3 is not supported."
+      },
+      {
+        "section": "General Information",
+        "name": "KornShell",
+        "value": "CentOS 3 Update 3 adds the most recent version of the KornShell (ksh) to the CentOS Extras CD. KornShell is a shell programming language for both interactive and shell script use, and is upward compatible with the Bourne Shell (sh)."
+      },
+      {
+        "section": "General Information",
+        "name": "autofs",
+        "value": "The autofs package, which controls the operation of the automount daemons running on CentOS, has been updated to version 4. This update provides full backward compatibility with version 3."
+      },
+      {
+        "section": "General Information",
+        "name": "httpd",
+        "value": "The version of the httpd Web server included as part of CentOS 3 Update 3 includes several significant changes:"
+      },
+      {
+        "section": "Kernel-Related Information",
+        "name": "Exec-shield",
+        "value": "The CentOS 3 Update 3 kernel includes a new security feature known as Exec-shield. Exec-shield is a security-enhancing modification to the Linux kernel that makes large parts of specially-marked programs -- including their stack -- not executable."
+      },
+      {
+        "section": "Kernel-Related Information",
+        "name": "NX",
+        "value": "CentOS 3 Update 3 includes a new security-related feature -- kernel support for certain new Intel CPUs that include the NX (No eXecute) capability. NX technology restricts execution of program code, making it significantly more difficult for hackers to insert malicious code into the system by means of a buffer overrun."
+      },
+      {
+        "section": "Kernel-Related Information",
+        "name": "NMI",
+        "value": "CentOS 3 Update 3 includes a new kernel feature that can ease the process of diagnosing system hangs. It uses the hardware's NMI (Non-Maskable Interrupt) capability to force a kernel panic."
+      }
+    ],
+    "summary": "CentOS 3 Update 3 的发行说明写明这一更新以 CentOS 3.4 发布。内核增加 Exec-shield 和 Intel CPU 的 NX，autofs 更新到版本 4，Extras CD 加入 KornShell。已安装系统要用 yum 升级。",
+    "basis": "RELEASE-NOTES-U3-en 原文是 “Update 3 was relased as CentOS 3.4”，relased 按原文保留。忽略大小写后与库内型号相同，记完全匹配。字段只取这份 Update 3 说明里点名 CentOS 3 Update 3 或 Update 3 的句子。同页 “CentOS 3 Update 2 is currently in evaluation” 的主语是 Update 2，以及 Note 里 “CentOS 3 (originally available 22-October-2003) included NX support for the AMD64 platform”，都没有写入。初始 CentOS 3 的 hugemem 和 64GB 也没有写入。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "高",
+    "searched_urls": [
+      "https://vault.centos.org/3.4/os/i386/RELEASE-NOTES-U3-en",
+      "https://vault.centos.org/3.4/os/x86_64/RELEASE-NOTES-U3-en.html",
+      "https://wiki.centos.org/Download.html",
+      "https://vault.centos.org/3.4/os/i386/"
+    ],
+    "alias": "CentOS 3 Update 3",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 8,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  }
+]
