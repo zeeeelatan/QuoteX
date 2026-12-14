@@ -1,0 +1,1730 @@
+[
+  {
+    "standard_id": "FAC-03967",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "APC 20K UPSSmart-U PS RT 20000",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "字符串把「APC 20K UPS」和「Smart-UPS RT 20000」粘在一起，不是 APC 订货码。",
+    "basis": "UPS 与 Smart 之间没有分隔，Smart-UPS 被拆成 Smart-U PS。官网 20 kVA Smart-UPS RT 订货码是 SURT20KRMXLI、SURT20000XLI 这一类，正文里没有这条字符串。 没有证明型号不存在的材料，改为仍未找到，不软删除。",
+    "confidence": "",
+    "searched_urls": [
+      "https://www.se.com/uk/en/product/SURT20KRMXLI/apc-smartups-rt-20kva-230-400v-lcd-rackmount-12u-2x-iec-jumpers-8x-iec-60320-c19-outlets/",
+      "https://download.se.com/files?p_Doc_Ref=SPD_VYOG-8WLNR4_EN&p_File_name=VYOG-8WLNR4_R3_EN.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "拼接错误：型号把「APC 20K UPS」和「Smart-UPS RT 20000」粘成一段，Smart-UPS 被写成 Smart-U PS。APC 订货码不使用这种写法。查过 SURT20KRMXLI 产品页和 Smart-UPS 系列目录 VYOG-8WLNR4_R3_EN.pdf，都没有这个字符串。",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_动环_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "FAC-03486",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "APC 30K UPSSmart-U PS VT 30kVA",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "字符串把「APC 30K UPS」和「Smart-UPS VT 30kVA」粘在一起，不是一条订货型号。",
+    "basis": "与同批「APC 20K UPSSmart-U PS RT 20000」同一拼接方式。Smart-UPS VT 30 kVA 的订货码是 SUVT30KH、SUVTP30KH 等，正文不出现这条字符串。 没有证明型号不存在的材料，改为仍未找到，不软删除。",
+    "confidence": "",
+    "searched_urls": [
+      "https://www.se.com/hk/en/product/SUVT30KH/apc-smartups-vt-30kva-400v-internal-maintenance-bypass/",
+      "https://www.se.com/uk/en/product/SUVTP30KH/apc-smartups-vt-30kva-400v-w-internal-maintenance-bypass-parallel-capability/"
+    ],
+    "alias": "",
+    "delete_proof": "拼接错误：型号把「APC 30K UPS」和「Smart-UPS VT 30kVA」粘成一段，Smart-UPS 被写成 Smart-U PS。官网 30 kVA VT 是 SUVT30KH、SUVTP30KH 等独立订货码，没有这条字符串。",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_动环_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "FAC-03487",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "APC 40K UPSMGEGalaxy 300",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "字符串把「APC 40K UPS」和「MGE Galaxy 300」粘在一起，不是 Galaxy 300 的订货码。",
+    "basis": "UPS 与 MGE 之间没有分隔。Galaxy 300 40 kVA 的订货码形如 G3HT40KHB1S，不是这串文字。不能据此改到某一款 40 kVA 订货型号。 没有证明型号不存在的材料，改为仍未找到，不软删除。",
+    "confidence": "",
+    "searched_urls": [
+      "https://www.se.com/sg/en/product/G3HT40KHB1S/mge-galaxy-300-40kva-400v-33-with-10min-battery-startup-5x8/",
+      "https://www.se.com/dz/fr/download/document/G3HT40KHB1S/"
+    ],
+    "alias": "",
+    "delete_proof": "拼接错误：型号把「APC 40K UPS」和「MGEGalaxy 300」粘成一段。MGE Galaxy 300 40 kVA 官网订货码是 G3HT40KHB1S 这类，产品页标题不使用「APC 40K UPSMGEGalaxy 300」。",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_动环_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "FAC-03482",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "APC MGE Galaxy3500 G35T30KHS",
+    "disposition": "待核",
+    "official_model": "G35T30KHS",
+    "source_kind": "官网",
+    "source_name": "Schneider Electric 全球",
+    "page_url": "https://www.se.com/us/en/download/document/SPD_MBPN-8YYGPZ_EN/",
+    "pdf_url": "https://download.se.com/files?p_Doc_Ref=SPD_MBPN-8YYGPZ_EN&p_File_Name=MBPN-8YYGPZ_R1_EN.pdf",
+    "fields": [
+      {
+        "section": "Weights and Dimensions – UPS 400 V",
+        "name": "UPS cabinet 3:3",
+        "value": "30 kVA 400 V (G35T30KHS)"
+      },
+      {
+        "section": "Weights and Dimensions – UPS 400 V",
+        "name": "Weight",
+        "value": "294 kg"
+      },
+      {
+        "section": "Weights and Dimensions – UPS 400 V",
+        "name": "Height",
+        "value": "1491 mm"
+      },
+      {
+        "section": "Weights and Dimensions – UPS 400 V",
+        "name": "Width",
+        "value": "523 mm"
+      },
+      {
+        "section": "Weights and Dimensions – UPS 400 V",
+        "name": "Depth",
+        "value": "838 mm"
+      }
+    ],
+    "summary": "Galaxy 3500 技术规格书 3:3 UPS 400 V 重量表有一行 30 kVA 400 V (G35T30KHS)，净重 294 kg。",
+    "basis": "MBPN-8YYGPZ_R1_EN.pdf 用 pdftotext 解析。Weights and Dimensions – UPS 400 V 的 3:3 表里，G35T30KHS 单独一行：Weight 294 kg，Height 1491 mm，Width 523 mm，Depth 838 mm。同页 G35T30KH3B4S、G35T30KH4B4S 和运输表的 G35T30KHS3 没有写入。按 kVA 分行、没有写 G35T30KHS 的电流表没有写入。库内型号多了 APC、MGE Galaxy3500 前缀，订货码与该行括号内型号相同。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.se.com/us/en/download/document/SPD_MBPN-8YYGPZ_EN/",
+      "https://download.se.com/files?p_Doc_Ref=SPD_MBPN-8YYGPZ_EN&p_File_Name=MBPN-8YYGPZ_R1_EN.pdf",
+      "https://www.se.com/ww/en/products-efficiency-graph/G35T30KHS/mge-galaxy-3500-30kva-400v-startup-5x8/",
+      "https://www.apc.com/us/en/product/download-pdf/G35T30KHS"
+    ],
+    "alias": "APC MGE Galaxy3500 G35T30KHS",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 5,
+    "batch": "规格补采_动环_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "FAC-03483",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "APC Netbotz Rack Monitor 570",
+    "disposition": "待核",
+    "official_model": "NetBotz Rack Monitor 570",
+    "source_kind": "官网",
+    "source_name": "APC by Schneider Electric 美国",
+    "page_url": "https://www.apc.com/us/en/product/NBRK0570/netbotz-rack-monitor-570/",
+    "pdf_url": "https://www.apc.com/us/en/product/download-pdf/NBRK0570",
+    "fields": [
+      {
+        "section": "Overview",
+        "name": "Presentation",
+        "value": "Supports up to 4 external camera pods, 12 sensor pods and up to 78 Universal Sensors."
+      },
+      {
+        "section": "Main",
+        "name": "Number of rack unit",
+        "value": "1U"
+      },
+      {
+        "section": "General",
+        "name": "Camera Frame Rate",
+        "value": "Up to 30fps"
+      },
+      {
+        "section": "General",
+        "name": "Display Resolution",
+        "value": "Up to 1280x1024"
+      },
+      {
+        "section": "General",
+        "name": "Number of Cameras Supported",
+        "value": "4 for Networked 4 for USB"
+      },
+      {
+        "section": "Communications & Management",
+        "name": "Communication Network Type",
+        "value": "RJ-45 10/100 Base-T"
+      },
+      {
+        "section": "Physical",
+        "name": "Height",
+        "value": "1.7 in (4.3 cm)"
+      },
+      {
+        "section": "Physical",
+        "name": "Width",
+        "value": "17.008 in (43.2 cm)"
+      },
+      {
+        "section": "Physical",
+        "name": "Depth",
+        "value": "3.7 in (9.3 cm)"
+      },
+      {
+        "section": "Physical",
+        "name": "Net Weight",
+        "value": "3.84 lb(US) (1.74 kg)"
+      },
+      {
+        "section": "Environmental",
+        "name": "Ambient air temperature for operation",
+        "value": "32…113 °F (0…45 °C)"
+      },
+      {
+        "section": "Environmental",
+        "name": "Relative Humidity",
+        "value": "0…95 %"
+      }
+    ],
+    "summary": "官网产品规格书标题是 NetBotz Rack Monitor 570，订货码 NBRK0570，1U，最多 4 个外接摄像头 pod。",
+    "basis": "产品规格书 PDF 标题为 NetBotz Rack Monitor 570，订货码 NBRK0570。Presentation 写 Supports up to 4 external camera pods, 12 sensor pods and up to 78 Universal Sensors。规格书里 Number of Universal Sensor Ports 与 72 的对应关系在转写里对不齐，没有写入。库内型号只多了 APC 前缀，Netbotz 与 NetBotz 大小写不同。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.apc.com/us/en/product/NBRK0570/netbotz-rack-monitor-570/",
+      "https://www.apc.com/us/en/product/download-pdf/NBRK0570"
+    ],
+    "alias": "APC Netbotz Rack Monitor 570; NBRK0570",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "FAC-03488",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "APC-Smart-UPS VT 30kVA",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "Smart-UPS VT 30 kVA 有多条独立订货码，这条字符串对不上其中某一款。",
+    "basis": "官网同时有 SUVT30KH（400 V，内置维修旁路）和 SUVTP30KH（400 V，内置维修旁路且可并机），以及不同电池模块数量的 SUVTR30KH 机架型。库内字符串没有电压、电池模块数和旁路差异，不能改到其中一款，也没有把某一款的规格写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.se.com/hk/en/product/SUVT30KH/apc-smartups-vt-30kva-400v-internal-maintenance-bypass/",
+      "https://www.se.com/uk/en/product/SUVTP30KH/apc-smartups-vt-30kva-400v-w-internal-maintenance-bypass-parallel-capability/",
+      "https://www.se.com/us/en/download/document/SPD_MBPN-8THG3D_EN/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_动环_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "FAC-03484",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "RT 10000XL",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "10 kVA Smart-UPS RT 有多条带 XL 的订货码，正文里没有 RT 10000XL 这一条。",
+    "basis": "官方型号清单里能对上容量的是 SURT10000XLI、SURT10000XLT、SURT10000RMXLI、SURT10000XLJ。尾缀 I、T、RM、J 对应不同电压和形态。库内字符串少了 SURT 前缀，也没有这些尾缀，不能改名，也不抄其中一款的列。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://iportal.se.com/Contents/docs/UPS-SCON-8UHJUH_R1_EN.PDF",
+      "https://www.se.com/jp/ja/faqs/FA53475/",
+      "https://www.apc.com/us/en/product/SURT10000XLT-2TF3/apc-smartups-rt-10kva-208v-rackmount-w-kit-12u-16x-520r-6x-l620r-3x-l630r-2x-l1430r-nema-outlets-w-2-transfo-208v-to-120v/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_动环_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "FAC-03485",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "RT 20000XL",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "20 kVA Smart-UPS RT 官网订货码是 SURT20KRMXLI、SURT20KRMXLT，不是 RT 20000XL。",
+    "basis": "英国产品页标题是 APC Smart-UPS RT 20kVA，订货码 SURT20KRMXLI。208/240 V 技术规格清单里的 20 kVA 是 SURT20KRMXLT。两条都带 RM，库内字符串没有机架标记，也没有 SURT 前缀，不能改到其中一款。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.se.com/uk/en/product/SURT20KRMXLI/apc-smartups-rt-20kva-230-400v-lcd-rackmount-12u-2x-iec-jumpers-8x-iec-60320-c19-outlets/",
+      "https://iportal2.schneider-electric.com/Contents/docs/UPS-JPRO-8URQH4_R1_EN.PDF"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_动环_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "FAC-03478",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SC1500ICH",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "符合性声明有 SC1500ICH 编号，规格表里没有这一列。",
+    "basis": "Smart-UPS SC 目录 VYOG-6MVQLQ_R0_EN.pdf 的规格表列有 SC420I、SC620I、SC1500I，没有 ICH 后缀。2015 年符合性声明列出 SC420ICH、SC620ICH、SC1500ICH 型号编号，但没有电气规格。产品规格书下载接口对这三条返回 404。没有把不带 ICH 的兄弟列写入。",
+    "confidence": "",
+    "searched_urls": [
+      "https://download.se.com/files?p_Doc_Ref=SC620I_Cat&p_File_Name=VYOG-6MVQLQ_R0_EN.pdf",
+      "https://iportal.se.com/Contents/docs/UPS-UNINTERRUPTIBLE%20POWER%20SUPPLY%20(SMART-UPS%20ON%20LINE%20SRC).PDF",
+      "https://www.apc.com/us/en/product/download-pdf/SC1500ICH",
+      "https://www.apc.com/us/en/product/download-pdf/SC420ICH",
+      "https://www.apc.com/us/en/product/download-pdf/SC620ICH",
+      "https://www.se.com/uk/en/product/SC420I/apc-smartups-sc-420va-230v/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_动环_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "FAC-03476",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SC420ICH",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "符合性声明有 SC420ICH 编号，规格表里没有这一列。",
+    "basis": "Smart-UPS SC 目录 VYOG-6MVQLQ_R0_EN.pdf 的规格表列有 SC420I、SC620I、SC1500I，没有 ICH 后缀。2015 年符合性声明列出 SC420ICH、SC620ICH、SC1500ICH 型号编号，但没有电气规格。产品规格书下载接口对这三条返回 404。没有把不带 ICH 的兄弟列写入。",
+    "confidence": "",
+    "searched_urls": [
+      "https://download.se.com/files?p_Doc_Ref=SC620I_Cat&p_File_Name=VYOG-6MVQLQ_R0_EN.pdf",
+      "https://iportal.se.com/Contents/docs/UPS-UNINTERRUPTIBLE%20POWER%20SUPPLY%20(SMART-UPS%20ON%20LINE%20SRC).PDF",
+      "https://www.apc.com/us/en/product/download-pdf/SC1500ICH",
+      "https://www.apc.com/us/en/product/download-pdf/SC420ICH",
+      "https://www.apc.com/us/en/product/download-pdf/SC620ICH",
+      "https://www.se.com/uk/en/product/SC420I/apc-smartups-sc-420va-230v/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_动环_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "FAC-03477",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SC620ICH",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "符合性声明有 SC620ICH 编号，规格表里没有这一列。",
+    "basis": "Smart-UPS SC 目录 VYOG-6MVQLQ_R0_EN.pdf 的规格表列有 SC420I、SC620I、SC1500I，没有 ICH 后缀。2015 年符合性声明列出 SC420ICH、SC620ICH、SC1500ICH 型号编号，但没有电气规格。产品规格书下载接口对这三条返回 404。没有把不带 ICH 的兄弟列写入。",
+    "confidence": "",
+    "searched_urls": [
+      "https://download.se.com/files?p_Doc_Ref=SC620I_Cat&p_File_Name=VYOG-6MVQLQ_R0_EN.pdf",
+      "https://iportal.se.com/Contents/docs/UPS-UNINTERRUPTIBLE%20POWER%20SUPPLY%20(SMART-UPS%20ON%20LINE%20SRC).PDF",
+      "https://www.apc.com/us/en/product/download-pdf/SC1500ICH",
+      "https://www.apc.com/us/en/product/download-pdf/SC420ICH",
+      "https://www.apc.com/us/en/product/download-pdf/SC620ICH",
+      "https://www.se.com/uk/en/product/SC420I/apc-smartups-sc-420va-230v/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_动环_20261213",
+    "miss_reason": "官网和三方库都没有该型号的规格"
+  },
+  {
+    "standard_id": "FAC-03489",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SCL500RMI1U",
+    "disposition": "完全匹配",
+    "official_model": "SCL500RMI1U",
+    "source_kind": "官网",
+    "source_name": "Schneider Electric 全球",
+    "page_url": "https://www.se.com/uk/en/download/document/SPD_AHUG_990-91348_EN/",
+    "pdf_url": "https://download.se.com/files?p_Doc_Ref=SPD_AHUG_990-91348_EN&p_File_Name=SU%20UM%20990-91348B%20MN01%20EN.pdf",
+    "fields": [
+      {
+        "section": "封面",
+        "name": "容量",
+        "value": "500 VA"
+      },
+      {
+        "section": "封面",
+        "name": "输入输出",
+        "value": "230 Vac"
+      },
+      {
+        "section": "封面",
+        "name": "电池",
+        "value": "Short-depth with Lithium-ion Battery"
+      },
+      {
+        "section": "Dimensions and weights",
+        "name": "Dimensions H x W x D",
+        "value": "1.75 x L17 x 9.14 in (44.44 x 431.8 x 232.14 mm)"
+      },
+      {
+        "section": "Dimensions and weights",
+        "name": "Weight",
+        "value": "4.06 kg / 8.95 lb"
+      },
+      {
+        "section": "Environmental specifications",
+        "name": "Temperature Operating",
+        "value": "0 to 40 °C (32 to 104 °F)"
+      },
+      {
+        "section": "Environmental specifications",
+        "name": "Humidity",
+        "value": "0 to 95% RH (non-condensing)"
+      },
+      {
+        "section": "Environmental specifications",
+        "name": "International Protection Code",
+        "value": "IP20"
+      }
+    ],
+    "summary": "用户手册封面列出 SCL500RMI1U，500 VA、230 Vac、短深锂电池。该型号与 UC 共用尺寸行，重量 4.06 kg。",
+    "basis": "SU UM 990-91348 封面同时列出 SCL500RMI1U、SCL500RMI1UC、SCL500RMI1UNC，并写 500 VA、230 Vac、Short-depth with Lithium-ion Battery。Dimensions and weights 表把 SCL500RMI1U/SCL500RMI1UC 放在一行，重量 4.06 / 8.95；SCL500RMI1UNC 的 4.10 / 9.04 没有写入。手册写明三款差别只在监控方式，电气细则指向网站。SCL500RMI1UNC 产品规格书上的 400 W 和 4 个 C13 没有抄到本型号。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.se.com/uk/en/download/document/SPD_AHUG_990-91348_EN/",
+      "https://download.se.com/files?p_Doc_Ref=SPD_AHUG_990-91348_EN&p_File_Name=SU%20UM%20990-91348B%20MN01%20EN.pdf",
+      "https://www.apc.com/us/en/product/download-pdf/SCL500RMI1U",
+      "https://download.se.com/files?p_Doc_Ref=SCL500RMI1UNC_DATASHEET&p_File_Name=SCL500RMI1UNC_DATASHEET_GB_en-GB.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "SCL500RMI1U",
+    "alias_written": "",
+    "pdf_filename": "动环-施耐德/files.pdf",
+    "field_count": 8,
+    "batch": "规格补采_动环_20261213",
+    "spec_product_id": 45102,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "FAC-03490",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SCL500RMI1UNC",
+    "disposition": "完全匹配",
+    "official_model": "SCL500RMI1UNC",
+    "source_kind": "官网",
+    "source_name": "Schneider Electric 全球",
+    "page_url": "https://www.se.com/uk/en/product/SCL500RMI1UNC/apc-smartups-line-interactive-500va-lithiumion-rackmount-1u-230v-4x-iec-c13-outlets-network-card-short-depth/",
+    "pdf_url": "https://download.se.com/files?p_Doc_Ref=SCL500RMI1UNC_DATASHEET&p_File_Name=SCL500RMI1UNC_DATASHEET_GB_en-GB.pdf",
+    "fields": [
+      {
+        "section": "Main",
+        "name": "Rated power in W",
+        "value": "400 W"
+      },
+      {
+        "section": "Main",
+        "name": "Rated power in VA",
+        "value": "500 VA"
+      },
+      {
+        "section": "Main",
+        "name": "Output voltage",
+        "value": "230 V AC 1 phase"
+      },
+      {
+        "section": "Main",
+        "name": "Output connection type",
+        "value": "4 IEC 60320 C13"
+      },
+      {
+        "section": "Main",
+        "name": "Input Connection Type",
+        "value": "IEC 60320 C14"
+      },
+      {
+        "section": "Main",
+        "name": "UPS type",
+        "value": "Line interactive"
+      },
+      {
+        "section": "Main",
+        "name": "Wave type",
+        "value": "Sine wave"
+      },
+      {
+        "section": "Complementary",
+        "name": "Battery type",
+        "value": "Li-Ion (Lithium-Ion) internal included"
+      },
+      {
+        "section": "Complementary",
+        "name": "Preinstalled device",
+        "value": "Network management card 3"
+      },
+      {
+        "section": "Complementary",
+        "name": "Number of rack unit",
+        "value": "1U"
+      },
+      {
+        "section": "Complementary",
+        "name": "Net weight",
+        "value": "4.1 Kg"
+      },
+      {
+        "section": "Complementary",
+        "name": "Height",
+        "value": "44 Mm"
+      }
+    ],
+    "summary": "产品规格书标题就是 SCL500RMI1UNC，500 VA / 400 W，1U，预装网络管理卡 3，锂电池。",
+    "basis": "SCL500RMI1UNC_DATASHEET_GB_en-GB.pdf 用 pdftotext 解析，首页型号为 SCL500RMI1UNC。字段只取该规格书。同系列用户手册里 SCL500RMI1U 的 4.06 kg 没有写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.se.com/uk/en/product/SCL500RMI1UNC/apc-smartups-line-interactive-500va-lithiumion-rackmount-1u-230v-4x-iec-c13-outlets-network-card-short-depth/",
+      "https://download.se.com/files?p_Doc_Ref=SCL500RMI1UNC_DATASHEET&p_File_Name=SCL500RMI1UNC_DATASHEET_GB_en-GB.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "SCL500RMI1UNC",
+    "alias_written": "",
+    "pdf_filename": "动环-施耐德/files.pdf",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "spec_product_id": 45103,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "FAC-03494",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SMT1000RMI2U",
+    "disposition": "完全匹配",
+    "official_model": "SMT1000RMI2U",
+    "source_kind": "官网",
+    "source_name": "Schneider Electric 全球",
+    "page_url": "https://download.se.com/files?p_Doc_Ref=SPD_VYOG-8WLNR4_EN&p_File_name=VYOG-8WLNR4_R3_EN.pdf",
+    "pdf_url": "https://download.se.com/files?p_Doc_Ref=SPD_VYOG-8WLNR4_EN&p_File_name=VYOG-8WLNR4_R3_EN.pdf",
+    "fields": [
+      {
+        "section": "Output",
+        "name": "Power capacity",
+        "value": "700 W/1000 VA"
+      },
+      {
+        "section": "Output",
+        "name": "Nominal output voltage",
+        "value": "230 V (configurable to 220 or 240 V nominal)"
+      },
+      {
+        "section": "Output",
+        "name": "Wave form type",
+        "value": "Sine wave"
+      },
+      {
+        "section": "Output",
+        "name": "Output connections (NEMA)",
+        "value": "(4) IEC320 C13"
+      },
+      {
+        "section": "Input",
+        "name": "Nominal input voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "Input",
+        "name": "Input voltage range for main operations (Max adjustable range)",
+        "value": "160 - 286 V (150 - 300 V)"
+      },
+      {
+        "section": "Input",
+        "name": "Input connection",
+        "value": "IEC320 C14"
+      },
+      {
+        "section": "Batteries and runtime",
+        "name": "Replacement battery",
+        "value": "APCRBC132"
+      },
+      {
+        "section": "Runtime estimates",
+        "name": "Full Load",
+        "value": ":09"
+      },
+      {
+        "section": "Physical",
+        "name": "Maximum height CM (inches)",
+        "value": "8.9 (3.5)"
+      },
+      {
+        "section": "Physical",
+        "name": "Maximum depth CM (inches)",
+        "value": "45.7 (18.0)"
+      },
+      {
+        "section": "Physical",
+        "name": "Net weight klg (pounds)",
+        "value": "28.18 (62)"
+      }
+    ],
+    "summary": "Smart-UPS 机架表第二列是 SMT1000RMI2U，700 W/1000 VA，更换电池 APCRBC132。",
+    "basis": "系列目录 VYOG-8WLNR4_R3_EN.pdf 用 pdftotext -layout 解析。只取该型号所在列；跨列合并且覆盖本型号的单元格按该格原文写入。兄弟列的数字没有写入。 Standard Rack-mount models 从左到右第二列是 SMT1000RMI2U。输出插座 (4) IEC320 C13 覆盖到 1500 VA 机架列，2200/3000 的 C19 没有写入。输入范围第一组 160 - 286 V (150 - 300 V) 覆盖 750 与 1000；1500 1U 的 170 - 304 V 没有写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://download.se.com/files?p_Doc_Ref=SPD_VYOG-8WLNR4_EN&p_File_name=VYOG-8WLNR4_R3_EN.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "SMT1000RMI2U",
+    "alias_written": "",
+    "pdf_filename": "动环-施耐德/files.pdf",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "spec_product_id": 45104,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "FAC-03495",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SMT1000UXI-CH",
+    "disposition": "待核",
+    "official_model": "SMT1000UXI-CH",
+    "source_kind": "官网",
+    "source_name": "APC by Schneider Electric 美国",
+    "page_url": "https://www.apc.com/us/en/product/download-pdf/SMT1000UXI-CH",
+    "pdf_url": "https://www.apc.com/us/en/product/download-pdf/SMT1000UXI-CH",
+    "fields": [
+      {
+        "section": "Main",
+        "name": "Main input voltage",
+        "value": "220 V AC 1 phase"
+      },
+      {
+        "section": "Main",
+        "name": "Rated power in W",
+        "value": "800 W"
+      },
+      {
+        "section": "Main",
+        "name": "Rated power in VA",
+        "value": "1000 VA"
+      },
+      {
+        "section": "Main",
+        "name": "Output voltage",
+        "value": "220 V AC 1 phase"
+      },
+      {
+        "section": "Main",
+        "name": "Output connection",
+        "value": "8 IEC 60320 C13"
+      },
+      {
+        "section": "Main",
+        "name": "Input connection",
+        "value": "IEC 60320 C14"
+      },
+      {
+        "section": "Main",
+        "name": "UPS topology",
+        "value": "Line Interactive"
+      },
+      {
+        "section": "Main",
+        "name": "Waveform type",
+        "value": "Sine wave"
+      },
+      {
+        "section": "Complementary",
+        "name": "Battery type",
+        "value": "Lead-acid external sold separately"
+      },
+      {
+        "section": "Physical",
+        "name": "Height",
+        "value": "8.6 in (219 mm)"
+      },
+      {
+        "section": "Physical",
+        "name": "Product weight",
+        "value": "32.0 lb(US) (14.5 kg)"
+      },
+      {
+        "section": "Surge Protection and Filtering",
+        "name": "Surge energy rating",
+        "value": "459 J"
+      }
+    ],
+    "summary": "产品规格书型号 SMT1000UXI-CH，1000 VA / 800 W，塔式 220 V，电池外置另售。",
+    "basis": "官网产品规格书标题含 SMT1000UXI-CH，并写 No battery for China。Complementary 写 Lead-acid external sold separately。规格书里标成 Efficiency at full load 的 151...302 V 与输入电压范围贴在一起，标签对不齐，没有写入。SMT2200UXI-CH、SMT3000UXI-CH 的功率和重量没有写入。系列目录 VYOG-8WLNR4 没有这一列。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.se.com/us/en/product/SMT1000UXI-CH/apc-smartups-line-interactive-1000va-tower-230v-8x-iec-c13-outlets-smartslot-usb-serial-avr-lcd-no-battery-for-china/",
+      "https://www.apc.com/us/en/product/download-pdf/SMT1000UXI-CH",
+      "https://download.se.com/files?p_Doc_Ref=SPD_UM_990-6347_EN&p_File_Name=SU_UM_990-6347_MN01_EN.pdf",
+      "https://download.se.com/files?p_Doc_Ref=SPD_VYOG-8WLNR4_EN&p_File_name=VYOG-8WLNR4_R3_EN.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "pdf_error": "Command '['curl', '-fsSL', '-A', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36', '-L', '--retry', '2', '--max-time', '90', '-o', '/Users/yangkun/orca/workspaces/AI报价系统/bowhead/data/device_specs/pdfs/动环-施耐德/SMT1000UXI-CH.pdf', '",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "FAC-03496",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SMT1500I",
+    "disposition": "完全匹配",
+    "official_model": "SMT1500I",
+    "source_kind": "官网",
+    "source_name": "Schneider Electric 全球",
+    "page_url": "https://download.se.com/files?p_Doc_Ref=SPD_VYOG-8WLNR4_EN&p_File_name=VYOG-8WLNR4_R3_EN.pdf",
+    "pdf_url": "https://download.se.com/files?p_Doc_Ref=SPD_VYOG-8WLNR4_EN&p_File_name=VYOG-8WLNR4_R3_EN.pdf",
+    "fields": [
+      {
+        "section": "Output",
+        "name": "Power capacity",
+        "value": "1000 W/1500 VA"
+      },
+      {
+        "section": "Output",
+        "name": "Nominal output voltage",
+        "value": "230 V (configurable to 220 or 240 V nominal)"
+      },
+      {
+        "section": "Output",
+        "name": "Wave form type",
+        "value": "Sine wave"
+      },
+      {
+        "section": "Output",
+        "name": "Output connections (NEMA)",
+        "value": "(8) IEC 320 C13"
+      },
+      {
+        "section": "Input",
+        "name": "Nominal input voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "Input",
+        "name": "Input voltage range for main operations (Max adjustable range)",
+        "value": "160 – 285 V (151 – 302 V)"
+      },
+      {
+        "section": "Input",
+        "name": "Input connection",
+        "value": "IEC320 C14"
+      },
+      {
+        "section": "Batteries and runtime",
+        "name": "Replacement battery",
+        "value": "RBC7"
+      },
+      {
+        "section": "Runtime estimates",
+        "name": "Full Load",
+        "value": ":07"
+      },
+      {
+        "section": "Physical",
+        "name": "Maximum height - cm (in)",
+        "value": "21.9 (8.5)"
+      },
+      {
+        "section": "Physical",
+        "name": "Maximum depth - cm (in)",
+        "value": "43.9 (17.3)"
+      },
+      {
+        "section": "Physical",
+        "name": "Net weight - kg (lb)",
+        "value": "18.86 (53)"
+      }
+    ],
+    "summary": "Smart-UPS 塔式表第三列是 SMT1500I，1000 W/1500 VA，更换电池 RBC7。",
+    "basis": "系列目录 VYOG-8WLNR4_R3_EN.pdf 用 pdftotext -layout 解析。只取该型号所在列；跨列合并且覆盖本型号的单元格按该格原文写入。兄弟列的数字没有写入。 Standard Tower models 从左到右第三列是 SMT1500I。输出插座 (8) IEC 320 C13 与 SMT1000I 合并，不含 2200/3000 的 C19。更换电池是 RBC7，不是 SMT750I 的 RBC48，也不是 SMT1000I 的 RBC6。净重格原文是 18.86 (53)。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://download.se.com/files?p_Doc_Ref=SPD_VYOG-8WLNR4_EN&p_File_name=VYOG-8WLNR4_R3_EN.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "SMT1500I",
+    "alias_written": "",
+    "pdf_filename": "动环-施耐德/files.pdf",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "spec_product_id": 45105,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "FAC-03497",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SMT1500J",
+    "disposition": "待核",
+    "official_model": "SMT1500J",
+    "source_kind": "官网",
+    "source_name": "Schneider Electric 日本",
+    "page_url": "https://www.se.com/jp/ja/download/document/SPD_SMT1500J_Spec_JA/",
+    "pdf_url": "https://download.se.com/files?p_Doc_Ref=SPD_SMT1500J_Spec_JA&p_File_Name=SPD_SMT1500J_Specifications_JA.pdf",
+    "fields": [
+      {
+        "section": "３．仕様 全般",
+        "name": "運転方式",
+        "value": "ラインインタラクティブ方式"
+      },
+      {
+        "section": "３．仕様 交流入力",
+        "name": "定格入力電圧",
+        "value": "AC100V"
+      },
+      {
+        "section": "３．仕様 交流入力",
+        "name": "入力プラグ形状",
+        "value": "NEMA 5-15P"
+      },
+      {
+        "section": "３．仕様 交流入力",
+        "name": "入力電圧範囲",
+        "value": "76V -119V"
+      },
+      {
+        "section": "３．仕様 交流出力",
+        "name": "定格出力電圧",
+        "value": "AC100V"
+      },
+      {
+        "section": "３．仕様 交流出力",
+        "name": "最大出力容量",
+        "value": "1200VA / 980W（標準プラグ使用時）；1500VA / 980W（5-20P プラグへ変更時）"
+      },
+      {
+        "section": "３．仕様 交流出力",
+        "name": "出力コンセント形状×数",
+        "value": "NEMA 5-15R×8 個"
+      },
+      {
+        "section": "３．仕様 交流出力",
+        "name": "バッテリ運転時の出力波形",
+        "value": "フィルタリングされた正弦波"
+      },
+      {
+        "section": "３．仕様 外形寸法",
+        "name": "装置寸法(H×W×D [mm])",
+        "value": "225x172x439"
+      },
+      {
+        "section": "３．仕様 質量",
+        "name": "正味質量",
+        "value": "約 26kg"
+      },
+      {
+        "section": "３．仕様 バッテリ仕様",
+        "name": "交換用バッテリキット型番",
+        "value": "APCRBC139J"
+      },
+      {
+        "section": "３．仕様 交流出力",
+        "name": "最大効率",
+        "value": "97%以上"
+      }
+    ],
+    "summary": "日本规格书型番 SMT1500J，AC100V 塔式，标准插头 1200VA/980W，换 5-20P 后 1500VA/980W。",
+    "basis": "SPD_SMT1500J_Specifications_JA.pdf（Rev.12）用 pdftotext 解析，封面写型番 SMT1500J。最大出力容量同一行有两个条件，都写在该型号格内。没有引用 SMT1500I 或 SMT1500RMJ2U 的列。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.se.com/jp/ja/download/document/SPD_SMT1500J_Spec_JA/",
+      "https://download.se.com/files?p_Doc_Ref=SPD_SMT1500J_Spec_JA&p_File_Name=SPD_SMT1500J_Specifications_JA.pdf",
+      "https://www.se.com/jp/ja/faqs/FA53475/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "FAC-03498",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SMT1500RMI2U",
+    "disposition": "待核",
+    "official_model": "SMT1500RMI2U",
+    "source_kind": "官网",
+    "source_name": "Schneider Electric 全球",
+    "page_url": "https://download.se.com/files?p_Doc_Ref=SPD_VYOG-8WLNR4_EN&p_File_name=VYOG-8WLNR4_R3_EN.pdf",
+    "pdf_url": "https://download.se.com/files?p_Doc_Ref=SPD_VYOG-8WLNR4_EN&p_File_name=VYOG-8WLNR4_R3_EN.pdf",
+    "fields": [
+      {
+        "section": "Output",
+        "name": "Power capacity",
+        "value": "1000 W/1500 VA"
+      },
+      {
+        "section": "Output",
+        "name": "Nominal output voltage",
+        "value": "230 V (configurable to 220 or 240 V nominal)"
+      },
+      {
+        "section": "Output",
+        "name": "Wave form type",
+        "value": "Sine wave"
+      },
+      {
+        "section": "Output",
+        "name": "Output connections (NEMA)",
+        "value": "(4) IEC320 C13"
+      },
+      {
+        "section": "Input",
+        "name": "Nominal input voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "Input",
+        "name": "Input voltage range for main operations (Max adjustable range)",
+        "value": "160 - 286 V (150 - 300 V)"
+      },
+      {
+        "section": "Input",
+        "name": "Input connection",
+        "value": "IEC320 C14"
+      },
+      {
+        "section": "Batteries and runtime",
+        "name": "Replacement battery",
+        "value": "APCRBC133"
+      },
+      {
+        "section": "Runtime estimates",
+        "name": "Full Load",
+        "value": ":04"
+      },
+      {
+        "section": "Physical",
+        "name": "Maximum height CM (inches)",
+        "value": "8.9 (3.5)"
+      },
+      {
+        "section": "Physical",
+        "name": "Maximum width CM (inches)",
+        "value": "43.2 (17.0)"
+      },
+      {
+        "section": "Physical",
+        "name": "Net weight klg (pounds)",
+        "value": "28.64 (63)"
+      }
+    ],
+    "summary": "Smart-UPS 机架表 SMT1500RMI2U 列是 1000 W/1500 VA，更换电池 APCRBC133，净重 28.64 kg。",
+    "basis": "系列目录 VYOG-8WLNR4_R3_EN.pdf 用 pdftotext -layout 解析。只取该型号所在列；跨列合并且覆盖本型号的单元格按该格原文写入。兄弟列的数字没有写入。 Standard Rack-mount models 中 SMT1500RMI2U 与 SMT1500RMI2UNC 同一列。输入范围取右侧那组 160 - 286 V (150 - 300 V)，不取 SMT1500RMI1U 的 170 - 304 V。深度 45.7 (18.0) 与 SMT1000RMI2U 相同，是这一列自己的格子。Full Load 为 :04，不是 1U 列的 :07。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "高",
+    "searched_urls": [
+      "https://download.se.com/files?p_Doc_Ref=SPD_VYOG-8WLNR4_EN&p_File_name=VYOG-8WLNR4_R3_EN.pdf",
+      "https://iportal.se.com/Contents/docs/UPS_SMT1500RMI2U_DATA%20SHEET.PDF"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "FAC-03499",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SMT1500RMJ2U",
+    "disposition": "待核",
+    "official_model": "SMT1500RMJ2U",
+    "source_kind": "官网",
+    "source_name": "Schneider Electric 日本",
+    "page_url": "https://www.se.com/jp/ja/download/document/SPD_SMT1500RMJ2U_Spec_JA/",
+    "pdf_url": "https://download.se.com/files?p_Doc_Ref=SPD_SMT1500RMJ2U_Spec_JA&p_File_Name=SPD_SMT1500RMJ2U_Spec_JA.pdf",
+    "fields": [
+      {
+        "section": "３．仕様 全般",
+        "name": "運転方式",
+        "value": "ラインインタラクティブ方式"
+      },
+      {
+        "section": "３．仕様 交流入力",
+        "name": "定格入力電圧",
+        "value": "AC100V"
+      },
+      {
+        "section": "３．仕様 交流入力",
+        "name": "最大入力電流",
+        "value": "16A"
+      },
+      {
+        "section": "３．仕様 交流入力",
+        "name": "入力プラグ形状",
+        "value": "NEMA 5-15P"
+      },
+      {
+        "section": "３．仕様 交流出力",
+        "name": "定格出力電圧",
+        "value": "AC100V"
+      },
+      {
+        "section": "３．仕様 交流出力",
+        "name": "最大出力容量",
+        "value": "1200VA / 1200W（標準プラグ使用時）；1500VA / 1200W（5-20P プラグへ変更時）"
+      },
+      {
+        "section": "３．仕様 交流出力",
+        "name": "出力コンセント形状×数",
+        "value": "NEMA 5-15R×6 個"
+      },
+      {
+        "section": "３．仕様 交流出力",
+        "name": "バッテリ運転時の出力波形",
+        "value": "フィルタリングされた正弦波"
+      },
+      {
+        "section": "３．仕様 外形寸法",
+        "name": "装置寸法(H×W×D [mm])",
+        "value": "86×432×468"
+      },
+      {
+        "section": "３．仕様 質量",
+        "name": "正味質量",
+        "value": "約 28kg"
+      },
+      {
+        "section": "３．仕様 バッテリ仕様",
+        "name": "交換用バッテリキット型番",
+        "value": "APCRBC133J"
+      },
+      {
+        "section": "３．仕様 交流出力",
+        "name": "最大効率",
+        "value": "97%以上"
+      }
+    ],
+    "summary": "日本规格书型番 SMT1500RMJ2U，AC100V 机架，标准插头 1200VA/1200W，换 5-20P 后 1500VA/1200W。",
+    "basis": "SPD_SMT1500RMJ2U_Spec_JA.pdf 用 pdftotext 解析，封面写型番 SMT1500RMJ2U。装置尺寸格在 PDF 字体里是乘号。最大出力容量的两个条件都在该型号规格里。没有写入 SMT1500J 的 980W 或 SMT1500RMI2U 的 230 V 列。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.se.com/jp/ja/download/document/SPD_SMT1500RMJ2U_Spec_JA/",
+      "https://download.se.com/files?p_Doc_Ref=SPD_SMT1500RMJ2U_Spec_JA&p_File_Name=SPD_SMT1500RMJ2U_Spec_JA.pdf",
+      "https://www.se.com/jp/ja/faqs/FA53475/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "FAC-03500",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SMT2200UXI-CH",
+    "disposition": "待核",
+    "official_model": "SMT2200UXI-CH",
+    "source_kind": "官网",
+    "source_name": "APC by Schneider Electric 美国",
+    "page_url": "https://www.apc.com/us/en/product/download-pdf/SMT2200UXI-CH",
+    "pdf_url": "https://www.apc.com/us/en/product/download-pdf/SMT2200UXI-CH",
+    "fields": [
+      {
+        "section": "Main",
+        "name": "Main input voltage",
+        "value": "220 V AC 1 phase"
+      },
+      {
+        "section": "Main",
+        "name": "Rated power in W",
+        "value": "1980 W"
+      },
+      {
+        "section": "Main",
+        "name": "Rated power in VA",
+        "value": "2200 VA"
+      },
+      {
+        "section": "Main",
+        "name": "Output voltage",
+        "value": "220 V AC 1 phase"
+      },
+      {
+        "section": "Main",
+        "name": "Output connection",
+        "value": "8 IEC 60320 C13; 1 IEC 60320 C19"
+      },
+      {
+        "section": "Main",
+        "name": "Input connection",
+        "value": "IEC 60320 C20"
+      },
+      {
+        "section": "Main",
+        "name": "UPS topology",
+        "value": "Line Interactive"
+      },
+      {
+        "section": "Main",
+        "name": "Transfer time",
+        "value": "6 ms typical"
+      },
+      {
+        "section": "Complementary",
+        "name": "Battery type",
+        "value": "Lead-acid internal included"
+      },
+      {
+        "section": "Physical",
+        "name": "Height",
+        "value": "17.1 in (435 mm)"
+      },
+      {
+        "section": "Physical",
+        "name": "Product weight",
+        "value": "71.21 lb(US) (32.30 kg)"
+      },
+      {
+        "section": "Surge Protection and Filtering",
+        "name": "Surge energy rating",
+        "value": "365 J"
+      }
+    ],
+    "summary": "产品规格书型号 SMT2200UXI-CH，2200 VA / 1980 W，塔式 220 V，规格书写内置铅酸电池。",
+    "basis": "官网产品规格书标题含 SMT2200UXI-CH。Complementary 的 Battery type 是 Lead-acid internal included，与 SMT1000UXI-CH、SMT3000UXI-CH 规格书中的外置电池不同，没有互相覆盖。该份转写里没有单独的 Waveform type 行，没有补写。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.se.com/us/en/product/SMT2200UXI-CH/apc-smartups-line-interactive-2200va-tower-230v-8x-iec-c13+1x-iec-c19-outlets-smartslot-usb-serial-avr-lcd-no-battery-for-china/",
+      "https://www.apc.com/us/en/product/download-pdf/SMT2200UXI-CH",
+      "https://download.se.com/files?p_Doc_Ref=SPD_VYOG-8WLNR4_EN&p_File_name=VYOG-8WLNR4_R3_EN.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "pdf_error": "Command '['curl', '-fsSL', '-A', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36', '-L', '--retry', '2', '--max-time', '90', '-o', '/Users/yangkun/orca/workspaces/AI报价系统/bowhead/data/device_specs/pdfs/动环-施耐德/SMT2200UXI-CH.pdf', '",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "FAC-03501",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SMT3000RMI2U",
+    "disposition": "完全匹配",
+    "official_model": "SMT3000RMI2U",
+    "source_kind": "官网",
+    "source_name": "Schneider Electric 全球",
+    "page_url": "https://download.se.com/files?p_Doc_Ref=SPD_VYOG-8WLNR4_EN&p_File_name=VYOG-8WLNR4_R3_EN.pdf",
+    "pdf_url": "https://download.se.com/files?p_Doc_Ref=SPD_VYOG-8WLNR4_EN&p_File_name=VYOG-8WLNR4_R3_EN.pdf",
+    "fields": [
+      {
+        "section": "Output",
+        "name": "Power capacity",
+        "value": "2700 W/3000 VA"
+      },
+      {
+        "section": "Output",
+        "name": "Nominal output voltage",
+        "value": "230 V (configurable to 220 or 240 V nominal)"
+      },
+      {
+        "section": "Output",
+        "name": "Wave form type",
+        "value": "Sine wave"
+      },
+      {
+        "section": "Output",
+        "name": "Output connections (NEMA)",
+        "value": "(8) IEC320 C13, (1) IEC320 C19"
+      },
+      {
+        "section": "Input",
+        "name": "Nominal input voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "Input",
+        "name": "Input voltage range for main operations (Max adjustable range)",
+        "value": "160 - 286 V (150 - 300 V)"
+      },
+      {
+        "section": "Input",
+        "name": "Input connection",
+        "value": "IEC320 C20"
+      },
+      {
+        "section": "Batteries and runtime",
+        "name": "Replacement battery",
+        "value": "RBC43"
+      },
+      {
+        "section": "Runtime estimates",
+        "name": "Full Load",
+        "value": ":03"
+      },
+      {
+        "section": "Physical",
+        "name": "Maximum height CM (inches)",
+        "value": "8.9 (3.5)"
+      },
+      {
+        "section": "Physical",
+        "name": "Maximum width CM (inches)",
+        "value": "48.0 (19.0)"
+      },
+      {
+        "section": "Physical",
+        "name": "Net weight klg (pounds)",
+        "value": "44.28 (96)"
+      }
+    ],
+    "summary": "Smart-UPS 机架表最右列是 SMT3000RMI2U，2700 W/3000 VA，输入 IEC320 C20，更换电池 RBC43。",
+    "basis": "系列目录 VYOG-8WLNR4_R3_EN.pdf 用 pdftotext -layout 解析。只取该型号所在列；跨列合并且覆盖本型号的单元格按该格原文写入。兄弟列的数字没有写入。 Standard Rack-mount models 最右列是 SMT3000RMI2U / SMT3000RMI2UNC。输出插座和输入接头取右侧格子，不取左侧 (4) IEC320 C13 和 IEC320 C14。更换电池 RBC43 与 SMT2200RMI2U 合并在最右一格，该格覆盖本列。净重取 44.28 (96)，不取 2200 列的 42.31 (96)。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://download.se.com/files?p_Doc_Ref=SPD_VYOG-8WLNR4_EN&p_File_name=VYOG-8WLNR4_R3_EN.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "SMT3000RMI2U",
+    "alias_written": "",
+    "pdf_filename": "动环-施耐德/files.pdf",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "spec_product_id": 45106,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "FAC-03502",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SMT3000UXI-CH",
+    "disposition": "待核",
+    "official_model": "SMT3000UXI-CH",
+    "source_kind": "官网",
+    "source_name": "APC by Schneider Electric 美国",
+    "page_url": "https://www.apc.com/us/en/product/download-pdf/SMT3000UXI-CH",
+    "pdf_url": "https://www.apc.com/us/en/product/download-pdf/SMT3000UXI-CH",
+    "fields": [
+      {
+        "section": "Main",
+        "name": "Main input voltage",
+        "value": "220 V AC 1 phase"
+      },
+      {
+        "section": "Main",
+        "name": "Rated power in W",
+        "value": "2700 W"
+      },
+      {
+        "section": "Main",
+        "name": "Rated power in VA",
+        "value": "3000 VA"
+      },
+      {
+        "section": "Main",
+        "name": "Output voltage",
+        "value": "220 V AC 1 phase"
+      },
+      {
+        "section": "Main",
+        "name": "Output connection",
+        "value": "8 IEC 60320 C13; 1 IEC 60320 C19"
+      },
+      {
+        "section": "Main",
+        "name": "Input connection",
+        "value": "IEC 60320 C20"
+      },
+      {
+        "section": "Main",
+        "name": "UPS topology",
+        "value": "Line Interactive"
+      },
+      {
+        "section": "Main",
+        "name": "Waveform type",
+        "value": "Sine wave"
+      },
+      {
+        "section": "Complementary",
+        "name": "Battery type",
+        "value": "Lead-acid external sold separately"
+      },
+      {
+        "section": "Physical",
+        "name": "Height",
+        "value": "17.1 in (435 mm)"
+      },
+      {
+        "section": "Physical",
+        "name": "Product weight",
+        "value": "83.89 lb(US) (38.05 kg)"
+      },
+      {
+        "section": "Surge Protection and Filtering",
+        "name": "Surge energy rating",
+        "value": "365 J"
+      }
+    ],
+    "summary": "产品规格书型号 SMT3000UXI-CH，3000 VA / 2700 W，塔式 220 V，电池外置另售，净重 38.05 kg。",
+    "basis": "官网产品规格书标题含 SMT3000UXI-CH，并写 No battery for China。功率、插座和重量取该份规格书。SMT2200UXI-CH 规格书中的内置电池和 32.30 kg 没有写入。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.se.com/us/en/product/SMT3000UXI-CH/apc-smartups-line-interactive-3kva-tower-230v-8x-iec-c13+1x-iec-c19-outlets-smartslot-usb-serial-avr-lcd-no-battery-for-china/",
+      "https://www.apc.com/us/en/product/download-pdf/SMT3000UXI-CH",
+      "https://download.se.com/files?p_Doc_Ref=SPD_VYOG-8WLNR4_EN&p_File_name=VYOG-8WLNR4_R3_EN.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "pdf_error": "Command '['curl', '-fsSL', '-A', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36', '-L', '--retry', '2', '--max-time', '90', '-o', '/Users/yangkun/orca/workspaces/AI报价系统/bowhead/data/device_specs/pdfs/动环-施耐德/SMT3000UXI-CH.pdf', '",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "FAC-03491",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SMT750C",
+    "disposition": "待核",
+    "official_model": "SMT750C",
+    "source_kind": "官网",
+    "source_name": "APC by Schneider Electric 美国",
+    "page_url": "https://www.se.com/us/en/product/SMT750C/apc-smartups-line-interactive-750va-tower-120v-6x-nema-515r-outlets-smartconnect-port+smartslot-avr-lcd/",
+    "pdf_url": "https://www.apc.com/us/en/product/download-pdf/SMT750C?filename=APC_APC-SmartUPS_SMT750C.pdf",
+    "fields": [
+      {
+        "section": "Main",
+        "name": "Main input voltage",
+        "value": "120 V AC 1 phase"
+      },
+      {
+        "section": "Main",
+        "name": "Rated power in W",
+        "value": "500 W"
+      },
+      {
+        "section": "Main",
+        "name": "Rated power in VA",
+        "value": "750 VA"
+      },
+      {
+        "section": "Main",
+        "name": "Output connection",
+        "value": "6 NEMA 5-15R"
+      },
+      {
+        "section": "Main",
+        "name": "Input connection",
+        "value": "NEMA 5-15P"
+      },
+      {
+        "section": "Main",
+        "name": "Waveform type",
+        "value": "Sine wave"
+      },
+      {
+        "section": "Main",
+        "name": "UPS topology",
+        "value": "Line Interactive"
+      },
+      {
+        "section": "Main",
+        "name": "Transfer time",
+        "value": "6ms typical : 10ms maximum"
+      },
+      {
+        "section": "Physical",
+        "name": "Height",
+        "value": "6.3 in (161 mm)"
+      },
+      {
+        "section": "Physical",
+        "name": "Product weight",
+        "value": "27.6 lb(US) (12.5 kg)"
+      },
+      {
+        "section": "Batteries & Runtime",
+        "name": "Replacement battery",
+        "value": "RBC48"
+      },
+      {
+        "section": "Surge Protection and Filtering",
+        "name": "Surge energy rating",
+        "value": "540 J"
+      }
+    ],
+    "summary": "产品规格书型号 SMT750C，120 V 塔式，750 VA / 500 W，6 个 NEMA 5-15R。",
+    "basis": "官网产品规格书标题为 APC Smart-UPS Line Interactive 750VA Tower 120V，型号 SMT750C。系列目录 VYOG-8WLNR4 只有 230 V 的 SMT750I，没有 SMT750C，没有把 SMT750I 的 IEC 插座写入。规格书里与效率标签贴在一起的 75...154 V 没有单独成字段。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.se.com/us/en/product/SMT750C/apc-smartups-line-interactive-750va-tower-120v-6x-nema-515r-outlets-smartconnect-port+smartslot-avr-lcd/",
+      "https://www.apc.com/us/en/product/download-pdf/SMT750C?filename=APC_APC-SmartUPS_SMT750C.pdf",
+      "https://download.se.com/files?p_Doc_Ref=SPD_VYOG-8WLNR4_EN&p_File_name=VYOG-8WLNR4_R3_EN.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "pdf_error": "Command '['curl', '-fsSL', '-A', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36', '-L', '--retry', '2', '--max-time', '90', '-o', '/Users/yangkun/orca/workspaces/AI报价系统/bowhead/data/device_specs/pdfs/动环-施耐德/SMT750C.pdf', 'https:",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "FAC-03492",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SMT750I",
+    "disposition": "完全匹配",
+    "official_model": "SMT750I",
+    "source_kind": "官网",
+    "source_name": "Schneider Electric 全球",
+    "page_url": "https://download.se.com/files?p_Doc_Ref=SPD_VYOG-8WLNR4_EN&p_File_name=VYOG-8WLNR4_R3_EN.pdf",
+    "pdf_url": "https://download.se.com/files?p_Doc_Ref=SPD_VYOG-8WLNR4_EN&p_File_name=VYOG-8WLNR4_R3_EN.pdf",
+    "fields": [
+      {
+        "section": "Output",
+        "name": "Power capacity",
+        "value": "500 W/750 VA"
+      },
+      {
+        "section": "Output",
+        "name": "Nominal output voltage",
+        "value": "230 V (configurable to 220 or 240 V nominal)"
+      },
+      {
+        "section": "Output",
+        "name": "Wave form type",
+        "value": "Sine wave"
+      },
+      {
+        "section": "Output",
+        "name": "Output connections (NEMA)",
+        "value": "(6) IEC320 C13"
+      },
+      {
+        "section": "Input",
+        "name": "Nominal input voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "Input",
+        "name": "Input voltage range for main operations (Max adjustable range)",
+        "value": "160 – 285 V (151 – 302 V)"
+      },
+      {
+        "section": "Input",
+        "name": "Input connection",
+        "value": "IEC320 C14"
+      },
+      {
+        "section": "Batteries and runtime",
+        "name": "Replacement battery",
+        "value": "RBC48"
+      },
+      {
+        "section": "Runtime estimates",
+        "name": "Full Load",
+        "value": ":05"
+      },
+      {
+        "section": "Physical",
+        "name": "Maximum height - cm (in)",
+        "value": "16.1 (6.2)"
+      },
+      {
+        "section": "Physical",
+        "name": "Maximum width - cm (in)",
+        "value": "13.8 (5.4)"
+      },
+      {
+        "section": "Physical",
+        "name": "Net weight - kg (lb)",
+        "value": "13.2 (29)"
+      }
+    ],
+    "summary": "Smart-UPS 塔式表第一列是 SMT750I，500 W/750 VA，6 个 IEC320 C13，更换电池 RBC48。",
+    "basis": "系列目录 VYOG-8WLNR4_R3_EN.pdf 用 pdftotext -layout 解析。只取该型号所在列；跨列合并且覆盖本型号的单元格按该格原文写入。兄弟列的数字没有写入。 Standard Tower models 第一列是 SMT750I。输出插座只取 (6) IEC320 C13。输入接头取 IEC320 C14，不取 2200/3000 列的 IEC320 C20。SMT750C、SMT750IC 不在这张表里，没有混用。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://download.se.com/files?p_Doc_Ref=SPD_VYOG-8WLNR4_EN&p_File_name=VYOG-8WLNR4_R3_EN.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "SMT750I",
+    "alias_written": "",
+    "pdf_filename": "动环-施耐德/files.pdf",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "spec_product_id": 45107,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "FAC-03493",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SMT750IC",
+    "disposition": "待核",
+    "official_model": "SMT750IC",
+    "source_kind": "官网",
+    "source_name": "Schneider Electric 全球",
+    "page_url": "https://www.se.com/uk/en/product/SMT750IC/apc-smartups-line-interactive-750va-tower-230v-6x-iec-c13-outlets-smartconnect-port+smartslot-avr-lcd/",
+    "pdf_url": "https://download.se.com/files?p_Doc_Ref=SMT750IC_DATASHEET&p_File_Name=SMT750IC_DATASHEET_GB_en-GB.pdf",
+    "fields": [
+      {
+        "section": "Main",
+        "name": "Rated power in W",
+        "value": "500 W"
+      },
+      {
+        "section": "Main",
+        "name": "Rated power in VA",
+        "value": "750 VA"
+      },
+      {
+        "section": "Main",
+        "name": "Output voltage",
+        "value": "230 V AC 1 phase"
+      },
+      {
+        "section": "Main",
+        "name": "Output connection type",
+        "value": "6 IEC 60320 C13; 2 IEC Jumpers"
+      },
+      {
+        "section": "Main",
+        "name": "Input Connection Type",
+        "value": "IEC 60320 C14"
+      },
+      {
+        "section": "Main",
+        "name": "Input voltage limits",
+        "value": "151...302 V adjustable; 160...280 V"
+      },
+      {
+        "section": "Main",
+        "name": "Wave type",
+        "value": "Sine wave"
+      },
+      {
+        "section": "Main",
+        "name": "UPS type",
+        "value": "Line interactive"
+      },
+      {
+        "section": "Main",
+        "name": "Transfer time",
+        "value": "6 ms typical : 10 ms maximum"
+      },
+      {
+        "section": "Complementary",
+        "name": "Battery capacity",
+        "value": "7.0 Ah"
+      },
+      {
+        "section": "Complementary",
+        "name": "Height",
+        "value": "161 Mm"
+      },
+      {
+        "section": "Complementary",
+        "name": "Net weight",
+        "value": "11.8 Kg"
+      }
+    ],
+    "summary": "产品规格书型号 SMT750IC，230 V 塔式，750 VA / 500 W，带 SmartConnect，净重 11.8 kg。",
+    "basis": "SMT750IC_DATASHEET_GB_en-GB.pdf 用 pdftotext 解析，首页型号为 SMT750IC。系列目录里的 SMT750I 净重 13.2 kg、高度 16.1 cm，没有写入本型号。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.se.com/uk/en/product/SMT750IC/apc-smartups-line-interactive-750va-tower-230v-6x-iec-c13-outlets-smartconnect-port+smartslot-avr-lcd/",
+      "https://download.se.com/files?p_Doc_Ref=SMT750IC_DATASHEET&p_File_Name=SMT750IC_DATASHEET_GB_en-GB.pdf",
+      "https://download.se.com/files?p_Doc_Ref=SPD_VYOG-8WLNR4_EN&p_File_name=VYOG-8WLNR4_R3_EN.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  }
+]

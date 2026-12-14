@@ -1,0 +1,206 @@
+{
+  "manufacturer": "施耐德/Schneider",
+  "series": "SmartUPS",
+  "items": [
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03967",
+      "manufacturer": "施耐德/Schneider",
+      "series": "SmartUPS",
+      "model": "APC 20K UPSSmart-U PS RT 20000"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03486",
+      "manufacturer": "施耐德/Schneider",
+      "series": "SmartUPS",
+      "model": "APC 30K UPSSmart-U PS VT 30kVA"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03487",
+      "manufacturer": "施耐德/Schneider",
+      "series": "SmartUPS",
+      "model": "APC 40K UPSMGEGalaxy 300"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03482",
+      "manufacturer": "施耐德/Schneider",
+      "series": "SmartUPS",
+      "model": "APC MGE Galaxy3500 G35T30KHS"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03483",
+      "manufacturer": "施耐德/Schneider",
+      "series": "SmartUPS",
+      "model": "APC Netbotz Rack Monitor 570"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03488",
+      "manufacturer": "施耐德/Schneider",
+      "series": "SmartUPS",
+      "model": "APC-Smart-UPS VT 30kVA"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03484",
+      "manufacturer": "施耐德/Schneider",
+      "series": "SmartUPS",
+      "model": "RT 10000XL"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03485",
+      "manufacturer": "施耐德/Schneider",
+      "series": "SmartUPS",
+      "model": "RT 20000XL"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03478",
+      "manufacturer": "施耐德/Schneider",
+      "series": "SmartUPS",
+      "model": "SC1500ICH"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03476",
+      "manufacturer": "施耐德/Schneider",
+      "series": "SmartUPS",
+      "model": "SC420ICH"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03477",
+      "manufacturer": "施耐德/Schneider",
+      "series": "SmartUPS",
+      "model": "SC620ICH"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03489",
+      "manufacturer": "施耐德/Schneider",
+      "series": "SmartUPS",
+      "model": "SCL500RMI1U"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03490",
+      "manufacturer": "施耐德/Schneider",
+      "series": "SmartUPS",
+      "model": "SCL500RMI1UNC"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03494",
+      "manufacturer": "施耐德/Schneider",
+      "series": "SmartUPS",
+      "model": "SMT1000RMI2U"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03495",
+      "manufacturer": "施耐德/Schneider",
+      "series": "SmartUPS",
+      "model": "SMT1000UXI-CH"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03496",
+      "manufacturer": "施耐德/Schneider",
+      "series": "SmartUPS",
+      "model": "SMT1500I"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03497",
+      "manufacturer": "施耐德/Schneider",
+      "series": "SmartUPS",
+      "model": "SMT1500J"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03498",
+      "manufacturer": "施耐德/Schneider",
+      "series": "SmartUPS",
+      "model": "SMT1500RMI2U"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03499",
+      "manufacturer": "施耐德/Schneider",
+      "series": "SmartUPS",
+      "model": "SMT1500RMJ2U"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03500",
+      "manufacturer": "施耐德/Schneider",
+      "series": "SmartUPS",
+      "model": "SMT2200UXI-CH"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03501",
+      "manufacturer": "施耐德/Schneider",
+      "series": "SmartUPS",
+      "model": "SMT3000RMI2U"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03502",
+      "manufacturer": "施耐德/Schneider",
+      "series": "SmartUPS",
+      "model": "SMT3000UXI-CH"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03491",
+      "manufacturer": "施耐德/Schneider",
+      "series": "SmartUPS",
+      "model": "SMT750C"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03492",
+      "manufacturer": "施耐德/Schneider",
+      "series": "SmartUPS",
+      "model": "SMT750I"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03493",
+      "manufacturer": "施耐德/Schneider",
+      "series": "SmartUPS",
+      "model": "SMT750IC"
+    }
+  ]
+}
