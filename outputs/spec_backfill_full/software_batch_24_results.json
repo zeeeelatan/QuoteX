@@ -1,0 +1,618 @@
+[
+  {
+    "standard_id": "SW-00743",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "苹果/Apple",
+    "series": "tvOS",
+    "model": "tvOS 10",
+    "disposition": "完全匹配",
+    "official_model": "tvOS 10",
+    "source_kind": "官网",
+    "source_name": "Apple",
+    "page_url": "https://developer.apple.com/library/archive/releasenotes/General/WhatsNewinTVOS/Articles/tvOS10.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "tvOS 10",
+        "name": "summary",
+        "value": "This article summarizes the key developer-related features introduced in tvOS 10. The article also lists the documents that describe new features in more detail."
+      },
+      {
+        "section": "About the security content of tvOS 10",
+        "name": "Released",
+        "value": "Released September 13, 2016"
+      },
+      {
+        "section": "About the security content of tvOS 10",
+        "name": "Available for",
+        "value": "Available for: Apple TV (4th generation)"
+      },
+      {
+        "section": "New User Interface Styles",
+        "name": "light and dark",
+        "value": "tvOS 10 supports user switching between light and dark colored interface styles. The existing UIKit classes adapt their behavior to this style change. If you are implementing your own custom classes, you can use a new UITraitCollection type to adapt to the current interface style."
+      },
+      {
+        "section": "Video Subscriber Account",
+        "name": "single sign-in",
+        "value": "tvOS 10 introduces the Video Subscriber Account framework (VideoSubscriberAccount.framework) to help apps that support authenticated streaming or authenticated video on demand (also known as TV Everywhere) authenticate with their cable or satellite TV provider. Using the APIs in this framework can help you support a single sign-in experience in which users sign in once to unlock access in all of the streaming video apps that their subscription supports."
+      },
+      {
+        "section": "Existing Frameworks Now Available in tvOS",
+        "name": "frameworks added",
+        "value": "The following iOS frameworks were added to tvOS 10:\nExternalAccessory\nHomeKit\nMultipeerConnectivity\nPhotos\nReplayKit\nUserNotifications"
+      },
+      {
+        "section": "Swift 3",
+        "name": "Swift 3",
+        "value": "The latest release of Swift includes significant refinement to API naming designed to enhance your code's consistency and clarity. Also in this release, important frameworks have been upgraded to native Swift interfaces, such as Core Graphics and Grand Central Dispatch."
+      },
+      {
+        "section": "Wide Color",
+        "name": "wide-gamut",
+        "value": "Most graphics frameworks throughout the system, including Core Graphics, Core Image, Metal, and AVFoundation, have substantially improved support for extended-range pixel formats and wide-gamut color spaces. In addition, UIKit standardizes on working in a new extended sRGB color space, making it easy to mix sRGB colors with colors in other, wider color gamuts without a significant performance penalty."
+      },
+      {
+        "section": "Security and Privacy Enhancements",
+        "name": "SSLv3 and RC4",
+        "value": "The SSLv3 cryptographic protocol and the RC4 symmetric cipher suite will no longer be supported. It’s recommended that you stop using the SHA-1 and 3DES cryptographic algorithms as soon as possible."
+      },
+      {
+        "section": "Metal",
+        "name": "Metal",
+        "value": "In tvOS 10, Metal includes several new features and enhancements, such as:\nFunction Specialization, which makes it easy to create a collection of highly optimized functions to handle all the material and light combinations in a scene.\nResource Heaps and Memoryless Render Targets, which grant even finer-grained control of resource allocation to further optimize the performance of Metal-based apps."
+      },
+      {
+        "section": "Photos",
+        "name": "Live Photo",
+        "value": "The Photos framework (Photos.framework) makes Live Photo editing available to apps that use Photos framework APIs to access the user's Photos library and to photo editing app extensions for use in the Photos and Camera apps."
+      },
+      {
+        "section": "TVMLKit",
+        "name": "Light and Dark appearance",
+        "value": "New Light and Dark appearance—Set your TVML pages to explicitly take on a light or dark appearance. You can set your TVML pages to automatically change to light or dark based on the system preferences."
+      }
+    ],
+    "summary": "苹果开发者文档的标题就是 tvOS 10，写明浅色与深色界面、视频订阅单点登录，以及 HomeKit、Photos、ReplayKit、UserNotifications 等框架进入 tvOS。安全通告写发布日为 2016-09-13，适用 Apple TV（第 4 代）。",
+    "basis": "What’s New in tvOS 的文章标题与首句都是 tvOS 10，忽略大小写后与库内型号相同。功能句只取该文里点名 tvOS 10 的段落，不取同目录的 tvOS 10.1、tvOS 10.2。安全内容页标题是 About the security content of tvOS 10，小节标题是 tvOS 10，Released September 13, 2016，Available for 写的是 Apple TV (4th generation)。该页后面的 CVE 条目没有写入。现行软件更新页的大版本节从 tvOS 11 起，没有 tvOS 10 的功能节。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://developer.apple.com/library/archive/releasenotes/General/WhatsNewinTVOS/Articles/tvOS10.html",
+      "https://developer.apple.com/library/archive/releasenotes/General/WhatsNewinTVOS/Introduction/Introduction.html",
+      "https://support.apple.com/en-us/103071",
+      "https://support.apple.com/en-us/106336"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00744",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "苹果/Apple",
+    "series": "tvOS",
+    "model": "tvOS 11",
+    "disposition": "完全匹配",
+    "official_model": "tvOS 11",
+    "source_kind": "官网",
+    "source_name": "Apple",
+    "page_url": "https://support.apple.com/en-us/106336",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "tvOS 11",
+        "name": "4K and High Dynamic Range (HDR)",
+        "value": "4K and High Dynamic Range (HDR): Enjoy a cinematic experience on your Apple TV 4K with sharp, crisp images and more true-to-life colors."
+      },
+      {
+        "section": "tvOS 11",
+        "name": "Apple TV app",
+        "value": "Apple TV app: Now available in Australia and Canada, the Apple TV app gives you one place for all your shows and movies. Continue watching your favorites, and see what’s new and popular."
+      },
+      {
+        "section": "tvOS 11",
+        "name": "One Home Screen",
+        "value": "One Home Screen: Keep your apps and Home screens the same across every Apple TV you own, just by signing into iCloud."
+      },
+      {
+        "section": "tvOS 11",
+        "name": "Control your Apple TV from Control Center",
+        "value": "Control your Apple TV from Control Center: In iOS 11, you can now control your Apple TV from Control Center on all your iOS devices."
+      },
+      {
+        "section": "tvOS 11",
+        "name": "AirPods",
+        "value": "AirPods: If your AirPods are paired to an iOS device that’s signed into iCloud, you can automatically connect them to your Apple TV."
+      },
+      {
+        "section": "tvOS 11",
+        "name": "Appearance",
+        "value": "Appearance: Automatically change the background appearance of your Apple TV from light to dark based on the time of day."
+      },
+      {
+        "section": "tvOS 11",
+        "name": "Display languages",
+        "value": "Display languages: Apple TV now supports right-to-left scripts, including Arabic and Hebrew."
+      },
+      {
+        "section": "tvOS 11",
+        "name": "Accessibility",
+        "value": "Accessibility: Apple TV offers compatibility with more than 70 refreshable braille displays."
+      }
+    ],
+    "summary": "支持页把 tvOS 11 单列一节，写出 Apple TV 4K 的 4K 与 HDR、Apple TV app，以及浅色到深色外观和从右到左的显示语言。",
+    "basis": "支持页有独立标题 tvOS 11，忽略大小写后与库内型号相同。只抄该标题下的八条，页末与产品无关的免责声明没有写入。同页 tvOS 11.1 至 tvOS 11.4.1 是另一节，没有写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://support.apple.com/en-us/106336"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00745",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "苹果/Apple",
+    "series": "tvOS",
+    "model": "tvOS 12",
+    "disposition": "完全匹配",
+    "official_model": "tvOS 12",
+    "source_kind": "官网",
+    "source_name": "Apple",
+    "page_url": "https://support.apple.com/en-us/106336",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "tvOS 12",
+        "name": "Dolby Atmos",
+        "value": "Dolby Atmos: With Apple TV 4K and a Dolby Atmos–compatible sound system, you can enjoy three-dimensional audio that sends sound around and above you."
+      },
+      {
+        "section": "tvOS 12",
+        "name": "Aerial screen savers",
+        "value": "Aerial screen savers: Enjoy new Aerials shot from space. Get location information for an Aerial with just a tap and switch different locations with a swipe."
+      },
+      {
+        "section": "tvOS 12",
+        "name": "Autofill passwords",
+        "value": "Autofill passwords: With iOS 12, you can autofill passwords saved on your iOS device to sign in to apps on your Apple TV."
+      },
+      {
+        "section": "tvOS 12",
+        "name": "Find My iPhone",
+        "value": "Find My iPhone: If you turn on Find My iPhone for your devices, you can ask Siri on Apple TV to play a sound on a device to help you find it."
+      }
+    ],
+    "summary": "支持页把 tvOS 12 单列一节，写出 Apple TV 4K 配合 Dolby Atmos 音响的三维音频、太空航拍屏保，以及用 iOS 12 自动填充密码。",
+    "basis": "支持页有独立标题 tvOS 12，忽略大小写后与库内型号相同。只抄该标题下的四条。同页 tvOS 12.0.1 至 tvOS 12.4.1 是另一节，没有写入。Dolby Atmos 与 compatible 之间的连接号按页面 &ndash; 原样保留。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://support.apple.com/en-us/106336"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00746",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "苹果/Apple",
+    "series": "tvOS",
+    "model": "tvOS 13",
+    "disposition": "完全匹配",
+    "official_model": "tvOS 13",
+    "source_kind": "官网",
+    "source_name": "Apple",
+    "page_url": "https://support.apple.com/en-us/106336",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "tvOS 13",
+        "name": "Home screen",
+        "value": "Home screen: Watch full screen previews for new movies, hit music, top-rated games, and more as you highlight apps on the top row. Swipe up to hear audio and make selections."
+      },
+      {
+        "section": "tvOS 13",
+        "name": "Multiuser",
+        "value": "Multiuser: Get a tailored Apple TV experience with your own Up Next list in the Apple TV app, playlists in Apple Music, and more. Invite users with your Apple TV or the Home app to get started."
+      },
+      {
+        "section": "tvOS 13",
+        "name": "Control Center",
+        "value": "Control Center: Hold the TV button on the Siri Remote to switch users, change audio sources, access music, and put Apple TV to sleep."
+      },
+      {
+        "section": "tvOS 13",
+        "name": "Apple Arcade",
+        "value": "Apple Arcade:* Enjoy unlimited access to 100+ new games on your Apple devices. From immersive new worlds to earth-shattering sound effects, the experience is all too real on your big screen with Apple TV."
+      },
+      {
+        "section": "tvOS 13",
+        "name": "Game controllers",
+        "value": "Game controllers: Play games with popular controllers, like PlayStation DualShock 4 and the Xbox Wireless Controller with Bluetooth."
+      },
+      {
+        "section": "tvOS 13",
+        "name": "Apple Music",
+        "value": "Apple Music: Listen to your favorite music with perfectly timed lyrics. Swipe through the lyrics and jump to any verse in the song with a click."
+      },
+      {
+        "section": "tvOS 13",
+        "name": "Screen savers",
+        "value": "Screen savers: Enjoy stunning new videos of underwater seascapes from bodies of water all over the globe. Tap the Siri Remote to see the location, or swipe to see the next one."
+      },
+      {
+        "section": "tvOS 13",
+        "name": "Apple Arcade availability",
+        "value": "*Apple Arcade and Apple Arcade feature availability might vary by country or region. Learn more about what's available in your country or region."
+      }
+    ],
+    "summary": "支持页把 tvOS 13 单列一节，写出多用户、控制中心、Apple Arcade、蓝牙游戏手柄，以及 Apple Music 歌词。",
+    "basis": "支持页有独立标题 tvOS 13，忽略大小写后与库内型号相同。只抄该标题下的七条和页内星号注。同页 tvOS 13.2 至 tvOS 13.4.8 是另一节，没有写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://support.apple.com/en-us/106336"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00747",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "苹果/Apple",
+    "series": "tvOS",
+    "model": "tvOS 14",
+    "disposition": "完全匹配",
+    "official_model": "tvOS 14",
+    "source_kind": "官网",
+    "source_name": "Apple",
+    "page_url": "https://support.apple.com/en-us/106336",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "tvOS 14",
+        "name": "Share audio",
+        "value": "Share audio: Enjoy movies and TV shows with a friend without disturbing others around you. Connect two sets of AirPods or compatible Beats products to your Apple TV 4K to share a viewing experience with separate volume controls."
+      },
+      {
+        "section": "tvOS 14",
+        "name": "Picture in Picture",
+        "value": "Picture in Picture: Watch a movie while you keep an eye on the latest sports, check the weather while binge watching a TV series, or play a video game while watching content by your favorite gamer—now with supported third-party apps."
+      },
+      {
+        "section": "tvOS 14",
+        "name": "Home",
+        "value": "Home: Get notifications when someone rings your doorbell and see a live view of who's there. Or ask Siri to show any of your HomeKit-enabled cameras and trigger scenes in the new Home view in Control Center."
+      },
+      {
+        "section": "tvOS 14",
+        "name": "Multiuser for gaming",
+        "value": "Multiuser for gaming: Switch users in Control Center to access just your game progress, achievements, and friends. Then pick up where you left off from Continue Playing in Apple Arcade.*"
+      },
+      {
+        "section": "tvOS 14",
+        "name": "Game controllers",
+        "value": "Game controllers: Apple TV supports even more controllers like the Xbox Elite Wireless Controller Series 2 and Xbox Adaptive Controllers. And now you can create custom button mapping for your controllers in Settings."
+      },
+      {
+        "section": "tvOS 14",
+        "name": "Screen savers",
+        "value": "Screen savers: Get lost in space, take to the air, or dive deep in the sea by choosing only the locations you want to see. From Settings, select which types of Aerials will cycle onscreen."
+      },
+      {
+        "section": "tvOS 14",
+        "name": "AirPlay",
+        "value": "AirPlay: Use AirPlay to stream content from the Photos app on your iPhone to your Apple TV 4K so you can share your favorite photos and videos in full 4K resolution."
+      },
+      {
+        "section": "tvOS 14",
+        "name": "Apple Arcade availability",
+        "value": "* Apple Arcade and Apple Arcade feature availability might vary by country or region."
+      }
+    ],
+    "summary": "支持页把 tvOS 14 单列一节，写出 Apple TV 4K 上的双 AirPods 共享音频、画中画、Xbox Elite 与 Adaptive 手柄，以及 4K 照片 AirPlay。",
+    "basis": "支持页有独立标题 tvOS 14，忽略大小写后与库内型号相同。只抄该标题下的七条和星号注。同页 tvOS 14.0.1 至 tvOS 14.7 是另一节，没有写入。gamer 与 now 之间的破折号按页面 &mdash; 原样保留。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://support.apple.com/en-us/106336"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00748",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "苹果/Apple",
+    "series": "tvOS",
+    "model": "tvOS 15",
+    "disposition": "完全匹配",
+    "official_model": "tvOS 15",
+    "source_kind": "官网",
+    "source_name": "Apple",
+    "page_url": "https://support.apple.com/en-us/106336",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "tvOS 15",
+        "name": "Apple TV app",
+        "value": "Apple TV app: Browse the For You or For All of You row to get recommended titles for everyone watching. Check the Shared with You to see the shows and movies your friends share in Messages."
+      },
+      {
+        "section": "tvOS 15",
+        "name": "Siri",
+        "value": "Siri: Siri now understands Cantonese in Hong Kong, English in India, Italian in Italy, and Mandarin in Taiwan."
+      },
+      {
+        "section": "tvOS 15",
+        "name": "Enhanced audio",
+        "value": "Enhanced audio: Enjoy spatial audio when using AirPods Pro and AirPods Max with Apple TV 4K. Or use HomePod mini as your default speaker for Apple TV 4K."
+      },
+      {
+        "section": "tvOS 15",
+        "name": "HomePod controls",
+        "value": "HomePod controls: Launch apps and control Apple TV from your HomePod mini. Say something like, \"Hey Siri, play Trolls World Tour on the TV.\""
+      },
+      {
+        "section": "tvOS 15",
+        "name": "Home",
+        "value": "Home: See all your HomeKit cameras at once and control nearby accessories when viewing a camera on your Apple TV."
+      },
+      {
+        "section": "tvOS 15",
+        "name": "Sign in",
+        "value": "Sign in: Use Face ID or Touch ID on your iPhone or iPad to complete a purchase or to sign in to supported apps on your Apple TV."
+      },
+      {
+        "section": "tvOS 15",
+        "name": "Screen savers",
+        "value": "Screen savers: Enjoy stunning views of the Grand Canyon, Patagonia, and Yosemite. Press the clickpad or tap the Touch surface on your Siri Remote to see the location, or swipe to see the next screen saver."
+      },
+      {
+        "section": "tvOS 15",
+        "name": "footnote 1",
+        "value": "1. The Apple TV app and features of the Apple TV app aren't available in all countries and regions. See what's available in your country or region."
+      },
+      {
+        "section": "tvOS 15",
+        "name": "footnote 2",
+        "value": "2. Siri availability and functionality vary by country or region."
+      }
+    ],
+    "summary": "支持页把 tvOS 15 单列一节，写出 Apple TV 4K 的空间音频、HomePod mini 控制，以及用 iPhone 或 iPad 的 Face ID、Touch ID 登录。",
+    "basis": "支持页有独立标题 tvOS 15，忽略大小写后与库内型号相同。只抄该标题下的七条和两条脚注。条目前的上标脚注号没有插进正文。同页 tvOS 15.1 至 tvOS 15.6 是另一节，没有写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://support.apple.com/en-us/106336"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00749",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "苹果/Apple",
+    "series": "tvOS",
+    "model": "tvOS 16",
+    "disposition": "完全匹配",
+    "official_model": "tvOS 16",
+    "source_kind": "官网",
+    "source_name": "Apple",
+    "page_url": "https://support.apple.com/en-us/106336",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "tvOS 16",
+        "name": "overview",
+        "value": "tvOS 16 makes the best entertainment experience even better for everyone in your home and includes a simpler way to add more users, brings multiple languages to the onscreen keyboard, supports personalized spatial audio, and adds new Siri languages and accessibility capabilities. This update also includes performance and stability improvements."
+      },
+      {
+        "section": "Multiuser",
+        "name": "profiles",
+        "value": "Enhancements that make it easier to add profiles for every member of your Family Sharing group, so each person gets their own Up Next watchlist and personalized TV, movies, music, and app recommendations."
+      },
+      {
+        "section": "Multiuser",
+        "name": "add members",
+        "value": "To add members, press and hold the TV button to open Control Center. Then select a person onscreen."
+      },
+      {
+        "section": "Spatial Audio",
+        "name": "Personalized Spatial Audio",
+        "value": "Personalized Spatial Audio uses a personal profile for Spatial Audio created on your iPhone to deliver a more precise and immersive listening experience on Apple TV 4K with AirPods (3rd generation), AirPods Pro (1st and 2nd generation), and AirPods Max."
+      },
+      {
+        "section": "Spatial Audio",
+        "name": "setup",
+        "value": "To start, set up a personal profile for Spatial Audio on iPhone using the same Apple ID as the primary user on your Apple TV 4K. Additional profiles are not supported."
+      },
+      {
+        "section": "Keyboard",
+        "name": "multiple languages",
+        "value": "Multiple keyboard language support enables switching between languages when using the onscreen keyboard."
+      },
+      {
+        "section": "Keyboard",
+        "name": "enable",
+        "value": "To enable, go to Settings > General > Languages to add more languages. Then select the globe icon to change languages when entering text."
+      },
+      {
+        "section": "Siri",
+        "name": "language support",
+        "value": "Language support for Spanish in Chile, Finnish in Finland, and English in South Africa to help you find shows, music and more using just your voice."
+      },
+      {
+        "section": "Siri",
+        "name": "enable",
+        "value": "To enable Siri, go to Settings > General > Siri. Then press the Siri button on your remote to see some examples of what you can ask."
+      },
+      {
+        "section": "Accessibility",
+        "name": "Hover Text",
+        "value": "Hover Text support to see onscreen descriptions more clearly."
+      },
+      {
+        "section": "Accessibility",
+        "name": "VoiceOver",
+        "value": "New VoiceOver voice options."
+      },
+      {
+        "section": "Accessibility",
+        "name": "settings",
+        "value": "To turn on an accessibility feature or adjust preferences, go to Settings > Accessibility."
+      }
+    ],
+    "summary": "支持页把 tvOS 16 单列一节，写出家庭共享用户、Apple TV 4K 上的个性化空间音频、多语言屏幕键盘，以及智利西班牙语、芬兰语和南非英语的 Siri。",
+    "basis": "支持页有独立标题 tvOS 16，忽略大小写后与库内型号相同。该节的导语和 Multiuser、Spatial Audio、Keyboard、Siri、Accessibility 各条都写入，共 12 条，没有超出该节。同页 tvOS 16.1 至 tvOS 16.6 是另一节，没有写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://support.apple.com/en-us/106336"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00750",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "苹果/Apple",
+    "series": "tvOS",
+    "model": "tvOS 9",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "苹果 2015 年新闻稿把这套系统写成 tvOS，没有写成 tvOS 9。安全更新表从 tvOS 9.1 起，开发者更新目录只有 tvOS 9.2，没有 tvOS 9 的规格节。",
+    "basis": "新闻稿写 “Apple TV runs the all-new tvOS operating system, based on Apple’s iOS”，正文没有 tvOS 9 或 tvOS 9.0。2015 年安全更新表的 tvOS 行从 “tvOS 9.1 | Apple TV (4th generation) | 8 Dec 2015” 起，没有 tvOS 9。What’s New in tvOS 目录列出 tvOS 9.2 和 tvOS 10，没有 tvOS 9。现行软件更新页的大版本节从 tvOS 11 起，没有 tvOS 9。9.1、9.2 与 9 的次版本号不同，不改名，也不把它们的安全内容或功能写入。9.x 行已经出现，这不是一份声明没有 tvOS 9 的完整型号清单，也不是订货码拼接，不记删除候选。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.apple.com/newsroom/2015/09/09Apple-Brings-Innovation-Back-to-Television-with-The-All-New-Apple-TV/",
+      "https://support.apple.com/en-us/103813",
+      "https://developer.apple.com/library/archive/releasenotes/General/WhatsNewinTVOS/Introduction/Introduction.html",
+      "https://support.apple.com/en-us/106336",
+      "https://support.apple.com/en-us/103509"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00751",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "苹果/Apple",
+    "series": "watchOS",
+    "model": "watchOS 1",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "苹果把这一代的更新写成 Watch OS 1.0.1 和 Apple Watch OS 1.0.1。兼容表只在初代 Apple Watch 的支持范围里出现 watchOS 1，没有该版本自己的规格列。",
+    "basis": "2015 年安全更新表的行名是 “Watch OS 1.0.1”，适用 Apple Watch Sport、Apple Watch、Apple Watch Edition，日期 19 May 2015。下载页标题是 “Apple Watch OS 1.0.1”，写的是性能、Emoji 和新增语言，不是 watchOS 1。兼容表把初代 Apple Watch 的 Compatible watchOS 写成 “watchOS 1 to watchOS 4.3.2”，同一行的 iPhone 5 or later、iOS 8.2 or later 是这只手表在整个范围内的配对条件，不是 watchOS 1 自己的列。1.0.1 与 1 的修订号不同，不改名，也不把 1.0.1 的语言列表写入。watchOS 2 的下载说明从 watchOS 2.0 起，没有 watchOS 1 小节。没有一份列全版本并声明不存在 watchOS 1 的官方清单，不记删除候选。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://support.apple.com/en-us/103813",
+      "https://support.apple.com/en-us/106627",
+      "https://support.apple.com/en-us/118490",
+      "https://support.apple.com/en-us/106617",
+      "https://support.apple.com/en-us/docs/watch/pl281"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00752",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "苹果/Apple",
+    "series": "watchOS",
+    "model": "watchOS 2",
+    "disposition": "完全匹配",
+    "official_model": "watchOS 2",
+    "source_kind": "官网",
+    "source_name": "Apple",
+    "page_url": "https://www.apple.com/newsroom/2015/09/09Apple-Introduces-watchOS-2-with-Native-Apps-and-New-Gold-Rose-Gold-Aluminum-Apple-Watch-Sport-Models/",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Press release",
+        "name": "watchOS 2",
+        "value": "watchOS™ 2 arrives as a free update on September 16 and further enhances this groundbreaking experience with new features and native third-party apps."
+      },
+      {
+        "section": "Press release",
+        "name": "native apps",
+        "value": "watchOS 2 makes apps faster and more fluid by running natively on Apple Watch, and introduces new watch faces, the ability for third-party apps to display information on the watch face as complications, and an innovative way to see future events, past headlines and more with Time Travel. watchOS 2 also includes new communication features such as the ability to respond quickly to Mail with dictation, Smart Replies or emoji, and Digital Touch enables more creativity with multiple sketch colors."
+      },
+      {
+        "section": "watchOS 2 & Native Third-Party Apps",
+        "name": "first major software update",
+        "value": "watchOS 2, the first major software update for Apple Watch, available September 16, provides even more ways to customize with new watch faces including Photo, Photo Album and Time-Lapse. Watch faces are even richer with third-party app complications that let users see news headlines, upcoming flight times and more. Time Travel allows users to conveniently explore events in the future by scrolling the Digital Crown™."
+      },
+      {
+        "section": "watchOS 2 & Native Third-Party Apps",
+        "name": "native third-party apps",
+        "value": "Apple Watch app developers can now take advantage of key hardware and APIs to create fast, fluid, native third-party apps such as playing back video in the CNN app, using the speaker and microphone in iTranslate or measuring heart rate while cycling with Strava."
+      },
+      {
+        "section": "Pricing & Availability",
+        "name": "requirements",
+        "value": "Apple Watch requires iPhone® 5, iPhone 5c, iPhone 5s, iPhone 6 or iPhone 6 Plus, iPhone 6s and iPhone 6s Plus running iOS 8.2 or later.* watchOS 2 and iOS 9 will be available beginning Wednesday, September 16 as a free software update."
+      },
+      {
+        "section": "Pricing & Availability",
+        "name": "iOS 9",
+        "value": "*To use all watchOS 2 features, download iOS 9."
+      },
+      {
+        "section": "Apple security updates (2015)",
+        "name": "Available for",
+        "value": "Apple Watch Sport, Apple Watch, and Apple Watch Edition"
+      },
+      {
+        "section": "Apple security updates (2015)",
+        "name": "Release date",
+        "value": "21 Sep 2015"
+      },
+      {
+        "section": "watchOS 2.0",
+        "name": "overview",
+        "value": "This update contains new features and capabilities for users and developers, including the following:"
+      },
+      {
+        "section": "watchOS 2.0",
+        "name": "Time-lapse",
+        "value": "Time-lapse videos of Hong Kong, London, Mack Lake, New York, Shanghai, and Paris"
+      },
+      {
+        "section": "watchOS 2.0",
+        "name": "Nightstand Mode",
+        "value": "Nightstand Mode so your Watch can be used as a bedside alarm clock"
+      },
+      {
+        "section": "watchOS 2.0",
+        "name": "Activation Lock",
+        "value": "Activation Lock prevents anyone from activating your Apple Watch without your Apple ID and password"
+      }
+    ],
+    "summary": "新闻稿和 2015 年安全更新表都把这一版写成 watchOS 2。新闻稿写它是 Apple Watch 的第一次主要软件更新，应用在手表上原生运行，并有表盘复杂功能和 Time Travel。安全表的发布日是 2015-09-21，适用 Apple Watch Sport、Apple Watch 和 Apple Watch Edition。",
+    "basis": "新闻稿标题和正文多次写 watchOS 2，安全更新表的行名也是 watchOS 2，忽略大小写后与库内型号相同。新闻稿把提供日写成 September 16；安全表的 Release date 是 21 Sep 2015。两处日期都按所在页面原文保留。下载说明把同一首发版本的功能写在 “watchOS 2.0” 下，下一行才是 watchOS 2.0.1。这里只抄 2.0 小节的导语、Time-lapse 城市、Nightstand Mode 和 Activation Lock，不抄 2.0.1、2.1、2.2、2.2.1、2.2.2。下载页顶部的 iPhone 5 or later 属于 2.0 到 2.2.2 整页，没有写入。新闻稿里的表壳和表带是硬件，没有写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.apple.com/newsroom/2015/09/09Apple-Introduces-watchOS-2-with-Native-Apps-and-New-Gold-Rose-Gold-Aluminum-Apple-Watch-Sport-Models/",
+      "https://support.apple.com/en-us/103813",
+      "https://support.apple.com/en-us/106617"
+    ],
+    "alias": "watchOS 2.0",
+    "delete_proof": ""
+  }
+]

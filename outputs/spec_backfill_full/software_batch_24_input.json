@@ -1,0 +1,82 @@
+[
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00743",
+    "manufacturer": "苹果/Apple",
+    "series": "tvOS",
+    "model": "tvOS 10"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00744",
+    "manufacturer": "苹果/Apple",
+    "series": "tvOS",
+    "model": "tvOS 11"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00745",
+    "manufacturer": "苹果/Apple",
+    "series": "tvOS",
+    "model": "tvOS 12"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00746",
+    "manufacturer": "苹果/Apple",
+    "series": "tvOS",
+    "model": "tvOS 13"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00747",
+    "manufacturer": "苹果/Apple",
+    "series": "tvOS",
+    "model": "tvOS 14"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00748",
+    "manufacturer": "苹果/Apple",
+    "series": "tvOS",
+    "model": "tvOS 15"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00749",
+    "manufacturer": "苹果/Apple",
+    "series": "tvOS",
+    "model": "tvOS 16"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00750",
+    "manufacturer": "苹果/Apple",
+    "series": "tvOS",
+    "model": "tvOS 9"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00751",
+    "manufacturer": "苹果/Apple",
+    "series": "watchOS",
+    "model": "watchOS 1"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00752",
+    "manufacturer": "苹果/Apple",
+    "series": "watchOS",
+    "model": "watchOS 2"
+  }
+]
