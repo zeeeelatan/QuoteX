@@ -1,0 +1,552 @@
+[
+  {
+    "standard_id": "SW-00598",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "华为/HUAWEI",
+    "series": "Huawei VRP",
+    "model": "Huawei VRP",
+    "disposition": "写法偏差改名",
+    "official_model": "VRP",
+    "source_kind": "官网",
+    "source_name": "华为",
+    "page_url": "https://support.huawei.cn/enterprise/zh/doc/EDOC1100545985/bea98f6e",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "简介",
+        "name": "定义",
+        "value": "VRP（Versatile Routing Platform）是华为公司历时十余年开发的通用路由平台，主要提供IP路由服务，广泛应用在华为公司生产的IP网络设备上，包括高低端交换机、路由器产品等。"
+      },
+      {
+        "section": "简介",
+        "name": "基础路由服务",
+        "value": "TCP\nIPv4/IPv6协议栈\n多种用户链路接入技术\n单播路由协议\nMPLS协议（包括LDP和TE）"
+      },
+      {
+        "section": "简介",
+        "name": "增值服务",
+        "value": "用户接入控制\n安全\n防火墙\nL3VPN (Layer 3 Virtual Private Network)"
+      },
+      {
+        "section": "简介",
+        "name": "管理接口",
+        "value": "CLI\nSNMP\nNetconf"
+      },
+      {
+        "section": "简介",
+        "name": "标准",
+        "value": "VRP的主要特性规格符合业界标准，包括IETF和ITU-T等颁布的标准。"
+      },
+      {
+        "section": "简介",
+        "name": "部署规模",
+        "value": "到目前为止网上运行VRP的网络设备超过了2000000台。"
+      },
+      {
+        "section": "VRP的发展",
+        "name": "版本",
+        "value": "到目前为止VRP已经研发了5个版本，分别是VRP1、VRP2、VRP3、VRP5和VRP8，主要功能和定位参见下图。"
+      }
+    ],
+    "summary": "华为特性描述把该软件写成 VRP（Versatile Routing Platform），通用路由平台，基础服务含 TCP、IPv4/IPv6、MPLS（LDP 和 TE），管理接口为 CLI、SNMP、Netconf。已研发的版本写明为 VRP1、VRP2、VRP3、VRP5 和 VRP8。",
+    "basis": "库内型号 Huawei VRP 多出的 Huawei 是厂商名，不是版本号。简介页产品名是 VRP（Versatile Routing Platform），官网型号记为 VRP，原型号写入 alias。该页挂在「VRP8介绍」目录下，开头几段写的是 VRP 平台本身；「VRP8的诞生」里的多核、分布式和配置回滚，以及后文单独描述 VRP5、VRP8 的架构句没有写入。版本句按原文保留五个版本号。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://support.huawei.cn/enterprise/zh/doc/EDOC1100545985/bea98f6e",
+      "https://support.huawei.com/enterprise/zh/doc/EDOC1100545985/bea98f6e",
+      "https://support.huawei.com/enterprise/en/doc/EDOC1100278546/bea98f6e/introduction",
+      "https://support.huawei.cn/enterprise/zh/doc/EDOC1100545985/c71c2263"
+    ],
+    "alias": "Huawei VRP; Versatile Routing Platform (VRP)",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00599",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "华为/HUAWEI",
+    "series": "HyperMetro",
+    "model": "HyperMetro存储双活软件",
+    "disposition": "待核",
+    "official_model": "HyperMetro",
+    "source_kind": "官网",
+    "source_name": "华为",
+    "page_url": "https://support.huawei.cn/enterprise/zh/doc/EDOC1100233801/f5080151",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "方案简介",
+        "name": "定义",
+        "value": "华为HyperMetro特性又称双活特性（以下统称双活特性），双活特性中的两个数据中心互为备份，且都处于运行状态。当其中一个数据中心发生设备故障，甚至数据中心整体故障时，业务自动切换到另一个数据中心，解决了传统灾备业务无法自动切换的问题。提供给用户高级别的数据可靠性以及业务连续性的同时，提高存储系统的资源利用率。"
+      },
+      {
+        "section": "方案简介",
+        "name": "架构",
+        "value": "华为提出以OceanStor为基础的存储双活架构，包括本地数据中心部署和跨数据中心部署的逻辑架构，为客户建设业务不间断运行的解决方案。"
+      },
+      {
+        "section": "方案简介",
+        "name": "本地数据中心部署",
+        "value": "通常部署在同园区的不同机房中。"
+      },
+      {
+        "section": "方案简介",
+        "name": "本地组网",
+        "value": "主机采用集群部署方式。主机与存储间通常通过交换机方式通信，支持FC交换机或IP交换机。同时存储侧部署存储双写镜像通道，保证双活业务的运行。"
+      },
+      {
+        "section": "方案简介",
+        "name": "跨数据中心部署",
+        "value": "通常部署在同城或相近城市的两个数据中心，其物理距离在300km以内，两个数据中心均处于运行状态，可同时承担相同业务，提高数据中心的整体服务能力和系统资源利用率，当单数据中心故障时，业务自动切换到另一个数据中心。"
+      },
+      {
+        "section": "方案简介",
+        "name": "长距离传输",
+        "value": "对于跨数据中心场景，在长距离传输时，方案需要配套波分设备来保证网络传输时延。同时存储侧部署存储双活镜像通道，保证双活业务的运行。"
+      },
+      {
+        "section": "方案简介",
+        "name": "RPO与RTO",
+        "value": "数据双写技术，确保存储冗余，单存储或生产中心故障时，数据零丢失，业务快速切换，最大化保护客户业务的连续运行。满足业务RTO=0，RPO=0的业务需求。"
+      },
+      {
+        "section": "方案简介",
+        "name": "虚拟化集群",
+        "value": "双活应用于典型集群场景时，能满足RTO=0的目标。如果应用为虚拟化集群，集群中一台主机故障时，虚拟机自动在其他主机上重启恢复，所以此场景下RTO≈0。"
+      },
+      {
+        "section": "方案简介",
+        "name": "双中心同时提供业务",
+        "value": "两个数据中心同时提供业务，充分利用灾备资源。"
+      },
+      {
+        "section": "方案简介",
+        "name": "免网关",
+        "value": "精简双活，业务7×24小时持续运行。免网关双活架构，方案故障点少，系统可靠性更高。"
+      },
+      {
+        "section": "方案简介",
+        "name": "两地多中心",
+        "value": "可结合HyperReplication特性，平滑升级为两地多中心方案。"
+      }
+    ],
+    "summary": "OceanStor 块业务特性指南把该特性写成 HyperMetro，又称双活特性。跨数据中心距离写明 300km 以内，并写 RTO=0、RPO=0；虚拟化集群场景下原文是 RTO≈0。库内名称多了「存储双活软件」，不改名。",
+    "basis": "方案简介正文是「华为HyperMetro特性又称双活特性」，文档标题是 OceanStor 6.1.x & V700R001 HyperMetro特性指南(块业务)。库内 HyperMetro存储双活软件 除 HyperMetro 外还有中文「存储双活软件」，不是空格、连字符或订货后缀差别，不改名，判定待核。字段只抄这份块业务方案简介里对双活特性本身的句子。OceanStor Dorado 的 HyperMetro 指南和文件业务白皮书没有写入。阵列型号与软件版本对照表在文档前言，单元格有合并，没有拆进本行。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://support.huawei.cn/enterprise/zh/doc/EDOC1100233801/f5080151",
+      "https://support.huawei.com/enterprise/zh/doc/EDOC1100233801",
+      "https://support.huawei.com/enterprise/zh/doc/EDOC1100233801/c6fc09e4",
+      "https://support.huawei.com/enterprise/zh/doc/EDOC1100215054/f5080151"
+    ],
+    "alias": "HyperMetro",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00611",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "华为/HUAWEI",
+    "series": "Network",
+    "model": "NCE-Campus",
+    "disposition": "写法偏差改名",
+    "official_model": "iMaster NCE-Campus",
+    "source_kind": "官网",
+    "source_name": "华为",
+    "page_url": "https://e.huawei.com/cn/products/network-analysis/imaster-nce-campus",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品页",
+        "name": "定义",
+        "value": "iMaster NCE-Campus 是华为面向园区网络的新一代自动驾驶网络管理控制系统，是集管理、控制、分析和 AI 智能功能于一体的网络自动化与智能化平台，提供园区网络的全生命周期自动化、基于网络数字地图、大数据和AI的故障智能闭环能力，帮助企业降低OPEX运维成本，加速企业云化与数字化转型，让网络管理更自动、网络运维更智能。"
+      },
+      {
+        "section": "技术规格",
+        "name": "网络极简部署",
+        "value": "提供APP扫码开局、DHCP开局、注册查询中心开局、邮件开局等网络设备即插即用方式，适应不同的网络场景，通过图形化界面实现网络规划和部署，分钟级网络发放，大幅度降低网络部署难度，缩短网络建设周期。"
+      },
+      {
+        "section": "技术规格",
+        "name": "虚拟网络业务自动化发放",
+        "value": "基于VxLAN的虚拟网络自动化部署能力，支持基于GUI的Fabric规划、配置和发放功能，端到端VxLAN网络自动化部署，实现业务隔离、一网多用。业务可视化配置，提供基于拓扑的虚拟网络配置和监控，实时查看业务下发状态。基于BGP-EVPN协议，支持自动建立 VXLAN 隧道。支持集中式/分布式VXLAN网关方案，弹性扩展，灵活高效。"
+      },
+      {
+        "section": "技术规格",
+        "name": "SD-WAN融合管理",
+        "value": "应用EVPN、云计算等技术，实现企业总部到分支、分支到分支的专线业务自动化部署能力，为企业快速提供云化专线管理服务，同时帮助企业降低OPEX，加速业务上云与数字化转型。企业分支互联专线业务自动化部署，支持业务策略、增值服务编排和VPN动态连接等全业务的自动化配置，简化分支网络部署复杂度。应用体验优先，支持基于带宽&链路质量综合选路。可视化运维，全网应用流量可视，支持应用&链路的可视化管理，全网状态可视，实时掌控网络状态，提升运维效率。"
+      },
+      {
+        "section": "技术规格",
+        "name": "多租户管理",
+        "value": "基于物理共享、逻辑隔离的云化管理模型，支持基于用户角色、区域的多租户管理，为企业用户提供灵活的分权分域管理。支持系统管理员、MSP（Managed Service Provider，管理服务提供商）、租户三级用户管理模型，系统管理员负责整个平台的管理和运维；MSP管理员则可以创建下属租户，并支持为租户提供代建代维服务；租户管理员对自己的网络部署、运维负责，也可以指定本租户的网络由MSP代维。支持分权分域，在三级用户管理模型中，可基于管理员的角色、站点等设置不同的管理员，提高网络管理的安全性。租户之间彼此业务不可见，各租户的数据端到端隔离，在数据库中通过租户标识区分租户的数据，有且只有租户所属管理员才能访问其数据，最大程度保证租户的数据安全。"
+      },
+      {
+        "section": "技术规格",
+        "name": "用户接入认证",
+        "value": "引入新的认证协议HTTP2.0协议，支持海量网络设备管理和用户网络准入认证功能，提供802.1x认证、Portal认证、短信认证、社交媒体认证等多种用户接入方式，满足接入用户策略管控需求，有效提高网络的安全性。支持用户与IP解耦，随时随地接入网络并保持权限一致， 做到业务随行，体验随身，满足权限管控需求的同时，有效保障用户体验。"
+      },
+      {
+        "section": "技术规格",
+        "name": "终端智能识别",
+        "value": "内置终端指纹库，通过智能识别，多种识别方法综合运用，大幅度提高终端类型识别的准确率，海量 IoT 终端智能接入，策略自动匹配，自动下发，IoT 终端即插即用。"
+      },
+      {
+        "section": "技术规格",
+        "name": "智能HQoS",
+        "value": "支持基于用户、业务优先级的多级QoS层次化调度能力，实现不同用户，不同应用， 有不同的策略，带宽策略管控更精细，更有效保障用户的接入体验。"
+      },
+      {
+        "section": "技术规格",
+        "name": "网络数字地图",
+        "value": "网络全息可视，在一张数字地图上清晰呈现网络、用户、终端和应用等四个维度的信息；提供基于时间和空间维度快速定界定位用户体验问题，实现用户全旅程体验可回溯；应用精准识别，LAN-WAN E2E路况可视，应用流量分布、状态直观呈现，实现从无线空口到有线侧关键应用体验测量；三步完成关键应用保障，保障策略AI生成，策略全网批量下发，快速优化应用体验。"
+      },
+      {
+        "section": "技术规格",
+        "name": "主动运维",
+        "value": "通过对海量终端持续训练的智能算法，持续学习提高算法准确度，进行主动问题识别、分钟级故障定位、智能故障预测，能识别出90% 的网络潜在问题，并给出有效的修复建议；实时评估无线网络信道冲突情况，进行无线网络的预测性调优并查看调优前后的增益对比，提升整网性能 50%+。"
+      },
+      {
+        "section": "技术规格",
+        "name": "能力开放",
+        "value": "提供遵循RESTful协议的北向API接口，包括用户管理、拓扑管理、准入认证、业务配置、性能监控等170+接口，携手30+合作伙伴共同发布30+行业应用，大幅度简化与第三方系统的集成，缩短业务上线时间。"
+      }
+    ],
+    "summary": "华为企业业务产品页把该软件写成 iMaster NCE-Campus，园区自动驾驶网络管理控制系统。技术规格表列出即插即用开局、VxLAN 自动化、SD-WAN、三级租户、HTTP2.0 准入和 RESTful 北向接口。",
+    "basis": "产品页标题与首句产品名是 iMaster NCE-Campus。库内 NCE-Campus 少了产品族前缀 iMaster，官网型号记为 iMaster NCE-Campus，原型号写入 alias。技术规格按该页表格逐行抄写，项目符号改成连续正文，数字和空格按原文保留。iMaster NCE-CampusInsight 的分析能力、以及某一版安装资源表里的 vCPU 和内存没有写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://e.huawei.com/cn/products/network-analysis/imaster-nce-campus",
+      "https://support.huawei.com/enterprise/en/nce/imaster-nce-campus-pid-250852420",
+      "https://support.huawei.com/enterprise/zh/doc/EDOC1100169484/30288843",
+      "https://info.support.huawei.com/info-finder/encyclopedia/zh/CloudCampus.html"
+    ],
+    "alias": "NCE-Campus",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00612",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "华为/HUAWEI",
+    "series": "Network",
+    "model": "Network Cloud Engine",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "支持站有名为 Network Cloud Engine 的产品入口，公开页没有规格正文，文档标题是 iMaster NCE。英文 iMaster NCE 页的说明文字写 Network Cloud Engine (NCE)，可见标题仍是 iMaster NCE。不改名，也不把 iMaster NCE 的规格写入本行。",
+    "basis": "https://support.huawei.cn/enterprise/zh/network-management-control-analysis/network-cloud-engine-pid-22752497 的产品名是 Network Cloud Engine，公开区域只有指向 NCE Information Store 的链接。列出的文档是「iMaster NCE 产品版本演进一览表」和 iMaster NCE 的配置、多媒体，客户账号可见，没有打开。https://e.huawei.com/en/products/network-analysis 的可见标题是 iMaster NCE，meta description 写 “Network Cloud Engine (NCE)”。这是英文展开和产品更名，不是空格或订货前缀差别，同批另有型号 iMaster NCE，不把那一页的正文抄到本行。产品入口仍在，不记删除候选。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://support.huawei.cn/enterprise/zh/network-management-control-analysis/network-cloud-engine-pid-22752497",
+      "https://support.huawei.com/enterprise/en/network-management-control-analysis/network-cloud-engine-pid-22752497",
+      "https://e.huawei.com/en/products/network-analysis",
+      "https://e.huawei.com/cn/products/network-analysis",
+      "https://support.huawei.com/enterprise/en/category/nce-pid-1589184632037?submodel=doc"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00613",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "华为/HUAWEI",
+    "series": "OceanStor",
+    "model": "OceanStor Backup Software V200",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "华为安全通告和 License 指导书出现 OceanStor Backup Software V100R002C00、V200R001C00，以及 OceanStor BCManager V200R001，没有 OceanStor Backup Software V200 的规格表。",
+    "basis": "huawei-sa-20171108-02-http 的产品表把 OceanStor Backup Software 写成 V100R002C00 和 V200R001C00，修复版本是 OceanStor BCManager V200R001C00SPC208。eBackup License 指导书只写从 OceanStor Backup Software V100R002C00 或 OceanStor BCManager V200R001 变更到 OceanStor BCManager 8.0。V200 与 V200R001C00 不是同一写法，不改名。文档中心产品列表有 OceanStor Backup Software，支持站当前文档挂在 OceanStor BCManager 下，公开页没有 V200 的特性表。BCManager 8.x 的许可功能表没有写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.huawei.com/cn/psirt/security-advisories/2017/huawei-sa-20171108-02-http-cn",
+      "https://support.huawei.com/enterprise/zh/doc/EDOC1100296265/85fb52c7",
+      "https://support.huawei.com/enterprise/en/doc/EDOC1100296274/5dd23658/applying-for-an-upgrade-project-license",
+      "https://support.huawei.com/enterprise/productsupport?idAbsPath=7919749&pid=7919749",
+      "https://support.huawei.com/enterprise/zh/data-protection/oceanstor-bcmanager-pid-21597093"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00615",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "华为/HUAWEI",
+    "series": "WIFIAudit",
+    "model": "WIFIAudit",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "华为支持站和企业站没有名为 WIFIAudit 的产品页。WLAN Tester 和 CloudCampus APP 的 Wi-Fi 体检名称不同，没有写入。",
+    "basis": "检索 site:huawei.com 与 site:support.huawei.com 的 WIFIAudit、WiFi Audit 没有落到华为产品页。企业站旧页把华为的 Wi-Fi 测试软件写成 WLAN Tester，CloudCampus APP 使用指导写的是 Wi-Fi体检，两处正文都没有 WIFIAudit。第三方 WiFiAudit 应用不是华为产品，不写入。没有一份列全软件型号并明确排除该字符串的官方清单，也不把这个名称当成订货码拼接，不记删除候选。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://enterprise.huawei.com/nla/products/network/wlan/management/hw-356668.htm",
+      "https://support.huawei.com/enterprise/zh/doc/EDOC1100129122/e99e17a0",
+      "https://support.huawei.com/enterprise/en/doc/EDOC1100129120/245cd759/function-overview",
+      "https://support.huawei.com/enterprise/en/category/wlan-pid-1482616818654?submodel=software"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00590",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "华为/HUAWEI",
+    "series": "eSight",
+    "model": "eSight",
+    "disposition": "完全匹配",
+    "official_model": "eSight",
+    "source_kind": "官网",
+    "source_name": "华为",
+    "page_url": "https://support.huawei.cn/enterprise/en/doc/EDOC1100537216/991980bf/positioning",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Positioning",
+        "name": "定义",
+        "value": "eSight is an integrated O&M management solution for enterprises. It centrally manages switches, routers, WLAN devices, firewalls, video surveillance devices, servers, storage devices, virtual devices, microwave devices, MSEs, and server operating systems. It can also perform centralized management, visualized monitoring, and intelligent analysis for enterprises' ICT devices, helping them improve O&M efficiency, reduce O&M costs, increase resource utilization, and ensure stable running of ICT systems."
+      },
+      {
+        "section": "Positioning",
+        "name": "Standard Edition",
+        "value": "The standard edition provides all services and supports full management scales, all basic technical specifications, and multiple deployment modes, meeting the requirements in different scenarios."
+      },
+      {
+        "section": "Basic Indicators",
+        "name": "管理规格",
+        "value": "The standard edition is designed for common scenarios. The management specifications are 5,000 equivalent NEs for standard configuration and 20,000 NEs for high configuration."
+      },
+      {
+        "section": "Table 8-1",
+        "name": "Maximum number of registered users",
+        "value": "Standard Specifications 1000; Advanced Specifications 1000; Unit Number"
+      },
+      {
+        "section": "Table 8-1",
+        "name": "Maximum number of online users",
+        "value": "Standard Specifications 100; Advanced Specifications 100; Unit Number"
+      },
+      {
+        "section": "Table 8-1",
+        "name": "Maximum number of current alarms that can be stored",
+        "value": "Standard Specifications 50,000; Advanced Specifications 100,000; Unit Record"
+      },
+      {
+        "section": "Table 8-1",
+        "name": "Maximum number of historical alarms that can be stored",
+        "value": "NOTE: The default storage duration is 90 days. The maximum storage duration is 720 days. Standard Specifications 4 million; Advanced Specifications 15 million; Unit Record"
+      },
+      {
+        "section": "Table 8-1",
+        "name": "Continuous alarm processing capability",
+        "value": "Standard Specifications 10; Advanced Specifications 10; Unit Record/s"
+      },
+      {
+        "section": "Table 8-1",
+        "name": "Alarm storm processing capability",
+        "value": "NOTE: The maximum value is 15 minutes. If the value is greater than 15 minutes, alarms may be delayed or lost. Standard Specifications 100; Advanced Specifications 100; Unit Record/s"
+      },
+      {
+        "section": "Table 8-1",
+        "name": "Maximum interval between fault occurrence and fault display in the monitoring system",
+        "value": "Standard Specifications 15; Advanced Specifications 15; Unit Second"
+      },
+      {
+        "section": "Table 8-1",
+        "name": "Maximum number of collection units",
+        "value": "Standard Specifications 1 million; Advanced Specifications 2.6 million; Unit Number"
+      },
+      {
+        "section": "Table 8-1",
+        "name": "Maximum number of interconnected northbound OSSs",
+        "value": "Standard Specifications 10; Advanced Specifications 10; Unit Number"
+      }
+    ],
+    "summary": "eSight 25.3.0 标准版产品描述把该软件称为 eSight，集中管理交换机、路由器、WLAN、防火墙、服务器和存储等。标准配置管理 5,000 等效网元，高配正文写 20,000 NEs；表 8-1 的两列是 Standard Specifications 与 Advanced Specifications。",
+    "basis": "支持站产品是 eSight，Positioning 首句产品名与库内型号在忽略大小写后相同，记完全匹配。指标抄自 eSight 25.3.0 Product Description (Standard Edition) 02 的 Positioning 和 Table 8-1，更新时间 2026-04-01。正文写 high configuration 为 20,000 NEs，表头列名是 Advanced Specifications，两处按原文分开保留。这是该版本文档的两档，不是 eSight Network 的规格。系统日志、操作日志和安全日志三行都是 300,000 与 1 million，只未再占字段；拓扑行 500 nodes+2000 connections / 1000 nodes+4000 connections 同样超过 12 条，未写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://support.huawei.cn/enterprise/en/doc/EDOC1100537216/991980bf/positioning",
+      "https://support.huawei.cn/enterprise/en/doc/EDOC1100537216/6ae5c0a5/basic-indicators",
+      "https://support.huawei.com/enterprise/en/doc/EDOC1100537216/eaf7a05e/deployment-mode",
+      "https://e.huawei.com/cn/products/esight",
+      "https://support.huawei.com/enterprise/en/management-system/esight-pid-9184477"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00591",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "华为/HUAWEI",
+    "series": "eSight",
+    "model": "eSight Network",
+    "disposition": "完全匹配",
+    "official_model": "eSight Network",
+    "source_kind": "官网",
+    "source_name": "华为",
+    "page_url": "https://support.huawei.cn/enterprise/zh/management-system/esight-network-pid-6725036",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品页",
+        "name": "定义",
+        "value": "eSight Network是华为公司研制的新一代面向企业敏捷网络园区、企业分支的运维管理系统，实现对企业资源、业务、用户的统一管理以及智能联动。"
+      },
+      {
+        "section": "产品页",
+        "name": "管理范围",
+        "value": "eSight Network支持对企业基础网络的集中管理，支持对华为网络设备统一管理，支持对WLAN无线网络进行监控和配置管理，通过iPCA、SLA、网络流量分析功能对网络质量进行监视和分析。"
+      },
+      {
+        "section": "产品页",
+        "name": "开放平台",
+        "value": "同时，eSight提供灵活的开放平台，为企业量身打造自己的智能管理系统提供基础。"
+      }
+    ],
+    "summary": "华为支持站单独的 eSight Network 产品页把该软件写成面向企业敏捷网络园区和企业分支的运维管理系统，管理基础网络、华为网络设备和 WLAN，并用 iPCA、SLA 和网络流量分析监视网络质量。",
+    "basis": "产品页面包屑和标题是 eSight Network，与库内型号在忽略大小写后相同。展开后的介绍就是这三段，按原文抄入。特性描述、License 使用指导书和维护宝典标注客户账号可见，没有打开，所以没有网元数量或服务器配置。当前 eSight 25.3.0 的 5,000/20,000 网元指标属于另一产品页，没有写入。企业站 /products/esight/network-management 写的是「网络设备管理」，正文没有 eSight Network，也没有写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://support.huawei.cn/enterprise/zh/management-system/esight-network-pid-6725036",
+      "https://support.huawei.com/enterprise/zh/bulletins-product/esight-network-pid-PBI2-6725036",
+      "https://support.huawei.com/enterprise/en/bulletins-product/ENEWS2000003907",
+      "https://e.huawei.com/cn/products/esight/network-management"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00600",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "华为/HUAWEI",
+    "series": "iMaster",
+    "model": "iMaster NCE",
+    "disposition": "完全匹配",
+    "official_model": "iMaster NCE",
+    "source_kind": "官网",
+    "source_name": "华为",
+    "page_url": "https://e.huawei.com/cn/products/network-analysis",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品页",
+        "name": "定义",
+        "value": "iMaster NCE 自动驾驶网络管理与控制系统是集管理、控制、分析和 AI 智能功能于一体的网络自动化与智能化系统，实现了物理网络与商业意图的有效连接，向下实现全局网络的集中管理、控制和分析， 面向商业和业务意图使能资源云化、全生命周期自动化，以及数据分析驱动的智能闭环；向上提供开放网络API 与IT 快速集成。主要应用于数据中心、企业园区、企业专线、运营商网络等场景，让网络更加简单、智慧、 开放和安全，加速运营商及企业的业务转型和创新。"
+      },
+      {
+        "section": "产品页",
+        "name": "领先的技术",
+        "value": "管控析一体，实现意图驱动的业务自动化，实时感知网络状态并进行预测性维护"
+      },
+      {
+        "section": "产品页",
+        "name": "广泛的商用",
+        "value": "已在全球120+个国家部署，广泛应用于190+全球500强企业、2800+个数据中心等"
+      },
+      {
+        "section": "产品页",
+        "name": "开放的生态",
+        "value": "与第三方厂商和平台对接，与30+知名企业联合创新，构建可持续发展的产业生态"
+      },
+      {
+        "section": "English product page",
+        "name": "定义",
+        "value": "iMaster NCE is the “brain” of Huawei's Intent-Driven Network (IDN). It integrates the network management, control, and analysis functions. iMaster NCE consists of four engines: Intent Engine, Automation Engine, Analysis Engine, and Intelligence Engine."
+      }
+    ],
+    "summary": "华为企业业务产品页把该软件写成 iMaster NCE 自动驾驶网络管理与控制系统，集管理、控制、分析和 AI。英文页写它是意图驱动网络的 brain，并由 Intent、Automation、Analysis、Intelligence 四个引擎组成。",
+    "basis": "中文产品页首句产品名是 iMaster NCE，与库内型号在忽略大小写和首尾空白后相同。只抄这一页对 iMaster NCE 本身的四段，以及英文同题页对四个引擎的句子。页面后部「为您的业务选择最合适的产品」下列出的 iMaster NCE-Campus、Fabric、IP、FAN、T 和 NeoSight 是分产品介绍，没有写入。支持站 iMaster NCE 的产品描述 PDF 标注客户账号可见，未打开。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://e.huawei.com/cn/products/network-analysis",
+      "https://e.huawei.com/en/products/network-analysis",
+      "https://e.huawei.com/cn/news/ebg/2019/imaster-nce",
+      "https://support.huawei.com/enterprise/zh/optical-network-management-control-analysis/imaster-nce-pid-250957455"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00601",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "华为/HUAWEI",
+    "series": "iMaster",
+    "model": "iMaster NCE Lite",
+    "disposition": "完全匹配",
+    "official_model": "iMaster NCE Lite",
+    "source_kind": "官网",
+    "source_name": "华为",
+    "page_url": "https://support.huawei.cn/enterprise/zh/network-management-control-analysis/imaster-nce-lite-pid-250964775",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "产品页",
+        "name": "资料范围",
+        "value": "本页面从iMaster NCE Lite V100R020C10版本-V100R23C00版本发布跨域场景下的资料,如工程类安装文档、版本说明书等。"
+      },
+      {
+        "section": "产品页",
+        "name": "后续版本",
+        "value": "iMaster NCE Lite V100R023C10及之后版本资料请在iMaster NCE获取。"
+      },
+      {
+        "section": "产品页",
+        "name": "子域手册",
+        "value": "各子域的业务配置类手册请到各自发布路径获取："
+      },
+      {
+        "section": "产品页",
+        "name": "iMaster NCE-IP Lite",
+        "value": "iMaster NCE-IP Lite V100R020C10至V100R022C10版本：技术支持 > 网络管控&分析软件 > 广域自动驾驶网络管理控制系统 > iMaster NCE-IP Lite"
+      },
+      {
+        "section": "产品页",
+        "name": "iMaster NCE-IP Lite 后续版本",
+        "value": "iMaster NCE-IP Lite V100R023C00及之后版本: 技术支持 > 网络管控&分析软件 > 广域自动驾驶网络管理控制系统 > iMaster NCE-IP"
+      },
+      {
+        "section": "产品页",
+        "name": "iMaster NCE-T Lite",
+        "value": "iMaster NCE-T Lite：技术支持 > 光网络管控&分析软件 > 光传送自动驾驶网络管理控制系统 > iMaster NCE-T Lite"
+      },
+      {
+        "section": "产品页",
+        "name": "iMaster NCE-FAN Lite",
+        "value": "iMaster NCE-FAN Lite：技术支持 > NCE > 光接入自动驾驶网络管理控制系统 > iMaster NCE-FAN Lite"
+      }
+    ],
+    "summary": "华为支持站产品名是 iMaster NCE Lite。公开说明写本页发布 V100R020C10 到 V100R23C00 的跨域资料，V100R023C10 及之后改到 iMaster NCE 页获取；IP Lite、T Lite、FAN Lite 的业务配置手册在各自路径。",
+    "basis": "产品页面包屑与标题是 iMaster NCE Lite，与库内型号在忽略大小写后相同。字段只抄该页公开介绍。产品描述和服务器硬件配置规格标注客户账号可见，未打开，没有把 x86 或 Arm 文档标题写成 CPU、内存规格。iMaster NCE-Campus Lite 的园区部署示例地址属于另一产品名，没有写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://support.huawei.cn/enterprise/zh/network-management-control-analysis/imaster-nce-lite-pid-250964775",
+      "https://support.huawei.com/enterprise/zh/network-management-control-analysis/imaster-nce-lite-pid-250964775",
+      "https://support.huawei.cn/enterprise/zh/optical-network-management-control-analysis/imaster-nce-lite-pid-250964775",
+      "https://support.huawei.com/enterprise/zh/optical-network-management-control-analysis/imaster-nce-pid-250957455"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  }
+]
