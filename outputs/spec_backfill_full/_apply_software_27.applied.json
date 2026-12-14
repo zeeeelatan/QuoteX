@@ -1,0 +1,875 @@
+[
+  {
+    "standard_id": "SW-00697",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "迈普/MAIPU",
+    "series": "Maipu",
+    "model": "网络准入系统增强版（AAS-WIE）",
+    "disposition": "待核",
+    "official_model": "网络准入系统增强版（AAS-WIE）",
+    "source_kind": "官网",
+    "source_name": "迈普",
+    "page_url": "https://www.maipu.com.cn/Goods/Details/254",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "概述",
+        "name": "产品定义",
+        "value": "迈普网络准入系统增强版（Maipu AAS-WIE），提供用户接入、WiFi营销、业务数据分析、日志审计等功能，为中小企业提供WiFi营销一体化解决方案。"
+      },
+      {
+        "section": "概述",
+        "name": "认证技术",
+        "value": "准入系统支持当前主流的认证技术，包括802.1X认证、Web认证等，并支持WLAN场景下的SSID绑定、以及IP地址下发等特色认证绑定功能。"
+      },
+      {
+        "section": "概述",
+        "name": "认证方式",
+        "value": "准入系统提供短信、微信、微博、QQ、免认证等多种认证方式，解决用户快速上网问题，让更多用户可方便上网，同时为企业积累更多用户群，扩大后期营销价值。"
+      },
+      {
+        "section": "概述",
+        "name": "上网行为审计",
+        "value": "准入系统提供用户上网行为进行审计，可审计用户网站访问日志、搜索日志、聊天日志、邮件日志、社区日志、其它日志、NAT日志等；行为审计系统，提供公安部门后端系统非经对接功能，可向多家后端系统进行非经上网行为上报。"
+      },
+      {
+        "section": "概述",
+        "name": "统一认证",
+        "value": "支持基于全网无线和有线用户的统一认证和管理，跨区域漫游，实现基于用户/用户组进行授权，可实现用户通过有线、无线接入具有相同的认证账号和上网权限；支持账号自注册认证方式，可通过手机号码白名单自助设置账号密码，并且支持通过手机号码找回密码；支持短信认证的有效期设置和短信验证码的有效期设置，在短信认证有效期内，不用重新认证，在验证码有效期内，不用重新获取验证码。"
+      },
+      {
+        "section": "产品特征",
+        "name": "企业安全接入",
+        "value": "平台支持802.1x企业客户接入，完全兼容Radius协议（RFC2138，RFC2139，RFC2865，RFC2866），支持多厂商的网络访问服务设备。"
+      },
+      {
+        "section": "产品特征",
+        "name": "认证协议",
+        "value": "支持PAP认证、CHAP认证、EAP-MD5认证、EAP-PEAP认证、EAP-TLS认证、EAP-TTLS认证等多种认证方式。"
+      },
+      {
+        "section": "产品特征",
+        "name": "公安部证书",
+        "value": "Maipu AAS/V4.2通过了公安部销售准入审查，拥有互联网公共上网服务场所信息安全管理系统（无线接入前端）证书，可在全国范围进行销售，解决用户行为审计问题。"
+      },
+      {
+        "section": "产品特征",
+        "name": "非经后端对接",
+        "value": "支持同时向多家公安后端系统对接，支持对接后端系统连接状态、上报数据量呈现。"
+      },
+      {
+        "section": "产品规格",
+        "name": "无感知推送",
+        "value": "支持无感知认证广告页面推送控制，可配置为每次推送、每天首次推送；支持用户自定义无感知页推送面内容"
+      },
+      {
+        "section": "产品规格",
+        "name": "代理认证",
+        "value": "支持AD代理认证；支持LDAP代理认证；支持Radius代理认证"
+      },
+      {
+        "section": "产品规格",
+        "name": "分级分权",
+        "value": "支持多种管理角色管理，包括超级管理员、系统管理员、门户管理员、内容管理员、内容审核员等；各种系统角色支持按组织机构进行分级分权管理，即不同用户拥有不同区域、不同权限"
+      }
+    ],
+    "summary": "迈普产品页概述标题即网络准入系统增强版（AAS-WIE），提供 802.1X、Web、短信和第三方账号认证，并做上网行为审计与非经对接。订购表把 V1、V2 分成两台主机，规格未并成一条硬件配置。",
+    "basis": "概述标题“网络准入系统增强版（AAS-WIE）”与库内型号在忽略大小写和首尾空白后相同。浏览器标题多了厂商名“迈普网络准入系统增强版（AAS-WIE）”，正文另写“迈普网络准入系统增强版（Maipu AAS-WIE）”，这两处写入 alias，不改型号。产品规格表没有按主机拆列。订购信息里 Maipu AAS-WIE V1 是通用 1U、32G 内存，Maipu AAS-WIE V2 是 2U、Xeon、32G 内存，WIE-L-500 与 WIE-L-2000 是按天终端数的选配授权，这些兄弟订货行的数字没有写入。证书原文写的是 Maipu AAS/V4.2。无感知推送行末尾原文是“推送面内容”，按页面保留。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.maipu.com.cn/Goods/Details/254",
+      "https://www.maipu.com.cn/Goods/Search",
+      "https://www.maipu.com/"
+    ],
+    "alias": "迈普网络准入系统增强版（AAS-WIE）; 迈普网络准入系统增强版（Maipu AAS-WIE）",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "页面需要浏览器渲染，正文里没有看到型号"
+  },
+  {
+    "standard_id": "SW-00695",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "迈普/MAIPU",
+    "series": "Maipu",
+    "model": "迈普TAS流量审计分析系统",
+    "disposition": "待核",
+    "official_model": "迈普TAS流量审计分析系统",
+    "source_kind": "官网",
+    "source_name": "迈普",
+    "page_url": "https://www.maipu.com.cn/Goods/Details/1121",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "概述",
+        "name": "产品定义",
+        "value": "迈普TAS（Traffic Analysis System）流量审计分析系统是一套软硬一体数据分析设备，采取旁路方式部署，在不影响用户原有业务系统的情况下，通过高速抓取、存储和分析网络数据，对网络性能、应用性能等实施有效的检测与分析，迅速发现业务路径的性能问题，以全面、直观、量化的方式为IT管理、故障诊断、责任界定、运维评估、性能优化、资源分配、投资规划提供科学合理的决策依据。"
+      },
+      {
+        "section": "产品特征",
+        "name": "风险预警",
+        "value": "流量审计分析系统的风险预警功能是系统根据自动学习和手工指定的条件，在网络流量发生异常时，及时发出告警，通过Syslog、SNMP Trap和Email的方式将告警信息及时发送给相应的管理者。支持三种告警数据源："
+      },
+      {
+        "section": "产品特征",
+        "name": "告警数据源",
+        "value": "1. 流量特征建模：通过对常见异常流量的流量特征进行建模，实现对异常流量的发现和告警。\n2. 基线数据：自动学习历史分析数据，获得流量基线特征数据库，并以此为基准，发现流量异常变化的事件。\n3. 数据包特征：基于已知攻击手段的数据包特征字进行发现和告警，支持"
+      },
+      {
+        "section": "产品规格",
+        "name": "流量采集",
+        "value": "旁路采集：支持交换机镜像流量采集方式；支持分光器流量采集方式；支持网络分流器流量采集方式"
+      },
+      {
+        "section": "产品规格",
+        "name": "数据存储",
+        "value": "具备长时间、大容量的数据存储能力，能长期实时保存捕获的原始数据包、数据流、网络会话、应用日志等各种统计数据。同时具备快速的数据检索能力。"
+      },
+      {
+        "section": "产品规格",
+        "name": "报文去重",
+        "value": "能对重复镜像产生的重复报文进行去重"
+      },
+      {
+        "section": "产品规格",
+        "name": "视频协议",
+        "value": "满足GB/T28181、ONVIF标准（如SIP、RTP、RTSP等）的视频识别、审计，提取信令、数据中的各个字段，监控时延、抖动、丢包参数；"
+      },
+      {
+        "section": "产品规格",
+        "name": "内网应用",
+        "value": "支持不少于1000个用户私有应用的定义，包括但不限于：基于协议、源端口、源IP地址、目的端口、目的地址、域名、关键字等7种基本方式，IP地址需可指定单个、多个、子网；"
+      },
+      {
+        "section": "产品规格",
+        "name": "云内数据采集",
+        "value": "支持25台宿主机及其上所有虚拟机和容器的数据采集和检测分析能力。"
+      },
+      {
+        "section": "产品规格",
+        "name": "云内数据采集方式",
+        "value": "1）支持云上全流量数据包的采集能力，支持按需的数据包过滤、截断等能力\n2）支持采集到数据包后进行本地计算，并输出相关的网络及应用性能指标。\n兼容度：\n1）支持云平台、超融合及K8S容器平台的数据采集。\n2）支持在任意服务器架构及操作系统中安装Agent（包括：Linux、Windows、麒麟v10、统信等系统，Arm、X86、C86等CPU架构）"
+      },
+      {
+        "section": "产品规格",
+        "name": "默认交易模板",
+        "value": "默认配置DNS交易、MYSQL交易、MSSQL交易、SSL交易、HTTP交易、银联8583交易和radius交易模板"
+      },
+      {
+        "section": "组网应用",
+        "name": "处理能力",
+        "value": "支持1-80Gbps的线速数据存储和分析；"
+      }
+    ],
+    "summary": "迈普产品页标题就是迈普TAS流量审计分析系统，旁路做抓包、存储和性能分析。页面给出 1–80Gbps 的处理范围，并单列 MMC-TAS-1G 到 40G 的主机，那些主机的内存和硬盘没有抄到本行。",
+    "basis": "产品页标题与概述标题都是“迈普TAS流量审计分析系统”，与库内型号相同。正文括号里的英文名是 Traffic Analysis System。产品规格表没有按主机分列，抄的是这张表里的采集、存储、识别和云内采集。组网应用写“支持1-80Gbps的线速数据存储和分析”。同页“适配 TAS 性能”另有 MMC-TAS-1G、MMC-TAS-3G、MMC-TAS-5G、MMC-TAS-10G、MMC-TAS-20G、MMC-TAS-40G，各自行写了 CPU、内存、硬盘和接口，本行没有这些型号自己的列，那些数字不写入。该表没有 MMC-TAS-80G 一行。解决方案页 https://www.maipu.com.cn/JieJue/Details?id=1130 只把 TAS 写成可视化方案的后端，没有另一套型号规格。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.maipu.com.cn/Goods/Details/1121",
+      "https://www.maipu.com.cn/Goods/Search",
+      "https://www.maipu.com.cn/JieJue/Details?id=1130"
+    ],
+    "alias": "迈普TAS（Traffic Analysis System）流量审计分析系统",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "SW-00698",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "迈普/MAIPU",
+    "series": "Maipu ITMS",
+    "model": "Maipu ITMS 迈普综合运维管理",
+    "disposition": "待核",
+    "official_model": "Maipu ITMS 迈普综合运维管理",
+    "source_kind": "官网",
+    "source_name": "迈普",
+    "page_url": "https://www.maipu.com.cn/Goods/Details/1171",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "概述",
+        "name": "产品定义",
+        "value": "Maipu ITMS是一款管理各种基于IP的设备的平台，包括不限于服务器、数据库、存储、安全、网络等。通过一套设备解决客户对多种类型的产品的运维监控。主要优势是全面支持信创产品，可部署于信创平台，具备远超国内同类产品的纳管性能和纳管数量。"
+      },
+      {
+        "section": "概述",
+        "name": "配套组件",
+        "value": "Maipu ITMS还可配套资产管理、3D机房管理、工单管理等业务组件，用户可以高效便捷的监控自己的IT系统，提升业务效率，降低维护成本。"
+      },
+      {
+        "section": "产品特征",
+        "name": "监测范围",
+        "value": "Maipu ITMS专注对局域网、广域网和互联网上的应用系统、服务器和网络设备的故障监测和性能管理，是集中式、跨平台的综合系统管理软件，可以对网络设备、服务器、中间件、数据库、电子邮件、WEB系统、DNS电子商务等进行全面深入的监测管理。通过开放式的API接口和分布式实施方案，可满足各种规模的用户系统管理的需求。"
+      },
+      {
+        "section": "产品特征",
+        "name": "架构",
+        "value": "Maipu ITMS采用“云模式”的技术架构，使用中心节点的“中央控制平台”来进行任务的统一调度和展现，可以部署多台“云节点”进行任务的处理和数据的采集。这样在用户网络方便变化之后，能够利用Maipu ITMS的“云节点”快速扩展监控的范围。并且Maipu ITMS提供负载均衡、冗余热备的技术方案，保障运维监控平台的高可用性。"
+      },
+      {
+        "section": "产品特征",
+        "name": "采集方式",
+        "value": "监控开发工具采用纯C语言，专门为网管数据开发的数据库，Maipu ITMS运维平台运营维护系统采用高度模块化设计，支持AGENT代理、非代理、SNMP等多种数据采集方式，同时提供扩展接口，方便用户与其它系统管理软件实现无缝集成。"
+      },
+      {
+        "section": "综合网管功能规格表",
+        "name": "开发语言",
+        "value": "使用C++开发，监控更高效"
+      },
+      {
+        "section": "综合网管功能规格表",
+        "name": "体系架构",
+        "value": "采用BS架构，操作更便捷"
+      },
+      {
+        "section": "综合网管功能规格表",
+        "name": "服务器环境",
+        "value": "同时支持Windows和Linux平台上运行，支持单机部署、集群部署、分布式部署、异地容灾部署。"
+      },
+      {
+        "section": "综合网管功能规格表",
+        "name": "数据库",
+        "value": "自主研发BlueSky数据库，使系统的稳定性和安全性得到保障"
+      },
+      {
+        "section": "综合网管功能规格表",
+        "name": "监控能力",
+        "value": "支持海量监控，最大支持对数十万台设备"
+      },
+      {
+        "section": "综合网管功能规格表",
+        "name": "监控方式",
+        "value": "支持支持NetConf、YANG、Telemetry、Agent、WMI、Snmp、Telnet、SSH、IPMI、Syslog等多种数据采集方式进行主动或被动式监控"
+      },
+      {
+        "section": "综合网管功能规格表",
+        "name": "监控速率",
+        "value": "秒级监控，支持对海量的监控对象最快5秒的轮训速率"
+      }
+    ],
+    "summary": "迈普产品页的名称就是 Maipu ITMS 迈普综合运维管理，用来监控服务器、数据库、存储、安全设备和网络。规格表写 B/S、Windows 与 Linux、自研 BlueSky 数据库，纳管上限为数十万台，最快 5 秒轮询。",
+    "basis": "页面标题和概述标题都是“Maipu ITMS 迈普综合运维管理”，与库内型号相同。功能规格表是这一产品自己的表，没有再拆型号列。产品特征写“监控开发工具采用纯C语言”，规格表“开发语言”写“使用C++开发”，两句都按所在小节原文保留。规格表“监控方式”原文以“支持支持”起句，“监控速率”原文写“轮训”。英文站网管列表里的 Matrix Center、Maipu Managed Cloud 是别的产品，没有把它们的参数写进来。本页没有订购信息表。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.maipu.com.cn/Goods/Details/1171",
+      "https://www.maipu.com.cn/Goods/Search",
+      "https://www.maipu.com/Goods/AllList?code=10009200"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "SW-00699",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "迈普/MAIPU",
+    "series": "Maipu Matrix Center",
+    "model": "Maipu Matrix Center迈普综合业务管理中心产品",
+    "disposition": "待核",
+    "official_model": "Maipu Matrix Center迈普综合业务管理中心产品",
+    "source_kind": "官网",
+    "source_name": "迈普",
+    "page_url": "https://www.maipu.com.cn/Goods/Details/1216",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "概述",
+        "name": "产品定义",
+        "value": "迈普综合业务管理系统，提供快速部署、快速呈现、快速定位、快速预警、快速运维等一系列快速运维服务，对企业网络进行全方位的监控管理，保障业务正常运行。"
+      },
+      {
+        "section": "概述",
+        "name": "管理范围",
+        "value": "通过直观、易于使用的用户管理界面，提供有线、无线、安全、语音、全光PON一体化快速运维解决方案，提高用户网络管理效率，有效的降低网络运维成本。"
+      },
+      {
+        "section": "概述",
+        "name": "快速部署",
+        "value": "支持交换机、无线AP代理上线功能，完成平台配置后即可自动发现同一个二层网络中的所有交换机和无线AP自动上线，实现快速部署；支持移动APP运维，通过手机APP即可进行网设备的运维管理。"
+      },
+      {
+        "section": "产品特征",
+        "name": "批量配置",
+        "value": "提供批量命令下发功能，一键实现上千台配置下发，快速进行全网业务变更，满足快速变化的业务要求。"
+      },
+      {
+        "section": "产品规格",
+        "name": "性能监控",
+        "value": "1、支持对设备CPU利用率、内存利用率、温度情况、电源状态、风扇状态、接口流量，接口发送流量、接口接收流量进行监控\n2、支持设置各监控指标告警阀值，超过指标对应阀值时，可产生系统告警\n3、支持通过设置不同的性能阈值，生成包括紧急、重要、次要和提示4级不同级别的告警"
+      },
+      {
+        "section": "产品规格",
+        "name": "无线用户监控",
+        "value": "支持用户接入历史回溯，可回溯至少15天接入情况；支持通过用户账号、IP、MAC查询用户历史接入情况，并可查看用户历史丢包统计、信号强度、接入信道，接入速率等"
+      },
+      {
+        "section": "产品规格",
+        "name": "分流网络故障切换",
+        "value": "实时感知链路状况，单点设备链路故障时，自动进行流量路径切换；故障恢复时，可自动进行链路回切"
+      },
+      {
+        "section": "产品规格",
+        "name": "IP地址管理",
+        "value": "可对全网IP地址进行扫描分析，可统计IP地址使用状态，可呈现IP地址正常使用、非法使用、己分配等状态，可对IP地址进行分配、回收到管理操作"
+      },
+      {
+        "section": "产品规格",
+        "name": "软件特性",
+        "value": "支持CLI、Telnet、SSH等管理方式；支持SNMP v1/v2/v3、SNMP Traps、持MIB库；支持不低于3级网络设备管理分组；"
+      },
+      {
+        "section": "产品规格",
+        "name": "北向接口",
+        "value": "系统提供RESTful、Syslog等三种北向接口，可通过北向接口向上层系统提供告警、性能以及资源数据。"
+      },
+      {
+        "section": "产品规格",
+        "name": "运行环境",
+        "value": "支持在麒麟等国产操作系统上安装运行\n采用B/S架构"
+      },
+      {
+        "section": "订购信息",
+        "name": "Maipu Matrix Center",
+        "value": "迈普综合业务管理系统，提供基于业务视角的IT设施综合管理功能，支持对网络设备、安全设备、无线设备、语音、全光PON设备等资源进行统一监控、可视化管理。。"
+      }
+    ],
+    "summary": "中文产品页标题与库内型号一致，是有线、无线、安全、语音和全光 PON 的综合业务管理平台。规格写 B/S、可在麒麟上安装，告警分四级，无线用户接入至少可回溯 15 天。节点授权按 20/50/200/500 另售，没有写成标配容量。",
+    "basis": "概述标题“Maipu Matrix Center迈普综合业务管理中心产品”与库内型号逐字相同，Center 与“迈普”之间页面上也没有空格。订购信息的产品型号写成 Maipu Matrix Center，描述末尾原文是两个句号，记入 alias 和订购字段，不把库内型号改成短名。MMC-L-20、MMC-L-50、MMC-L-200、MMC-L-500 和 MMC-WSM 都标成可选授权，节点数没有收成这一行的容量。软件特性行原文是“持MIB库”，“己分配”“回收到管理操作”按页面保留。英文页 https://www.maipu.com/Goods/Details?id=779 的标题是 Matrix Center Platform，正文产品名是 Maipu Matrix Center，字段只取中文产品页。NetManager 是另一张产品页，没有混用。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.maipu.com.cn/Goods/Details/1216",
+      "https://www.maipu.com/Goods/Details?id=779",
+      "https://www.maipu.com/Goods/AllList?code=10009200"
+    ],
+    "alias": "Maipu Matrix Center",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "SW-00700",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "迈普/MAIPU",
+    "series": "Maipu NetManager",
+    "model": "Maipu NetManager 综合网管平台",
+    "disposition": "待核",
+    "official_model": "Maipu NetManager 综合网管平台",
+    "source_kind": "官网",
+    "source_name": "迈普",
+    "page_url": "https://www.maipu.com.cn/Goods/Details/221",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "概述",
+        "name": "产品定义",
+        "value": "迈普综合网管平台，提供快速部署、快速呈现、快速定位、快速预警、快速运维等一系列快速运维服务，对企业网络进行全方位的监控管理，保障业务正常运行。"
+      },
+      {
+        "section": "概述",
+        "name": "管理范围",
+        "value": "通过直观、易于使用的用户管理界面，提供有线、无线一体化快速运维解决方案，提高用户网络管理效率，有效的降低网络运维成本。"
+      },
+      {
+        "section": "产品特征",
+        "name": "批量配置",
+        "value": "提供批量命令下发功能，一键实现上千台配置下发，快速进行全网业务变更，满足快速变化的业务要求。"
+      },
+      {
+        "section": "产品规格",
+        "name": "网络发现",
+        "value": "支持根据IP地址、IP地址范围，进行网络设备发现"
+      },
+      {
+        "section": "产品规格",
+        "name": "连接关系",
+        "value": "支持基于设备的路由关系、转发关系，发现物理设备间的网络连接关系\n支持基于LLDP协议，发现物理设备间的网络连接关系"
+      },
+      {
+        "section": "产品规格",
+        "name": "链路告警",
+        "value": "支持对链路的状态、丢包、时延进行监控，超过设定阀值进行告警；支持对链路的历史监控数据进行查看"
+      },
+      {
+        "section": "产品规格",
+        "name": "报表类型",
+        "value": "支持设备资产报表、设备可用性报表、链路监控报表、故障告警报表输出"
+      },
+      {
+        "section": "产品规格",
+        "name": "权限管理",
+        "value": "支持按用户角色，对不同用户授予不同的操作、查看权限\n支持按机构（区域），对不同用户授予不同区域的管理权限，上级机构用户自动拥有下级机构的管理权限"
+      },
+      {
+        "section": "产品规格",
+        "name": "无线监控",
+        "value": "1 、支持分区域对无线热图进行规划，规划中可导入区域背景图片，可指定楼层障碍物位置，可指定AP安装位置\n2、无线热图可根据AP型号、AP位置、障碍物衰减情况，计算并呈现无线信号覆盖情况（可区分2.4G、5G进行信号）"
+      },
+      {
+        "section": "产品规格",
+        "name": "无线设备管理",
+        "value": "支持查看所有无线AC列表信息，并可查看AC详细工作作息及下属AP列表"
+      },
+      {
+        "section": "订购信息",
+        "name": "Maipu NetManager",
+        "value": "迈普综合网管系统，有线无线一体化基础网络管理，内含有线网络管理功能"
+      },
+      {
+        "section": "订购信息",
+        "name": "NM-WlanManager",
+        "value": "无线业务管理功能许可，用于管理AC和AP"
+      }
+    ],
+    "summary": "概述标题就是 Maipu NetManager 综合网管平台，做有线无线一体的网络监控、拓扑、告警和报表。订购表把基础软件标成必选，无线许可 NM-WlanManager 标成可选。",
+    "basis": "概述标题“Maipu NetManager 综合网管平台”与库内型号相同。浏览器标题写成“Maipu NetManager 迈普综合网管平台”，订购型号写成 Maipu NetManager，这两处放入 alias，不改库内型号。规格表是这一产品自己的指标，没有按许可拆列。NM-L-50 到 NM-L-1000 是节点数量许可，Maipu Hardware Server 是可选服务器，这些行的数量和硬件没有写入。无线热图写在产品规格里，订购信息同时把 NM-WlanManager 标为可选，两处都按原文保留。无线设备管理行原文是“详细工作作息”。Matrix Center 是另一产品页，字段没有从那边抄。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.maipu.com.cn/Goods/Details/221",
+      "https://www.maipu.com.cn/Goods/Search",
+      "https://www.maipu.com/Goods/Details?id=779"
+    ],
+    "alias": "Maipu NetManager 迈普综合网管平台; Maipu NetManager",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "页面需要浏览器渲染，正文里没有看到型号"
+  },
+  {
+    "standard_id": "SW-00304",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "阿帕奇软件基金会/Apache",
+    "series": "Active MQ",
+    "model": "Active MQ",
+    "disposition": "写法偏差改名",
+    "official_model": "ActiveMQ",
+    "source_kind": "官网",
+    "source_name": "Apache ActiveMQ",
+    "page_url": "https://activemq.apache.org/",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "首页",
+        "name": "产品定义",
+        "value": "Apache ActiveMQ® is the most popular open source, multi-protocol, Java-based message broker. It supports industry standard protocols so users get the benefits of client choices across a broad range of languages and platforms. Connect from clients written in JavaScript, C, C++, Python, .Net, and more. Integrate your multi-platform applications using the ubiquitous AMQP protocol. Exchange messages between your web applications using STOMP over websockets. Manage your IoT devices using MQTT. Support your existing JMS infrastructure and beyond. ActiveMQ offers the power and flexibility to support any messaging use-case."
+      },
+      {
+        "section": "ActiveMQ",
+        "name": "架构",
+        "value": "Long established, endlessly pluggable architecture serving many generations of applications."
+      },
+      {
+        "section": "ActiveMQ",
+        "name": "JMS",
+        "value": "Partial Jakarta Messaging 3.1 & JMS 2.0 support and full JMS 1.1 support + full client implementation including JNDI"
+      },
+      {
+        "section": "ActiveMQ",
+        "name": "高可用",
+        "value": "High availability using shared storage"
+      },
+      {
+        "section": "ActiveMQ",
+        "name": "寻址",
+        "value": "Familiar JMS-based addressing model"
+      },
+      {
+        "section": "ActiveMQ",
+        "name": "网络",
+        "value": "Network of brokers for distributing load"
+      },
+      {
+        "section": "ActiveMQ",
+        "name": "持久化",
+        "value": "KahaDB & JDBC options for persistence"
+      },
+      {
+        "section": "News",
+        "name": "ActiveMQ 6.4.0",
+        "value": "ActiveMQ 6.4.0 is a new milestone in the project, starting the 6.4.x series"
+      },
+      {
+        "section": "News",
+        "name": "新闻日期",
+        "value": "ActiveMQ 6.4.0 Release: Oct 27th, 2026\nActiveMQ 6.3.3 Release: Oct 27th, 2026\nActiveMQ 5.19.12 Release: Oct 27th, 2026"
+      },
+      {
+        "section": "News",
+        "name": "ActiveMQ 5.19.12",
+        "value": "Maintenance release on the 5.19.x series."
+      },
+      {
+        "section": "页脚",
+        "name": "许可",
+        "value": "Licensed under Apache License 2.0."
+      },
+      {
+        "section": "首页",
+        "name": "Artemis",
+        "value": "Looking for Artemis? See the news."
+      }
+    ],
+    "summary": "官网产品名是 ActiveMQ，也写作 Apache ActiveMQ，是多协议 Java 消息代理，支持 AMQP、STOMP、MQTT 和 JMS。首页三则新闻 6.4.0、6.3.3、5.19.12 的日期都是 Oct 27th, 2026，链接都在 Classic 下载路径。许可为 Apache License 2.0。",
+    "basis": "页面标题是 ActiveMQ，正文产品名是 Apache ActiveMQ。库内 Active MQ 与 ActiveMQ 的差别只是 Active 和 MQ 之间的空格，按写法偏差把官网型号记为 ActiveMQ，原型号写入 alias。6.4.0、6.3.3、5.19.12 三则新闻的链接分别是 /components/classic/download/classic-06-04-00、classic-06-03-03、classic-05-19-12，和同页 “Find out more” 一样指向 Classic。每张新闻卡片的日期原文都是 Oct 27th, 2026。首页另有一句 “Looking for Artemis? See the news.”，没有把 Artemis 的参数写进本行。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://activemq.apache.org/",
+      "https://activemq.apache.org/components/classic/download/classic-06-04-00"
+    ],
+    "alias": "Active MQ; Apache ActiveMQ",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "ActiveMQ",
+    "alias_written": "Active MQ; Apache ActiveMQ",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 44987,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00305",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "阿帕奇软件基金会/Apache",
+    "series": "Apache",
+    "model": "Apache",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网同时用 Apache 指软件基金会，也在 HTTP Server 下载页把 Apache 写成 httpd 的简称。库内另有一行 Apache HTTP Server，这一行没有改名，也没有写入规格。",
+    "basis": "https://www.apache.org/ 的标题是 Welcome to The Apache Software Foundation，正文产品名是 The Apache® Software Foundation (ASF)，并给出 290+ Open Source Projects、1300+ Software Releases、10200+ Committers、1190+ Members。这是基金会，不是名为 Apache 的单一软件。https://httpd.apache.org/download.cgi 写 release of version 2.4.72 of the Apache HTTP Server (\"Apache\" and \"httpd\")，把 Apache 用作 HTTP Server 的简称。库内 Apache 与 Apache HTTP Server 的差别是少了 HTTP Server，不是大小写、空格、连字符、全半角，也不是同一代 Gen/V 写法或订货码前后缀，不改名。同批 SW-00306 单独对应 Apache HTTP Server，HTTP Server 的版本、模块和许可不写入本行，基金会的项目数也不写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.apache.org/",
+      "https://www.apache.org/foundation/",
+      "https://httpd.apache.org/",
+      "https://httpd.apache.org/download.cgi"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "SW-00306",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "阿帕奇软件基金会/Apache",
+    "series": "Apache HTTP Server",
+    "model": "Apache HTTP Server",
+    "disposition": "完全匹配",
+    "official_model": "Apache HTTP Server",
+    "source_kind": "官网",
+    "source_name": "Apache HTTP Server Project",
+    "page_url": "https://httpd.apache.org/",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Apache HTTP Server",
+        "name": "产品定义",
+        "value": "A fast, reliable, and extensible open-source web server for modern operating systems. Apache httpd powers everything from personal sites to mission-critical production infrastructure with:"
+      },
+      {
+        "section": "Apache HTTP Server",
+        "name": "Flexible configuration",
+        "value": "Flexible configuration — .htaccess per-directory config, virtual hosts, dynamic module loading"
+      },
+      {
+        "section": "Apache HTTP Server",
+        "name": "Security",
+        "value": "Security — TLS/SSL, authentication modules, fine-grained access control"
+      },
+      {
+        "section": "Apache HTTP Server",
+        "name": "Performance",
+        "value": "Performance — Multi-processing (MPMs), HTTP/2, content caching, reverse proxy"
+      },
+      {
+        "section": "Apache HTTP Server",
+        "name": "Extensibility",
+        "value": "Extensibility — 100+ modules for rewriting, proxying, load balancing, scripting, and more"
+      },
+      {
+        "section": "Apache HTTP Server",
+        "name": "Portability",
+        "value": "Portability — runs on Linux, Windows, macOS, and most Unix-like systems"
+      },
+      {
+        "section": "Apache HTTP Server",
+        "name": "所属",
+        "value": "The Apache HTTP Server is a project of The Apache Software Foundation."
+      },
+      {
+        "section": "Apache httpd 2.4.72 Released",
+        "name": "当前版本",
+        "value": "The Apache Software Foundation and the Apache HTTP Server Project are pleased to announce the release of version 2.4.72 of the Apache HTTP Server (\"httpd\")."
+      },
+      {
+        "section": "Apache httpd 2.4.72 Released",
+        "name": "发布日期",
+        "value": "Apache httpd 2.4.72 Released 2026-12-09"
+      },
+      {
+        "section": "Apache httpd 2.4.72 Released",
+        "name": "稳定分支",
+        "value": "This latest release from the 2.4.x stable branch represents the best available version of Apache HTTP Server."
+      },
+      {
+        "section": "Apache httpd 2.4.72 Released",
+        "name": "TLS 1.3",
+        "value": "Apache HTTP Server version 2.4.43 or newer is required in order to operate a TLS 1.3 web server with OpenSSL 1.1.1."
+      },
+      {
+        "section": "Apache httpd 2.2 End-of-Life",
+        "name": "2.2",
+        "value": "Apache httpd 2.2 is end-of-life. The final release was 2.2.34 (July 2017). No further patches, bug fixes, or security updates will be provided. Users should upgrade to 2.4.x."
+      }
+    ],
+    "summary": "官网标题就是 Apache HTTP Server，也写作 httpd。当前稳定版是 2.4.72，发布日期 2026-12-09；2.2 已停止维护，最后版本 2.2.34（2017 年 7 月）。运行 TLS 1.3 需要 2.4.43 或更新版本配合 OpenSSL 1.1.1。",
+    "basis": "首页标题 Apache HTTP Server 与库内型号在忽略大小写后相同。首页公告把该版本写成 Apache HTTP Server (\"httpd\")。下载页另写 Apache HTTP Server (\"Apache\" and \"httpd\")，并把 2.4.72 标成 latest GA release of the new generation 2.4.x branch，发布日同样是 2026-12-09。httpd 和 Apache 这两个简称写入 alias，不改型号。2.4.43 的 TLS 要求按首页原文保留，没有改成下载页的措辞。许可页标题是 The Apache License, Version 2.0，正文日期是 Version 2.0, January 2004；本行 12 个字段已用版本和能力占满，许可没有再列一条。Windows 安装包页面写由第三方提供，没有把第三方构建写成官方发行包。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://httpd.apache.org/",
+      "https://httpd.apache.org/download.cgi",
+      "https://httpd.apache.org/docs/2.4/license.html"
+    ],
+    "alias": "httpd; Apache",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "Apache HTTP Server",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 44988,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00307",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "阿帕奇软件基金会/Apache",
+    "series": "Dubbo",
+    "model": "Dubbo",
+    "disposition": "完全匹配",
+    "official_model": "Dubbo",
+    "source_kind": "官网",
+    "source_name": "Apache Dubbo",
+    "page_url": "https://dubbo.apache.org/en/",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "首页",
+        "name": "定位",
+        "value": "A Cloud-Native Microservice Framework"
+      },
+      {
+        "section": "首页",
+        "name": "能力",
+        "value": "Build apps with built-in rpc, traffic management, security, observability support that can deploy on kubernetes and vm."
+      },
+      {
+        "section": "首页",
+        "name": "语言",
+        "value": "Choose your favourite language and dive in\nJava Go Node.js Web Rust"
+      },
+      {
+        "section": "Why Dubbo?",
+        "name": "Easy To Use",
+        "value": "Unified microservice development paradigm with multi-language SDK support. Supporting any protocol from HTTP/2, gRPC, REST, Thrift, to TCP."
+      },
+      {
+        "section": "Why Dubbo?",
+        "name": "Service Governance",
+        "value": "Built-in traffic management policies such as service discovery, load balancing, and routing. Rich ecosystem with tracing, circuit break, transaction, logging, metrics, service mesh, and visualized console integrations."
+      },
+      {
+        "section": "Why Dubbo?",
+        "name": "High Performance",
+        "value": "Making the Alibaba Global Shopping Festival possible by supporting millions of instances and trillions of calls every year, it’s designed as low-latency, high-throughput, and high-scalability in the first place."
+      },
+      {
+        "section": "Core Features",
+        "name": "Service Discovery",
+        "value": "Dubbo provides a high-performance, scalable service discovery mechanism designed for clusters with millions of instances. It offers default registry center adapters like Nacos and Zookeeper and supports custom extensions."
+      },
+      {
+        "section": "Core Features",
+        "name": "Multi-language SDK",
+        "value": "Provides multi-language SDK implementations such as Java, Golang, Rust, Node.js, Python, etc., supporting language-agnostic service definitions based on IDL and data encoding based on Protobuf and JSON."
+      },
+      {
+        "section": "Core Features",
+        "name": "Communication Protocols",
+        "value": "Supports any communication protocol such as HTTP/2, gRPC, TCP, REST, etc. Switching protocols only requires modifying one line of configuration, and supports multi-protocol publishing on a single port."
+      },
+      {
+        "section": "Core Features",
+        "name": "Flexible Deployment Modes",
+        "value": "Start the service governance system with one click, shielding the complexity of cross-platform microservice infrastructure, and supporting various deployment modes such as virtual machines, Docker, Kubernetes, and service mesh."
+      },
+      {
+        "section": "Core Features",
+        "name": "Authentication and Authorization",
+        "value": "Supports TLS-based transport link authentication and encrypted communication, as well as request identity-based permission verification, helping to build a zero-trust distributed microservice system."
+      },
+      {
+        "section": "页脚",
+        "name": "名称",
+        "value": "Apache Dubbo, Dubbo, Apache, the Apache feather logo, and the Apache Dubbo project logo are either registered trademarks or trademarks of The Apache Software Foundation in the United States and other countries."
+      }
+    ],
+    "summary": "Apache Dubbo 英文首页把产品称为 Dubbo，也写作 Apache Dubbo，是云原生微服务框架。注册中心默认适配 Nacos 和 Zookeeper，协议包括 HTTP/2、gRPC、TCP 和 REST，可部署在虚拟机、Docker、Kubernetes 和服务网格上。",
+    "basis": "页眉品牌和 og:title 都是 Apache Dubbo，页脚商标句把 Dubbo 与 Apache Dubbo 并列。库内型号 Dubbo 与去掉基金会前缀后的产品名一致，按完全匹配，不改名，Apache Dubbo 写入 alias。字段抄自 https://dubbo.apache.org/en/ 首页可见正文。High Performance 小节标题原文在 Performance 与 Designed 之间用了全角逗号，标题未单独成字段。页脚 License 链到 https://www.apache.org/licenses/，正文没有写出版本号，许可没有写入。中文站 hreflang 指向 https://dubbo.apache.org/zh-cn/，本行没有改用中文站的句子。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://dubbo.apache.org/en/",
+      "https://dubbo.apache.org/zh-cn/",
+      "https://www.apache.org/licenses/"
+    ],
+    "alias": "Apache Dubbo",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "Dubbo",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 44989,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00308",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "阿帕奇软件基金会/Apache",
+    "series": "Hadoop",
+    "model": "Hadoop",
+    "disposition": "完全匹配",
+    "official_model": "Hadoop",
+    "source_kind": "官网",
+    "source_name": "Apache Hadoop",
+    "page_url": "https://hadoop.apache.org/",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "首页",
+        "name": "项目",
+        "value": "The Apache® Hadoop® project develops open-source software for reliable, scalable, distributed computing."
+      },
+      {
+        "section": "首页",
+        "name": "软件库",
+        "value": "The Apache Hadoop software library is a framework that allows for the distributed processing of large data sets across clusters of computers using simple programming models. It is designed to scale up from single servers to thousands of machines, each offering local computation and storage. Rather than rely on hardware to deliver high-availability, the library itself is designed to detect and handle failures at the application layer, so delivering a highly-available service on top of a cluster of computers, each of which may be prone to failures."
+      },
+      {
+        "section": "Latest news",
+        "name": "Release 3.5.0 available",
+        "value": "Release 3.5.0 available 2026 Apr 2"
+      },
+      {
+        "section": "Latest news",
+        "name": "3.5 线",
+        "value": "This is the first stable release of Apache Hadoop 3.5 line."
+      },
+      {
+        "section": "Latest news",
+        "name": "相对 3.4",
+        "value": "It contains 485 bug fixes, improvements and enhancements since 3.4."
+      },
+      {
+        "section": "Latest news",
+        "name": "相对 3.4.3",
+        "value": "For details of 485 bug fixes, improvements, and other enhancements since the previous 3.4.3 release, please check release notes and changelog."
+      },
+      {
+        "section": "Latest news",
+        "name": "Release 3.4.3 available",
+        "value": "Release 3.4.3 available 2026 Feb 24"
+      },
+      {
+        "section": "Latest news",
+        "name": "升级建议",
+        "value": "Users of Apache Hadoop 3.4.2 and earlier should upgrade to this release."
+      },
+      {
+        "section": "Modules",
+        "name": "Hadoop Common",
+        "value": "Hadoop Common: The common utilities that support the other Hadoop modules."
+      },
+      {
+        "section": "Modules",
+        "name": "HDFS",
+        "value": "Hadoop Distributed File System (HDFS™): A distributed file system that provides high-throughput access to application data."
+      },
+      {
+        "section": "Modules",
+        "name": "Hadoop YARN",
+        "value": "Hadoop YARN: A framework for job scheduling and cluster resource management."
+      },
+      {
+        "section": "Modules",
+        "name": "Hadoop MapReduce",
+        "value": "Hadoop MapReduce: A YARN-based system for parallel processing of large data sets."
+      }
+    ],
+    "summary": "Apache Hadoop 首页把产品称为 Hadoop，也写作 Apache Hadoop。它是跨集群做分布式计算的框架，模块为 Hadoop Common、HDFS、YARN 和 MapReduce。首页把 3.5.0 标成 3.5 线的第一个稳定版，日期是 2026 Apr 2。",
+    "basis": "首页可见标题是 Apache Hadoop，第一句是 The Apache® Hadoop® project。库内型号 Hadoop 与去掉基金会前缀和注册商标符号后的产品名一致，按完全匹配，不改名，Apache Hadoop 写入 alias。模块四条来自首页 “The project includes these modules”，没有把同页 Related projects 里的 Hive、HBase、Spark 写成 Hadoop 自己的模块。文档菜单还列出 3.4.3、3.3.6 和 2.10.2。打开 https://hadoop.apache.org/docs/stable/ 时页面版本是 Apache Hadoop 3.3.5，Last Published 为 2023-03-15，比首页 3.5.0 旧，那本手册里的安装要求没有写入。3.4.3 新闻里 AWS SDK bundle 2.35.4 是 s3a 连接器的外置依赖，不是 Hadoop 本体版本，没有写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://hadoop.apache.org/",
+      "https://hadoop.apache.org/docs/stable/",
+      "https://www.apache.org/licenses"
+    ],
+    "alias": "Apache Hadoop",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "Hadoop",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 44990,
+    "miss_reason": ""
+  }
+]

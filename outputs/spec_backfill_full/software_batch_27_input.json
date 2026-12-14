@@ -1,0 +1,82 @@
+[
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00697",
+    "manufacturer": "迈普/MAIPU",
+    "series": "Maipu",
+    "model": "网络准入系统增强版（AAS-WIE）"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00695",
+    "manufacturer": "迈普/MAIPU",
+    "series": "Maipu",
+    "model": "迈普TAS流量审计分析系统"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00698",
+    "manufacturer": "迈普/MAIPU",
+    "series": "Maipu ITMS",
+    "model": "Maipu ITMS 迈普综合运维管理"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00699",
+    "manufacturer": "迈普/MAIPU",
+    "series": "Maipu Matrix Center",
+    "model": "Maipu Matrix Center迈普综合业务管理中心产品"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00700",
+    "manufacturer": "迈普/MAIPU",
+    "series": "Maipu NetManager",
+    "model": "Maipu NetManager 综合网管平台"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00304",
+    "manufacturer": "阿帕奇软件基金会/Apache",
+    "series": "Active MQ",
+    "model": "Active MQ"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00305",
+    "manufacturer": "阿帕奇软件基金会/Apache",
+    "series": "Apache",
+    "model": "Apache"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00306",
+    "manufacturer": "阿帕奇软件基金会/Apache",
+    "series": "Apache HTTP Server",
+    "model": "Apache HTTP Server"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00307",
+    "manufacturer": "阿帕奇软件基金会/Apache",
+    "series": "Dubbo",
+    "model": "Dubbo"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00308",
+    "manufacturer": "阿帕奇软件基金会/Apache",
+    "series": "Hadoop",
+    "model": "Hadoop"
+  }
+]
