@@ -1,0 +1,206 @@
+{
+  "manufacturer": "施耐德/Schneider",
+  "series": "SmartUPS",
+  "items": [
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03532",
+      "manufacturer": "施耐德/Schneider",
+      "series": "SmartUPS",
+      "model": "SMTL1500RMI3UC"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03504",
+      "manufacturer": "施耐德/Schneider",
+      "series": "SmartUPS",
+      "model": "SMX1500RMI2U"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-05582",
+      "manufacturer": "施耐德/Schneider",
+      "series": "SmartUPS",
+      "model": "SMX3000RMHV2U"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03503",
+      "manufacturer": "施耐德/Schneider",
+      "series": "SmartUPS",
+      "model": "SMX750C"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03480",
+      "manufacturer": "施耐德/Schneider",
+      "series": "SmartUPS",
+      "model": "SU5000UXICH"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03481",
+      "manufacturer": "施耐德/Schneider",
+      "series": "SmartUPS",
+      "model": "SU5000UXINET"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03479",
+      "manufacturer": "施耐德/Schneider",
+      "series": "SmartUPS",
+      "model": "SU700INET"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03511",
+      "manufacturer": "施耐德/Schneider",
+      "series": "SmartUPS",
+      "model": "SUA1000ICH"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03512",
+      "manufacturer": "施耐德/Schneider",
+      "series": "SmartUPS",
+      "model": "SUA1000ICH-45"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03510",
+      "manufacturer": "施耐德/Schneider",
+      "series": "SmartUPS",
+      "model": "SUA1000R2ICH"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03513",
+      "manufacturer": "施耐德/Schneider",
+      "series": "SmartUPS",
+      "model": "SUA1000RMI1U"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03514",
+      "manufacturer": "施耐德/Schneider",
+      "series": "SmartUPS",
+      "model": "SUA1000RMI2U"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03516",
+      "manufacturer": "施耐德/Schneider",
+      "series": "SmartUPS",
+      "model": "SUA1000UXICH"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03515",
+      "manufacturer": "施耐德/Schneider",
+      "series": "SmartUPS",
+      "model": "SUA1000XLI"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03518",
+      "manufacturer": "施耐德/Schneider",
+      "series": "SmartUPS",
+      "model": "SUA1500ICH"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03519",
+      "manufacturer": "施耐德/Schneider",
+      "series": "SmartUPS",
+      "model": "SUA1500ICH-45"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03517",
+      "manufacturer": "施耐德/Schneider",
+      "series": "SmartUPS",
+      "model": "SUA1500R2ICH"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03520",
+      "manufacturer": "施耐德/Schneider",
+      "series": "SmartUPS",
+      "model": "SUA1500RMI2U"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03522",
+      "manufacturer": "施耐德/Schneider",
+      "series": "SmartUPS",
+      "model": "SUA2200ICH"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03521",
+      "manufacturer": "施耐德/Schneider",
+      "series": "SmartUPS",
+      "model": "SUA2200R2ICH"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03523",
+      "manufacturer": "施耐德/Schneider",
+      "series": "SmartUPS",
+      "model": "SUA2200RMI2U"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03524",
+      "manufacturer": "施耐德/Schneider",
+      "series": "SmartUPS",
+      "model": "SUA2200RMXLI3U"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03525",
+      "manufacturer": "施耐德/Schneider",
+      "series": "SmartUPS",
+      "model": "SUA2200UXICH"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03527",
+      "manufacturer": "施耐德/Schneider",
+      "series": "SmartUPS",
+      "model": "SUA3000ICH"
+    },
+    {
+      "library": "动环",
+      "device_category": "动环",
+      "standard_id": "FAC-03526",
+      "manufacturer": "施耐德/Schneider",
+      "series": "SmartUPS",
+      "model": "SUA3000R2ICH"
+    }
+  ]
+}

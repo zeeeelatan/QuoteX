@@ -1,0 +1,2331 @@
+[
+  {
+    "standard_id": "FAC-03532",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SMTL1500RMI3UC",
+    "disposition": "完全匹配",
+    "official_model": "SMTL1500RMI3UC",
+    "source_kind": "官网",
+    "source_name": "Schneider Electric 全球",
+    "page_url": "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SMTL1500RMI3UC_DATASHEET_WW_en-GB.pdf&p_Reference=SMTL1500RMI3UC_DATASHEET",
+    "pdf_url": "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SMTL1500RMI3UC_DATASHEET_WW_en-GB.pdf&p_Reference=SMTL1500RMI3UC_DATASHEET",
+    "fields": [
+      {
+        "section": "Main",
+        "name": "Rated power in W",
+        "value": "1350 W"
+      },
+      {
+        "section": "Main",
+        "name": "Rated power in VA",
+        "value": "1500 VA"
+      },
+      {
+        "section": "Main",
+        "name": "UPS type",
+        "value": "Line interactive"
+      },
+      {
+        "section": "Main",
+        "name": "Main Input Voltage",
+        "value": "230 V AC 1 phase"
+      },
+      {
+        "section": "Main",
+        "name": "Output voltage",
+        "value": "230 V AC 1 phase"
+      },
+      {
+        "section": "Main",
+        "name": "Input Connection Type",
+        "value": "IEC 60320 C14"
+      },
+      {
+        "section": "Main",
+        "name": "Output connection type",
+        "value": "6 IEC 60320 C13"
+      },
+      {
+        "section": "Main",
+        "name": "Input voltage limits",
+        "value": "151...302 V adjustable 160...280 V"
+      },
+      {
+        "section": "Main",
+        "name": "Wave type",
+        "value": "Sine wave"
+      },
+      {
+        "section": "Complementary",
+        "name": "Battery type",
+        "value": "Li-Ion (Lithium-Ion) internal included"
+      },
+      {
+        "section": "Complementary",
+        "name": "Number of rack unit",
+        "value": "3U"
+      },
+      {
+        "section": "Complementary",
+        "name": "Net weight",
+        "value": "19.5 Kg"
+      }
+    ],
+    "summary": "施耐德全球产品数据表页眉为 SMTL1500RMI3UC，APC Smart-UPS, Line Interactive, 1500VA, Lithium-ion, Rackmount 3U, 230V, 6x IEC C13 outlets, SmartConnect Port+SmartSlot, Short Depth, AVR, LCD。",
+    "basis": "施耐德全球产品数据表 SMTL1500RMI3UC_DATASHEET_WW_en-GB.pdf 页眉型号为 SMTL1500RMI3UC，与库内型号一致。字段按该表原文抄录。锂电短深系列彩页的规格表也有该型号自己的列；本次字段取自该型号产品数据表，不从彩页其他列抄。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://download.se.com/files?p_Doc_Ref=Smart-UPS_Li-ion_ShortDepth_EN&p_File_Name=c3eaeda2d128518028ed83f2ecc0ffd109b696aeecf261b1e2872f7a5387.pdf&p_enDocType=Brochure",
+      "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SMTL1500RMI3UC_DATASHEET_WW_en-GB.pdf&p_Reference=SMTL1500RMI3UC_DATASHEET",
+      "https://www.se.com/ww/en/product/SMTL1500RMI3UC/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "SMTL1500RMI3UC",
+    "alias_written": "",
+    "pdf_filename": "动环-施耐德/files.pdf",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "spec_product_id": 45108,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "FAC-03504",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SMX1500RMI2U",
+    "disposition": "完全匹配",
+    "official_model": "SMX1500RMI2U",
+    "source_kind": "官网",
+    "source_name": "Schneider Electric 全球",
+    "page_url": "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SMX1500RMI2U_DATASHEET_WW_en-GB.pdf&p_Reference=SMX1500RMI2U_DATASHEET",
+    "pdf_url": "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SMX1500RMI2U_DATASHEET_WW_en-GB.pdf&p_Reference=SMX1500RMI2U_DATASHEET",
+    "fields": [
+      {
+        "section": "Main",
+        "name": "Rated power in W",
+        "value": "1200 W"
+      },
+      {
+        "section": "Main",
+        "name": "Rated power in VA",
+        "value": "1500 VA"
+      },
+      {
+        "section": "Main",
+        "name": "UPS type",
+        "value": "Line interactive"
+      },
+      {
+        "section": "Main",
+        "name": "Main Input Voltage",
+        "value": "230 V AC 1 phase"
+      },
+      {
+        "section": "Main",
+        "name": "Output voltage",
+        "value": "230 V AC 1 phase"
+      },
+      {
+        "section": "Main",
+        "name": "Input Connection Type",
+        "value": "IEC 60320 C14"
+      },
+      {
+        "section": "Main",
+        "name": "Output connection type",
+        "value": "8 IEC 60320 C13 2 IEC Jumpers"
+      },
+      {
+        "section": "Main",
+        "name": "Input voltage limits",
+        "value": "151...302 V adjustable 160...286 V"
+      },
+      {
+        "section": "Main",
+        "name": "Wave type",
+        "value": "Sine wave"
+      },
+      {
+        "section": "Complementary",
+        "name": "Battery type",
+        "value": "Lead-acid internal included"
+      },
+      {
+        "section": "Complementary",
+        "name": "Number of rack unit",
+        "value": "2U"
+      },
+      {
+        "section": "Complementary",
+        "name": "Net weight",
+        "value": "24.82 Kg"
+      }
+    ],
+    "summary": "施耐德全球产品数据表页眉为 SMX1500RMI2U，APC Smart-UPS X, Line Interactive, 1500VA, Rack/tower convertible 2U, 230V, 8x C13 IEC, SmartSlot, Extended runtime。",
+    "basis": "施耐德全球产品数据表 SMX1500RMI2U_DATASHEET_WW_en-GB.pdf 页眉型号为 SMX1500RMI2U，与库内型号一致。字段按该表原文抄录。Smart-UPS LCD 230V 系列彩页 Extended Run 表有 SMX1500RMI2U 自己的列。本次字段取自该型号产品数据表，不从相邻列抄。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://download.se.com/files?p_Doc_Ref=SPD_VAGL-B3SP67_EN&p_File_Name=VAGL-B3SP67_R0_EN.pdf&p_enDocType=Brochure",
+      "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SMX1500RMI2U_DATASHEET_WW_en-GB.pdf&p_Reference=SMX1500RMI2U_DATASHEET",
+      "https://www.se.com/ww/en/product/SMX1500RMI2U/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "SMX1500RMI2U",
+    "alias_written": "",
+    "pdf_filename": "动环-施耐德/files.pdf",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "spec_product_id": 45109,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "FAC-05582",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SMX3000RMHV2U",
+    "disposition": "完全匹配",
+    "official_model": "SMX3000RMHV2U",
+    "source_kind": "官网",
+    "source_name": "Schneider Electric 全球",
+    "page_url": "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SMX3000RMHV2U_DATASHEET_WW_en-GB.pdf&p_Reference=SMX3000RMHV2U_DATASHEET",
+    "pdf_url": "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SMX3000RMHV2U_DATASHEET_WW_en-GB.pdf&p_Reference=SMX3000RMHV2U_DATASHEET",
+    "fields": [
+      {
+        "section": "Main",
+        "name": "Rated power in W",
+        "value": "2700 W"
+      },
+      {
+        "section": "Main",
+        "name": "Rated power in VA",
+        "value": "3000 VA"
+      },
+      {
+        "section": "Main",
+        "name": "UPS type",
+        "value": "Line interactive"
+      },
+      {
+        "section": "Main",
+        "name": "Main Input Voltage",
+        "value": "208 V AC 230 V AC"
+      },
+      {
+        "section": "Main",
+        "name": "Output voltage",
+        "value": "208 V AC 1 phase 230 V AC 1 phase"
+      },
+      {
+        "section": "Main",
+        "name": "Input Connection Type",
+        "value": "IEC 60320 C20 CEE 7/7 BS 1363 British"
+      },
+      {
+        "section": "Main",
+        "name": "Output connection type",
+        "value": "8 IEC 60320 C13 2 IEC Jumpers 1 IEC 60320 C19"
+      },
+      {
+        "section": "Main",
+        "name": "Input voltage limits",
+        "value": "140...280 V"
+      },
+      {
+        "section": "Main",
+        "name": "Wave type",
+        "value": "Sine wave"
+      },
+      {
+        "section": "Complementary",
+        "name": "Battery type",
+        "value": "Lead-acid internal included"
+      },
+      {
+        "section": "Complementary",
+        "name": "Number of rack unit",
+        "value": "2U"
+      },
+      {
+        "section": "Complementary",
+        "name": "Net weight",
+        "value": "37.32 Kg"
+      }
+    ],
+    "summary": "施耐德全球产品数据表页眉为 SMX3000RMHV2U，APC Smart-UPS X, Line Interactive, 3kVA, Rack/tower convertible 2U, 200V-240V, 8x C13+1x C19 IEC, SmartSlot, Extended runtime。",
+    "basis": "施耐德全球产品数据表 SMX3000RMHV2U_DATASHEET_WW_en-GB.pdf 页眉型号为 SMX3000RMHV2U，与库内型号一致。字段按该表原文抄录。Smart-UPS LCD 230V 系列彩页 Extended Run 表有 SMX3000RMHV2U 自己的列。本次字段取自该型号产品数据表，不从相邻列抄。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://download.se.com/files?p_Doc_Ref=SPD_VAGL-B3SP67_EN&p_File_Name=VAGL-B3SP67_R0_EN.pdf&p_enDocType=Brochure",
+      "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SMX3000RMHV2U_DATASHEET_WW_en-GB.pdf&p_Reference=SMX3000RMHV2U_DATASHEET",
+      "https://www.se.com/ww/en/product/SMX3000RMHV2U/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "SMX3000RMHV2U",
+    "alias_written": "",
+    "pdf_filename": "动环-施耐德/files.pdf",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "spec_product_id": 45110,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "FAC-03503",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SMX750C",
+    "disposition": "完全匹配",
+    "official_model": "SMX750C",
+    "source_kind": "官网",
+    "source_name": "Schneider Electric 全球",
+    "page_url": "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SMX750C_DATASHEET_WW_en-GB.pdf&p_Reference=SMX750C_DATASHEET",
+    "pdf_url": "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SMX750C_DATASHEET_WW_en-GB.pdf&p_Reference=SMX750C_DATASHEET",
+    "fields": [
+      {
+        "section": "Main",
+        "name": "Rated power in W",
+        "value": "675 W"
+      },
+      {
+        "section": "Main",
+        "name": "Rated power in VA",
+        "value": "750 VA"
+      },
+      {
+        "section": "Main",
+        "name": "UPS type",
+        "value": "Line interactive"
+      },
+      {
+        "section": "Main",
+        "name": "Main Input Voltage",
+        "value": "120 V AC 1 phase"
+      },
+      {
+        "section": "Main",
+        "name": "Output voltage",
+        "value": "120 V AC 1 phase"
+      },
+      {
+        "section": "Main",
+        "name": "Input Connection Type",
+        "value": "NEMA 5-15P"
+      },
+      {
+        "section": "Main",
+        "name": "Output connection type",
+        "value": "8 NEMA 5-15R"
+      },
+      {
+        "section": "Main",
+        "name": "Input voltage limits",
+        "value": "75...154 V adjustable 82...143 V"
+      },
+      {
+        "section": "Main",
+        "name": "Wave type",
+        "value": "Sine wave"
+      },
+      {
+        "section": "Complementary",
+        "name": "Battery type",
+        "value": "Lead-acid internal included"
+      },
+      {
+        "section": "Complementary",
+        "name": "Number of rack unit",
+        "value": "2U"
+      },
+      {
+        "section": "Complementary",
+        "name": "Net weight",
+        "value": "22.05 Kg"
+      }
+    ],
+    "summary": "施耐德全球产品数据表页眉为 SMX750C，APC Smart-UPS X, Line Interactive, 750VA, Rack/tower convertible 2U, 120V, 8x 5-15R NEMA, SmartConnect port, Extended runtime。",
+    "basis": "施耐德全球产品数据表 SMX750C_DATASHEET_WW_en-GB.pdf 页眉型号为 SMX750C，与库内型号一致。字段按该表原文抄录。Smart-UPS LCD 230V 系列彩页的 Extended Run 表列出的是 SMX750I，没有 SMX750C。字段取自 SMX750C 自己的产品数据表。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://download.se.com/files?p_Doc_Ref=SPD_VAGL-B3SP67_EN&p_File_Name=VAGL-B3SP67_R0_EN.pdf&p_enDocType=Brochure",
+      "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SMX750C_DATASHEET_WW_en-GB.pdf&p_Reference=SMX750C_DATASHEET",
+      "https://www.se.com/ww/en/product/SMX750C/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "SMX750C",
+    "alias_written": "",
+    "pdf_filename": "动环-施耐德/files.pdf",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "spec_product_id": 45111,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "FAC-03480",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SU5000UXICH",
+    "disposition": "完全匹配",
+    "official_model": "SU5000UXICH",
+    "source_kind": "官网",
+    "source_name": "Schneider Electric 全球",
+    "page_url": "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SU5000UXICH_DATASHEET_WW_en-GB.pdf&p_Reference=SU5000UXICH_DATASHEET",
+    "pdf_url": "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SU5000UXICH_DATASHEET_WW_en-GB.pdf&p_Reference=SU5000UXICH_DATASHEET",
+    "fields": [
+      {
+        "section": "Main",
+        "name": "Rated power in W",
+        "value": "3750 W"
+      },
+      {
+        "section": "Main",
+        "name": "Rated power in VA",
+        "value": "5000 VA"
+      },
+      {
+        "section": "Main",
+        "name": "UPS type",
+        "value": "Line interactive"
+      },
+      {
+        "section": "Main",
+        "name": "Main Input Voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "Main",
+        "name": "Output voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "Main",
+        "name": "Number of input connectors",
+        "value": "1 hard wire 3-wire"
+      },
+      {
+        "section": "Main",
+        "name": "Output connection type",
+        "value": "4 IEC 60320 C13 4 IEC Jumpers 1 IEC 60320 C19"
+      },
+      {
+        "section": "Main",
+        "name": "Input voltage limits",
+        "value": "168...302 V adjustable 174...286 V"
+      },
+      {
+        "section": "Main",
+        "name": "Wave type",
+        "value": "Sine wave"
+      },
+      {
+        "section": "Batteries & Runtime",
+        "name": "Battery type",
+        "value": "External battery system"
+      },
+      {
+        "section": "Complementary",
+        "name": "Number of rack unit",
+        "value": "0U"
+      },
+      {
+        "section": "Complementary",
+        "name": "Net weight",
+        "value": "71.36 Kg"
+      }
+    ],
+    "summary": "施耐德全球产品数据表页眉为 SU5000UXICH，APC Smart-UPS XL 5000VA 230V No Battery For China。",
+    "basis": "施耐德全球产品数据表 SU5000UXICH_DATASHEET_WW_en-GB.pdf 页眉型号为 SU5000UXICH，与库内型号一致。字段按该表原文抄录。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SU5000UXICH_DATASHEET_WW_en-GB.pdf&p_Reference=SU5000UXICH_DATASHEET",
+      "https://www.se.com/ww/en/product/SU5000UXICH/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "SU5000UXICH",
+    "alias_written": "",
+    "pdf_filename": "动环-施耐德/files.pdf",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "spec_product_id": 45112,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "FAC-03481",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SU5000UXINET",
+    "disposition": "待核",
+    "official_model": "SU5000UXINET",
+    "source_kind": "官网",
+    "source_name": "APC 全球（互联网档案馆 2011-05-22）",
+    "page_url": "http://web.archive.org/web/20110522223539/http://www.apc.com:80/products/resource/include/techspec_index.cfm?base_sku=SU5000UXINET",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Output",
+        "name": "Output Power Capacity",
+        "value": "3750 Watts / 5000 VA"
+      },
+      {
+        "section": "Output",
+        "name": "Nominal Output Voltage",
+        "value": "230V"
+      },
+      {
+        "section": "Output",
+        "name": "Waveform Type",
+        "value": "Sine wave"
+      },
+      {
+        "section": "Output",
+        "name": "Output Connections",
+        "value": "(4) IEC 320 C13 (1) IEC 320 C19 (4) IEC Jumpers"
+      },
+      {
+        "section": "Input",
+        "name": "Nominal Input Voltage",
+        "value": "230V"
+      },
+      {
+        "section": "Input",
+        "name": "Input Connections",
+        "value": "Hard Wire 3-wire"
+      },
+      {
+        "section": "Input",
+        "name": "Input voltage range for main operations",
+        "value": "174 - 286V"
+      },
+      {
+        "section": "Input",
+        "name": "Input voltage adjustable range for mains operation",
+        "value": "168 - 302V"
+      },
+      {
+        "section": "Batteries & Runtime",
+        "name": "Battery Type",
+        "value": "No internal battery - uses external battery system"
+      },
+      {
+        "section": "Communications & Management",
+        "name": "Interface Port(s)",
+        "value": "DB-9 RS-232,RJ-45 10 Base-T ethernet for web/ SNMP/ Telnet management"
+      },
+      {
+        "section": "Physical",
+        "name": "Maximum Height",
+        "value": "439.00 mm"
+      },
+      {
+        "section": "Physical",
+        "name": "Net Weight",
+        "value": "71.36 KG"
+      }
+    ],
+    "summary": "APC 全球技术规格页型号为 SU5000UXINET，标题描述为 3750 Watts / 5000 VA、230V、硬接线、外置电池，并带 RJ-45 网管口。",
+    "basis": "现行 download.se.com 上 SU5000UXINET 产品数据表返回 410。互联网档案馆 2011-05-22 保存的 APC 全球技术规格页 base_sku=SU5000UXINET，页眉型号与库内一致。字段只抄该页。SU5000UXI 用户手册和 SU5000UXICH 数据表是别的订货号，没有写入。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "中",
+    "searched_urls": [
+      "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SU5000UXINET_DATASHEET_WW_en-GB.pdf&p_Reference=SU5000UXINET_DATASHEET",
+      "http://web.archive.org/web/20110522223539/http://www.apc.com:80/products/resource/include/techspec_index.cfm?base_sku=SU5000UXINET",
+      "https://www.se.com/us/en/download/document/SPD_ASTE-6Z8LEU_EN/",
+      "https://www.se.com/ww/en/product/SU5000UXINET/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "FAC-03479",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SU700INET",
+    "disposition": "完全匹配",
+    "official_model": "SU700INET",
+    "source_kind": "官网",
+    "source_name": "Schneider Electric 全球",
+    "page_url": "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SU700INET_DATASHEET_WW_en-GB.pdf&p_Reference=SU700INET_DATASHEET",
+    "pdf_url": "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SU700INET_DATASHEET_WW_en-GB.pdf&p_Reference=SU700INET_DATASHEET",
+    "fields": [
+      {
+        "section": "Main",
+        "name": "Rated power in W",
+        "value": "450 W"
+      },
+      {
+        "section": "Main",
+        "name": "Rated power in VA",
+        "value": "700 VA"
+      },
+      {
+        "section": "Main",
+        "name": "UPS type",
+        "value": "Line interactive"
+      },
+      {
+        "section": "Main",
+        "name": "Main Input Voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "Main",
+        "name": "Output voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "Main",
+        "name": "Input Connection Type",
+        "value": "IEC 60320 C14"
+      },
+      {
+        "section": "Main",
+        "name": "Output connection type",
+        "value": "4 IEC 60320 C13 2 IEC Jumpers"
+      },
+      {
+        "section": "Main",
+        "name": "Input voltage limits",
+        "value": "168...302 V adjustable 174...286 V"
+      },
+      {
+        "section": "Batteries & Runtime",
+        "name": "Battery type",
+        "value": "Lead-acid battery"
+      },
+      {
+        "section": "Complementary",
+        "name": "Number of rack unit",
+        "value": "0U"
+      },
+      {
+        "section": "Complementary",
+        "name": "Net weight",
+        "value": "13.18 Kg"
+      },
+      {
+        "section": "Main",
+        "name": "Transfer time",
+        "value": "2 ms typical"
+      }
+    ],
+    "summary": "施耐德全球产品数据表页眉为 SU700INET，APC Smart-UPS 700VA 230V。",
+    "basis": "施耐德全球产品数据表 SU700INET_DATASHEET_WW_en-GB.pdf 页眉型号为 SU700INET，与库内型号一致。字段按该表原文抄录。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SU700INET_DATASHEET_WW_en-GB.pdf&p_Reference=SU700INET_DATASHEET",
+      "https://www.se.com/ww/en/product/SU700INET/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "SU700INET",
+    "alias_written": "",
+    "pdf_filename": "动环-施耐德/files.pdf",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "spec_product_id": 45113,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "FAC-03511",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SUA1000ICH",
+    "disposition": "完全匹配",
+    "official_model": "SUA1000ICH",
+    "source_kind": "官网",
+    "source_name": "Schneider Electric 全球",
+    "page_url": "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA1000ICH_DATASHEET_WW_en-GB.pdf&p_Reference=SUA1000ICH_DATASHEET",
+    "pdf_url": "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA1000ICH_DATASHEET_WW_en-GB.pdf&p_Reference=SUA1000ICH_DATASHEET",
+    "fields": [
+      {
+        "section": "Main",
+        "name": "Rated power in W",
+        "value": "670 W"
+      },
+      {
+        "section": "Main",
+        "name": "Rated power in VA",
+        "value": "1000 VA"
+      },
+      {
+        "section": "Main",
+        "name": "UPS type",
+        "value": "Line interactive"
+      },
+      {
+        "section": "Main",
+        "name": "Main Input Voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "Main",
+        "name": "Output voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "Main",
+        "name": "Input Connection Type",
+        "value": "IEC 60320 C14"
+      },
+      {
+        "section": "Main",
+        "name": "Output connection type",
+        "value": "8 IEC 60320 C13 2 IEC Jumpers"
+      },
+      {
+        "section": "Main",
+        "name": "Input voltage limits",
+        "value": "151...302 V adjustable 160...286 V"
+      },
+      {
+        "section": "Main",
+        "name": "Wave type",
+        "value": "Sine wave"
+      },
+      {
+        "section": "Batteries & Runtime",
+        "name": "Battery type",
+        "value": "Lead-acid battery"
+      },
+      {
+        "section": "Complementary",
+        "name": "Number of rack unit",
+        "value": "0U"
+      },
+      {
+        "section": "Complementary",
+        "name": "Net weight",
+        "value": "18.86 Kg"
+      }
+    ],
+    "summary": "施耐德全球产品数据表页眉为 SUA1000ICH，APC Smart-UPS 1000VA USB & Serial 230V For China。",
+    "basis": "施耐德全球产品数据表 SUA1000ICH_DATASHEET_WW_en-GB.pdf 页眉型号为 SUA1000ICH，与库内型号一致。字段按该表原文抄录。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA1000ICH_DATASHEET_WW_en-GB.pdf&p_Reference=SUA1000ICH_DATASHEET",
+      "https://www.se.com/ww/en/product/SUA1000ICH/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "SUA1000ICH",
+    "alias_written": "",
+    "pdf_filename": "动环-施耐德/files.pdf",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "spec_product_id": 45114,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "FAC-03512",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SUA1000ICH-45",
+    "disposition": "完全匹配",
+    "official_model": "SUA1000ICH-45",
+    "source_kind": "官网",
+    "source_name": "Schneider Electric 全球",
+    "page_url": "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA1000ICH-45_DATASHEET_WW_en-GB.pdf&p_Reference=SUA1000ICH-45_DATASHEET",
+    "pdf_url": "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA1000ICH-45_DATASHEET_WW_en-GB.pdf&p_Reference=SUA1000ICH-45_DATASHEET",
+    "fields": [
+      {
+        "section": "Main",
+        "name": "Rated power in W",
+        "value": "670 W"
+      },
+      {
+        "section": "Main",
+        "name": "Rated power in VA",
+        "value": "1000 VA"
+      },
+      {
+        "section": "Main",
+        "name": "UPS type",
+        "value": "Line interactive"
+      },
+      {
+        "section": "Main",
+        "name": "Main Input Voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "Main",
+        "name": "Output voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "Main",
+        "name": "Input Connection Type",
+        "value": "IEC 60320 C14"
+      },
+      {
+        "section": "Main",
+        "name": "Output connection type",
+        "value": "8 IEC 60320 C13 2 IEC Jumpers"
+      },
+      {
+        "section": "Main",
+        "name": "Input voltage limits",
+        "value": "151...302 V adjustable 160...280 V"
+      },
+      {
+        "section": "Main",
+        "name": "Wave type",
+        "value": "Sine wave"
+      },
+      {
+        "section": "Batteries & Runtime",
+        "name": "Battery type",
+        "value": "Lead-acid battery"
+      },
+      {
+        "section": "Complementary",
+        "name": "Net weight",
+        "value": "18.86 Kg"
+      },
+      {
+        "section": "Main",
+        "name": "Network frequency",
+        "value": "50/60 Hz +/- 3 Hz auto-sensing"
+      }
+    ],
+    "summary": "施耐德全球产品数据表页眉为 SUA1000ICH-45，APC Smart-UPS 1000VA LCD 230V China。",
+    "basis": "施耐德全球产品数据表 SUA1000ICH-45_DATASHEET_WW_en-GB.pdf 页眉型号为 SUA1000ICH-45，与库内型号一致。字段按该表原文抄录。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA1000ICH-45_DATASHEET_WW_en-GB.pdf&p_Reference=SUA1000ICH-45_DATASHEET",
+      "https://www.se.com/ww/en/product/SUA1000ICH-45/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "SUA1000ICH-45",
+    "alias_written": "",
+    "pdf_filename": "动环-施耐德/files.pdf",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "spec_product_id": 45115,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "FAC-03510",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SUA1000R2ICH",
+    "disposition": "完全匹配",
+    "official_model": "SUA1000R2ICH",
+    "source_kind": "官网",
+    "source_name": "Schneider Electric 全球",
+    "page_url": "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA1000R2ICH_DATASHEET_WW_en-GB.pdf&p_Reference=SUA1000R2ICH_DATASHEET",
+    "pdf_url": "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA1000R2ICH_DATASHEET_WW_en-GB.pdf&p_Reference=SUA1000R2ICH_DATASHEET",
+    "fields": [
+      {
+        "section": "Main",
+        "name": "Rated power in W",
+        "value": "670 W"
+      },
+      {
+        "section": "Main",
+        "name": "Rated power in VA",
+        "value": "1000 VA"
+      },
+      {
+        "section": "Main",
+        "name": "UPS type",
+        "value": "Line interactive"
+      },
+      {
+        "section": "Main",
+        "name": "Main Input Voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "Main",
+        "name": "Output voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "Main",
+        "name": "Input Connection Type",
+        "value": "IEC 320 C14"
+      },
+      {
+        "section": "Main",
+        "name": "Output connection type",
+        "value": "4 IEC 320 C13 2 IEC Jumpers"
+      },
+      {
+        "section": "Main",
+        "name": "Input voltage limits",
+        "value": "151...302 V adjustable 160...280 V"
+      },
+      {
+        "section": "Main",
+        "name": "Wave type",
+        "value": "Sine wave"
+      },
+      {
+        "section": "Batteries & Runtime",
+        "name": "Battery type",
+        "value": "Lead-acid battery"
+      },
+      {
+        "section": "Complementary",
+        "name": "Number of rack unit",
+        "value": "2U"
+      },
+      {
+        "section": "Complementary",
+        "name": "Net weight",
+        "value": "28.18 Kg"
+      }
+    ],
+    "summary": "施耐德全球产品数据表页眉为 SUA1000R2ICH，APC Smart-UPS 1000VA USB & Serial RM 2U 230V for China。",
+    "basis": "施耐德全球产品数据表 SUA1000R2ICH_DATASHEET_WW_en-GB.pdf 页眉型号为 SUA1000R2ICH，与库内型号一致。字段按该表原文抄录。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA1000R2ICH_DATASHEET_WW_en-GB.pdf&p_Reference=SUA1000R2ICH_DATASHEET",
+      "https://www.se.com/ww/en/product/SUA1000R2ICH/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "SUA1000R2ICH",
+    "alias_written": "",
+    "pdf_filename": "动环-施耐德/files.pdf",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "spec_product_id": 45116,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "FAC-03513",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SUA1000RMI1U",
+    "disposition": "完全匹配",
+    "official_model": "SUA1000RMI1U",
+    "source_kind": "官网",
+    "source_name": "Schneider Electric 全球",
+    "page_url": "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA1000RMI1U_DATASHEET_WW_en-GB.pdf&p_Reference=SUA1000RMI1U_DATASHEET",
+    "pdf_url": "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA1000RMI1U_DATASHEET_WW_en-GB.pdf&p_Reference=SUA1000RMI1U_DATASHEET",
+    "fields": [
+      {
+        "section": "Main",
+        "name": "Rated power in W",
+        "value": "640 W"
+      },
+      {
+        "section": "Main",
+        "name": "Rated power in VA",
+        "value": "1000 VA"
+      },
+      {
+        "section": "Main",
+        "name": "UPS type",
+        "value": "Line interactive"
+      },
+      {
+        "section": "Main",
+        "name": "Main Input Voltage",
+        "value": "230 V AC 1 phase"
+      },
+      {
+        "section": "Main",
+        "name": "Output voltage",
+        "value": "230 V AC 1 phase"
+      },
+      {
+        "section": "Main",
+        "name": "Input Connection Type",
+        "value": "IEC 60320 C14"
+      },
+      {
+        "section": "Main",
+        "name": "Output connection type",
+        "value": "4 IEC 60320 C13 2 IEC Jumpers"
+      },
+      {
+        "section": "Main",
+        "name": "Input voltage limits",
+        "value": "151...302 V adjustable 160...286 V"
+      },
+      {
+        "section": "Main",
+        "name": "Wave type",
+        "value": "Sine wave"
+      },
+      {
+        "section": "Complementary",
+        "name": "Battery type",
+        "value": "Lead-acid internal included"
+      },
+      {
+        "section": "Complementary",
+        "name": "Number of rack unit",
+        "value": "1U"
+      },
+      {
+        "section": "Complementary",
+        "name": "Net weight",
+        "value": "21.82 Kg"
+      }
+    ],
+    "summary": "施耐德全球产品数据表页眉为 SUA1000RMI1U，APC Smart-UPS 1000VA USB & Serial RM 1U 230V。",
+    "basis": "施耐德全球产品数据表 SUA1000RMI1U_DATASHEET_WW_en-GB.pdf 页眉型号为 SUA1000RMI1U，与库内型号一致。字段按该表原文抄录。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA1000RMI1U_DATASHEET_WW_en-GB.pdf&p_Reference=SUA1000RMI1U_DATASHEET",
+      "https://www.se.com/ww/en/product/SUA1000RMI1U/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "SUA1000RMI1U",
+    "alias_written": "",
+    "pdf_filename": "动环-施耐德/files.pdf",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "spec_product_id": 45117,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "FAC-03514",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SUA1000RMI2U",
+    "disposition": "完全匹配",
+    "official_model": "SUA1000RMI2U",
+    "source_kind": "官网",
+    "source_name": "Schneider Electric 全球",
+    "page_url": "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA1000RMI2U_DATASHEET_WW_en-GB.pdf&p_Reference=SUA1000RMI2U_DATASHEET",
+    "pdf_url": "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA1000RMI2U_DATASHEET_WW_en-GB.pdf&p_Reference=SUA1000RMI2U_DATASHEET",
+    "fields": [
+      {
+        "section": "Main",
+        "name": "Rated power in W",
+        "value": "670 W"
+      },
+      {
+        "section": "Main",
+        "name": "Rated power in VA",
+        "value": "1000 VA"
+      },
+      {
+        "section": "Main",
+        "name": "UPS type",
+        "value": "Line interactive"
+      },
+      {
+        "section": "Main",
+        "name": "Main Input Voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "Main",
+        "name": "Output voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "Main",
+        "name": "Input Connection Type",
+        "value": "IEC 60320 C14"
+      },
+      {
+        "section": "Main",
+        "name": "Output connection type",
+        "value": "4 IEC 60320 C13 2 IEC Jumpers"
+      },
+      {
+        "section": "Main",
+        "name": "Input voltage limits",
+        "value": "151...302 V adjustable 160...286 V"
+      },
+      {
+        "section": "Main",
+        "name": "Wave type",
+        "value": "Sine wave"
+      },
+      {
+        "section": "Batteries & Runtime",
+        "name": "Battery type",
+        "value": "Lead-acid battery"
+      },
+      {
+        "section": "Complementary",
+        "name": "Number of rack unit",
+        "value": "2U"
+      },
+      {
+        "section": "Complementary",
+        "name": "Net weight",
+        "value": "28.18 Kg"
+      }
+    ],
+    "summary": "施耐德全球产品数据表页眉为 SUA1000RMI2U，APC Smart-UPS 1000VA USB & Serial RM 2U 230V。",
+    "basis": "施耐德全球产品数据表 SUA1000RMI2U_DATASHEET_WW_en-GB.pdf 页眉型号为 SUA1000RMI2U，与库内型号一致。字段按该表原文抄录。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA1000RMI2U_DATASHEET_WW_en-GB.pdf&p_Reference=SUA1000RMI2U_DATASHEET",
+      "https://www.se.com/ww/en/product/SUA1000RMI2U/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "SUA1000RMI2U",
+    "alias_written": "",
+    "pdf_filename": "动环-施耐德/files.pdf",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "spec_product_id": 45118,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "FAC-03516",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SUA1000UXICH",
+    "disposition": "完全匹配",
+    "official_model": "SUA1000UXICH",
+    "source_kind": "官网",
+    "source_name": "Schneider Electric 全球",
+    "page_url": "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA1000UXICH_DATASHEET_WW_en-GB.pdf&p_Reference=SUA1000UXICH_DATASHEET",
+    "pdf_url": "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA1000UXICH_DATASHEET_WW_en-GB.pdf&p_Reference=SUA1000UXICH_DATASHEET",
+    "fields": [
+      {
+        "section": "Main",
+        "name": "Rated power in W",
+        "value": "800 W"
+      },
+      {
+        "section": "Main",
+        "name": "Rated power in VA",
+        "value": "1000 VA"
+      },
+      {
+        "section": "Main",
+        "name": "UPS type",
+        "value": "Line interactive"
+      },
+      {
+        "section": "Main",
+        "name": "Main Input Voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "Main",
+        "name": "Output voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "Main",
+        "name": "Input Connection Type",
+        "value": "IEC 320 C14"
+      },
+      {
+        "section": "Main",
+        "name": "Output connection type",
+        "value": "8 IEC 320 C13 2 IEC Jumpers"
+      },
+      {
+        "section": "Main",
+        "name": "Input voltage limits",
+        "value": "151...302 V adjustable 160...285 V"
+      },
+      {
+        "section": "Main",
+        "name": "Wave type",
+        "value": "Sine wave"
+      },
+      {
+        "section": "Batteries & Runtime",
+        "name": "Battery type",
+        "value": "External battery system"
+      },
+      {
+        "section": "Complementary",
+        "name": "Number of rack unit",
+        "value": "0U"
+      },
+      {
+        "section": "Complementary",
+        "name": "Net weight",
+        "value": "12.91 Kg"
+      }
+    ],
+    "summary": "施耐德全球产品数据表页眉为 SUA1000UXICH，APC Smart-UPS XL 1000VA USB & Serial 230V No Battery For China。",
+    "basis": "施耐德全球产品数据表 SUA1000UXICH_DATASHEET_WW_en-GB.pdf 页眉型号为 SUA1000UXICH，与库内型号一致。字段按该表原文抄录。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA1000UXICH_DATASHEET_WW_en-GB.pdf&p_Reference=SUA1000UXICH_DATASHEET",
+      "https://www.se.com/ww/en/product/SUA1000UXICH/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "SUA1000UXICH",
+    "alias_written": "",
+    "pdf_filename": "动环-施耐德/files.pdf",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "spec_product_id": 45119,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "FAC-03515",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SUA1000XLI",
+    "disposition": "完全匹配",
+    "official_model": "SUA1000XLI",
+    "source_kind": "官网",
+    "source_name": "Schneider Electric 全球",
+    "page_url": "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA1000XLI_DATASHEET_WW_en-GB.pdf&p_Reference=SUA1000XLI_DATASHEET",
+    "pdf_url": "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA1000XLI_DATASHEET_WW_en-GB.pdf&p_Reference=SUA1000XLI_DATASHEET",
+    "fields": [
+      {
+        "section": "Main",
+        "name": "Rated power in W",
+        "value": "800 W"
+      },
+      {
+        "section": "Main",
+        "name": "Rated power in VA",
+        "value": "1000 VA"
+      },
+      {
+        "section": "Main",
+        "name": "UPS type",
+        "value": "Line interactive"
+      },
+      {
+        "section": "Main",
+        "name": "Main Input Voltage",
+        "value": "230 V AC 1 phase"
+      },
+      {
+        "section": "Main",
+        "name": "Output voltage",
+        "value": "230 V AC 1 phase"
+      },
+      {
+        "section": "Main",
+        "name": "Input Connection Type",
+        "value": "IEC 60320 C14"
+      },
+      {
+        "section": "Main",
+        "name": "Output connection type",
+        "value": "8 IEC 60320 C13 2 IEC Jumpers"
+      },
+      {
+        "section": "Main",
+        "name": "Input voltage limits",
+        "value": "151...302 V adjustable 160...286 V"
+      },
+      {
+        "section": "Main",
+        "name": "Wave type",
+        "value": "Sine wave"
+      },
+      {
+        "section": "Complementary",
+        "name": "Battery type",
+        "value": "Lead-acid internal included"
+      },
+      {
+        "section": "Complementary",
+        "name": "Number of rack unit",
+        "value": "0U"
+      },
+      {
+        "section": "Complementary",
+        "name": "Net weight",
+        "value": "27.27 Kg"
+      }
+    ],
+    "summary": "施耐德全球产品数据表页眉为 SUA1000XLI，APC Smart-UPS XL 1000VA USB & Serial 230V。",
+    "basis": "施耐德全球产品数据表 SUA1000XLI_DATASHEET_WW_en-GB.pdf 页眉型号为 SUA1000XLI，与库内型号一致。字段按该表原文抄录。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA1000XLI_DATASHEET_WW_en-GB.pdf&p_Reference=SUA1000XLI_DATASHEET",
+      "https://www.se.com/ww/en/product/SUA1000XLI/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "SUA1000XLI",
+    "alias_written": "",
+    "pdf_filename": "动环-施耐德/files.pdf",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "spec_product_id": 45120,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "FAC-03518",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SUA1500ICH",
+    "disposition": "完全匹配",
+    "official_model": "SUA1500ICH",
+    "source_kind": "官网",
+    "source_name": "Schneider Electric 全球",
+    "page_url": "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA1500ICH_DATASHEET_WW_en-GB.pdf&p_Reference=SUA1500ICH_DATASHEET",
+    "pdf_url": "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA1500ICH_DATASHEET_WW_en-GB.pdf&p_Reference=SUA1500ICH_DATASHEET",
+    "fields": [
+      {
+        "section": "Main",
+        "name": "Rated power in W",
+        "value": "980 W"
+      },
+      {
+        "section": "Main",
+        "name": "Rated power in VA",
+        "value": "1500 VA"
+      },
+      {
+        "section": "Main",
+        "name": "UPS type",
+        "value": "Line interactive"
+      },
+      {
+        "section": "Main",
+        "name": "Main Input Voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "Main",
+        "name": "Output voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "Main",
+        "name": "Input Connection Type",
+        "value": "IEC 60320 C14"
+      },
+      {
+        "section": "Main",
+        "name": "Output connection type",
+        "value": "8 IEC 60320 C13 2 IEC Jumpers"
+      },
+      {
+        "section": "Main",
+        "name": "Input voltage limits",
+        "value": "151...302 V adjustable 160...286 V"
+      },
+      {
+        "section": "Main",
+        "name": "Wave type",
+        "value": "Sine wave"
+      },
+      {
+        "section": "Batteries & Runtime",
+        "name": "Battery type",
+        "value": "Lead-acid battery"
+      },
+      {
+        "section": "Complementary",
+        "name": "Number of rack unit",
+        "value": "0U"
+      },
+      {
+        "section": "Complementary",
+        "name": "Net weight",
+        "value": "24.09 Kg"
+      }
+    ],
+    "summary": "施耐德全球产品数据表页眉为 SUA1500ICH，APC Smart-UPS 1500VA USB & Serial 230V For China。",
+    "basis": "施耐德全球产品数据表 SUA1500ICH_DATASHEET_WW_en-GB.pdf 页眉型号为 SUA1500ICH，与库内型号一致。字段按该表原文抄录。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA1500ICH_DATASHEET_WW_en-GB.pdf&p_Reference=SUA1500ICH_DATASHEET",
+      "https://www.se.com/ww/en/product/SUA1500ICH/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "SUA1500ICH",
+    "alias_written": "",
+    "pdf_filename": "动环-施耐德/files.pdf",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "spec_product_id": 45121,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "FAC-03519",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SUA1500ICH-45",
+    "disposition": "完全匹配",
+    "official_model": "SUA1500ICH-45",
+    "source_kind": "官网",
+    "source_name": "Schneider Electric 全球",
+    "page_url": "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA1500ICH-45_DATASHEET_WW_en-GB.pdf&p_Reference=SUA1500ICH-45_DATASHEET",
+    "pdf_url": "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA1500ICH-45_DATASHEET_WW_en-GB.pdf&p_Reference=SUA1500ICH-45_DATASHEET",
+    "fields": [
+      {
+        "section": "Main",
+        "name": "Rated power in W",
+        "value": "980 W"
+      },
+      {
+        "section": "Main",
+        "name": "Rated power in VA",
+        "value": "1500 VA"
+      },
+      {
+        "section": "Main",
+        "name": "UPS type",
+        "value": "Line interactive"
+      },
+      {
+        "section": "Main",
+        "name": "Main Input Voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "Main",
+        "name": "Output voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "Main",
+        "name": "Input Connection Type",
+        "value": "IEC 60320 C14"
+      },
+      {
+        "section": "Main",
+        "name": "Output connection type",
+        "value": "8 IEC 60320 C13 2 IEC Jumpers"
+      },
+      {
+        "section": "Main",
+        "name": "Input voltage limits",
+        "value": "151...302 V adjustable 160...280 V"
+      },
+      {
+        "section": "Main",
+        "name": "Wave type",
+        "value": "Sine wave"
+      },
+      {
+        "section": "Batteries & Runtime",
+        "name": "Battery type",
+        "value": "Lead-acid battery"
+      },
+      {
+        "section": "Complementary",
+        "name": "Net weight",
+        "value": "24.09 Kg"
+      },
+      {
+        "section": "Main",
+        "name": "Network frequency",
+        "value": "50/60 Hz +/- 3 Hz auto-sensing"
+      }
+    ],
+    "summary": "施耐德全球产品数据表页眉为 SUA1500ICH-45，APC Smart-UPS 1500VA LCD 230V China。",
+    "basis": "施耐德全球产品数据表 SUA1500ICH-45_DATASHEET_WW_en-GB.pdf 页眉型号为 SUA1500ICH-45，与库内型号一致。字段按该表原文抄录。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA1500ICH-45_DATASHEET_WW_en-GB.pdf&p_Reference=SUA1500ICH-45_DATASHEET",
+      "https://www.se.com/ww/en/product/SUA1500ICH-45/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "SUA1500ICH-45",
+    "alias_written": "",
+    "pdf_filename": "动环-施耐德/files.pdf",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "spec_product_id": 45122,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "FAC-03517",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SUA1500R2ICH",
+    "disposition": "完全匹配",
+    "official_model": "SUA1500R2ICH",
+    "source_kind": "官网",
+    "source_name": "Schneider Electric 全球",
+    "page_url": "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA1500R2ICH_DATASHEET_WW_en-GB.pdf&p_Reference=SUA1500R2ICH_DATASHEET",
+    "pdf_url": "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA1500R2ICH_DATASHEET_WW_en-GB.pdf&p_Reference=SUA1500R2ICH_DATASHEET",
+    "fields": [
+      {
+        "section": "Main",
+        "name": "Rated power in W",
+        "value": "980 W"
+      },
+      {
+        "section": "Main",
+        "name": "Rated power in VA",
+        "value": "1500 VA"
+      },
+      {
+        "section": "Main",
+        "name": "UPS type",
+        "value": "Line interactive"
+      },
+      {
+        "section": "Main",
+        "name": "Main Input Voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "Main",
+        "name": "Output voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "Main",
+        "name": "Input Connection Type",
+        "value": "IEC 60320 C14"
+      },
+      {
+        "section": "Main",
+        "name": "Output connection type",
+        "value": "4 IEC 60320 C13 2 IEC Jumpers"
+      },
+      {
+        "section": "Main",
+        "name": "Input voltage limits",
+        "value": "151...302 V adjustable 160...286 V"
+      },
+      {
+        "section": "Main",
+        "name": "Wave type",
+        "value": "Sine wave"
+      },
+      {
+        "section": "Batteries & Runtime",
+        "name": "Battery type",
+        "value": "Lead-acid battery"
+      },
+      {
+        "section": "Complementary",
+        "name": "Number of rack unit",
+        "value": "2U"
+      },
+      {
+        "section": "Complementary",
+        "name": "Net weight",
+        "value": "28.64 Kg"
+      }
+    ],
+    "summary": "施耐德全球产品数据表页眉为 SUA1500R2ICH，APC Smart-UPS 1500VA 230V 2U Rackmount for China。",
+    "basis": "施耐德全球产品数据表 SUA1500R2ICH_DATASHEET_WW_en-GB.pdf 页眉型号为 SUA1500R2ICH，与库内型号一致。字段按该表原文抄录。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA1500R2ICH_DATASHEET_WW_en-GB.pdf&p_Reference=SUA1500R2ICH_DATASHEET",
+      "https://www.se.com/ww/en/product/SUA1500R2ICH/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "SUA1500R2ICH",
+    "alias_written": "",
+    "pdf_filename": "动环-施耐德/files.pdf",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "spec_product_id": 45123,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "FAC-03520",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SUA1500RMI2U",
+    "disposition": "完全匹配",
+    "official_model": "SUA1500RMI2U",
+    "source_kind": "官网",
+    "source_name": "Schneider Electric 全球",
+    "page_url": "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA1500RMI2U_DATASHEET_WW_en-GB.pdf&p_Reference=SUA1500RMI2U_DATASHEET",
+    "pdf_url": "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA1500RMI2U_DATASHEET_WW_en-GB.pdf&p_Reference=SUA1500RMI2U_DATASHEET",
+    "fields": [
+      {
+        "section": "Main",
+        "name": "Rated power in W",
+        "value": "980 W"
+      },
+      {
+        "section": "Main",
+        "name": "Rated power in VA",
+        "value": "1500 VA"
+      },
+      {
+        "section": "Main",
+        "name": "UPS type",
+        "value": "Line interactive"
+      },
+      {
+        "section": "Main",
+        "name": "Main Input Voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "Main",
+        "name": "Output voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "Main",
+        "name": "Input Connection Type",
+        "value": "IEC 60320 C14"
+      },
+      {
+        "section": "Main",
+        "name": "Output connection type",
+        "value": "4 IEC 60320 C13 2 IEC Jumpers"
+      },
+      {
+        "section": "Main",
+        "name": "Input voltage limits",
+        "value": "151...302 V adjustable 160...286 V"
+      },
+      {
+        "section": "Main",
+        "name": "Wave type",
+        "value": "Sine wave"
+      },
+      {
+        "section": "Batteries & Runtime",
+        "name": "Battery type",
+        "value": "Lead-acid battery"
+      },
+      {
+        "section": "Complementary",
+        "name": "Number of rack unit",
+        "value": "2U"
+      },
+      {
+        "section": "Complementary",
+        "name": "Net weight",
+        "value": "28.64 Kg"
+      }
+    ],
+    "summary": "施耐德全球产品数据表页眉为 SUA1500RMI2U，APC Smart-UPS 1500VA USB & Serial RM 2U 230V。",
+    "basis": "施耐德全球产品数据表 SUA1500RMI2U_DATASHEET_WW_en-GB.pdf 页眉型号为 SUA1500RMI2U，与库内型号一致。字段按该表原文抄录。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA1500RMI2U_DATASHEET_WW_en-GB.pdf&p_Reference=SUA1500RMI2U_DATASHEET",
+      "https://www.se.com/ww/en/product/SUA1500RMI2U/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "SUA1500RMI2U",
+    "alias_written": "",
+    "pdf_filename": "动环-施耐德/files.pdf",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "spec_product_id": 45124,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "FAC-03522",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SUA2200ICH",
+    "disposition": "完全匹配",
+    "official_model": "SUA2200ICH",
+    "source_kind": "官网",
+    "source_name": "Schneider Electric 全球",
+    "page_url": "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA2200ICH_DATASHEET_WW_en-GB.pdf&p_Reference=SUA2200ICH_DATASHEET",
+    "pdf_url": "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA2200ICH_DATASHEET_WW_en-GB.pdf&p_Reference=SUA2200ICH_DATASHEET",
+    "fields": [
+      {
+        "section": "Main",
+        "name": "Rated power in W",
+        "value": "1980 W"
+      },
+      {
+        "section": "Main",
+        "name": "Rated power in VA",
+        "value": "2200 VA"
+      },
+      {
+        "section": "Main",
+        "name": "UPS type",
+        "value": "Line interactive"
+      },
+      {
+        "section": "Main",
+        "name": "Main Input Voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "Main",
+        "name": "Output voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "Main",
+        "name": "Input Connection Type",
+        "value": "IEC 60320 C20 CEE 7/7 BS 1363 British"
+      },
+      {
+        "section": "Main",
+        "name": "Output connection type",
+        "value": "8 IEC 60320 C13 2 IEC Jumpers 1 IEC 60320 C19"
+      },
+      {
+        "section": "Main",
+        "name": "Input voltage limits",
+        "value": "151...302 V adjustable 160...285 V"
+      },
+      {
+        "section": "Main",
+        "name": "Wave type",
+        "value": "Sine wave"
+      },
+      {
+        "section": "Batteries & Runtime",
+        "name": "Battery type",
+        "value": "Lead-acid battery"
+      },
+      {
+        "section": "Complementary",
+        "name": "Number of rack unit",
+        "value": "0U"
+      },
+      {
+        "section": "Complementary",
+        "name": "Net weight",
+        "value": "50.91 Kg"
+      }
+    ],
+    "summary": "施耐德全球产品数据表页眉为 SUA2200ICH，APC Smart-UPS 2200VA USB & Serial 230V for China。",
+    "basis": "施耐德全球产品数据表 SUA2200ICH_DATASHEET_WW_en-GB.pdf 页眉型号为 SUA2200ICH，与库内型号一致。字段按该表原文抄录。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA2200ICH_DATASHEET_WW_en-GB.pdf&p_Reference=SUA2200ICH_DATASHEET",
+      "https://www.se.com/ww/en/product/SUA2200ICH/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "SUA2200ICH",
+    "alias_written": "",
+    "pdf_filename": "动环-施耐德/files.pdf",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "spec_product_id": 45125,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "FAC-03521",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SUA2200R2ICH",
+    "disposition": "完全匹配",
+    "official_model": "SUA2200R2ICH",
+    "source_kind": "官网",
+    "source_name": "Schneider Electric 全球",
+    "page_url": "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA2200R2ICH_DATASHEET_WW_en-GB.pdf&p_Reference=SUA2200R2ICH_DATASHEET",
+    "pdf_url": "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA2200R2ICH_DATASHEET_WW_en-GB.pdf&p_Reference=SUA2200R2ICH_DATASHEET",
+    "fields": [
+      {
+        "section": "Main",
+        "name": "Rated power in W",
+        "value": "1980 W"
+      },
+      {
+        "section": "Main",
+        "name": "Rated power in VA",
+        "value": "2200 VA"
+      },
+      {
+        "section": "Main",
+        "name": "UPS type",
+        "value": "Line interactive"
+      },
+      {
+        "section": "Main",
+        "name": "Main Input Voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "Main",
+        "name": "Output voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "Main",
+        "name": "Input Connection Type",
+        "value": "IEC 60320 C20 CEE 7/7 BS 1363 British"
+      },
+      {
+        "section": "Main",
+        "name": "Output connection type",
+        "value": "8 IEC 60320 C13 2 IEC Jumpers 1 IEC 60320 C19"
+      },
+      {
+        "section": "Main",
+        "name": "Input voltage limits",
+        "value": "151...302 V adjustable 160...286 V"
+      },
+      {
+        "section": "Main",
+        "name": "Wave type",
+        "value": "Sine wave"
+      },
+      {
+        "section": "Batteries & Runtime",
+        "name": "Battery type",
+        "value": "Lead-acid battery"
+      },
+      {
+        "section": "Complementary",
+        "name": "Number of rack unit",
+        "value": "2U"
+      },
+      {
+        "section": "Complementary",
+        "name": "Net weight",
+        "value": "43.64 Kg"
+      }
+    ],
+    "summary": "施耐德全球产品数据表页眉为 SUA2200R2ICH，APC Smart-UPS 2200VA RM 2U 230V for China。",
+    "basis": "施耐德全球产品数据表 SUA2200R2ICH_DATASHEET_WW_en-GB.pdf 页眉型号为 SUA2200R2ICH，与库内型号一致。字段按该表原文抄录。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA2200R2ICH_DATASHEET_WW_en-GB.pdf&p_Reference=SUA2200R2ICH_DATASHEET",
+      "https://www.se.com/ww/en/product/SUA2200R2ICH/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "SUA2200R2ICH",
+    "alias_written": "",
+    "pdf_filename": "动环-施耐德/files.pdf",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "spec_product_id": 45126,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "FAC-03523",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SUA2200RMI2U",
+    "disposition": "完全匹配",
+    "official_model": "SUA2200RMI2U",
+    "source_kind": "官网",
+    "source_name": "Schneider Electric 全球",
+    "page_url": "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA2200RMI2U_DATASHEET_WW_en-GB.pdf&p_Reference=SUA2200RMI2U_DATASHEET",
+    "pdf_url": "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA2200RMI2U_DATASHEET_WW_en-GB.pdf&p_Reference=SUA2200RMI2U_DATASHEET",
+    "fields": [
+      {
+        "section": "Main",
+        "name": "Rated power in W",
+        "value": "1980 W"
+      },
+      {
+        "section": "Main",
+        "name": "Rated power in VA",
+        "value": "2200 VA"
+      },
+      {
+        "section": "Main",
+        "name": "UPS type",
+        "value": "Line interactive"
+      },
+      {
+        "section": "Main",
+        "name": "Main Input Voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "Main",
+        "name": "Output voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "Main",
+        "name": "Input Connection Type",
+        "value": "IEC 60320 C20 CEE 7/7 BS 1363 British"
+      },
+      {
+        "section": "Main",
+        "name": "Output connection type",
+        "value": "8 IEC 60320 C13 2 IEC Jumpers 1 IEC 60320 C19"
+      },
+      {
+        "section": "Main",
+        "name": "Input voltage limits",
+        "value": "151...302 V adjustable 160...286 V"
+      },
+      {
+        "section": "Main",
+        "name": "Wave type",
+        "value": "Sine wave"
+      },
+      {
+        "section": "Batteries & Runtime",
+        "name": "Battery type",
+        "value": "Lead-acid battery"
+      },
+      {
+        "section": "Complementary",
+        "name": "Number of rack unit",
+        "value": "2U"
+      },
+      {
+        "section": "Complementary",
+        "name": "Net weight",
+        "value": "43.64 Kg"
+      }
+    ],
+    "summary": "施耐德全球产品数据表页眉为 SUA2200RMI2U，APC Smart-UPS 2200VA USB & Serial RM 2U 230V。",
+    "basis": "施耐德全球产品数据表 SUA2200RMI2U_DATASHEET_WW_en-GB.pdf 页眉型号为 SUA2200RMI2U，与库内型号一致。字段按该表原文抄录。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA2200RMI2U_DATASHEET_WW_en-GB.pdf&p_Reference=SUA2200RMI2U_DATASHEET",
+      "https://www.se.com/ww/en/product/SUA2200RMI2U/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "SUA2200RMI2U",
+    "alias_written": "",
+    "pdf_filename": "动环-施耐德/files.pdf",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "spec_product_id": 45127,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "FAC-03524",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SUA2200RMXLI3U",
+    "disposition": "完全匹配",
+    "official_model": "SUA2200RMXLI3U",
+    "source_kind": "官网",
+    "source_name": "Schneider Electric 全球",
+    "page_url": "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA2200RMXLI3U_DATASHEET_WW_en-GB.pdf&p_Reference=SUA2200RMXLI3U_DATASHEET",
+    "pdf_url": "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA2200RMXLI3U_DATASHEET_WW_en-GB.pdf&p_Reference=SUA2200RMXLI3U_DATASHEET",
+    "fields": [
+      {
+        "section": "Main",
+        "name": "Rated power in W",
+        "value": "1980 W"
+      },
+      {
+        "section": "Main",
+        "name": "Rated power in VA",
+        "value": "2200 VA"
+      },
+      {
+        "section": "Main",
+        "name": "UPS type",
+        "value": "Line interactive"
+      },
+      {
+        "section": "Main",
+        "name": "Main Input Voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "Main",
+        "name": "Output voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "Main",
+        "name": "Input Connection Type",
+        "value": "IEC 60320 C20 CEE 7/7 BS 1363 British"
+      },
+      {
+        "section": "Main",
+        "name": "Output connection type",
+        "value": "8 IEC 60320 C13 2 IEC Jumpers 1 IEC 60320 C19"
+      },
+      {
+        "section": "Main",
+        "name": "Input voltage limits",
+        "value": "151...302 V adjustable 160...286 V"
+      },
+      {
+        "section": "Main",
+        "name": "Wave type",
+        "value": "Sine wave"
+      },
+      {
+        "section": "Batteries & Runtime",
+        "name": "Battery type",
+        "value": "Lead-acid battery"
+      },
+      {
+        "section": "Complementary",
+        "name": "Number of rack unit",
+        "value": "3U"
+      },
+      {
+        "section": "Complementary",
+        "name": "Net weight",
+        "value": "60 Kg"
+      }
+    ],
+    "summary": "施耐德全球产品数据表页眉为 SUA2200RMXLI3U，APC Smart-UPS XL 2200VA RM 3U 230V。",
+    "basis": "施耐德全球产品数据表 SUA2200RMXLI3U_DATASHEET_WW_en-GB.pdf 页眉型号为 SUA2200RMXLI3U，与库内型号一致。字段按该表原文抄录。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA2200RMXLI3U_DATASHEET_WW_en-GB.pdf&p_Reference=SUA2200RMXLI3U_DATASHEET",
+      "https://www.se.com/ww/en/product/SUA2200RMXLI3U/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "SUA2200RMXLI3U",
+    "alias_written": "",
+    "pdf_filename": "动环-施耐德/files.pdf",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "spec_product_id": 45128,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "FAC-03525",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SUA2200UXICH",
+    "disposition": "完全匹配",
+    "official_model": "SUA2200UXICH",
+    "source_kind": "官网",
+    "source_name": "Schneider Electric 全球",
+    "page_url": "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA2200UXICH_DATASHEET_WW_en-GB.pdf&p_Reference=SUA2200UXICH_DATASHEET",
+    "pdf_url": "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA2200UXICH_DATASHEET_WW_en-GB.pdf&p_Reference=SUA2200UXICH_DATASHEET",
+    "fields": [
+      {
+        "section": "Main",
+        "name": "Rated power in W",
+        "value": "1980 W"
+      },
+      {
+        "section": "Main",
+        "name": "Rated power in VA",
+        "value": "2200 VA"
+      },
+      {
+        "section": "Main",
+        "name": "UPS type",
+        "value": "Line interactive"
+      },
+      {
+        "section": "Main",
+        "name": "Main Input Voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "Main",
+        "name": "Output voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "Main",
+        "name": "Input Connection Type",
+        "value": "CEE 7/7 IEC 60320 C20 BS 1363 British"
+      },
+      {
+        "section": "Main",
+        "name": "Output connection type",
+        "value": "8 IEC 60320 C13 2 IEC Jumpers 1 IEC 60320 C19"
+      },
+      {
+        "section": "Main",
+        "name": "Input voltage limits",
+        "value": "151...302 V adjustable 160...286 V"
+      },
+      {
+        "section": "Main",
+        "name": "Wave type",
+        "value": "Sine wave"
+      },
+      {
+        "section": "Batteries & Runtime",
+        "name": "Battery type",
+        "value": "External battery system"
+      },
+      {
+        "section": "Complementary",
+        "name": "Number of rack unit",
+        "value": "0U"
+      },
+      {
+        "section": "Complementary",
+        "name": "Net weight",
+        "value": "28.64 Kg"
+      }
+    ],
+    "summary": "施耐德全球产品数据表页眉为 SUA2200UXICH，APC Smart-UPS XL 2200VA 230V No Battery For China。",
+    "basis": "施耐德全球产品数据表 SUA2200UXICH_DATASHEET_WW_en-GB.pdf 页眉型号为 SUA2200UXICH，与库内型号一致。字段按该表原文抄录。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA2200UXICH_DATASHEET_WW_en-GB.pdf&p_Reference=SUA2200UXICH_DATASHEET",
+      "https://www.se.com/ww/en/product/SUA2200UXICH/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "SUA2200UXICH",
+    "alias_written": "",
+    "pdf_filename": "动环-施耐德/files.pdf",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "spec_product_id": 45129,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "FAC-03527",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SUA3000ICH",
+    "disposition": "待核",
+    "official_model": "SUA3000ICH",
+    "source_kind": "官网",
+    "source_name": "Schneider Electric 全球",
+    "page_url": "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA3000ICH_DATASHEET_WW_en-GB.pdf&p_Reference=SUA3000ICH_DATASHEET",
+    "pdf_url": "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA3000ICH_DATASHEET_WW_en-GB.pdf&p_Reference=SUA3000ICH_DATASHEET",
+    "fields": [
+      {
+        "section": "Main",
+        "name": "Rated power in W",
+        "value": "2700 W"
+      },
+      {
+        "section": "Main",
+        "name": "Rated power in VA",
+        "value": "3000 VA"
+      },
+      {
+        "section": "Main",
+        "name": "UPS type",
+        "value": "Line interactive"
+      },
+      {
+        "section": "Main",
+        "name": "Main Input Voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "Main",
+        "name": "Output voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "Main",
+        "name": "Input Connection Type",
+        "value": "IEC 60320 C20 CEE 7/7 BS 1363 British"
+      },
+      {
+        "section": "Main",
+        "name": "Output connection type",
+        "value": "8 IEC 60320 C13 2 IEC Jumpers 1 IEC 60320 C19"
+      },
+      {
+        "section": "Main",
+        "name": "Input voltage limits",
+        "value": "151...302 V adjustable 160...285 V"
+      },
+      {
+        "section": "Main",
+        "name": "Wave type",
+        "value": "Sine wave"
+      },
+      {
+        "section": "Batteries & Runtime",
+        "name": "Battery type",
+        "value": "Lead-acid battery"
+      },
+      {
+        "section": "Complementary",
+        "name": "Number of rack unit",
+        "value": "0U"
+      },
+      {
+        "section": "Complementary",
+        "name": "Net weight",
+        "value": "55.91 Kg"
+      }
+    ],
+    "summary": "施耐德全球产品数据表页眉为 SUA3000ICH，APC Smart-UPS 3000VA USB & Serial 230V for China。",
+    "basis": "施耐德全球产品数据表 SUA3000ICH_DATASHEET_WW_en-GB.pdf 页眉型号为 SUA3000ICH，与库内型号一致。字段按该表原文抄录。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "高",
+    "searched_urls": [
+      "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA3000ICH_DATASHEET_WW_en-GB.pdf&p_Reference=SUA3000ICH_DATASHEET",
+      "https://www.se.com/ww/en/product/SUA3000ICH/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "FAC-03526",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SUA3000R2ICH",
+    "disposition": "完全匹配",
+    "official_model": "SUA3000R2ICH",
+    "source_kind": "官网",
+    "source_name": "Schneider Electric 全球",
+    "page_url": "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA3000R2ICH_DATASHEET_WW_en-GB.pdf&p_Reference=SUA3000R2ICH_DATASHEET",
+    "pdf_url": "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA3000R2ICH_DATASHEET_WW_en-GB.pdf&p_Reference=SUA3000R2ICH_DATASHEET",
+    "fields": [
+      {
+        "section": "Main",
+        "name": "Rated power in W",
+        "value": "2700 W"
+      },
+      {
+        "section": "Main",
+        "name": "Rated power in VA",
+        "value": "3000 VA"
+      },
+      {
+        "section": "Main",
+        "name": "UPS type",
+        "value": "Line interactive"
+      },
+      {
+        "section": "Main",
+        "name": "Main Input Voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "Main",
+        "name": "Output voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "Main",
+        "name": "Input Connection Type",
+        "value": "IEC 60320 C20 CEE 7/7 BS 1363 British"
+      },
+      {
+        "section": "Main",
+        "name": "Output connection type",
+        "value": "8 IEC 60320 C13 2 IEC Jumpers 1 IEC 60320 C19"
+      },
+      {
+        "section": "Main",
+        "name": "Input voltage limits",
+        "value": "151...302 V adjustable 160...286 V"
+      },
+      {
+        "section": "Main",
+        "name": "Wave type",
+        "value": "Sine wave"
+      },
+      {
+        "section": "Batteries & Runtime",
+        "name": "Battery type",
+        "value": "Lead-acid battery"
+      },
+      {
+        "section": "Complementary",
+        "name": "Number of rack unit",
+        "value": "2U"
+      },
+      {
+        "section": "Complementary",
+        "name": "Net weight",
+        "value": "43.64 Kg"
+      }
+    ],
+    "summary": "施耐德全球产品数据表页眉为 SUA3000R2ICH，APC Smart-UPS 3000VA RM 2U 230V for China。",
+    "basis": "施耐德全球产品数据表 SUA3000R2ICH_DATASHEET_WW_en-GB.pdf 页眉型号为 SUA3000R2ICH，与库内型号一致。字段按该表原文抄录。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://download.se.com/files?p_EnDocType=Product+Data+Sheet&p_File_Id=0&p_File_Name=SUA3000R2ICH_DATASHEET_WW_en-GB.pdf&p_Reference=SUA3000R2ICH_DATASHEET",
+      "https://www.se.com/ww/en/product/SUA3000R2ICH/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "SUA3000R2ICH",
+    "alias_written": "",
+    "pdf_filename": "动环-施耐德/files.pdf",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "spec_product_id": 45130,
+    "miss_reason": ""
+  }
+]
