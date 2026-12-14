@@ -1,0 +1,632 @@
+[
+  {
+    "standard_id": "SW-00371",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "AIX",
+    "model": "AIX 7.0",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "IBM 没有 AIX 7.0 的发行说明或规格页。2010 年的 AIX 7 概述写明，正式发行从 AIX 7.1 开始。支持页的发行日期从 AIX 6.1 接到 AIX 7.1、7.2、7.3。",
+    "basis": "查了 AIX 7.0、AIX Version 7.0、AIX V7.0。IBM 文档的 AIX 7 发行说明从 AIX Version 7.1 起，没有 7.0 主题。public.dhe.ibm.com 上 2010-09-07 的《IBM AIX 7 Overview of new features and functions》原文是 “AIX V7.1 is the first generally available version of AIX 7.” https://www.ibm.com/support/pages/brief-history-aix 的 Key Release Dates 列出 AIX 6.1（2007-11-09）、AIX 7.1（2010-09-10）、AIX 7.2、AIX 7.3，没有 AIX 7.0。现行 AIX 简介只写 AIX 7.1 GA 09/2010、AIX 7.2 GA 12/2015、AIX 7.3 GA 12/2021。7.0 与 7.1 的版本数字不同，不改名，也不把 7.1 的功能写入。该历史表标题是 Key Release Dates，不是逐条声明“没有 AIX 7.0”的完整型号清单；AIX 的 version.release 写法本身也容得下 7.0，因此不记删除候选。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://public.dhe.ibm.com/software/dw/aix/au-aix7overview-pdf.pdf",
+      "https://www.ibm.com/support/pages/brief-history-aix",
+      "https://www.ibm.com/docs/en/aix/7.1.0?topic=notes-aix-710-release",
+      "https://www.ibm.com/support/pages/aix-support-lifecycle-information",
+      "https://www.ibm.com/downloads/documents/us-en/107a02e95b48f61a"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00374",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "DB2",
+    "model": "DB2",
+    "disposition": "完全匹配",
+    "official_model": "Db2",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://www.ibm.com/products/db2-database",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Overview",
+        "name": "IBM Db2",
+        "value": "Built to run the world’s mission-critical workloads, IBM Db2 supports low-latency transactions and real-time analytics to empower enterprises to support modern data workloads and meeting AI and hybrid cloud needs."
+      },
+      {
+        "section": "IBM DB2",
+        "name": "IBM DB2",
+        "value": "AI-ready autonomous database for mission-critical workloads, delivering performance, resilience and built-in governance"
+      },
+      {
+        "section": "Features",
+        "name": "AI-powered query optimization",
+        "value": "IBM Db2 integrates advanced AI-powered query optimization capabilities, allowing enterprises to tap into the potential of AI within their database operations. This feature provides automated performance tuning, enabling the system to continuously learn from historical query patterns and adapt execution plans for optimal performance."
+      },
+      {
+        "section": "Features",
+        "name": "Vector data store",
+        "value": "IBM Db2 12.1.2.0 introduces a new built-in data type, VECTOR, allowing users to store and manage vectorized data for AI applications. With support for semantic similarity searches, users can now run SQL queries with vector distance metrics, perform nearest neighbor searches, and generate vector embeddings for applications like Retrieval Augmented Generation (RAG) and recommendation systems. Db2 now enables seamless integration of AI applications with routine operational workloads by managing both structured and unstructured data."
+      },
+      {
+        "section": "Features",
+        "name": "Highly secure",
+        "value": "Build secure access controls to protect sensitive data in motion and at rest. Monitor unknown behaviors and strengthen privacy with Db2’s end-to-end governance and security. Db2 12.1.2.0 adds enhanced protections, including removing world-writable permissions and Mask at Read for sensitive data."
+      },
+      {
+        "section": "Features",
+        "name": "Continuous availability and disaster recovery",
+        "value": "Promote business continuity and avoid unplanned downtime with IBM Db2 pureScale® and its continuous availability that runs on-premises and/or on any cloud. IBM Db2 is also integrated with Pacemaker, an open-source high-availability cluster resource manager, enhancing the overall stability and reliability of database operations."
+      },
+      {
+        "section": "Features",
+        "name": "High performance and scalability",
+        "value": "Enable faster data retrieval and high-performance applications with best-in-class compression, scalable storage and compute, and machine-learning-based query optimization to support all your workload needs."
+      },
+      {
+        "section": "Features",
+        "name": "One engine for all your workloads",
+        "value": "Db2 enables multiple high-performing, mission-critical workloads (transactional, analytical, operational) to run against the same database. Db2 can also feed data to Db2 Warehouse and watsonx.data for new insights and AI with trusted data."
+      },
+      {
+        "section": "Running transactional workloads",
+        "name": "The Db2 database",
+        "value": "The Db2 database is the transactional core, delivering ACID integrity, advanced SQL, and robust security for OLTP. By providing shared-data clustering for high availability, Db2® pureScale® configurations provide near-linear scale-out, ideal for mission-critical systems that must be up at all times."
+      }
+    ],
+    "summary": "官网产品名是 IBM Db2，同页另有标题 IBM DB2。产品页把它写成面向持续事务的数据库，支持低延迟事务和实时分析，并写明 pureScale、压缩，以及 Db2 12.1.2.0 起的 VECTOR 类型。",
+    "basis": "库内型号 DB2 与产品页所用 Db2、以及同页小节标题 IBM DB2，在忽略大小写后相同，记完全匹配。规格抄自 https://www.ibm.com/products/db2-database 对 IBM Db2 的说明，以及 Db2 for Linux, UNIX and Windows 12.1 文档《Db2 database products》里对 Db2 database 本身的那一段。同页另列的 Db2 for z/OS、Db2 Warehouse、Db2 Big SQL 没有写入。各 edition 的核数和内存上限按版本不同，没有把 Community、Starter 或 Standard 的某一列抄进来。VECTOR 与 Mask at Read 的句子原文带有 Db2 12.1.2.0，按原文保留版本号。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.ibm.com/products/db2-database",
+      "https://www.ibm.com/docs/en/db2/12.1.x?topic=overviews-db2-database-products",
+      "https://www.ibm.com/docs/en/db2/12.1.x?topic=editions-functionality-in-db2-product"
+    ],
+    "alias": "IBM Db2; IBM Db2 Database; IBM DB2",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00384",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "IBM MQ",
+    "model": "IBM MQ",
+    "disposition": "完全匹配",
+    "official_model": "IBM MQ",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://www.ibm.com/docs/en/ibm-mq/10.0.x?topic=mq",
+    "pdf_url": "https://public.dhe.ibm.com/software/integration/wmq/docs/V10.0/PDFs/mq100.overview.pdf",
+    "fields": [
+      {
+        "section": "IBM MQ",
+        "name": "IBM MQ",
+        "value": "IBM® MQ is robust, secure and reliable messaging middleware. It uses messages and queues to support exchange of information between applications, systems, services, and files. It simplifies and accelerates the integration of different applications and business data across multiple platforms. It supports a wide range of APIs and languages, and can be deployed on-premises, in cloud, and in hybrid cloud."
+      },
+      {
+        "section": "What is IBM MQ?",
+        "name": "APIs",
+        "value": "IBM MQ supports a number of different APIs including Message Queue Interface (MQI), JMS, REST, .NET, AMQP and MQTT."
+      },
+      {
+        "section": "What is IBM MQ?",
+        "name": "deployment",
+        "value": "IBM MQ works with a broad range of computing platforms, and can be deployed across a range of different environments including on-premises, in cloud, and hybrid cloud deployments."
+      },
+      {
+        "section": "What is IBM MQ?",
+        "name": "messaging backbone",
+        "value": "Versatile messaging integration from mainframe to mobile that provides a single, robust messaging backbone for dynamic heterogeneous environments."
+      },
+      {
+        "section": "What is IBM MQ?",
+        "name": "once and once only delivery",
+        "value": "Qualities of service that provide once and once only delivery of messages to ensure messages will withstand application and system outages."
+      },
+      {
+        "section": "Messaging",
+        "name": "Messaging",
+        "value": "Programs communicate by sending each other data in messages rather than by calling each other directly."
+      },
+      {
+        "section": "Queuing",
+        "name": "Queuing",
+        "value": "Messages are placed on queues, so that programs can run independently of each other, at different speeds and times, in different locations, and without having a direct connection between them."
+      },
+      {
+        "section": "Point-to-point",
+        "name": "Point-to-point",
+        "value": "Applications send messages to a queue and receive messages from a queue. Each message is consumed by a single instance of an application. The sender must know the name of the destination, but not where it is."
+      },
+      {
+        "section": "Publish/subscribe",
+        "name": "Publish/subscribe",
+        "value": "Applications subscribe to topics. When an application publishes a message on a topic, IBM MQ sends copies of the message to those subscribing applications. The publisher does not know the names of subscribers, or where they are."
+      },
+      {
+        "section": "IBM MQ in containers and IBM Integration Software",
+        "name": "containers",
+        "value": "You can run IBM MQ in the pre-packaged container provided in IBM Integration Software, IBM MQ, IBM MQ Advanced, and IBM MQ Advanced for Developers. This IBM MQ Advanced Container offers a supported image and Operator, and can be used to deploy a production-ready IBM MQ image into container environments such as Red Hat® OpenShift® and Amazon Elastic Kubernetes Service."
+      }
+    ],
+    "summary": "文档首页把该产品写成 IBM MQ，用消息和队列在应用、系统、服务和文件之间交换信息，可部署在本地、云和混合云。10.0 概述列出 MQI、JMS、REST、.NET、AMQP、MQTT，以及点对点和发布/订阅。",
+    "basis": "库内型号与 IBM MQ 10.0 文档标题 IBM MQ 一致。定义句抄自该文档首页。接口、一次且仅一次投递、点对点和发布/订阅抄自同一文档集的概述 PDF《What is IBM MQ?》。PDF 的 About 段写明这是 IBM MQ 10.0 的介绍，句子主语是 IBM MQ，不是某一平台单独的列。没有写入 IBM MQ for z/OS Version 10 的许可程序规格，也没有把 IBM MQ Appliance 的硬件说明当成这一行的规格。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.ibm.com/docs/en/ibm-mq/10.0.x?topic=mq",
+      "https://public.dhe.ibm.com/software/integration/wmq/docs/V10.0/PDFs/mq100.overview.pdf",
+      "https://www.ibm.com/products/mq"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00385",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "JBoss",
+    "model": "JBoss",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "库内型号是 JBoss。能对上的官网名称是 Red Hat JBoss Enterprise Application Platform（JBoss EAP）。社区应用服务器现名 WildFly，JBoss AS 7 是另一套文档。无法确认这一行是其中哪一个。",
+    "basis": "jboss.org 当前是社区文章聚合，没有名为 JBoss 的规格表。Red Hat 产品页的名称是 Red Hat JBoss Enterprise Application Platform (JBoss EAP)，与 JBoss 的差别不是大小写、空格、连字符或订货码前缀。docs.jboss.org 的 JBoss Application Server 7 与 docs.wildfly.org 的 WildFly 是不同文档集。IBM Enterprise Application Runtimes 只把 Red Hat JBoss EAP 写成与 WebSphere 并列的运行时，正文没有单独的产品名 JBoss。不把 EAP 的 Jakarta EE 说明或 WildFly 的运行模式写入。JBoss 仍是在用品牌，不是命名规律之外的拼接，不记删除候选。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.jboss.org/",
+      "https://www.redhat.com/en/technologies/jboss-middleware/application-platform",
+      "https://docs.redhat.com/en/documentation/red_hat_jboss_enterprise_application_platform/8.1/html/using_jboss_eap_on_openshift_container_platform/assembly_what-is-red-hat-jboss-enterprise-application-platform_default",
+      "https://docs.wildfly.org/",
+      "https://docs.jboss.org/author/display/AS7/Getting%20Started%20Guide.html",
+      "https://www.ibm.com/products/enterprise-application-runtimes"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00410",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "SVC",
+    "model": "SVC存储双活软件",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "IBM 中文产品页把 SAN Volume Controller 写成由 Spectrum Virtualize 构成的存储系统。双活能力写的是 IBM HyperSwap。正文没有「SVC存储双活软件」这个名称。",
+    "basis": "https://www.ibm.com/cn-zh/products/san-volume-controller 的「多站点高可用性」原文是「借助 IBM HyperSwap 支持两个数据中心内的存储和服务器。同时访问数据，并在出现故障时执行自动切换。」英文文档把 HyperSwap 写成 SAN Volume Controller 上 IBM Storage Virtualize 的 active-active copy 功能，不是单独命名的软件型号。库内「SVC存储双活软件」与 HyperSwap、Spectrum Virtualize、Storage Virtualize 都不是大小写、空格、连字符或订货码前缀差别。正文看不到该型号字符串，不把 HyperSwap 的站点距离或卷数上限写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.ibm.com/cn-zh/products/san-volume-controller",
+      "https://www.ibm.com/docs/en/sanvolumecontroller/8.6.0?topic=overview-san-volume-controller"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00412",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "TSM",
+    "model": "TSM",
+    "disposition": "完全匹配",
+    "official_model": "TSM",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://www.ibm.com/docs/en/tsm/7.1.6?topic=concepts-tivoli-storage-manager-overview",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Considerations for using IBM Storage Protect",
+        "name": "Tivoli Storage Manager (TSM)",
+        "value": "Note: IBM Storage Protect is the new product name for Tivoli Storage Manager (TSM)."
+      },
+      {
+        "section": "Tivoli Storage Manager overview",
+        "name": "IBM Tivoli Storage Manager",
+        "value": "IBM® Tivoli® Storage Manager provides centralized, automated data protection that helps to reduce data loss and manage compliance with data retention and availability requirements."
+      },
+      {
+        "section": "Data protection components",
+        "name": "components",
+        "value": "The data protection solutions that Tivoli® Storage Manager provides consist of the Tivoli Storage Manager server, client systems and applications, and storage media. Tivoli Storage Manager provides management interfaces for monitoring and reporting the data protection status."
+      },
+      {
+        "section": "Tivoli Storage Manager server",
+        "name": "server",
+        "value": "Client systems send data to the Tivoli Storage Manager server to be stored as backups or archived data. The Tivoli Storage Manager server includes an inventory, which is a repository of information about client data."
+      },
+      {
+        "section": "Tivoli Storage Manager server",
+        "name": "Database",
+        "value": "Information about each file, logical volume, or database that the server backs up, archives, or migrates is stored in the server database. The server database also contains information about the policy and schedules for data protection services."
+      },
+      {
+        "section": "Tivoli Storage Manager server",
+        "name": "Recovery log",
+        "value": "Records of database transactions are kept in this log. The database uses the recovery log to ensure data consistency in the database."
+      },
+      {
+        "section": "Storage media",
+        "name": "Storage devices",
+        "value": "The Tivoli Storage Manager server can write data to hard disk drives, disk arrays and subsystems, stand-alone tape drives, tape libraries, and other types of random-access and sequential-access storage. Storage devices can be connected directly to the server or connected through a local area network (LAN) or a storage area network (SAN)."
+      },
+      {
+        "section": "Storage media",
+        "name": "Storage pools",
+        "value": "Storage devices that are connected to the Tivoli Storage Manager server are grouped into storage pools. Each storage pool represents a set of storage devices of the same media type, such as disk or tape drives. Tivoli Storage Manager stores all of the client data in storage pools. You can organize storage pools into a hierarchy, so that data storage can transfer from disk storage to lower-cost storage such as tape devices."
+      },
+      {
+        "section": "Back up and restore services",
+        "name": "progressive incremental backup",
+        "value": "To minimize the use of system resources during the backup operation, Tivoli Storage Manager uses the progressive incremental backup method. For this backup method, a first full backup of all data objects is created and in subsequent backup operations only changed data is moved to storage."
+      },
+      {
+        "section": "Back up and restore services",
+        "name": "data deduplication",
+        "value": "To further reduce storage capacity requirements and network bandwidth usage, Tivoli Storage Manager includes data deduplication for data backups. The data deduplication technique removes duplicate data extents from backups."
+      },
+      {
+        "section": "Tivoli Storage Manager overview",
+        "name": "User interfaces",
+        "value": "For monitoring and configuration tasks, Tivoli Storage Manager provides various interfaces, including the Operations Center, a command-line interface, and an SQL administrative interface."
+      },
+      {
+        "section": "Considerations for using IBM Storage Protect",
+        "name": "end of support",
+        "value": "IBM Spectrum Protect and IBM Tivoli Storage Manager 7.1 reached end of support (EOS) at 31 December 2021, see: IBM Spectrum Protect and Tivoli Storage Manager 7.1 products End of Support 31 December 2021."
+      }
+    ],
+    "summary": "Db2 文档把 TSM 定义为 Tivoli Storage Manager 的简称，并写明现用产品名是 IBM Storage Protect。Tivoli Storage Manager 7.1.6 文档描述集中数据保护、服务器库存、存储池，以及渐进增量备份和重复数据删除。同一页写明 7.1 已于 2021-12-31 停止支持。",
+    "basis": "Db2 12.1 文档原文是 “Note: IBM Storage Protect is the new product name for Tivoli Storage Manager (TSM).” 忽略大小写后，库内 TSM 与括号中的 TSM 相同，按简称完全匹配，不把型号改成全称。规格抄自 Tivoli Storage Manager 7.1.6 的 overview、data protection components 和 data protection services。没有抄 Db2 备份对象的路径模板，也没有抄 IBM Storage Protect 现行产品页上的容量数字。同一 Db2 页写明该名称在 7.1.3 之前使用，7.1 的支持于 2021-12-31 结束；7.1.6 文档集的标题仍然是 Tivoli Storage Manager。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.ibm.com/docs/en/db2/12.1.x?topic=protect-considerations-using-storage",
+      "https://www.ibm.com/docs/en/tsm/7.1.6?topic=concepts-tivoli-storage-manager-overview",
+      "https://www.ibm.com/docs/en/tsm/7.1.6?topic=overview-data-protection-components",
+      "https://www.ibm.com/docs/en/tsm/7.1.6?topic=overview-data-protection-services",
+      "https://www.ibm.com/support/pages/featured-documents-ibm-storage-protect"
+    ],
+    "alias": "Tivoli Storage Manager; IBM Tivoli Storage Manager; IBM Spectrum Protect; IBM Storage Protect",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00411",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "TSM",
+    "model": "Tivoli Storage Manager",
+    "disposition": "完全匹配",
+    "official_model": "Tivoli Storage Manager",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://www.ibm.com/docs/en/tsm/7.1.6?topic=concepts-tivoli-storage-manager-overview",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Tivoli Storage Manager overview",
+        "name": "IBM Tivoli Storage Manager",
+        "value": "IBM® Tivoli® Storage Manager provides centralized, automated data protection that helps to reduce data loss and manage compliance with data retention and availability requirements."
+      },
+      {
+        "section": "Data protection services",
+        "name": "policies",
+        "value": "Tivoli® Storage Manager provides data protection services to store and recover data from various types of clients. The data protection services are implemented through policies that are defined on the Tivoli Storage Manager server. You can use client scheduling to automate the data protection services."
+      },
+      {
+        "section": "Back up and restore services",
+        "name": "Back up and restore services",
+        "value": "You run a backup process to create a copy of a data object that can be used for recovery if the original data object is lost. A data object can be a file, a directory, or a user-defined data object, such as a database."
+      },
+      {
+        "section": "Back up and restore services",
+        "name": "restore",
+        "value": "You run a restore process to copy an object from a storage pool to the client. You can restore a single file, all files in a directory, or all of the data on a computer."
+      },
+      {
+        "section": "Archive and retrieve services",
+        "name": "archive",
+        "value": "You use the archive service to preserve data that must be stored for a long time, such as for regulatory compliance."
+      },
+      {
+        "section": "Archive and retrieve services",
+        "name": "retrieve",
+        "value": "When you retrieve data, the data is copied from a storage pool to a client node. The retrieve operation does not affect the archive copy in the storage pool."
+      },
+      {
+        "section": "Migrate and recall services",
+        "name": "Migrate and recall services",
+        "value": "You use migrate and recall services to manage space on client systems. The goal of space management is to maximize available media capacity for new data and to minimize access time to data. You can migrate data to server storage to maintain sufficient free storage space on a local file system."
+      },
+      {
+        "section": "Client systems and applications",
+        "name": "Client nodes",
+        "value": "A client node is equivalent to a computer, virtual machine, or application, such as a Tivoli Storage Manager backup-archive client that is installed on a workstation for file system backups. Each client node must be registered with the server. Multiple nodes can be registered on a single computer."
+      },
+      {
+        "section": "Application clients",
+        "name": "Application clients",
+        "value": "Tivoli Storage Manager can protect data for specific products or applications. These clients are called application clients. To protect the structured data for these clients, in other words the data in database fields, you must back up components that are specific to the application."
+      },
+      {
+        "section": "System clients",
+        "name": "System clients",
+        "value": "All clients that back up data in files and directories, in other words unstructured data, such as backup-archive clients and API clients that are installed on workstations."
+      },
+      {
+        "section": "Tivoli Storage Manager overview",
+        "name": "User interfaces",
+        "value": "For monitoring and configuration tasks, Tivoli Storage Manager provides various interfaces, including the Operations Center, a command-line interface, and an SQL administrative interface."
+      },
+      {
+        "section": "Considerations for using IBM Storage Protect",
+        "name": "Tivoli Storage Manager (TSM)",
+        "value": "Note: IBM Storage Protect is the new product name for Tivoli Storage Manager (TSM)."
+      }
+    ],
+    "summary": "Tivoli Storage Manager 7.1.6 文档用这个名称描述集中数据保护：策略在服务器上定义，服务包括备份与恢复、归档与检索、迁移与召回。Db2 文档把简称写成 TSM，并写明现用名是 IBM Storage Protect。",
+    "basis": "7.1.6 文档标题是 Tivoli Storage Manager overview，首句是 “IBM® Tivoli® Storage Manager provides centralized, automated data protection”。忽略大小写后，库内型号与页面上的 Tivoli Storage Manager 相同。规格抄自该概述、data protection services 和 data protection components 里属于这一产品的句子。应用客户端只抄了定义，没有把 SAP、Oracle、Domino 等兄弟数据保护产品的列写进来。简称 TSM 与后来的 IBM Spectrum Protect、IBM Storage Protect 写在 alias 和命名句里，不改这一行的型号。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.ibm.com/docs/en/tsm/7.1.6?topic=concepts-tivoli-storage-manager-overview",
+      "https://www.ibm.com/docs/en/tsm/7.1.6?topic=overview-data-protection-services",
+      "https://www.ibm.com/docs/en/tsm/7.1.6?topic=overview-data-protection-components",
+      "https://www.ibm.com/docs/en/db2/12.1.x?topic=protect-considerations-using-storage",
+      "https://www.ibm.com/support/pages/featured-documents-ibm-storage-protect"
+    ],
+    "alias": "TSM; IBM Tivoli Storage Manager; IBM Spectrum Protect; IBM Storage Protect",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00413",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "WAS",
+    "model": "WAS",
+    "disposition": "完全匹配",
+    "official_model": "WAS",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://www.ibm.com/products/websphere-application-server",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Overview",
+        "name": "IBM WebSphere Application Server (WAS)",
+        "value": "IBM WebSphere Application Server (WAS) is a robust, enterprise-grade Java application server designed to run and manage Java EE applications at scale. It provides a secure and high-performance runtime environment for deploying mission-critical applications across on-premises, cloud and hybrid infrastructures. WAS is now part of Enterprise Application Runtimes and the JSphere Suite for Java."
+      },
+      {
+        "section": "Features",
+        "name": "Live visibility",
+        "value": "Provides real-time, application-aware dashboards that surface performance metrics across any cloud or on-premise environment. IBM WebSphere Application Server customers can spot latency spikes or resource contention instantly, reducing mean-time-to-detect and keeping end-user experience smooth."
+      },
+      {
+        "section": "Features",
+        "name": "App analysis",
+        "value": "Automatically scans deployed Java EE/Jakarta EE workloads and generates detailed reports on usage patterns, dependencies and modernization opportunities."
+      },
+      {
+        "section": "Features",
+        "name": "Central logging & monitoring",
+        "value": "Consolidates logs, metrics and health checks into a single, searchable console that integrates with CI/CD pipelines and external APM tools."
+      },
+      {
+        "section": "Features",
+        "name": "Microservice-ready runtime",
+        "value": "Supports both traditional monolithic J2EE apps and lightweight Liberty-based microservices on the same platform, with selective feature activation."
+      },
+      {
+        "section": "Features",
+        "name": "Hybrid deployment",
+        "value": "Offers a unified runtime that runs on WAS base, Network Deployment (ND), z/OS, Liberty or the WebSphere Hybrid Edition, across on-prem, private-cloud or public-cloud infrastructures."
+      },
+      {
+        "section": "Features",
+        "name": "Continuous delivery enablement",
+        "value": "Includes built-in management APIs and DevOps integrations (Jenkins, UrbanCode Deploy, Docker, Kubernetes) to automate build, test and rollout cycles."
+      },
+      {
+        "section": "Use cases",
+        "name": "Modernization",
+        "value": "Using lightweight, modular runtime which supports Java EE 8, MicroProfile, and Spring Boot, refactor monolithic apps into container-native microservices without rewriting existing code."
+      },
+      {
+        "section": "Java EE application components",
+        "name": "Java EE",
+        "value": "The product supports application components that conform to Java Platform, Enterprise Edition (Java EE) specifications."
+      },
+      {
+        "section": "Java EE application components",
+        "name": "web container",
+        "value": "The web container is the part of the application server in which web application components run. Web applications are comprised of one or more related servlets, JavaServer Pages technology (JSP files), and Hyper Text Markup Language (HTML) files that you can manage as a unit."
+      },
+      {
+        "section": "Java EE application components",
+        "name": "EJB container",
+        "value": "The EJB container provides all of the runtime services needed to deploy and manage enterprise beans. It is a server process that handles requests for both session and entity beans."
+      },
+      {
+        "section": "Security",
+        "name": "Security programming model and infrastructure",
+        "value": "The product provides security infrastructure and mechanisms to protect sensitive Java EE resources and administrative resources and to address enterprise end-to-end security requirements on authentication, resource access control, data integrity, confidentiality, privacy, and secure interoperability."
+      }
+    ],
+    "summary": "产品页把简称写在括号里：IBM WebSphere Application Server (WAS)。它是运行 Java EE 应用的应用服务器，可部署在本地、云和混合环境，运行时覆盖 WAS base、Network Deployment、z/OS 和 Liberty。9.0.5 文档说明 Web 容器、EJB 容器和安全基础设施。",
+    "basis": "产品页首段原文是 “IBM WebSphere Application Server (WAS)”。忽略大小写后，库内 WAS 与括号中的 WAS 相同，按简称完全匹配，不把型号改成全称。产品定义和功能抄自该产品页。Java EE、Web 容器、EJB 容器和安全句抄自 WebSphere Application Server 9.0.5 的 Overview，文档标题就是 WebSphere Application Server。产品页自己写明运行时包括 WAS base、Network Deployment、z/OS、Liberty 和 WebSphere Hybrid Edition，这句按原文保留；没有把 Network Deployment 或 Liberty 的单独规格页抄进来。页上 “JSphere Suite for Java” 按原文保留。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.ibm.com/products/websphere-application-server",
+      "https://www.ibm.com/docs/en/was/9.0.5?topic=websphere-application-server-overview",
+      "https://www.ibm.com/docs/en/was"
+    ],
+    "alias": "WebSphere Application Server; IBM WebSphere Application Server",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00414",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "WAS",
+    "model": "Websphere Application Server",
+    "disposition": "完全匹配",
+    "official_model": "WebSphere Application Server",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://www.ibm.com/docs/en/was/9.0.5?topic=websphere-application-server-overview",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Overview",
+        "name": "IBM WebSphere Application Server (WAS)",
+        "value": "IBM WebSphere Application Server (WAS) is a robust, enterprise-grade Java application server designed to run and manage Java EE applications at scale. It provides a secure and high-performance runtime environment for deploying mission-critical applications across on-premises, cloud and hybrid infrastructures."
+      },
+      {
+        "section": "WebSphere Application Server: Overview",
+        "name": "programming model",
+        "value": "The programming model for applications deployed on this product has the following aspects:\nJava™ specifications and other open standards for developing applications\nWebSphere® programming model extensions to enhance application functionality\nContainers and services in the application server, used by deployed applications, and which sometimes can be extended"
+      },
+      {
+        "section": "Java EE application components",
+        "name": "Java EE",
+        "value": "The product supports application components that conform to Java Platform, Enterprise Edition (Java EE) specifications."
+      },
+      {
+        "section": "Java EE application components",
+        "name": "web container",
+        "value": "The web container processes servlets, JSP files, and other types of server-side includes. Each application server runtime has one logical web container, which can be modified, but not created or removed."
+      },
+      {
+        "section": "Java EE application components",
+        "name": "EJB container",
+        "value": "The container provides many low-level services, including threading and transaction support. From an administrative perspective, the container handles data access for the contained beans. A single container can host more than one EJB Java archive (JAR) file."
+      },
+      {
+        "section": "Client applications and other types of clients",
+        "name": "WebSphere Application Server environment",
+        "value": "Other clients in the WebSphere Application Server environment include clients implemented as web applications (web clients), clients of web services programs (web services clients), and clients of the product systems administration (administrative clients)."
+      },
+      {
+        "section": "Web services",
+        "name": "Web services",
+        "value": "Web services are self-contained, modular applications that can be described, published, located, and invoked over a network. They implement a service-oriented architecture (SOA), which supports the connecting or sharing of resources and data in a flexible and standardized manner."
+      },
+      {
+        "section": "Data access, messaging, and Java EE resources",
+        "name": "Data access resources",
+        "value": "Connection management for access to enterprise information systems (EIS) in the application server is based on the Java EE Connector Architecture (JCA) specification."
+      },
+      {
+        "section": "Data access, messaging, and Java EE resources",
+        "name": "Messaging resources",
+        "value": "JMS support enables applications to exchange messages asynchronously with other JMS clients by using JMS destinations (queues or topics). Applications can use message-driven beans to automatically retrieve messages from JMS destinations and JCA endpoints without explicitly polling for messages."
+      },
+      {
+        "section": "Default messaging provider (service integration bus)",
+        "name": "Default messaging provider",
+        "value": "The default messaging provider uses the service integration bus for transport. The default message provider provides point-to-point functions, as well as publish and subscribe functions."
+      },
+      {
+        "section": "Service integration bus",
+        "name": "Service integration bus",
+        "value": "The service integration bus provides a unified communication infrastructure for messaging and service-oriented applications. The service integration bus is a JMS provider that provides reliable message transport and uses intermediary logic to adapt message flow intelligently into the network."
+      },
+      {
+        "section": "Security",
+        "name": "Security programming model and infrastructure",
+        "value": "The product provides security infrastructure and mechanisms to protect sensitive Java EE resources and administrative resources and to address enterprise end-to-end security requirements on authentication, resource access control, data integrity, confidentiality, privacy, and secure interoperability."
+      }
+    ],
+    "summary": "9.0.5 文档标题是 WebSphere Application Server。它支持 Java EE 组件，Web 容器处理 servlet 和 JSP，EJB 容器提供线程和事务，并带有 JMS、服务集成总线和安全基础设施。产品页给出的简称是 WAS。",
+    "basis": "库内型号 Websphere Application Server 与文档标题 WebSphere Application Server 只差 Sphere 的大小写。忽略大小写后相同，记完全匹配，不改名。规格抄自 WebSphere Application Server 9.0.5 Overview 里对 this product 和 WebSphere Application Server environment 的说明。编程模型三个要点在页面上是列表，按原文分成三行放在同一条里。产品页首句同时写出全称和 (WAS)，WAS 放入 alias。没有把 Version 5、Version 6 的迁移说明，或 Network Deployment、Liberty 的单独规格页写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.ibm.com/docs/en/was/9.0.5?topic=websphere-application-server-overview",
+      "https://www.ibm.com/products/websphere-application-server",
+      "https://www.ibm.com/docs/en/was"
+    ],
+    "alias": "WAS; IBM WebSphere Application Server",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00415",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "WebSphere",
+    "model": "WebSphere",
+    "disposition": "完全匹配",
+    "official_model": "WebSphere",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://www.ibm.com/docs/en/was/8.5.5?topic=overview-websphere-platform-related-software",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "What is WebSphere?",
+        "name": "What is WebSphere?",
+        "value": "IBM WebSphere® is the leading software platform for e-business on demand™. Successful industry leaders choose this adaptable, open platform to succeed in quickly and reliably delivering business results today knowing it gives them the freedom to grow their e-business in the future. Providing a full range of middleware software and support offerings, the WebSphere platform is infrastructure software that enables companies to develop, deploy, and integrate next-generation e-business applications from simple web publishing through enterprise-scale transaction processing."
+      },
+      {
+        "section": "What is WebSphere?",
+        "name": "relationships",
+        "value": "WebSphere software transforms the way businesses manage customer, partner, and employee relationships. For example, you can use it to create compelling Web experiences, extend applications to incorporate mobile devices, and build electronic e-marketplaces."
+      },
+      {
+        "section": "What is WebSphere?",
+        "name": "three fundamental aspects",
+        "value": "WebSphere software is all about the three fundamental aspects of e-business on demand:"
+      },
+      {
+        "section": "What is WebSphere?",
+        "name": "Foundation & Tools",
+        "value": "Foundation & Tools. Rely upon a high quality foundation to rapidly build and deploy applications for high-performance e-business on demand."
+      },
+      {
+        "section": "What is WebSphere?",
+        "name": "Business Portals",
+        "value": "Business Portals. Enhance customer, partner, employee, and supplier user experiences for optimal satisfaction."
+      },
+      {
+        "section": "What is WebSphere?",
+        "name": "Business Integration",
+        "value": "Business Integration. Integrate applications and automate business processes for operational efficiency and business flexibility."
+      }
+    ],
+    "summary": "WAS 8.5.5 文档有一节 “What is WebSphere?”，把 WebSphere 写成按需电子商务的中间件平台，覆盖从网页发布到企业级事务处理，并列出基础与工具、业务门户、业务集成三个方面。",
+    "basis": "该节标题是 What is WebSphere?，首句是 “IBM WebSphere is the leading software platform”。忽略大小写后，库内型号 WebSphere 与这里的 WebSphere 相同，记完全匹配。只抄这一节对平台本身的说明。同页的 WebSphere Extended Deployment 是另一项产品，没有写入。也没有把 WebSphere Application Server 9.0.5 的容器和 JMS 说明写入这一行。这一节挂在 WAS 8.5.5 的 related software 页，是平台定义，不是分型号的规格表，所以置信度为中。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.ibm.com/docs/en/was/8.5.5?topic=overview-websphere-platform-related-software",
+      "https://www.ibm.com/products/websphere-application-server",
+      "https://www.ibm.com/docs/en/products?noframes=true"
+    ],
+    "alias": "IBM WebSphere",
+    "delete_proof": ""
+  }
+]

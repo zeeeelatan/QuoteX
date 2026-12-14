@@ -1,0 +1,82 @@
+[
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00371",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "AIX",
+    "model": "AIX 7.0"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00374",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "DB2",
+    "model": "DB2"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00384",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "IBM MQ",
+    "model": "IBM MQ"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00385",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "JBoss",
+    "model": "JBoss"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00410",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "SVC",
+    "model": "SVC存储双活软件"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00412",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "TSM",
+    "model": "TSM"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00411",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "TSM",
+    "model": "Tivoli Storage Manager"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00413",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "WAS",
+    "model": "WAS"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00414",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "WAS",
+    "model": "Websphere Application Server"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00415",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "WebSphere",
+    "model": "WebSphere"
+  }
+]
