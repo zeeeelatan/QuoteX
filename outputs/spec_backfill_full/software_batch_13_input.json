@@ -1,0 +1,82 @@
+[
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00775",
+    "manufacturer": "思爱普/SAP",
+    "series": "Sybase",
+    "model": "SAP ASE 16.0 SP04"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00776",
+    "manufacturer": "思爱普/SAP",
+    "series": "Sybase",
+    "model": "Sybase ASE 12.0"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00777",
+    "manufacturer": "思爱普/SAP",
+    "series": "Sybase",
+    "model": "Sybase ASE 12.5"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00778",
+    "manufacturer": "思爱普/SAP",
+    "series": "Sybase",
+    "model": "Sybase ASE 12.5.1"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00779",
+    "manufacturer": "思爱普/SAP",
+    "series": "Sybase",
+    "model": "Sybase ASE 12.5.2"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00780",
+    "manufacturer": "思爱普/SAP",
+    "series": "Sybase",
+    "model": "Sybase ASE 12.5.3"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00781",
+    "manufacturer": "思爱普/SAP",
+    "series": "Sybase",
+    "model": "Sybase ASE 15.0"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00782",
+    "manufacturer": "思爱普/SAP",
+    "series": "Sybase",
+    "model": "Sybase ASE 15.0.1"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00783",
+    "manufacturer": "思爱普/SAP",
+    "series": "Sybase",
+    "model": "Sybase ASE 15.5"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00784",
+    "manufacturer": "思爱普/SAP",
+    "series": "Sybase",
+    "model": "Sybase ASE 15.7"
+  }
+]

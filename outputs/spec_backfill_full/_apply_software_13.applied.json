@@ -1,0 +1,793 @@
+[
+  {
+    "standard_id": "SW-00775",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "思爱普/SAP",
+    "series": "Sybase",
+    "model": "SAP ASE 16.0 SP04",
+    "disposition": "完全匹配",
+    "official_model": "SAP ASE 16.0 SP04",
+    "source_kind": "官网",
+    "source_name": "SAP",
+    "page_url": "https://help.sap.com/doc/5f8c23557c0a4831bb191f0378647d41/16.0.4.8/en-US/SAP_ASE_Whats_New_en.pdf",
+    "pdf_url": "https://help.sap.com/doc/5f8c23557c0a4831bb191f0378647d41/16.0.4.8/en-US/SAP_ASE_Whats_New_en.pdf",
+    "fields": [
+      {
+        "section": "What's New",
+        "name": "版本",
+        "value": "SAP Adaptive Server Enterprise (SAP ASE) version 16.0 SP04 introduces several enhancements."
+      },
+      {
+        "section": "16.0 SP04 Enhancements",
+        "name": "Administration and Management Console",
+        "value": "Administration and Management Console (AMC) is a Web based tool that provides a graphical user interface for the administration and management options of your SAP ASE servers. It is developed in SAP ASE 16.0 SP04 release and replaces functionalities provided by ASE Cockpit. ASE Cockpit is no longer available as a GUI management interface."
+      },
+      {
+        "section": "16.0 SP04 Enhancements",
+        "name": "optimizer_memory_limit",
+        "value": "The optimizer_memory_limit limit type limits the procedure cache that is used during query optimization."
+      },
+      {
+        "section": "16.0 SP04 Enhancements",
+        "name": "按角色限制资源",
+        "value": "You can specify a resource limit to a user-defined role which affects all logins with the role assigned and activated."
+      },
+      {
+        "section": "16.0 SP04 Enhancements",
+        "name": "Workload Analyzer",
+        "value": "You can export the following results to an excel file: analysis result of a workload capture or a replay; comparison result of a replay."
+      },
+      {
+        "section": "16.0 SP04 Enhancements",
+        "name": "ClientPort",
+        "value": "ClientPort added to the following table: sysprocesses, monProcess, monProcessLookup. The ClientPort column displays the client port number."
+      },
+      {
+        "section": "16.0 SP04 Enhancements",
+        "name": "Linux 共享内存段",
+        "value": "Increased the maximum single shared memory segment creation size to 4 TB in Linux. The maximum size of a single shared memory segment is increased from 2 TB to 4 TB in Linux to improve performance with fewer shared memory segments to be created."
+      },
+      {
+        "section": "16.0 SP04 Enhancements",
+        "name": "audit trail type",
+        "value": "Configuration parameter audit trail type (Linux only). The audit trail type configuration parameter specifies the location of audit records."
+      },
+      {
+        "section": "16.0 SP04 Enhancements",
+        "name": "sp_showplan",
+        "value": "Adds html to the options of <display_level> to display the showplan output in a generated HTML file."
+      },
+      {
+        "section": "HADR New Features",
+        "name": "XA transaction replication",
+        "value": "XA transaction replication is supported in HADR."
+      },
+      {
+        "section": "Deprecated Features in 16.0 SP04",
+        "name": "ASE Cockpit GUI",
+        "value": "Due to the end of life of Adobe Flash, you can no longer use ASE Cockpit as a GUI management interface."
+      },
+      {
+        "section": "Deprecated Features in 16.0 SP04",
+        "name": "compatibility mode",
+        "value": "Enabling the compatibility mode is deprecated and will be removed in a future release."
+      }
+    ],
+    "summary": "SAP What's New 封面为 SAP Adaptive Server Enterprise 16.0 SP04，正文把该服务包写成 SAP ASE 16.0 SP04。这一节新增 AMC、optimizer_memory_limit、角色资源限制，并把 Linux 上单个共享内存段上限从 2 TB 提高到 4 TB。",
+    "basis": "文档封面原文是 SAP Adaptive Server Enterprise 16.0 SP04。第 9 节标题为 Version Update - 16.0 SP04，开篇写 SAP Adaptive Server Enterprise (SAP ASE) version 16.0 SP04，并写明 AMC is developed in SAP ASE 16.0 SP04 release。忽略大小写后，库内型号与正文里的 SAP ASE 16.0 SP04 相同。只抄这一节和同页 Deprecated Features in 16.0 SP04。PL01 至 PL08 各节以及 Linux 安装指南里写明 Before installing SAP ASE version 16.0 SP04 PL08 的内存数字没有抄入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://help.sap.com/doc/5f8c23557c0a4831bb191f0378647d41/16.0.4.8/en-US/SAP_ASE_Whats_New_en.pdf",
+      "https://help.sap.com/doc/a6167530bc2b1014a88ec21bab8c671f/16.0.4.8/en-US/SAP_ASE_Installation_Guide_Linux_en.pdf",
+      "https://help.sap.com/doc/509070ea0d804d26af2cf3884871e451/16.0.4.8/en-US/SAP_ASE_release_bulletin_en.pdf"
+    ],
+    "alias": "SAP Adaptive Server Enterprise 16.0 SP04",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "SAP ASE 16.0 SP04",
+    "alias_written": "",
+    "pdf_filename": "软件-思爱普/SAP_ASE_Whats_New_en.pdf",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 44964,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00776",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "思爱普/SAP",
+    "series": "Sybase",
+    "model": "Sybase ASE 12.0",
+    "disposition": "待核",
+    "official_model": "Sybase Adaptive Server Enterprise version 12.0",
+    "source_kind": "官网",
+    "source_name": "Sybase",
+    "page_url": "https://infocenter.sybase.com/help/topic/com.sybase.dc37429_1251/html/whatsnew/title.htm",
+    "pdf_url": "https://infocenter.sybase.com/help/topic/com.sybase.dc37429_1251/pdf/whatsnew.pdf",
+    "fields": [
+      {
+        "section": "Chapter 6",
+        "name": "版本",
+        "value": "This chapter describes the new features and system changes introduced with Sybase Adaptive Server Enterprise version 12.0."
+      },
+      {
+        "section": "Chapter 6",
+        "name": "需单独许可的功能",
+        "value": "Adaptive Server version 12.0 introduces several new licensed features for specialized use, including: Java in Adaptive Server Enterprise; Sybase Failover for High Availability Environments; Distributed Transaction Management; Advanced Security. Before using any of these features, you must purchase the feature’s license and configure the feature using the SySAM asset management system."
+      },
+      {
+        "section": "Sybase Failover",
+        "name": "高可用",
+        "value": "Sybase Failover enables Adaptive Server to work in a high availability cluster in an active-active configuration. That is, both nodes in the cluster include Adaptive Servers managing independent workloads, and are capable of taking over each other’s workload in the event of a failure."
+      },
+      {
+        "section": "Rebuilding indexes",
+        "name": "reorg rebuild",
+        "value": "In Adaptive Server 12.0, you can use the reorg rebuild command to rebuild individual indexes while the table itself is accessible for read and update activities."
+      },
+      {
+        "section": "UNIX file system support",
+        "name": "dsync",
+        "value": "Adaptive Server version 12.0 introduces a new dsync setting for database device files, which controls whether or not writes to those files are buffered. When the dsync setting is on, Adaptive Server opens a database device file using the UNIX dsync flag. The dsync flag ensures that writes to the device file occur directly on the physical storage media."
+      },
+      {
+        "section": "alter table",
+        "name": "修改表结构",
+        "value": "Adaptive Server 12.0 includes new syntax for alter table that allows you to add, drop, or modify a table’s columns. alter table...modify allows you to modify a column’s datatype, length, locking scheme, or default value."
+      },
+      {
+        "section": "quiesce database",
+        "name": "暂停更新",
+        "value": "Adaptive Server version 12.0 provides the new quiesce database command to temporarily suspend updates to databases."
+      },
+      {
+        "section": "Number of tables in a query",
+        "name": "查询中的表数",
+        "value": "In earlier versions, a query and any views used in a query could reference at most 16 user tables, and the maximum number of worktables that could be created was 12. The limits are now 50 user tables and 14 worktables. Limits on the number of referential integrity checks allowed (192) and the number of subqueries allowed in a query (16) have not changed."
+      },
+      {
+        "section": "Query processing",
+        "name": "merge joins",
+        "value": "Pre-12.0 versions of Adaptive Server performed all join queries using nested loop joins. Version 12.0 adds merge joins as a query execution method for equijoins. By default, merge joins are not enabled."
+      },
+      {
+        "section": "ANSI joins",
+        "name": "ANSI 连接",
+        "value": "Adaptive Server 12.0 includes the ANSI syntax for joining tables or views."
+      },
+      {
+        "section": "Distributed Transaction Management",
+        "name": "XA",
+        "value": "Adaptive Server version 12.0 introduces several Distributed Transaction Management features, which: Bring Adaptive Server into full compliance with the X/Open XA protocol when acting as a resource manager, without requiring additional services such as XA-Server; Provide support for distributed transactions coordinated by Microsoft Distributed Transaction Coordinator (MSDTC). These capabilities are available as a separately-licensed Adaptive Server feature."
+      },
+      {
+        "section": "Java in Adaptive Server Enterprise",
+        "name": "Java",
+        "value": "Adaptive Server version 12.0 provides a runtime environment for Java, which means that you can execute Java code in the server."
+      }
+    ],
+    "summary": "Sybase What's New 第 6 章把该版本写成 Sybase Adaptive Server Enterprise version 12.0。单独许可功能包括 Java、高可用 Failover、分布式事务和 Advanced Security。查询可用用户表上限改为 50，工作表上限改为 14。",
+    "basis": "库内型号 Sybase ASE 12.0 与第 6 章开篇 Sybase Adaptive Server Enterprise version 12.0 是同一产品、同一版本。差别只在厂商把 Adaptive Server Enterprise 简写为 ASE。同书后文和 15.5 New Feature Guide 把 ASE 括注为 Adaptive Server Enterprise，SAP ASE 16.0 文档把全称括注为 SAP ASE。只抄第 6 章里写明 version 12.0 或 Adaptive Server 12.0 的句子。该章有一句 Adaptive Server 12.5 removes the limit for the number of fragments，写的是 12.5，没有抄入。第 5 章 12.5 的页大小和列数上限也没有抄入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://infocenter.sybase.com/help/topic/com.sybase.dc37429_1251/html/whatsnew/title.htm",
+      "https://infocenter.sybase.com/help/topic/com.sybase.dc37429_1251/pdf/whatsnew.pdf",
+      "https://infocenter.sybase.com/help/topic/com.sybase.dc37429_1251/html/whatsnew/BABBFGBI.htm"
+    ],
+    "alias": "Sybase ASE 12.0; Adaptive Server Version 12.0",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "SW-00777",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "思爱普/SAP",
+    "series": "Sybase",
+    "model": "Sybase ASE 12.5",
+    "disposition": "待核",
+    "official_model": "Sybase Adaptive Server Enterprise version 12.5",
+    "source_kind": "官网",
+    "source_name": "Sybase",
+    "page_url": "https://infocenter.sybase.com/help/topic/com.sybase.dc37429_1251/html/whatsnew/title.htm",
+    "pdf_url": "https://infocenter.sybase.com/help/topic/com.sybase.dc37429_1251/pdf/whatsnew.pdf",
+    "fields": [
+      {
+        "section": "Chapter 5",
+        "name": "版本",
+        "value": "This chapter describes the new features and system changes introduced with Sybase Adaptive Server Enterprise version 12.5."
+      },
+      {
+        "section": "Relaxed server limits",
+        "name": "逻辑页大小",
+        "value": "The dataserver command allows you to create master devices and databases with logical pages of size 2K, 4K, 8K, or 16K. Larger logical pages allow you to create larger rows, which can improve your performance because Adaptive Server accesses more data each time it reads a page. For example, a 16K page can hold 8 times the amount of data as a 2K page, an 8K page holds 4 times as much data as a 2K page, and so on, for all the sizes for logical pages."
+      },
+      {
+        "section": "Relaxed server limits",
+        "name": "列数",
+        "value": "The maximum number of columns you can create in a table is: 1024 for fixed-length columns in both all-pages-locked (APL) and data-only-locked (DOL) tables; 254 for variable-length columns in an APL table; 1024 for variable-length columns in an DOL table."
+      },
+      {
+        "section": "Relaxed server limits",
+        "name": "表达式与存储过程参数",
+        "value": "The maximum size for expressions, variables, and arguments passed to stored procedures is 16384 (16K) bytes, for any page size."
+      },
+      {
+        "section": "Dynamic reconfiguration",
+        "name": "动态内存",
+        "value": "Adaptive Server version 12.5 allows you to allocate total physical memory dynamically. A new configuration parameter, max memory, allows you to establish a maximum setting, beyond which you cannot configure Adaptive Server’s total physical memory."
+      },
+      {
+        "section": "SQLJ",
+        "name": "SQLJ",
+        "value": "Adaptive Server version 12.5 extends these capabilities. You can now wrap Java static methods in SQL names and create SQLJ stored procedures or functions. Complies with Part 1 of the ANSI SQLJ standard specification."
+      },
+      {
+        "section": "Secure Sockets Layer",
+        "name": "SSL",
+        "value": "SSL is an industry standard for sending wire- or socket-level encrypted data over secure network connections. The server authenticates itself—proves that it is the server you intended to contact—and an encrypted SSL session begins before any data is transmitted."
+      },
+      {
+        "section": "Internet directory services",
+        "name": "LDAP",
+        "value": "Lightweight Directory Access Protocol (LDAP) is an industry standard for accessing directory services. LDAP allows components to look up information from an LDAP server that stores and manages server, user, and software information used throughout the enterprise or over a network. LDAP directories provide: A network-based alternative to the traditional Sybase interfaces file."
+      },
+      {
+        "section": "Compressed backups",
+        "name": "备份压缩",
+        "value": "Adaptive Server Enterprise version 12.5 allows you to compress databases and transaction logs using Backup Server. The default level of compression is 1. You can however, use compression_level to specify up to a level-9 compression."
+      },
+      {
+        "section": "unichar support",
+        "name": "unichar",
+        "value": "Adaptive Server version 12.5 adds two new datatypes using the UTF-16 encoding of the Unicode character. The new unichar and univarchar datatypes are independent of the existing char and varchar datatypes, but mirror their behavior. Each unichar/univarchar character requires two bytes of storage. To use these new datatypes, the default character set for the server must be set to UTF-8."
+      },
+      {
+        "section": "select 表达式",
+        "name": "表达式个数",
+        "value": "Adaptive Server version 12.5 has no explicit limit on the number of expressions in a select statement. The number is limited only by the available system memory."
+      },
+      {
+        "section": "Row-level access control",
+        "name": "行级访问控制",
+        "value": "Database Owners and table owners can restrict access to a table’s data rows by defining access rules and binding those rules to the table. Adaptive Server enforces row-level access control for all data manipulation languages (DMLs)."
+      }
+    ],
+    "summary": "同一本 What's New 第 5 章把该版本写成 Sybase Adaptive Server Enterprise version 12.5。逻辑页可为 2K、4K、8K 或 16K；定长列最多 1024；表达式、变量和存储过程参数最大 16384 字节；备份压缩级别默认 1，最高 9。",
+    "basis": "第 5 章标题是 New Features in Adaptive Server Version 12.5，开篇原文为 Sybase Adaptive Server Enterprise version 12.5。库内 Sybase ASE 12.5 只是把 Adaptive Server Enterprise 写成厂商简称 ASE，版本号相同，按写法偏差改为来源全称。登录数、用户数对照表在 PDF 文本抽取里列被打乱，没有抄那张表的数字。12.5.0.1、12.5.0.3 和 12.5.1 各章的参数没有抄入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://infocenter.sybase.com/help/topic/com.sybase.dc37429_1251/html/whatsnew/title.htm",
+      "https://infocenter.sybase.com/help/topic/com.sybase.dc37429_1251/pdf/whatsnew.pdf"
+    ],
+    "alias": "Sybase ASE 12.5; Adaptive Server version 12.5",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "SW-00778",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "思爱普/SAP",
+    "series": "Sybase",
+    "model": "Sybase ASE 12.5.1",
+    "disposition": "待核",
+    "official_model": "Sybase Adaptive Server Enterprise version 12.5.1",
+    "source_kind": "官网",
+    "source_name": "Sybase",
+    "page_url": "https://infocenter.sybase.com/help/topic/com.sybase.dc37429_1251/html/whatsnew/X20971.htm",
+    "pdf_url": "https://infocenter.sybase.com/help/topic/com.sybase.dc37429_1251/pdf/whatsnew.pdf",
+    "fields": [
+      {
+        "section": "Chapter 1",
+        "name": "版本",
+        "value": "This chapter describes the new features and system changes introduced with Sybase Adaptive Server Enterprise version 12.5.1."
+      },
+      {
+        "section": "Dynamic data cache",
+        "name": "动态数据缓存",
+        "value": "Adaptive Server 12.5.1 allows you to dynamically alter the data cache without having to restart the server, as was required in earlier versions. Using dynamic sp_cacheconfig actions, you release memory so that it can be reallocated immediately."
+      },
+      {
+        "section": "Automatic database expansion",
+        "name": "自动扩展",
+        "value": "Adaptive Server Enterprise version 12.5.1 provides automatic expansion of databases and devices. Databases can be configured to expand automatically when they run out of space. The automatic expansion procedure does not create new devices; it only alters the size of the database and segment on existing devices to which the segment currently maps."
+      },
+      {
+        "section": "Dynamic listeners",
+        "name": "监听器",
+        "value": "Start additional listeners (the maximum number of listeners is 32). The number of listener ports is determined by the dynamic configuration parameter number of network listeners. The default value of this parameter is 1."
+      },
+      {
+        "section": "Sybase Central",
+        "name": "插件",
+        "value": "The Adaptive Server plug-in for Sybase Central has been enhanced for 12.5.1. The Adaptive Server plug-in, along with Sybase IQ and Adaptive Server Anywhere, now runs on Sybase Central version 4.1. The Adaptive Server plug-in for 12.5.1 is backward compatible to Adaptive Server version 12.0."
+      },
+      {
+        "section": "Job Scheduler",
+        "name": "作业调度",
+        "value": "The internal ASE task determines when scheduled jobs should run and creates a historical record of jobs that are run. It starts the JS Agent process and feeds JS Agent the necessary information to retrieve job information and run the job on the specified ASE."
+      },
+      {
+        "section": "Database mount and unmount",
+        "name": "mount",
+        "value": "Use the mount command to add information for devices and other attributes for the database to the destination or secondary Adaptive Server. The unmount command shuts down the database and drops it from the Adaptive Server. The devices are also deactivated and dropped."
+      },
+      {
+        "section": "LDAP user authentication",
+        "name": "LDAP 认证",
+        "value": "With LDAP enabled, users have a single login and password throughout the enterprise."
+      }
+    ],
+    "summary": "What's New 封面是 Adaptive Server Enterprise 12.5.1，第 1 章开篇写成 Sybase Adaptive Server Enterprise version 12.5.1。可动态调整数据缓存；监听器最多 32 个；Job Scheduler 正文使用 ASE 称呼服务器任务。",
+    "basis": "书名是 Adaptive Server Enterprise 12.5.1，第 1 章 HTML 与 PDF 开篇都是 Sybase Adaptive Server Enterprise version 12.5.1。库内 Sybase ASE 12.5.1 的 ASE 与本章 Job Scheduler 里的 internal ASE task、specified ASE 是同一产品简称。版本号 12.5.1 没有改成 12.5 或 12.5.2。只抄第 1 章。12.5.0.1 的 ASE Replicator 和 12.5 的页大小上限没有抄入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://infocenter.sybase.com/help/topic/com.sybase.dc37429_1251/html/whatsnew/title.htm",
+      "https://infocenter.sybase.com/help/topic/com.sybase.dc37429_1251/html/whatsnew/X20971.htm",
+      "https://infocenter.sybase.com/help/topic/com.sybase.dc37429_1251/pdf/whatsnew.pdf"
+    ],
+    "alias": "Sybase ASE 12.5.1; Adaptive Server Enterprise 12.5.1",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 8,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "SW-00779",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "思爱普/SAP",
+    "series": "Sybase",
+    "model": "Sybase ASE 12.5.2",
+    "disposition": "待核",
+    "official_model": "Adaptive Server Enterprise 12.5.2",
+    "source_kind": "官网",
+    "source_name": "Sybase",
+    "page_url": "https://infocenter.sybase.com/help/topic/com.sybase.help.ase_12.5.2.newfeatures1252/newfeatures1252.pdf",
+    "pdf_url": "https://infocenter.sybase.com/help/topic/com.sybase.help.ase_12.5.2.newfeatures1252/newfeatures1252.pdf",
+    "fields": [
+      {
+        "section": "封面",
+        "name": "版本",
+        "value": "New Functionality in Adaptive Server 12.5.2. Adaptive Server Enterprise Version 12.5.2. DOCUMENT ID: DC35401-01-1252-01. LAST REVISED: April 2004."
+      },
+      {
+        "section": "About This Book",
+        "name": "发行形态",
+        "value": "This manual is for Sybase System Administrators and Database Owners who are using Adaptive Server version 12.5.2. Adaptive Server version 12.5.2 is an overlay release, which means you install new binaries over your current version of Adaptive Server."
+      },
+      {
+        "section": "The Statement Cache",
+        "name": "语句缓存",
+        "value": "The statement cache allows Adaptive Server to store the text of ad hoc SQL statements. Adaptive Server compares a newly received ad hoc SQL statement to cached SQL statements and, if a match is found, uses the plan cached from the initial execution. The statement cache is a server-wide resource, which allocates and consumes memory from the procedure cache memory pool. Set the size of the statement cache dynamically using the statement cache size configuration parameter. where size_of_cache is the size, in 2K pages."
+      },
+      {
+        "section": "Real Time Messaging Services",
+        "name": "RTDS",
+        "value": "Adaptive Server Enterprise 12.5.2 includes a messaging functionality with the Real Time Data Services (RTDS) option package. These data changes, or events, are delivered to applications through a Java Messaging Service (JMS) message bus, provided by TIBCO Enterprise for JMS."
+      },
+      {
+        "section": "Web Services Consumer",
+        "name": "Web Services",
+        "value": "Adaptive Server Enterprise Web Services consists of two components: a Web Services Producer and a Web Services Consumer. Both components run independently of Adaptive Server and are enabled by the same license, ASE_WEBSERVICES. The Web Services Consumer component is new for Adaptive Server 12.5.2."
+      },
+      {
+        "section": "IPv6 Support",
+        "name": "IPv6",
+        "value": "To make Adaptive Server IPv6-aware, you must start Adaptive Server with trace flag 7841, which allows Adaptive Server to determine IPv6 availability, and makes Adaptive Server IPv6-aware. IPv6 is available on Sun Solaris 32- and 64-bit platforms."
+      },
+      {
+        "section": "Enhanced Full-Text Search",
+        "name": "EFTS",
+        "value": "This chapter describes changes to Enhanced Full-Text Search (EFTS) capabilities in Adaptive Server version 12.5.2."
+      }
+    ],
+    "summary": "Sybase 2004 年 4 月的 New Functionality 封面是 Adaptive Server Enterprise Version 12.5.2，并写明这是覆盖安装的 overlay 版本。语句缓存按 2K 页配置；Web Services 许可名为 ASE_WEBSERVICES；IPv6 需用 trace flag 7841，且写明当时只在 Sun Solaris 32 位和 64 位可用。",
+    "basis": "封面产品名是 Adaptive Server Enterprise Version 12.5.2，正文使用 Adaptive Server version 12.5.2 和 Adaptive Server Enterprise 12.5.2。库内 Sybase ASE 12.5.2 多了厂商名，并把产品名写成简称 ASE；许可名 ASE_WEBSERVICES 使用同一简称。版本号仍是 12.5.2，不改成 12.5.1 或 12.5.3。IPv6 的平台范围按该章原文只写 Sun Solaris，没有补后来版本的平台。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://infocenter.sybase.com/help/topic/com.sybase.help.ase_12.5.2.newfeatures1252/newfeatures1252.pdf",
+      "https://infocenter.sybase.com/help/topic/com.sybase.dc37429_1251/pdf/whatsnew.pdf"
+    ],
+    "alias": "Sybase ASE 12.5.2; Adaptive Server 12.5.2",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 7,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "SW-00780",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "思爱普/SAP",
+    "series": "Sybase",
+    "model": "Sybase ASE 12.5.3",
+    "disposition": "待核",
+    "official_model": "Adaptive Server Enterprise 12.5.3",
+    "source_kind": "官网",
+    "source_name": "Sybase",
+    "page_url": "https://infocenter.sybase.com/help/topic/com.sybase.help.docset.ase_12.5.3/title.htm",
+    "pdf_url": "https://infocenter.sybase.com/help/topic/com.sybase.help.doc.ase_docs_12.5.3.newfeatures1253_rev/newfeatures1253_rev.pdf",
+    "fields": [
+      {
+        "section": "封面",
+        "name": "版本",
+        "value": "Adaptive Server Enterprise Version 12.5.3. DOCUMENT ID: DC00212-01-1253-02. LAST REVISED: July 2005."
+      },
+      {
+        "section": "About This Book",
+        "name": "读者",
+        "value": "System Administrators, Database Administrators, and System Security Officers may find this book useful as it covers the new features available in Adaptive Server Enterprise version 12.5.3."
+      },
+      {
+        "section": "Dump and load across platforms",
+        "name": "跨字节序转储",
+        "value": "With Adaptive Server version 12.5.3, you can now dump and load databases across platforms with different endian architecture. There is no syntax change with dump or load database in version 12.5.3. Adaptive Server automatically detects the architecture type of the originating system of the database dump file during a load database, then performs the necessary conversions. The dump and load can be from 32-bit to 64-bit platforms, and vice versa."
+      },
+      {
+        "section": "Dump and load across platforms",
+        "name": "支持平台",
+        "value": "Big-endian: Sun Solaris, IBM AIX, Silicon Graphics, HP-UX on HPPA, HPIA, MAC OS X. Little endian: Linux IA, Windows, HP True 64, Sun Solaris x86. On True64, the XPDL feature does not work as the backupserver dump is incompatible with other platforms."
+      },
+      {
+        "section": "top n",
+        "name": "top n",
+        "value": "Adaptive Server Enterprise, version 12.5.3 supports the top n clause in outer query select statements, but not in the select list of a subquery. This differs from the MicroSoft SQL server. Any attempt to use the top n clause in a subquery yields a syntax error. The integer can be any unsigned 32-bit value, in the range 0 through 2^32-1 (4GB-1 or 4,294,967,295). Zero indicates “no” rows."
+      },
+      {
+        "section": "Secure Sockets Layer",
+        "name": "AES",
+        "value": "Two new cipher suites are available in Adaptive Server version 12.5.3. They are: TLS_RSA_WITH_AES_256_CBC_SHA; TLS_RSA_WITH_AES_128_CBC_SHA. These cipher suites use the Advanced Encryption Standard (AES), which is now available for Secure Sockets Layer (SSL) in Adaptive Server version 12.5.3. AES is a FIPS-197-approved standard for symmetric encryption."
+      },
+      {
+        "section": "Historical Server",
+        "name": "监控数据入库",
+        "value": "Adaptive Server version 12.5.3 allows you to send monitoring data from Historical Server to a database on a specific Adaptive Server. The default for the name of the database is hs_monitoring."
+      },
+      {
+        "section": "Page Allocation for Partitioned DOL Tables",
+        "name": "分区 DOL 分配",
+        "value": "Adaptive Server Enterprise version 12.5.3 avoids wasting extra space by filling up existing allocated extents in the target allocation page even though these extents are assigned to other partitions. To turn off the new space allocation mechanism, activate command line trace flag 646 (-T646)."
+      },
+      {
+        "section": "dtdValidation",
+        "name": "dtdValidate",
+        "value": "For Adaptive Server Enterprise version 12.5.3, the dtdValidate option expanded to include: dtdValidate='no'; dtdValidate='yes'; dtdValidate='strict'."
+      },
+      {
+        "section": "Resource Governor",
+        "name": "资源限制即时生效",
+        "value": "In Adaptive Server Enterprise version 12.5.3, when the System Administrator modifies a resource limit, all users logged in the session see the change, including the System Administrator."
+      }
+    ],
+    "summary": "Sybase 2005 年 7 月 New Features 封面是 Adaptive Server Enterprise Version 12.5.3。该版本可以在不同字节序平台之间 dump/load，top n 的整数范围写到 2^32-1，并增加 AES 的 TLS_RSA_WITH_AES_256_CBC_SHA 与 TLS_RSA_WITH_AES_128_CBC_SHA。",
+    "basis": "文档集标题页是 Adaptive Server Enterprise 12.5.3，New Features PDF 封面是 Adaptive Server Enterprise Version 12.5.3，About 页写 Adaptive Server Enterprise version 12.5.3。库内 Sybase ASE 12.5.3 是厂商简称加厂商名，版本号一致。top n 范围在 PDF 里是上标 2 的 32 次方减 1，括注 4,294,967,295，这里写成 2^32-1。第 10 章写明 With Adaptive Server version 12.5.3, ESD #2 才取消为 EJB 预留套接字，那是 ESD #2 的句子，没有抄入 12.5.3 本条。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://infocenter.sybase.com/help/topic/com.sybase.help.docset.ase_12.5.3/title.htm",
+      "https://infocenter.sybase.com/help/topic/com.sybase.help.doc.ase_docs_12.5.3.newfeatures1253_rev/newfeatures1253_rev.pdf",
+      "https://infocenter.sybase.com/help/topic/com.sybase.help.ase_12.5.4/title.htm"
+    ],
+    "alias": "Sybase ASE 12.5.3; Adaptive Server version 12.5.3",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 10,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "SW-00781",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "思爱普/SAP",
+    "series": "Sybase",
+    "model": "Sybase ASE 15.0",
+    "disposition": "待核",
+    "official_model": "Adaptive Server Enterprise 15.0",
+    "source_kind": "官网",
+    "source_name": "Sybase",
+    "page_url": "https://infocenter-archive.sybase.com/help/topic/com.sybase.help.ase_15.0/title.htm",
+    "pdf_url": "https://infocenter.sybase.com/help/topic/com.sybase.infocenter.dc01165.1550/doc/pdf/asenewfeat.pdf",
+    "fields": [
+      {
+        "section": "文档集",
+        "name": "产品名",
+        "value": "Adaptive Server Enterprise 15.0"
+      },
+      {
+        "section": "New Features in Adaptive Server 15.0",
+        "name": "新增能力",
+        "value": "Adaptive Server 15.0 introduces support for data partitions, row-locked system catalogs, an enhanced query processor, large identifiers, computed columns scrollable cursors, new datatype support, XML enhancements, support for interactive SQL, enhancements to SySAM and the Adaptive Server Plug-in, user-defined Web service support, and security enhancements."
+      },
+      {
+        "section": "Partition Support",
+        "name": "水平分区",
+        "value": "Adaptive Server 15.0 supports horizontal partitioning, in which a selection of table rows can be distributed among partitions on different disk devices. Partitioning strategies are: Hash partitioning (semantic); List partitioning (semantic); Range partitioning (semantic); Round-robin partitioning. Round-robin partitioning is the default strategy."
+      },
+      {
+        "section": "Row-Locked System Catalogs",
+        "name": "系统目录锁",
+        "value": "Adaptive Server version 15.0 converts most system catalogs to a datarows locking scheme. These system catalogs continue to use allpages locking scheme: Materialized tables such as syslocks and sysprocesses; sysmessages and sysusermessages, which are read-only tables; Auditing tables in sybsecurity, which are write-once and read many times."
+      },
+      {
+        "section": "Query Processor",
+        "name": "查询处理器",
+        "value": "The Adaptive Server version 15.0 query processor is self-tuning, requiring fewer interventions than earlier versions. New features include support for: Both vertical and horizontal parallelism for query processing."
+      },
+      {
+        "section": "Very Large Storage Support",
+        "name": "设备与容量",
+        "value": "In pre-15.0 versions of Adaptive Server, this architecture limits the number of devices to 256 and the size of each device to 32 gigabytes — for a maximum storage limit of 8 terabytes in the entire server. With Adaptive Server 15.0, the device number and the page offset are stored in separate 32-bit integers. The new architecture allows you to create up to 2,147,483,647 disk devices, each of which can be as large as 2,147,483,648 2K blocks or 4 terabytes."
+      },
+      {
+        "section": "Automatic Running of update statistics",
+        "name": "update statistics",
+        "value": "Instead of manually running update statistics at a certain time, you can set update statistics to run automatically at the time that best suits your site. The Job Scheduler provides the mechanism to automatically run update statistics."
+      }
+    ],
+    "summary": "Sybase 15.0 文档集标题是 Adaptive Server Enterprise 15.0。New Feature Guide 的 15.0 专节写明支持哈希、列表、范围和轮询分区，并把全服务器设备上限从 256 个、每设备 32 GB、合计 8 TB，改为最多 2,147,483,647 个设备、每设备 4 TB。",
+    "basis": "归档文档集标题页原文是 Adaptive Server Enterprise 15.0。规格取自 Adaptive Server Enterprise 15.5 New Feature Guide 里单独的 New Features in Adaptive Server 15.0 一节，该节开篇写 Adaptive Server 15.0。库内 Sybase ASE 15.0 是厂商名加简称，版本号相同。15.0.1、15.0.2、15.0.3 和 15.5 各节的参数没有抄入。PDF 抽取把 scrollable 粘成 scollable、把 partitioning 断成 partitionin，已按同句可读原文复原这两个词，数字未改。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://infocenter-archive.sybase.com/help/topic/com.sybase.help.ase_15.0/title.htm",
+      "https://infocenter.sybase.com/help/topic/com.sybase.infocenter.dc01165.1550/doc/pdf/asenewfeat.pdf",
+      "https://infocenter.sybase.com/help/topic/com.sybase.infocenter.dc01165.1570/doc/html/jon1253912844288.html"
+    ],
+    "alias": "Sybase ASE 15.0; Adaptive Server 15.0",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 7,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "SW-00782",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "思爱普/SAP",
+    "series": "Sybase",
+    "model": "Sybase ASE 15.0.1",
+    "disposition": "待核",
+    "official_model": "Adaptive Server 15.0.1",
+    "source_kind": "官网",
+    "source_name": "Sybase",
+    "page_url": "https://infocenter.sybase.com/help/topic/com.sybase.infocenter.dc01165.1570/doc/html/jon1253912844632.html",
+    "pdf_url": "https://infocenter.sybase.com/help/topic/com.sybase.infocenter.dc01165.1550/doc/pdf/asenewfeat.pdf",
+    "fields": [
+      {
+        "section": "New Features in Adaptive Server 15.0.1",
+        "name": "版本",
+        "value": "Adaptive Server 15.0.1 introduces several enhancements to abstract plans and lets you automatically convert literal values in SQL queries to parameter descriptions."
+      },
+      {
+        "section": "Changes to Abstract Plans",
+        "name": "抽象计划",
+        "value": "Adaptive Server 15.0.1 provides enhancements to abstract plans. The abstract plan syntax has been extended to allow several query level setting that were previously available only at the session level. Adaptive Server accepts both the h_join and hash-join keywords in the extended abstract plan syntax. The set command supports the opt criteria parameter to turn on and off the current optimization goal setting."
+      },
+      {
+        "section": "Literal Parameterization",
+        "name": "字面量参数化",
+        "value": "Adaptive Server version 15.0.1 lets you automatically convert literal values in SQL queries to parameter descriptions (similar to variables). A new sp_configure option supports this feature, which is called enable literal autoparam. Where 1 automatically converts literals to parameters, and 0 disables the feature. The default is 1. You can set literal parameterization at the session level with the set command: set literal_autoparam [off | on]"
+      },
+      {
+        "section": "System Changes in Adaptive Server 15.0.1",
+        "name": "新函数",
+        "value": "Adaptive Server 15.0.1 introduces three new functions. isdate: Determines whether an input expression is a valid datetime value. isnumeric: Determines if an expression is a valid numeric datatype. partition_object_id: Displays the object ID for a specified partition ID and database ID."
+      }
+    ],
+    "summary": "Sybase New Feature Guide 有单独的 Adaptive Server 15.0.1 一节。该版本扩展抽象计划，并可用 enable literal autoparam 把 SQL 字面量自动转成参数，默认值为 1。新函数是 isdate、isnumeric 和 partition_object_id。",
+    "basis": "HTML 页标题和 PDF 小节标题都是 New Features in Adaptive Server 15.0.1，正文写 Adaptive Server 15.0.1 与 Adaptive Server version 15.0.1。库内 Sybase ASE 15.0.1 是厂商名加简称，版本号相同，不把 15.0 或 15.0.2 的功能写进来。这一节没有安装内存或磁盘表，所以字段只来自该版本的新功能说明。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://infocenter.sybase.com/help/topic/com.sybase.infocenter.dc01165.1570/doc/html/jon1253912844632.html",
+      "https://infocenter.sybase.com/help/topic/com.sybase.infocenter.dc01165.1550/doc/pdf/asenewfeat.pdf",
+      "https://infocenter.sybase.com/help/topic/com.sybase.infocenter.dc01165.1570100/doc/html/san1254526866802.html"
+    ],
+    "alias": "Sybase ASE 15.0.1; Adaptive Server version 15.0.1",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 4,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "SW-00783",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "思爱普/SAP",
+    "series": "Sybase",
+    "model": "Sybase ASE 15.5",
+    "disposition": "待核",
+    "official_model": "Adaptive Server Enterprise 15.5",
+    "source_kind": "官网",
+    "source_name": "Sybase",
+    "page_url": "https://infocenter.sybase.com/help/topic/com.sybase.infocenter.dc30119.1550/doc/html/title.html",
+    "pdf_url": "https://infocenter.sybase.com/help/topic/com.sybase.infocenter.dc01165.1550/doc/pdf/asenewfeat.pdf",
+    "fields": [
+      {
+        "section": "封面",
+        "name": "版本",
+        "value": "Adaptive Server Enterprise 15.5. DOCUMENT ID: DC01165-01-1550-03. LAST REVISED: May 2010."
+      },
+      {
+        "section": "Version 15.5",
+        "name": "新增能力",
+        "value": "Adaptive Server 15.5 introduces in-memory and relaxed-durability databases, Backup Server support for IBM Tivoli Storage Manager, faster compression for backups, deferred name resolution for stored procedures, incremental data transfer, support for FIPS 140-2 password encryption, and new datatypes."
+      },
+      {
+        "section": "In-Memory and Relaxed-Durability Databases",
+        "name": "内存数据库",
+        "value": "In-memory databases run entirely in a named cache (that is, in the Adaptive Server memory space), without using disk storage for data or logs. Because an in-memory database does not require I/O, its performance can be much better than a traditional, disk-resident database. In-memory databases are not designed for recovery: their transaction logs are written to the cache and not to disk, and any data changes are lost if the server is restarted."
+      },
+      {
+        "section": "In-Memory and Relaxed-Durability Databases",
+        "name": "放宽持久性",
+        "value": "A traditional disk-resident database guarantees transactional recovery from a server failure. Relaxed-durability databases trade the full durability of committed transactions for enhanced runtime performance for transactional workloads."
+      },
+      {
+        "section": "FIPS 140-2 Login Password Encryption",
+        "name": "登录口令加密",
+        "value": "Adaptive Server 15.5 supports the FIPS 140-2 validated cryptographic module. FIPS 140-2 certified Certicom Security Builder GSE encrypts login passwords in a transmitted login packet, in memory and on disk, if you use the configuration parameter FIPS login password encryption: sp_configure 'FIPS login password encryption', 1. A Security and Directory Services license is required to enable this parameter."
+      },
+      {
+        "section": "Incremental Data Transfer",
+        "name": "增量传输与 ASE 简称",
+        "value": "In versions of Adaptive Server earlier than 15.5, you could transfer only whole tables from one Adaptive Server to another. Lets you write selected rows to an output file (which can be a named pipe) formatted for a defined receiver: IQ (Sybase IQ), ASE (Adaptive Server Enterprise), bulk copy (bcp), or character-coded output. Adaptive Server enables the data transfer feature when you purchase, install, and register the in-memory database license."
+      },
+      {
+        "section": "bigdatetime and bigtime",
+        "name": "时间类型",
+        "value": "Two new datatypes, bigdatetime and bigtime, provide a timestamp with microsecond precision that contains the year, month, day, hour, minute, second, and fraction of a second to six decimal places. A bigdatetime value requires 8 bytes of storage. A bigtime value requires 8 bytes of storage."
+      },
+      {
+        "section": "Cluster Edition",
+        "name": "集群版限制",
+        "value": "Adaptive Server 15.5 Cluster Edition introduces multiple simultaneous failover, distributed transaction management, the mount and unmount commands, and the ability to use alter database to add space to an archived database. The Cluster Edition does not currently support in-memory databases, relaxed durability databases, template databases, or minimally-logged DML."
+      }
+    ],
+    "summary": "Sybase 2010 年 5 月 New Feature Guide 封面是 Adaptive Server Enterprise 15.5。该版本增加内存数据库和放宽持久性数据库，bigdatetime 与 bigtime 各占 8 字节、微秒精度。同一节把 ASE 括注为 Adaptive Server Enterprise。集群版写明当时不支持内存数据库。",
+    "basis": "PDF 封面原文是 Adaptive Server Enterprise 15.5，Version 15.5 一节写 Adaptive Server 15.5。增量传输接收方原文是 ASE (Adaptive Server Enterprise)，所以库内 Sybase ASE 15.5 的 ASE 是厂商自己的简称，版本号相同。集群版的限制单独成条，没有当成普通 15.5 的能力。15.0 和 15.0.1 两节的分区、设备数和字面量参数化没有抄入。特性与平台矩阵在抽取里列已经错位，没有抄那张表。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://infocenter.sybase.com/help/topic/com.sybase.infocenter.dc01165.1550/doc/pdf/asenewfeat.pdf",
+      "https://infocenter.sybase.com/help/topic/com.sybase.infocenter.dc30119.1550/doc/html/title.html",
+      "https://infocenter.sybase.com/help/topic/com.sybase.infocenter.dc35888.1550/doc/pdf/aseinstallwin.pdf"
+    ],
+    "alias": "Sybase ASE 15.5; Adaptive Server 15.5; ASE",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 8,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "SW-00784",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "思爱普/SAP",
+    "series": "Sybase",
+    "model": "Sybase ASE 15.7",
+    "disposition": "待核",
+    "official_model": "Adaptive Server Enterprise 15.7",
+    "source_kind": "官网",
+    "source_name": "Sybase",
+    "page_url": "https://infocenter.sybase.com/help/topic/com.sybase.infocenter.dc30119.1570/doc/html/title.html",
+    "pdf_url": "https://infocenter.sybase.com/help/topic/com.sybase.infocenter.dc30119.1570/doc/pdf/aseiglin.pdf",
+    "fields": [
+      {
+        "section": "Installation Guide",
+        "name": "版本",
+        "value": "Adaptive Server Enterprise 15.7. Linux. DOCUMENT ID: DC30119-01-1570-02. LAST REVISED: June 2012."
+      },
+      {
+        "section": "Linux Requirements",
+        "name": "处理器与操作系统",
+        "value": "Adaptive Server 15.7 supports Pentium and higher chip sets. Intel Xeon AMD Opteron systems – require a minimum RAM of 512MB and the following updates: Red Hat Enterprise Linux 5.0 update: 5, kernel-2.6.18-53.1.13.el5, glibc-2.5-18; SuSE Linux Enterprise Server (SLES) 11, kernel-smp-2.6.16.21-0.8, glibc-2.4-31.2. IBM pSeries Server with POWER5 CPU systems – require a minimum RAM of 512MB."
+      },
+      {
+        "section": "Linux 64-bit x64",
+        "name": "内存",
+        "value": "Linux 64-bit x64 system memory requirements are: Minimum RAM required for Adaptive Server, with default stack size, packet size, and user log cache size – 127 MB. Minimum RAM per additional user – approximately 324KB. Default user stack size – 128KB."
+      },
+      {
+        "section": "Linux Disk Space Requirements",
+        "name": "磁盘",
+        "value": "Adaptive Server typical installation: Linux X64 921MB, Linux X64 PSeries 1092MB. Default databases created during installation: 306MB and 164MB. Total: 1071MB and 1256MB."
+      },
+      {
+        "section": "Java",
+        "name": "JRE",
+        "value": "Ensure that you have the required operating system patches for the Java Runtime Environment (JRE) version 6."
+      },
+      {
+        "section": "Version 15.7",
+        "name": "内核",
+        "value": "Adaptive Server version 15.7 and later includes two kernels: a threaded kernel and a process kernel. Threaded mode – Adaptive Server runs as a single multithreaded operating system process, and processes SQL queries with engines running on threads in thread pools. Threaded mode is the default mode for Adaptive Server, and the mode that Sybase recommends. Adaptive Server on the Windows platform runs only in threaded mode."
+      },
+      {
+        "section": "Compressing Data",
+        "name": "数据压缩",
+        "value": "Adaptive Server version 15.7 introduces data compression, which lets you use less storage space for the same amount of data, reduce cache memory consumption, and improve performance because of lower I/O demands. You can compress large object (LOB) and regular data. Data compression is a separately licensed option."
+      },
+      {
+        "section": "Compression Users Guide",
+        "name": "LOB 压缩算法",
+        "value": "LOB columns can contain up to 2,147,483,647 (or 2^31-1) bytes of character or binary data. Adaptive Server uses the FastLZ (with LZO) and ZLib (with LZW) algorithm to compress LOB data. Levels 1 – 9 use the ZLib technique, and levels 100 and 101 use the FastLZ technique."
+      },
+      {
+        "section": "New Security Features",
+        "name": "安全",
+        "value": "Adaptive Server version 15.7 adds these features for security: end-to-end CIS Kerberos authentication, dual control of encryption keys and unattended startup, securing logins, roles and password management extensions, and login profiles."
+      },
+      {
+        "section": "Login Profiles",
+        "name": "登录配置文件",
+        "value": "Adaptive Server 15.7 adds login profiles, which are SQL-defined containers for login attributes and their values."
+      },
+      {
+        "section": "Shrink Log Space",
+        "name": "收缩日志",
+        "value": "In Adaptive Server version 15.7 and later, alter database includes the log off parameter, which removes unwanted portions of a database log, allowing you to shrink log space and free storage without re-creating the database."
+      },
+      {
+        "section": "External Passwords",
+        "name": "外部口令加密",
+        "value": "Adaptive Server 15.7 provides strong encryption for external login passwords and hidden text, using the AES-256 symmetric encryption algorithm."
+      }
+    ],
+    "summary": "Sybase 2012 年 6 月 Linux 安装指南封面是 Adaptive Server Enterprise 15.7。Xeon/Opteron 与 POWER5 写明最低 512MB 内存；64 位 x64 上服务器本体最低 127 MB，每增加一个用户约 324KB。15.7 专节另写默认线程内核，以及需单独许可的数据压缩。",
+    "basis": "Linux 安装指南封面与 HTML 安装指南都是 Adaptive Server Enterprise 15.7，系统要求正文写 Adaptive Server 15.7。压缩指南封面同样是 Adaptive Server Enterprise 15.7，修订日期 2011 年 9 月。内核、安全和收缩日志摘自 New Features Summary 里单独的 Version 15.7 一节，原文带 and later 的句子按原文保留。库内 Sybase ASE 15.7 是厂商简称。15.7 SP100 及以后补丁的系统要求页没有用来覆盖这条。安装目录名 ASE-15_0 是 15.x 共用目录，没有当成 15.0 的版本号。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://infocenter.sybase.com/help/topic/com.sybase.infocenter.dc30119.1570/doc/html/title.html",
+      "https://infocenter.sybase.com/help/topic/com.sybase.infocenter.dc30119.1570/doc/pdf/aseiglin.pdf",
+      "https://infocenter.sybase.com/help/topic/com.sybase.infocenter.dc01667.1570/doc/pdf/ase_compression_users.pdf",
+      "https://infocenter.sybase.com/help/topic/com.sybase.infocenter.dc01165.1600/doc/pdf/ase_new_features_summary.pdf",
+      "https://infocenter.sybase.com/help/topic/com.sybase.infocenter.dc30119.1570100/doc/html/jon1256241632272.html"
+    ],
+    "alias": "Sybase ASE 15.7; Adaptive Server 15.7",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  }
+]
