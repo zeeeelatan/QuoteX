@@ -1,0 +1,332 @@
+[
+  {
+    "standard_id": "SW-00587",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "华为/HUAWEI",
+    "series": "EasySuiteSolution-IP",
+    "model": "EasySuiteSolution-IP",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "华为支持站点把 EasySuiteSolution-IP 列为广域自动驾驶网络管理控制系统下的产品。公开页只有开源软件声明标题，没有可读的规格表。",
+    "basis": "产品目录 https://support.huawei.com/enterprise/zh/download/all-products.html 与 NCE 文档中心 https://support.huawei.cn/enterprise/zh/category/nce-pid-1589184632037?submodel=doc 的「广域自动驾驶网络管理控制系统」下列出 EasySuiteSolution-IP，与库内型号相同。英文产品页只列出 EasySuiteSolution-IP V100R025C00SPC912 等 Open Source Software Notice，没有产品描述或规格表；中文产品页提示当前角色无权限。iMaster NCE-Campus 安装指导里的安装模板写成 EasySuiteSolution-Campus 或 iMasterNCE-Campus_{version}_EasySuiteSolution，正文没有 EasySuiteSolution-IP。EasySuite 登录页的 CPU 4 cores、内存 8 GB 属于 EasySuite 工具，该页没有 EasySuiteSolution-IP，不写入。iMaster NCE-IP 产品页写的是 NCE-IP 的业务能力，不是本软件包的规格。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://support.huawei.com/enterprise/zh/download/all-products.html",
+      "https://support.huawei.cn/enterprise/zh/category/nce-pid-1589184632037?submodel=doc",
+      "https://support.huawei.com/enterprise/en/network-management-control-analysis/easysuitesolution-ip-pid-253381425",
+      "https://support.huawei.ru/enterprise/zh/network-management-control-analysis/easysuitesolution-ip-pid-253381425",
+      "https://info.support.huawei.com/hedex/api/pages/EDOC1100331202/FEM1012J/08/resources/en-us_topic_0000001204798779.html",
+      "https://info.support.huawei.com/hedex/api/pages/EDOC1100413634/FEN1022J/03/resources/en-us_topic_0000002017657397.html",
+      "https://e.huawei.com/cn/products/network-analysis/imaster-nce-ip"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00588",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "华为/HUAWEI",
+    "series": "EasySuiteSolution-MD",
+    "model": "EasySuiteSolution-MD",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "华为支持站点把 EasySuiteSolution-MD 列为自动驾驶网络管理控制系统下的产品。公开页只有开源软件声明标题，没有可读的规格表。",
+    "basis": "NCE 文档中心「自动驾驶网络管理控制系统」下列出 EasySuiteSolution-MD，与库内型号相同。英文产品页 https://support.huawei.com/enterprise/en/network-management-control-analysis/easysuitesolution-md-pid-253379939 只列出 EasySuiteSolution-MD V100R024C10SPC912 等 Open Source Software Notice。中文产品页无文档数据，另一镜像提示无权限。公开安装指导里能读到的 EasySuite 安装模板是 EasySuiteSolution-Campus，正文没有 EasySuiteSolution-MD。没有把 iMaster NCE 或 EasySuite 工具的参数写入本行。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://support.huawei.com/enterprise/zh/download/all-products.html",
+      "https://support.huawei.com/enterprise/zh/category/nce-pid-1589184632037?submodel=doc",
+      "https://support.huawei.cn/enterprise/en/network-management-control-analysis/easysuitesolution-md-pid-253379939",
+      "https://support.huawei.cn/enterprise/zh/network-management-control-analysis/easysuitesolution-md-pid-253379939",
+      "https://support.huawei.ru/enterprise/en/nce/easysuitesolution-md-pid-253379939",
+      "https://info.support.huawei.com/hedex/api/pages/EDOC1100331202/FEM1012J/08/resources/en-us_topic_0000001204798779.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00589",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "华为/HUAWEI",
+    "series": "EasySuiteSolution-Super",
+    "model": "EasySuiteSolution-Super",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "华为支持站点把 EasySuiteSolution-Super 列为跨域跨层自动驾驶网络管理控制系统下的产品。公开页只有开源软件声明标题，没有可读的规格表。",
+    "basis": "NCE 文档中心「跨域跨层自动驾驶网络管理控制系统」下列出 EasySuiteSolution-Super，与库内型号相同。英文产品页只列出 EasySuiteSolution-Super V100R025C10SPC800 等 Open Source Software Notice。中文产品页无文档数据或提示无权限。iMaster NCE-Super 产品页 https://carrier.huawei.com/cn/products/fixed-network/nce/nce-super 写的是 NCE-Super 的跨域协同能力，正文没有 EasySuiteSolution-Super，不把该页特性写入本行。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://support.huawei.com/enterprise/zh/download/all-products.html",
+      "https://support.huawei.com/enterprise/zh/category/nce-pid-1589184632037?submodel=doc",
+      "https://support.huawei.com/enterprise/en/network-management-control-analysis/easysuitesolution-super-pid-253420777",
+      "https://support.huawei.cn/enterprise/zh/network-management-control-analysis/easysuitesolution-super-pid-253420777",
+      "https://support.huawei.ru/enterprise/en/network-management-control-analysis/easysuitesolution-super-pid-253420777",
+      "https://carrier.huawei.com/cn/products/fixed-network/nce/nce-super"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00920",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "华为/HUAWEI",
+    "series": "FusionCompute",
+    "model": "FusionCompute 6.3.0",
+    "disposition": "仍未找到",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "FusionCompute 6.3.0 在华为案例里出现过，当前产品文档列表已不再提供该版本的产品描述。没有可抄的规格表。",
+    "basis": "当前 FusionCompute 文档页 https://support.huawei.com/enterprise/zh/virtualization/fusioncompute-pid-8576912 的产品文档从 8.x 和 V100R007C00 起列，没有 FusionCompute 6.3.0 产品描述。生命周期公告 ENEWS2000004355 写的是 FusionCompute 6.3 Release，停止销售日 December 31, 2019，停止服务日 December 31, 2021，正文没有 6.3.0，不把 6.3 的生命周期抄到 6.3.0。案例 EKB1100027750 问题描述写有 FusionCompute 6.3.0，内容是 USB 挂载故障，不是规格表。案例 EKB1100013618 只说明从 6.3.0 升级到 6.3.1 后登录 URL 改变。FusionCompute V100R003C10 产品描述发布日期是 2013-12-28，不是 6.3.0。FusionSphere 6.3.1 配置手册的资源表是 6.3.1，不写入 6.3.0。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://support.huawei.com/enterprise/zh/virtualization/fusioncompute-pid-8576912",
+      "https://support.huawei.com/enterprise/en/bulletins-product/ENEWS2000004355",
+      "https://support.huawei.com/enterprise/zh/bulletins-product/ENEWS2000004353",
+      "https://support.huawei.com/enterprise/zh/knowledge/EKB1100027750",
+      "https://support.huawei.com/enterprise/zh/knowledge/EKB1100013618",
+      "https://support.huawei.com/enterprise/en/distributed-storage/fusioncompute-pid-8576912/multimedia"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00592",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "华为/HUAWEI",
+    "series": "FusionCube",
+    "model": "FusionCube",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "华为企业业务把超融合软件写成 FusionCube Software，把整机写成 FusionCube 1000。库内型号只有 FusionCube，对不上其中单独一款。",
+    "basis": "https://e.huawei.com/en/products/storage/hci 把产品分成 FusionCube 1000 Hypervisor & Data 和 FusionCube Software。软件页 https://e.huawei.com/en/products/storage/hci/fusioncube-software 的标题和规格表头都是 FusionCube Software，不是 FusionCube。少写 Software 不属于大小写、空格、连字符或订货前后缀，不改名。FusionCube 1000 是另一款产品，其硬件规格和关键软件特性不写入本行。中文路径 https://e.huawei.com/cn/products/storage/hci/fusioncube-software 返回 404。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://e.huawei.com/en/products/storage/hci/fusioncube-software",
+      "https://e.huawei.com/en/products/storage/hci",
+      "https://e.huawei.com/cn/products/storage/hci/fusioncube-software",
+      "https://e.huawei.com/cn/products/storage/hci/fusioncube-1000",
+      "https://e.huawei.com/cn/products/storage/hci/fusioncube1000"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00593",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "华为/HUAWEI",
+    "series": "FusionSphere",
+    "model": "FusionSphere6.x",
+    "disposition": "写法偏差改名",
+    "official_model": "FusionSphere 6.x",
+    "source_kind": "三方",
+    "source_name": "StudyLib",
+    "page_url": "https://studylib.net/doc/27296282/huawei-fushionsphere",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Table 5-1 SBOM list",
+        "name": "Standard Edition License",
+        "value": "Software Charge, FusionSphere 6.x,FusionSphere Virtualization Suite Standard Edition License, per CPU, Electronic"
+      },
+      {
+        "section": "Table 5-1 SBOM list",
+        "name": "Standard Edition,1 Year Subscription and Support",
+        "value": "Software Charge, FusionSphere 6.x,FusionSphere Virtualization Suite Standard Edition,1 Year Subscription and Support, per CPU, Electronic"
+      },
+      {
+        "section": "Table 5-1 SBOM list",
+        "name": "Standard Edition,2 Years Subscription and Support",
+        "value": "Software Charge, FusionSphere 6.x,FusionSphere Virtualization Suite Standard Edition,2 Years Subscription and Support, per CPU, Electronic"
+      },
+      {
+        "section": "Table 5-1 SBOM list",
+        "name": "Standard Edition,3 Years Subscription and Support",
+        "value": "Software Charge, FusionSphere 6.x,FusionSphere Virtualization Suite Standard Edition,3 Years Subscription and Support, per CPU, Electronic"
+      },
+      {
+        "section": "Table 5-1 SBOM list",
+        "name": "Standard Edition,1 Year Subscription Service, New",
+        "value": "Software Charge, FusionSphere 6.x,FusionSphere Virtualization Suite Standard Edition,1 Year Subscription Service, New, per CPU, per CPU, Electronic"
+      },
+      {
+        "section": "Table 5-1 SBOM list",
+        "name": "Standard Edition,1 Year Subscription Service, Renewal",
+        "value": "Software annual fee, FusionSphere 6.x,FusionSphere Virtualization Suite Standard Edition,1 Year Subscription Service, Renewal, per CPU, Electronic"
+      },
+      {
+        "section": "Table 5-1 SBOM list",
+        "name": "Advanced Edition License",
+        "value": "Software Charge, FusionSphere 6.x,FusionSphere Virtualization Suite Advanced Edition License, per CPU, Electronic"
+      },
+      {
+        "section": "Table 5-1 SBOM list",
+        "name": "Platinum Edition License",
+        "value": "Software Charge, FusionSphere 6.x,FusionSphere Virtualization Suite Platinum Edition License, per CPU, Electronic"
+      },
+      {
+        "section": "Table 5-1 SBOM list",
+        "name": "Operation Edition License",
+        "value": "Software Charge, FusionSphere 6.x,FusionSphere Virtualization Suite Operation Edition License, per CPU, Electronic"
+      },
+      {
+        "section": "About This Document",
+        "name": "Overview",
+        "value": "This document describes the sales configurations, software specifications, and delivery configurations for Huawei FusionSphere 6.3.1 virtualization suite."
+      }
+    ],
+    "summary": "华为《FusionSphere 6.3.1 Virtualization Suite Configuration Manual》订货表把收费名称写成 FusionSphere 6.x。库内 FusionSphere6.x 只少一个空格。公开文本只有许可与订阅名称，没有该型号单独的性能列。",
+    "basis": "StudyLib 转载华为文档 FusionSphere 6.3.1 Virtualization Suite Configuration Manual，Issue 01，Date 2018-09-30，版权 Huawei Technologies Co., Ltd.。附录 Table 5-1 SBOM list 的 Name 列多次写出 FusionSphere 6.x，与库内 FusionSphere6.x 只差名称中间的空格，记写法偏差，原型号写入 alias。该手册概述写明销售配置针对 Huawei FusionSphere 6.3.1 virtualization suite。VRM、CNA、FusionManager 资源表没有 FusionSphere 6.x 自己的列，不把 6.3.1 的 vCPU、内存和磁盘数字写入。HTML 转载里订货表的 Code 与 Name 错行，因此不抄部件编码，只抄 Name 里连续出现 FusionSphere 6.x 的收费名称。support.huawei.com 当前 FusionSphere 文档列表没有这份 6.3.1 配置手册，来源记三方。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://studylib.net/doc/27296282/huawei-fushionsphere",
+      "https://support.huawei.com/enterprise/zh/cloud-computing/fusionsphere-pid-9823560",
+      "https://support.huawei.com/enterprise/en/bulletins-product/ENEWS2000004355",
+      "https://support.huawei.com/enterprise/en/doc/EDOC1000111852/64c0ea88/fusionsphere-v60-installation-guide",
+      "https://actfornet.com/quote/site/index/productSeries/FusionSphere+6.x+Software+Subscription+and+Support.html"
+    ],
+    "alias": "FusionSphere6.x",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00594",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "华为/HUAWEI",
+    "series": "GaussDB",
+    "model": "GaussDB 2011",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网版本号是点分式或 GaussDB 100/200 这种产品线，没有名为 GaussDB 2011 的规格页。",
+    "basis": "云数据库 GaussDB 25.1.32 产品介绍写明「GaussDB采用点分式版本号」，示例为 25.1.32、数据库引擎 V2.0-8.218.0、内核 505.2.1.SPC0800。软件下载页的版本号是 25.1.32、24.7.30.10、2.23.07.260、GaussDB Kernel 505.2.0 这类写法。生命周期公告里的产品名是 GaussDB 200、GaussDB A、GaussDB T110，没有 GaussDB 2011。GaussDB 100、GaussDB 200 是另一组产品线编号，不能把 2011 改成其中某一个。2023-06-07 华为云新闻发布的产品名是「新一代分布式数据库GaussDB」，没有 GaussDB 2011。发展史页 https://www.huaweicloud.com/special/gaussdb-fazhan.html 打开时被验证码挡住，检索摘要把 2011 写成命名时间，正文未核对到型号字符串 GaussDB 2011，不写入该年的叙述。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://support.huawei.com/enterprise/zh/doc/EDOC1100458570/cae3177e",
+      "https://support.huawei.com/enterprise/zh/doc/EDOC1100519991/4af17785",
+      "https://support.huawei.com/enterprise/zh/cloud-computing/gaussdb-pid-251517148/software",
+      "https://support.huawei.com/enterprise/zh/bulletins-product/gaussdb-200-pid-PBI2-21407429",
+      "https://www.huaweicloud.com/news/2023/20230607113751130.html",
+      "https://www.huaweicloud.com/special/gaussdb-fazhan.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00595",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "华为/HUAWEI",
+    "series": "GaussDB",
+    "model": "GaussDB 2019",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网没有 GaussDB 2019 这个型号。2019 年出现的是 GaussDB 200 版本的停止服务日期，以及 GaussDB 品牌发布，不是这一行。",
+    "basis": "版本说明把 GaussDB 版本写成点分式，年度只作为引擎号里的一位基线，不把四位年份写成型号。软件下载列表和 GaussDB 200 生命周期公告没有 GaussDB 2019。2019-12-31 的公告标题是「华为GaussDB 200 V100R002C70版本EOS公告」，型号是 GaussDB 200 V100R002C70，日期不是产品名。2023-06-07 新闻页的产品名是 GaussDB，没有 GaussDB 2019。发展史页被验证码挡住，不把检索摘要里的 2019 年发布叙述写成这一行的规格。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://support.huawei.com/enterprise/zh/doc/EDOC1100458570/cae3177e",
+      "https://support.huawei.com/enterprise/zh/doc/EDOC1100519991/4af17785",
+      "https://support.huawei.com/enterprise/zh/cloud-computing/gaussdb-pid-251517148/software",
+      "https://support.huawei.com/enterprise/zh/bulletins-product/gaussdb-200-pid-PBI2-21407429",
+      "https://www.huaweicloud.com/news/2023/20230607113751130.html",
+      "https://www.huaweicloud.com/special/gaussdb-fazhan.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00596",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "华为/HUAWEI",
+    "series": "GaussDB",
+    "model": "GaussDB 2021",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网版本清单里没有 GaussDB 2021。点分式版本和内核号都不是这个四位年份。",
+    "basis": "点分式版本说明、软件下载列表和生命周期公告都没有 GaussDB 2021。下载列表里相近的是 GaussDB Kernel 505.1.0、505.2.0 和 2.23.01.210 这类版本，数字对不上 2021。2023-06-07 新闻页没有把 2021 写成型号。发展史页被验证码挡住，检索摘要里的 2021 年是内部系统切换时间，正文未核对到 GaussDB 2021，不写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://support.huawei.com/enterprise/zh/doc/EDOC1100458570/cae3177e",
+      "https://support.huawei.com/enterprise/zh/doc/EDOC1100519991/4af17785",
+      "https://support.huawei.com/enterprise/zh/cloud-computing/gaussdb-pid-251517148/software",
+      "https://support.huawei.com/enterprise/zh/bulletins-product/gaussdb-200-pid-PBI2-21407429",
+      "https://www.huaweicloud.com/news/2023/20230607113751130.html",
+      "https://www.huaweicloud.com/special/gaussdb-fazhan.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00597",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "华为/HUAWEI",
+    "series": "GaussDB",
+    "model": "GaussDB 2023",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "2023-06-07 华为云新闻发布的产品名是 GaussDB，不是 GaussDB 2023。该页规格不写入这一行。",
+    "basis": "https://www.huaweicloud.com/news/2023/20230607113751130.html 写的是 2023-06-07 发布「新一代分布式数据库GaussDB」。标题和正文的产品名是 GaussDB，没有 GaussDB 2023。该页的 RPO=0、CC EAL4+、Ustore 是这次发布的 GaussDB 特性，不写入本行。版本说明的现行版本是 25.1.32 对应引擎 V2.0-8.218.0，不是 GaussDB 2023。发展史页被验证码挡住，不把年份叙述改成型号。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://support.huawei.com/enterprise/zh/doc/EDOC1100458570/cae3177e",
+      "https://support.huawei.com/enterprise/zh/doc/EDOC1100519991/4af17785",
+      "https://support.huawei.com/enterprise/zh/cloud-computing/gaussdb-pid-251517148/software",
+      "https://support.huawei.com/enterprise/zh/bulletins-product/gaussdb-200-pid-PBI2-21407429",
+      "https://www.huaweicloud.com/news/2023/20230607113751130.html",
+      "https://www.huaweicloud.com/special/gaussdb-fazhan.html"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  }
+]

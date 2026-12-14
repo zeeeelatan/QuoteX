@@ -1,0 +1,82 @@
+[
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00587",
+    "manufacturer": "华为/HUAWEI",
+    "series": "EasySuiteSolution-IP",
+    "model": "EasySuiteSolution-IP"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00588",
+    "manufacturer": "华为/HUAWEI",
+    "series": "EasySuiteSolution-MD",
+    "model": "EasySuiteSolution-MD"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00589",
+    "manufacturer": "华为/HUAWEI",
+    "series": "EasySuiteSolution-Super",
+    "model": "EasySuiteSolution-Super"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00920",
+    "manufacturer": "华为/HUAWEI",
+    "series": "FusionCompute",
+    "model": "FusionCompute 6.3.0"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00592",
+    "manufacturer": "华为/HUAWEI",
+    "series": "FusionCube",
+    "model": "FusionCube"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00593",
+    "manufacturer": "华为/HUAWEI",
+    "series": "FusionCube",
+    "model": "FusionSphere6.x"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00594",
+    "manufacturer": "华为/HUAWEI",
+    "series": "GaussDB",
+    "model": "GaussDB 2011"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00595",
+    "manufacturer": "华为/HUAWEI",
+    "series": "GaussDB",
+    "model": "GaussDB 2019"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00596",
+    "manufacturer": "华为/HUAWEI",
+    "series": "GaussDB",
+    "model": "GaussDB 2021"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00597",
+    "manufacturer": "华为/HUAWEI",
+    "series": "GaussDB",
+    "model": "GaussDB 2023"
+  }
+]
