@@ -1,0 +1,590 @@
+[
+  {
+    "standard_id": "SW-00785",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "思爱普/SAP",
+    "series": "Sybase",
+    "model": "Sybase SQL Server 11.0",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "Sybase 文档把 11.0 写成 SQL Server release 11.0，或写成 Sybase SQL Server versions 11.0.x。和库内型号不是允许改名的写法距离，不抄该章特性。",
+    "basis": "InfoCenter 归档第 6 章标题是 “Chapter 6: New Features in SQL Server Release 11.0”，正文是 “This chapter describes the features and system changes introduced in SQL Server release 11.0.” Client-Library 参考写 “when an 12.5 Client-Library application connects to SQL Server 11.0” 以及 “SQL Server 11.0 does not support 5.0 TDS”。Replication Server 15.7.1 说明写 “Sybase SQL Server versions 11.0. x, and Adaptive Server Enterprise 12.5.4 and earlier are no longer supported.” 这些字符串相对库内 Sybase SQL Server 11.0，多了 Release、versions 或 .x，或者 Sybase 与 SQL Server 11.0 没有连成同一型号。差别不属于大小写、空格、连字符、全半角、同一代际写法或订货码前后缀，不改名，也不把 release 11.0 的特性列表写入本行。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://infocenter-archive.sybase.com/help/topic/com.sybase.dc37429_1250/html/whatsnew/X19337.htm",
+      "https://infocenter-archive.sybase.com/help/topic/com.sybase.dc37429_1250/html/whatsnew/X42135.htm",
+      "https://infocenter.sybase.com/help/topic/com.sybase.help.sdk_12.5.1.ctref/html/ctref/ctref79.htm",
+      "https://infocenter.sybase.com/help/topic/com.sybase.infocenter.dc72890.1571/doc/html/ang1272363895841.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "SW-00786",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "思爱普/SAP",
+    "series": "Sybase",
+    "model": "Sybase SQL Server 4.9.1",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "Sybase 官方页写到 SQL Server 4.9.2 和 SQL Server 4.9.x，正文没有 Sybase SQL Server 4.9.1。不把 4.9.x 的 TDS 说明抄到 4.9.1。",
+    "basis": "jConnect 故障页标题是 “Unable to connect to a 4.9.2 SQL Server”，正文是 “SQL Server 4.9.x uses TDS 4.6, which is not compatible with TDS 5.0.” 以及 “SQL Server 10.0.2 or later is required for use with jConnect.” 字符集转换页只写 “In releases earlier than 4.9” ，并说明 11.5 之前的 Adaptive Server 称为 SQL Server。检索 Infocenter 没有看到 “SQL Server 4.9.1” 或 “Sybase SQL Server 4.9.1”。4.9.2 与 4.9.1 的维护版本号不同，不改名，也不把 4.9.x 的协议说明写入本行。讨论组和讲义里出现过 4.9.1，不属于规格来源。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://infocenter.sybase.com/help/topic/com.sybase.help.jconnjdbc_5.5.prjdbc/html/prjdbc/prjdbc100.htm",
+      "https://infocenter.sybase.com/help/topic/com.sybase.help.sdk_12.5.1.prjdbc/html/prjdbc/prjdbc121.htm",
+      "https://infocenter.sybase.com/help/topic/com.sybase.infocenter.dc30525.1500/html/i_and_l/X51327.htm",
+      "https://infocenter.sybase.com/help/topic/com.sybase.infocenter.dc32840.1570/html/ctref/X36927.htm"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "SW-00787",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "思爱普/SAP",
+    "series": "Sybase",
+    "model": "Sybase SQL Server 4.x",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官方文档没有名为 SQL Server 4.x 的产品行。最近的写法是 SQL Server 4.9.x，另有 TDS 协议的 version 4.x，两者都不是本行型号。",
+    "basis": "jConnect 页写的是 “SQL Server 4.9.x uses TDS 4.6”，不是 SQL Server 4.x。Client-Library 页里的 “version 4.x of TDS” 和 “CS_TDS_4x” 是 Tabular Data Stream 协议版本。TDS 版本表把 CS_TDS_40、CS_TDS_42、CS_TDS_46 分成不同协议级，不能当成一整代 SQL Server 4.x 的规格列。4.x 与 4.9.x 的版本范围不同，不改名，不抄协议能力表。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://infocenter.sybase.com/help/topic/com.sybase.help.jconnjdbc_5.5.prjdbc/html/prjdbc/prjdbc100.htm",
+      "https://infocenter.sybase.com/help/topic/com.sybase.help.sdk_12.5.1.ctref/html/ctref/ctref79.htm",
+      "https://infocenter.sybase.com/help/topic/com.sybase.infocenter.dc32840.1570/html/ctref/X36927.htm",
+      "https://infocenter.sybase.com/help/topic/com.sybase.help.ocs_12.5.1.osref/html/osref/X65703.htm"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "SW-00789",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "思科/Cisco",
+    "series": "Cisco IOS",
+    "model": "Cisco IOS",
+    "disposition": "待核",
+    "official_model": "Cisco IOS",
+    "source_kind": "官网",
+    "source_name": "Cisco",
+    "page_url": "https://www.cisco.com/c/en/us/products/ios-nx-os-software/ios-software-releases-listing.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "What Is IOS?",
+        "name": "Cisco IOS",
+        "value": "Cisco IOS is the world's leading network infrastructure software, integrating innovation and business-critical services for enterprise networks."
+      },
+      {
+        "section": "What Is IOS?",
+        "name": "Allows enterprises to build resilient, cost-effective standards-based infrastructures end to end",
+        "value": "Allows enterprises to build resilient, cost-effective standards-based infrastructures end to end"
+      },
+      {
+        "section": "What Is IOS?",
+        "name": "Delivers thousands of features network-wide to meet the unique needs of evolving enterprises",
+        "value": "Delivers thousands of features network-wide to meet the unique needs of evolving enterprises"
+      },
+      {
+        "section": "What Is IOS?",
+        "name": "Supports the increasing demand for service orchestration, application awareness, and simplicity",
+        "value": "Supports the increasing demand for service orchestration, application awareness, and simplicity"
+      },
+      {
+        "section": "Highlighted Features",
+        "name": "Intelligent Path Control with PfR",
+        "value": "Performance Routing (PfR) complements traditional routing technologies by using IOS infrastructure intelligence to improve application performance and availability."
+      },
+      {
+        "section": "Cisco IOS Technologies",
+        "name": "Cisco IOS Software",
+        "value": "Cisco IOS® Software is the world's leading network infrastructure software, delivering a seamless integration of technology innovation, business-critical services, and hardware platform support. Currently operating on millions of active systems, ranging from the small home office router to the core systems of the world's largest service provider networks, Cisco IOS Software is the most widely leveraged network infrastructure software in the world."
+      },
+      {
+        "section": "Introduction",
+        "name": "Cisco IOS",
+        "value": "Cisco IOS is value-added software that resides at the heart of all Cisco internetworking solutions."
+      },
+      {
+        "section": "Cisco's IOS: The Unifying Thread",
+        "name": "network platforms",
+        "value": "This includes routers, ATM switches, LAN and WAN switches, file servers, intelligent hubs, personal computers and any other devices that have a strategic impact on an organization's internetwork."
+      },
+      {
+        "section": "Four Cornerstones of the IOS",
+        "name": "four types of internetwork services",
+        "value": "Reliable adaptive routing services\nWAN optimization services\nManagement and security services\nScalability services"
+      },
+      {
+        "section": "The IOS: Cisco's Advantage",
+        "name": "protocol interfaces",
+        "value": "In the applications support arena, the Cisco IOS provides interoperability with more standards-based physical and logical protocol interfaces than any other internetwork supplier in the industry."
+      },
+      {
+        "section": "Reliable Adaptive Routing Services",
+        "name": "reliable adaptive routing",
+        "value": "Its reliable adaptive routing capabilities enhance productivity and applications availability by finding performance-optimal paths and quickly routing traffic around any network failures."
+      },
+      {
+        "section": "WAN Optimization Services",
+        "name": "WAN support",
+        "value": "The Cisco IOS provides the highest level of WAN support in the industry, seamlessly accommodating circuit-switched services such as ISDN, switched T1, and dial-up telephone lines."
+      }
+    ],
+    "summary": "思科产品页将本产品称为 Cisco IOS，并把它写成网络基础设施软件。技术页补充部署范围。Document ID 13178 列出四类网间服务，其中广域网例子来自该文 2006 年更新稿。",
+    "basis": "库内型号 Cisco IOS 与发行列表页 “What Is IOS?” 首句、技术页 “Cisco IOS Software” 以及 Document ID 13178 标题 “Cisco Internetwork Operating System (Cisco IOS)” 在忽略大小写后相同。前 6 条抄自现行产品页和技术页。后 6 条抄自仍挂在 cisco.com 的 Document ID 13178，该文 Revision History 写 Initial Release 为 10-Dec-2001，页面 Updated 为 February 2, 2006。广域网一句里的 ISDN、switched T1、dial-up telephone lines 是这篇 2006 年文档的原文，不是发行列表页按版本分列的参数。发行列表上的 Release 15 各列车没有单独抄进本行。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.cisco.com/c/en/us/products/ios-nx-os-software/ios-software-releases-listing.html",
+      "https://www.cisco.com/c/en/us/products/ios-nx-os-software/ios-technologies/index.html",
+      "https://www.cisco.com/c/en/us/support/docs/ios-nx-os-software/ios-software-releases-110/13178-15.html",
+      "https://www.cisco.com/site/us/en/products/networking/software/ios-nx-os/index.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "SW-00790",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "思科/Cisco",
+    "series": "DN2",
+    "model": "DN2-HW-APL",
+    "disposition": "待核",
+    "official_model": "DN2-HW-APL",
+    "source_kind": "官网",
+    "source_name": "Cisco",
+    "page_url": "https://www.cisco.com/c/en/us/td/docs/cloud-systems-management/network-automation-and-management/dna-center/2-3-2/install_guide/2ndgen/b_cisco_dna_center_install_guide_2_3_2_2ndGen/m_review_appliance_features_2_3_2_2ndgen.html",
+    "pdf_url": "https://www.cisco.com/c/en/us/td/docs/cloud-systems-management/network-automation-and-management/dna-center/2-3-6/install_guide/2ndgen/b_cisco_dna_center_install_guide_2_3_6_2ndGen/m_review_appliance_features_2_3_6_2ndgen.pdf",
+    "fields": [
+      {
+        "section": "Appliance Hardware Specifications",
+        "name": "44-core appliance",
+        "value": "44-core appliance: Cisco part number DN2-HW-APL"
+      },
+      {
+        "section": "Table 1. 44-Core Cisco DNA Center Appliance Hardware Specifications",
+        "name": "Chassis",
+        "value": "One rack-unit (1RU) chassis."
+      },
+      {
+        "section": "Table 1. 44-Core Cisco DNA Center Appliance Hardware Specifications",
+        "name": "Processors",
+        "value": "Two 22-core Intel 6238 2.1 GHz processors"
+      },
+      {
+        "section": "Table 1. 44-Core Cisco DNA Center Appliance Hardware Specifications",
+        "name": "Memory",
+        "value": "Eight 32 GB DDR4 2933 MHz registered DIMMs (RDIMMs)"
+      },
+      {
+        "section": "Table 1. 44-Core Cisco DNA Center Appliance Hardware Specifications",
+        "name": "Storage",
+        "value": "2 x 480 GB in RAID 1\n2 x 1.9 TB in RAID 1\n6 x 1.9 TB in RAID 10"
+      },
+      {
+        "section": "Table 1. 44-Core Cisco DNA Center Appliance Hardware Specifications",
+        "name": "Disk Management (RAID)",
+        "value": "RAID 1 on slots 1 through 4\nRAID 10 on slots 5 through 10"
+      },
+      {
+        "section": "Table 1. 44-Core Cisco DNA Center Appliance Hardware Specifications",
+        "name": "Network and Management I/O",
+        "value": "Supported connectors:\nTwo 10-Gbps Ethernet ports on the Intel X710-DA2 NIC\nOne 1-Gbps RJ-45 management port (Marvell 88E6176)\nTwo 10GBase-T LOM ports (Intel X550 controller embedded on the motherboard)\nFour 1-Gbps/10-Gbps Ethernet ports on the Intel X710-DA4 NIC\nNote These ports are active only when NIC bonding is enabled on the appliance."
+      },
+      {
+        "section": "Table 1. 44-Core Cisco DNA Center Appliance Hardware Specifications",
+        "name": "Power",
+        "value": "Two 770 W AC power supplies. Redundant as 1+1."
+      },
+      {
+        "section": "Table 1. 44-Core Cisco DNA Center Appliance Hardware Specifications",
+        "name": "Cooling",
+        "value": "Seven hot-swappable fan modules for front-to-rear cooling."
+      },
+      {
+        "section": "Table 1. 44-Core Cisco DNA Center Appliance Hardware Specifications",
+        "name": "Video",
+        "value": "Video Graphics Array (VGA) video resolution up to 1920 x 1200, 16 bpp at 60 Hz, and up to 512 MB of video memory (8 MB is allocated by default)."
+      }
+    ],
+    "summary": "思科第二代 DNA Center 安装指南把 DN2-HW-APL 定为 44 核一体机件号。表 1 写明 1RU、两颗 22 核 Intel 6238、256 GB 内存、分组 RAID 磁盘和两块 770 W 电源。",
+    "basis": "安装指南原文 “44-core appliance: Cisco part number DN2-HW-APL” 与库内型号在忽略大小写后相同。表 1 标题是 “44-Core Cisco DNA Center Appliance Hardware Specifications”，只抄这一张表。同页还有 56 核 DN2-HW-APL-L 的表 2 和 112 核 DN2-HW-APL-XL 的表 3，数字没有抄入。44 核促销件号 DN2-HW-APL-U 与本行件号并列，表 1 没有给它另一套硬件数字，促销件号本身不写入字段。2.3.6 章 PDF 含同一件号和同一张 44 核表。物理尺寸表把 44 核与 56 核写在同一格，没有单独抄。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.cisco.com/c/en/us/td/docs/cloud-systems-management/network-automation-and-management/dna-center/2-3-2/install_guide/2ndgen/b_cisco_dna_center_install_guide_2_3_2_2ndGen/m_review_appliance_features_2_3_2_2ndgen.html",
+      "https://www.cisco.com/c/en/us/td/docs/cloud-systems-management/network-automation-and-management/dna-center/2-3-6/install_guide/2ndgen/b_cisco_dna_center_install_guide_2_3_6_2ndGen/m_review_appliance_features_2_3_6_2ndgen.pdf",
+      "https://www.cisco.com/c/en/us/td/docs/cloud-systems-management/network-automation-and-management/catalyst-center/3-2-x/install_guide/2ndgen/cisco-catalyst-center-32x-2ndgen-install-guide/g_review_appliance_features_2_3_7_2ndgen/r_feature_summary_2ndgen.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 10,
+    "batch": "规格补采_软件_20261213",
+    "pdf_error": "Command '['curl', '-fsSL', '-A', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36', '-L', '--retry', '2', '--max-time', '90', '-o', '/Users/yangkun/orca/workspaces/AI报价系统/bowhead/data/device_specs/pdfs/软件-思科/m_review_appliance_fea",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "SW-00616",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "HP-UN",
+    "model": "HP-UN",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "HPE 文档中的操作系统名是 HP-UX。库内 HP-UN 与它相差一个字母，页面正文没有 HP-UN，不改名也不抄 HP-UX 规格。",
+    "basis": "HP-UX 11i v3 安装指南把产品写成 HP-UX 11i v3，运行环境包括 Base OE (BOE)、Virtual Server OE (VSE-OE)、High Availability OE (HA-OE) 和 Data Center OE (DC-OE)。产品变更通知 a00143419en_us 的软件名也是 HP-UX 11i v3。检索 “HP-UN” 没有落到 HPE 产品页。HP-UN 与 HP-UX 不是大小写、空格、连字符、全半角或订货码前后缀差别。不把 HP-UX 11i v3 的安装说明写入本行。单字母差异也不构成命名规律、官方完整型号清单缺号或订货码拼接这三种删除证明。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://support.hpe.com/hpesc/public/api/document/dp00006246en_us",
+      "https://support.hpe.com/hpesc/public/docDisplay?docId=a00143419en_us&docLocale=en_US",
+      "https://buy.hpe.com/us/en/software/operating-systems/hp-ux/hp-ux-operating-systems/hp-ux-offerings/p/3367813",
+      "https://www.hpe.com/services/hpe/pdf/c04111649enw"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "SW-00322",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Avamar",
+    "model": "AVAMAR",
+    "disposition": "待核",
+    "official_model": "Avamar",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://www.dell.com/support/product-details/en-us/product/avamar/overview",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Overview",
+        "name": "Avamar",
+        "value": "Avamar is a deduplication backup and recovery software/hardware system with a client-side global deduplication technology."
+      },
+      {
+        "section": "Overview",
+        "name": "client-side deduplication",
+        "value": "Enabling you to delete redundant backup data on a client before storing data."
+      },
+      {
+        "section": "Data deduplication",
+        "name": "Data deduplication",
+        "value": "Data deduplication is a key feature of the Avamar system. Data deduplication ensures that each unique subfile, variable length object is stored only once across sites and servers."
+      },
+      {
+        "section": "Data deduplication",
+        "name": "During backups",
+        "value": "During backups, Avamar client software examines the client file system and applies a data deduplication algorithm that identifies redundant data sequences and breaks the client file system into subfile, variable length data segments. Each data segment is assigned a unique ID."
+      },
+      {
+        "section": "Data deduplication",
+        "name": "unique ID",
+        "value": "The client software then determines whether this unique ID has already been stored on the Avamar server. If this object resides on the Avamar server, a link to the stored object is referenced in the backup."
+      },
+      {
+        "section": "Data deduplication",
+        "name": "network traffic",
+        "value": "Once an object has been stored on the server, it is not sent over the network again, no matter how many times it is encountered on any number of clients. This feature significantly reduces network traffic and provides for greatly enhanced storage efficiency on the server."
+      },
+      {
+        "section": "Data deduplication",
+        "name": "Break data into atoms",
+        "value": "Break data into atoms (variable length segments of file data)."
+      },
+      {
+        "section": "Data deduplication",
+        "name": "Send and store each atom only once",
+        "value": "Send and store each atom only once."
+      },
+      {
+        "section": "Data deduplication",
+        "name": "daily data reduction",
+        "value": "Up to 500 times daily data reduction in the Avamar backup repository"
+      }
+    ],
+    "summary": "戴尔支持页将产品称为 Avamar，说明它是带客户端全局去重的备份恢复系统。19.10 管理指南的去重节写明变长分段、每段只存一次，以及备份库最高约 500 倍的日数据缩减。",
+    "basis": "库内型号 AVAMAR 与支持概述页标题 Avamar 在忽略大小写后相同，记完全匹配，不改名。概述两句抄自该页。去重六句抄自 Dell Avamar 19.10 Administration Guide 的 “Data deduplication” 节，原文说的是 “the Avamar system”，这一节没有按小版本或按硬件节点分列。没有把某一 Avamar Data Store 机型的盘位数或容量抄进来。学习站点上的会议 PDF 声明不代表戴尔观点，未采用。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.dell.com/support/product-details/en-us/product/avamar/overview",
+      "https://www.dell.com/support/manuals/en-us/avamar-server/avamar_administration_guide_19.10/data-deduplication?guid=guid-f270120b-485a-47d8-9885-428eff9e20ef&lang=en-us",
+      "https://www.dell.com/support/product-details/en-us/product/avamar/resources/manuals",
+      "https://www.dell.com/support/kbdoc/en-us/000287105/avamar-info-hub-1912"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 9,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "SW-00323",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Dell EMC OS",
+    "model": "Dell EMC OS",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "戴尔没有名为 Dell EMC OS 的软件产品页。相近名称是 Dell EMC Networking OS10、Dell SmartFabric OS10，以及 Dell EMC OS Driver Pack。",
+    "basis": "SmartFabric OS10 用户指南把产品写成 Dell SmartFabric OS10。OS10 Enterprise Edition 10.3.0E 用户指南把旧称写成 Dell EMC Networking OS10 Enterprise Edition。戴尔与 Intel 基础设施指南的图注是 “Figure 4 Dell EMC OS 10”，比库内型号多了版本数字 10。OpenManage 发行说明里的 “Dell EMC OS Driver Pack” 是驱动程序包，不是操作系统产品名。OS 与 OS10 的版本数字不同，不改名，不把 OS10 的交换、路由或许可说明写入本行。服务器操作系统支持页列出的是 Windows Server、Red Hat、SUSE、Ubuntu、Oracle Linux，没有名为 Dell EMC OS 的一项。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.dell.com/support/manuals/en-us/dell-emc-smartfabric-os10/smartfabric-os-user-guide-10-5-3/getting-started-with-dell-smartfabric-os10?guid=guid-f8503fef-087a-46a0-bfb9-d3ec9b6532f0&lang=en-us",
+      "https://dl.dell.com/manuals/all-products/esuprt_networking_int/esuprt_networking_operating_systems/dell-emc-smartfabric-os10_reference-guide3_en-us.pdf",
+      "https://i.dell.com/AssetLink/05b03wtk783a16u21r48bi72n76kiwj7.pdf",
+      "https://www.dell.com/support/contents/en-us/article/product-support/self-support-knowledgebase/enterprise-resource-center/server-operating-system-support"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "SW-00324",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "NetWorker",
+    "model": "NetWorker",
+    "disposition": "完全匹配",
+    "official_model": "NetWorker",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://www.dell.com/en-us/learn/it-infrastructure/lp/cyber-resilience/data-protection-suite-networker",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Dell NetWorker",
+        "name": "Dell NetWorker",
+        "value": "Whether you’re protecting applications and data residing within your data center or the public cloud, Dell NetWorker provides the same enterprise-level user experience."
+      },
+      {
+        "section": "Dell NetWorker",
+        "name": "cyber resilience",
+        "value": "Leverage the cyber resilience that fits your needs best: deduplication, backup to disk and tape, snapshots, replication and NAS protection, wherever your data may reside."
+      },
+      {
+        "section": "Protect your data with confidence and recover with ease",
+        "name": "environments",
+        "value": "Built on a reputation of efficiency and reliability, thousands of customers trust NetWorker to protect their data and applications across multiple environments, from core to edge to cloud."
+      },
+      {
+        "section": "Protect your data with confidence and recover with ease",
+        "name": "physical and virtual environments",
+        "value": "NetWorker protects both physical and virtual environments, including VMware and Microsoft Hyper-V, as well as cloud workloads on AWS, Microsoft Azure and Google Cloud."
+      },
+      {
+        "section": "Protect your data with confidence and recover with ease",
+        "name": "delivery",
+        "value": "NetWorker can be delivered as software and as a virtual edition."
+      },
+      {
+        "section": "Protect your data with confidence and recover with ease",
+        "name": "Scalable protection",
+        "value": "High performance protection across a wide range of databases, storage environments and applications for growing organizations of any size."
+      },
+      {
+        "section": "Protect your data with confidence and recover with ease",
+        "name": "Multicloud enabled",
+        "value": "Extend protection to the cloud with backup to cloud, backup in-cloud, long term retention and cloud disaster recovery."
+      },
+      {
+        "section": "Protect your data with confidence and recover with ease",
+        "name": "Efficiency",
+        "value": "Automation and efficiency means less management time and lower costs."
+      }
+    ],
+    "summary": "戴尔产品页将本产品称为 NetWorker，也写作 Dell NetWorker。页面写明它保护数据中心和公有云中的应用与数据，交付形态包括软件和虚拟版，并列出去重、磁盘与磁带备份、快照、复制和 NAS 保护。",
+    "basis": "库内型号 NetWorker 与产品页正文 “trust NetWorker” “NetWorker protects” “NetWorker can be delivered as software and as a virtual edition” 在忽略大小写后相同。页标题 “Dell NetWorker” 多了厂商名 Dell，本行按页面上单独出现的 NetWorker 记完全匹配，不改名。字段只抄产品说明，不抄客户案例。页面没有按 NetWorker 版本分列，这些句子是产品页对 NetWorker 的总述。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.dell.com/en-us/learn/it-infrastructure/lp/cyber-resilience/data-protection-suite-networker",
+      "https://www.dell.com/support/manuals/en-us/networker/networker_server_disaster_recovery_guide_19.10/capabilities-and-considerations?guid=guid-44f45f0b-be4a-420b-87b2-538b44c24976&lang=en-us"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "NetWorker",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 8,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 44976,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00914",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "PowerPath",
+    "model": "PowerPath",
+    "disposition": "待核",
+    "official_model": "PowerPath",
+    "source_kind": "官网",
+    "source_name": "Dell",
+    "page_url": "https://www.dell.com/support/manuals/en-us/powerpath-for-linux/pp_product_guide_8x/powerpath-overview?guid=guid-ef07fbd0-ac4f-43f4-9901-b9fb6b248540&lang=en-us",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "PowerPath Overview",
+        "name": "PowerPath",
+        "value": "PowerPath is host-based software that provides automated data path management and load-balancing capabilities for heterogeneous server, network, and storage deployed in physical and virtual environments."
+      },
+      {
+        "section": "PowerPath Overview",
+        "name": "throughput",
+        "value": "In a high load situation, it uses its intelligent algorithm to increase the throughput up to 3x times."
+      },
+      {
+        "section": "PowerPath Overview",
+        "name": "intermittent path failures",
+        "value": "PowerPath uses its algorithm to detect intermittent path failures and route the traffic to other paths."
+      },
+      {
+        "section": "PowerPath Overview",
+        "name": "storage arrays",
+        "value": "It uses digital intelligence to work closely with storage arrays like PowerMax, PowerStore, PowerFlex, etc."
+      },
+      {
+        "section": "PowerPath Overview",
+        "name": "migration",
+        "value": "It provides nondisruption storage/data migration (supports both host and array-based migration without application downtime)."
+      },
+      {
+        "section": "PowerPath Overview",
+        "name": "flaky paths",
+        "value": "It provides automation and early detection of intermittent path failures, also known as flaky paths and marks the path as iopf and send the data across other available paths."
+      },
+      {
+        "section": "PowerPath connectivity",
+        "name": "Fibre Channel",
+        "value": "Fibre Channel physical connections in UNIX, Linux, and Windows environments. Each Fibre Channel Host Bus Adapter (HBA) connects to a port on a Fibre Channel interface on the storage system, a Fibre Channel hub, or switch. Hubs are not supported on all storage systems."
+      },
+      {
+        "section": "PowerPath connectivity",
+        "name": "Fibre Channel over Ethernet (FCoE)",
+        "value": "Fibre Channel over Ethernet (FCoE) physical connections in UNIX, Linux, and Windows environments. Each FCoE Converged Network Adapter (CNA) connects to an FCoE switch, which in turn connects to an Ethernet LAN and an FC SAN."
+      },
+      {
+        "section": "PowerPath connectivity",
+        "name": "iSCSI",
+        "value": "iSCSI physical connections. Each iSCSI Network Interface Card (NIC) or HBA connects to an iSCSI switch or router."
+      },
+      {
+        "section": "PowerPath connectivity",
+        "name": "NVMe",
+        "value": "NVMe (Non-Volatile Memory Express) is an interface standard for accessing nonvolatile storage. NVMe over Fabric is an architecture to access NVMe storage over networking fabrics such as NVMe over Fibre Channel (FC-NVMe).\nNVMe over TCP is an architecture to access NVMe storage over TCP protocol (NVMe-TCP).\nNOTE: NVMEoFC and NVMEoTCP is supported only on Linux and ESXi . Check the PowerPath support matrix for the exact versions supported"
+      },
+      {
+        "section": "PowerPath Intelligent Multipathing Software",
+        "name": "Supported Operating Systems",
+        "value": "Linux, Solaris, Microsoft Windows"
+      },
+      {
+        "section": "PowerPath Intelligent Multipathing Software",
+        "name": "Required Disk Space",
+        "value": "Installation Directory 120 MB, Root file system 30 MB, /usr 12 MB, /var 1 MB"
+      }
+    ],
+    "summary": "戴尔 PowerPath Family 8.x 产品指南把 PowerPath 写成主机侧自动路径管理与负载均衡软件。连接节列出 FC、FCoE、iSCSI 和 NVMe。产品页 PowerPath 列写明操作系统为 Linux、Solaris、Microsoft Windows，安装目录 120 MB。",
+    "basis": "产品指南首句产品名 PowerPath 与库内型号在忽略大小写后相同。概述和连接节的句子都写 PowerPath，不把同页单独点名的 PowerPath/VE 平台抄进来。NVMe 一条保留原文 NOTE：NVMEoFC 和 NVMEoTCP 只在 Linux 和 ESXi 上支持。磁盘空间和操作系统取自产品页对照表的 “PowerPath Intelligent Multipathing Software” 列，没有取旁边 PowerPath/VE 列里的 VMware ESXi、Microsoft Hyper-V。支持平台列与概述里的阵列名单重复，未再单列。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.dell.com/support/manuals/en-us/powerpath-for-linux/pp_product_guide_8x/powerpath-overview?guid=guid-ef07fbd0-ac4f-43f4-9901-b9fb6b248540&lang=en-us",
+      "https://www.dell.com/support/manuals/en-us/powerpath-for-linux/pp_pub_8.x_product_guide/powerpath-connectivity?guid=guid-1b8286f1-37fa-4467-a0a4-5a2b67f61f4d&lang=en-us",
+      "https://www.dell.com/en-us/shop/software/lp/storage-powerpath-intelligent-multipathing-software"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  }
+]

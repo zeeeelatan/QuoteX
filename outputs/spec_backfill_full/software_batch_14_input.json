@@ -1,0 +1,82 @@
+[
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00785",
+    "manufacturer": "思爱普/SAP",
+    "series": "Sybase",
+    "model": "Sybase SQL Server 11.0"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00786",
+    "manufacturer": "思爱普/SAP",
+    "series": "Sybase",
+    "model": "Sybase SQL Server 4.9.1"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00787",
+    "manufacturer": "思爱普/SAP",
+    "series": "Sybase",
+    "model": "Sybase SQL Server 4.x"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00789",
+    "manufacturer": "思科/Cisco",
+    "series": "Cisco IOS",
+    "model": "Cisco IOS"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00790",
+    "manufacturer": "思科/Cisco",
+    "series": "DN2",
+    "model": "DN2-HW-APL"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00616",
+    "manufacturer": "惠普&慧与/HP&HPE",
+    "series": "HP-UN",
+    "model": "HP-UN"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00322",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Avamar",
+    "model": "AVAMAR"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00323",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "Dell EMC OS",
+    "model": "Dell EMC OS"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00324",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "NetWorker",
+    "model": "NetWorker"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00914",
+    "manufacturer": "戴尔&易安信/DELL&EMC",
+    "series": "PowerPath",
+    "model": "PowerPath"
+  }
+]
