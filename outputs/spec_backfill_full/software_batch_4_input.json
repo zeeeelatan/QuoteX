@@ -1,0 +1,82 @@
+[
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00256",
+    "manufacturer": "Rabbit/Rabbit",
+    "series": "Rabbit MQ",
+    "model": "Rabbit MQ"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00257",
+    "manufacturer": "Redis Labs/Redis Labs",
+    "series": "Redis",
+    "model": "Redis"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00296",
+    "manufacturer": "SUSE/SUSE",
+    "series": "SUSE Linux Enterprise",
+    "model": "SUSE Linux Enterprise Server 8"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00297",
+    "manufacturer": "SUSE/SUSE",
+    "series": "SUSE Linux Enterprise",
+    "model": "SUSE Linux Enterprise Server 9"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00298",
+    "manufacturer": "SUSE/SUSE",
+    "series": "SUSE Linux Enterprise Server (SLES)",
+    "model": "SUSE Linux Enterprise Server (SLES)"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00260",
+    "manufacturer": "Slackware/Slackware",
+    "series": "Slackware",
+    "model": "Slackware"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00261",
+    "manufacturer": "SmartX/SmartX",
+    "series": "SmartX",
+    "model": "SmartX"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00911",
+    "manufacturer": "VMware/VMware",
+    "series": "Horizon",
+    "model": "Horizon 7"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00921",
+    "manufacturer": "Veritas/Veritas",
+    "series": "NetBackup",
+    "model": "NetBackup"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00301",
+    "manufacturer": "VxWorks/VxWorks",
+    "series": "VxWorks",
+    "model": "VxWorks"
+  }
+]

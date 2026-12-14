@@ -1,0 +1,850 @@
+[
+  {
+    "standard_id": "SW-00256",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "Rabbit/Rabbit",
+    "series": "Rabbit MQ",
+    "model": "Rabbit MQ",
+    "disposition": "写法偏差改名",
+    "official_model": "RabbitMQ",
+    "source_kind": "官网",
+    "source_name": "RabbitMQ",
+    "page_url": "https://www.rabbitmq.com/",
+    "fields": [
+      {
+        "section": "产品定义",
+        "name": "产品定义",
+        "value": "RabbitMQ is a powerful, enterprise grade open source messaging and streaming broker that enables efficient, reliable and versatile communication for applications — perfect for distributed microservices, real-time data, and IoT."
+      },
+      {
+        "section": "许可",
+        "name": "许可",
+        "value": "Free under the Mozilla Public License 2.0"
+      },
+      {
+        "section": "部署",
+        "name": "部署环境",
+        "value": "RabbitMQ is a reliable and mature messaging and streaming broker, which is easy to deploy on cloud environments, on-premises, and on your local machine."
+      },
+      {
+        "section": "协议",
+        "name": "互通协议",
+        "value": "RabbitMQ supports several open standard protocols, including AMQP 1.0 and MQTT 5.0."
+      },
+      {
+        "section": "协议",
+        "name": "AMQP 0-9-1",
+        "value": "AMQP 0-9-1 remains supported, however, for new applications the RabbitMQ team recommends AMQP 1.0 instead."
+      },
+      {
+        "section": "协议",
+        "name": "AMQP 1.0",
+        "value": "AMQP 1.0 is a more modern protocol and is the protocol recommended for new applications. It is an ISO/IEC 19464 and OASIS standard. AMQP 1.0 has become a \"core\" protocol in RabbitMQ 4.0."
+      },
+      {
+        "section": "协议",
+        "name": "MQTT",
+        "value": "RabbitMQ supports MQTT versions 3.1, 3.1.1, and 5.0 natively via a plugin."
+      },
+      {
+        "section": "协议",
+        "name": "STOMP",
+        "value": "RabbitMQ supports STOMP (all current versions) via a plugin by proxying internally over AMQP 0-9-1."
+      },
+      {
+        "section": "协议",
+        "name": "Streams",
+        "value": "The RabbitMQ Streams protocol allows communicating with streams at very high throughput. RabbitMQ supports the streams protocol natively via a plugin."
+      },
+      {
+        "section": "协议",
+        "name": "WebSocket",
+        "value": "Browser applications can use any of the following three application layer protocols to communicate with RabbitMQ over the WebSocket protocol: AMQP 1.0 over WebSocket; MQTT over WebSocket; STOMP over WebSocket."
+      },
+      {
+        "section": "协议",
+        "name": "HTTP",
+        "value": "While HTTP is not really a messaging protocol, the management plugin supports a simple HTTP API to send and receive messages. This is primarily intended for diagnostic purposes but can be used for low volume messaging without reliable delivery."
+      },
+      {
+        "section": "可靠性",
+        "name": "确认与复制",
+        "value": "With the ability to acknowledge message delivery and to replicate messages across a cluster, you can ensure your messages are safe with RabbitMQ."
+      }
+    ],
+    "summary": "官网产品名是 RabbitMQ，开源消息与流代理，MPL 2.0。协议页列出 AMQP 0-9-1、AMQP 1.0、MQTT 3.1/3.1.1/5.0、STOMP、Streams，以及 WebSocket 与管理用 HTTP API。",
+    "basis": "库内型号 Rabbit MQ 与官网 RabbitMQ 只差一个空格，属写法偏差。产品首页和协议页按产品 RabbitMQ 描述，没有按小版本分列；其中 AMQP 1.0 成为 core protocol 的句子原文写明是 RabbitMQ 4.0。开源项目官网文档按官网计。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.rabbitmq.com/",
+      "https://www.rabbitmq.com/docs/protocols",
+      "https://www.rabbitmq.com/docs",
+      "https://www.rabbitmq.com/docs/connections"
+    ],
+    "alias": "Rabbit MQ",
+    "pdf_url": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "RabbitMQ",
+    "alias_written": "Rabbit MQ",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 44955,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00257",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "Redis Labs/Redis Labs",
+    "series": "Redis",
+    "model": "Redis",
+    "disposition": "待核",
+    "official_model": "Redis",
+    "source_kind": "官网",
+    "source_name": "Redis",
+    "page_url": "https://redis.io/about/",
+    "fields": [
+      {
+        "section": "产品定义",
+        "name": "产品定义",
+        "value": "Redis is the world’s fastest in-memory database. It provides cloud and on-prem solutions for caching, vector search, and NoSQL databases that seamlessly fit into any tech stack."
+      },
+      {
+        "section": "数据结构",
+        "name": "数据结构",
+        "value": "Redis provides data structures such as strings, hashes, lists, sets, sorted sets with range queries, bitmaps, hyperloglogs, geospatial indexes, and streams."
+      },
+      {
+        "section": "能力",
+        "name": "复制、脚本与高可用",
+        "value": "Redis has built-in replication, Lua scripting, LRU eviction, transactions, and different levels of on-disk persistence, and provides high availability via Redis Sentinel and automatic partitioning with Redis Cluster."
+      },
+      {
+        "section": "持久化",
+        "name": "持久化",
+        "value": "Depending on your use case, Redis can persist your data either by periodically dumping the dataset to disk or by appending each command to a disk-based log. You can also disable persistence if you just need a feature-rich, networked, in-memory cache."
+      },
+      {
+        "section": "复制",
+        "name": "异步复制",
+        "value": "Redis supports asynchronous replication, with fast non-blocking synchronization and auto-reconnection with partial resynchronization on net split."
+      },
+      {
+        "section": "能力",
+        "name": "内置功能",
+        "value": "Transactions; Pub/Sub; Lua scripting; Keys with a limited time-to-live; LRU eviction of keys; Automatic failover"
+      },
+      {
+        "section": "平台",
+        "name": "运行平台",
+        "value": "Redis is written in ANSI C and works on most POSIX systems like Linux, *BSD, and Mac OS X, without external dependencies. Linux and OS X are the two operating systems where Redis is developed and tested the most, and we recommend using Linux for deployment. Redis may work in Solaris-derived systems like SmartOS, but support is best effort. There is no official support for Windows builds."
+      },
+      {
+        "section": "许可",
+        "name": "Redis 8 及以后",
+        "value": "Redis 8 in Redis Open Source and later versions are available under our tri-license, allowing us to be both source-available and open source software. Our tri-license includes RSALv2, SSPLv1, and AGPLv3."
+      },
+      {
+        "section": "许可",
+        "name": "按版本的许可",
+        "value": "7.2 and earlier, referred to as Redis, License BSD-3-Clause; 7.4, referred to as Redis Community Edition, License RSALv2 or SSPLv1; 8+, referred to as Redis Open Source, License RSALv2 or SSPLv1 or AGPLv3."
+      },
+      {
+        "section": "许可",
+        "name": "7.2 及更早 / 7.4",
+        "value": "Redis 7.2.x of Redis Open Source and earlier versions remain subject to the BSD3 license. Redis Community Edition 7.4.x to 7.8.x remain subject to the dual RSALv2/SSPLv1 license."
+      },
+      {
+        "section": "模块",
+        "name": "随发行版包含的模块",
+        "value": "RediSearch, RedisJSON, RedisTimeSeries, and RedisBloom are now included as integral components of Redis Open Source and subject to the same tri-license. Starting with Redis 8, the version numbers of all included modules are identical to the version number of Redis Open Source they are included in."
+      },
+      {
+        "section": "许可",
+        "name": "商业产品",
+        "value": "Redis proprietary products are closed source and require a commercial license from Redis Ltd."
+      }
+    ],
+    "summary": "redis.io 产品介绍将 Redis 写成内存数据库，列出字符串、哈希、列表、集合、有序集合、位图、HyperLogLog、地理索引和流，以及 Sentinel、Cluster 与两种落盘方式。许可页按版本分列 BSD-3、RSALv2/SSPLv1 和 Redis 8 起的三许可。",
+    "basis": "库内型号与官网产品名 Redis 在忽略大小写后相同。技术描述抄自 https://redis.io/about/ ，许可抄自 https://redis.io/legal/licenses/ 的版本表。介绍页另有一句只写 RSALv2 或 SSPLv1，与许可页按版本分列不一致，未采用那一句。库内型号没有版本号，许可按原文保留版本分列，没有收成单一许可证。开源项目官网按官网计。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "高",
+    "searched_urls": [
+      "https://redis.io/about/",
+      "https://redis.io/legal/licenses/",
+      "https://redis.io/docs/latest/",
+      "https://redis.io/"
+    ],
+    "alias": "",
+    "pdf_url": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "SW-00296",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "SUSE/SUSE",
+    "series": "SUSE Linux Enterprise",
+    "model": "SUSE Linux Enterprise Server 8",
+    "disposition": "完全匹配",
+    "official_model": "SUSE Linux Enterprise Server 8",
+    "source_kind": "官网",
+    "source_name": "SUSE",
+    "page_url": "https://www.suse.com/news/sles_8/",
+    "fields": [
+      {
+        "section": "基础",
+        "name": "基础技术",
+        "value": "SUSE Linux Enterprise Server 8 is based on the uniform global Linux business infrastructure, UnitedLinux 1.0. Jointly developed by Conectiva, SUSE The SCO Group, and Turbolinux, and supported by leading hardware and software providers, UnitedLinux 1.0 provides multiple language support and compliance with the main Linux standards (LSB, FHS, OpenI18N)."
+      },
+      {
+        "section": "内核",
+        "name": "内核",
+        "value": "The optimized kernel 2.4.19 enables high availability solutions and the high-performance interaction with storage systems in the SAN by means of asynchronous I/O, multipathing memory access, and the management of up to 600 physical hard disks."
+      },
+      {
+        "section": "扩展",
+        "name": "处理器与内存",
+        "value": "SUSE Linux Enterprise Server 8 provides improved scalability up to 32 processors and utilizes up to 64 GB of main memory."
+      },
+      {
+        "section": "平台",
+        "name": "硬件平台",
+        "value": "In addition to SUSE Linux Enterprise Server 8 for Intel and AMD 32-bit and 64-bit processors, Enterprise Server 8 is also available for HP ProLiant servers, HP Itanium 2-based servers, Fujitsu Siemens Primergy servers and the entire IBM eServer series (xSeries, iSeries, pSeries, zSeries)."
+      },
+      {
+        "section": "文件系统",
+        "name": "日志文件系统",
+        "value": "SUSE Linux Enterprise Server 8 supports four file systems with journaling functionality: Ext3, ReiserFS, XFS, and IBM's 64-bit file system JFS."
+      },
+      {
+        "section": "线程",
+        "name": "线程模型",
+        "value": "SuSE Linux Enterprise Server 8 is the first Linux system to support NGPT threads. With NGPT (Next-Generation Posix Threads), existing Unix applications can easily and cost-effectively be ported to Linux. The previous thread model, pthreads, continues to be supported."
+      },
+      {
+        "section": "文件与打印",
+        "name": "Samba 与 ACL",
+        "value": "SUSE Linux Enterprise Server 8 includes an expanded and enhanced version of Samba, the file and print server for Windows environments. The introduction of access control lists (ACL) for files and directories facilitates the administration of access permissions for file and print services."
+      },
+      {
+        "section": "安全",
+        "name": "加密与认证",
+        "value": "OpenSSL reliably encrypts mission-critical data. Through effective user authentication, Kerberos implements a maximum degree of security for client and server applications."
+      },
+      {
+        "section": "安装",
+        "name": "安装与配置",
+        "value": "AutoYaST enables automated installation of a user-defined SUSE Linux Enterprise Server configuration in a distributed network. Using the graphical YaST2 frontend in SUSE Linux Enterprise Server 8, hardware components and server services can comfortably be configured in the running system."
+      },
+      {
+        "section": "认证",
+        "name": "企业应用认证",
+        "value": "SUSE Linux Enterprise Server is also certified and validated for central enterprise applications such as mySAP.com and IBM DB2."
+      },
+      {
+        "section": "供货",
+        "name": "架构供货",
+        "value": "Other versions of SUSE Linux Enterprise Server 8 for S/390 and zSeries (31-bit and 64-bit), iSeries, pSeries and for Itanium 2-based servers will be available in December, too. SUSE Linux Enterprise Server 8 will also support AMD's x86 64-bit architecture, which will be available beginning 2003."
+      },
+      {
+        "section": "调度",
+        "name": "调度器",
+        "value": "Load balancing and the O(1) scheduler are responsible for the optimum balancing of the computing capacity in the network."
+      }
+    ],
+    "summary": "SUSE 2002-11-19 新闻稿点名 SUSE Linux Enterprise Server 8，基于 UnitedLinux 1.0 和内核 2.4.19，扩展到 32 处理器、64 GB 内存，并列出 Ext3、ReiserFS、XFS、JFS 和 NGPT。",
+    "basis": "新闻稿标题与正文多次写出 SUSE Linux Enterprise Server 8，与库内型号在忽略大小写后相同。规格都摘自这篇官网新闻，未采用经销商转载的技术数据表。正文一处写作 SuSE Linux Enterprise Server 8，按原文保留。现行发行说明索引已不再列出 SLES 8。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.suse.com/news/sles_8/",
+      "https://www.suse.com/news/sles_sp/",
+      "https://www.suse.com/releasenotes/index.html"
+    ],
+    "pdf_url": "",
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "SUSE Linux Enterprise Server 8",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 44956,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00297",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "SUSE/SUSE",
+    "series": "SUSE Linux Enterprise",
+    "model": "SUSE Linux Enterprise Server 9",
+    "disposition": "完全匹配",
+    "official_model": "SUSE Linux Enterprise Server 9",
+    "source_kind": "官网",
+    "source_name": "SUSE",
+    "page_url": "https://www.suse.com/news/sles9/",
+    "fields": [
+      {
+        "section": "内核",
+        "name": "内核世代",
+        "value": "With this release, Novell extends its lead in the Linux market by offering the first enterprise-class Linux server built on the new Linux 2.6 kernel."
+      },
+      {
+        "section": "内核",
+        "name": "内核版本与核心组件",
+        "value": "kernel 2.6.5 - SUSE Linux Kernel version; glibc 2.3.3 - main C library; GCC 3.3.3 - GNU compiler collection; Samba 3.0.4 - file & print & more services; Apache 2.0.49 - apache webserver version 2.x; Bind 9.2.3 - domain name server"
+      },
+      {
+        "section": "内核",
+        "name": "2.6 内核能力",
+        "value": "Kernel 2.6 based enhancements, including advanced memory management, advanced processor support, Native Posix Thread Library (NPTL) and advanced I/O capabilities. The unique class-based kernel resouce management (CKRM), co-developed with IBM, allows the dynamic allocation of resources to the Linux server."
+      },
+      {
+        "section": "扩展",
+        "name": "处理器规模",
+        "value": "support more than 64 CPUs"
+      },
+      {
+        "section": "扩展",
+        "name": "超线程与 NUMA",
+        "value": "In addition, hyperthreading support and NUMA (non-uniform memory management) support have been improved and provide more effective scalability across large-scale implementations."
+      },
+      {
+        "section": "高可用",
+        "name": "热插拔与卷管理",
+        "value": "HotPlug services allow IT administrators to change hard disks, processors and other periphery at runtime. The new Enterprise Volume Manager (EVMS) eases administrators' tasks when setting up and maintaining servers sharing storage resources in clustered environments."
+      },
+      {
+        "section": "高可用",
+        "name": "集群组件",
+        "value": "heartbeat, drbd and multipath working with 2.6 kernel; cluster volume manager (EVMS); cluster IP alias; cluster filesystem \"Lustre\""
+      },
+      {
+        "section": "管理",
+        "name": "YaST 与 CIM",
+        "value": "YaST now supports the common information model (CIM), a standard interface used by enterprise systems management solutions. The AutoYaST feature allows IT administrators to automatically deploy Linux servers without user or IT intervention."
+      },
+      {
+        "section": "安全",
+        "name": "通用准则",
+        "value": "This new offering contains all the components required for compliance with the Common Criteria Evaluation CAPP/EAL 4+, improving on SUSE Linux Enterprise Server 8's already top-rated CAPP/EAL 3+ certification."
+      },
+      {
+        "section": "应用",
+        "name": "文件打印与中间件",
+        "value": "SUSE Linux Enterprise Server 9 supports Samba 3 file and print services, and includes numerous e-mail services, databases and middleware services, such as Apache Web Server, Java, Tomcat and JBoss, and a broad range of network services."
+      },
+      {
+        "section": "平台",
+        "name": "硬件架构",
+        "value": "Supported hardware architectures include x86, AMD64 and Intel EM64T, Intel Itanium Processor Family, IBM POWER, IBM zSeries and IBM S390."
+      },
+      {
+        "section": "内核",
+        "name": "相对 2.4 的扩展",
+        "value": "support thousands of devices/disks (64bit major/minor); improved network stack with IPv6, IPSEC and Mobile IPv6; hotplug support (SCSI, USB, Firewire, PCI, CPU); Infiniband support"
+      }
+    ],
+    "summary": "SUSE 新闻稿与 x86 发行说明都写出 SUSE Linux Enterprise Server 9。GA 说明给出内核 2.6.5、glibc 2.3.3、GCC 3.3.3，并写明支持超过 64 个 CPU；新闻稿列出 x86、AMD64/EM64T、Itanium、IBM POWER、zSeries 和 S/390，以及 CAPP/EAL 4+。",
+    "basis": "新闻稿型号为 SUSE LINUX Enterprise Server 9，x86 发行说明标题为 Release Notes for SUSE LINUX Enterprise Server 9 for x86。忽略大小写后与库内 SUSE Linux Enterprise Server 9 相同。组件版本和“support more than 64 CPUs”摘自该发行说明的 GA 段落；架构、EAL 4+ 和 CKRM 摘自新闻稿。发行说明 URL 路径含 Novell-Linux-POS，正文标题与内容是 SLES 9，没有 Point of Service 产品说明。新闻稿原文 “resouce” 按原文保留。未把 2007 年 Service Pack 4 发行说明里的驱动更新抄进来。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.suse.com/news/sles9/",
+      "https://www.suse.com/releasenotes/i386/Novell-Linux-POS/9/RELEASE-NOTES.en.html",
+      "https://www.suse.com/releasenotes/i386/SUSE-SLES/9/RELEASE-NOTES.en.html",
+      "https://documentation.suse.com/releasenotes/sles/9/index.html"
+    ],
+    "pdf_url": "",
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "SUSE Linux Enterprise Server 9",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 44957,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00298",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "SUSE/SUSE",
+    "series": "SUSE Linux Enterprise Server (SLES)",
+    "model": "SUSE Linux Enterprise Server (SLES)",
+    "disposition": "系列级参数",
+    "official_model": "SUSE Linux Enterprise Server",
+    "source_kind": "官网",
+    "source_name": "SUSE",
+    "page_url": "https://www.suse.com/products/server/",
+    "fields": [
+      {
+        "section": "产品定义",
+        "name": "产品定义",
+        "value": "The resilient, dual-mode Linux foundation enabling agentic AI modernization and long-term operational continuity across datacenter, cloud and edge."
+      },
+      {
+        "section": "供应链",
+        "name": "开放与认证",
+        "value": "IT you can Own with a real open Linux recognized as Digital Public Good (DPG) built on an unrivaled, secure software supply chain validated by Common Criteria EAL4+ and supported reproducible builds."
+      },
+      {
+        "section": "供应链",
+        "name": "SLES 简称",
+        "value": "Built on reproducible builds and Common Criteria EAL4+ supply chain validation, SLES eliminates lock-in while ensuring verifiable integrity."
+      },
+      {
+        "section": "平台",
+        "name": "硬件架构",
+        "value": "From ARM to IBM Power and IBM Z, SUSE Linux Enterprise is optimized for the platforms that power your mission-critical workloads."
+      },
+      {
+        "section": "运行模式",
+        "name": "不可变实例",
+        "value": "Deploy tamper-resistant, immutable instances of SUSE Linux Enterprise Server out of the box. Eliminate runtime drift across general Linux workloads, edge nodes and container hosts without adopting a separate operating system."
+      },
+      {
+        "section": "维护",
+        "name": "Live Patching",
+        "value": "Ensure non-disruptive runtime maintenance by applying CVE fixes to the kernel and critical user-space libraries across a guaranteed 13-month window, now with full parity on 64-bit Arm."
+      },
+      {
+        "section": "高可用",
+        "name": "高可用扩展",
+        "value": "Enterprise-grade clustering, Corosync messaging and Pacemaker service failover deliver continuous uptime across on-premises and cloud environments, now available on 64-bit Arm."
+      }
+    ],
+    "summary": "官网产品页主标题是 SUSE Linux Enterprise Server，正文用 SLES 作简称，并写 ARM、IBM Power、IBM Z、Common Criteria EAL4+、Corosync/Pacemaker 和 13 个月 Live Patching。",
+    "basis": "库内型号没有版本号，括号里的 SLES 是产品页使用的简称，不按改名处理。产品页 HTML 标题是 SUSE Linux Enterprise Server 16，下载页同时列出 11 SP4 到 16.1 多个版本。只抄了正文里没有写死某一版的句子。SLES 16.0 发行说明中的内核上限表（例如 x86_64 最多 8192 个逻辑 CPU）以及正文写明 “SUSE Linux Enterprise Server 16” 的实时内核和 MCP，都没有抄入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.suse.com/products/server/",
+      "https://www.suse.com/download/sles/",
+      "https://documentation.suse.com/releasenotes/sles/html/releasenotes_sles_16.0/index.html"
+    ],
+    "alias": "SLES",
+    "pdf_url": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "SUSE Linux Enterprise Server (SLES)",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 7,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 44958,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00260",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "Slackware/Slackware",
+    "series": "Slackware",
+    "model": "Slackware",
+    "disposition": "待核",
+    "official_model": "Slackware",
+    "source_kind": "官网",
+    "source_name": "The Slackware Linux Project",
+    "page_url": "http://www.slackware.com/info/",
+    "fields": [
+      {
+        "section": "产品定义",
+        "name": "产品定义",
+        "value": "The Official Release of Slackware Linux by Patrick Volkerding is an advanced Linux operating system, designed with the twin goals of ease of use and stability as top priorities."
+      },
+      {
+        "section": "定位",
+        "name": "使用定位",
+        "value": "Slackware Linux provides new and experienced users alike with a fully-featured system, equipped to serve in any capacity from desktop workstation to machine-room server."
+      },
+      {
+        "section": "服务",
+        "name": "开箱服务",
+        "value": "Web, ftp, and email servers are ready to go out of the box, as are a wide selection of popular desktop environments."
+      },
+      {
+        "section": "开发",
+        "name": "开发工具",
+        "value": "A full range of development tools, editors, and current libraries is included for users who wish to develop or compile additional software."
+      },
+      {
+        "section": "理念",
+        "name": "发行理念",
+        "value": "Since its first beta release in April of 1993, the Slackware Linux Project has aimed at producing the most \"UNIX-like\" Linux distribution out there. Slackware complies with the published Linux standards, such as the Linux File System Standard."
+      },
+      {
+        "section": "架构",
+        "name": "位数",
+        "value": "Slackware Linux is a complete multitasking \"UNIX-like\" system available in both 32-bit and 64-bit versions."
+      },
+      {
+        "section": "安装",
+        "name": "安装与软件包",
+        "value": "It contains an easy to use installation program, extensive online documentation, and a menu-driven package system."
+      },
+      {
+        "section": "组件",
+        "name": "完整安装包含",
+        "value": "A full installation gives you the X Window System, C/C++ development environments, Perl, networking utilities, a mail server, a news server, a web server, an ftp server, the GNU Image Manipulation Program, Mozilla Firefox, plus many more programs."
+      },
+      {
+        "section": "硬件",
+        "name": "可运行硬件",
+        "value": "Slackware Linux can run on Pentium systems all the way up to the latest x86 and x86_64 machines."
+      },
+      {
+        "section": "商标",
+        "name": "商标",
+        "value": "Slackware™ is a trademark of Patrick Volkerding."
+      }
+    ],
+    "summary": "Slackware 官网概况页把该发行版写成由 Patrick Volkerding 发布的 Linux 操作系统，提供 32 位和 64 位版本、菜单式软件包系统，并写明可从桌面用到机房服务器。",
+    "basis": "概况页、商标行和发行公告都使用 Slackware，与库内型号一致；同一页也写作 Slackware Linux。概况页仍写 “currently based around the 4.4 Linux kernel series and the GNU C Library version 2.23”，项目首页 2022-02-03 的 Slackware 15.0 公告写的是内核 5.15.19。两处官方数字冲突，内核和 glibc 版本没有写入这条没有版本号的型号，也没有把 15.0 的软件包版本抄过来。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "中",
+    "searched_urls": [
+      "http://www.slackware.com/info/",
+      "http://www.slackware.com/",
+      "http://www.slackware.com/announce/15.0.php",
+      "http://www.slackware.com/releasenotes/15.0.php",
+      "http://ftp.slackware.com/pub/slackware/slackware64-15.0/README.TXT"
+    ],
+    "alias": "Slackware Linux",
+    "pdf_url": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 10,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "SW-00261",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "SmartX/SmartX",
+    "series": "SmartX",
+    "model": "SmartX",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "fields": [],
+    "summary": "SmartX 官网把 SmartX 用作公司名。软件产品页写的是 SMTX OS、SMTX 文件存储、CloudTower、Everoute、SMTX Halo，没有名为 SmartX 的软件型号。",
+    "basis": "超融合产品页写明交付产品为超融合软件 SMTX OS、Halo 一体机和 CloudTower。SMTX OS 规格页有最大 255 台主机、6 PiB 裸容量，但是该页型号是 SMTX OS，不能确认库内单独的 SmartX 就是这一款，因此不抄这些数字，也不改名。没有看到完整型号清单声明不存在这个字符串，也看不出订货码粘连，不记删除候选。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.smartx.com/smartx-hci/",
+      "https://www.smartx.com/smtx-os",
+      "https://www.smartx.com/smtx-os/spec/",
+      "https://www.smartx.com/cloud-tower/",
+      "https://www.smartx.com/smtx-enterprise-cloud-platform/component-and-edition/",
+      "https://www.smartx.com/community/"
+    ],
+    "pdf_url": "",
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "SW-00911",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "VMware/VMware",
+    "series": "Horizon",
+    "model": "Horizon 7",
+    "disposition": "待核",
+    "official_model": "Horizon 7",
+    "source_kind": "官网",
+    "source_name": "Omnissa",
+    "page_url": "https://docs.omnissa.com/bundle/horizon7-rnV7.13.3/page/Horizon7-ReleaseNotes.html",
+    "fields": [
+      {
+        "section": "发行说明",
+        "name": "文档版本",
+        "value": "Horizon 7 7.13.3 | 21 MAR 2023"
+      },
+      {
+        "section": "发行说明",
+        "name": "Connection Server 组件",
+        "value": "Horizon Connection Server 7.13.3 includes Apache Tomcat 8.5.87."
+      },
+      {
+        "section": "安全",
+        "name": "TLS",
+        "value": "Horizon 7 uses only TLSv1.1 and TLSv1.2. In FIPS mode, it uses only TLSv1.2."
+      },
+      {
+        "section": "网络",
+        "name": "Linux 桌面 Blast 端口",
+        "value": "Linux desktops use port 22443 for the Omnissa Blast display protocol."
+      },
+      {
+        "section": "网络",
+        "name": "Connection Server 互通",
+        "value": "Starting with Horizon 7 version 7.2, Connection Server must be able to communicate on port 32111 with other Connection Servers in the same pod. If this traffic is blocked during installation or upgrade, installation will not succeed."
+      },
+      {
+        "section": "兼容",
+        "name": "即时克隆",
+        "value": "The instant clones feature requires vSphere 6.0 Update 1 or later."
+      },
+      {
+        "section": "兼容",
+        "name": "即时克隆客户机",
+        "value": "Windows 7 and Windows 10 are supported for instant clones, but not Windows 8 or Windows 8.1."
+      },
+      {
+        "section": "兼容",
+        "name": "Blast Extreme 客户端",
+        "value": "Horizon Client 4.0 or later is required for Omnissa Blast Extreme connections."
+      },
+      {
+        "section": "国际化",
+        "name": "界面与文档语言",
+        "value": "The Horizon Administrator and Horizon Console user interface, Horizon Administrator and Horizon Console online help, and Horizon 7 product documentation are available in Japanese, French, German, Spanish, simplified Chinese, traditional Chinese, and Korean."
+      },
+      {
+        "section": "生命周期",
+        "name": "Horizon 7.13 支持周期",
+        "value": "Product Release: Horizon 7.13; Support Status: Unsupported; General Availability: 2020/10/15; End of Availability: 2023/04/30; EOGS: 2023/04/30; EOTG: 2025/04/30. Custom Note 1: ThinPrint functionality is only supported until October 2022. Custom Note 2: vRealize Operations for Horizon is only supported until October 2022."
+      },
+      {
+        "section": "安装要求",
+        "name": "Connection Server 处理器与网卡",
+        "value": "Processor required: Pentium IV 2.0GHz processor or higher. Processor recommended: 4 CPUs. Network Adapter required: 100Mbps NIC. Network Adapter recommended: 1Gbps NICs."
+      },
+      {
+        "section": "安装要求",
+        "name": "Connection Server 内存",
+        "value": "Windows Server 2008 R2 64-bit required: 4GB RAM or higher. Recommended: At least 10GB RAM for deployments of 50 or more remote desktops. Windows Server 2012 R2 64-bit required: 4GB RAM or higher. Recommended: At least 10GB RAM for deployments of 50 or more remote desktops. These requirements also apply to replica and security server Horizon Connection Server instances that you install for high availability or external access."
+      }
+    ],
+    "summary": "Omnissa 现托管的 Horizon 7 7.13.3 发行说明点名 Horizon 7，写明只用 TLS 1.1/1.2、Linux 桌面 Blast 端口 22443，即时克隆需要 vSphere 6.0 Update 1 或更高。Connection Server 硬件表来自同一产品 7.13 安装文档。",
+    "basis": "发行说明标题是 Omnissa Horizon 7 Release Notes，正文写 Horizon 7 7.13.3，与库内 Horizon 7 的产品名一致，VMware/Omnissa 是厂商标识。docs.vmware.com 上的 7.13 安装文档现已跳到 Broadcom 文档首页，硬件表改从 2023-11-05 的官网存档读取，该 URL 位于 VMware-Horizon-7/7.13 安装指南。生命周期表的行名是 Horizon 7.13，不是 Horizon 8。未采用博客转载。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "中",
+    "searched_urls": [
+      "https://docs.omnissa.com/bundle/horizon7-rnV7.13.3/page/Horizon7-ReleaseNotes.html",
+      "https://docs.omnissa.com/Product-Lifecycle-Matrix/lifecyclematrix/",
+      "https://web.archive.org/web/20231105190846/https://docs.vmware.com/en/VMware-Horizon-7/7.13/horizon-installation/GUID-332CFB83-784A-4578-9354-888C0538909A.html",
+      "https://docs.vmware.com/en/VMware-Horizon-7/7.13/horizon-installation/GUID-332CFB83-784A-4578-9354-888C0538909A.html",
+      "https://techdocs.broadcom.com/us/en/vmware-cis/cloud/vmware-cloud-on-dell/SaaS/vmware-cloud-on-dell-emc-horizon-integration-guide/deploying-horizon-7horizon-7-on-vmware-cloud-on-dell-emc/firewall-configurations-for-deploying-horizon-7.html"
+    ],
+    "alias": "Omnissa Horizon 7; VMware Horizon 7",
+    "pdf_url": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "SW-00921",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "Veritas/Veritas",
+    "series": "NetBackup",
+    "model": "NetBackup",
+    "disposition": "待核",
+    "official_model": "NetBackup",
+    "source_kind": "官网",
+    "source_name": "Cohesity",
+    "page_url": "https://www.cohesity.com/resources/datasheet/cohesity-netbackup/",
+    "fields": [
+      {
+        "section": "产品定义",
+        "name": "产品定义",
+        "value": "NetBackup is a powerful and highly scalable data protection solution that supports over 1,000 data sources and over 1,000 storage targets."
+      },
+      {
+        "section": "产品定义",
+        "name": "覆盖范围",
+        "value": "With built-in threat detection, advanced analytics and integrations, and intelligent automation, NetBackup provides integrated cyber resilience and comprehensive coverage for today’s complex hybrid and multi-cloud environments."
+      },
+      {
+        "section": "当前版本",
+        "name": "数据表对应版本",
+        "value": "Our latest release (NetBackup 11.2) helps you stay ahead of threats by identifying risks sooner, hardening compliance, and ensuring clean, confident recovery at enterprise scale."
+      },
+      {
+        "section": "网络韧性",
+        "name": "防护步骤",
+        "value": "Step 1—Protect: Safeguarding data integrity with system hardening, immutability, and air gap. Step 2—Detect: Monitoring and reporting on system activity, leveraging AI/ML to mitigate threats and vulnerabilities. Step 3—Recover: Non-disruptive automating and orchestrating complete cross-system restoration with clean copies."
+      },
+      {
+        "section": "检测",
+        "name": "熵分析",
+        "value": "Inline entropy analysis is part of NetBackup’s anomaly detection capabilities, which computes entropy levels as the backups occur. This patented technology can be performed with no measurable impact to backup performance, and internal testing has shown a 100% success rate in ransomware detection, with an extremely low false positive rate (<0.1%)."
+      },
+      {
+        "section": "云",
+        "name": "云工作负载规模",
+        "value": "Five cloud service providers. Twenty-four cloud object storage targets. Ten cloud storage options. Ten software as a service (SaaS) applications. Twenty-nine platform as a service (PaaS) workloads."
+      },
+      {
+        "section": "规模",
+        "name": "容量规模",
+        "value": "As the #1 data protection solution with the most exabytes under management, NetBackup can protect any size workload at scale at petabyte-level capacity, eliminating the need for point products."
+      },
+      {
+        "section": "Kubernetes",
+        "name": "Kubernetes",
+        "value": "NetBackup provides the industry’s broadest support for Kubernetes by providing the consistency and portability teams need to protect any Kubernetes distribution, regardless of deployment—on-premises or in the cloud."
+      },
+      {
+        "section": "规格",
+        "name": "受保护操作系统",
+        "value": "Alma Linux; BC-Linux; BC-Linux-Euler; Beijing Linux; Canonical Ubuntu; CentOS; Debian GNU; HP-UX; IBM AIX; Kylin Linux; Microsoft Windows; Oracle Linux; Oracle Solaris; Red Hat Enterprise Linux; Rocky Linux"
+      },
+      {
+        "section": "规格",
+        "name": "受保护数据库与应用",
+        "value": "Apache Cassandra; Apache Hadoop; Apache Hbase; DataStax Cassandra; Enterprise Vault; HCL Domino; IBM DB2; IBM Informix; MariaDB; Microsoft Sharepoint; MongoDB; SAP ASE; SAP HANA; SAP MaxDB; SAP Oracle; Sybase ASE; XBSA"
+      },
+      {
+        "section": "规格",
+        "name": "受保护文件系统",
+        "value": "BTRFS; Ext2/3/4; GPFS; HFS/HFS+; JFS/JFS2; Lustre; NTFS; REFS; ReiserFS; UFS; VxFS; XFS; ZFS"
+      },
+      {
+        "section": "规格",
+        "name": "说明",
+        "value": "(See the NetBackup Compatibility List for additional details and specific versions)"
+      }
+    ],
+    "summary": "Cohesity 数据表正文将产品称为 NetBackup，写明支持超过 1000 种数据源和 1000 种存储目标，并在 Specifications 中列出操作系统、数据库和文件系统。数据表声明最新版本是 NetBackup 11.2。",
+    "basis": "数据表标题是 Cohesity NetBackup，正文产品名是 NetBackup，与库内型号一致，Cohesity 是现厂商前缀。库内型号没有版本号，因此抄了产品定义和文末 Specifications 清单，并保留数据表自己写明的 latest release（NetBackup 11.2）。标明 “Version 11.2 adds” 的新增功能条目没有当成全系列通用参数。规格清单原文按分号连接。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.cohesity.com/resources/datasheet/cohesity-netbackup/",
+      "https://www.veritas.com/content/dam/www/en_us/documents/data-sheet/DS_netbackup_V0891.pdf",
+      "https://www.veritas.com/support/en_US/downloads/detail.REL899417"
+    ],
+    "alias": "Cohesity NetBackup",
+    "pdf_url": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "SW-00301",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "VxWorks/VxWorks",
+    "series": "VxWorks",
+    "model": "VxWorks",
+    "disposition": "待核",
+    "official_model": "VxWorks",
+    "source_kind": "官网",
+    "source_name": "Wind River",
+    "page_url": "https://www.windriver.com/resource/vxworks-datasheet",
+    "pdf_url": "https://www.windriver.com/sites/default/files/2025-11/731800_VxWorks%20Data%20Sheet%20update_nov_20.pdf",
+    "fields": [
+      {
+        "section": "产品定义",
+        "name": "产品定义",
+        "value": "VxWorks® is the world’s most widely deployed real-time operating system (RTOS) that provides high reliability and determinism with low latency and minimal jitter."
+      },
+      {
+        "section": "内核",
+        "name": "多处理",
+        "value": "Single and multi-core processor support with asymmetric multiprocessing (AMP) and symmetric multiprocessing (SMP). Separated kernel and user space environments."
+      },
+      {
+        "section": "接口",
+        "name": "POSIX",
+        "value": "Extensive POSIX® API support, including full POSIX PSE52-certified subset."
+      },
+      {
+        "section": "硬件",
+        "name": "处理器与板卡",
+        "value": "32-bit and 64-bit CPUs. Broad spectrum of silicon architectures, including Arm®, Power Architecture®, Intel®, and RISC-V. More than 100 different boards supported."
+      },
+      {
+        "section": "调度",
+        "name": "调度",
+        "value": "Priority-based preemption with optional round-robin. Time and space partitioning. Adaptive scheduling offering foreground and background threading. POSIX thread scheduling extensions (FIFO and sporadic)."
+      },
+      {
+        "section": "时延",
+        "name": "TSN 中断响应",
+        "value": "Sub 3μs TSN interrupt response on selected Intel and Arm hardware."
+      },
+      {
+        "section": "容器",
+        "name": "OCI 容器",
+        "value": "VxWorks is the first and only RTOS in the world to provide support for OCI containers. Kubernetes provides management and orchestration of the VxWorks OCI containers."
+      },
+      {
+        "section": "网络",
+        "name": "网络栈",
+        "value": "IPv4/IPv6 network stack. Time-Sensitive Networking (TSN): IEEE 802.1Qbv, IEEE 802.1Qbu, IEEE 1588, IEEE 802.1AS."
+      },
+      {
+        "section": "文件系统",
+        "name": "文件系统",
+        "value": "dosFs (FAT-compatible). Fault-tolerant and certifiable highly reliable file system (HRFS) with configurable commit. Read-only ROM file system. NFS."
+      },
+      {
+        "section": "连接",
+        "name": "连接",
+        "value": "USB (host, target, and OTG). SocketCAN. OPC UA (open62541). IEEE 1394."
+      },
+      {
+        "section": "安全认证",
+        "name": "安全认证",
+        "value": "DO-178C DAL A. IEC 61508 SIL 3. ISO 26262 ASIL D. IEC 62304 Class C."
+      },
+      {
+        "section": "认证版",
+        "name": "Cert Edition API",
+        "value": "VxWorks Cert Edition is based on the proven standard commercial version of the VxWorks operating system and includes almost 900 kernel mode application programming interfaces (APIs) and more than 420 user mode APIs, all of which are fully deterministic and deployable under guidelines outlined in the DO-178C safety standards."
+      }
+    ],
+    "summary": "Wind River 数据表将 VxWorks 写成实时操作系统，支持 AMP/SMP、POSIX PSE52、32/64 位 Arm、Power、Intel 和 RISC-V，以及 IPv4/IPv6、TSN 和 OCI 容器。认证版列出 DO-178C DAL A、IEC 61508 SIL 3、ISO 26262 ASIL D 和 IEC 62304 Class C。",
+    "basis": "数据表标题和正文型号是 VxWorks，与库内型号一致，注册商标符号不计。参数摘自 2025-11 官网 PDF，用 pdftotext -layout 读取。图中的 VxWorks 7 Safety Scheduler 是调度器名称，没有把 VxWorks 7 的单独列抄成另一型号。PDF 一处将 OCI-compliant 印成 complaint，未采用那一句，网络和认证数字改从后文条目抄录。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.windriver.com/resource/vxworks-datasheet",
+      "https://www.windriver.com/sites/default/files/2025-11/731800_VxWorks%20Data%20Sheet%20update_nov_20.pdf",
+      "https://www.windriver.com/products/embedded/vxworks"
+    ],
+    "alias": "VxWorks®",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  }
+]
