@@ -1,0 +1,82 @@
+[
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00536",
+    "manufacturer": "红帽/Red Hat",
+    "series": "Fedora Core",
+    "model": "Fedora"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00574",
+    "manufacturer": "红帽/Red Hat",
+    "series": "JBoss EAP",
+    "model": "JBoss EAP"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00575",
+    "manufacturer": "红帽/Red Hat",
+    "series": "KVM",
+    "model": "KVM虚拟化"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00576",
+    "manufacturer": "红帽/Red Hat",
+    "series": "Red Hat",
+    "model": "Lunix"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00577",
+    "manufacturer": "红帽/Red Hat",
+    "series": "Red Hat",
+    "model": "Lunix Enterprise Server 7.2"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00578",
+    "manufacturer": "红帽/Red Hat",
+    "series": "Red Hat",
+    "model": "Red Hat"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00579",
+    "manufacturer": "红帽/Red Hat",
+    "series": "Red Hat Enterprise Linux (RHEL)",
+    "model": "Red Hat Enterprise Linux (RHEL)"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00791",
+    "manufacturer": "统信软件/UnionTech",
+    "series": "UOS",
+    "model": "服务器操作系统V20"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00792",
+    "manufacturer": "统信软件/UnionTech",
+    "series": "UOS",
+    "model": "桌面操作系统V20"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00701",
+    "manufacturer": "美国慷孚/CommVault",
+    "series": "CommVault",
+    "model": "CommVault"
+  }
+]

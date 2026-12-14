@@ -1,0 +1,422 @@
+[
+  {
+    "standard_id": "SW-00536",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "红帽/Red Hat",
+    "series": "Fedora Core",
+    "model": "Fedora",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "alias": "",
+    "delete_proof": "",
+    "summary": "Fedora Project 首页把操作系统写成 Fedora Linux。库内型号是 Fedora，系列名是 Fedora Core。多出来的 Linux 不是大小写、空格、连字符或订货码前后缀。",
+    "basis": "https://fedoraproject.org/en/ 的页面标题和 og:title 是 Fedora Linux，Editions 段写 Our flagship Fedora Linux variants。docs.fedoraproject.org 的发行索引被 Anubis 拦住，挑战页带出的 og:title 是 Fedora Linux Releases，正文没有读到。库内 Fedora 与 Fedora Linux 在折叠大小写和空白后不相同，紧凑串还多出 linux。系列名 Fedora Core 没有出现在已打开的首页上。没有把 Fedora Linux 45 的硬件建议或发行说明写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://fedoraproject.org/en/",
+      "https://docs.fedoraproject.org/en-US/fedora/latest/getting-started/",
+      "https://docs.fedoraproject.org/en-US/releases/",
+      "https://docs.fedoraproject.org/en-US/quick-docs/fedora-and-red-hat-enterprise-linux/"
+    ]
+  },
+  {
+    "standard_id": "SW-00574",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "红帽/Red Hat",
+    "series": "JBoss EAP",
+    "model": "JBoss EAP",
+    "disposition": "完全匹配",
+    "official_model": "JBoss EAP",
+    "source_kind": "官网",
+    "source_name": "Red Hat",
+    "page_url": "https://www.redhat.com/en/technologies/jboss-middleware/application-platform",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Red Hat JBoss Enterprise Application Platform",
+        "name": "产品定义",
+        "value": "Red Hat® JBoss® Enterprise Application Platform (JBoss EAP) delivers enterprise-grade security, performance, and scalability in any environment. Whether on-premise; virtual; or in private, public, or hybrid clouds, JBoss EAP can help you deliver apps faster, everywhere."
+      },
+      {
+        "section": "Red Hat JBoss Enterprise Application Platform",
+        "name": "产品组",
+        "value": "Red Hat JBoss Enterprise Application Platform is part of the Red Hat Runtimes group of products."
+      },
+      {
+        "section": "Optimized for cloud and containers",
+        "name": "模块化架构",
+        "value": "JBoss EAP 8 is built to provide simplified deployment and full Jakarta EE performance for applications in any environment. Whether on-premise or in virtual, private, public, and hybrid clouds, JBoss EAP features a modular architecture that starts services only as they are required."
+      },
+      {
+        "section": "Lightweight, flexible architecture",
+        "name": "组件",
+        "value": "JBoss EAP 8 is built for performance and flexibility in modern application environments. Its modular architecture and services-driven set of components reduces scale-out times and provides flexibility for applications deployed in different environments."
+      },
+      {
+        "section": "More productive developers",
+        "name": "Jakarta EE 与框架",
+        "value": "JBoss EAP allows developers to meet line-of-business demands. Support for Jakarta EE and its web-based frameworks, such as Spring, Spring Web Flow, Spring WS, Spring Security, Arquillian, AngularJS, jQuery, jQuery Mobile, and Google Web Toolkit (GWT) come standard."
+      },
+      {
+        "section": "Flexible management, configuration, and administration",
+        "name": "管理控制台",
+        "value": "JBoss EAP 8 features an updated management console user interface with navigation and support for large-scale domain configurations."
+      },
+      {
+        "section": "Optimized for OpenShift",
+        "name": "OpenShift",
+        "value": "JBoss EAP is optimized to develop, deploy, and manage Java applications on Red Hat OpenShift® allowing organizations to take advantage of OpenShift's cloud-native capabilities."
+      },
+      {
+        "section": "Support and standardize microservices development",
+        "name": "扩展包",
+        "value": "With the JBoss Enterprise Application Platform expansion pack, developers can use Eclipse MicroProfile application programming interfaces (APIs) to build and deploy microservices-based applications."
+      },
+      {
+        "section": "Red Hat JBoss EAP on cloud providers",
+        "name": "云部署",
+        "value": "Red Hat offers a variety of options to deploy JBoss Enterprise Application Platform as a fully-managed or self-managed application service. This gives users the ability to reduce costs and expand capabilities while preserving their existing investments."
+      }
+    ],
+    "summary": "红帽产品页把该平台写成 JBoss EAP，全称是 Red Hat JBoss Enterprise Application Platform。页面写它可以部署在本地、虚拟机和私有、公有、混合云，JBoss EAP 8 按需启动服务，并支持 Jakarta EE 与 Eclipse MicroProfile 扩展包。",
+    "basis": "产品页定义句的括号内名称是 JBoss EAP，与库内型号在忽略大小写后相同。全称写入 alias。写有 JBoss EAP 8 的句子按原文保留版本号，没有把 8 从句子里拿掉后当成所有 EAP 版本的架构说明。扩展包和云上的全托管服务按页面原文保留，没有改成标配组件。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.redhat.com/en/technologies/jboss-middleware/application-platform",
+      "https://access.redhat.com/products/red-hat-jboss-enterprise-application-platform/",
+      "https://developers.redhat.com/products/eap/overview"
+    ],
+    "alias": "Red Hat JBoss Enterprise Application Platform",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00575",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "红帽/Red Hat",
+    "series": "KVM",
+    "model": "KVM虚拟化",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "alias": "",
+    "delete_proof": "",
+    "summary": "红帽英文页把该技术写成 Kernel-based Virtual Machine (KVM)，中文页写成基于内核的虚拟机（KVM）。库内型号是 KVM虚拟化。",
+    "basis": "英文定义句是 Kernel-based Virtual Machine (KVM) is an open source virtualization technology for Linux operating systems。中文定义句是基于内核的虚拟机（KVM）是 Linux 操作系统的一种开源虚拟化技术。正文里的「KVM 虚拟化」只出现在「常见的 KVM 虚拟化管理解决方案」，后面列的是 libvirt 和 virsh，不是产品标题。KVM虚拟化与 KVM、Kernel-based Virtual Machine (KVM) 的差别不是大小写、空格、连字符或订货码前后缀。同一页还写红帽的虚拟化产品组合依赖 KVM 这一组件，没有确认库内这一行是 KVM 本身还是其中某一个产品，特性没有写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.redhat.com/en/topics/virtualization/what-is-KVM",
+      "https://www.redhat.com/zh/topics/virtualization/what-is-KVM"
+    ]
+  },
+  {
+    "standard_id": "SW-00576",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "红帽/Red Hat",
+    "series": "Red Hat",
+    "model": "Lunix",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "alias": "",
+    "delete_proof": "",
+    "summary": "红帽在售操作系统页的产品名是 Red Hat Enterprise Linux。已打开的页面里没有名为 Lunix 的产品。",
+    "basis": "检索 Lunix 与 Red Hat。企业 Linux 产品页标题是 Red Hat Enterprise Linux，正文没有 Lunix。Fedora 首页标题是 Fedora Linux，也没有 Lunix。Lunix 与 Linux 相差一个字母，不属于大小写、空格、连字符、全半角或订货码前后缀。相近名称有 Red Hat Enterprise Linux 和 Fedora Linux，无法确认库内这一行是哪一个，两边的规格都没有写入。没有看到一份写明已列全型号且明确没有 Lunix 的官方清单，也看不出两段订货码粘连，不记删除候选。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux",
+      "https://fedoraproject.org/en/",
+      "https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux/how-to-buy"
+    ]
+  },
+  {
+    "standard_id": "SW-00577",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "红帽/Red Hat",
+    "series": "Red Hat",
+    "model": "Lunix Enterprise Server 7.2",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "alias": "",
+    "delete_proof": "",
+    "summary": "红帽产品页和订阅指南使用的名称是 Red Hat Enterprise Linux。库内型号是 Lunix Enterprise Server 7.2。7.2 发行说明页返回 403，正文没有读到。",
+    "basis": "企业 Linux 产品页和 2026-07-21 订阅指南写的是 Red Hat Enterprise Linux，订阅对象是该产品而不是某一个版本。docs.redhat.com 上的 Red Hat Enterprise Linux 7.2 Release Notes 地址返回 403，没有读到发行说明正文。Lunix Enterprise Server 7.2 与 Red Hat Enterprise Linux 7.2 相比，Lunix 与 Linux 不是大小写或连字符差异，Enterprise Server 与 Enterprise Linux 的词序也不同。没有把 7.2 的内核、架构或生命周期写入。没有完整官方型号清单证明该字符串不存在，不记删除候选。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux",
+      "https://www.redhat.com/en/resources/red-hat-enterprise-linux-subscription-guide",
+      "https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/7/html/7.2_release_notes/index",
+      "https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/7.2_release_notes/"
+    ]
+  },
+  {
+    "standard_id": "SW-00578",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "红帽/Red Hat",
+    "series": "Red Hat",
+    "model": "Red Hat",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "alias": "",
+    "delete_proof": "",
+    "summary": "库内型号是 Red Hat。红帽产品页把操作系统写成 Red Hat Enterprise Linux，中间件页写成 JBoss EAP，公司名下还有多条产品线。",
+    "basis": "企业 Linux 产品页的标题是 Red Hat Enterprise Linux，订阅指南写明订阅对象是 Red Hat Enterprise Linux。JBoss 产品页的名称是 Red Hat JBoss Enterprise Application Platform (JBoss EAP)。这些名称与单独的 Red Hat 都不是大小写、空格、连字符或订货码前后缀差别。无法确认这一行是其中哪一个产品，订阅条款和 JBoss EAP 的架构说明都没有写入。Red Hat 是在用厂商名，不是订货码拼接，不记删除候选。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux",
+      "https://www.redhat.com/en/resources/red-hat-enterprise-linux-subscription-guide",
+      "https://www.redhat.com/en/technologies/jboss-middleware/application-platform"
+    ]
+  },
+  {
+    "standard_id": "SW-00579",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "红帽/Red Hat",
+    "series": "Red Hat Enterprise Linux (RHEL)",
+    "model": "Red Hat Enterprise Linux (RHEL)",
+    "disposition": "完全匹配",
+    "official_model": "Red Hat Enterprise Linux (RHEL)",
+    "source_kind": "官网",
+    "source_name": "Red Hat",
+    "page_url": "https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/10/html-single/considerations_in_adopting_rhel_10/index",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Chapter 2. Architectures",
+        "name": "支持的硬件架构",
+        "value": "Review the supported hardware architectures for Red Hat Enterprise Linux (RHEL) 10 to ensure your infrastructure is compatible before you install or upgrade."
+      },
+      {
+        "section": "Chapter 2. Architectures",
+        "name": "内核与架构",
+        "value": "Red Hat Enterprise Linux 10 is distributed with the kernel version 6.12.0, which provides support for the following architectures at the minimum required version (stated in parentheses):\nAMD and Intel 64-bit architectures (x86-64-v3)\nThe 64-bit ARM architecture (ARMv8.0-A)\nIBM Power Systems, Little Endian (POWER10 and later)\n64-bit IBM Z (z15)"
+      },
+      {
+        "section": "Chapter 3. Repositories",
+        "name": "软件仓库",
+        "value": "Red Hat Enterprise Linux (RHEL) 10 repositories provide the specific software, operating system functionality, and various system components you need for a stable and supported environment."
+      },
+      {
+        "section": "Chapter 3. Repositories",
+        "name": "仓库划分",
+        "value": "Red Hat Enterprise Linux distributes content through different repositories, for example, BaseOS, AppStream, CodeReady Linux Builder, and Supplementary. In addition, specific content is available in the Red Hat Enterprise Linux Add-on repositories, such as High Availability."
+      },
+      {
+        "section": "Chapter 3. Repositories",
+        "name": "BaseOS 与 AppStream",
+        "value": "Both the BaseOS and AppStream content sets are required by RHEL and are available in all RHEL subscriptions."
+      },
+      {
+        "section": "Red Hat Enterprise Linux",
+        "name": "产品范围",
+        "value": "Everywhere enterprise IT is headed, Red Hat® Enterprise Linux® is there. From the public cloud to the edge, it evolves to bring flexibility and reliability to new frontiers."
+      },
+      {
+        "section": "Product variants",
+        "name": "Red Hat Enterprise Linux variants",
+        "value": "Optimized to run on servers or high-performance workstations, supporting a range of hardware architectures and hyperscalers."
+      },
+      {
+        "section": "Access to",
+        "name": "订阅对象",
+        "value": "The subscription is to Red Hat Enterprise Linux, not any particular version of that product."
+      },
+      {
+        "section": "Lifecycle support and flexibility",
+        "name": "主版本支持",
+        "value": "All Red Hat Enterprise Linux subscriptions provide 10 years of support for each major release."
+      },
+      {
+        "section": "Socket-pair for each physical node or 2 virtual nodes",
+        "name": "订阅计量",
+        "value": "Each Red Hat Enterprise Linux subscription for physical and virtual servers entitles a customer to use that subscription on a physical node with up to 2 sockets or 2 virtual nodes regardless of virtual sockets."
+      },
+      {
+        "section": "Subscription packaging model",
+        "name": "IBM Z 与 LinuxONE",
+        "value": "For IBM Z and LinuxONE customers, Red Hat Enterprise Linux does not require the entire physical node to be entitled, only the cores used by Red Hat Enterprise Linux."
+      },
+      {
+        "section": "Red Hat Enterprise Linux Server",
+        "name": "部署位置",
+        "value": "Red Hat Enterprise Linux Server is a versatile platform that can be deployed on physical systems, as a guest on the most widely available hypervisors, or in a cloud environment."
+      }
+    ],
+    "summary": "红帽文档把该产品写成 Red Hat Enterprise Linux (RHEL)。RHEL 10 使用内核 6.12.0，架构包括 x86-64-v3、ARMv8.0-A、POWER10 及以后和 IBM Z z15。订阅指南写明订阅对象是产品本身，每个主版本支持 10 年，物理与虚拟服务器订阅覆盖最多 2 个插槽或 2 个虚拟节点。",
+    "basis": "《Considerations in adopting RHEL 10》第 2 章原文是 supported hardware architectures for Red Hat Enterprise Linux (RHEL) 10。括号内的 RHEL 与库内型号相同，10 是该文档描述的发行版本，留在原文里，没有把库内型号改成带 10 的写法。内核 6.12.0 和四条架构只属于这句 RHEL 10 原文。订阅指南日期是 July 21, 2026，写 The subscription is to Red Hat Enterprise Linux, not any particular version of that product，以及每个主版本 10 年支持和 socket-pair 计量；指南里的 High Availability、Resilient Storage、Extended Life Cycle Support 等附加订阅没有写入。产品页的变体句只保留服务器或高性能工作站这一句。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/10/html-single/considerations_in_adopting_rhel_10/index",
+      "https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux",
+      "https://www.redhat.com/en/resources/red-hat-enterprise-linux-subscription-guide"
+    ],
+    "alias": "Red Hat Enterprise Linux",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00791",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "统信软件/UnionTech",
+    "series": "UOS",
+    "model": "服务器操作系统V20",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "alias": "",
+    "delete_proof": "",
+    "summary": "统信产品页和 2024 年版白皮书把该产品写成统信服务器操作系统V20。库内型号少了「统信」。",
+    "basis": "https://www.uniontech.com/OS-Server.html 正文是「统信服务器操作系统V20，汲取国内外主流社区技术栈优势」。白皮书封面是「统信服务器操作系统 V20 白皮书」，简介同样使用这个全称，并写 CPU 架构 AMD64/ARM64/MIPS64/SW64/LoongArch。库内服务器操作系统V20 与统信服务器操作系统V20 的差别是厂商简称「统信」，白皮书在 V20 前还有一个空格。空格可以折掉，多出的「统信」不是大小写、连字符、全半角或订货码前后缀。确认是同一产品线，但写法距离不够，不改名。等保四级、国密算法和架构列表没有写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.uniontech.com/OS-Server.html",
+      "https://www.uniontech.com/uploads/files/2024/0605/cw8dp0VVPSy3oR9nW19YigBkvRcSGsX87RC3QZ26.pdf",
+      "https://www.uniontech.com/Documentation.html"
+    ]
+  },
+  {
+    "standard_id": "SW-00792",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "统信软件/UnionTech",
+    "series": "UOS",
+    "model": "桌面操作系统V20",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "alias": "",
+    "delete_proof": "",
+    "summary": "统信专业版页写的是统信桌面操作系统专业版V20。2023 年版白皮书把统信桌面操作系统 V20 分成专业版、教育版和家庭版。库内型号没有「统信」，也没有版别。",
+    "basis": "专业版页首句是「统信桌面操作系统专业版V20，是由统信软件开发的一款基于Linux内核的桌面操作系统」。白皮书产品系列写「统信桌面操作系统 V20 产品系列包括专业版、教育版、家庭版」，表 3-1 按这三列分开写 CPU 架构、内核版本和试用期。库内桌面操作系统V20 与统信桌面操作系统 V20、统信桌面操作系统专业版V20 的差别包含厂商简称和版别，不是大小写、空格或连字符。没有确认这一行对应三列中的哪一列，表内架构、内核和安装指南里的最低配置没有写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://uniontech.com/OS-Professional-edition.html",
+      "https://www.uniontech.com/uploads/files/2024/0415/mNpg6AjcW1labtNXUH35zmAuDhy62vS57T2PSgf0.pdf",
+      "https://uniontech.com/uploads/files/2024/0529/VvAOtu99Xr1WDkRfhP8lblbU7H3x8ULDNsO2P14Y.pdf",
+      "https://www.uniontech.com/OS-Desktop.html"
+    ]
+  },
+  {
+    "standard_id": "SW-00701",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "美国慷孚/CommVault",
+    "series": "CommVault",
+    "model": "CommVault",
+    "disposition": "完全匹配",
+    "official_model": "Commvault",
+    "source_kind": "官网",
+    "source_name": "Commvault",
+    "page_url": "https://documentation.commvault.com/2024e/software/commvault_components_and_targets.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Commvault Components and Targets",
+        "name": "CommCell",
+        "value": "A CommCell environment is the logical grouping of all software components that protect, move, store, and manage data and information. A CommCell environment contains one CommServe server, one or more MediaAgents, and one or more clients."
+      },
+      {
+        "section": "CommServe Server",
+        "name": "CommServe",
+        "value": "The CommServe server is the central management component of the CommCell environment. It coordinates and executes all CommCell operations, maintaining Microsoft SQL Server databases that contain all configuration, security, and operational history for the CommCell environment. There can be only one CommServe server in a CommCell environment. The CommServe software can be installed in physical, virtual, and clustered environments."
+      },
+      {
+        "section": "Command Center",
+        "name": "Command Center",
+        "value": "The Command Center is a simple web-based interface that you can use to configure backups and restores, define data protection policies, schedule tasks, and monitor operations. The Command Center uses smart defaults to minimize configuration, and can provide an operational interface for tenants in a multi-tenant environment."
+      },
+      {
+        "section": "CommCell Console",
+        "name": "CommCell Console",
+        "value": "The CommCell Console provides an advanced user interface for managing the CommCell environment. The CommCell Console supports advanced configuration, monitoring and controlling active jobs, and viewing events related to all activities."
+      },
+      {
+        "section": "Web Console",
+        "name": "Web Console",
+        "value": "The Web Console is a web-based application that allows end-users to manage their data, as well as to perform other operations such as reporting, downloading software packages, and managing virtual machines. You can have multiple Web Console components associated with the same Web Server or with different Web Servers."
+      },
+      {
+        "section": "MediaAgents",
+        "name": "MediaAgent",
+        "value": "The MediaAgent is the data transmission manager in the CommCell environment. It provides high performance data movement and manages the data storage libraries. The CommServe server coordinates MediaAgent tasks. For scalability, there can be more than one MediaAgent in a CommCell environment. The MediaAgent software can be installed in physical, virtual, and clustered environments."
+      },
+      {
+        "section": "Server or Client",
+        "name": "服务器",
+        "value": "The Command Center defines servers as computers that are part of the backup infrastructure. Servers can be computers that have Commvault software components installed, including the primary backup server where you install the Commvault software, additional computers that have the MediaAgent package installed, and computers that support a specific solution such as Virtualization."
+      },
+      {
+        "section": "Solutions (Agents)",
+        "name": "Agent",
+        "value": "An agent is a software module that is installed on a client computer to protect a specific type of data. Different agent software is available to manage different data types on a client, such as Windows file system data and Oracle databases. Agent software can be installed in physical, virtual, and clustered environments, and can be installed either on the computer or on an access node (proxy server)."
+      },
+      {
+        "section": "Access Nodes (Proxies)",
+        "name": "访问节点",
+        "value": "Some solutions use access nodes (also called \"proxies\") to communicate with entities and back them up. Access nodes can be used to back up entities such as virtual machines, avoiding the need to install Commvault software components on the entities."
+      },
+      {
+        "section": "Storage",
+        "name": "备份存储",
+        "value": "You can configure storage for backup data to refer to cloud libraries, disk libraries, tape libraries, storage arrays (also called \"filers\"), or storage pools that use logical collections of storage resources across different devices."
+      },
+      {
+        "section": "Multi-Tenant Environments",
+        "name": "多租户",
+        "value": "In a multi-tenant environment, a Managed Service Provider (MSP) administrator can mirror real-world organizations by setting up logically separate companies within a single instance of the Commvault software."
+      },
+      {
+        "section": "Indexing Servers",
+        "name": "索引",
+        "value": "The Commvault software automatically indexes backup metadata that is used to locate and perform operations on backup data."
+      }
+    ],
+    "summary": "Commvault 2024e 文档把该软件写成 Commvault。一套 CommCell 包含一个 CommServe、一个或多个 MediaAgent 和客户端。备份存储可以是云、磁盘、磁带、存储阵列或存储池。",
+    "basis": "文档标题是 Commvault Components and Targets。正文写 install the Commvault software、a single instance of the Commvault software。库内 CommVault 与 Commvault 在忽略大小写后相同，官网型号记为 Commvault。组件定义按该页原文抄。Software Overview 页只写 the software platform，正文没有 Commvault 这个词，那一页的功能列表没有并入。Complete Data Protection 彩页是另一条产品资料，没有写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://documentation.commvault.com/2024e/software/commvault_components_and_targets.html",
+      "https://docs.commvault.com/2024e/commcell-console/software_overview.html",
+      "https://www.commvault.com/"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  }
+]
