@@ -1,0 +1,707 @@
+[
+  {
+    "standard_id": "SW-00416",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "Z/OS",
+    "model": "Z/OS",
+    "disposition": "完全匹配",
+    "official_model": "z/OS",
+    "source_kind": "官网",
+    "source_name": "IBM",
+    "page_url": "https://www.ibm.com/products/zos",
+    "pdf_url": "https://www.ibm.com/docs/en/SSLTBW_3.2.0/pdf/e0za100_v3r2.pdf",
+    "fields": [
+      {
+        "section": "Overview",
+        "name": "IBM z/OS",
+        "value": "IBM® z/OS® is a highly secure and scalable operating system for IBM Z® mainframes, designed for continuous, high-volume operations."
+      },
+      {
+        "section": "Overview",
+        "name": "tagline",
+        "value": "A highly secure and scalable operating system for running mission-critical applications"
+      },
+      {
+        "section": "Features",
+        "name": "Connect across environments",
+        "value": "Integrate open-source packages, Linux applications, IBM software and third-party solutions. Connect z/OS applications and data across hybrid enterprise environments."
+      },
+      {
+        "section": "Features",
+        "name": "Modernize data services",
+        "value": "Enable modern data access through JSON database support and simplify cloud archiving with serverless data movement and cloud storage integration."
+      },
+      {
+        "section": "Features",
+        "name": "Protect critical data",
+        "value": "Safeguard sensitive information with encryption for data in transit and at rest. Support enterprise security, resilience and compliance requirements with advanced data protection capabilities."
+      },
+      {
+        "section": "Licensed Program Specifications",
+        "name": "z/OS",
+        "value": "z/OS® is an advanced-technology, enterprise-wide server operating system."
+      },
+      {
+        "section": "Machine Requirements",
+        "name": "z/OS 3.2 processors",
+        "value": "z/OS 3.2 requires z/Architecture® (64-bit) and runs on the following IBM processors: IBM z17® (all models); IBM z16® (all models); IBM z15® (all models)."
+      },
+      {
+        "section": "Processor storage amount",
+        "name": "per LPAR",
+        "value": "z/OS 3.2 supports a limit of 16 terabytes (TB) of processor storage per logical partition (LPAR)."
+      },
+      {
+        "section": "Minimum processor storage amount for IPLing a z/OS system",
+        "name": "IPL minimum",
+        "value": "To run z/OS 3.2 on a supported IBM server, a minimum of 8 GB of processor storage is required to IPL. When running as a z/VM guest or on an IBM z Personal Development Tool (zPDT), z/OS 3.2 requires a minimum of 2 GB of processor storage."
+      },
+      {
+        "section": "Table 1. Maximum amount of processor storage supported by z/OS",
+        "name": "IBM Z server | per server | per z/OS LPAR",
+        "value": "IBM z17 machine type 9175 | 40.0 TB | 16 TB, for z/OS V2R5 and later\nIBM z17 machine type 9176 (all models) | 16.0 TB | 16 TB for z/OS V2R5 and later\nIBM z16 machine type 3931 (model A01) | 40.0 TB | 16 TB, for z/OS V2R5 and later\nIBM z16 machine type 3932 (all models) | 16.0 TB | 16 TB for z/OS V2R5 and later\nIBM z15 machine type 8561 (model T01) | 40.0 TB | 16 TB for z/OS V2R5 and later\nIBM z15 machine type 8562 (model T02) | 16.0 TB | 16 TB for z/OS V2R5 and later"
+      },
+      {
+        "section": "Introduction and Release Guide",
+        "name": "edition",
+        "value": "This edition applies to IBM® z/OS® 3.2 (5655-ZOS) and to all subsequent releases and modifications until otherwise indicated in new editions."
+      }
+    ],
+    "summary": "官网产品名是 z/OS，用于 IBM Z 大型机的操作系统。当前文档中的 z/OS 3.2（5655-ZOS）要求 64 位 z/Architecture，可在 z15、z16、z17 上运行；每个 LPAR 处理器存储上限 16 TB，在受支持服务器上 IPL 至少 8 GB，作为 z/VM 客户机或在 zPDT 上至少 2 GB。",
+    "basis": "库内型号 Z/OS 与产品页正文 IBM z/OS 在忽略大小写后相同，不改名。产品定义抄自 ibm.com/products/zos。处理器、IPL 内存和 LPAR 上限抄自该产品当前版本 z/OS 3.2 的 Licensed Program Specifications 与 Processor storage amount；表中 LPAR 列原文写的是 z/OS V2R5 and later。同一页另写 z/OS V2R2 内部测试曾以 256 MB 完成 IPL，该数字只属于 V2R2 测试，没有写入本行。程序号 5655-ZOS 抄自 Introduction and Release Guide PDF 封面说明。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.ibm.com/products/zos",
+      "https://www.ibm.com/docs/en/zos/3.2.0?topic=level-zos-licensed-program-specifications",
+      "https://www.ibm.com/docs/en/zos/3.2.0?topic=requirements-processor-storage-amount",
+      "https://www.ibm.com/docs/en/SSLTBW_3.2.0/pdf/e0za100_v3r2.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00793",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "微软/Micorosoft",
+    "series": "Hyper-V",
+    "model": "Hyper-V",
+    "disposition": "完全匹配",
+    "official_model": "Hyper-V",
+    "source_kind": "官网",
+    "source_name": "Microsoft",
+    "page_url": "https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/overview",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Hyper-V virtualization in Windows Server and Windows",
+        "name": "Hyper-V",
+        "value": "Hyper-V is Microsoft's enterprise-grade hypervisor technology built into Windows Server and Windows. It provides hardware virtualization capabilities that enable organizations to create, manage, and run virtual machines at scale."
+      },
+      {
+        "section": "Hyper-V virtualization in Windows Server and Windows",
+        "name": "type-1 hypervisor",
+        "value": "As a type-1 hypervisor, Hyper-V runs directly on computing hardware, delivering near-native performance and robust isolation for virtualized workloads."
+      },
+      {
+        "section": "Hyper-V virtualization in Windows Server and Windows",
+        "name": "guest operating systems",
+        "value": "It supports a wide range of operating systems for guest virtual machines, including many versions of Windows, Linux, and FreeBSD, making it a versatile solution for diverse IT environments."
+      },
+      {
+        "section": "Hyper-V virtualization in Windows Server and Windows",
+        "name": "Windows Server and Windows",
+        "value": "Hyper-V in Windows Server is designed for enterprise deployments with advanced features like live migration, high availability, and disaster recovery. Hyper-V in Windows provides IT professionals and developers a lightweight solution suitable for development and testing scenarios."
+      },
+      {
+        "section": "Cost optimization features",
+        "name": "licensing",
+        "value": "Hyper-V is included with Windows Server and Windows, with the Datacenter edition of Windows Server providing unlimited virtual machine rights, meaning you can run Windows Server virtual machines at no extra cost."
+      },
+      {
+        "section": "Get started with Hyper-V",
+        "name": "where it is included",
+        "value": "Hyper-V is readily available as a server role across all editions of Windows Server 2025, with multiple installation options to meet different organizational needs. For Windows 11, Hyper-V is included in the Pro, Enterprise, and Education editions, enabling developers and IT professionals to use virtualization capabilities directly on their desktops."
+      },
+      {
+        "section": "High availability and business continuity",
+        "name": "Hyper-V Replica",
+        "value": "Hyper-V Replica delivers cost-effective disaster recovery by asynchronously replicating virtual machines to secondary sites over standard network connections, eliminating expensive SAN replication requirements. Recovery Point Objectives (RPO) can be as low as 30 seconds to ensure minimal data loss."
+      },
+      {
+        "section": "System requirements for Hyper-V",
+        "name": "SLAT",
+        "value": "The general hardware requirements have changed minimally from Windows Server 2012 R2, but you need newer hardware to use shielded virtual machines or discrete device assignment. Other than that, the main difference in hardware is that second-level address translation (SLAT) is now required instead of recommended."
+      },
+      {
+        "section": "General requirements",
+        "name": "processor",
+        "value": "A 64-bit processor with second-level address translation (SLAT). To install the Hyper-V virtualization components such as Windows hypervisor, the processor must have SLAT. However, it's not required to install Hyper-V management tools like Virtual Machine Connection (VMConnect), Hyper-V Manager, and the Hyper-V cmdlets for Windows PowerShell."
+      },
+      {
+        "section": "General requirements",
+        "name": "memory",
+        "value": "Enough memory. Plan for at least 4 GB of RAM. More memory is better. You need enough memory for the host and all virtual machines that you want to run at the same time."
+      },
+      {
+        "section": "Operating system requirements",
+        "name": "Windows versions",
+        "value": "Hyper-V can be enabled on these versions of Windows: Windows 10 Professional or Enterprise; Windows 11 Professional or Enterprise."
+      },
+      {
+        "section": "General requirements",
+        "name": "firmware",
+        "value": "Hardware-assisted virtualization. This is available in processors that include a virtualization option: specifically processors with Intel Virtualization Technology (Intel VT) or AMD Virtualization (AMD-V) technology. Hardware-enforced Data Execution Prevention (DEP) must be available and enabled. For Intel systems, this is the XD bit (execute disable bit). For AMD systems, this is the NX bit (no execute bit)."
+      }
+    ],
+    "summary": "Hyper-V 是内置于 Windows Server 和 Windows 的 type-1 虚拟机监控程序，客户机可运行 Windows、Linux 和 FreeBSD。当前文档要求 64 位且带 SLAT 的处理器、至少 4 GB 内存，以及 Intel VT 或 AMD-V 和硬件 DEP。概述页写明 Windows Server 2025 各版本均有该服务器角色，Windows 11 的 Pro、Enterprise 和 Education 包含 Hyper-V。",
+    "basis": "库内型号 Hyper-V 与两篇 Microsoft Learn 正文中的产品名相同。概述页描述产品本身；硬件页写的是当前 Hyper-V 要求，并说明相对 Windows Server 2012 R2 的主要差别是 SLAT 由建议改为必需。概述页的 Windows Server 2025 与 Windows 11 Education，和硬件页只列出的 Windows 10/11 Professional or Enterprise，按各自原文分开抄，没有合并成一份清单。屏蔽虚拟机从 Windows Server 2016 起才有的句子没有当成全部 Hyper-V 的主机要求。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/overview",
+      "https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/host-hardware-requirements",
+      "https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00794",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "微软/Micorosoft",
+    "series": "Microsoft BizTalk Server",
+    "model": "Microsoft BizTalk Server",
+    "disposition": "完全匹配",
+    "official_model": "Microsoft BizTalk Server",
+    "source_kind": "官网",
+    "source_name": "Microsoft",
+    "page_url": "https://learn.microsoft.com/en-us/biztalk/core/introducing-biztalk-server",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Introducing BizTalk Server",
+        "name": "Microsoft BizTalk Server",
+        "value": "Microsoft BizTalk Server allows connecting diverse software, then graphically creating and modifying process logic that uses that software. BizTalk Server also enables information workers to monitor running processes, interact with trading partners, and perform other business-oriented tasks."
+      },
+      {
+        "section": "Introducing BizTalk Server",
+        "name": "platform",
+        "value": "BizTalk Server also uses the latest releases of other Microsoft technologies. It’s built on the .NET Framework, and the developer tools are hosted in Microsoft Visual Studio. For storage, BizTalk Server uses SQL Server. BizTalk Server can run on 64-bit Windows Servers, taking advantage of the larger memory and other benefits that the hardware offers."
+      },
+      {
+        "section": "What is BizTalk Server?",
+        "name": "BizTalk Server Engine",
+        "value": "As the figure suggests, the heart of the product is the BizTalk Server Engine. The engine has two main parts: a messaging component that provides the ability to communicate with a range of other software. By relying on adapters for different kinds of communication, the engine can support a variety of protocols and data formats, including Web services and many others. Support for creating and running graphically-defined processes called orchestrations."
+      },
+      {
+        "section": "What is BizTalk Server?",
+        "name": "orchestrations",
+        "value": "Built on top of the engine’s messaging components, orchestrations implement the logic that drives all or part of a business process."
+      },
+      {
+        "section": "What is BizTalk Server?",
+        "name": "Business Rule Engine",
+        "value": "A Business Rule Engine that evaluates complex sets of rules."
+      },
+      {
+        "section": "What is BizTalk Server?",
+        "name": "Group Hub",
+        "value": "A Group Hub that lets developers and administrators monitor and manage the engine and the orchestrations it runs."
+      },
+      {
+        "section": "What is BizTalk Server?",
+        "name": "Enterprise Single Sign-On",
+        "value": "An Enterprise Single Sign-On (SSO) facility that provides the ability to map authentication information between Windows and non-Windows systems."
+      },
+      {
+        "section": "What is BizTalk Server?",
+        "name": "Business Activity Monitoring",
+        "value": "On top of this foundation, BizTalk Server includes Business Activity Monitoring, which information workers use to monitor a running business process. The information is displayed in business rather than technical terms, and business users determine what information is displayed."
+      },
+      {
+        "section": "Connecting Diverse Systems",
+        "name": "EAI and B2B",
+        "value": "One is connecting applications within a single organization, commonly referred to as enterprise application integration (EAI). The other, called business-to-business (B2B) integration, connects applications in different organizations."
+      }
+    ],
+    "summary": "Microsoft BizTalk Server 用来连接不同软件并图形化编排业务流程。引擎分为消息和编排两部分，另有业务规则引擎、Group Hub、企业单点登录和业务活动监视。文档写明它基于 .NET Framework，开发工具在 Visual Studio，存储使用 SQL Server，可在 64 位 Windows Server 上运行。",
+    "basis": "介绍页首段原文就是 Microsoft BizTalk Server，与库内型号在忽略大小写后相同。该页没有按 2016、2020 等版本分列，抄的是这一页上的产品结构。BizTalk Server 2020 的生命周期和版本升级表没有写入本行。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://learn.microsoft.com/en-us/biztalk/core/introducing-biztalk-server",
+      "https://learn.microsoft.com/en-us/biztalk/",
+      "https://learn.microsoft.com/en-us/biztalk/install-and-config-guides/biztalk-server-2020-whats-new-and-installation",
+      "https://learn.microsoft.com/en-us/lifecycle/products/biztalk-server-2020"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00795",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "微软/Micorosoft",
+    "series": "SQL Server",
+    "model": "SQL Server",
+    "disposition": "完全匹配",
+    "official_model": "SQL Server",
+    "source_kind": "官网",
+    "source_name": "Microsoft",
+    "page_url": "https://learn.microsoft.com/en-us/sql/sql-server/what-is-sql-server?view=sql-server-ver17",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "What is SQL Server?",
+        "name": "Applies to",
+        "value": "Applies to: SQL Server"
+      },
+      {
+        "section": "What is SQL Server?",
+        "name": "Microsoft SQL Server",
+        "value": "Microsoft SQL Server is a relational database management system (RDBMS). Applications and tools connect to a SQL Server instance or database, and communicate using Transact-SQL (T-SQL)."
+      },
+      {
+        "section": "What is SQL Server?",
+        "name": "SQL Server",
+        "value": "SQL Server is one of many products and platforms that runs the Microsoft SQL Database Engine."
+      },
+      {
+        "section": "Deployment options",
+        "name": "where it runs",
+        "value": "You can install SQL Server on Windows or Linux, deploy it in a Linux container, or deploy it on Azure Virtual Machines or other virtual machine platform. You previously might have referred to this as the boxed product."
+      },
+      {
+        "section": "Deployment options",
+        "name": "documentation scope",
+        "value": "Supported versions of SQL Server depend on your license agreement, but for the purposes of this documentation, we mean SQL Server 2016 (13.x) and later versions. Documentation for SQL Server 2014 (12.x) and previous versions is available at Previous versions of SQL Server documentation."
+      },
+      {
+        "section": "SQL Server components and technologies",
+        "name": "Database Engine",
+        "value": "The Database Engine is the core service for storing, processing, and securing data. The Database Engine provides controlled access and transaction processing to meet the requirements of the most demanding data consuming applications within your enterprise."
+      },
+      {
+        "section": "SQL Server components and technologies",
+        "name": "Integration Services (SSIS)",
+        "value": "SQL Server Integration Services is a platform for building high performance data integration solutions, including packages that provide extract, transform, and load (ETL) processing for data warehousing."
+      },
+      {
+        "section": "SQL Server components and technologies",
+        "name": "Analysis Services (SSAS)",
+        "value": "SQL Server Analysis Services is an analytical data platform and toolset for personal, team, and corporate business intelligence. Servers and client designers support traditional OLAP solutions, new tabular modeling solutions, as well as self-service analytics and collaboration using Power Pivot, Excel, and a SharePoint Server environment."
+      },
+      {
+        "section": "SQL Server components and technologies",
+        "name": "Reporting Services (SSRS)",
+        "value": "SQL Server Reporting Services delivers enterprise, Web-enabled reporting functionality. You can create reports that draw content from various data sources, publish reports in various formats, and centrally manage security and subscriptions. Starting in SQL Server 2025 (17.x), on-premises reporting services is consolidated under Power BI Report Server."
+      },
+      {
+        "section": "SQL Server components and technologies",
+        "name": "Replication",
+        "value": "SQL Server Replication is a set of technologies for copying and distributing data and database objects from one database to another, and then synchronizing between databases to maintain consistency."
+      },
+      {
+        "section": "SQL Server components and technologies",
+        "name": "DQS and MDS",
+        "value": "This feature is removed in SQL Server 2025 (17.x). We continue to support this feature in SQL Server 2022 (16.x) and earlier versions."
+      },
+      {
+        "section": "Azure integration",
+        "name": "standalone product",
+        "value": "Although SQL Server is a standalone product, which can be installed on computers running Windows and Linux operating systems, you can integrate your SQL Server instances with several Azure services."
+      }
+    ],
+    "summary": "文档页的适用范围写的是 SQL Server。Microsoft SQL Server 是关系数据库管理系统，应用通过 Transact-SQL 连接实例。可装在 Windows、Linux、Linux 容器或 Azure 虚拟机上。该文档所说的 SQL Server 指 2016（13.x）及以后版本，组件包括数据库引擎、SSIS、SSAS、SSRS 和复制。",
+    "basis": "What is SQL Server 页首行是 Applies to: SQL Server，正文同时使用 SQL Server 与 Microsoft SQL Server，与库内型号在忽略大小写后相同，不把厂商前缀 Microsoft 当成另一型号。字段都抄自这一页。文档自己写明范围是 SQL Server 2016 (13.x) and later，所以没有把 SQL Server 2025 营销页上 Express 50 GB 等某一版的容量上限抄进来。DQS/MDS 的脚注原文只说 this feature 在 2025 移除、2022 及更早仍支持，脚注挂在这两项上。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://learn.microsoft.com/en-us/sql/sql-server/what-is-sql-server?view=sql-server-ver17",
+      "https://learn.microsoft.com/en-us/sql/sql-server/?view=sql-server-ver17",
+      "https://www.microsoft.com/en-us/sql-server",
+      "https://learn.microsoft.com/en-us/sql/sql-server/editions-and-components-of-sql-server-2025?view=sql-server-ver17"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00807",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "微软/Micorosoft",
+    "series": "Windows",
+    "model": "Windows 1.0",
+    "disposition": "完全匹配",
+    "official_model": "Windows 1.0",
+    "source_kind": "官网",
+    "source_name": "Microsoft",
+    "page_url": "https://learn.microsoft.com/en-us/archive/blogs/uktechnet/history-of-windows",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Looking through Windows",
+        "name": "release",
+        "value": "It all started on 20th November 1985. It was a Wednesday, Ronald Reagan was in office (possibly watching Rocky IV) and Microsoft released the first version of its new operating system: Windows 1.0."
+      },
+      {
+        "section": "Looking through Windows",
+        "name": "code name",
+        "value": "“Interface Manager” was the initial code name, but “Windows” prevailed because windows were precisely what its computing boxes or screens looked like. Bill Gates called it “unique software for the serious PC user.”"
+      },
+      {
+        "section": "Looking through Windows",
+        "name": "requirements",
+        "value": "Windows 1.0 required 256 kilobytes, two double-sided floppy disk drives and a graphics adapter card."
+      },
+      {
+        "section": "Looking through Windows",
+        "name": "operation",
+        "value": "Rather than typing MS-DOS commands, users could now move a mouse to click their way through screens."
+      },
+      {
+        "section": "Looking through Windows",
+        "name": "included programs",
+        "value": "Packed with drop-down menus, scroll bars and icons, Windows also featured Paint, Windows Writer and Notepad. That was not all, there was also a calendar, clock, calculator and even a game (Reversi)!"
+      }
+    ],
+    "summary": "Microsoft Learn 的 Windows 史把 1985 年 11 月 20 日发行的第一版称为 Windows 1.0。该段写明需要 256 KB、两台双面软盘驱动器和一块图形适配卡，并带有 Paint、Windows Writer、Notepad、日历、时钟、计算器和 Reversi。代号曾是 Interface Manager。",
+    "basis": "历史页在 1987 年一节之前的正文点名 Windows 1.0，并给出该型号自己的硬件要求，忽略大小写后与库内型号相同。随附程序的句子在同一段、下一节标题之前。另一篇微软员工博客把 1983 年 Comdex 演示称为 Windows 1.0、把零售版称为 Windows 1.01；版本数字不同，不改名为 1.01，也不把那篇博客的演示说明写进字段。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://learn.microsoft.com/en-us/archive/blogs/uktechnet/history-of-windows",
+      "https://learn.microsoft.com/en-us/archive/blogs/virtual_pc_guy/the-other-reason-why-i-love-virtual-pc"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00821",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "微软/Micorosoft",
+    "series": "Windows",
+    "model": "Windows 2.0",
+    "disposition": "完全匹配",
+    "official_model": "Windows 2.0",
+    "source_kind": "官网",
+    "source_name": "Microsoft",
+    "page_url": "https://learn.microsoft.com/en-us/archive/blogs/uktechnet/history-of-windows",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "1987 – 1990: The need for speed",
+        "name": "release",
+        "value": "It was another Wednesday when Microsoft released Windows 2.0 on 9th December 1987."
+      },
+      {
+        "section": "1987 – 1990: The need for speed",
+        "name": "features",
+        "value": "This came with desktop icons and expanded memory, as well as improved graphics support so users could overlap windows, control screen layout and even use keyboard shortcuts."
+      }
+    ],
+    "summary": "Windows 史写明 Microsoft 于 1987 年 12 月 9 日发布 Windows 2.0。这一版带来桌面图标和扩展内存，图形上可以重叠窗口、控制屏幕布局并使用键盘快捷键。",
+    "basis": "1987–1990 一节的前两句点名 Windows 2.0，发布日期和功能是这一型号自己的句子。同一段随后把 Intel 386 和 Windows/386 写成此后出现的更快变体，那一句没有抄进本行。没有找到写有 Windows 2.0 内存或磁盘数字的官方要求表。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://learn.microsoft.com/en-us/archive/blogs/uktechnet/history-of-windows",
+      "https://learn.microsoft.com/en-us/archive/blogs/murrays/saving-windows-from-the-os2-bulldozer",
+      "https://learn.microsoft.com/en-us/archive/blogs/bluecollar/a-trip-down-memory-lane"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00822",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "微软/Micorosoft",
+    "series": "Windows",
+    "model": "Windows 3.0",
+    "disposition": "完全匹配",
+    "official_model": "Windows 3.0",
+    "source_kind": "官网",
+    "source_name": "Microsoft",
+    "page_url": "https://learn.microsoft.com/en-us/archive/msdn-magazine/2000/july/under-the-hood-happy-10th-anniversary-windows",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "1990 – 1994: A new wave of functionality and sales",
+        "name": "debut",
+        "value": "On 22nd May 1990, to the tunes of Madonna’s Vogue, Windows 3.0 made its debut."
+      },
+      {
+        "section": "All About Modes",
+        "name": "how it starts",
+        "value": "In 1990, a user would first boot her PC to an MS-DOS prompt. At the prompt, she'd then run the WIN.COM program to start Windows."
+      },
+      {
+        "section": "All About Modes",
+        "name": "modes",
+        "value": "Windows 3.0 had three separate modes it could be run in, depending on the type of processor installed in the PC."
+      },
+      {
+        "section": "All About Modes",
+        "name": "real mode",
+        "value": "The lowliest of these was real mode, and only required an 8086/8088. In real mode, Windows 3.0 was not much more than a pretty GUI layer over MS-DOS. It was limited to using 640KB, plus whatever memory might be available via the Expanded Memory Specification (EMS)."
+      },
+      {
+        "section": "All About Modes",
+        "name": "standard mode",
+        "value": "Using standard mode required at least an 80286 processor. Standard mode liberated Windows from the constraints of the 640KB barrier. In 80286 protected mode, the CPU used 24 address lines, making the usable physical memory a maximum of 16MB."
+      },
+      {
+        "section": "All About Modes",
+        "name": "enhanced mode",
+        "value": "Windows 95 killed off standard mode. This was possible because of the new enhanced mode introduced in Windows 3.0. Enhanced mode Windows required at least an 80386, but the capabilities it wrung from the processor were phenomenal (at the time), and are the foundation of Windows today."
+      },
+      {
+        "section": "All About Modes",
+        "name": "address space",
+        "value": "Put another way, programs running under Windows 3.0 all shared the same address space."
+      },
+      {
+        "section": "All About Modes",
+        "name": "multitasking",
+        "value": "Windows 3.0 used cooperative multitasking."
+      },
+      {
+        "section": "MS-DOS 5.0 messages",
+        "name": "enhanced mode file",
+        "value": "In order for Microsoft Windows 3.0 to run in enhanced mode, the WINA20.386 file must be located in your root directory."
+      }
+    ],
+    "summary": "Windows 3.0 于 1990 年 5 月 22 日推出，从 MS-DOS 提示符运行 WIN.COM 启动。它有三种模式：实模式需要 8086/8088，内存限于 640KB 加 EMS；标准模式至少要 80286，80286 保护模式物理内存最多 16MB；增强模式在 Windows 3.0 引入，至少要 80386。程序共用同一地址空间，并使用协作式多任务。",
+    "basis": "MSDN Magazine 2000 年 7 月这篇文章以 Windows 3.0 为对象，三种模式、640KB、16MB 和 80386 都写在该型号的模式说明里。发布日 22nd May 1990 抄自 Microsoft Learn 的 Windows 史，该页在 Windows 3.1 出现之前单独写了 Windows 3.0 的首发句。史页后文把 16 色和 Program Manager 写在 3.0 与 3.1 一起的句子里，没有抄到本行。Windows 3.1 取消实模式的句子也没有写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://learn.microsoft.com/en-us/archive/msdn-magazine/2000/july/under-the-hood-happy-10th-anniversary-windows",
+      "https://learn.microsoft.com/en-us/archive/blogs/uktechnet/history-of-windows",
+      "https://learn.microsoft.com/en-us/previous-versions/tn-archive/cc722869(v=technet.10)"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00823",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "微软/Micorosoft",
+    "series": "Windows",
+    "model": "Windows 3.1",
+    "disposition": "完全匹配",
+    "official_model": "Windows 3.1",
+    "source_kind": "官网",
+    "source_name": "Microsoft",
+    "page_url": "https://learn.microsoft.com/en-us/archive/msdn-magazine/2000/july/under-the-hood-happy-10th-anniversary-windows",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "All About Modes",
+        "name": "real mode",
+        "value": "Programming for real mode compatibility was a pain, and mercifully Windows 3.1 did away with real mode."
+      },
+      {
+        "section": "All About Modes",
+        "name": "IsBadReadPtr",
+        "value": "IsBadReadPtr and IsBadWritePtr didn't make an appearance until Windows 3.1 in 1992."
+      },
+      {
+        "section": "System Resource Capacity in Windows 98",
+        "name": "GDI objects",
+        "value": "Limits for GDI objects in Windows 3.1 are not exact, because all regions, physical objects, logical objects, device contexts (DCs), and installed fonts had to fit in a single 64 KB segment."
+      },
+      {
+        "section": "Win32 Driver Model Drivers",
+        "name": "device drivers",
+        "value": "In Windows 3.1, device drivers were, for the most part, monolithic and complex to develop. In this case, monolithic means that the driver had to provide all services, user interfaces, API functions, and hardware-access services to operate under Windows 3.1."
+      },
+      {
+        "section": "The Structure Of A WOW Virtual DOS Machine",
+        "name": "standard mode kernel",
+        "value": "The 16-bit Windows kernel code used in the WOW layer is derived from Windows 3.1's standard mode (Intel 80286) kernel."
+      }
+    ],
+    "summary": "Windows 3.1 取消了实模式，MSDN Magazine 把它的出现写在 1992 年。Resource Kit 写明它的 GDI 对象要放进同一个 64 KB 段，设备驱动程序大体是单体结构。Windows NT 教材写明 WOW 层的 16 位内核来自 Windows 3.1 的标准模式（Intel 80286）内核。",
+    "basis": "上述句子都点名 Windows 3.1。没有找到该型号自己的 CPU、内存和磁盘最低配置表。Windows 98 性能章的资源对照表列名是 Windows 3.11，那一列的句柄和字体数字没有抄过来。Windows 史把 3.0 和 3.1 写成一起卖出 1000 万份，也没有记到本行。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://learn.microsoft.com/en-us/archive/msdn-magazine/2000/july/under-the-hood-happy-10th-anniversary-windows",
+      "https://learn.microsoft.com/en-us/previous-versions/cc768196(v=technet.10)",
+      "https://learn.microsoft.com/en-us/previous-versions/cc768198(v=technet.10)",
+      "https://learn.microsoft.com/en-us/previous-versions/cc767884(v=technet.10)",
+      "https://learn.microsoft.com/en-us/archive/blogs/uktechnet/history-of-windows"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00838",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "微软/Micorosoft",
+    "series": "Windows",
+    "model": "Windows 95",
+    "disposition": "完全匹配",
+    "official_model": "Windows 95",
+    "source_kind": "官网",
+    "source_name": "Microsoft",
+    "page_url": "https://learn.microsoft.com/en-us/previous-versions/cc751081(v=technet.10)",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Operating System Requirements",
+        "name": "retail version",
+        "value": "You must install the retail version of Windows 95 as an upgrade over an existing operating system."
+      },
+      {
+        "section": "Operating System Requirements",
+        "name": "minimum operating system",
+        "value": "The minimum operating system software required to install Windows 95 is any of the following: MS-DOS version 3.2 or higher, or an equivalent version from the hardware manufacturer that supports partitions greater than 32 MB; Windows 3.x; Windows for Workgroups 3.1x; Dual-boot OS/2 (with MS-DOS); Dual-boot Windows NT (with MS-DOS)."
+      },
+      {
+        "section": "Requirements for Windows 95 Setup",
+        "name": "conventional memory",
+        "value": "Windows 95 Setup needs at least 417K of conventional memory to run."
+      },
+      {
+        "section": "Requirements for Windows 95 Setup",
+        "name": "Installation option | Compact | Typical",
+        "value": "New installation | 30 MB | 40 MB\nWindows 3.1 upgrade | 20 MB | 30 MB\nWindows for Workgroups upgrade | 10 MB | 20 MB"
+      },
+      {
+        "section": "System Requirements for Windows 95",
+        "name": "processor",
+        "value": "Windows 95 is designed for computers that use Intel x86-based processors; it cannot be installed on any other processor. Windows 95 does not have symmetric multiple processor (SMP) support and, therefore, cannot take advantage of multiple processors (as Windows NT does)."
+      },
+      {
+        "section": "System Requirements for Windows 95",
+        "name": "Computer",
+        "value": "80386DX, 20 MHz (or higher) processor For installing Windows 95 to run from a local hard disk, a high-density floppy disk drive and hard disk drive are required. For installing Windows 95 as a shared installation, the computer does not need a hard disk or floppy disk drive. You cannot install Windows 95 on a 80386 computer that has a B-step processor (that is, with ID 0303)."
+      },
+      {
+        "section": "System Requirements for Windows 95",
+        "name": "Peripheral",
+        "value": "Mouse or equivalent pointing device"
+      },
+      {
+        "section": "System Requirements for Windows 95",
+        "name": "Memory",
+        "value": "4 MB of RAM (minimum); 8 MB (recommended)"
+      },
+      {
+        "section": "System Requirements for Windows 95",
+        "name": "Video display",
+        "value": "VGA (minimum); Super VGA (recommended)"
+      },
+      {
+        "section": "System Requirements for Windows 95",
+        "name": "Disk space",
+        "value": "20 MB of free hard-disk space is required for a local installation. The full custom installation requires a minimum of 19 MB. A compact installation requires 10 MB of disk space. You also need a certain amount free disk space for a swap file, depending on how much RAM the computer has. As a guideline, you need at least 14 MB of memory, which can be divided between RAM and hard disk space."
+      },
+      {
+        "section": "System Requirements for Windows 95",
+        "name": "Optional",
+        "value": "Modem (for The Microsoft Network and other components) CD-ROM drive Network adapter (required for networking) Sound card Other multimedia hardware components"
+      },
+      {
+        "section": "Partition Requirements",
+        "name": "FAT",
+        "value": "Windows 95 Setup cannot install Windows 95 unless a FAT partition exists on the hard disk. It cannot install Windows 95 on a computer that has only HPFS or Windows NT file system (NTFS) partitions."
+      }
+    ],
+    "summary": "Windows 95 Resource Kit 写明零售版须在已有系统上升级安装。本地运行需要 80386DX 20 MHz 或更高、鼠标、至少 4 MB 内存（建议 8 MB）、VGA，以及 20 MB 可用硬盘；只支持 Intel x86，没有 SMP。安装程序至少要 417K 常规内存，并且硬盘上要有 FAT 分区。",
+    "basis": "Microsoft Learn 存档的 Windows 95 Resource Kit 有一节标题就是 System Requirements for Windows 95，表内是该型号自己的要求，与库内型号相同。页首有 Archived content 说明。磁盘格子里关于共享安装见第 4 章的句子没有整段搬进来，20 MB、19 MB 和 10 MB 仍按该格原文保留。没有改用 Windows 史里较粗的 “386DX 和 4 MB”。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://learn.microsoft.com/en-us/previous-versions/cc751081(v=technet.10)",
+      "https://learn.microsoft.com/en-us/archive/blogs/uktechnet/history-of-windows"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00839",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "微软/Micorosoft",
+    "series": "Windows",
+    "model": "Windows 98",
+    "disposition": "完全匹配",
+    "official_model": "Windows 98",
+    "source_kind": "官网",
+    "source_name": "Microsoft",
+    "page_url": "https://learn.microsoft.com/en-us/previous-versions/cc768198(v=technet.10)",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Overview of Windows 98 Architecture Components",
+        "name": "Microsoft Windows 98",
+        "value": "Microsoft Windows 98 is a 32-bit operating system that provides built-in Internet connectivity, Plug and Play hardware support, high performance, robustness, and backward compatibility with Windows 95."
+      },
+      {
+        "section": "Overview of Windows 98 Architecture Components",
+        "name": "enhancements",
+        "value": "Windows 98 enhancements to Windows 95 include more sophisticated power management, multiple video display support, and integrated support for the latest hardware. Also included is support for the new Win32 Driver Model (WDM), allowing a WDM device to run under both Windows 98 and future versions of Windows NT using the same driver."
+      },
+      {
+        "section": "Overview of Windows 98 Architecture Components",
+        "name": "kernel",
+        "value": "A complete 32-bit kernel, including memory management, and preemptive multitasking and multithreading support."
+      },
+      {
+        "section": "Overview of Windows 98 Architecture Components",
+        "name": "file system",
+        "value": "A fully integrated 32-bit, protected-mode file system, which eliminates the need to rely on a separate copy of MS-DOS once the system boots up."
+      },
+      {
+        "section": "Overview of Windows 98 Architecture Components",
+        "name": "installable file systems",
+        "value": "32-bit installable file system drivers supporting FAT, FAT32, ISO 9660 (CD-ROM), ISO 13346 (Universal Disk Format/Digital Video Disc [UDF/DVD]), network redirection, and high performance. These file system drivers also support the use of long file names and an open, modular architecture to handle future expansion."
+      },
+      {
+        "section": "Overview of Windows 98 Architecture Components",
+        "name": "address space",
+        "value": "With this addressing model, Windows 98 allows full use of the 4 GB of addressable memory space for all 32-bit operating system components and applications. Each 32-bit application can access up to 2 GB of addressable memory space, enough to support the largest desktop application."
+      },
+      {
+        "section": "Win32 Driver Model Drivers",
+        "name": "USB and IEEE 1394",
+        "value": "Under Windows 98, WDM supports bus class drivers for the Universal Serial Bus (USB) and the IEEE 1394 bus."
+      },
+      {
+        "section": "Understanding FAT32",
+        "name": "drive size and clusters",
+        "value": "Supports drives up to 2 terabytes in size. FAT32 uses smaller clusters (4 KB clusters for drives up to 8 GB in size), resulting in 10 to 15% more efficient use of disk space relative to large FAT drives. Drives smaller that 512 MB are not supported by FAT32."
+      },
+      {
+        "section": "Understanding FAT32",
+        "name": "dual boot",
+        "value": "You cannot dual boot Windows 98 and Windows NT 4.0 if you use FAT32. Windows NT 4.0 cannot access or boot from a FAT32 drive."
+      },
+      {
+        "section": "Optimizing File System Performance",
+        "name": "minimum memory",
+        "value": "Paging through a real-mode driver increases paging, and on a computer with 16 MB of memory (the minimum configuration for Windows 98), it can cause unacceptable performance."
+      },
+      {
+        "section": "Using Multiple Monitors",
+        "name": "monitors",
+        "value": "With Windows 98, you can connect up to nine monitors to your computer. To set up multiple monitors, you must have a PCI graphics adapter for each monitor you want to connect to your computer. The multiple monitor feature supports only PCI graphics adapters at this time."
+      }
+    ],
+    "summary": "Windows 98 Resource Kit 把它定义为与 Windows 95 兼容的 32 位操作系统，带即插即用、抢占式多任务，以及 FAT、FAT32、CD-ROM 和 UDF/DVD 文件系统。32 位应用最多使用 2 GB 地址空间。FAT32 支持最大 2 TB 的驱动器，小于 512 MB 的驱动器不支持；性能章把 16 MB 内存写成 Windows 98 的最低配置。最多可接九台显示器，且当时只支持 PCI 显卡。",
+    "basis": "架构章首句的产品名是 Microsoft Windows 98，与库内 Windows 98 在忽略大小写并去掉厂商前缀后相同，不改名。FAT32 的 2 TB、4 KB 簇和 “Drives smaller that 512 MB” 按磁盘章原文抄，包括 that 这个用词。16 MB 来自性能章括号里的 the minimum configuration for Windows 98。这些章节没有给出 CPU 型号和安装所需硬盘容量，没有从别处补 486 或磁盘数字。Windows 98 Second Edition 没有写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://learn.microsoft.com/en-us/previous-versions/cc768198(v=technet.10)",
+      "https://learn.microsoft.com/en-us/previous-versions/cc768180(v=technet.10)",
+      "https://learn.microsoft.com/en-us/previous-versions/cc768196(v=technet.10)",
+      "https://learn.microsoft.com/en-us/previous-versions/tn-archive/cc722911(v=technet.10)",
+      "https://learn.microsoft.com/en-us/archive/blogs/uktechnet/history-of-windows"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  }
+]

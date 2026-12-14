@@ -1,0 +1,82 @@
+[
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00416",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "Z/OS",
+    "model": "Z/OS"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00793",
+    "manufacturer": "微软/Micorosoft",
+    "series": "Hyper-V",
+    "model": "Hyper-V"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00794",
+    "manufacturer": "微软/Micorosoft",
+    "series": "Microsoft BizTalk Server",
+    "model": "Microsoft BizTalk Server"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00795",
+    "manufacturer": "微软/Micorosoft",
+    "series": "SQL Server",
+    "model": "SQL Server"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00807",
+    "manufacturer": "微软/Micorosoft",
+    "series": "Windows",
+    "model": "Windows 1.0"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00821",
+    "manufacturer": "微软/Micorosoft",
+    "series": "Windows",
+    "model": "Windows 2.0"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00822",
+    "manufacturer": "微软/Micorosoft",
+    "series": "Windows",
+    "model": "Windows 3.0"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00823",
+    "manufacturer": "微软/Micorosoft",
+    "series": "Windows",
+    "model": "Windows 3.1"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00838",
+    "manufacturer": "微软/Micorosoft",
+    "series": "Windows",
+    "model": "Windows 95"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00839",
+    "manufacturer": "微软/Micorosoft",
+    "series": "Windows",
+    "model": "Windows 98"
+  }
+]
