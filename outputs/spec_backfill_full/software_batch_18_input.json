@@ -1,0 +1,82 @@
+[
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00653",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Oracle Linux",
+    "model": "Oracle Linux 5.2"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00654",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Oracle Linux",
+    "model": "Oracle Linux 5.3"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00655",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Oracle Linux",
+    "model": "Oracle Linux 5.4"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00656",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Oracle Linux",
+    "model": "Oracle Linux 5.5"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00657",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Oracle Linux",
+    "model": "Oracle Linux 5.6"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00658",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Oracle Linux",
+    "model": "Oracle Linux 5.7"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00659",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Oracle Linux",
+    "model": "Oracle Linux 5.8"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00660",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Oracle Linux",
+    "model": "Oracle Linux 5.9"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00690",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Oracle Tuxedo",
+    "model": "Oracle Tuxedo"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00691",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Solaris",
+    "model": "Solaris"
+  }
+]

@@ -1,0 +1,784 @@
+[
+  {
+    "standard_id": "SW-00653",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Oracle Linux",
+    "model": "Oracle Linux 5.2",
+    "disposition": "写法偏差改名",
+    "official_model": "Enterprise Linux 5.2",
+    "source_kind": "官网",
+    "source_name": "Oracle",
+    "page_url": "https://oss.oracle.com/el5/docs/RELEASE-NOTES-U2-en.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Introduction",
+        "name": "document scope",
+        "value": "This document covers following topics regarding Enterprise Linux 5.2."
+      },
+      {
+        "section": "Introduction",
+        "name": "Release",
+        "value": "( Release 5.2 )"
+      },
+      {
+        "section": "Introduction",
+        "name": "major version upgrade",
+        "value": "Further, in-place upgrades between major versions of Enterprise Linux is not supported. Oracle does not recommend to upgrade from earlier major versions of Enterprise Linux though anaconda provides an option do to this upgrade. Fresh installation is strongly recommended rather than a system upgrade between major versions."
+      },
+      {
+        "section": "New Packages added",
+        "name": "additional packages",
+        "value": "Enterprise Linux has following additional packages\nocfs2\nocfs2-tools\noracleasm\noracleasm-support\noracle-validated"
+      },
+      {
+        "section": "Kernel and Driver Updates",
+        "name": "kernel packages",
+        "value": "Enterprise Linux 5.2 ships with two sets of kernel packages. One with bug fixes added by Oracle and another one unmodified kernel. Default installation installs kernel without fixes added by Oracle. The kernel with bug fixes added by Oracle needs to be manually installed."
+      },
+      {
+        "section": "Kernel and Driver Updates",
+        "name": "Oracle kernel RPM",
+        "value": "rpm -ihv kernel-2.6.18-92.0.0.0.1.el5.x86_64.rpm"
+      },
+      {
+        "section": "Kernel and Driver Updates",
+        "name": "boot command size",
+        "value": "Boot command size is increased to 2048."
+      },
+      {
+        "section": "Kernel and Driver Updates",
+        "name": "qla2xxx",
+        "value": "qla2xxx (Version 8.02.00-k5, Included support for 8 Gb/s adapters, NPIV)"
+      },
+      {
+        "section": "Technology Preview",
+        "name": "features",
+        "value": "Following Technology Preview features are currently not supported under Enterprise Linux 5, may not be functionally complete.\nStateless Linux\nALUA Mode on EMC Clariion\nFS-Cache ( local caching facility for remote file systems)\nAIGLX\nradeon_tp\niSCSI Target\nTrouSerS and tpm-tools\nFreeIPMI\nGFS2\neCryptfs\nmac80211 802.11a/b/g WiFi protocol stack\nFireWire"
+      },
+      {
+        "section": "Unbreakable Linux Support",
+        "name": "up2date",
+        "value": "Enterprise Linux offers an option to keep your operating system up to date with latest operating system patches using up2date. To be able to use this option you need to have Unbreakable Linux Support. For more information please visit http://linux.oracle.com"
+      }
+    ],
+    "summary": "Oracle 的 Enterprise Linux 5.2 发行说明写的是 Release 5.2。默认安装的是未改内核，带 Oracle 修订的内核要手工安装，示例包是 kernel-2.6.18-92.0.0.0.1.el5。另带 ocfs2、oracleasm 和 oracle-validated。",
+    "basis": "发行说明标题是 Enterprise Linux Release Notes，正文写 “Enterprise Linux 5.2”，小标题是 ( Release 5.2 )。库内 Oracle Linux 5.2 与这一写法的差别是产品名：Oracle 中间件认证页写 “Oracle Enterprise Linux is now called Oracle Linux.”，版本号仍是 5.2。官方型号取发行说明上的 Enterprise Linux 5.2，库内型号写入 alias。规格只取这一份 U2 说明里该版自己的段落。Technology Preview 的免责声明原文写的是 Enterprise Linux 5，列表仍是 U2 页上的那一份，没有把 U3 才出现的 ext4 或 gcc 4.3 写进来。数据库安装指南里的 “Oracle Linux 5.2 and higher” 只用来核对更名后的叫法，没有把预安装 RPM 的说明写成这一版的内核规格。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://oss.oracle.com/el5/docs/RELEASE-NOTES-U2-en.html",
+      "https://oss.oracle.com/el5/docs/",
+      "https://www.oracle.com/middleware/technologies/fusion-certification.html",
+      "https://docs.oracle.com/en/database/oracle/oracle-database/18/cwlin/about-the-oracle-preinstallation-rpm.html"
+    ],
+    "alias": "Oracle Linux 5.2",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00654",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Oracle Linux",
+    "model": "Oracle Linux 5.3",
+    "disposition": "写法偏差改名",
+    "official_model": "Oracle Enterprise Linux 5.3",
+    "source_kind": "官网",
+    "source_name": "Oracle",
+    "page_url": "https://oss.oracle.com/el5/docs/RELEASE-NOTES-U3-en.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Introduction",
+        "name": "document scope",
+        "value": "This document covers the following topics regarding Oracle Enterprise Linux 5.3 (OEL 5.3)."
+      },
+      {
+        "section": "Introduction",
+        "name": "Release",
+        "value": "( Release 5.3 )"
+      },
+      {
+        "section": "Introduction",
+        "name": "major version upgrade",
+        "value": "Further, in-place upgrade between major versions of Oracle Enterprise Linux is not supported. Oracle does not recommend to upgrade from earlier major versions of Oracle Enterprise Linux though anaconda provides an option do to this upgrade. A fresh installation is strongly recommended rather than a system upgrade between major versions."
+      },
+      {
+        "section": "New Packages added by Oracle",
+        "name": "additional packages",
+        "value": "Oracle Enterprise Linux has these additional packages\nenterprise-release\nenterprise-release-notes\nocfs2 (1.2 and 1.4)\nocfs2-tools\noracle-logos\noracleasm\noracleasm-support\noracle-validated\nup2date"
+      },
+      {
+        "section": "New Packages added in this release",
+        "name": "upstream packages",
+        "value": "The following packages were added upstream for this release (5.3) which were not in the previous update release (5.2)\ncmirror\ncmirror-kmod\ncompat-libcom_err\ne4fsprogs\nfipscheck\ngcc43\njava-1.6.0-openjdk\nktune\nlibcmpiutil\nlibvirt-cim\nmpitests\nmvapich2\nmvapich\nnedit\nperl-Archive-Zip\nperl-Config-General\nsgpio\nwacomexpresskeys"
+      },
+      {
+        "section": "Kernel and Driver Updates",
+        "name": "kernel packages",
+        "value": "Oracle Enterprise Linux 5.3 ships with two sets of kernel packages. One with bug fixes added by Oracle and another unmodified kernel. The default installation installs the kernel without fixes added by Oracle. The kernel with bug fixes added by Oracle needs to be manually installed.\nrpm -ihv kernel-2.6.18-128.0.0.0.1.el5.x86_64.rpm"
+      },
+      {
+        "section": "Kernel and Driver Updates",
+        "name": "ocfs2",
+        "value": "Oracle Enterprise Linux 5.3 ships with two sets of ocfs2 packages version 1.2 and version 1.4. ocfs2 1.2 is installed by default. ocfs2 1.4 are shipped in directory Server/oracle_updated and need to be installed manually."
+      },
+      {
+        "section": "Fixes/Additions from the upstream distribution provider",
+        "name": "autofs4",
+        "value": "autofs4 is backported from linux kernel version 2.6.27."
+      },
+      {
+        "section": "Fixes/Additions from the upstream distribution provider",
+        "name": "MAX_ARG_PAGES",
+        "value": "the MAX_ARG_PAGES limit that is set in the kernel has been increased to 25 percent of the stack size."
+      },
+      {
+        "section": "Technology Preview",
+        "name": "features",
+        "value": "The following Technology Preview features are currently not supported under Oracle Enterprise Linux 5 and may not be functionally complete.\nALUA Mode on EMC Clariion\next4\nAIGLX\nTrouSerS and tpm-tools\nFreeIPMI\neCryptfs\nFireWire\nStateless Linux\nktune\nSGPIO Support for dmraid\ngcc 4.3\nKernel Tracepoint Facility\nDevice failure Monitoring of RAID sets\nSoftware based Fiber Channel over Ethernet (FCoE)"
+      },
+      {
+        "section": "Unbreakable Linux Support",
+        "name": "up2date",
+        "value": "Oracle Enterprise Linux offers an option to keep your operating system up to date with latest operating system patches using up2date. To be able to use this option you need to have Unbreakable Linux Support. For more information please visit http://linux.oracle.com"
+      }
+    ],
+    "summary": "发行说明把这一版写成 Oracle Enterprise Linux 5.3（OEL 5.3）。默认内核不含 Oracle 修订，示例包是 kernel-2.6.18-128.0.0.0.1.el5。ocfs2 同时带 1.2 和 1.4，默认装 1.2。",
+    "basis": "U3 发行说明标题下写 Oracle Enterprise Linux (OEL) Release Notes，正文是 “Oracle Enterprise Linux 5.3 (OEL 5.3)”，小标题 ( Release 5.3 )。库内 Oracle Linux 5.3 少了 Enterprise 这个产品名用词。Oracle 认证页写 “Oracle Enterprise Linux is now called Oracle Linux.”，版本号没有变。官方型号取页上的 Oracle Enterprise Linux 5.3，OEL 5.3 和库内型号写入 alias。ocfs2 只抄 5.3 这一段：1.2 默认、1.4 在 oracle_updated。没有把 5.4 “ocfs2 1.2 is not shipped” 写进来，也没有把 5.2 的内核包版本写进来。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://oss.oracle.com/el5/docs/RELEASE-NOTES-U3-en.html",
+      "https://oss.oracle.com/el5/docs/",
+      "https://www.oracle.com/middleware/technologies/fusion-certification.html"
+    ],
+    "alias": "Oracle Linux 5.3; OEL 5.3",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00655",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Oracle Linux",
+    "model": "Oracle Linux 5.4",
+    "disposition": "写法偏差改名",
+    "official_model": "Oracle Enterprise Linux 5.4",
+    "source_kind": "官网",
+    "source_name": "Oracle",
+    "page_url": "https://oss.oracle.com/el5/docs/RELEASE-NOTES-U4-en.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Introduction",
+        "name": "document scope",
+        "value": "This document covers the following topics regarding Oracle Enterprise Linux 5.4 (OEL 5.4)."
+      },
+      {
+        "section": "Introduction",
+        "name": "Release",
+        "value": "( Release 5.4 )"
+      },
+      {
+        "section": "Introduction",
+        "name": "major version upgrade",
+        "value": "Further, in-place upgrade between major versions of Oracle Enterprise Linux is not supported. Oracle does not recommend to upgrade from earlier major versions of Oracle Enterprise Linux though anaconda provides an option do to this upgrade. A fresh installation is strongly recommended rather than a system upgrade between major versions."
+      },
+      {
+        "section": "New Packages added by Oracle",
+        "name": "additional packages",
+        "value": "Oracle Enterprise Linux has these additional packages\nenterprise-release\nenterprise-release-notes\nocfs2 (1.4)\nocfs2-tools\noracle-logos\noracleasm\noracleasm-support\noracle-validated\nup2date"
+      },
+      {
+        "section": "New Packages added in this release",
+        "name": "upstream packages",
+        "value": "The following packages were added upstream for this release (5.4) which were not in the previous update release (5.3)\nblktrace\ncelt051\netherboot\nfcoe-utils\nfuse\ngcc44\ngnupg2\nhmaccalc\niasl\nkvm\nlibassuan\nlibhbaapi\nlibhbalinux\nlibksba\nlibpciaccess\nlog4cpp\npdksh\nperl\npinentry\npth\nqcairo\nqffmpeg\nqpixman\nqspice\nrds-tools\nxorg-x11-drv-qxl\nxorg-x11-xdm"
+      },
+      {
+        "section": "Kernel and Driver Updates",
+        "name": "kernel packages",
+        "value": "Oracle Enterprise Linux 5.4 ships with two sets of kernel packages. One with bug fixes added by Oracle [kernel-2.6.18-164.0.0.0.1.el5] and another unmodified kernel [kernel-2.6.18-164.el5]. The default installation installs the kernel without fixes added by Oracle. The kernel with bug fixes added by Oracle needs to be manually installed.\n# rpm -ihv kernel-2.6.18-164.0.0.0.1.el5.x86_64.rpm"
+      },
+      {
+        "section": "Kernel and Driver Updates",
+        "name": "ocfs2",
+        "value": "Oracle Enterprise Linux 5.4 ships with ocfs2 packages version 1.4. ocfs2 1.2 is not shipped with OEL 5.4."
+      },
+      {
+        "section": "Fixes/Additions from the upstream distribution provider",
+        "name": "max_writeback_pages",
+        "value": "A new tunable parameter /proc/sys/vm/max_writeback_pages has been added to the kernel, allowing system administrators to change the maximum number of modified pages kupdate writes to disk per iteration each time it runs. It defaults to 1024 or 4MB so that a maximum of 1024 pages get written out by each iteration of kupdate."
+      },
+      {
+        "section": "Technology Preview",
+        "name": "features",
+        "value": "The following Technology Preview features are currently not supported under Oracle Enterprise Linux 5 and may not be functionally complete.\nEmulex Tiger Shark converged network adapter driver.\nSystemtap Tracepoints.\nGnu Compiler version 4.4.\next4\nglibc new MALLOC behaviour.\nsamba3x and ctdb on the x86_64 platform.\nClustering with KVM hypervisor.\nThe fence_virsh fence agent\nStream Control Transmission Protocol (SCTP) support for the Cluster Suite and the redundant ring configuration of clusters\nUSB passthough with the KVM hypervisor\nLogical Partition (LPAR) support for the cluster-suite\nxorg-x11-qxl-drv X11 video driver for the qemu QXL video accelerator"
+      },
+      {
+        "section": "Unbreakable Linux Support",
+        "name": "up2date",
+        "value": "Oracle Enterprise Linux offers an option to keep your operating system up to date with latest operating system patches using up2date. To be able to use this option you need to have Unbreakable Linux Support."
+      }
+    ],
+    "summary": "发行说明把这一版写成 Oracle Enterprise Linux 5.4（OEL 5.4）。未改内核是 kernel-2.6.18-164.el5，带 Oracle 修订的是 kernel-2.6.18-164.0.0.0.1.el5，默认安装前者。ocfs2 只带 1.4，不再带 1.2。",
+    "basis": "U4 发行说明正文是 “Oracle Enterprise Linux 5.4 (OEL 5.4)”，小标题 ( Release 5.4 )。与库内 Oracle Linux 5.4 的差别是产品名里的 Enterprise。认证页写 “Oracle Enterprise Linux is now called Oracle Linux.”，版本号相同。官方型号取 Oracle Enterprise Linux 5.4，OEL 5.4 与库内型号写入 alias。内核包名和 ocfs2 句子都在 5.4 自己的 Kernel and Driver Updates 段。5.3 仍默认安装 ocfs2 1.2，本行只保留 “ocfs2 1.2 is not shipped with OEL 5.4”。Technology Preview 的 “USB passthough” 按页面拼写保留。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://oss.oracle.com/el5/docs/RELEASE-NOTES-U4-en.html",
+      "https://oss.oracle.com/el5/docs/",
+      "https://www.oracle.com/middleware/technologies/fusion-certification.html"
+    ],
+    "alias": "Oracle Linux 5.4; OEL 5.4",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00656",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Oracle Linux",
+    "model": "Oracle Linux 5.5",
+    "disposition": "完全匹配",
+    "official_model": "Oracle Linux 5.5",
+    "source_kind": "官网",
+    "source_name": "Oracle",
+    "page_url": "https://oss.oracle.com/el5/docs/RELEASE-NOTES-U5-en.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Introduction",
+        "name": "document scope",
+        "value": "This document covers the following topics regarding Oracle Linux 5.5."
+      },
+      {
+        "section": "Title",
+        "name": "Release",
+        "value": "(Release 5.5)"
+      },
+      {
+        "section": "Title",
+        "name": "Updated",
+        "value": "Updated Sept. 2010"
+      },
+      {
+        "section": "Introduction",
+        "name": "major version upgrade",
+        "value": "An upgrade of Oracle Linux from a beta release is not supported. Further, an in-place upgrade between major versions of Oracle Linux is not supported. Oracle does not recommend an upgrade from earlier major versions of Oracle Linux even though anaconda provides an option do to this upgrade. A fresh installation is strongly recommended rather than a system upgrade between major versions."
+      },
+      {
+        "section": "Kernel and Driver Updates",
+        "name": "kernel packages",
+        "value": "Oracle Linux 5.5 ships with following three sets of kernel packages\nUnmodified Kernel [kernel-2.6.18-194.el5]. - installed by default\nKernel with bug fixes added by Oracle [kernel-2.6.18-194.0.0.0.3.el5] - install manually (see below)\nUnbreakable Enterprise kernel [kernel-2.6.32-100.0.19.el5 - install via ULN (see below)]"
+      },
+      {
+        "section": "Unmodified Kernel",
+        "name": "minimal memory",
+        "value": "The recommended minimal memory requirement on x86 and x86_64 is now 1GB per logical CPU."
+      },
+      {
+        "section": "Unbreakable Enterprise Kernel",
+        "name": "architecture",
+        "value": "The Unbreakable Enterprise Kernel is available for the x86_64 architecture."
+      },
+      {
+        "section": "OCFS2 1.6",
+        "name": "kernel module",
+        "value": "The Unbreakable Enterprise Kernel includes OCFS2 1.6 kernel module. Following are the new features included:"
+      },
+      {
+        "section": "New Packages added in this release",
+        "name": "upstream packages",
+        "value": "The following packages were added upstream for this release (5.5) which were not in the previous update release (5.4)\nFreeRADIUS 2.0\nPostgreSQL 8.4\nsamba3x\ngPXE\ngsl\nctdb\npython-dmidecode\ntunctl\nxz"
+      },
+      {
+        "section": "New Packages added by Oracle",
+        "name": "additional packages",
+        "value": "Oracle Linux has these additional packages\nenterprise-release\nenterprise-release-notes\nocfs2 (1.4)\nocfs2-tools\noracle-logos\noracleasm\noracleasm-support\noracle-validated\nup2date"
+      }
+    ],
+    "summary": "发行说明把这一版写成 Oracle Linux 5.5，文档标注 Updated Sept. 2010。三套内核里，默认安装的是未改的 kernel-2.6.18-194.el5；Unbreakable Enterprise Kernel 2.6.32 只提供给 x86_64，要通过 ULN 安装。x86 与 x86_64 的建议最小内存改为每个逻辑 CPU 1GB。",
+    "basis": "U5 页标题是 Oracle Linux Release Notes，小标题 (Release 5.5)，正文 “regarding Oracle Linux 5.5.” 与库内型号在忽略大小写和多余空白后相同，记完全匹配。内核三行、1GB 内存和 “available for the x86_64 architecture” 都在这一份说明里。UEK 在 5.5 写的是 install via ULN，不是默认启动；5.6 才写 default kernel after installation，没有把那句抄到本行。OCFS2 1.6 只保留该段标题下的总句，没有把后面 JBD2、POSIX ACL 等特性清单整段搬来。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://oss.oracle.com/el5/docs/RELEASE-NOTES-U5-en.html",
+      "https://oss.oracle.com/el5/docs/"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00657",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Oracle Linux",
+    "model": "Oracle Linux 5.6",
+    "disposition": "完全匹配",
+    "official_model": "Oracle Linux 5.6",
+    "source_kind": "官网",
+    "source_name": "Oracle",
+    "page_url": "https://oss.oracle.com/el5/docs/RELEASE-NOTES-U6-en.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Title",
+        "name": "document",
+        "value": "Oracle Linux 5.6 Release Notes"
+      },
+      {
+        "section": "Title",
+        "name": "Updated",
+        "value": "Updated June 2011"
+      },
+      {
+        "section": "Introduction",
+        "name": "document scope",
+        "value": "This document covers the following topics regarding Oracle Linux 5.6."
+      },
+      {
+        "section": "Kernel and Driver Updates",
+        "name": "kernel packages",
+        "value": "Oracle Linux 5.6 ships with following three sets of kernel packages\nUnbreakable Enterprise kernel [kernel-uek-2.6.32-100.26.2.el5\nOnly available on x86_64 (64bit) platform\nInstalled and booted by default\nRed Hat compatible Kernel [kernel-2.6.18-238.el5].\nInstalled by default\nRed Hat compatible Kernel with bug fixes added by Oracle [kernel-2.6.18-238.0.0.0.1.el5]\nThis kernel is available on x86 and x86-64, can only be installed manually (see below for details)"
+      },
+      {
+        "section": "Kernel and Driver Updates",
+        "name": "default boot",
+        "value": "Both Unbreakable Enterprise kernel and Red Hat compatible kernel are installed on 64 bit (x86_64) platform and the system boots with Unbreakable Enterprise kernel by default. If needed /etc/grub.conf can be modifed to make the system boot with Red Hat compatible kernel by default."
+      },
+      {
+        "section": "Unbreakable Enterprise Kernel",
+        "name": "upstream base",
+        "value": "The Unbreakable Enterprise Kernel is based on the upstream kernel 2.6.32-21 stable source tree with additional performance improvements, including:\nimproved IRQ balancing\nreduced lock contention across the kernel\nimproved network I/O via receive packet steering and RDS improvements\nimproved virtual memory performance"
+      },
+      {
+        "section": "Unbreakable Enterprise Kernel",
+        "name": "architecture and default",
+        "value": "The Unbreakable Enterprise Kernel is available for the x86_64 architecture and is the default kernel after installation."
+      },
+      {
+        "section": "Unbreakable Enterprise Kernel",
+        "name": "package name",
+        "value": "Starting this release Unbreakable Enterprise Kernel package name has changed from kernel to kernel-uek."
+      },
+      {
+        "section": "New Features",
+        "name": "Tickless kernel",
+        "value": "The Unbreakable Enterprise Kernel is tickless. In the tickless kernel, timer interrupts are performed on demand rather than at a predetermined frequency. This allows CPUs to stay in a low power state when the system is idle, reducing overall power consumption"
+      },
+      {
+        "section": "New Packages added in this release",
+        "name": "upstream packages",
+        "value": "The following packages were added upstream for this release (5.6) which were not in the previous update release (5.5)\nbind97\nc-ares\ncertmonger\ndropwatch\nebtables\nhplip3\nipa-client\nipa-gothic-fonts\nipa-mincho-fonts\nipa-pgothic-fonts\nipa-pmincho-fonts\nlibldb\nlibtalloc\nlibtdb\nlibtevent\nmod_revocator\nphp53\npython-pycurl\nsssd\nxmlrpc-c"
+      },
+      {
+        "section": "New Packages added by Oracle",
+        "name": "packages",
+        "value": "The following packages have been added to the release\noraclelinux-release\nenterprise-release\nenterprise-release-notes\nirqbalance\nkernel-uek\nlantencytop\nocfs2 (1.4)\nocfs2-tools\noracle-logos\noracleasm\noracleasm-support\noracle-validated\nup2date"
+      }
+    ],
+    "summary": "发行说明标题是 Oracle Linux 5.6 Release Notes，标注 Updated June 2011。x86_64 上默认启动 Unbreakable Enterprise Kernel，包名从这一版起改为 kernel-uek，版本 kernel-uek-2.6.32-100.26.2.el5。兼容内核 kernel-2.6.18-238.el5 同时安装。",
+    "basis": "U6 页标题 “Oracle Linux 5.6 Release Notes” 和引言 “regarding Oracle Linux 5.6.” 与库内型号在忽略大小写后相同，记完全匹配。内核三行、默认启动和 “package name has changed from kernel to kernel-uek” 都在这一份说明里。页面把 UEK 包名写成 “[kernel-uek-2.6.32-100.26.2.el5”，后面的方括号没有闭合，按原文保留。5.5 的 UEK 仍写 install via ULN，没有并进本行。oracle 附加包列表里的 “lantencytop” 按页面拼写保留。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://oss.oracle.com/el5/docs/RELEASE-NOTES-U6-en.html",
+      "https://oss.oracle.com/el5/docs/"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00658",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Oracle Linux",
+    "model": "Oracle Linux 5.7",
+    "disposition": "完全匹配",
+    "official_model": "Oracle Linux 5.7",
+    "source_kind": "官网",
+    "source_name": "Oracle",
+    "page_url": "https://oss.oracle.com/el5/docs/RELEASE-NOTES-U7-en.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Title",
+        "name": "Updated",
+        "value": "Updated July 2011"
+      },
+      {
+        "section": "Introduction",
+        "name": "document scope",
+        "value": "This document covers the following topics regarding Oracle Linux 5.7."
+      },
+      {
+        "section": "Kernel and Driver Updates",
+        "name": "kernel packages",
+        "value": "Oracle Linux 5.7 ships with the following kernel packages\nUnbreakable Enterprise kernel [kernel-uek-2.6.32-200.13.1.el5uek\nInstalled and booted by default\nRed Hat compatible Kernel [kernel-2.6.18-274.el5].\nInstalled by default\nRed Hat compatible Kernel with bug fixes added by Oracle [kernel-2.6.18-274.0.0.0.1.el5]\nThis kernel is available on x86 and x86-64, can only be installed manually (see below for details)"
+      },
+      {
+        "section": "Kernel and Driver Updates",
+        "name": "UEK bitness and default boot",
+        "value": "Oracle Linux 5.7 includes both a 32 bit and a 64 bit Unbreakable Enterprise Kernel. Both Unbreakable Enterprise kernel and Red Hat compatible kernel are installed and the system boots with Unbreakable Enterprise kernel by default. If needed /etc/grub.conf can be modifed to make the system boot with Red Hat compatible kernel by default."
+      },
+      {
+        "section": "New Packages added in this release",
+        "name": "upstream packages",
+        "value": "The following packages were added upstream for this release (5.7) which were not in the previous update release (5.6)\nbuildsys-macros\ncmake\nding-libs\nlibcxgb4\nman-pages-overrides\nopenldap24-libs\nopenscap\nperl-NetAddr-IP\npython-ethtool\npython-simplejson\npython-suds\ntcsh617\nvirt-what"
+      },
+      {
+        "section": "Packages added by Oracle",
+        "name": "packages",
+        "value": "The following packages have been added to the release\noraclelinux-release\nenterprise-release\nenterprise-release-notes\nirqbalance\nkernel-uek\nlantencytop\nocfs2 (1.4)\nocfs2-tools\noracle-logos\noracleasm\noracleasm-support\noracle-validated\nup2date"
+      },
+      {
+        "section": "Installation",
+        "name": "Oracle bug-fix kernel",
+        "value": "The Red Hat Compatible Kernel with Bug Fixes by Oracle must be manually installed. To install this kernel, follow these steps:\nMount Oracle Linux 5.7 DVD\n# rpm -ihv kernel-2.6.18-274.0.0.0.1.el5.x86_64.rpm"
+      },
+      {
+        "section": "Unbreakable Enterprise Kernel",
+        "name": "upstream base",
+        "value": "The Unbreakable Enterprise Kernel is based on the upstream kernel 2.6.32-41 stable source tree with additional performance improvements, including:\nimproved IRQ balancing\nreduced lock contention across the kernel\nimproved network I/O via receive packet steering and RDS improvements\nimproved virtual memory performance"
+      }
+    ],
+    "summary": "发行说明写 Oracle Linux 5.7，标注 Updated July 2011。这一版同时带 32 位和 64 位 Unbreakable Enterprise Kernel，包是 kernel-uek-2.6.32-200.13.1.el5uek，默认用它启动。兼容内核是 kernel-2.6.18-274.el5。",
+    "basis": "U7 引言 “regarding Oracle Linux 5.7.” 与库内型号在忽略大小写后相同，记完全匹配。32/64 位 UEK 和默认启动是这一版 Kernel and Driver Updates 的 Note，不是 5.6 那句 “Only available on x86_64”。UEK 包名在页面上写成 “[kernel-uek-2.6.32-200.13.1.el5uek”，方括号未闭合，按原文保留。手工安装示例里的 rpm 包名取自该说明的安装步骤。附加包列表中的 “lantencytop” 按页面拼写保留。没有把 5.8 的 220GB 半虚拟内存上限写进来。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://oss.oracle.com/el5/docs/RELEASE-NOTES-U7-en.html",
+      "https://oss.oracle.com/el5/docs/"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00659",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Oracle Linux",
+    "model": "Oracle Linux 5.8",
+    "disposition": "完全匹配",
+    "official_model": "Oracle Linux 5.8",
+    "source_kind": "官网",
+    "source_name": "Oracle",
+    "page_url": "https://oss.oracle.com/el5/docs/RELEASE-NOTES-U8-en.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Title",
+        "name": "Updated",
+        "value": "Updated February 2012"
+      },
+      {
+        "section": "Introduction",
+        "name": "document scope",
+        "value": "This document covers the following topics regarding Oracle Linux 5.8."
+      },
+      {
+        "section": "Kernel and Driver Updates",
+        "name": "kernel packages",
+        "value": "Oracle Linux 5.8 ships with the following kernel packages\nUnbreakable Enterprise kernel [kernel-uek-2.6.32-300.10.1.el5uek\nInstalled and booted by default\nRed Hat compatible Kernel [kernel-2.6.18-308.el5].\nInstalled by default\nRed Hat compatible Kernel with bug fixes added by Oracle [kernel-2.6.18-308.0.0.0.1.el5]\nThis kernel is available on x86 and x86-64, can only be installed manually (see below for details)"
+      },
+      {
+        "section": "Kernel and Driver Updates",
+        "name": "UEK bitness and default boot",
+        "value": "Oracle Linux 5.8 includes both a 32 bit and a 64 bit Unbreakable Enterprise Kernel. Both Unbreakable Enterprise kernel and Red Hat compatible kernel are installed and the system boots with Unbreakable Enterprise kernel by default. If needed /etc/grub.conf can be modifed to make the system boot with Red Hat compatible kernel by default."
+      },
+      {
+        "section": "Unbreakable Enterprise Kernel",
+        "name": "upstream base",
+        "value": "The Unbreakable Enterprise Kernel is based on the upstream kernel 2.6.32-41 stable source tree with additional performance improvements, including:\nimproved IRQ balancing\nreduced lock contention across the kernel\nimproved network I/O via receive packet steering and RDS improvements\nimproved virtual memory performance"
+      },
+      {
+        "section": "Unbreakable Enterprise Kernel",
+        "name": "driver updates heading",
+        "value": "Driver Updates since Oracle Linux 5 Update 7"
+      },
+      {
+        "section": "Known Issues",
+        "name": "paravirtualized guest memory",
+        "value": "Oracle Linux 5.8 paravirtualized guests running on Oracle VM with the Unbreakable Enterprise Kernel have a memory limit of 220GB. Setting the memory beyond this value may cause the paravirtualized network interfaces to fail."
+      },
+      {
+        "section": "New Packages added in this release",
+        "name": "upstream packages",
+        "value": "The following packages were added upstream for this release (5.8) which were not in the previous update release (5.7)\nbinutils220\nbuildsys-macros\ncmake\nding-libs\niotop\nlibcxgb4\nman-pages-overrides\nmysql-connector-odbc64\nopenldap24-libs\nopenscap\nperl-NetAddr-IP\npostgresql-odbc64\npython-ctypes\npython-ethtool\npython-simplejson\npython-suds\ntcsh617\nunixODBC64\nvirt-what"
+      },
+      {
+        "section": "Packages added by Oracle",
+        "name": "packages",
+        "value": "The following packages have been added to the release\noraclelinux-release\nenterprise-release\nenterprise-release-notes\nirqbalance\nkernel-uek\nlantencytop\nocfs2 (1.4)\nocfs2-tools\noracle-linux\noracle-logos\noracleasm\noracleasm-support\noracle-validated\nup2date"
+      },
+      {
+        "section": "Known Issues",
+        "name": "yum upgrade",
+        "value": "yum package need to be updated before upgrading previous update releases of Oracle Linux 5 to Oracle Linux 5 Update 8 using yum from ULN. Please use the following steps to upgrade:\n# yum update yum\n# yum update"
+      },
+      {
+        "section": "Installation",
+        "name": "Oracle bug-fix kernel",
+        "value": "The Red Hat Compatible Kernel with Bug Fixes by Oracle must be manually installed. To install this kernel, follow these steps:\nMount Oracle Linux 5.8 DVD\n# rpm -ihv kernel-2.6.18-308.0.0.0.1.el5.x86_64.rpm"
+      }
+    ],
+    "summary": "发行说明写 Oracle Linux 5.8，标注 Updated February 2012。默认启动的 UEK 包是 kernel-uek-2.6.32-300.10.1.el5uek，同时有 32 位和 64 位。在 Oracle VM 上，使用该内核的半虚拟客户机内存上限是 220GB。页内另一处把同一 UEK 的上游基线写成 2.6.32-41。",
+    "basis": "U8 引言 “regarding Oracle Linux 5.8.” 与库内型号在忽略大小写后相同，记完全匹配。内核包、220GB 和 “Oracle Linux 5 Update 8” 的 yum 升级句都在这一份说明里。UEK 引言仍写 “based on the upstream kernel 2.6.32-41”，与同页软件包 kernel-uek-2.6.32-300.10.1.el5uek 的版本号不同，两句都按原文保留，没有改成同一个数字。默认启动句里的 “modifed” 按页面拼写保留。5.9 的 480GB 和 UEK Release 2 没有写入本行。附加包里的 “lantencytop” 按页面拼写保留。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://oss.oracle.com/el5/docs/RELEASE-NOTES-U8-en.html",
+      "https://oss.oracle.com/el5/docs/"
+    ],
+    "alias": "Oracle Linux 5 Update 8",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00660",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Oracle Linux",
+    "model": "Oracle Linux 5.9",
+    "disposition": "完全匹配",
+    "official_model": "Oracle Linux 5.9",
+    "source_kind": "官网",
+    "source_name": "Oracle",
+    "page_url": "https://oss.oracle.com/el5/docs/RELEASE-NOTES-U9-en.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Title",
+        "name": "Updated",
+        "value": "Updated January 2013"
+      },
+      {
+        "section": "Introduction",
+        "name": "document scope",
+        "value": "This document covers the following topics regarding Oracle Linux 5.9."
+      },
+      {
+        "section": "Kernel and Driver Updates",
+        "name": "kernel packages",
+        "value": "Oracle Linux 5.9 ships with the following kernel packages\nUnbreakable Enterprise kernel [kernel-uek-2.6.39-300.26.1.el5uek]\nInstalled and booted by default\nRed Hat compatible Kernel [kernel-2.6.18-348.el5].\nInstalled by default\nRed Hat compatible Kernel with bug fixes added by Oracle [kernel-2.6.18-348.0.0.0.1.el5]\nThis kernel is available on x86 and x86-64, can only be installed manually (see below for details)"
+      },
+      {
+        "section": "Kernel and Driver Updates",
+        "name": "UEK bitness and default boot",
+        "value": "Oracle Linux 5.9 includes both a 32 bit and a 64 bit Unbreakable Enterprise Kernel. Both Unbreakable Enterprise kernel and Red Hat compatible kernel are installed and the system boots with Unbreakable Enterprise kernel by default. If needed /etc/grub.conf can be modified to make the system boot with Red Hat compatible kernel by default."
+      },
+      {
+        "section": "Unbreakable Enterprise Kernel",
+        "name": "Release 2",
+        "value": "The Unbreakable Enterprise Kernel Release 2 is Oracle's second major release of its heavily tested and optimized operating system kernel for Oracle Linux 5 and Oracle Linux 6. It is based on the mainline Linux 3.0 version 3.0.36. It contains a large number of improvements and new features that have been incorporated into mainline Linux since the first version of the Unbreakable Enterprise Kernel."
+      },
+      {
+        "section": "Unbreakable Enterprise Kernel",
+        "name": "displayed version",
+        "value": "The 2.6.39-300 release is a quarterly driver update release which also includes bug and security fixes.\nNote: the actual version number displayed by the kernel and on the RPM packages is 2.6.39. This was done to avoid potential breakage of certain low-level utilities of the Oracle Linux distribution (also known as the \"plumbing\") that potentially can't cope with the new 3.x version scheme."
+      },
+      {
+        "section": "Notable changes",
+        "name": "architecture and processors",
+        "value": "The code base has been aligned with mainline Linux 3.0.36\nSupport for the SGI UV 2 architecture has been added\nSupport for family 15H model 2 \"Abu Dhabi\" AMD processors has been added\nNBD, the network block device driver has been updated and enabled (CONFIG_BLK_DEV_NBD=m)"
+      },
+      {
+        "section": "Known Issues",
+        "name": "paravirtualized guest memory",
+        "value": "Oracle Linux 5.9 paravirtualized guests running on Oracle VM with the Unbreakable Enterprise Kernel have a memory limit of 480GB. Setting the memory beyond this value may cause the paravirtualized network interfaces to fail."
+      },
+      {
+        "section": "Public Yum",
+        "name": "new installs",
+        "value": "By default, all new installs of Oracle Linux 5 Update 9 are automatically configured to use the public-yum update service. No modification is required to use this service. The public-yum service is automatically disabled when a server is registered with the Unbreakable Linux Network."
+      },
+      {
+        "section": "Installation Media",
+        "name": "repositories",
+        "value": "Oracle Linux 5 Update 9 now contains two distinct repository sources on the installation media.\nname=Oracle Linux 5 Update 9 Base Media\nname=Oracle Linux 5 Update 9 UEK Media"
+      },
+      {
+        "section": "New Packages added in this release",
+        "name": "upstream packages",
+        "value": "The following packages were added upstream for this release (5.9) which were not in the previous update release (5.8)\nant17\nhypervkvpd\nlibitm\njava-1.7.0-openjdk\nphp53-odbc64\nrsyslog5\nscl-utils"
+      },
+      {
+        "section": "Unbreakable Linux Network",
+        "name": "channels",
+        "value": "During ULN registration the server will be automatically registered with two channels: the latest channel for the base repository as well as the latest channel for the Unbreakable Enterprise Kernel Release 2. If you have upgraded from a previous release and do not wish for the UEKR2 to be installed, you will need to manually unsubscribe the server from this channel."
+      }
+    ],
+    "summary": "发行说明写 Oracle Linux 5.9，标注 Updated January 2013。默认 UEK 是 kernel-uek-2.6.39-300.26.1.el5uek。说明写这是 Unbreakable Enterprise Kernel Release 2，上游对齐 Linux 3.0.36，软件包对外显示的版本号是 2.6.39。半虚拟客户机内存上限是 480GB。新安装默认使用 public-yum。",
+    "basis": "U9 引言 “regarding Oracle Linux 5.9.” 与库内型号在忽略大小写后相同，记完全匹配。同页把这一版又写成 Oracle Linux 5 Update 9，写入 alias。UEK Release 2、3.0.36、显示版本 2.6.39、SGI UV 2、480GB 和 public-yum 都在这份说明的该版章节里。5.8 的 220GB 和 kernel-uek-2.6.32-300 没有写入。安装介质两行仓库名按 Media.repo 示例原文保留，没有把 baseurl 路径当成规格。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://oss.oracle.com/el5/docs/RELEASE-NOTES-U9-en.html",
+      "https://oss.oracle.com/el5/docs/"
+    ],
+    "alias": "Oracle Linux 5 Update 9",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00690",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Oracle Tuxedo",
+    "model": "Oracle Tuxedo",
+    "disposition": "完全匹配",
+    "official_model": "Oracle Tuxedo",
+    "source_kind": "官网",
+    "source_name": "Oracle",
+    "page_url": "https://www.oracle.com/middleware/technologies/tuxedo.html",
+    "pdf_url": "https://www.oracle.com/a/tech/docs/middleware/oracle-ds-tuxedo1222-v2.pdf",
+    "fields": [
+      {
+        "section": "Oracle Tuxedo",
+        "name": "application server",
+        "value": "Oracle Tuxedo is #1 application server for C, C++, COBOL, Java and dynamic language applications in private cloud or traditional data center environments."
+      },
+      {
+        "section": "Oracle Tuxedo",
+        "name": "platform",
+        "value": "Oracle Tuxedo provides a highly reliable and linearly scalable platform to develop, deploy and manage mission-critical applications."
+      },
+      {
+        "section": "Oracle Tuxedo",
+        "name": "programming languages",
+        "value": "Oracle Tuxedo provides optimized communication among applications written in multiple programming languages (C, C++, COBOL, Java, PHP, Python and Ruby), which co-exist in the same container."
+      },
+      {
+        "section": "Oracle Tuxedo",
+        "name": "tools",
+        "value": "Oracle Tuxedo includes various tools for application development, deployment and management to lower total cost of ownership."
+      },
+      {
+        "section": "Datasheet",
+        "name": "deployments",
+        "value": "In its third decade of reliable performance across tens of thousands of deployments, Oracle Tuxedo is one of the world’s most respected high-end computing platforms."
+      },
+      {
+        "section": "Highly Reliable Distributed Transaction Processing",
+        "name": "XA two-phase commit",
+        "value": "The system tracks transaction participants and supervises an XA two-phase commit protocol, ensuring that all transaction commits and rollbacks are properly handled."
+      },
+      {
+        "section": "Linear Scalability and Reliability",
+        "name": "messaging engine",
+        "value": "At the heart of Oracle Tuxedo is a high-performance, highly reliable messaging engine that provides guaranteed “exactly once” delivery."
+      },
+      {
+        "section": "Linear Scalability and Reliability",
+        "name": "Linear Scalability",
+        "value": "Provides almost linear increase in application throughput corresponding to increase in available resources"
+      },
+      {
+        "section": "Simplified Application Development",
+        "name": "ATMI",
+        "value": "ATMI: provides an highly optimized, X/Open based API for C, C++, COBOL and Java across all Oracle Tuxedo supported platforms for developing transactional and messaging applications, supporting request-response, asynchronous, conversational and message based communication paradigms."
+      },
+      {
+        "section": "Simplified Application Development",
+        "name": "SCA",
+        "value": "SCA: This is a standard based and extremely easy to use programming model, allowing developers to focus on business logic without need to learn any APIs. Developers implement service interface in C++ and run corresponding implementation through Tuxedo provided tools to create application servers for Tuxedo runtime."
+      },
+      {
+        "section": "Advanced Security",
+        "name": "security features",
+        "value": "The comprehensive security features incorporated in Oracle Tuxedo include authentication, authorization, auditing, and Secure Sockets Layer (SSL) support when deploying applications across networks."
+      }
+    ],
+    "summary": "产品页把该产品写成 Oracle Tuxedo，说明它是面向 C、C++、COBOL、Java 以及 PHP、Python、Ruby 的应用服务器，同一容器里可以共存。数据手册写它做 XA 两阶段提交，消息引擎保证 exactly once 交付，并带 ATMI 与 SCA 两种编程模型。",
+    "basis": "产品页标题与正文都是 Oracle Tuxedo，与库内型号在忽略大小写后相同，记完全匹配。这一行没有版本号，所以不把页下半部 Oracle Tuxedo 22c (22.1.1.0.0) 的发行公告写入，包括 “for Oracle Linux 8” 和 TLS 1.3。数据手册 PDF 标题是 ORACLE TUXEDO，文件名是 oracle-ds-tuxedo1222-v2.pdf；摘录的是产品特性段里的 XA、消息、ATMI 和 SCA，没有抄平台数据表里的编译器或某一操作系统版本。ATMI 句里的 “an highly” 按原文保留。22c Overview Guide 里 “five languages” 的旧列表与产品页、数据手册的 PHP、Python、Ruby 不一致，没有写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.oracle.com/middleware/technologies/tuxedo.html",
+      "https://www.oracle.com/a/tech/docs/middleware/oracle-ds-tuxedo1222-v2.pdf",
+      "https://docs.oracle.com/en/database/oracle/tuxedo/22/otxpo/oracle-tuxedo-overview-guide.pdf"
+    ],
+    "alias": "",
+    "delete_proof": ""
+  },
+  {
+    "standard_id": "SW-00691",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "甲骨文&SUN/ORACLE&SUN",
+    "series": "Solaris",
+    "model": "Solaris",
+    "disposition": "完全匹配",
+    "official_model": "Solaris",
+    "source_kind": "官网",
+    "source_name": "Oracle",
+    "page_url": "https://www.oracle.com/solaris/solaris11/",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "Oracle Solaris",
+        "name": "product",
+        "value": "Oracle Solaris is the trusted business platform that you depend on. Oracle Solaris 11 gives you consistent compatibility, is simple to use, and is designed to always be secure."
+      },
+      {
+        "section": "Consistent",
+        "name": "Application Binary Guarantee",
+        "value": "We’ve been designing the OS for more than two decades, always ensuring that we’ve engineered in features to meet the latest market trends while maintaining backward compatibility. Our Application Binary Guarantee gives you the ability to run your newest and legacy applications on modern infrastructure."
+      },
+      {
+        "section": "Protect your Investment",
+        "name": "Application Binary Guarantee",
+        "value": "The Oracle Solaris Application Binary Guarantee (PDF) gives you the strongest backward compatibility guarantee in the industry. Move your legacy applications to the latest systems with the confidence that they are going to run."
+      },
+      {
+        "section": "Engineered for Oracle",
+        "name": "workloads",
+        "value": "Oracle Solaris is the best enterprise operating system for Oracle Database and Java applications. Focused enhancements across CPU, memory, file system, I/O, networking, and security deliver the best database, middleware, and application performance for Oracle workloads."
+      },
+      {
+        "section": "Simple",
+        "name": "lifecycle management",
+        "value": "Integrated lifecycle management technologies allow you to issue a single command to update your entire cloud installation—clear down to the firmware and including all virtualized environments."
+      },
+      {
+        "section": "Secure",
+        "name": "cloud security",
+        "value": "Oracle Solaris is engineered for cloud security at every level. Antimalware protection extends from hypervisor to application. You can lock down systems and virtual machines, while Silicon Secured Memory seamlessly prevents common security attacks such as buffer over-reads and overwrites."
+      },
+      {
+        "section": "Cloud-Friendly",
+        "name": "Oracle Solaris 11",
+        "value": "Oracle Solaris 11 is compatible with modern cloud provisioning and change management tools helping you run your cloud infrastructure reliably, securely, and efficiently."
+      },
+      {
+        "section": "Oracle Solaris Releases",
+        "name": "Current Releases",
+        "value": "Oracle Solaris 11\nOracle Solaris 10"
+      },
+      {
+        "section": "Oracle Solaris Releases",
+        "name": "Oracle Solaris 9",
+        "value": "The last update was Oracle Solaris 9 9/05. Oracle Solaris 9 is now on indefinite Sustaining support."
+      },
+      {
+        "section": "Oracle Solaris Releases",
+        "name": "Oracle Solaris 8",
+        "value": "The last update was Oracle Solaris 8 2/04. Oracle Solaris 8 is now on indefinite Sustaining support."
+      },
+      {
+        "section": "Older Releases",
+        "name": "download",
+        "value": "For details on how to download older releases of Oracle Solaris, including Oracle Solaris 8 and Oracle Solaris 9, see \"Where to download Oracle Solaris ISO images and Update Releases (Doc ID 1277964.1)\". See Oracle Lifetime Support Policy: Oracle and Sun System Software for full details of the Oracle Solaris lifetime support policies."
+      }
+    ],
+    "summary": "Oracle 把这个操作系统写成 Oracle Solaris。产品页说明它提供 Application Binary Guarantee，并面向 Oracle Database 与 Java。发行索引的当前发行是 Oracle Solaris 11 和 Oracle Solaris 10；Solaris 9、Solaris 8 处于无限期 Sustaining support。",
+    "basis": "库内型号是没有版本号的 Solaris。产品页正文使用 Oracle Solaris，发行索引的页面标题是 Solaris Operating System，主标题是 Oracle Solaris Releases。去掉厂商前缀 Oracle 后与库内型号相同，记完全匹配，全称 Oracle Solaris 和 Solaris Operating System 写入 alias。这一行不对应某一个更新版，所以规格取产品页对 Oracle Solaris 的说明，加上发行索引里的当前与历史发行。没有把 Oracle Solaris 11.4 数据手册里的分项功能写成唯一配置，也没有把同页的 Oracle Developer Studio、Oracle Solaris Cluster 写进本行。产品页里点名 Oracle Solaris 11 的句子按原文保留，并在字段名上标明。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.oracle.com/solaris/solaris11/",
+      "https://www.oracle.com/solaris/technologies/releases.html",
+      "https://www.oracle.com/solaris/technologies/",
+      "https://www.oracle.com/a/ocom/docs/solaris114datasheet-5024156.pdf"
+    ],
+    "alias": "Oracle Solaris; Solaris Operating System",
+    "delete_proof": ""
+  }
+]
