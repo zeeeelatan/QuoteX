@@ -1,0 +1,34 @@
+[
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00764",
+    "manufacturer": "麒麟软件/Kylinsoft",
+    "series": "银河麒麟",
+    "model": "银河麒麟 5.0"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00765",
+    "manufacturer": "麒麟软件/Kylinsoft",
+    "series": "银河麒麟",
+    "model": "银河麒麟 V10"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00766",
+    "manufacturer": "麒麟软件/Kylinsoft",
+    "series": "银河麒麟",
+    "model": "银河麒麟 V11"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00762",
+    "manufacturer": "麒麟软件/Kylinsoft",
+    "series": "银河麒麟",
+    "model": "麒麟V3.x"
+  }
+]

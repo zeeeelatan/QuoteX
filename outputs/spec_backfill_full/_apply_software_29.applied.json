@@ -1,0 +1,195 @@
+[
+  {
+    "standard_id": "SW-00764",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "麒麟软件/Kylinsoft",
+    "series": "银河麒麟",
+    "model": "银河麒麟 5.0",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "麒麟软件现产品页和公司大事记没有「银河麒麟 5.0」。中标软件新闻写的是中标麒麟高级服务器操作系统V5.0，不能确认是同一产品。",
+    "basis": "产品总览 https://www.kylinos.cn/productPc/ 列出银河麒麟桌面操作系统 V11、银河麒麟高级服务器操作系统 V11、银河麒麟工业操作系统 V10，没有银河麒麟 5.0。公司简介大事记写「银河麒麟操作系统V10正式发布」和「银河麒麟操作系统V11发布」，没有 5.0。高级服务器页 https://www.kylinos.cn/productPc/server/serverMain/ 正文是银河麒麟高级服务器操作系统 V10 SP3，其中 CGL5.0 是「国际电信运营级CGL5.0认证」，不是版本号。中标软件 https://cs2c.com.cn/about/test/860.html 正文是「中标麒麟高级服务器操作系统V5.0」，https://cs2c.com.cn/index.php/about/company/586.html 写「中标麒麟高级服务器操作系统 V5.0」。中标麒麟与银河麒麟不是空格、连字符或产品族前缀差别，不改名，不把 V5.0 的兼容测试写入。没有一份列全历史型号并明确排除该字符串的官方清单，也不把「5.0」当成订货码拼接，不记删除候选。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.kylinos.cn/productPc/",
+      "https://www.kylinos.cn/about/company/index.html",
+      "https://www.kylinos.cn/productPc/server/serverMain/",
+      "https://www.kylinos.cn/productPc/desktop/desktopMain/",
+      "https://cs2c.com.cn/about/test/860.html",
+      "https://cs2c.com.cn/index.php/about/company/586.html"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "SW-00765",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "麒麟软件/Kylinsoft",
+    "series": "银河麒麟",
+    "model": "银河麒麟 V10",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网把 V10 分成桌面操作系统 V10 SP1、高级服务器操作系统 V10 SP3，产品总览另有工业操作系统 V10。库内型号没有写明哪一款。",
+    "basis": "桌面页 https://www.kylinos.cn/productPc/desktop/desktopMain/ 标题是银河麒麟桌面操作系统V10，正文产品名是「银河麒麟桌面操作系统 V10 SP1」。服务器页 https://www.kylinos.cn/productPc/server/serverMain/ 标题是银河麒麟高级服务器操作系统V10，正文是「银河麒麟高级服务器操作系统 V10 SP3」。产品总览 https://www.kylinos.cn/productPc/ 还有「银河麒麟工业操作系统 V10」。公司大事记只写「银河麒麟操作系统V10正式发布」和「“银河麒麟V10 SP1 ”正式发布」，没有不带桌面、服务器或工业限定的规格表。三款都含 V10，多出来的「桌面操作系统」「高级服务器操作系统」「工业操作系统」会落到不同产品，不是空格或订货后缀，不改名。桌面 SP1 的 AI 与激活说明、服务器 SP3 的 CGL5.0 与集群描述都没有写入。",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.kylinos.cn/productPc/desktop/desktopMain/",
+      "https://www.kylinos.cn/productPc/server/serverMain/",
+      "https://www.kylinos.cn/productPc/",
+      "https://www.kylinos.cn/about/company/index.html",
+      "https://www.kylinos.cn/upload/1/kycms/20250617/1934877937389113344.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "SW-00766",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "麒麟软件/Kylinsoft",
+    "series": "银河麒麟",
+    "model": "银河麒麟 V11",
+    "disposition": "待核",
+    "official_model": "银河麒麟V11",
+    "source_kind": "官网",
+    "source_name": "麒麟软件",
+    "page_url": "https://www.kylinos.cn/about/news/1960318011530870785.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "发布说明",
+        "name": "产品构成",
+        "value": "银河麒麟操作系统V11（以下简称“银河麒麟V11”）基于Linux6.6内核构建，包括全新体验、智能好用的桌面操作系统和智算使能、稳定安全的服务器操作系统，具有全新定义的架构、智能好用的体验、全域可控的安全和原生开放的生态。"
+      },
+      {
+        "section": "发布说明",
+        "name": "内核与自研特性",
+        "value": "银河麒麟V11支持Linux6.6内核最新特性、新增120多个自研特性。"
+      },
+      {
+        "section": "发布说明",
+        "name": "磐石架构",
+        "value": "全新“磐石架构”以不可变系统提升了系统的可靠性、以开明包格式实现了“一次构建，跨版本运行”。"
+      },
+      {
+        "section": "发布说明",
+        "name": "显示框架",
+        "value": "自研显示框架Kylin-WLCOM具备多场景并发渲染能力，显示性能优异。"
+      },
+      {
+        "section": "发布说明",
+        "name": "安全框架",
+        "value": "首创可编程安全框架KSAF，以可编程方式实现安全配置更灵活、更易用。"
+      },
+      {
+        "section": "发布说明",
+        "name": "AI子系统",
+        "value": "AI层面，创新AI子系统给用户更多AI选择；首创算力共享技术，实现AI助力！原生支持MCP协议，构建丰富的智能体生态。"
+      },
+      {
+        "section": "发布说明",
+        "name": "显示与文件",
+        "value": "在自研显示框架WLCOM支持下，银河麒麟V11做到高清视频无损播放，百窗同开依旧丝滑。文件管理器实现多标签、智能空间等易用新特性。"
+      },
+      {
+        "section": "发布说明",
+        "name": "服务器场景",
+        "value": "针对服务器场景，银河麒麟V11实现了AI环境易配易用、AI推理即用即优；增强了在离线混部技术大幅提升计算资源利用率；突破“高性能用户态网络协议栈”技术、研发多路径MPTCP部署工具，对网络时延、网络并发要求极高的交易类高端业务场景提供可靠保障。"
+      },
+      {
+        "section": "发布说明",
+        "name": "安全体系",
+        "value": "银河麒麟V11形成“安全可信、内生双体系架构”，实时应对各种安全威胁。"
+      },
+      {
+        "section": "发布说明",
+        "name": "开发接口",
+        "value": "Kylin SDK提供超过2200个开发接口，开发者论坛提供了体系化的工具套件。"
+      },
+      {
+        "section": "发布说明",
+        "name": "对V10兼容",
+        "value": "银河麒麟V11通过KARE、开明包等方式实现对V10系统的应用与生态兼容，换机助手助力桌面设备更新与系统升级，迁移运维管理平台提供服务器操作系统升级评估、一键升级等方案，助力现有用户更好体验银河麒麟V11版本。"
+      }
+    ],
+    "summary": "麒麟软件发布稿把本产品简称为银河麒麟V11，基于 Linux 6.6 内核，同时包括桌面操作系统和服务器操作系统，并写明新增 120 多个自研特性。库内型号只在 V 前多一个空格。",
+    "basis": "发布稿原文是「银河麒麟操作系统V11（以下简称“银河麒麟V11”）」。库内「银河麒麟 V11」与这个简称只差 V 前的空格，官网型号记为银河麒麟V11，原型号和全称写入 alias。字段只抄这篇发布稿里点名银河麒麟V11的句子。桌面页 https://www.kylinos.cn/productPc/desktop/desktopMainV11/ 和服务器页 https://www.kylinos.cn/productPc/server/serverMainV11/ 的产品名多了「桌面操作系统」或「高级服务器操作系统」，两份白皮书里的最低内存、GCC 和生命周期没有写入。发布稿后文关于生态适配款数的句子主语是「银河麒麟操作系统」，没有再点名 V11，也没有写入。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.kylinos.cn/about/news/1960318011530870785.html",
+      "https://www.kylinos.cn/productPc/desktop/desktopMainV11/",
+      "https://www.kylinos.cn/productPc/server/serverMainV11/",
+      "https://www.kylinos.cn/productPc/",
+      "https://www.kylinos.cn/about/company/index.html"
+    ],
+    "alias": "银河麒麟 V11; 银河麒麟操作系统V11",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 11,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "SW-00762",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "麒麟软件/Kylinsoft",
+    "series": "银河麒麟",
+    "model": "麒麟V3.x",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "麒麟软件现产品页和公司大事记没有「麒麟V3.x」。旧站存档的产品名是麒麟Linux安全操作系统3.0版，版本号对不上 V3.x。",
+    "basis": "2009-05-18 存档的 kylin-os.com 产品页标题是「麒麟Linux安全操作系统3.0版」，正文写「麒麟Linux操作系统3.0符合Posix系列标准」以及「支持64G内存」「支持16TB文件系统」。库内型号是麒麟V3.x，x 不是确定的小版本，3.0 与 V3.x 不是只换写法、不换数字，不改名，也不把 3.0 的内存、文件系统和工具链写入。麒麟软件现产品总览和公司大事记没有 V3.x。论坛和百科不作为规格来源。没有一份列全历史型号并明确排除该字符串的官方清单，也不把这个名称当成订货码拼接，不记删除候选。",
+    "confidence": "中",
+    "searched_urls": [
+      "http://web.archive.org/web/20090518001328/http://www.kylin-os.com/products/os/index.html",
+      "https://www.kylinos.cn/productPc/",
+      "https://www.kylinos.cn/about/company/index.html",
+      "https://www.kylinos.cn/productPc/desktop/desktopMain/",
+      "https://www.kylinos.cn/productPc/server/serverMain/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "只有论坛百科或地址不完整"
+  }
+]
