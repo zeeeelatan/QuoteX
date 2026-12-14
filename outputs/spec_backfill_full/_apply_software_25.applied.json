@@ -1,0 +1,797 @@
+[
+  {
+    "standard_id": "SW-00753",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "苹果/Apple",
+    "series": "watchOS",
+    "model": "watchOS 3",
+    "disposition": "完全匹配",
+    "official_model": "watchOS 3",
+    "source_kind": "官网",
+    "source_name": "Apple",
+    "page_url": "https://support.apple.com/en-us/106644",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "System Requirements",
+        "name": "iPhone",
+        "value": "iPhone 5 or later"
+      },
+      {
+        "section": "System Requirements",
+        "name": "install",
+        "value": "Available via OTA through the Apple Watch app"
+      },
+      {
+        "section": "watchOS 3",
+        "name": "Released",
+        "value": "Released September 13, 2016"
+      },
+      {
+        "section": "watchOS 3",
+        "name": "Available for",
+        "value": "Available for: All Apple Watch models"
+      },
+      {
+        "section": "watchOS 3.0",
+        "name": "update",
+        "value": "This update includes support for pairing multiple watches to one iPhone, Maps improvements and new language support. This release also includes additional improvements and bug fixes."
+      },
+      {
+        "section": "Performance and Navigation",
+        "name": "Dock",
+        "value": "Add up to 10 apps in the Dock, control music from Now Playing or launch your most recently used app"
+      },
+      {
+        "section": "Breathe",
+        "name": "app",
+        "value": "New Breathe app to take a moment in your day for short deep breathing sessions"
+      },
+      {
+        "section": "Emergency SOS",
+        "name": "call",
+        "value": "Press and continue to hold the side button to call emergency services"
+      },
+      {
+        "section": "Wheelchair use",
+        "name": "Activity rings",
+        "value": "Activity rings optimized for wheelchair users"
+      },
+      {
+        "section": "Apple Watch and iPhone compatibility",
+        "name": "Apple Watch Model | Compatible iPhone | Compatible iOS | Compatible watchOS",
+        "value": "Series 2 | iPhone 5 or later | iOS 10 or later | watchOS 3 to watchOS 6.3\nSeries 1 | iPhone 5 or later | iOS 10 or later | watchOS 3 to watchOS 6.3"
+      }
+    ],
+    "summary": "Apple 支持页标题是 About watchOS 3 Updates。系统要求写 iPhone 5 或更新机型，经 Apple Watch app 用 OTA 安装。安全内容页写 2016 年 9 月 13 日发布，适用范围是全部 Apple Watch。watchOS 3.0 一节写明可把多只手表配到同一台 iPhone，Dock 最多 10 个 App，并有 Breathe、紧急 SOS 和轮椅用活动圆环。",
+    "basis": "About 页标题里的产品名是 watchOS 3，与库内型号在忽略大小写后相同。功能只取该页末尾 watchOS 3.0 一节；3.1、3.1.1、3.2、3.2.2、3.2.3 的修复列表没有写入。发布日和 Available for 来自安全内容页该版本第一条，原文是 Released September 13, 2016 与 Available for: All Apple Watch models。兼容表按手表型号分行，这里只抄 Compatible watchOS 从 watchOS 3 起的 Series 1 与 Series 2。初代 Apple Watch 的区间是 watchOS 1 to watchOS 4.3.2，那一行没有整行抄入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://support.apple.com/en-us/106644",
+      "https://support.apple.com/en-us/103800",
+      "https://support.apple.com/en-us/118490"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "watchOS 3",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 10,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 45012,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00754",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "苹果/Apple",
+    "series": "watchOS",
+    "model": "watchOS 4",
+    "disposition": "完全匹配",
+    "official_model": "watchOS 4",
+    "source_kind": "官网",
+    "source_name": "Apple",
+    "page_url": "https://support.apple.com/en-us/111739",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "About watchOS 4 Updates",
+        "name": "overview",
+        "value": "watchOS 4 brings more intelligence and fitness features to Apple Watch including a new Siri watch face, personalized Activity coaching, new measurements in the Heart Rate app, and improvements to the Music experience."
+      },
+      {
+        "section": "watchOS 4",
+        "name": "Released",
+        "value": "Released September 19, 2017"
+      },
+      {
+        "section": "watchOS 4",
+        "name": "Available for",
+        "value": "Available for: All Apple Watch models"
+      },
+      {
+        "section": "Watch Faces",
+        "name": "Siri face",
+        "value": "New Siri face that intelligently updates information based on time of day, location, and daily routines"
+      },
+      {
+        "section": "Workout",
+        "name": "HIIT",
+        "value": "New High Intensity Interval Training (HIIT) workout with custom motion and heart rate algorithms for more accurate calorie tracking"
+      },
+      {
+        "section": "Heart Rate",
+        "name": "inactive threshold",
+        "value": "Option to be notified if your heart rate rises above a specified threshold while you appeared to be inactive for a 10-minute period (Apple Watch Series 1 and later)"
+      },
+      {
+        "section": "Music",
+        "name": "playlists",
+        "value": "Ability to sync multiple playlists for local playback with bluetooth headphones"
+      },
+      {
+        "section": "Apple Watch and iPhone compatibility",
+        "name": "Apple Watch Model | Compatible iPhone | Compatible iOS | Compatible watchOS",
+        "value": "Series 3 | iPhone 6s or later | iOS 11 or later | watchOS 4 to watchOS 8.8.1"
+      }
+    ],
+    "summary": "About watchOS 4 Updates 的开头把这一版写成带 Siri 表盘、活动指导和心率测量。安全内容页写 2017 年 9 月 19 日发布，适用范围是全部 Apple Watch。watchOS 4 一节有 HIIT 训练，以及静止约 10 分钟后心率超过阈值的通知（Series 1 及更新）。兼容表里从 watchOS 4 起算的是 Series 3，上限写到 watchOS 8.8.1。",
+    "basis": "页面标题是 About watchOS 4 Updates，功能节标题是 watchOS 4，与库内型号相同。4.0.1 到 4.3.2 各节没有写入。心率通知句末的 Apple Watch Series 1 and later 按原文保留。兼容表只抄区间从 watchOS 4 开始的 Series 3 一行。Series 1、Series 2 和初代的区间也覆盖 watchOS 4，但那些行的起点不是 watchOS 4，没有整行抄入；设备范围用安全页的 All Apple Watch models。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://support.apple.com/en-us/111739",
+      "https://support.apple.com/en-us/103678",
+      "https://support.apple.com/en-us/118490"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "watchOS 4",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 8,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 45013,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00755",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "苹果/Apple",
+    "series": "watchOS",
+    "model": "watchOS 5",
+    "disposition": "完全匹配",
+    "official_model": "watchOS 5",
+    "source_kind": "官网",
+    "source_name": "Apple",
+    "page_url": "https://support.apple.com/en-us/118393",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "About watchOS 5 Updates",
+        "name": "overview",
+        "value": "watchOS 5 brings you new ways to be more active, stay connected, and monitor your health with your Apple Watch including Activity competitions, automatic workout detection, Yoga and Hiking workouts, Podcasts, Walkie-Talkie, new watch faces, an updated Siri watch face, and enhancements to notifications and the Heart Rate app."
+      },
+      {
+        "section": "watchOS 5",
+        "name": "Released",
+        "value": "Released September 17, 2018"
+      },
+      {
+        "section": "watchOS 5",
+        "name": "Available for",
+        "value": "Available for: Apple Watch Series 1 and later"
+      },
+      {
+        "section": "Activity",
+        "name": "competition",
+        "value": "Challenge any of your Activity sharing friends to a one-on-one, seven-day competition"
+      },
+      {
+        "section": "Workout",
+        "name": "automatic detection",
+        "value": "Automatic workout detection sends alerts to start the Workout app for many workouts, giving you retroactive credit for exercise already started, and end alerts reminding you to end your workout"
+      },
+      {
+        "section": "Walkie-Talkie",
+        "name": "talk",
+        "value": "Press to talk and release to listen"
+      },
+      {
+        "section": "Walkie-Talkie",
+        "name": "connection",
+        "value": "Walkie-Talkie works through Wi-Fi or cellular on Apple Watch or with paired iPhone"
+      },
+      {
+        "section": "Siri",
+        "name": "Raise to Speak",
+        "value": "Access to Siri with Raise to Speak, by raising your wrist to your mouth and speaking your request into the watch"
+      },
+      {
+        "section": "Apple Watch and iPhone compatibility",
+        "name": "Apple Watch Model | Compatible iPhone | Compatible iOS | Compatible watchOS",
+        "value": "Series 4 (GPS + Cellular) | iPhone 6 or later | iOS 12 or later | watchOS 5 to watchOS 10.6.1\nSeries 4 (GPS) | iPhone 5s or later | iOS 12 or later | watchOS 5 to watchOS 10.6.1"
+      }
+    ],
+    "summary": "About watchOS 5 Updates 写明活动竞赛、自动识别锻炼、瑜伽和徒步、播客以及 Walkie-Talkie。安全内容页写 2018 年 9 月 17 日发布，适用范围是 Apple Watch Series 1 及更新。对讲机经手表的 Wi-Fi 或蜂窝，或经配对的 iPhone。兼容表里 Series 4 两行从 watchOS 5 起，蜂窝版配对 iPhone 6 或更新，GPS 版配对 iPhone 5s 或更新。",
+    "basis": "功能节标题是 watchOS 5，与库内型号相同。5.0.1 及以后各节没有写入，其中 ECG 是 5.1.2 起、并且写明 Series 4 与地区限制，不提前记到本行。安全页第一条 Available for 是 Apple Watch Series 1 and later。兼容表只抄区间从 watchOS 5 开始的两行 Series 4，GPS 与 GPS + Cellular 的 iPhone 下限不同，按两行原文保留。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://support.apple.com/en-us/118393",
+      "https://support.apple.com/en-us/103696",
+      "https://support.apple.com/en-us/118490"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "watchOS 5",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 9,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 45014,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00756",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "苹果/Apple",
+    "series": "watchOS",
+    "model": "watchOS 6",
+    "disposition": "完全匹配",
+    "official_model": "watchOS 6",
+    "source_kind": "官网",
+    "source_name": "Apple",
+    "page_url": "https://support.apple.com/en-us/118388",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "About watchOS 6 Updates",
+        "name": "overview",
+        "value": "watchOS 6 brings you new ways to stay connected, be more active, and get insights into your health with all new apps for Apple Watch including Cycle Tracking, Noise, Voice Memos, Audiobooks, Calculator—and for the first time, the App Store comes to Apple Watch. Plus a new way to track how active you are being over time with Activity trends."
+      },
+      {
+        "section": "watchOS 6",
+        "name": "Released",
+        "value": "Released September 19, 2019"
+      },
+      {
+        "section": "watchOS 6",
+        "name": "Available for",
+        "value": "Available for: Apple Watch Series 3 and later"
+      },
+      {
+        "section": "watchOS 6.1",
+        "name": "Series 1 and Series 2",
+        "value": "watchOS 6.1 introduces support for AirPods Pro and includes improvements and bug fixes. This update also brings watchOS 6 to Apple Watch Series 1 and Series 2."
+      },
+      {
+        "section": "Noise",
+        "name": "decibel",
+        "value": "View the decibel levels in your environment in real time with the new Noise app"
+      },
+      {
+        "section": "Noise",
+        "name": "models",
+        "value": "Available on Apple Watch Series 4"
+      },
+      {
+        "section": "App Store",
+        "name": "install",
+        "value": "Discover and install apps for Apple Watch with the new App Store"
+      },
+      {
+        "section": "Activity",
+        "name": "trends",
+        "value": "Trends surfaces your activity metrics averaged over the last 90 days compared to your performance over the last 365 days; metrics include: move, exercise, stand, stand minutes, distance, cardio fitness (VO2 max), walking pace, and running pace"
+      },
+      {
+        "section": "Audiobooks",
+        "name": "sync",
+        "value": "Sync up to five hours of the book you’re currently reading"
+      },
+      {
+        "section": "Apple Watch and iPhone compatibility",
+        "name": "Apple Watch Model | Compatible iPhone | Compatible iOS | Compatible watchOS",
+        "value": "Series 5 | iPhone 6s or later | iOS 13 or later | watchOS 6 to watchOS 10.6.1"
+      }
+    ],
+    "summary": "About watchOS 6 Updates 写明周期记录、噪声、语音备忘录、有声书、计算器和 Apple Watch 上的 App Store。安全内容页写 2019 年 9 月 19 日发布，当时的适用范围是 Series 3 及更新。同一页的 watchOS 6.1 写明把 watchOS 6 带到 Series 1 和 Series 2。噪声 App 写明用于 Series 4。趋势用最近 90 天对照最近 365 天。有声书同步当前在读的最多五小时。",
+    "basis": "功能节标题是 watchOS 6，与库内型号相同。噪声的 Available on Apple Watch Series 4 是该节自己的一句，没有改成全系。watchOS 6.1 那句单独成字段，因为安全页首发写的是 Series 3 and later，而 6.1 才写带到 Series 1 和 Series 2，两句都保留、不并成一句。6.2 及以后的地区和心电图条目没有写入。兼容表只抄从 watchOS 6 起的 Series 5。Series 1 与 Series 2 的表行起点是 watchOS 3、终点是 watchOS 6.3，没有整行抄入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://support.apple.com/en-us/118388",
+      "https://support.apple.com/en-us/103210",
+      "https://support.apple.com/en-us/118490"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "watchOS 6",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 10,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 45015,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00757",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "苹果/Apple",
+    "series": "watchOS",
+    "model": "watchOS 7",
+    "disposition": "完全匹配",
+    "official_model": "watchOS 7",
+    "source_kind": "官网",
+    "source_name": "Apple",
+    "page_url": "https://support.apple.com/en-us/118391",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "About watchOS 7 Updates",
+        "name": "overview",
+        "value": "watchOS 7 makes Apple Watch more powerful and more personal than ever before—with new ways to discover and share watch faces, sleep tracking, automatic handwashing detection, and new workout types. Stay connected to your loved ones by pairing an Apple Watch for a family member to your iPhone with Family Setup. And watchOS 7 includes the Memoji app, cycling directions in Maps, and Siri language translation."
+      },
+      {
+        "section": "watchOS 7.0",
+        "name": "Released",
+        "value": "Released September 16, 2020"
+      },
+      {
+        "section": "watchOS 7.0",
+        "name": "Available for",
+        "value": "Available for: Apple Watch Series 3 and later"
+      },
+      {
+        "section": "Sleep",
+        "name": "app",
+        "value": "New Sleep app to help you meet your sleep duration goal with sleep tracking, custom sleep schedules, and a view of sleep trends over time"
+      },
+      {
+        "section": "Sleep",
+        "name": "detection",
+        "value": "Uses data from the accelerometer to detect when you are awake and when you are asleep"
+      },
+      {
+        "section": "Handwashing",
+        "name": "countdown",
+        "value": "Once hand washing is detected, 20 second countdown starts"
+      },
+      {
+        "section": "Handwashing",
+        "name": "models",
+        "value": "Available on Apple Watch Series 4 and later"
+      },
+      {
+        "section": "Family Setup",
+        "name": "members",
+        "value": "Requires Family Sharing and can be used with up to five family members"
+      },
+      {
+        "section": "Family Setup",
+        "name": "models",
+        "value": "Available on cellular models of Apple Watch Series 4 and later"
+      },
+      {
+        "section": "Siri",
+        "name": "translate",
+        "value": "Translate phrases right on your wrist, with support for over 50 language pairs"
+      },
+      {
+        "section": "Apple Watch and iPhone compatibility",
+        "name": "Apple Watch Model | Compatible iPhone | Compatible iOS | Compatible watchOS",
+        "value": "Series 6 | iPhone 6s or later | iOS 14 or later | watchOS 7 to watchOS 26.6.1\nSE (1st generation) | iPhone 6s or later | iOS 14 or later | watchOS 7 to watchOS 10.6.1"
+      }
+    ],
+    "summary": "About watchOS 7 Updates 写明表盘分享、睡眠跟踪、洗手检测、家人设置、Memoji、骑行路线和 Siri 翻译。安全内容页把首发写成 watchOS 7.0，2020 年 9 月 16 日，适用范围是 Series 3 及更新。洗手倒计时 20 秒，该功能写明用于 Series 4 及更新。家人设置最多五人，并写明用于 Series 4 及更新的蜂窝型号。Siri 支持超过 50 个语言对。",
+    "basis": "About 页的大版本标题是 watchOS 7，与库内型号相同。安全内容页的标题是 watchOS 7.0，发布日抄自该页，不把库内型号改成 7.0。洗手和家人设置的机型限制按各自小节原文分开，不写成全系功能。7.0.1 及以后各节没有写入。兼容表只抄区间从 watchOS 7 开始的 Series 6 和 SE（第一代）；Series 3 的区间从 watchOS 4 起，没有整行抄入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://support.apple.com/en-us/118391",
+      "https://support.apple.com/en-us/103118",
+      "https://support.apple.com/en-us/118490"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "watchOS 7",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 11,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 45016,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00758",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "苹果/Apple",
+    "series": "watchOS",
+    "model": "watchOS 8",
+    "disposition": "完全匹配",
+    "official_model": "watchOS 8",
+    "source_kind": "官网",
+    "source_name": "Apple",
+    "page_url": "https://support.apple.com/en-us/118389",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "About watchOS 8 Updates",
+        "name": "overview",
+        "value": "watchOS 8 brings you new ways to stay healthy, active, and connected. A redesigned Photos app helps you stay connected to your most precious memories, and the new Mindfulness app and new Tai Chi and Pilates workout types will help you lead a healthy and fit life. And updates to Wallet and Home make it simple and convenient to access your house, car, and even the places you love to visit."
+      },
+      {
+        "section": "watchOS 8",
+        "name": "Released",
+        "value": "Released September 20, 2021"
+      },
+      {
+        "section": "watchOS 8",
+        "name": "Available for",
+        "value": "Available for: Apple Watch Series 3 and later"
+      },
+      {
+        "section": "Workout",
+        "name": "Tai Chi and Pilates",
+        "value": "New custom algorithms in the Workout app for Tai Chi and Pilates provide accurate tracking of calorie metrics"
+      },
+      {
+        "section": "Mindfulness",
+        "name": "sessions",
+        "value": "Mindfulness app includes an enhanced Breathe experience along with a new Reflect session"
+      },
+      {
+        "section": "Sleep",
+        "name": "respiratory rate",
+        "value": "Respiratory rate is measured by Apple Watch during sleep"
+      },
+      {
+        "section": "Wallet",
+        "name": "car keys",
+        "value": "Car keys with Ultra Wideband on Apple Watch Series 6 let you unlock, lock, and start your supported vehicle as you approach"
+      },
+      {
+        "section": "Photos",
+        "name": "library",
+        "value": "Redesigned Photos app allows you to view and manage your photo library from your wrist"
+      },
+      {
+        "section": "Apple Watch and iPhone compatibility",
+        "name": "Apple Watch Model | Compatible iPhone | Compatible iOS | Compatible watchOS",
+        "value": "Series 7 | iPhone 6s or later | iOS 15 or later | watchOS 8 to watchOS 26.6.1"
+      }
+    ],
+    "summary": "About watchOS 8 Updates 写明新的照片 App、正念 App，以及太极和普拉提锻炼。安全内容页写 2021 年 9 月 20 日发布，适用范围是 Series 3 及更新。睡眠期间测量呼吸频率。带超宽带的车钥匙写明用于 Series 6。兼容表里从 watchOS 8 起的是 Series 7，配对 iPhone 6s 或更新、iOS 15 或更新。",
+    "basis": "页面标题是 About watchOS 8 Updates，页末功能节是这一大版本自己的说明，与库内型号相同。8.0.1 到 8.8.2 的更新说明没有写入。车钥匙句里的 Apple Watch Series 6 按原文保留，不写成全系。兼容表只抄区间从 watchOS 8 开始的 Series 7。Series 3 的区间从 watchOS 4 起到 watchOS 8.8.1，没有整行抄入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://support.apple.com/en-us/118389",
+      "https://support.apple.com/en-us/103156",
+      "https://support.apple.com/en-us/118490"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "watchOS 8",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 9,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 45017,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00759",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "苹果/Apple",
+    "series": "watchOS",
+    "model": "watchOS 9",
+    "disposition": "完全匹配",
+    "official_model": "watchOS 9",
+    "source_kind": "官网",
+    "source_name": "Apple",
+    "page_url": "https://support.apple.com/en-us/117792",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "About watchOS 9 Updates",
+        "name": "overview",
+        "value": "watchOS 9 brings great new ways to keep you active, healthy, and connected with Apple Watch. You have more ways to train and measure your workouts, a completely redesigned compass app, a new app to track your medications, more powerful sleep tracking with sleep stages, and better insights and support for your heart health if you have been diagnosed with atrial fibrillation."
+      },
+      {
+        "section": "watchOS 9",
+        "name": "Released",
+        "value": "Released September 12, 2022"
+      },
+      {
+        "section": "watchOS 9",
+        "name": "Available for",
+        "value": "Available for: Apple Watch Series 4 and later"
+      },
+      {
+        "section": "Sleep",
+        "name": "stages",
+        "value": "Sleep stage tracking using data from the accelerometer and heart rate sensor to detect time spent in REM, Core, and Deep sleep, as well as awake"
+      },
+      {
+        "section": "Medications",
+        "name": "logging",
+        "value": "Capabilities to log as-needed and scheduled medications, including the amount and time taken"
+      },
+      {
+        "section": "AFib History",
+        "name": "eligibility",
+        "value": "Support for users 22 years or older with diagnosis of atrial fibrillation"
+      },
+      {
+        "section": "Workout",
+        "name": "Running Power",
+        "value": "Running Power view, measured in watts, shows an instantaneous measure of how much power is generated during your run (Apple Watch SE and Apple Watch Series 6 and later)"
+      },
+      {
+        "section": "Compass",
+        "name": "Backtrack",
+        "value": "Backtrack uses GPS to track your historic path in case you get lost or disoriented (Apple Watch SE and Apple Watch Series 6 and later)"
+      },
+      {
+        "section": "Other features and improvements",
+        "name": "Low Power Mode",
+        "value": "Low Power Mode maintains core features of Apple Watch while temporarily disabling select background features such as always on display and heart health notifications to extend battery life"
+      },
+      {
+        "section": "Apple Watch and iPhone compatibility",
+        "name": "Apple Watch Model | Compatible iPhone | Compatible iOS | Compatible watchOS",
+        "value": "Ultra | iPhone 8 or later | iOS 16 or later | watchOS 9 to watchOS 26.6.1\nSeries 8 | iPhone 8 or later | iOS 16 or later | watchOS 9 to watchOS 26.6.1\nSE 2 | iPhone 8 or later | iOS 16 or later | watchOS 9 to watchOS 26.6.1"
+      }
+    ],
+    "summary": "About watchOS 9 Updates 写明训练测量、指南针、药物 App、睡眠阶段，以及房颤诊断后的心脏健康信息。安全内容页写 2022 年 9 月 12 日发布，适用范围是 Series 4 及更新。睡眠阶段分为 REM、Core、Deep 和清醒。房颤历史写明用于 22 岁或以上、已诊断房颤的用户。跑步功率和原路返回写明用于 Apple Watch SE 与 Series 6 及更新。低电量模式会暂时关掉常亮显示和心脏健康通知。",
+    "basis": "页面标题是 About watchOS 9 Updates，页末功能节对应该大版本，与库内型号相同。9.0.1 到 9.6.4 的更新说明没有写入。房颤资格、跑步功率和 Backtrack 的机型或年龄限制都留在各句原文里。美国英文页的用词是 Sharable 所在节之外的 “Support for users 22 years or older”，没有改成其他地区页的 aged 22 years。兼容表只抄区间从 watchOS 9 开始的 Ultra、Series 8 和 SE 2。表下关于 iOS 18 和 watchOS 11 的脚注没有写入。",
+    "confidence": "高",
+    "searched_urls": [
+      "https://support.apple.com/en-us/117792",
+      "https://support.apple.com/en-us/102824",
+      "https://support.apple.com/en-us/118490"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": true,
+    "new_model": "watchOS 9",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 10,
+    "batch": "规格补采_软件_20261213",
+    "spec_product_id": 45018,
+    "miss_reason": ""
+  },
+  {
+    "standard_id": "SW-00354",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "谷歌/Google",
+    "series": "gRPC",
+    "model": "gRPC",
+    "disposition": "待核",
+    "official_model": "gRPC",
+    "source_kind": "官网",
+    "source_name": "gRPC",
+    "page_url": "https://grpc.io/docs/what-is-grpc/faq/",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "FAQ",
+        "name": "What is gRPC?",
+        "value": "gRPC is a modern, open source remote procedure call (RPC) framework that can run anywhere. It enables client and server applications to communicate transparently, and makes it easier to build connected systems."
+      },
+      {
+        "section": "FAQ",
+        "name": "CNCF",
+        "value": "gRPC is a Cloud Native Computing Foundation (CNCF) project."
+      },
+      {
+        "section": "FAQ",
+        "name": "Google",
+        "value": "Google has been using a lot of the underlying technologies and concepts in gRPC for a long time. The current implementation is being used in several of Google’s cloud products and Google externally facing APIs."
+      },
+      {
+        "section": "FAQ",
+        "name": "license",
+        "value": "All implementations are licensed under Apache 2.0."
+      },
+      {
+        "section": "FAQ",
+        "name": "support window",
+        "value": "The gRPC project does not do LTS releases. Given the rolling release model above, we support the current, latest release and the release prior to that. Support here means bug fixes and security fixes."
+      },
+      {
+        "section": "FAQ",
+        "name": "release cadence",
+        "value": "The gRPC project works in a model where the tip of the master branch is stable at all times. The project (across the various runtimes) targets to ship checkpoint releases every 6 weeks on a best effort basis."
+      },
+      {
+        "section": "FAQ",
+        "name": "latest release tag",
+        "value": "The latest release tag is v1.85.0."
+      },
+      {
+        "section": "Overview",
+        "name": "call model",
+        "value": "In gRPC, a client application can directly call a method on a server application on a different machine as if it were a local object, making it easier for you to create distributed applications and services. As in many RPC systems, gRPC is based around the idea of defining a service, specifying the methods that can be called remotely with their parameters and return types. On the server side, the server implements this interface and runs a gRPC server to handle client calls. On the client side, the client has a stub (referred to as just a client in some languages) that provides the same methods as the server."
+      },
+      {
+        "section": "Working with Protocol Buffers",
+        "name": "default format",
+        "value": "By default, gRPC uses Protocol Buffers, Google’s mature open source mechanism for serializing structured data (although it can be used with other data formats such as JSON)."
+      },
+      {
+        "section": "Service definition",
+        "name": "four kinds of service method",
+        "value": "Unary RPCs where the client sends a single request to the server and gets a single response back, just like a normal function call.\nServer streaming RPCs where the client sends a request to the server and gets a stream to read a sequence of messages back. The client reads from the returned stream until there are no more messages. gRPC guarantees message ordering within an individual RPC call.\nClient streaming RPCs where the client writes a sequence of messages and sends them to the server, again using a provided stream. Once the client has finished writing the messages, it waits for the server to read them and return its response. Again gRPC guarantees message ordering within an individual RPC call.\nBidirectional streaming RPCs where both sides send a sequence of messages using a read-write stream. The two streams operate independently, so clients and servers can read and write in whatever order they like: for example, the server could wait to receive all the client messages before writing its responses, or it could alternately read a message then write a message, or some other combination of reads and writes. The order of messages in each stream is preserved."
+      },
+      {
+        "section": "Official support",
+        "name": "Language | OS | Compilers / SDK",
+        "value": "C/C++ | Linux, Mac, Windows | See https://opensource.google/documentation/policies/cplusplus-support\nC# | Windows, Linux, Mac | .NET Core 3.0+\nDart | Windows, Linux, Mac | Dart 2.12+\nGo | Windows, Linux, Mac | Go 1.13+\nJava | Windows, Linux, Mac | Java 8+ (KitKat+ for Android)\nKotlin | Windows, Linux, Mac | Kotlin 1.3+\nNode.js | Windows, Linux, Mac | Node v8+\nObjective-C | macOS, iOS | See https://opensource.google/documentation/policies/cplusplus-support\nPHP | Linux, Mac | PHP 7.0+\nPython | Windows, Linux, Mac | Python 3.10+\nRuby | Windows, Linux, Mac | Ruby 3.1+"
+      },
+      {
+        "section": "Supported languages",
+        "name": "Select a language to get started",
+        "value": "C# / .NET\nC++\nDart\nGo\nJava\nKotlin\nNode\nObjective-C\nPHP\nPython\nRuby\nRust\nSwift"
+      }
+    ],
+    "summary": "gRPC 官网 FAQ 把本产品称为 gRPC，开源 RPC 框架，许可是 Apache 2.0，并写明它是 CNCF 项目。不做 LTS，支持当前最新版和前一版，大约每 6 周一个检查点版本。FAQ 写的最新标签是 v1.85.0。默认用 Protocol Buffers，也可以用 JSON。服务方法有一元、服务端流、客户端流和双向流四种。",
+    "basis": "FAQ 标题下的产品名就是 gRPC，与库内型号在忽略大小写后相同。库内厂商是谷歌/Google；FAQ 写 Google 长期使用其中的技术，同时写明 gRPC is a Cloud Native Computing Foundation (CNCF) project，规格页是项目站 grpc.io，不是经销商转载。v1.85.0 是 FAQ 页原文 “The latest release tag is v1.85.0.”，该页页脚写 Last modified March 17, 2025，按页上句子保留，不另查仓库标签。Documentation 页的 Official support 表没有 Rust 和 Swift；Supported languages 页的语言名单另有这两项，但没有操作系统和编译器列，两处分开抄，不并成一张表。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "高",
+    "searched_urls": [
+      "https://grpc.io/docs/what-is-grpc/faq/",
+      "https://grpc.io/docs/what-is-grpc/introduction/",
+      "https://grpc.io/docs/what-is-grpc/core-concepts/",
+      "https://grpc.io/docs/",
+      "https://grpc.io/docs/languages/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "SW-00922",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "赛门铁克/Symantec",
+    "series": "EndPoint Protection",
+    "model": "Symantec EndPoint Protection Manager",
+    "disposition": "待核",
+    "official_model": "Symantec Endpoint Protection Manager",
+    "source_kind": "官网",
+    "source_name": "Broadcom",
+    "page_url": "https://techdocs.broadcom.com/us/en/symantec-security-software/endpoint-security-and-management/endpoint-protection/all/release-notes/system-requirements-for-v53308029-d69e1453.html",
+    "pdf_url": "",
+    "fields": [
+      {
+        "section": "System requirements for Symantec Endpoint Protection (SEP) 14.4 and 14.3 RU10",
+        "name": "scope",
+        "value": "These requirements apply to SEP 14.4 and SEP 14.3 RU10."
+      },
+      {
+        "section": "Symantec Endpoint Protection Manager software system requirements",
+        "name": "Operating system",
+        "value": "Windows Server 2012 (14.3 RU9 and earlier)\nWindows Server 2012 R2 (14.3 RU9 and earlier)\nWindows Server 2016\nWindows Server 2019\nWindows Server 2022 (14.3 RU3 and later)\nWindows Server 2025 (14.3 RU10 and later)\nDesktop operating systems are not supported.\nWindows Server Core edition is not supported."
+      },
+      {
+        "section": "Symantec Endpoint Protection Manager software system requirements",
+        "name": "Web browser",
+        "value": "The following browsers are supported for web console access to Symantec Endpoint Protection Manager and for viewing the Symantec Endpoint Protection Manager Help:\nMicrosoft Edge Chromium Based Browser (14.3 and later)\nMicrosoft Edge\nMozilla Firefox 5.x through 107\nGoogle Chrome 113 -> 115"
+      },
+      {
+        "section": "Symantec Endpoint Protection Manager software system requirements",
+        "name": "Database",
+        "value": "The Symantec Endpoint Protection Manager includes a default database:\nMicrosoft SQL Server Express 2014\nMicrosoft SQL Server Express 2017\nSybase embedded database (14.3 MP.x and earlier only)\nYou may instead choose to use a database from one of the following versions of Microsoft SQL Server:\nSQL Server 2012 RTM - SP4 (14.3 RU5 and earlier)\nSQL Server 2014 RTM - SP3\nSQL Server 2016 SP1, SP2, SP3\nSQL Server 2017 RTM\nSQL Server 2019 RTM (14.3 and later)\nSQL Server 2022 (14.3 RU6 and later)\nSQL Server 2025\nSQL Server databases that are hosted on Amazon RDS are supported. (14.0.1 MP2 and later)."
+      },
+      {
+        "section": "Symantec Endpoint Protection Manager software system requirements",
+        "name": "Other environmental requirements",
+        "value": "In purely IPv6 networks, the IPv4 stack must still be installed and disabled. If the IPv4 stack is uninstalled, Symantec Endpoint Protection Manager does not work.\nMicrosoft Visual C++ 2017 Redistributable Package (x64/x86)\nVisual C++ is automatically installed during the installation of Symantec Endpoint Protection Manager"
+      },
+      {
+        "section": "Symantec Endpoint Protection Manager hardware system requirements",
+        "name": "Processor",
+        "value": "Intel Pentium Dual-Core or equivalent minimum, 8-core or greater recommended\nIntel Itanium IA-64 processors are not supported."
+      },
+      {
+        "section": "Symantec Endpoint Protection Manager hardware system requirements",
+        "name": "Physical RAM",
+        "value": "2-GB RAM available minimum; 8 GB or more available recommended\nYour Symantec Endpoint Protection Manager server may require more RAM depending on the RAM requirements of other applications that are already installed. For example, if Microsoft SQL Server is installed on the Symantec Endpoint Protection Manager server, the server should have a minimum of 8 GB available."
+      },
+      {
+        "section": "Symantec Endpoint Protection Manager hardware system requirements",
+        "name": "Display",
+        "value": "1024x 768 or larger"
+      },
+      {
+        "section": "Symantec Endpoint Protection Manager hardware system requirements",
+        "name": "Hard drive when installing to the system drive",
+        "value": "With a local SQL Server database:\n40 GB available minimum (200 GB recommended) for the management server and database\nWith a remote SQL Server database:\n40 GB available minimum (100 GB recommended) for the management server\nExtra available disk space on the remote server for the database"
+      },
+      {
+        "section": "Symantec Endpoint Protection Manager hardware system requirements",
+        "name": "Hard drive when installing to an alternate drive",
+        "value": "With a local SQL Server database:\nThe system drive requires 15 GB available minimum (100 GB recommended)\nThe installation drive requires 25 GB available minimum (100 GB recommended)\nWith a remote SQL Server database:\nThe system drive requires 15 GB available minimum (100 GB recommended)\nThe installation drive requires 25 GB available minimum (100 GB recommended)\nExtra available disk space on the remote server for the database"
+      },
+      {
+        "section": "Symantec Endpoint Protection Manager hardware system requirements",
+        "name": "Other",
+        "value": "An enabled network interface card"
+      },
+      {
+        "section": "Symantec Endpoint Protection Manager hardware system requirements",
+        "name": "SQL Server disk space",
+        "value": "If you use a SQL Server database, you must make more disk space available. The amount and location of extra space depends on which drive SQL Server uses, database maintenance requirements, and other database settings."
+      }
+    ],
+    "summary": "Broadcom 文档把管理端写成 Symantec Endpoint Protection Manager。该页写明要求适用于 SEP 14.4 和 SEP 14.3 RU10。管理端不支持桌面操作系统和 Windows Server Core。处理器至少双核，内存至少 2 GB、建议 8 GB；本机装 SQL Server 时至少 8 GB。系统盘安装、本地 SQL 时最少 40 GB，建议 200 GB。显示为 1024x 768 或更大。",
+    "basis": "库内 Symantec EndPoint Protection Manager 与页面上的 Symantec Endpoint Protection Manager 在忽略大小写后相同，不改名。字段只取该页 Symantec Endpoint Protection Manager 的软件表和硬件表。页首原文是 These requirements apply to SEP 14.4 and SEP 14.3 RU10.，版本脚注留在各格原文里，没有改写成无版本的唯一配置。同一页的 Windows、Linux、Mac 客户端要求没有写入。SEP 14 数据表讲的是端点产品，没有用作本行字段。显示格原文是 1024x 768 or larger，x 与 768 之间的空格按页面保留。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "中",
+    "searched_urls": [
+      "https://techdocs.broadcom.com/us/en/symantec-security-software/endpoint-security-and-management/endpoint-protection/all/release-notes/system-requirements-for-v53308029-d69e1453.html",
+      "https://techdocs.broadcom.com/content/dam/broadcom/techdocs/us/en/dita/symantec-security-software/endpoint-security-and-management/endpoint-protection/generated-pdfs/Release-Notes-SEP14-4.pdf",
+      "https://docs.broadcom.com/doc/sep-14-en"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "SW-00693",
+    "library": "软件",
+    "device_category": "软件",
+    "manufacturer": "路坦力/NUTANIX",
+    "series": "Nutanix",
+    "model": "Nutanix",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "Nutanix 产品页把软件分成 Nutanix Cloud Platform、Nutanix Cloud Infrastructure、AOS Storage、AHV Virtualization 等。没有名为 Nutanix 的单一软件型号。不改名，不写规格。",
+    "basis": "https://www.nutanix.com/products 的标题是 Nutanix Cloud Platform & Cloud Products。导航列出 Nutanix Cloud Platform、Nutanix Central、Prism、Nutanix Cloud Infrastructure、AOS Storage、AHV Virtualization、Nutanix Disaster Recovery、Nutanix Flow、Nutanix Database Service、Nutanix Kubernetes Platform、Nutanix Cloud Manager、Nutanix Unified Storage。Cloud Platform 一节的原文是 Support all workloads and use-cases across public and private clouds, hypervisors, and containers to ensure the delivery of compute, storage, database, and virtual network services. NCI 数据表标题是 Nutanix Cloud Infrastructure (NCI)，Acropolis 数据表标题是 Nutanix Acropolis，分布式存储页写的是 Nutanix AOS。这些名称都不是单独的 Nutanix。差别不是大小写、空格、连字符或订货前后缀，不改名，也不把上述产品的节点数、许可版本或存储功能写入本行。没有看到一份官方型号清单声明不存在这个字符串，字符串也不是两段订货码粘连，不记删除候选。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.nutanix.com/products",
+      "https://www.nutanix.com/library/datasheets/nutanix-cloud-platform",
+      "https://www.nutanix.com/library/datasheets/nci",
+      "https://www.nutanix.com/products/nutanix-cloud-infrastructure/distributed-storage",
+      "https://www.nutanix.com/content/dam/nutanix/en/resources/datasheets/ds-nutanix-acropolis.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_软件_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00753",
+    "manufacturer": "苹果/Apple",
+    "series": "watchOS",
+    "model": "watchOS 3"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00754",
+    "manufacturer": "苹果/Apple",
+    "series": "watchOS",
+    "model": "watchOS 4"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00755",
+    "manufacturer": "苹果/Apple",
+    "series": "watchOS",
+    "model": "watchOS 5"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00756",
+    "manufacturer": "苹果/Apple",
+    "series": "watchOS",
+    "model": "watchOS 6"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00757",
+    "manufacturer": "苹果/Apple",
+    "series": "watchOS",
+    "model": "watchOS 7"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00758",
+    "manufacturer": "苹果/Apple",
+    "series": "watchOS",
+    "model": "watchOS 8"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00759",
+    "manufacturer": "苹果/Apple",
+    "series": "watchOS",
+    "model": "watchOS 9"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00354",
+    "manufacturer": "谷歌/Google",
+    "series": "gRPC",
+    "model": "gRPC"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00922",
+    "manufacturer": "赛门铁克/Symantec",
+    "series": "EndPoint Protection",
+    "model": "Symantec EndPoint Protection Manager"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00693",
+    "manufacturer": "路坦力/NUTANIX",
+    "series": "Nutanix",
+    "model": "Nutanix"
+  }
+]
