@@ -1,0 +1,37 @@
+{
+  "restored": [
+    {
+      "standard_id": "STO-03278",
+      "model": "SC1430"
+    },
+    {
+      "standard_id": "STO-03083",
+      "model": "NVR-S200-R16"
+    }
+  ],
+  "hds_alias_merge": [
+    {
+      "base": "STO-02744",
+      "model": "USP100",
+      "alias_added": "USP100 Entry",
+      "archived_row": "STO-02745"
+    },
+    {
+      "base": "STO-02748",
+      "model": "USP600",
+      "alias_added": "USP600 Enhanced",
+      "archived_row": "STO-02749"
+    },
+    {
+      "renamed": "STO-02746",
+      "from": "USP1100 High-end",
+      "to": "USP1100",
+      "alias": "USP1100 High-end"
+    }
+  ],
+  "pending_review": {
+    "storage": 534,
+    "software": 160,
+    "storage_orig_hits_demoted": 316
+  }
+}
