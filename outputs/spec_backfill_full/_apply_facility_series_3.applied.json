@@ -1,0 +1,947 @@
+[
+  {
+    "standard_id": "FAC-03528",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SUA3000RMI2U",
+    "disposition": "待核",
+    "official_model": "SUA3000RMI2U",
+    "source_kind": "官网",
+    "source_name": "Schneider Electric 印度",
+    "page_url": "https://www.se.com/in/en/product/SUA3000RMI2U/apc-smartups-3000va-usb-serial-rm-2u-230v/",
+    "pdf_url": "https://www.se.com/in/en/product/download-pdf/SUA3000RMI2U?filename=Schneider+Electric_APC-SmartUPS_SUA3000RMI2U.pdf",
+    "fields": [
+      {
+        "section": "Main",
+        "name": "Rated power in VA",
+        "value": "3000 VA"
+      },
+      {
+        "section": "Main",
+        "name": "Rated power in W",
+        "value": "2700 W"
+      },
+      {
+        "section": "Main",
+        "name": "Main input voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "Main",
+        "name": "Output voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "Main",
+        "name": "Input connection",
+        "value": "IEC 60320 C20 CEE 7/7 BS 1363 British"
+      },
+      {
+        "section": "Main",
+        "name": "Output connection",
+        "value": "8 IEC 60320 C13 2 IEC Jumpers 1 IEC 60320 C19"
+      },
+      {
+        "section": "Main",
+        "name": "UPS topology",
+        "value": "Line interactive"
+      },
+      {
+        "section": "Main",
+        "name": "Waveform type",
+        "value": "Sine wave"
+      },
+      {
+        "section": "Main",
+        "name": "Transfer time",
+        "value": "2 ms typical"
+      },
+      {
+        "section": "Complementary",
+        "name": "Number of rack unit",
+        "value": "2U"
+      },
+      {
+        "section": "Batteries & Runtime",
+        "name": "Battery type",
+        "value": "Lead-acid battery"
+      },
+      {
+        "section": "Batteries & Runtime",
+        "name": "Extendable runtime",
+        "value": "0"
+      }
+    ],
+    "summary": "印度产品页和参数表把 SUA3000RMI2U 标为 APC Smart-UPS 3000VA USB & Serial RM 2U 230V。额定 3000 VA / 2700 W，在线互动，2U 机架，输出 8 个 C13、2 条跳线和 1 个 C19，电池不可外扩。",
+    "basis": "库内型号与参数表标题下的订货号 SUA3000RMI2U 在忽略大小写后相同。字段只取这份产品参数表 Main、Complementary、Batteries & Runtime 里对得上的行。同一张表把 151...302 V adjustable 160...286 V 贴在 Efficiency at full load 一格，标签和数值对不上，这一格没有写入。更换电池写的是 RBC43，高度 8.9 cm、宽 48.3 cm、深 66 cm、净重 43.64 kg 也在表上，因条数上限没有全部列入。没有抄 SUA3000RMXLI3U 或 SUA5000RMI5U 的列。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.se.com/in/en/product/SUA3000RMI2U/apc-smartups-3000va-usb-serial-rm-2u-230v/",
+      "https://www.se.com/in/en/product/download-pdf/SUA3000RMI2U?filename=Schneider+Electric_APC-SmartUPS_SUA3000RMI2U.pdf",
+      "https://www.se.com/be/en/product/SUA3000RMI2U/apc-smartups-3000va-usb-serial-rm-2u-230v/",
+      "https://www.se.com/nl/en/product/SUA3000RMI2U/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "pdf_error": "Command '['curl', '-fsSL', '-A', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36', '-L', '--retry', '2', '--max-time', '90', '-o', '/Users/yangkun/orca/workspaces/AI报价系统/bowhead/data/device_specs/pdfs/动环-施耐德/SUA3000RMI2U.pdf', 'h",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "FAC-03529",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SUA3000RMXLI3U",
+    "disposition": "待核",
+    "official_model": "SUA3000RMXLI3U",
+    "source_kind": "官网",
+    "source_name": "Schneider Electric 荷兰",
+    "page_url": "https://www.se.com/nl/en/product/SUA3000RMXLI3U/apc-smartups-xl-3000va-rm-3u-230v/",
+    "pdf_url": "https://www.se.com/nl/en/product/download-pdf/SUA3000RMXLI3U?filename=Schneider+Electric_APC-SmartUPS_SUA3000RMXLI3U.pdf",
+    "fields": [
+      {
+        "section": "Main",
+        "name": "Rated power in VA",
+        "value": "3000 VA"
+      },
+      {
+        "section": "Main",
+        "name": "Rated power in W",
+        "value": "2700 W"
+      },
+      {
+        "section": "Main",
+        "name": "Main input voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "Main",
+        "name": "Other input voltage",
+        "value": "220 V 240 V"
+      },
+      {
+        "section": "Main",
+        "name": "Output connection",
+        "value": "8 IEC 60320 C13 2 IEC Jumpers 1 IEC 60320 C19"
+      },
+      {
+        "section": "Main",
+        "name": "UPS topology",
+        "value": "Line interactive"
+      },
+      {
+        "section": "Main",
+        "name": "Transfer time",
+        "value": "2-4 ms"
+      },
+      {
+        "section": "Main",
+        "name": "Efficiency",
+        "value": "94 % (full load)"
+      },
+      {
+        "section": "Complementary",
+        "name": "Number of rack unit",
+        "value": "3U"
+      },
+      {
+        "section": "Complementary",
+        "name": "Additional specification",
+        "value": "Extended run"
+      },
+      {
+        "section": "Batteries & Runtime",
+        "name": "Extendable runtime",
+        "value": "1"
+      },
+      {
+        "section": "Main",
+        "name": "Replacement battery",
+        "value": "APCRBC105"
+      }
+    ],
+    "summary": "荷兰产品页把 SUA3000RMXLI3U 标为 APC Smart-UPS XL 3000VA RM 3U 230V。额定 3000 VA / 2700 W，在线互动，3U，满载效率 94%，补充说明为 Extended run，运行时间可扩展，更换电池为 APCRBC105。",
+    "basis": "库内型号与产品页二级标题和参数表订货号 SUA3000RMXLI3U 相同。字段取自该型号自己的产品参数表。页面把 151...302 V adjustable 160...286 V 放在 Efficiency at full load 一行，与同表另一行 Efficiency 94 % (full load) 不是同一项，电压那一行没有写入。Number of power modules 一格写着 2400，和槽位 0 对不上，也没有写入。没有把同页推荐替换型号 SMX3000RMHV2U 的规格抄进来。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.se.com/nl/en/product/SUA3000RMXLI3U/apc-smartups-xl-3000va-rm-3u-230v/",
+      "https://www.se.com/nl/en/product/download-pdf/SUA3000RMXLI3U?filename=Schneider+Electric_APC-SmartUPS_SUA3000RMXLI3U.pdf",
+      "https://download.se.com/files?p_enDocType=User+guide&p_Doc_Ref=SPD_ASTE-6YWRZH_EN"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "pdf_error": "Command '['curl', '-fsSL', '-A', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36', '-L', '--retry', '2', '--max-time', '90', '-o', '/Users/yangkun/orca/workspaces/AI报价系统/bowhead/data/device_specs/pdfs/动环-施耐德/SUA3000RMXLI3U.pdf', ",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "FAC-03530",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SUA3000UXICH",
+    "disposition": "待核",
+    "official_model": "SUA3000UXICH",
+    "source_kind": "官网",
+    "source_name": "施耐德电气中国区",
+    "page_url": "https://www.schneider-electric.cn/zh/product/SUA3000UXICH/apcsmartups-xl3000va230v%E4%B8%8D%E5%B8%A6%E7%94%B5%E6%B1%A0%E9%80%82%E7%94%A8%E4%BA%8E%E4%B8%AD%E5%9B%BD/",
+    "pdf_url": "https://www.schneider-electric.cn/zh/product/download-pdf/SUA3000UXICH?filename=Schneider+Electric_Smart-UPS_SUA3000UXICH.pdf",
+    "fields": [
+      {
+        "section": "主要信息",
+        "name": "Rated power in VA",
+        "value": "3000 VA"
+      },
+      {
+        "section": "主要信息",
+        "name": "Rated power in W",
+        "value": "2700 W"
+      },
+      {
+        "section": "主要信息",
+        "name": "Main input voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Output voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Output connection",
+        "value": "8 IEC 60320 C13 2 IEC Jumpers 1 IEC 60320 C19"
+      },
+      {
+        "section": "主要信息",
+        "name": "UPS topology",
+        "value": "在线式"
+      },
+      {
+        "section": "主要信息",
+        "name": "Transfer time",
+        "value": "典型 2ms"
+      },
+      {
+        "section": "主要信息",
+        "name": "Waveform type",
+        "value": "正弦波"
+      },
+      {
+        "section": "补充信息",
+        "name": "Additional information",
+        "value": "设备运输（不含电池）— 充电寿命参见 UXI 手册。可设置为220、230或240 输出电压"
+      },
+      {
+        "section": "电池与运行时间",
+        "name": "Battery type",
+        "value": "外部电池系统"
+      },
+      {
+        "section": "电池与运行时间",
+        "name": "Extendable runtime",
+        "value": "1"
+      },
+      {
+        "section": "补充信息",
+        "name": "Mounting mode",
+        "value": "Not rack-mountable"
+      }
+    ],
+    "summary": "中国区产品页把 SUA3000UXICH 标为 APC Smart-UPS XL，3000VA，230V，不带电池，适用于中国。参数表写 3000 VA / 2700 W，电池类型为外部电池系统，补充信息写明设备运输不含电池，安装方式不是机架式，高 43.2 cm、宽 19.6 cm、深 54.4 cm、净重 28.64 kg。",
+    "basis": "库内型号与中国区产品页和产品参数表上的订货号 SUA3000UXICH 相同。字段按该参数表原文抄写，拓扑一行原文是「在线式」，没有改成英文站其他 Smart-UPS 的 Line interactive。补充信息整句保留，其中写明不含电池。参数表把 151...302 V 可调 160...286 V 和 Efficiency at full load 挤在同一格，这一格没有写入。推荐替换型号 SMT3000UXI-CH 的规格没有并入。高度、宽度、深度和净重在同一张表上，因条数上限留在依据里。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.schneider-electric.cn/zh/product/SUA3000UXICH/apcsmartups-xl3000va230v%E4%B8%8D%E5%B8%A6%E7%94%B5%E6%B1%A0%E9%80%82%E7%94%A8%E4%BA%8E%E4%B8%AD%E5%9B%BD/",
+      "https://www.schneider-electric.cn/zh/product/download-pdf/SUA3000UXICH?filename=Schneider+Electric_Smart-UPS_SUA3000UXICH.pdf",
+      "https://www.se.com/ww/en/products-runtime-graph/SUA3000UXICH/apc-smartups-xl-3000va-230v-no-battery-for-china/",
+      "https://www.se.com/us/en/product/SUA3000UXI/apc-smartups-xl-3000va-230v-no-battery/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "FAC-03531",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SUA5000RMI5U",
+    "disposition": "待核",
+    "official_model": "SUA5000RMI5U",
+    "source_kind": "官网",
+    "source_name": "Schneider Electric 荷兰",
+    "page_url": "https://www.se.com/nl/en/product/SUA5000RMI5U/apc-smartups-5000va-230v-rackmount-tower/",
+    "pdf_url": "https://www.se.com/nl/en/product/download-pdf/SUA5000RMI5U?filename=Schneider+Electric_APC-SmartUPS_SUA5000RMI5U.pdf",
+    "fields": [
+      {
+        "section": "Main",
+        "name": "Rated power in VA",
+        "value": "5000 VA"
+      },
+      {
+        "section": "Main",
+        "name": "Rated power in W",
+        "value": "4000 W"
+      },
+      {
+        "section": "Main",
+        "name": "Main input voltage",
+        "value": "230 V AC 1 phase"
+      },
+      {
+        "section": "Main",
+        "name": "Input voltage limits",
+        "value": "151...302 V adjustable 160...286 V"
+      },
+      {
+        "section": "Main",
+        "name": "Input connection",
+        "value": "1 hard wire 3-wire"
+      },
+      {
+        "section": "Main",
+        "name": "Output voltage",
+        "value": "230 V AC 1 phase"
+      },
+      {
+        "section": "Main",
+        "name": "Output connection",
+        "value": "8 IEC 60320 C13 4 IEC Jumpers 2 IEC 60320 C19"
+      },
+      {
+        "section": "Main",
+        "name": "UPS topology",
+        "value": "Line interactive"
+      },
+      {
+        "section": "Main",
+        "name": "Efficiency",
+        "value": "96 % (full load)"
+      },
+      {
+        "section": "Main",
+        "name": "Transfer time",
+        "value": "2 ms typical : 4 ms maximum"
+      },
+      {
+        "section": "Complementary",
+        "name": "Number of rack unit",
+        "value": "5U"
+      },
+      {
+        "section": "Batteries & Runtime",
+        "name": "Extendable runtime",
+        "value": "0"
+      }
+    ],
+    "summary": "荷兰产品页把 SUA5000RMI5U 标为 APC Smart-UPS 5000VA 230V Rackmount/Tower。额定 5000 VA / 4000 W，单相 230 V，硬接线输入，在线互动，满载效率 96%，5U，运行时间不可扩展，并预装网络管理卡。",
+    "basis": "库内型号与产品页标题和参数表订货号 SUA5000RMI5U 相同。字段取自该型号产品参数表，输入电压范围这一行的字段名就是 Input voltage limits。预装设备写的是 Network management card，电池类型为 Lead-acid battery，RBC quantity 为 2，高度 222 mm、宽 483 mm、深 660 mm、净重 97.73 kg，因条数上限没有全部列入。208 V 的 SUA5000RMT5U 和 SU5000RMT5U 没有并入。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.se.com/nl/en/product/SUA5000RMI5U/apc-smartups-5000va-230v-rackmount-tower/",
+      "https://www.se.com/nl/en/product/download-pdf/SUA5000RMI5U?filename=Schneider+Electric_APC-SmartUPS_SUA5000RMI5U.pdf",
+      "https://www.se.com/us/en/product/SUA5000RMT5U/apc-smartups-5000va-208v-rackmount-tower/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "pdf_error": "Command '['curl', '-fsSL', '-A', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36', '-L', '--retry', '2', '--max-time', '90', '-o', '/Users/yangkun/orca/workspaces/AI报价系统/bowhead/data/device_specs/pdfs/动环-施耐德/SUA5000RMI5U.pdf', 'h",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "FAC-03505",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SUA750ICH",
+    "disposition": "待核",
+    "official_model": "SUA750ICH",
+    "source_kind": "官网",
+    "source_name": "APC 美国",
+    "page_url": "https://www.apc.com/us/en/product/SUA750ICH/apc-smartups-750va-usb-serial-230v-for-china/",
+    "pdf_url": "https://www.apc.com/us/en/product/download-pdf/SUA750ICH?filename=SUA750ICH.pdf",
+    "fields": [
+      {
+        "section": "Main",
+        "name": "Rated power in VA",
+        "value": "750 VA"
+      },
+      {
+        "section": "Main",
+        "name": "Rated power in W",
+        "value": "500 W"
+      },
+      {
+        "section": "Main",
+        "name": "Main input voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "Main",
+        "name": "Output voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "Main",
+        "name": "Input connection",
+        "value": "IEC 60320 C14"
+      },
+      {
+        "section": "Main",
+        "name": "Output connection",
+        "value": "6 IEC 60320 C13 2 IEC Jumpers"
+      },
+      {
+        "section": "Main",
+        "name": "UPS topology",
+        "value": "Line Interactive"
+      },
+      {
+        "section": "Main",
+        "name": "Waveform type",
+        "value": "Sine wave"
+      },
+      {
+        "section": "Main",
+        "name": "Transfer time",
+        "value": "2ms typical"
+      },
+      {
+        "section": "Complementary",
+        "name": "Control panel",
+        "value": "LED status display with load and battery bar-graphs and On Line : On Battery : Replace Battery : and Overload Indicators"
+      },
+      {
+        "section": "Batteries & Runtime",
+        "name": "Battery type",
+        "value": "Lead-Acid battery"
+      },
+      {
+        "section": "Main",
+        "name": "Replacement battery",
+        "value": "RBC48"
+      }
+    ],
+    "summary": "APC 美国产品参数表把 SUA750ICH 标为 APC Smart-UPS 750VA USB & Serial 230V for China。额定 750 VA / 500 W，在线互动，控制面板为 LED，输出 6 个 C13 和 2 条跳线，更换电池 RBC48，不可机架安装。",
+    "basis": "库内型号与参数表订货号 SUA750ICH 相同。字段取自该订货号自己的产品参数表。控制面板原文是 LED 状态条，和中国区另一订货号 SUA750ICH-45 的液晶控制台不是同一份表，540 J 和「在线式」没有抄过来。参数表把电压范围贴在 Efficiency at full load 一格，这一格没有写入。高度 6.2 in (15.7 cm)、宽 5.4 in (13.7 cm)、深 14.09 in (35.8 cm)、净重 29.06 lb(US) (13.18 kg)，安装方式 Not rack-mountable，Extendable runtime 为 0。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.apc.com/us/en/product/SUA750ICH/apc-smartups-750va-usb-serial-230v-for-china/",
+      "https://www.apc.com/us/en/product/download-pdf/SUA750ICH?filename=SUA750ICH.pdf",
+      "https://www.se.com/us/en/product/SUA750ICH/apc-smartups-750va-usb-serial-230v-for-china/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "pdf_error": "Command '['curl', '-fsSL', '-A', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36', '-L', '--retry', '2', '--max-time', '90', '-o', '/Users/yangkun/orca/workspaces/AI报价系统/bowhead/data/device_specs/pdfs/动环-施耐德/SUA750ICH.pdf', 'http",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "FAC-03506",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SUA750ICH-45",
+    "disposition": "待核",
+    "official_model": "SUA750ICH-45",
+    "source_kind": "官网",
+    "source_name": "施耐德电气中国区",
+    "page_url": "https://www.schneider-electric.cn/zh/product/SUA750ICH-45/apcsmartups750valcd230v%E9%80%82%E7%94%A8%E4%BA%8E%E4%B8%AD%E5%9B%BD/",
+    "pdf_url": "https://www.schneider-electric.cn/zh/product/download-pdf/SUA750ICH-45?filename=Schneider+Electric_Smart-UPS_SUA750ICH-45.pdf",
+    "fields": [
+      {
+        "section": "主要信息",
+        "name": "Rated power in VA",
+        "value": "750 VA"
+      },
+      {
+        "section": "主要信息",
+        "name": "Rated power in W",
+        "value": "500 W"
+      },
+      {
+        "section": "主要信息",
+        "name": "Main input voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Output voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "主要信息",
+        "name": "Output connection",
+        "value": "6 IEC 60320 C13 2 IEC Jumpers"
+      },
+      {
+        "section": "主要信息",
+        "name": "UPS topology",
+        "value": "在线式"
+      },
+      {
+        "section": "主要信息",
+        "name": "Waveform type",
+        "value": "正弦波"
+      },
+      {
+        "section": "补充信息",
+        "name": "Control panel",
+        "value": "多功能液晶状态与控制台"
+      },
+      {
+        "section": "补充信息",
+        "name": "Surge energy rating",
+        "value": "540 J"
+      },
+      {
+        "section": "电池与运行时间",
+        "name": "Battery type",
+        "value": "铅酸电池"
+      },
+      {
+        "section": "电池与运行时间",
+        "name": "Extendable runtime",
+        "value": "0"
+      },
+      {
+        "section": "补充信息",
+        "name": "Mounting mode",
+        "value": "Not rack-mountable"
+      }
+    ],
+    "summary": "施耐德电气中国区把 SUA750ICH-45 标为 APC Smart-UPS，750VA，LCD，230V，适用于中国。参数表写 750 VA / 500 W，控制面板为多功能液晶状态与控制台，浪涌能量 540 J，铅酸电池，不可机架安装。",
+    "basis": "库内型号与中国区产品页二级标题和产品参数表订货号 SUA750ICH-45 相同，按完全匹配保留这个订货号，不改成 SUA750ICH。拓扑一行原文是「在线式」，控制面板原文是液晶，两行都按该页抄，没有用美国站 SUA750ICH 的 Line Interactive 和 LED 改写。参数表把 151...302 V 可调 160...280 V 放在 Efficiency at full load 一行，这一行没有写入。高度 16.1 cm、宽 13.8 cm、深 36.3 cm、净重 13.18 kg，更换电池为 RBC48。页面推荐替换为 SMT750I-CH，替换型号的规格没有并入。 没有可用的官网或三方规格地址，未写入",
+    "confidence": "中",
+    "searched_urls": [
+      "https://www.schneider-electric.cn/zh/product/SUA750ICH-45/apcsmartups750valcd230v%E9%80%82%E7%94%A8%E4%BA%8E%E4%B8%AD%E5%9B%BD/",
+      "https://www.schneider-electric.cn/zh/product/download-pdf/SUA750ICH-45?filename=Schneider+Electric_Smart-UPS_SUA750ICH-45.pdf",
+      "https://www.apc.com/us/en/product/SUA750ICH/apc-smartups-750va-usb-serial-230v-for-china/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "FAC-03507",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SUA750RMI1U",
+    "disposition": "待核",
+    "official_model": "SUA750RMI1U",
+    "source_kind": "官网",
+    "source_name": "Schneider Electric 荷兰",
+    "page_url": "https://www.se.com/nl/en/product/SUA750RMI1U/apc-smartups-750va-usb-rm-1u-230v/",
+    "pdf_url": "https://www.se.com/nl/en/product/download-pdf/SUA750RMI1U?filename=Schneider+Electric_APC-SmartUPS_SUA750RMI1U.pdf",
+    "fields": [
+      {
+        "section": "Main",
+        "name": "Rated power in VA",
+        "value": "750 VA"
+      },
+      {
+        "section": "Main",
+        "name": "Rated power in W",
+        "value": "480 W"
+      },
+      {
+        "section": "Main",
+        "name": "Main input voltage",
+        "value": "230 V AC 1 phase"
+      },
+      {
+        "section": "Main",
+        "name": "Input voltage limits",
+        "value": "151...302 V adjustable 160...286 V"
+      },
+      {
+        "section": "Main",
+        "name": "Output voltage",
+        "value": "230 V AC 1 phase"
+      },
+      {
+        "section": "Main",
+        "name": "Output connection",
+        "value": "4 IEC 60320 C13 2 IEC Jumpers"
+      },
+      {
+        "section": "Main",
+        "name": "UPS topology",
+        "value": "Line interactive"
+      },
+      {
+        "section": "Main",
+        "name": "Waveform type",
+        "value": "Sine wave"
+      },
+      {
+        "section": "Complementary",
+        "name": "Number of rack unit",
+        "value": "1U"
+      },
+      {
+        "section": "Complementary",
+        "name": "Height",
+        "value": "44 mm"
+      },
+      {
+        "section": "Complementary",
+        "name": "Depth",
+        "value": "660 mm"
+      },
+      {
+        "section": "Batteries & Runtime",
+        "name": "Extendable runtime",
+        "value": "0"
+      }
+    ],
+    "summary": "荷兰产品参数表把 SUA750RMI1U 标为 APC Smart-UPS 750VA USB RM 1U 230V。额定 750 VA / 480 W，在线互动，1U，高 44 mm、深 660 mm，输出 4 个 C13 和 2 条跳线，运行时间不可扩展。",
+    "basis": "库内型号与参数表订货号 SUA750RMI1U 相同。高度、深度和输出插座数取自这一份参数表，没有用 SUA750RMI2U 的 2U、8.9 cm 和 45.7 cm。更换电池为 RBC34，净重 21.82 kg，电池类型 Lead-acid battery。输入电压范围的字段名是 Input voltage limits。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.se.com/nl/en/product/SUA750RMI1U/apc-smartups-750va-usb-rm-1u-230v/",
+      "https://www.se.com/nl/en/product/download-pdf/SUA750RMI1U?filename=Schneider+Electric_APC-SmartUPS_SUA750RMI1U.pdf",
+      "https://www.se.com/uk/en/product/SUA750RMI1U/apc-smartups-750va-usb-rm-1u-230v/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "pdf_error": "Command '['curl', '-fsSL', '-A', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36', '-L', '--retry', '2', '--max-time', '90', '-o', '/Users/yangkun/orca/workspaces/AI报价系统/bowhead/data/device_specs/pdfs/动环-施耐德/SUA750RMI1U.pdf', 'ht",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "FAC-03508",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SUA750RMI2U",
+    "disposition": "待核",
+    "official_model": "SUA750RMI2U",
+    "source_kind": "官网",
+    "source_name": "Schneider Electric 新加坡",
+    "page_url": "https://www.se.com/sg/en/product/SUA750RMI2U/apc-smartups-750va-usb-rm-2u-230v/",
+    "pdf_url": "https://www.se.com/sg/en/product/download-pdf/SUA750RMI2U?filename=Schneider+Electric_APC-SmartUPS_SUA750RMI2U.pdf",
+    "fields": [
+      {
+        "section": "Main",
+        "name": "Rated power in VA",
+        "value": "750 VA"
+      },
+      {
+        "section": "Main",
+        "name": "Rated power in W",
+        "value": "480 W"
+      },
+      {
+        "section": "Main",
+        "name": "Main input voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "Main",
+        "name": "Input voltage limits",
+        "value": "151...302 V adjustable 160...286 V"
+      },
+      {
+        "section": "Main",
+        "name": "Output voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "Main",
+        "name": "Output connection",
+        "value": "4 IEC 60320 C13 2 IEC Jumpers"
+      },
+      {
+        "section": "Main",
+        "name": "UPS topology",
+        "value": "Line interactive"
+      },
+      {
+        "section": "Main",
+        "name": "Transfer time",
+        "value": "2 ms typical : 4 ms maximum"
+      },
+      {
+        "section": "Complementary",
+        "name": "Number of rack unit",
+        "value": "2U"
+      },
+      {
+        "section": "Complementary",
+        "name": "Height",
+        "value": "8.9 cm"
+      },
+      {
+        "section": "Complementary",
+        "name": "Depth",
+        "value": "45.7 cm"
+      },
+      {
+        "section": "Batteries & Runtime",
+        "name": "Extendable runtime",
+        "value": "0"
+      }
+    ],
+    "summary": "新加坡产品页把 SUA750RMI2U 标为 APC Smart-UPS 750VA USB RM 2U 230V。额定 750 VA / 480 W，在线互动，2U，高 8.9 cm、深 45.7 cm、净重 21.82 kg，输出 4 个 C13 和 2 条跳线，运行时间不可扩展。",
+    "basis": "库内型号与新加坡产品页规格表订货号 SUA750RMI2U 相同。高度 8.9 cm 和深度 45.7 cm 来自这一页，没有改用 SUA750RMI1U 的 44 mm 和 660 mm。120 V 的 SUA750RM2U 是另一个订货号，没有并入。电池类型为 Lead-acid battery，电池寿命 4…6 year(s)。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.se.com/sg/en/product/SUA750RMI2U/apc-smartups-750va-usb-rm-2u-230v/",
+      "https://www.se.com/sg/en/product/download-pdf/SUA750RMI2U?filename=Schneider+Electric_APC-SmartUPS_SUA750RMI2U.pdf",
+      "https://www.se.com/nl/en/product/SUA750RM2U/apc-smartups-750va-usb-serial-rm-2u-120v/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "pdf_error": "Command '['curl', '-fsSL', '-A', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36', '-L', '--retry', '2', '--max-time', '90', '-o', '/Users/yangkun/orca/workspaces/AI报价系统/bowhead/data/device_specs/pdfs/动环-施耐德/SUA750RMI2U.pdf', 'ht",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "FAC-03509",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SUA750XLI",
+    "disposition": "待核",
+    "official_model": "SUA750XLI",
+    "source_kind": "官网",
+    "source_name": "Schneider Electric 荷兰",
+    "page_url": "https://www.se.com/nl/en/product/SUA750XLI/apc-smartups-xl-750va-usb-serial-230v/",
+    "pdf_url": "https://www.se.com/nl/en/product/download-pdf/SUA750XLI?filename=Schneider+Electric_APC-SmartUPS_SUA750XLI.pdf",
+    "fields": [
+      {
+        "section": "Main",
+        "name": "Rated power in VA",
+        "value": "750 VA"
+      },
+      {
+        "section": "Main",
+        "name": "Rated power in W",
+        "value": "600 W"
+      },
+      {
+        "section": "Main",
+        "name": "Main input voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "Main",
+        "name": "Input voltage limits",
+        "value": "151...302 V adjustable 160...285 V"
+      },
+      {
+        "section": "Main",
+        "name": "Output voltage",
+        "value": "230 V"
+      },
+      {
+        "section": "Main",
+        "name": "Output connection",
+        "value": "8 IEC 60320 C13 2 IEC Jumpers"
+      },
+      {
+        "section": "Main",
+        "name": "UPS topology",
+        "value": "Line interactive"
+      },
+      {
+        "section": "Main",
+        "name": "Waveform type",
+        "value": "Sine wave"
+      },
+      {
+        "section": "Complementary",
+        "name": "Number of rack unit",
+        "value": "0U"
+      },
+      {
+        "section": "Complementary",
+        "name": "Mounting mode",
+        "value": "Not rack-mountable"
+      },
+      {
+        "section": "Complementary",
+        "name": "Additional specification",
+        "value": "Extended run"
+      },
+      {
+        "section": "Batteries & Runtime",
+        "name": "Extendable runtime",
+        "value": "1"
+      }
+    ],
+    "summary": "荷兰产品参数表把 SUA750XLI 标为 APC Smart-UPS XL 750VA USB & Serial 230V。额定 750 VA / 600 W，在线互动，塔式不可上架，补充说明为 Extended run，运行时间可扩展，输出 8 个 C13 和 2 条跳线。",
+    "basis": "库内型号与参数表订货号 SUA750XLI 相同。600 W 和 Extended run 取自这一份表，没有用 SUA750ICH 的 500 W，也没有用 SUA750RMI2U 的 480 W 和 2U。输入电压上限原文是 160...285 V。更换电池为 RBC7，高 21.6 cm、宽 17 cm、深 43.9 cm、净重 24.09 kg。 复核时页面或 PDF 正文里没有该型号",
+    "confidence": "高",
+    "searched_urls": [
+      "https://www.se.com/nl/en/product/SUA750XLI/apc-smartups-xl-750va-usb-serial-230v/",
+      "https://www.se.com/nl/en/product/download-pdf/SUA750XLI?filename=Schneider+Electric_APC-SmartUPS_SUA750XLI.pdf"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 12,
+    "batch": "规格补采_动环_20261213",
+    "pdf_error": "Command '['curl', '-fsSL', '-A', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36', '-L', '--retry', '2', '--max-time', '90', '-o', '/Users/yangkun/orca/workspaces/AI报价系统/bowhead/data/device_specs/pdfs/动环-施耐德/SUA750XLI.pdf', 'http",
+    "miss_reason": "打开了页面但正文对不上这个型号"
+  },
+  {
+    "standard_id": "FAC-03787",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "Smart-UPS RT 8000 XL",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网没有一份规格表的型号就是 Smart-UPS RT 8000 XL。8000VA 的 Smart-UPS RT 至少有 230V 的 SURT8000XLI、中国区 SURT8000XLICH 和 208V 的 SURT8000XLT，规格不能落到其中一台。",
+    "basis": "库内写法是营销名加 XL，不是订货号。美国站 SURT8000XLI 的标题是 APC Smart-UPS RT 8000VA, 230/400V。中国区 SURT8000XLICH 的标题是 APC Smart-UPS RT，8000VA，230V，适用于中国。另有 SURT8000XLT、SURT8000RMXLT 等 208V 机型。安装手册 SPD_ASTE-6Z8LVK_EN 封面写的是 SURT8000XLI 和 SURT10000XLI，接线表按 XLI 与 XLT 分行，没有一列叫做 Smart-UPS RT 8000 XL。XL 同时对应 XLI、XLT、XLICH，差的是电压和插座，不是空格或连字符。不改名，不把其中一台的 8000 VA 写入。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.se.com/us/en/product/SURT8000XLI/apc-smartups-rt-8000va-230-400v-4x-iec-60320-c13-6x-iec-jumpers-4x-iec-60320-c19-outlets/",
+      "https://www.schneider-electric.cn/zh/product/SURT8000XLICH/apcsmartups-rt8000va230v%E9%80%82%E7%94%A8%E4%BA%8E%E4%B8%AD%E5%9B%BD/",
+      "https://www.apc.com/us/en/product/SURT8000XLT-1TF3/apc-smartups-rt-8000va-208v-8x-520r-4x-l620r-2x-l630r-1x-l1430r-nema-outlets-w-transfo-208v-to-120v/",
+      "https://www.apc.com/ca/en/product/SURT8000RMXLT/apc-smartups-rt-8000va-208v-rackmount-6u-2x-nema-l620r-2x-nema-l630r-outlets/",
+      "https://download.se.com/files?p_Doc_Ref=SPD_ASTE-6Z8LVK_EN"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_动环_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "FAC-03533",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "Smart-UPS RT5000",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网没有订货号或标题等于 Smart-UPS RT5000。5000VA 的 Smart-UPS RT 分成 SURT5000XLI、中国区 SURT5000XLICH 和 208V 的 SURT5000XLT，不能认定是其中一台。",
+    "basis": "库内型号把 RT 和 5000 连在一起，官网标题是 Smart-UPS RT 5000VA 再加电压和形态。SURT5000XLI 是 230V、IEC 插座。中国区 SURT5000XLICH 标题是 APC Smart-UPS RT，5000VA，230V，适用于中国，规格表机架高度为 3U，推荐替换写成 SURT5000XLI-CH。SURT5000XLT 是 208V、NEMA 插座。SURTD5000RMXLI 又是另一台 3U 机架机。差的是订货号、电压和高度，不是空格或连字符。不改名，不把 5000 VA 或 3500 W 写到这一行。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.apc.com/us/en/product/SURT5000XLI/apc-smartups-rt-5000va-230v-8x-iec-60320-c13-6x-iec-jumpers-2x-iec-60320-c19-outlets/",
+      "https://www.schneider-electric.cn/zh/product/SURT5000XLICH/apcsmartups-rt5000va230v%E9%80%82%E7%94%A8%E4%BA%8E%E4%B8%AD%E5%9B%BD/",
+      "https://www.apc.com/us/en/product/SURT5000XLT/apc-smartups-rt-5000va-208v-2x-nema-l620r-2x-nema-l630r-outlets/",
+      "https://www.apc.com/ca/en/product/SURTD5000RMXLI/apc-smartups-rt-5000va-230v-rackmount-3u-8x-iec-60320-c13-4x-iec-jumpers-2x-iec-60320-c19-outlets/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_动环_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  },
+  {
+    "standard_id": "FAC-03788",
+    "library": "动环",
+    "device_category": "动环",
+    "manufacturer": "施耐德/Schneider",
+    "series": "SmartUPS",
+    "model": "SmartUPS 5000",
+    "disposition": "待核",
+    "official_model": "",
+    "source_kind": "",
+    "source_name": "",
+    "page_url": "",
+    "pdf_url": "",
+    "fields": [],
+    "summary": "官网没有型号等于 SmartUPS 5000。5000VA 的 Smart-UPS 至少有 230V 的 SUA5000RMI5U 和 208V 的 SUA5000RMT5U、SU5000RMT5U，本行又和库内已单列的 SUA5000RMI5U 不是同一个字符串。",
+    "basis": "库内型号没有连字符，也没有电压、机架高度或订货号。荷兰站 SUA5000RMI5U 的标题是 APC Smart-UPS 5000VA 230V Rackmount/Tower，那一行已在本批单独采集。美国站 SUA5000RMT5U 是 208V Rackmount/Tower，SU5000RMT5U 是另一台 208V、5U、3750 W 的机型。在线式的 SURT5000XLI 标题也含 Smart-UPS RT 5000VA。这些差别不是空格、连字符或订货码前后缀。不把 SUA5000RMI5U 的 4000 W 写到这一行，也不改名。",
+    "confidence": "低",
+    "searched_urls": [
+      "https://www.se.com/nl/en/product/SUA5000RMI5U/apc-smartups-5000va-230v-rackmount-tower/",
+      "https://www.se.com/us/en/product/SUA5000RMT5U/apc-smartups-5000va-208v-rackmount-tower/",
+      "https://www.apc.com/us/en/product/SU5000RMT5U/apc-smartups-5000-va-rm-5u-208-v/",
+      "https://www.apc.com/us/en/product/SURT5000XLI/apc-smartups-rt-5000va-230v-8x-iec-60320-c13-6x-iec-jumpers-2x-iec-60320-c19-outlets/"
+    ],
+    "alias": "",
+    "delete_proof": "",
+    "written": false,
+    "new_model": "",
+    "alias_written": "",
+    "pdf_filename": "",
+    "field_count": 0,
+    "batch": "规格补采_动环_20261213",
+    "miss_reason": "有相近页面，但不能确认是同一个产品"
+  }
+]
