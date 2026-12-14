@@ -1,0 +1,82 @@
+[
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00313",
+    "manufacturer": "博科/Brocade",
+    "series": "Brocade OS",
+    "model": "Brocade OS"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00355",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "AIX",
+    "model": "AIX"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00356",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "AIX",
+    "model": "AIX 1.0"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00357",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "AIX",
+    "model": "AIX 2.0"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00358",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "AIX",
+    "model": "AIX 2.1"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00359",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "AIX",
+    "model": "AIX 3.0"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00360",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "AIX",
+    "model": "AIX 3.2.5"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00361",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "AIX",
+    "model": "AIX 4.0"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00365",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "AIX",
+    "model": "AIX 5.0"
+  },
+  {
+    "library": "软件",
+    "device_category": "软件",
+    "standard_id": "SW-00369",
+    "manufacturer": "国际商业机器/IBM",
+    "series": "AIX",
+    "model": "AIX 6.0"
+  }
+]
