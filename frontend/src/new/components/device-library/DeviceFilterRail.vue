@@ -67,9 +67,6 @@ function optionLabel(opt: FacetOption) {
 </script>
 
 <style scoped>
-@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
-
 .filter-rail {
   --bg: #0f141d;
   --panel: #161d2a;
