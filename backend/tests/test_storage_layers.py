@@ -151,6 +151,7 @@ def test_iter_layer_errors_reports_all_violations():
 def _sto_classes():
     classes = {p[0]: p[1] for p in PARTS}
     classes.update({pn: "控制器底座" for pn in SPEC_ATTRS if pn.startswith(("STO-CTL-HYB-", "STO-CTL-AFA-", "STO-ENG-"))})
+    classes.setdefault("STO-LIB-EXP", "磁带库体")
     return classes
 
 
